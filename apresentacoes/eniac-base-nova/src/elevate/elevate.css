@@ -173,3 +173,17 @@
 .e-window-shared { position: absolute; inset: 0 auto 0 0; z-index: -1; background: #FDE8C9; }
 .e-window-shared-end { right: 0; left: auto; }
 .e-window-plot p { margin: 18px 0 0; font-size: 23px; color: #334155; }
+
+.e-vector-sketch { width: 100%; max-height: 245px; display: block; margin: 5px auto; }
+.e-window-lab > label + div { margin-top: 16px; }
+.e-vector-values { display: grid; gap: 10px; margin: 0; }
+.e-vector-values > div { display: flex; align-items: center; justify-content: space-between; padding: 12px 4px; border-bottom: 1px solid #C1D6D8; }
+.e-vector-values dd { margin: 0; font-weight: 750; color: #0F766E; font-variant-numeric: tabular-nums; }
+.e-segment { display: flex; gap: 10px; margin: 0 0 16px; }
+.e-segment button { padding: 10px 20px; color: #0F172A; background: #F8FAFC; border: 1px solid #CBD5E1; border-radius: 9px; font: 650 21px/1.2 var(--font-sans); cursor: pointer; }
+.e-segment button[aria-pressed="true"] { color: white; border-color: #0F766E; background: #0F766E; }
+.e-segment button:focus-visible { outline: 3px solid #0F766E; outline-offset: 3px; }
+
+.e-embedding-transform { display: grid; grid-template-columns: 1fr 43px 1fr 43px 1.18fr; gap: 11px; align-items: stretch; }
+.e-embedding-transform > svg { place-self: center; color: #475569; }
+.e-embedding-transform .e-panel { display: flex; flex-direction: column; justify-content: center; min-height: 215px; }

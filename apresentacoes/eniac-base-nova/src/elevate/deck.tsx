@@ -12,6 +12,7 @@ import { Bars, Columns, Flow, Items, Note, Panel, Quote } from './Primitives';
 import type { CoursePage, CourseSlide } from './types';
 import { module02 } from './module-02';
 import { module03 } from './module-03';
+import { module04 } from './module-04';
 
 const base = 'http://localhost:5173/gravacao/capitulo-1';
 const lessons = [
@@ -261,5 +262,5 @@ const moduleOne: CoursePage[] = [
   </>,'Conclua com os seis domínios citados na seção. Volte à pergunta “de onde veio a afirmação?” e indique que o Módulo 2 vai tratar do caminho do contexto à resposta.'),
 ];
 
-export const deck: CourseSlide[] = [...opening, ...moduleOne, ...module02, ...module03].map((slide,index)=>({...slide,id:index+1}));
+export const deck: CourseSlide[] = [...opening, ...moduleOne, ...module02, ...module03, ...module04].map((slide,index)=>({...slide,id:index+1}));
 const moduleStarts = lessons.map(([section])=>deck.find(slide=>slide.section?.startsWith(section))?.id ?? 4);

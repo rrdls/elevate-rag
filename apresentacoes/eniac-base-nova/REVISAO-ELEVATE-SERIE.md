@@ -102,3 +102,44 @@
 | 52 | 3.8.1 | Se o valor de Portugal saiu errado |
 | 53 | 3.8.2 | Passe pela prévia antes de publicar |
 | 54 | 3.8.3 | Altere uma decisão e meça novamente |
+
+## Módulo 4 · Embeddings, representação e mecanismos de busca
+
+34 telas do visualizador e 34 páginas PDF em 16:9. As 28 seções foram conferidas na ordem da gravação. Inspecionados texto→vetor, mapa semântico, ângulos, fluxos de busca e fusão, listas e tabelas. Corrigidos o enquadramento da abertura, a quebra do rótulo Top-K e a escala do vetor no laboratório. O visualizador testa a magnitude, os resultados numéricos e a troca de canais RRF. O PDF registra um estado canônico de cada interação. [Percurso do Módulo 4](http://localhost:5173/gravacao/capitulo-4)
+
+| Tela | Seção | Slide |
+| --- | --- | --- |
+| 01 | Abertura | Embeddings, representação e mecanismos de busca |
+| 02 | 4.1 | A mesma busca compara pergunta e documentos |
+| 03 | 4.1.1 | O mecanismo retorna candidatos ordenados |
+| 04 | 4.1.2 | O mesmo texto pode ter representações diferentes |
+| 05 | 4.1.2 | Sparse e dense enfatizam sinais diferentes |
+| 06 | 4.1.3 | Embedding · veja o texto virar vetor |
+| 07 | 4.1.4 | Espaço vetorial e proximidade semântica |
+| 08 | 4.1.5 | Pergunta e documento precisam ser compatíveis |
+| 09 | 4.2 | Leia Top-K, posição e score |
+| 10 | 4.2.1 | “Mais próximo” depende da métrica |
+| 11 | 4.2.1 | O cosseno compara a direção dos vetores |
+| 12 | 4.2.2 | Veja a magnitude mudar as outras métricas |
+| 13 | 4.2.3 | O índice fica pronto antes da pergunta |
+| 14 | 4.2.4 | Top-K limita a contagem. Limiar limita o score. |
+| 15 | 4.2.5 | Busca aproximada pode perder um vizinho |
+| 16 | 4.2.5 | HNSW navega do amplo para o local |
+| 17 | 4.2.6 | O que existe em um registro vetorial? |
+| 18 | 4.3 | Busque um identificador exato |
+| 19 | 4.3.1 | ERR-84921 identifica um erro específico |
+| 20 | 4.3.2 | Do documento ao índice invertido |
+| 21 | 4.3.3 | O analisador define os termos da busca |
+| 22 | 4.3.4 | Três sinais ajudam a interpretar BM25 |
+| 23 | 4.3.4 | “Certificado” distingue um documento do corpus |
+| 24 | 4.4 | Inspecione os dois canais no projeto |
+| 25 | 4.4 | Veja a fusão pelas posições |
+| 26 | 4.4.1 | Uma query pode pedir precisão e semântica |
+| 27 | 4.4.2 | Dois canais convergem em um ranking |
+| 28 | 4.4.3 | RRF combina posições nas listas |
+| 29 | 4.4.4 | Identidade e conteúdo repetido exigem decisões diferentes |
+| 30 | 4.5 | Proximidade precisa de aplicabilidade |
+| 31 | 4.5.1 | Um corpus para três tipos de consulta |
+| 32 | 4.5.2 | Compare código exato e paráfrase |
+| 33 | 4.5.3 | Consulta mista · inspecione os três rankings |
+| 34 | 4.5.4 | O que conferir antes de enviar o contexto |

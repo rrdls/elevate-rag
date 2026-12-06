@@ -16,6 +16,7 @@ const expectedSections = {
   1: ['1.1','1.1.1','1.1.2','1.1.3','1.2.1','1.2.2','1.2.3','1.2.3.1','1.2.3.2','1.2.3.3','1.2.4','1.3.1','1.3.2','1.3.3','1.3.4','1.3.5','1.3.6','1.3.7'],
   2: ['2.1','2.1.1','2.1.2','2.1.3','2.1.4','2.2','2.2.1','2.2.2','2.2.3','2.2.4','2.2.5','2.3','2.3.1','2.3.2','2.3.3','2.3.4','2.3.5','2.3.6','2.4','2.4.1','2.4.2','2.4.3','2.4.4','2.4.5'],
   3: ['3.1', '3.1.1', '3.1.2', '3.1.3', '3.1.4', '3.2', '3.2.1', '3.2.2', '3.2.3', '3.2.4', '3.2.5', '3.3', '3.3.1', '3.3.2', '3.3.3', '3.3.4', '3.4', '3.4.1', '3.4.2', '3.4.3', '3.4.4', '3.4.5', '3.5', '3.5.1', '3.5.2', '3.5.3', '3.5.4', '3.6', '3.6.1', '3.6.2', '3.6.3', '3.6.4', '3.7', '3.7.1', '3.7.2', '3.7.3', '3.7.4', '3.7.5', '3.8', '3.8.1', '3.8.2', '3.8.3'],
+  4: ['4.1', '4.1.1', '4.1.2', '4.1.3', '4.1.4', '4.1.5', '4.2', '4.2.1', '4.2.2', '4.2.3', '4.2.4', '4.2.5', '4.2.6', '4.3', '4.3.1', '4.3.2', '4.3.3', '4.3.4', '4.4', '4.4.1', '4.4.2', '4.4.3', '4.4.4', '4.5', '4.5.1', '4.5.2', '4.5.3', '4.5.4'],
 };
 const viewport = { width: 1664, height: 1088 };
 const url = server.url + '/elevate.html';
@@ -115,6 +116,19 @@ try {
     await range.focus();
     await page.keyboard.press('Home');
     assert.match(await overlap.locator('.e-window-lab').textContent(), /501–1000/);
+  }
+  if (deck.some(s=>s.section==='4.2.2')) {
+    const metrics=await go(deck.find(s=>s.section==='4.2.2').id);
+    const range=metrics.getByRole('slider',{name:'Magnitude de B'});
+    await range.focus();
+    await page.keyboard.press('Home');
+    assert.match(await metrics.locator('.e-live').textContent(), /B = \[0,5; 0\]/);
+    assert.deepEqual(await metrics.locator('.e-live dd').allTextContents(),['1','0,5','0,5']);
+    const fusion=await go(deck.find(s=>s.section==='4.4.3').id);
+    await fusion.getByRole('button',{name:'Só Dense'}).click();
+    assert.deepEqual(await fusion.locator('.e-live .e-ranking').last().locator('li').allTextContents(),['D3','D1','D4']);
+    await fusion.getByRole('button',{name:'Ambos'}).click();
+    assert.deepEqual(await fusion.locator('.e-live .e-ranking').last().locator('li').allTextContents(),['D1','D3','D2','D4']);
   }
   await page.close();
 

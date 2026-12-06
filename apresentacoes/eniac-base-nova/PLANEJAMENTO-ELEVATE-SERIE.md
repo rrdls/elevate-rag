@@ -31,3 +31,15 @@ As telas densas podem ser repartidas em sequência. Os exemplos complementares r
 | 3.8 | Inspeção antes da publicação, diagnóstico de fonte, comparação controlada de duas preparações e ponte para busca e avaliação. |
 
 Refazer os fluxos com setas Lucide ou SVG e as relações tabulares com títulos explícitos. Na atividade de overlap, manter no PDF as três janelas do exemplo e oferecer na web um controle para comparar repetição e continuidade.
+
+## Módulo 4 · Embeddings, representação e mecanismos de busca
+
+| Aula | Sequência planejada |
+| --- | --- |
+| 4.1 | Consulta e candidatos, texto e vetores sparse/dense, modelo de embedding, mapa semântico e compatibilidade. |
+| 4.2 | Laboratório dense, métricas, três ângulos, magnitude interativa, produção e consulta dos vetores, Top-K, ANN/HNSW e registro Qdrant. |
+| 4.3 | Código de erro, índice invertido, efeitos do analisador e contagens do exemplo BM25. |
+| 4.4 | Busca híbrida no projeto, fusão no grafo, listas e posições RRF, identidade e redundância. |
+| 4.5 | Corpus fictício, três tipos de pergunta, ranking da consulta mista e critérios de escolha. |
+
+Os vetores numéricos e o mapa 2D serão rotulados como ilustrações. A geometria e a fusão terão controles no visualizador e estados fixos no PDF.
