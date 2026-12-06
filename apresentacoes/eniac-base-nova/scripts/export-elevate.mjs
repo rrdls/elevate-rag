@@ -15,6 +15,7 @@ const screenshotDir = process.env.ELEVATE_SCREENSHOTS;
 const expectedSections = {
   1: ['1.1','1.1.1','1.1.2','1.1.3','1.2.1','1.2.2','1.2.3','1.2.3.1','1.2.3.2','1.2.3.3','1.2.4','1.3.1','1.3.2','1.3.3','1.3.4','1.3.5','1.3.6','1.3.7'],
   2: ['2.1','2.1.1','2.1.2','2.1.3','2.1.4','2.2','2.2.1','2.2.2','2.2.3','2.2.4','2.2.5','2.3','2.3.1','2.3.2','2.3.3','2.3.4','2.3.5','2.3.6','2.4','2.4.1','2.4.2','2.4.3','2.4.4','2.4.5'],
+  3: ['3.1', '3.1.1', '3.1.2', '3.1.3', '3.1.4', '3.2', '3.2.1', '3.2.2', '3.2.3', '3.2.4', '3.2.5', '3.3', '3.3.1', '3.3.2', '3.3.3', '3.3.4', '3.4', '3.4.1', '3.4.2', '3.4.3', '3.4.4', '3.4.5', '3.5', '3.5.1', '3.5.2', '3.5.3', '3.5.4', '3.6', '3.6.1', '3.6.2', '3.6.3', '3.6.4', '3.7', '3.7.1', '3.7.2', '3.7.3', '3.7.4', '3.7.5', '3.8', '3.8.1', '3.8.2', '3.8.3'],
 };
 const viewport = { width: 1664, height: 1088 };
 const url = server.url + '/elevate.html';
@@ -39,7 +40,7 @@ async function checkFrame(s, mode) {
   const clipped = await s.evaluate(el => {
     const frame = el.getBoundingClientRect();
     const footer = el.querySelector('footer').getBoundingClientRect();
-    return [...el.querySelectorAll('.e-body, .e-body > *, .e-panel, .e-panel > *, .e-quote, .e-diagram text, .e-agenda li, .e-lesson-index a, img')]
+    return [...el.querySelectorAll('.e-body, .e-body > *, .e-panel, .e-panel > *, .e-quote, .e-flow-box strong, .e-matrix td, .e-matrix th, .e-diagram text, .e-agenda li, .e-lesson-index a, img')]
       .filter(n => !n.closest('.e-paper') || getComputedStyle(n.closest('.e-paper')).display !== 'none')
       .flatMap(n => {
         const b = n.getBoundingClientRect();
@@ -99,6 +100,22 @@ try {
   await budget.getByRole("slider").blur();
   await page.keyboard.press('n');
   assert.ok(await page.getByRole('link',{name:'Ver seção no material de gravação'}).isVisible());
+  for (const number of new Set(deck.map(slide=>slide.module))) {
+    if (number===1) continue;
+    await page.evaluate(n=>{location.hash=`modulo=${n}`;},number);
+    const opening = page.locator(`.current [data-module="${number}"]:not([data-section])`);
+    await opening.waitFor();
+    await opening.locator('.e-lesson-index a').first().click();
+    await page.locator(`.current [data-section="${number}.1"]`).waitFor();
+  }
+  if (deck.some(s=>s.section==='3.5.3')) {
+    const overlap=await go(deck.find(s=>s.section==='3.5.3').id);
+    const range=overlap.getByRole('slider',{name:'Overlap em tokens'});
+    assert.match(await overlap.locator('.e-window-lab').textContent(), /401–900/);
+    await range.focus();
+    await page.keyboard.press('Home');
+    assert.match(await overlap.locator('.e-window-lab').textContent(), /501–1000/);
+  }
   await page.close();
 
   const print = await browser.newPage({viewport});
@@ -118,7 +135,7 @@ try {
   await mkdir(folder,{recursive:true});
   const filename = fileURLToPath(new URL(module?`elevate-modulo-${String(module).padStart(2,'0')}.pdf`:'elevate-serie.pdf',folder));
   await writeFile(filename,buf);
-  console.log(`${chosen.length} slides, ${pdf.getPageCount()} páginas 16:9 e dois laboratórios conferidos · Chromium ${browser.version()}`);
+  console.log(`${chosen.length} slides, ${pdf.getPageCount()} páginas 16:9 e interações conferidas · Chromium ${browser.version()}`);
   console.log(filename);
 } finally {
   await browser.close();

@@ -16,3 +16,18 @@ Ordem de entrega: **2 Arquitetura RAG**, **3 Ingestão**, **4 Embeddings**, **5 
 | 2.4 | Demonstração de prévia/publicação; fronteiras offline e online; pipeline de ingestão; pipeline de consulta; diagnóstico por fase; arquitetura consolidada e ponte para o Módulo 3. |
 
 As telas densas podem ser repartidas em sequência. Os exemplos complementares rotulados pela fonte devem manter esse papel.
+
+## Módulo 3 · Ingestão, Parsing e Chunking
+
+| Aula | Sequência planejada |
+| --- | --- |
+| 3.1 | Prévia do Markdown, catálogo de fontes, unidade de reembolso com proveniência, responsabilidades do pipeline e identidade de origem. |
+| 3.2 | Prévia do PDF, países e moedas, ordem de duas colunas, OCR e erro no valor, hifenização e estrutura HTML/Markdown. |
+| 3.3 | Comparação da prévia, cabeçalhos repetidos, identificador, efeito da negação e duplicação de arquivos e blocos. |
+| 3.4 | Demonstrações de metadados, offsets e comparação de evidência, caminho do trecho, atributos, enriquecimento, autorização e cadeia de origem. |
+| 3.5 | Demonstrações de tamanho e overlap, objetivos do chunking, unidade e granularidade, visual de janelas e regra de aprovação com exceção. |
+| 3.6 | Prévia de fronteiras fixas e estruturais, comparação de estratégias e exemplos de tabela, código, FAQ e fonte curta. |
+| 3.7 | Ensaios de identidade, atualização e repetição, dois índices, mudança de configuração, vigência, exclusão e upsert. |
+| 3.8 | Inspeção antes da publicação, diagnóstico de fonte, comparação controlada de duas preparações e ponte para busca e avaliação. |
+
+Refazer os fluxos com setas Lucide ou SVG e as relações tabulares com títulos explícitos. Na atividade de overlap, manter no PDF as três janelas do exemplo e oferecer na web um controle para comparar repetição e continuidade.

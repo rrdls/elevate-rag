@@ -11,6 +11,7 @@ import { ContextLab, TokenLab } from './Labs';
 import { Bars, Columns, Flow, Items, Note, Panel, Quote } from './Primitives';
 import type { CoursePage, CourseSlide } from './types';
 import { module02 } from './module-02';
+import { module03 } from './module-03';
 
 const base = 'http://localhost:5173/gravacao/capitulo-1';
 const lessons = [
@@ -54,8 +55,9 @@ function Profile() {
 
 function Agenda() {
   return <ol className="e-agenda">{modules.map(([title,Icon],i) => {
-    const content = <><span>{String(i+1).padStart(2,'0')}</span><Icon size={30} strokeWidth={1.65} aria-hidden/><strong>{title}</strong>{i<2&&<ArrowRight size={27} aria-hidden/>}</>;
-    return <li key={title}>{i<2 ? <a href={i===0?"#slide=4":`#modulo=${i+1}`}>{content}</a> : <div>{content}</div>}</li>;
+    const loaded = deck.some(slide => (slide.module ?? 1) === i+1);
+    const content = <><span>{String(i+1).padStart(2,'0')}</span><Icon size={30} strokeWidth={1.65} aria-hidden/><strong>{title}</strong>{loaded&&<ArrowRight size={27} aria-hidden/>}</>;
+    return <li key={title}>{loaded ? <a href={i===0?"#slide=4":`#modulo=${i+1}`}>{content}</a> : <div>{content}</div>}</li>;
   })}</ol>;
 }
 
@@ -259,5 +261,5 @@ const moduleOne: CoursePage[] = [
   </>,'Conclua com os seis domínios citados na seção. Volte à pergunta “de onde veio a afirmação?” e indique que o Módulo 2 vai tratar do caminho do contexto à resposta.'),
 ];
 
-export const deck: CourseSlide[] = [...opening, ...moduleOne, ...module02].map((slide,index)=>({...slide,id:index+1}));
+export const deck: CourseSlide[] = [...opening, ...moduleOne, ...module02, ...module03].map((slide,index)=>({...slide,id:index+1}));
 const moduleStarts = lessons.map(([section])=>deck.find(slide=>slide.section?.startsWith(section))?.id ?? 4);
