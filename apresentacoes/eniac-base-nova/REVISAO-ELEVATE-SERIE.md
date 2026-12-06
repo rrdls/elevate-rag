@@ -190,3 +190,68 @@
 | 38 | 5.7.2 | O volume muda o custo da operação |
 | 39 | 5.7.3 | Registre os sinais da execução e proteja os dados |
 | 40 | 5.7.4 | De uma execução à avaliação sistemática |
+
+## Módulo 6 · Avaliação de Sistemas RAG
+
+58 telas do visualizador e 58 páginas PDF em 16:9. Conferidos os 47 modais da gravação e a seção 6.2.2, cujo cálculo aparece reunido ao modal anterior. Revisados os cálculos, os casos com e sem referência, os rankings do trace português, o limite de compras, as comparações de sistemas, os fluxos de concordância e o ciclo de produção. Os três cortes de precision e recall têm tabela fixa no PDF e controles interativos no visualizador. [Percurso do Módulo 6](http://localhost:5173/gravacao/capitulo-6)
+
+| Tela | Seção | Slide |
+| --- | --- | --- |
+| 01 | Abertura | Avaliação de Sistemas RAG |
+| 02 | 6.1 | Avalie com critérios e referências |
+| 03 | 6.1.1 | Escolha casos que representem a aplicação |
+| 04 | 6.1.2 | Recuperação, contexto e resposta têm critérios próprios |
+| 05 | 6.2 | A unidade muda a interpretação da métrica |
+| 06 | 6.2.1 | Defina o que é relevante para a pergunta |
+| 07 | 6.2.2 | Precision e recall usam denominadores diferentes |
+| 08 | 6.2.3 | Mude K sem trocar o ranking |
+| 09 | 6.2.3 | Como o corte muda precision e recall |
+| 10 | 6.2.4 | Quando aparece o primeiro relevante? |
+| 11 | 6.2.5 | Relevância pode ter níveis |
+| 12 | 6.2.6 | Duas configurações, duas coberturas |
+| 13 | 6.3 | Abra a citação e verifique a frase |
+| 14 | 6.3.1 | A resposta traz o valor pedido? |
+| 15 | 6.3.2 | Compare os fatos com a referência |
+| 16 | 6.3.3 | Verifique o suporte de cada afirmação |
+| 17 | 6.3.4 | A resposta cobriu os fatos necessários? |
+| 18 | 6.3.5 | A citação sustenta só parte da frase |
+| 19 | 6.4 | Leia as referências de um teste |
+| 20 | 6.4.1 | Cada caso precisa de referências explícitas |
+| 21 | 6.4.2 | Diversifique as dificuldades do dataset |
+| 22 | 6.4.2 | Uma compra pode exigir mais de um trecho |
+| 23 | 6.4.3 | Teste a abstenção e as falsas recusas |
+| 24 | 6.4.4 | A composição do dataset afeta a média |
+| 25 | 6.5 | Compare decisões do juiz com a referência |
+| 26 | 6.5.1 | A rubrica dá critérios comuns aos revisores |
+| 27 | 6.5.2 | Automatize contratos verificáveis |
+| 28 | 6.5.3 | O juiz recebe a referência adequada ao critério |
+| 29 | 6.5.4 | Combine métodos no relatório |
+| 30 | 6.5.5 | A mesma escala pode medir três coisas |
+| 31 | 6.5.6 | Um status permite comparação determinística |
+| 32 | 6.5.7 | Valide o juiz nos mesmos casos |
+| 33 | 6.5.8 | Três objetos alimentam o relatório |
+| 34 | 6.6 | Localize a primeira perda no trace |
+| 35 | 6.6.1 | Onde procurar a causa do erro |
+| 36 | 6.6.2 | Trace de Portugal · siga os IDs |
+| 37 | 6.6.2 | Cada resposta orienta o próximo diagnóstico |
+| 38 | 6.6.3 | A política vigente foi recuperada e ficou fora |
+| 39 | 6.6.4 | Parsing e metadados podem falhar antes da busca |
+| 40 | 6.6.5 | Descubra a primeira fronteira que exclui a fonte |
+| 41 | 6.6.6 | O tema certo pode vir sem o valor |
+| 42 | 6.6.6 | Acima de R$ 5.000 exclui a igualdade |
+| 43 | 6.7 | Compare perfis no mesmo snapshot |
+| 44 | 6.7 | Observe uma regressão por caso |
+| 45 | 6.7.1 | Fixe a versão de referência |
+| 46 | 6.7.2 | Teste uma mudança com as mesmas perguntas |
+| 47 | 6.7.2 | O mesmo K afeta várias medidas |
+| 48 | 6.7.3 | A média pode esconder uma regressão em IDs |
+| 49 | 6.7.4 | Identifique e meça o baseline |
+| 50 | 6.7.5 | Isole representação, ranking e geração |
+| 51 | 6.7.6 | Recuperação do caso de reembolso |
+| 52 | 6.7.6 | O contexto mantém os fatos e também ruído |
+| 53 | 6.7.6 | A mesma evidência permite avaliar três respostas |
+| 54 | 6.7.7 | Dois sistemas sobre 1.000 consultas |
+| 55 | 6.7.7 | Compare a qualidade e o custo de cada sistema |
+| 56 | 6.8 | Produção fornece novos casos para avaliar |
+| 57 | 6.8.1 | Sinais operacionais orientam a investigação |
+| 58 | 6.8.2 | Atualize o dataset com casos revisados |

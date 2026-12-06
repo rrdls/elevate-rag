@@ -57,3 +57,18 @@ Os vetores numéricos e o mapa 2D serão rotulados como ilustrações. A geometr
 | 5.7 | Configuração efetiva, tempos, escala, logs e ponte para avaliação. |
 
 Os diagramas distinguem filtros, caminhos de busca, reordenação e montagem. Os números ilustrativos mantêm as unidades e os limites da fonte.
+
+## Módulo 6 · Avaliação de Sistemas RAG
+
+| Aula | Sequência planejada |
+| --- | --- |
+| 6.1 | O critério detecta o valor trocado; separar recuperação, contexto e geração. |
+| 6.2 | Referência de relevância, precision/recall, cortes interativos, MRR, relevância graduada e duas configurações. A apresentação da seção 6.2.1 incorpora o cálculo de 6.2.2, que ganha tela própria. |
+| 6.3 | Atendimento, correção, suporte por afirmação, completude e citação. |
+| 6.4 | Casos respondível e sem resposta, categorias, composição e revisão das referências. |
+| 6.5 | Rubrica, regras determinísticas, juiz e sua validação, combinação e mapa das avaliações. |
+| 6.6 | Falhas por estágio, trace de Portugal, árvore de diagnóstico, offboarding, parsing, filtros, fronteiras e evidência insuficiente. |
+| 6.7 | Baseline, experimento e regressão por categoria, exemplos com embedding, ranking, geração e dois sistemas. |
+| 6.8 | Sinais de produção, caso da cadeira e ciclo de revisão do dataset. |
+
+Manter numeradores e denominadores visíveis junto das métricas. Dar telas separadas para o trace, a árvore de decisão e o resultado real de uma execução sempre que um único slide comprimir rótulos ou apagar a distinção entre objetos de avaliação.
