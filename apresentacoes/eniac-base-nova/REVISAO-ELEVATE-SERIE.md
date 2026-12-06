@@ -143,3 +143,50 @@
 | 32 | 4.5.2 | Compare código exato e paráfrase |
 | 33 | 4.5.3 | Consulta mista · inspecione os três rankings |
 | 34 | 4.5.4 | O que conferir antes de enviar o contexto |
+
+## Módulo 5 · Retrieval e Estratégias de Recuperação
+
+40 telas do visualizador e 40 páginas PDF em 16:9. As 33 seções foram conferidas na sequência da gravação. A revisão confrontou as escalas, posições dos IDs, exemplos de filtros, orçamento, etapas do trace e soma sequencial. O limiar foi conferido no estado padrão e nos limites interativos. No gráfico de reordenação, as linhas conectam o mesmo ID entre etapas, com destaque para D2. [Percurso do Módulo 5](http://localhost:5173/gravacao/capitulo-5)
+
+| Tela | Seção | Slide |
+| --- | --- | --- |
+| 01 | Abertura | Retrieval e Estratégias de Recuperação |
+| 02 | 5.1 | Compare a pergunta com a consulta executada |
+| 03 | 5.1.1 | Prepare a query preservando a necessidade |
+| 04 | 5.1.2 | A consulta pode fornecer três tipos de sinal |
+| 05 | 5.1.3 | O pool vem antes da seleção de contexto |
+| 06 | 5.2 | Confira a aplicabilidade antes de executar |
+| 07 | 5.2 | Veja quais candidatos o filtro exclui |
+| 08 | 5.2.1 | Defina o universo elegível da consulta |
+| 09 | 5.2.2 | Antes da busca, o filtro restringe o universo |
+| 10 | 5.2.3 | O documento pode usar outro valor de país |
+| 11 | 5.2.4 | Autorização vale antes de recuperar e gerar |
+| 12 | 5.3 | Ajuste os limites uma etapa por vez |
+| 13 | 5.3 | Veja o que um limiar remove |
+| 14 | 5.3.1 | Um limite por etapa do pipeline |
+| 15 | 5.3.2 | O significado do score depende do mecanismo |
+| 16 | 5.3.3 | Combine Top-K com um limiar de score |
+| 17 | 5.3.4 | Um candidato relevante pode ficar fora do corte |
+| 18 | 5.4 | Observe a reordenação no projeto |
+| 19 | 5.4.1 | O refinamento trabalha com o pool disponível |
+| 20 | 5.4.2 | Como cada método compara query e trecho |
+| 21 | 5.4.3 | O mesmo conjunto, em outra ordem |
+| 22 | 5.4.4 | Mais candidatos mudam cobertura e latência |
+| 23 | 5.5 | Veja quais evidências cabem no orçamento |
+| 24 | 5.5.1 | Selecione pela evidência necessária |
+| 25 | 5.5.2 | Preserve condições e evidências complementares |
+| 26 | 5.5.3 | 5.400 tokens em um espaço de 4.000 |
+| 27 | 5.6 | Localize a etapa onde a evidência se perdeu |
+| 28 | 5.6 | Compare o que foi configurado e executado |
+| 29 | 5.6.1 | A pergunta define a evidência necessária |
+| 30 | 5.6.1 | Cadeira elegível, limite diferente |
+| 31 | 5.6.2 | Deixe a resposta declarar evidência insuficiente |
+| 32 | 5.6.3 | Da pergunta aos sinais que entram na busca |
+| 33 | 5.6.3 | Dois Top-30 produzem 45 candidatos únicos |
+| 34 | 5.6.4 | Do pool para o contexto efetivamente usado |
+| 35 | 5.6.4 | Confira a resposta nas duas passagens |
+| 36 | 5.7 | Use o trace para explicar a execução |
+| 37 | 5.7.1 | 295 ms em uma execução sequencial |
+| 38 | 5.7.2 | O volume muda o custo da operação |
+| 39 | 5.7.3 | Registre os sinais da execução e proteja os dados |
+| 40 | 5.7.4 | De uma execução à avaliação sistemática |

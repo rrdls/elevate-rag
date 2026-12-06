@@ -187,3 +187,12 @@
 .e-embedding-transform { display: grid; grid-template-columns: 1fr 43px 1fr 43px 1.18fr; gap: 11px; align-items: stretch; }
 .e-embedding-transform > svg { place-self: center; color: #475569; }
 .e-embedding-transform .e-panel { display: flex; flex-direction: column; justify-content: center; min-height: 215px; }
+
+.e-threshold-chart { padding: 20px 32px; border: 1px solid #CBD5E1; border-radius: 16px; background: #F8FAFC; }
+.e-threshold-heading { display: flex; gap: 30px; margin-bottom: 18px; color: #0F766E; }
+.e-threshold-row { display: grid; grid-template-columns: 55px 1fr 85px 130px; align-items: center; gap: 20px; margin: 12px 0; font-variant-numeric: tabular-nums; }
+.e-threshold-track { position: relative; height: 25px; border-radius: 6px; background: #E2E8F0; }
+.e-threshold-track > span:first-child { display: block; height: 100%; border-radius: 6px; }
+.e-threshold-track .retained { background: #0F766E; }
+.e-threshold-track .discarded { background: #D4A369; }
+.e-threshold-marker { position: absolute; top: -7px; height: 39px; border-left: 3px dashed #0F172A; }

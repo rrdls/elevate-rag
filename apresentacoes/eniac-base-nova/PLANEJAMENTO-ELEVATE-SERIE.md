@@ -43,3 +43,17 @@ Refazer os fluxos com setas Lucide ou SVG e as relações tabulares com títulos
 | 4.5 | Corpus fictício, três tipos de pergunta, ranking da consulta mista e critérios de escolha. |
 
 Os vetores numéricos e o mapa 2D serão rotulados como ilustrações. A geometria e a fusão terão controles no visualizador e estados fixos no PDF.
+
+## Módulo 5 · Retrieval e Estratégias de Recuperação
+
+| Aula | Sequência planejada |
+| --- | --- |
+| 5.1 | Entrada e consulta executada, VPN/certificado, sinais da query e fronteira entre pool e contexto. |
+| 5.2 | Aplicabilidade no laboratório, universo elegível, contraponto pre/post-filter, Brasil/BR e autorização antes do modelo. |
+| 5.3 | Limites e escalas, demonstrações BM25, limiar interativo e perda de um relevante no dataset. |
+| 5.4 | Reranking real no projeto, métodos, ranking antes/depois com os mesmos IDs e curvas de custo hipotéticas. |
+| 5.5 | Orçamento no laboratório, seleção, exceções, evidência complementar e soma de tokens. |
+| 5.6 | Trace, tipos de pergunta, abstenção e caso de cadeira ergonômica do corpus ao contexto. |
+| 5.7 | Configuração efetiva, tempos, escala, logs e ponte para avaliação. |
+
+Os diagramas distinguem filtros, caminhos de busca, reordenação e montagem. Os números ilustrativos mantêm as unidades e os limites da fonte.
