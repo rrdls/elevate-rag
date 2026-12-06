@@ -2,6 +2,23 @@
 
 Piloto independente em React, Vite, Tailwind e SVG. A versão anterior do Codex Slides permanece em `../eniac-10min/`.
 
+## Curso Elevate RAG
+
+A apresentação do curso ocupa a rota [`elevate.html`](http://127.0.0.1:4312/elevate.html) no servidor iniciado por `npm run dev`. São sete módulos e 306 slides. Use `G` para abrir o índice e `N` para consultar as notas e a seção correspondente no material de gravação. As atividades que abrem o RAG Lab usam o servidor do projeto de referência em `localhost:5173`.
+
+| Módulo | PDF |
+| --- | --- |
+| 1 · Fundamentos de LLMs | [30 páginas](entrega/elevate-modulo-01.pdf) |
+| 2 · Arquitetura RAG | [35 páginas](entrega/elevate-modulo-02.pdf) |
+| 3 · Ingestão, Parsing e Chunking | [54 páginas](entrega/elevate-modulo-03.pdf) |
+| 4 · Embeddings, representação e mecanismos de busca | [34 páginas](entrega/elevate-modulo-04.pdf) |
+| 5 · Retrieval e estratégias de recuperação | [40 páginas](entrega/elevate-modulo-05.pdf) |
+| 6 · Avaliação de sistemas RAG | [58 páginas](entrega/elevate-modulo-06.pdf) |
+| 7 · Arquiteturas avançadas | [55 páginas](entrega/elevate-modulo-07.pdf) |
+| Série completa | [306 páginas](entrega/elevate-serie.pdf) |
+
+Para reexportar, execute `npm run build` e `node scripts/export-elevate.mjs serie`. Substitua `serie` pelo número de um módulo para exportar seu PDF individual. [Planejamento](PLANEJAMENTO-ELEVATE-SERIE.md) · [Revisão da série](REVISAO-ELEVATE-SERIE.md)
+
 ## Estado atual
 
 **Versão ENIAC atual:39 telas na web e36 páginas no PDF selecionado.** A completa54 permanece preservada. Na ENIAC: visão geral08; ontologia09; TBox/ABox10; estatísticas11; exemplo da pipeline12; recuperação16; baseline17; dados18/19; referência20/21; modelos22; protocolo23; métricas24; resultados25–31; conclusão32; futuro33; agradecimento34; capa35; referências36–39. As telas13,14 e15 permanecem na web, mas estão ocultas noPDF. Estado/evidências: [andamento](ANDAMENTO.md) e [revisão](compacta/REVISAO.md).

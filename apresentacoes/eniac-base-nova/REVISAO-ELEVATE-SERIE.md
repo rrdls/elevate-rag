@@ -317,3 +317,11 @@
 | 53 | 7.11.3 | O serviço descoberto orienta a busca do runbook |
 | 54 | 7.11.3 | Reúna status e procedimento com suas origens |
 | 55 | 7.11.3 | Gere a resposta usando as duas fontes |
+
+## Conferência da série completa
+
+A série reúne **306 telas e 306 páginas em 16:9**. A revisão final percorreu o conjunto em ordem, conferiu a capa, perfil, índice, aberturas e transições de módulo, e comparou as capturas de todos os slides com as renderizações já examinadas nos módulos. A diferença visual relevante no índice vem dos links dos sete módulos agora ativos. As 306 páginas da exportação completa preservam o texto extraído dos PDFs individuais.
+
+As setas, proporções, margens dos textos SVG, posição dos blocos, rótulos e estados de impressão dos controles foram revisados por tela. A seta “Não” da tela 22 do Módulo 1 recebeu uma segunda conferência, registrada na [revisão do Módulo 1](REVISAO-ELEVATE-M1.md). Os diagramas com nós SVG agora incluem verificação de folga interna no exportador.
+
+Os testes verificaram a navegação por módulo e seção, início/fim do percurso, comandos do visualizador e atividades de token, contexto, overlap, métricas vetoriais, RRF, limiar, precision/recall e agente. A suíte existente concluiu 80 testes. As atividades sob medida funcionam no visualizador local e mostram estados fixos no PDF. Os links ao RAG Lab dependem do servidor da fonte em `localhost:5173`; foram mantidos para conduzir as demonstrações.
