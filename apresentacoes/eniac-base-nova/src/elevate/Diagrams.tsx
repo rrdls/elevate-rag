@@ -78,15 +78,15 @@ export function Plausibility() {
     <Edge d="M857 97 H975"/>
     <text x="916" y="84" className="e-svg-small" textAnchor="middle">Sim</text>
     <Node x={989} y={51} w={475} h={91} icon={BrainCircuit} lines={['Modelo gera resposta']} tone="teal"/>
-    <Edge d="M625 164 V207 H205 V217"/>
+    <Edge d="M625 164 V197 Q625 205 617 205 H213 Q205 205 205 213 V245"/>
     <text x="646" y="199" className="e-svg-small">Não</text>
-    <Node x={20} y={230} w={371} h={125} icon={TextCursor} lines={['Modelo ainda prevê','uma continuação']} />
-    <Edge d="M391 292 H429"/>
-    <Node x={443} y={230} w={330} h={125} icon={ListChecks} lines={['Padrões plausíveis']} />
-    <Edge d="M773 292 H811"/>
-    <Node x={825} y={230} w={339} h={125} icon={MessageSquare} lines={['Resposta','aparentemente','convincente']} />
-    <Edge d="M1164 292 H1202"/>
-    <Node x={1216} y={230} w={248} h={125} icon={ShieldAlert} lines={['Possível','alucinação']} tone="warn"/>
+    <Node x={20} y={258} w={371} h={125} icon={TextCursor} lines={['Modelo ainda prevê','uma continuação']} />
+    <Edge d="M391 320 H429"/>
+    <Node x={443} y={258} w={330} h={125} icon={ListChecks} lines={['Padrões plausíveis']} />
+    <Edge d="M773 320 H811"/>
+    <Node x={825} y={258} w={339} h={125} icon={MessageSquare} lines={['Resposta','aparentemente','convincente']} />
+    <Edge d="M1164 320 H1202"/>
+    <Node x={1216} y={258} w={248} h={125} icon={ShieldAlert} lines={['Possível','alucinação']} tone="warn"/>
   </Diagram>;
 }
 

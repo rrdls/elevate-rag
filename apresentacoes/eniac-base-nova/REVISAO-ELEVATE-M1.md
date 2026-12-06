@@ -48,3 +48,7 @@ Diagrama em faixa com custo, latência e qualidade, unidos pela decisão em prod
 ## Revisão visual de conjunto do material atual
 
 Passada em sequência das 30 telas e páginas já produzidas. Revisão independente por Sol high registrada como `review_type=delegated_ai`, `delegated_by_user=true`, `human_review_performed=false`. Houve nova conferência visual das 12 páginas afetadas. As outras 18 ficaram idênticas na comparação raster. No navegador e na impressão, 24 rótulos de nós têm as margens mínimas da verificação e os 3 fluxos horizontais têm blocos de largura igual. O Web e o PDF foram reexportados e testados; o PDF tem 30 páginas de 960 × 540 pt. O espaço livre nos slides curtos foi tratado como parte da hierarquia visual, preservando o conteúdo.
+
+## Segunda conferência da tela 22
+
+A observação do Renato apontou a seta do ramo “Não” em “Da pergunta à continuação plausível”. A ponta começava sobre a curva porque o trecho vertical final era curto. A segunda linha de blocos ganhou espaço, a curva recebeu cantos arredondados e o trecho vertical agora aponta para o centro do bloco “Modelo ainda prevê uma continuação”, com a mesma folga usada nas outras entradas. Conferido visualmente no HTML e no PDF reexportado.
