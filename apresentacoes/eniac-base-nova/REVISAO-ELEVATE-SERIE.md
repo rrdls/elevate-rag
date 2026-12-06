@@ -255,3 +255,65 @@
 | 56 | 6.8 | Produção fornece novos casos para avaliar |
 | 57 | 6.8.1 | Sinais operacionais orientam a investigação |
 | 58 | 6.8.2 | Atualize o dataset com casos revisados |
+
+## Módulo 7 · Arquiteturas Avançadas de RAG
+
+55 telas do visualizador e 55 páginas PDF em 16:9. As 41 seções do percurso foram conferidas em ordem. Revisados os rótulos dos ramos, a clara distinção entre transformações de query, a autorização do agente e a dependência do serviço para a consulta do runbook. O rótulo da regra de Portugal ganhou duas linhas e folga verificada na caixa. A estratégia multimodal foi repartida em duas telas. A navegação de três etapas do caso fictício INC-9218 foi testada e o PDF contém os três estados. [Percurso do Módulo 7](http://localhost:5173/gravacao/capitulo-7)
+
+| Tela | Seção | Slide |
+| --- | --- | --- |
+| 01 | Abertura | Arquiteturas Avançadas de RAG |
+| 02 | 7.1 | Comece pelo que a avaliação mostrou |
+| 03 | 7.1.1 | Associe cada falha à investigação |
+| 04 | 7.1.1 | O baseline fornece a referência de comparação |
+| 05 | 7.1.2 | Mude o módulo responsável pela falha |
+| 06 | 7.2 | Torne a pergunta dependente autocontida |
+| 07 | 7.2 | Veja as variações da mesma necessidade |
+| 08 | 7.2 | Observe a hipótese usada pelo HyDE |
+| 09 | 7.2.1 | Reescreva a pergunta preservando o país |
+| 10 | 7.2.2 | Multi-query amplia as formulações disponíveis |
+| 11 | 7.2.3 | HyDE busca documentos reais a partir de uma hipótese |
+| 12 | 7.2.4 | A reescrita precisa manter as condições |
+| 13 | 7.3 | Uma pergunta pode pedir evidências distintas |
+| 14 | 7.3.1 | Decomponha necessidades independentes |
+| 15 | 7.3.2 | Uma descoberta fornece a próxima consulta |
+| 16 | 7.3.2 | Busque outra vez quando faltar suporte |
+| 17 | 7.3.3 | Três descobertas no caso INC-8429 |
+| 18 | 7.4 | Comprima sem reescrever a fonte |
+| 19 | 7.4 | Veja qual bloco acompanha o chunk |
+| 20 | 7.4 | Recupere o que veio antes e depois |
+| 21 | 7.4.1 | A compressão precisa manter a exceção |
+| 22 | 7.4.2 | Busque no filho e devolva o pai associado |
+| 23 | 7.4.2 | Amplie o fragmento aos chunks vizinhos |
+| 24 | 7.5 | Direcione a busca ao domínio adequado |
+| 25 | 7.5.1 | Use a operação que corresponde à fonte |
+| 26 | 7.5.2 | O roteador escolhe onde buscar |
+| 27 | 7.5.3 | Federação reúne resultados de fontes diferentes |
+| 28 | 7.5.4 | SQL agrega. A API localiza pelo ID. |
+| 29 | 7.5.4 | O identificador pode levar direto ao registro |
+| 30 | 7.6 | Use a hierarquia para localizar a passagem |
+| 31 | 7.6.1 | Uma decisão inicial pode excluir a evidência |
+| 32 | 7.6.2 | Da área à passagem sobre hospedagem |
+| 33 | 7.7 | Quando a pergunta depende de relações explícitas |
+| 34 | 7.7.1 | Do subgrafo à evidência de origem |
+| 35 | 7.7.2 | Relações em organizações e sistemas |
+| 36 | 7.7.2 | Relações na cadeia de produto e na pesquisa |
+| 37 | 7.8 | A próxima ação depende do que foi observado |
+| 38 | 7.8.1 | Siga as ferramentas no caso INC-9218 |
+| 39 | 7.8.1 | Uma observação decide se é hora de parar |
+| 40 | 7.8.2 | A aplicação limita a autoridade do agente |
+| 41 | 7.9 | Busque, avalie e tente corrigir |
+| 42 | 7.9.1 | A pergunta orienta o esforço de busca |
+| 43 | 7.9.2 | O Self-RAG publicado usa reflexão aprendida |
+| 44 | 7.9.3 | A evidência decide se o fluxo tenta corrigir |
+| 45 | 7.9.4 | Preserve “usado” também na segunda busca |
+| 46 | 7.10 | Encontre a evidência fora do texto |
+| 47 | 7.10.1 | Preserve o vínculo entre modalidade e fonte |
+| 48 | 7.10.2 | Conserve plano, país e valor ao recuperar |
+| 49 | 7.10.2 | Represente a imagem e a tabela conforme sua estrutura |
+| 50 | 7.11 | Evolua a arquitetura depois de medir |
+| 51 | 7.11.1 | Feche o ciclo com uma hipótese testada |
+| 52 | 7.11.2 | Apresente a evolução do projeto em três etapas |
+| 53 | 7.11.3 | O serviço descoberto orienta a busca do runbook |
+| 54 | 7.11.3 | Reúna status e procedimento com suas origens |
+| 55 | 7.11.3 | Gere a resposta usando as duas fontes |

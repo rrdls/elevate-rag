@@ -72,3 +72,21 @@ Os diagramas distinguem filtros, caminhos de busca, reordenação e montagem. Os
 | 6.8 | Sinais de produção, caso da cadeira e ciclo de revisão do dataset. |
 
 Manter numeradores e denominadores visíveis junto das métricas. Dar telas separadas para o trace, a árvore de decisão e o resultado real de uma execução sempre que um único slide comprimir rótulos ou apagar a distinção entre objetos de avaliação.
+
+## Módulo 7 · Arquiteturas Avançadas de RAG
+
+| Aula | Sequência planejada |
+| --- | --- |
+| 7.1 | Baseline e sinais de falha, decisões por módulo e mudança mensurável. |
+| 7.2 | Demonstrações de rewrite, multi-query e HyDE, com preservação de Portugal, tempo de empresa e equipamento usado. |
+| 7.3 | Decomposição independente, cadeia INC-8492, iteração limitada, descobertas INC-8429 e referência SEC-42. |
+| 7.4 | Demonstrações de compressão, bloco pai e vizinhos, exceção de temporários e chunks 83–85. |
+| 7.5 | Roteamento, operações apropriadas, federação, INC-9218 e casos de SQL/API/lookup. |
+| 7.6 | Seleção por níveis, risco de exclusão e caminho de viagens internacionais à passagem. |
+| 7.7 | Entidades e relações rotuladas, aplicação, custo, proveniência e exemplos em quatro domínios. |
+| 7.8 | Agente, ferramentas e observações, exemplo INC-9218 e limites de autorização, orçamento e trace. |
+| 7.9 | Esforço adaptativo, Self-RAG publicado, correção local e preservação de “equipamento usado”. |
+| 7.10 | Escopo multimodal, Figura 7 citada, vínculo ao original e tabela Brasil/Portugal. |
+| 7.11 | Evolução do projeto, comparação, composição de incidente e runbook e encerramento do ciclo de avaliação. |
+
+Redesenhar os ramos e as dependências, incluindo a passagem de Payments API para a consulta do runbook. Usar o mesmo caso fictício de incidente no roteamento, no agente e na composição. O visualizador permitirá seguir as decisões desse caso sem chamadas externas. O PDF preservará os estados necessários para narrar a execução.

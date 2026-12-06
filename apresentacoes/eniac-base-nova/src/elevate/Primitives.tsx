@@ -62,7 +62,7 @@ export function Node({ x, y, w, h, icon: Icon, lines, tone = 'neutral' }: {
   x: number; y: number; w: number; h: number; icon: LucideIcon; lines: string[]; tone?: Tone;
 }) {
   const [background, border, text] = palette[tone];
-  return <g>
+  return <g data-diagram-node>
     <rect x={x} y={y} width={w} height={h} rx="16" fill={background} stroke={border} strokeWidth="2" />
     <Icon x={x+19} y={y+(h-28)/2} size={28} color={tone==='dark'?'#9FDADE':'#0F766E'} strokeWidth={1.7} aria-hidden />
     <text x={x+62} y={y+h/2+8-(lines.length-1)*15} fill={text} fontSize="24" fontWeight="670">

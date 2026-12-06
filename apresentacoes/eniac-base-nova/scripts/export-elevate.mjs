@@ -19,6 +19,7 @@ const expectedSections = {
   4: ['4.1', '4.1.1', '4.1.2', '4.1.3', '4.1.4', '4.1.5', '4.2', '4.2.1', '4.2.2', '4.2.3', '4.2.4', '4.2.5', '4.2.6', '4.3', '4.3.1', '4.3.2', '4.3.3', '4.3.4', '4.4', '4.4.1', '4.4.2', '4.4.3', '4.4.4', '4.5', '4.5.1', '4.5.2', '4.5.3', '4.5.4'],
   5: ['5.1', '5.1.1', '5.1.2', '5.1.3', '5.2', '5.2.1', '5.2.2', '5.2.3', '5.2.4', '5.3', '5.3.1', '5.3.2', '5.3.3', '5.3.4', '5.4', '5.4.1', '5.4.2', '5.4.3', '5.4.4', '5.5', '5.5.1', '5.5.2', '5.5.3', '5.6', '5.6.1', '5.6.2', '5.6.3', '5.6.4', '5.7', '5.7.1', '5.7.2', '5.7.3', '5.7.4'],
   6: ['6.1', '6.1.1', '6.1.2', '6.2', '6.2.1', '6.2.2', '6.2.3', '6.2.4', '6.2.5', '6.2.6', '6.3', '6.3.1', '6.3.2', '6.3.3', '6.3.4', '6.3.5', '6.4', '6.4.1', '6.4.2', '6.4.3', '6.4.4', '6.5', '6.5.1', '6.5.2', '6.5.3', '6.5.4', '6.5.5', '6.5.6', '6.5.7', '6.5.8', '6.6', '6.6.1', '6.6.2', '6.6.3', '6.6.4', '6.6.5', '6.6.6', '6.7', '6.7.1', '6.7.2', '6.7.3', '6.7.4', '6.7.5', '6.7.6', '6.7.7', '6.8', '6.8.1', '6.8.2'],
+  7: ['7.1', '7.1.1', '7.1.2', '7.2', '7.2.1', '7.2.2', '7.2.3', '7.2.4', '7.3', '7.3.1', '7.3.2', '7.3.3', '7.4', '7.4.1', '7.4.2', '7.5', '7.5.1', '7.5.2', '7.5.3', '7.5.4', '7.6', '7.6.1', '7.6.2', '7.7', '7.7.1', '7.7.2', '7.8', '7.8.1', '7.8.2', '7.9', '7.9.1', '7.9.2', '7.9.3', '7.9.4', '7.10', '7.10.1', '7.10.2', '7.11', '7.11.1', '7.11.2', '7.11.3'],
 };
 const viewport = { width: 1664, height: 1088 };
 const url = server.url + '/elevate.html';
@@ -43,13 +44,24 @@ async function checkFrame(s, mode) {
   const clipped = await s.evaluate(el => {
     const frame = el.getBoundingClientRect();
     const footer = el.querySelector('footer').getBoundingClientRect();
-    return [...el.querySelectorAll('.e-body, .e-body > *, .e-panel, .e-panel > *, .e-quote, .e-flow-box strong, .e-matrix td, .e-matrix th, .e-diagram text, .e-agenda li, .e-lesson-index a, img')]
+    const nodeLabels = [...el.querySelectorAll('[data-diagram-node]')].flatMap(node => {
+      const text = node.querySelector('text');
+      const label = text.getBBox();
+      const box = node.querySelector('rect').getBBox();
+      const right = box.x + box.width - label.x - label.width;
+      const left = label.x - box.x;
+      const top = label.y - box.y;
+      const bottom = box.y + box.height - label.y - label.height;
+      return Math.min(left,right)<11 || Math.min(top,bottom)<7
+        ? [{name:text.textContent, inset:{left,right,top,bottom}}] : [];
+    });
+    return nodeLabels.concat([...el.querySelectorAll('.e-body, .e-body > *, .e-panel, .e-panel > *, .e-quote, .e-flow-box strong, .e-matrix td, .e-matrix th, .e-diagram text, .e-agenda li, .e-lesson-index a, img')]
       .filter(n => !n.closest('.e-paper') || getComputedStyle(n.closest('.e-paper')).display !== 'none')
       .flatMap(n => {
         const b = n.getBoundingClientRect();
         if (!b.width || !b.height || (b.left >= frame.left-1 && b.right <= frame.right+1 && b.top >= frame.top-1 && b.bottom <= footer.top + 1)) return [];
         return [{name:n.textContent.trim().slice(0,95), left:Math.round(b.left-frame.left), right:Math.round(b.right-frame.right), bottom:Math.round(b.bottom-footer.top)}];
-      });
+      }));
   });
   if (clipped.length) geometry.push({mode, slide: await s.getAttribute('data-course-slide'), clipped});
 }
@@ -147,6 +159,14 @@ try {
     assert.deepEqual(await cut.locator('.e-live dd').allTextContents(),['2/3 · 66,7%','2/4 · 50%']);
     await cut.getByRole('button',{name:'K = 6'}).click();
     assert.deepEqual(await cut.locator('.e-live dd').allTextContents(),['4/6 · 66,7%','4/4 · 100%']);
+  }
+  if (deck.some(s=>s.section==='7.8.1')) {
+    const agent=await go(deck.find(s=>s.section==='7.8.1').id);
+    assert.match(await agent.locator('.e-live').textContent(), /status = OPEN/);
+    await agent.getByRole('button',{name:'Buscar documentação'}).click();
+    assert.match(await agent.locator('.e-live').textContent(), /RUNBOOK-PAYMENTS-04/);
+    await agent.getByRole('button',{name:'Responder com as duas fontes'}).click();
+    assert.match(await agent.locator('.e-live').textContent(), /continua aberto|está aberto/);
   }
   await page.close();
 
