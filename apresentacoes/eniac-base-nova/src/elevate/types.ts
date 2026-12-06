@@ -5,6 +5,8 @@ export type CourseSlide = {
   title: string;
   notes: string;
   section?: string;
+  module?: number;
+  hiddenInPdf?: boolean;
   accent?: string;
   lead?: string;
   body: ReactNode;

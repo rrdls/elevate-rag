@@ -8,13 +8,13 @@ import './pdf-visibility.css';
 
 type ViewerSlide = { id: number; title: string; notes: string; hiddenInPdf?: boolean };
 
-export function PresentationViewer<T extends ViewerSlide>({ deck, brand, caption, renderSlide, source }: {
+export function PresentationViewer<T extends ViewerSlide>({ deck, brand, caption, renderSlide, source, resolveHash }: {
   deck: T[]; brand: ReactNode; caption: ReactNode;
-  renderSlide: (slide: T, total: number) => ReactNode; source?: (slide: T) => string | undefined;
+  renderSlide: (slide: T, total: number) => ReactNode; source?: (slide: T) => string | undefined; resolveHash?: (hash: string) => number | undefined;
 }) {
   const slides = deck;
   const count = slides.length;
-  const [current, setCurrent] = useState(() => slideFromHash(location.hash, count));
+  const [current, setCurrent] = useState(() => resolveHash?.(location.hash) ?? slideFromHash(location.hash, count));
   const [notes, setNotes] = useState(false);
   const [overview, setOverview] = useState(false);
   const [clean, setClean] = useState(false);
@@ -27,12 +27,12 @@ export function PresentationViewer<T extends ViewerSlide>({ deck, brand, caption
   }
   useEffect(() => {
     document.fonts.load('400 24px "JetBrains Mono Variable"');
-    const hash = () => setCurrent(slideFromHash(location.hash, count));
+    const hash = () => setCurrent(resolveHash?.(location.hash) ?? slideFromHash(location.hash, count));
     const resize = () => setSize({ width: window.innerWidth, height: window.innerHeight });
     const fullscreen = () => { if (!document.fullscreenElement) setClean(false); resize(); };
     addEventListener('hashchange', hash); addEventListener('resize', resize); document.addEventListener('fullscreenchange', fullscreen);
     return () => { removeEventListener('hashchange', hash); removeEventListener('resize', resize); document.removeEventListener('fullscreenchange', fullscreen); };
-  }, [count]);
+  }, [count, resolveHash]);
   useEffect(() => {
     function key(e: KeyboardEvent) {
       if ((e.target as HTMLElement).closest('input,textarea,select,[contenteditable="true"]') || e.ctrlKey || e.metaKey || e.altKey) return;

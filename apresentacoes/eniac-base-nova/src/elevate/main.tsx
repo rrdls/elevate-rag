@@ -6,22 +6,38 @@ import './elevate.css';
 import { PresentationViewer } from '../App';
 import { deck } from './deck';
 import type { CourseSlide } from './types';
+import { seriesTitles } from './Series';
 
-function SlideView({ slide, total }: { slide: CourseSlide; total: number }) {
+const moduleOf = (slide: CourseSlide) => slide.module ?? 1;
+const params = new URLSearchParams(location.search);
+const printModule = params.has('print') ? Number(params.get('modulo')) : 0;
+const visibleDeck = printModule > 0 ? deck.map(s=>({...s,hiddenInPdf:moduleOf(s)!==printModule})) : deck;
+const resolveHash = (hash: string) => {
+  const match = hash.match(/^#(modulo|secao)=(.+)$/);
+  if (!match) return undefined;
+  const slide = match[1]==='modulo' ? deck.find(s=>moduleOf(s)===Number(match[2])) : deck.find(s=>s.section?.split(' · ').includes(match[2]));
+  return slide?.id;
+};
+
+function SlideView({ slide }: { slide: CourseSlide; total: number }) {
+  const module = moduleOf(slide);
+  const chapterSlides = deck.filter(s=>moduleOf(s)===module);
+  const numberInModule = chapterSlides.findIndex(s=>s.id===slide.id)+1;
+  const seriesTitle = seriesTitles[module-1];
   const opening = ['cover','profile','opening'].includes(slide.layout ?? '');
   const start = slide.accent ? slide.title.lastIndexOf(slide.accent) : -1;
-  return <article className="slide e-slide" data-course-slide={slide.id} data-section={slide.section} aria-label={`Slide ${slide.id} · ${slide.title}`}>
-    <header className="slide-header"><span><i/>Elevate <b>· Tech Leads Club</b></span><span>{slide.id>=4?'Módulo 01 · Fundamentos de LLMs':'Trilha de RAG'}</span></header>
+  return <article className="slide e-slide" data-course-slide={slide.id} data-module={module} data-section={slide.section} aria-label={`Slide ${slide.id} · ${slide.title}`}>
+    <header className="slide-header"><span><i/>Elevate <b>· Tech Leads Club</b></span><span>{slide.id>=4?`Módulo ${String(module).padStart(2,'0')} · ${seriesTitle}`:'Trilha de RAG'}</span></header>
     {opening ? <><h1 className="sr-only">{slide.title}</h1>{slide.body}</> : <>
       <h1 className="slide-title">{start>=0 ? <>{slide.title.slice(0,start)}<em>{slide.accent}</em>{slide.title.slice(start+slide.accent!.length)}</> : slide.title}</h1>
       <div className="slide-body e-body">{slide.lead && <p className="e-lead">{slide.lead}</p>}{slide.body}</div>
     </>}
-    <footer className="slide-footer"><div>{slide.section ? `${slide.section} · Fundamentos de LLMs` : 'Renato Ramos · Elevate'}</div><span>{String(slide.id).padStart(2,'0')} / {total}</span></footer>
+    <footer className="slide-footer"><div>{slide.section ? `${slide.section} · ${seriesTitle}` : 'Renato Ramos · Elevate'}</div><span>{String(numberInModule).padStart(2,'0')} / {chapterSlides.length}</span></footer>
   </article>;
 }
 
 createRoot(document.getElementById('root')!).render(<StrictMode>
-  <PresentationViewer deck={deck} brand={<>Elevate<span className="app-divider"/>RAG</>}
-    caption={<span className="app-caption">Percurso do curso · Módulo 1</span>}
+  <PresentationViewer deck={visibleDeck} resolveHash={resolveHash} brand={<>Elevate<span className="app-divider"/>RAG</>}
+    caption={<span className="app-caption">Percurso do curso · Elevate</span>}
     source={slide=>slide.source} renderSlide={(slide,total)=><SlideView slide={slide} total={total}/>} />
 </StrictMode>);

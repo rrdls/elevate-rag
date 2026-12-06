@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { mkdir } from 'node:fs/promises';
+import { mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { PDFDocument } from 'pdf-lib';
@@ -8,7 +8,14 @@ import { startServer } from './server.mjs';
 
 const browser = await launchBrowser();
 const server = await startServer();
+const selection = process.argv[2] ?? '1';
+assert.match(selection, /^(?:[1-7]|serie)$/);
+const module = selection === 'serie' ? 0 : Number(selection);
 const screenshotDir = process.env.ELEVATE_SCREENSHOTS;
+const expectedSections = {
+  1: ['1.1','1.1.1','1.1.2','1.1.3','1.2.1','1.2.2','1.2.3','1.2.3.1','1.2.3.2','1.2.3.3','1.2.4','1.3.1','1.3.2','1.3.3','1.3.4','1.3.5','1.3.6','1.3.7'],
+  2: ['2.1','2.1.1','2.1.2','2.1.3','2.1.4','2.2','2.2.1','2.2.2','2.2.3','2.2.4','2.2.5','2.3','2.3.1','2.3.2','2.3.3','2.3.4','2.3.5','2.3.6','2.4','2.4.1','2.4.2','2.4.3','2.4.4','2.4.5'],
+};
 const viewport = { width: 1664, height: 1088 };
 const url = server.url + '/elevate.html';
 const faults = [];
@@ -48,18 +55,24 @@ try {
   const page = await browser.newPage({viewport});
   await prepare(page);
   const deck = await page.locator('[data-course-slide]').evaluateAll(slides=>slides.map(el=>({
-    id:Number(el.dataset.courseSlide), section:el.dataset.section, title:el.querySelector('h1').textContent,
+    id:Number(el.dataset.courseSlide), module:Number(el.dataset.module), section:el.dataset.section, title:el.querySelector('h1').textContent,
   })));
   assert.deepEqual(deck.slice(0,4).map(s=>s.title),['Retrieval-Augmented Generation','Renato Ramos','Percurso do curso','Fundamentos de LLMs']);
-  const expected = ['1.1','1.1.1','1.1.2','1.1.3','1.2.1','1.2.2','1.2.3','1.2.3.1','1.2.3.2','1.2.3.3','1.2.4','1.3.1','1.3.2','1.3.3','1.3.4','1.3.5','1.3.6','1.3.7'];
-  assert.deepEqual([...new Set(deck.flatMap(s=>s.section?.split(' · ') ?? []))],expected);
+  const chosen = module ? deck.filter(s=>s.module===module) : deck;
+  assert.ok(chosen.length > 0);
+  for (const [number, expected] of Object.entries(expectedSections)) {
+    const moduleSlides = deck.filter(s=>s.module===Number(number));
+    if (!moduleSlides.length) continue;
+    assert.deepEqual([...new Set(moduleSlides.flatMap(s=>s.section?.split(' · ') ?? []))], expected);
+  }
+  if (screenshotDir) await writeFile(path.join(screenshotDir,'slides.json'),JSON.stringify(chosen,null,2));
   const go = async id => {
     await page.evaluate(n=>{location.hash=`slide=${n}`;},id);
     const target=page.locator(`.current [data-course-slide="${id}"]`);
     await target.waitFor();
     return target;
   };
-  for (const slide of deck) {
+  for (const slide of chosen) {
     const current=await go(slide.id);
     await checkFrame(current,'tela');
     if(screenshotDir) await current.screenshot({path:path.join(screenshotDir,`tela-${String(slide.id).padStart(2,'0')}.png`)});
@@ -90,23 +103,22 @@ try {
 
   const print = await browser.newPage({viewport});
   await print.emulateMedia({media:'print'});
-  await prepare(print,'?print=1');
-  assert.equal(await print.locator('[data-course-slide]:visible').count(),deck.length);
+  await prepare(print,`?print=1${module?`&modulo=${module}`:''}`);
+  assert.equal(await print.locator('[data-course-slide]:visible').count(),chosen.length);
   assert.equal(await print.locator('.no-print:visible, .e-live:visible').count(),0);
-  for (const slide of deck) await checkFrame(print.locator(`[data-course-slide="${slide.id}"]`),'PDF');
+  for (const slide of chosen) await checkFrame(print.locator(`[data-course-slide="${slide.id}"]`),'PDF');
   assert.deepEqual(faults,[]);
   if(geometry.length) console.table(geometry.map(e=>({...e,clipped:JSON.stringify(e.clipped)})));
   assert.deepEqual(geometry,[]);
   const buf = await print.pdf({preferCSSPageSize:true, printBackground:true});
   const pdf = await PDFDocument.load(buf);
-  assert.equal(pdf.getPageCount(),deck.length);
+  assert.equal(pdf.getPageCount(),chosen.length);
   assert.ok(pdf.getPages().every(p=>p.getWidth()===960 && p.getHeight()===540));
   const folder = new URL('../entrega/',import.meta.url);
   await mkdir(folder,{recursive:true});
-  const filename = fileURLToPath(new URL('elevate-modulo-01.pdf',folder));
-  const {writeFile} = await import('node:fs/promises');
+  const filename = fileURLToPath(new URL(module?`elevate-modulo-${String(module).padStart(2,'0')}.pdf`:'elevate-serie.pdf',folder));
   await writeFile(filename,buf);
-  console.log(`${deck.length} slides, ${pdf.getPageCount()} páginas 16:9 e dois laboratórios conferidos · Chromium ${browser.version()}`);
+  console.log(`${chosen.length} slides, ${pdf.getPageCount()} páginas 16:9 e dois laboratórios conferidos · Chromium ${browser.version()}`);
   console.log(filename);
 } finally {
   await browser.close();
