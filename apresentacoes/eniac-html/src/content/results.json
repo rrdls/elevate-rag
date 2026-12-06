@@ -1,0 +1,110 @@
+{
+  "article_sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d",
+  "N": 354,
+  "performance": [
+    {
+      "model": "GPT-5.4 nano",
+      "k": 5,
+      "graphHit": 86.72,
+      "hybridHit": 61.86,
+      "delta": 24.86,
+      "graphRecall": 87.01,
+      "hybridRecall": 62.71
+    },
+    {
+      "model": "GPT-5.4 nano",
+      "k": 10,
+      "graphHit": 87.85,
+      "hybridHit": 71.47,
+      "delta": 16.38,
+      "graphRecall": 88.42,
+      "hybridRecall": 74.01
+    },
+    {
+      "model": "GPT-5.4 nano",
+      "k": 15,
+      "graphHit": 87.85,
+      "hybridHit": 77.12,
+      "delta": 10.73,
+      "graphRecall": 88.42,
+      "hybridRecall": 82.77
+    },
+    {
+      "model": "Gemini 3.1 Flash Lite",
+      "k": 5,
+      "graphHit": 95.2,
+      "hybridHit": 62.43,
+      "delta": 32.77,
+      "graphRecall": 96.05,
+      "hybridRecall": 62.99
+    },
+    {
+      "model": "Gemini 3.1 Flash Lite",
+      "k": 10,
+      "graphHit": 96.33,
+      "hybridHit": 72.6,
+      "delta": 23.73,
+      "graphRecall": 96.89,
+      "hybridRecall": 73.73
+    },
+    {
+      "model": "Gemini 3.1 Flash Lite",
+      "k": 15,
+      "graphHit": 96.61,
+      "hybridHit": 82.49,
+      "delta": 14.12,
+      "graphRecall": 97.46,
+      "hybridRecall": 83.05
+    }
+  ],
+  "tokens": [
+    {
+      "model": "GPT-5.4 nano",
+      "k": 5,
+      "hybridTokens": "2.9k",
+      "graphTokens": "14.6k",
+      "ratio": 4.99,
+      "delta": 24.86
+    },
+    {
+      "model": "GPT-5.4 nano",
+      "k": 10,
+      "hybridTokens": "5.0k",
+      "graphTokens": "16.2k",
+      "ratio": 3.25,
+      "delta": 16.38
+    },
+    {
+      "model": "GPT-5.4 nano",
+      "k": 15,
+      "hybridTokens": "7.0k",
+      "graphTokens": "17.4k",
+      "ratio": 2.49,
+      "delta": 10.73
+    },
+    {
+      "model": "Gemini 3.1 Flash Lite",
+      "k": 5,
+      "hybridTokens": "2.8k",
+      "graphTokens": "16.1k",
+      "ratio": 5.66,
+      "delta": 32.77
+    },
+    {
+      "model": "Gemini 3.1 Flash Lite",
+      "k": 10,
+      "hybridTokens": "5.1k",
+      "graphTokens": "17.8k",
+      "ratio": 3.5,
+      "delta": 23.73
+    },
+    {
+      "model": "Gemini 3.1 Flash Lite",
+      "k": 15,
+      "hybridTokens": "7.4k",
+      "graphTokens": "19.4k",
+      "ratio": 2.64,
+      "delta": 14.12
+    }
+  ]
+}

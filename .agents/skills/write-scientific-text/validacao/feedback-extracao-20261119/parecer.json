@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "review_type": "delegated_ai",
+  "delegated_by_user": true,
+  "human_review_performed": false,
+  "reviewer": {
+    "agent": "/root/validar_skill_extracao",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high"
+  },
+  "reviewed_at": "2026-11-19T17:35:25.063649+00:00",
+  "scope": "Somente duas linhas de teste e parágrafo de ameaças acrescentados à referência instrucional; não revisão do manuscrito ou dos dados.",
+  "file": ".agents/skills/write-scientific-text/references/method-reporting-consistency.md",
+  "sha256": "f6834ff2230781e7bcc1570aff1fff4fd8536d5db1b6d6913f898a27c82d77bf",
+  "baseline_sha256": "a62f20320d71c79582600031a4e45cdf6fc789e61bf8e2a0b1fdf7af4a8e33f5",
+  "decision": "approved",
+  "mandatory_corrections": [],
+  "localized_decisions": [
+    {
+      "id": "S01",
+      "anchor": "Unidade e propósito da conferência",
+      "decision": "approve",
+      "reason": "Acrescenta confronto específico da unidade sorteada e finalidade prevista, ausente na linha anterior de cobertura. Não exige refazer amostra ou censo."
+    },
+    {
+      "id": "S02",
+      "anchor": "Distinguir alvo de verificação, campo com múltiplos subregistros e número de valores.",
+      "decision": "approve",
+      "reason": "Evita confundir cobertura numérica por campo com correção de todos os subvalores; critério mantém a unidade realmente executada."
+    },
+    {
+      "id": "S03",
+      "anchor": "alterações de documentação são contadas como erros científicos",
+      "decision": "approve",
+      "reason": "Rejeição é inferência inválida, não proibição de registrar mudanças substantivas quando demonstradas. Não exige uma nova distribuição de erros."
+    },
+    {
+      "id": "S04",
+      "anchor": "Informação e julgamento",
+      "decision": "approve",
+      "reason": "Novo contraste entre evidência descritiva e julgamento do instrumento complementa cobertura e referências metodológicas. A regra não inventa QA ou escala obrigatória."
+    },
+    {
+      "id": "S05",
+      "anchor": "inclusive parcial, ambíguo, ausente e inaplicável quando existirem",
+      "decision": "approve",
+      "reason": "A cláusula quando existirem impede impor os cinco estados a instrumentos que não os adotam; exige as condições efetivamente utilizadas."
+    },
+    {
+      "id": "S06",
+      "anchor": "Em ameaças à validade, ligar a origem do limite à etapa afetada",
+      "decision": "approve",
+      "reason": "Converte enumeração de cautelas em relação mecanismo–consequência–limite, sem afirmar erros observados nem impor taxonomia ou contagem de parágrafos."
+    },
+    {
+      "id": "S07",
+      "anchor": "Uma tradução parcial deve ter função científica delimitada",
+      "decision": "approve",
+      "reason": "Não requer tradução integral ou validação nova. Exige descrever papel e limite real e preserva diferença entre rastreabilidade e reprodução externa."
+    }
+  ],
+  "forward_tests": [
+    {
+      "case": "Plano sorteia study_ids; não há universo study_ids confirmado; há105report_ids identificados.",
+      "judgment": "reject_claim",
+      "claim": "Não era possível fazer qualquer sorteio.",
+      "reason": "A linha exige unidade e propósito previstos; só a amostra planejada por estudo fica sem base, não sorteio de relatórios em geral."
+    },
+    {
+      "case": "Censo de22alvos por relatório, cadaFcom diversos subregistros.",
+      "judgment": "reject_claim",
+      "claim": "Todos os subvalores estão cientificamente corretos.",
+      "reason": "Cobertura de alvos e correção dos conteúdos são objetos distintos explicitamente testados."
+    },
+    {
+      "case": "965alvos alterados incluem conteúdo, normalização e documentação.",
+      "judgment": "reject_claim",
+      "claim": "965erros científicos corrigidos.",
+      "reason": "Exige evidência do estatuto de cada alteração; não deduz erro de mera mudança."
+    },
+    {
+      "case": "F16registra declaração de código disponível; QA6aprecia completude; nenhum download executado.",
+      "judgment": "accept_distinction",
+      "reason": "Informação extraída, julgamento de relato e teste de acesso permanecem separados; disponibilidade declarada não comprova execução."
+    },
+    {
+      "case": "Item sem componente exigível ausente; outro sem condição de aplicação; outro com informação interpretativamente incerta.",
+      "judgment": "accept_conditional_rules",
+      "reason": "Estados devem seguir componentes e condições reais; ausente, inaplicável e ambíguo não são intercambiáveis nem criados automaticamente."
+    },
+    {
+      "case": "Agentes deIA conferem extração; tradução parcial tem passagens alinhadas, sem validação independente.",
+      "judgment": "accept_qualified_threat",
+      "reason": "Permite relatar cobertura e localizadores como controle positivo e riscos de codificação/interpretação como possibilidades, sem alegar erro medido, validação humana ou reprodução integral."
+    }
+  ],
+  "limitations": [
+    "Validação comportamental por seis casos sintéticos; não prova ausência de erros futuros nem valida o estudo científico.",
+    "Nenhum arquivo do manuscrito, protocolo, corpus ou skill foi editado por este revisor."
+  ]
+}

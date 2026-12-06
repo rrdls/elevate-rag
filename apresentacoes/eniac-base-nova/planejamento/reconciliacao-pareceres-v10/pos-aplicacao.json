@@ -1,0 +1,24 @@
+{
+  "state": "APPLIED_REVIEW_REPRODUCED_EXACTLY_NOT_DECK_APPROVAL",
+  "created_at": "2026-10-18T12:25:37.950Z",
+  "review": {
+    "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-review-v7.json",
+    "sha256": "65acb1379bfd6c9aa5c291acdfb831e55d96e2964cdf12c09891e113144ec43b"
+  },
+  "checked_input_bindings": 326,
+  "changed_pairs": 231,
+  "untouched_literal_objects": 326,
+  "states": {
+    "PASS": 208,
+    "UNKNOWN": 326,
+    "NA": 23
+  },
+  "script": {
+    "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/reconciliacao-pareceres-v10/verify-post.mjs",
+    "sha256": "49026fd7cadec3d0f6b53f7c54ef77a665b49f74cb459491e7e994edf829c63a"
+  },
+  "limits": [
+    "Verificação pós-aplicação: os dez testes anteriores usaram o snapshot de entrada antes de aplicar.",
+    "Sem aprovação de C01/F21, demais visuais, critérios de conjunto ou pendência C04/15."
+  ]
+}

@@ -1,0 +1,4484 @@
+[
+  {
+    "old_pair": [
+      "O0024",
+      "O02"
+    ],
+    "new_pair": [
+      "O0024",
+      "O02"
+    ],
+    "historical": {
+      "unit": "O0024",
+      "criterion": "O02",
+      "status": "PASS",
+      "reason": "Imagem reaberta: subscritos, vetores, não nulos, norma e estatuto sintético permanecem identificáveis. A fala define EOS ao explicar o modelo; o rótulo do modelo não funciona mais como definição completa.",
+      "anchors": [
+        {
+          "unit": "O0024",
+          "quote": "![](../render/slide-24.png)"
+        },
+        {
+          "ref": "M2425V2_U_F0441"
+        },
+        {
+          "ref": "M2425V2_U_F0445"
+        },
+        {
+          "ref": "M2425V2_U_F0446"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "O0024",
+      "criterion": "O02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "O0024",
+      "criterion": "O02",
+      "status": "PASS",
+      "reason": "Imagem reaberta: subscritos, vetores, não nulos, norma e estatuto sintético permanecem identificáveis. A fala define EOS ao explicar o modelo; o rótulo do modelo não funciona mais como definição completa.",
+      "anchors": [
+        {
+          "unit": "O0024",
+          "quote": "![](../render/slide-24.png)"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0441"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0445"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0446"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "O0024",
+      "O04"
+    ],
+    "new_pair": [
+      "O0024",
+      "O04"
+    ],
+    "historical": {
+      "unit": "O0024",
+      "criterion": "O04",
+      "status": "PASS",
+      "reason": "Vetores atuais (1;0) e (0,8;0,6) têm normas 1 e quociente 0,8. A nova fala não atribui a conta a uma saída medida nem altera o significado da fórmula.",
+      "anchors": [
+        {
+          "unit": "O0024",
+          "quote": "![](../render/slide-24.png)"
+        },
+        {
+          "ref": "M2425V2_U_F0447"
+        },
+        {
+          "ref": "M2425V2_U_F0448"
+        },
+        {
+          "ref": "M2425V2_U_F0449"
+        },
+        {
+          "ref": "M2425V2_P_COSINE"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "O0024",
+      "criterion": "O04",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "O0024",
+      "criterion": "O04",
+      "status": "PASS",
+      "reason": "Vetores atuais (1;0) e (0,8;0,6) têm normas 1 e quociente 0,8. A nova fala não atribui a conta a uma saída medida nem altera o significado da fórmula.",
+      "anchors": [
+        {
+          "unit": "O0024",
+          "quote": "![](../render/slide-24.png)"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0447"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0448"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0449"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_COSINE"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "O0024",
+      "O06"
+    ],
+    "new_pair": [
+      "O0024",
+      "O06"
+    ],
+    "historical": {
+      "unit": "O0024",
+      "criterion": "O06",
+      "status": "PASS",
+      "reason": "A nova fala fornece EOS/última camada como ponte pública antes ausente na etapa Codificador. O mecanismo pode ser acompanhado no par imagem+fala, sem afirmar reprodução de todos os internos de inferência.",
+      "anchors": [
+        {
+          "unit": "O0024",
+          "quote": "![](../render/slide-24.png)"
+        },
+        {
+          "ref": "M2425V2_U_F0441"
+        },
+        {
+          "ref": "M2425V2_U_F0442"
+        },
+        {
+          "ref": "M2425V2_U_F0443"
+        },
+        {
+          "ref": "M2425V2_P_EOS"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "O0024",
+      "criterion": "O06",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "O0024",
+      "criterion": "O06",
+      "status": "PASS",
+      "reason": "A nova fala fornece EOS/última camada como ponte pública antes ausente na etapa Codificador. O mecanismo pode ser acompanhado no par imagem+fala, sem afirmar reprodução de todos os internos de inferência.",
+      "anchors": [
+        {
+          "unit": "O0024",
+          "quote": "![](../render/slide-24.png)"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0441"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0442"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0443"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_EOS"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0440",
+      "F12"
+    ],
+    "new_pair": [
+      "F0447",
+      "F12"
+    ],
+    "historical": {
+      "unit": "F0440",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Embedding e codificador estão apresentados funcionalmente; a frase seguinte fornece o elo de formação do vetor.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0440"
+        },
+        {
+          "ref": "M2425V2_P_EOS"
+        },
+        {
+          "ref": "M2425V2_U_F0441"
+        },
+        {
+          "ref": "M2425V2_U_F0442"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0447",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0447",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Embedding e codificador estão apresentados funcionalmente; a frase seguinte fornece o elo de formação do vetor.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0440"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_EOS"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0441"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0442"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0440",
+      "F16"
+    ],
+    "new_pair": [
+      "F0447",
+      "F16"
+    ],
+    "historical": {
+      "unit": "F0440",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "A definição não fica mais isolada no nome do modelo: F0441/F0442 explicam a posição de leitura e o contexto.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0440"
+        },
+        {
+          "ref": "M2425V2_P_EOS"
+        },
+        {
+          "ref": "M2425V2_U_F0441"
+        },
+        {
+          "ref": "M2425V2_U_F0442"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0447",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0447",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "A definição não fica mais isolada no nome do modelo: F0448/F0449 explicam a posição de leitura e o contexto.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0440"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_EOS"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0441"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0442"
+        }
+      ]
+    },
+    "reason_id_transpositions": [
+      {
+        "old": "F0441",
+        "new": "F0448"
+      },
+      {
+        "old": "F0442",
+        "new": "F0449"
+      }
+    ]
+  },
+  {
+    "old_pair": [
+      "F0441",
+      "F12"
+    ],
+    "new_pair": [
+      "F0448",
+      "F12"
+    ],
+    "historical": {
+      "unit": "F0441",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "EOS é definido imediatamente como marcador de fim. Sequência de entrada é o texto ordenado já identificado; vetor interno na última camada indica a representação lida, sem exigir que o público conheça o token por memória.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0441"
+        },
+        {
+          "ref": "M2425V2_P_EOS"
+        },
+        {
+          "ref": "M2425V2_U_F0440"
+        },
+        {
+          "ref": "M2425V2_U_F0442"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0448",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0448",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "EOS é definido imediatamente como marcador de fim. Sequência de entrada é o texto ordenado já identificado; vetor interno na última camada indica a representação lida, sem exigir que o público conheça o token por memória.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0441"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_EOS"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0440"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0442"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0441",
+      "F16"
+    ],
+    "new_pair": [
+      "F0448",
+      "F16"
+    ],
+    "historical": {
+      "unit": "F0441",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Explicita acréscimo do marcador e leitura do vetor correspondente na última camada, em conformidade com a descrição pública consultada. Essa profundidade é proporcional à finalidade, não promete reconstruir treino/atenção completos.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0441"
+        },
+        {
+          "ref": "M2425V2_P_EOS"
+        },
+        {
+          "ref": "M2425V2_U_F0440"
+        },
+        {
+          "ref": "M2425V2_U_F0442"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0448",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0448",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Explicita acréscimo do marcador e leitura do vetor correspondente na última camada, em conformidade com a descrição pública consultada. Essa profundidade é proporcional à finalidade, não promete reconstruir treino/atenção completos.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0441"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_EOS"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0440"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0442"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0442",
+      "F12"
+    ],
+    "new_pair": [
+      "F0449",
+      "F12"
+    ],
+    "historical": {
+      "unit": "F0442",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Nessa posição retoma univocamente EOS; texto precedente retoma a entrada.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0442"
+        },
+        {
+          "ref": "M2425V2_P_EOS"
+        },
+        {
+          "ref": "M2425V2_U_F0441"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0449",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0449",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Nessa posição retoma univocamente EOS; texto precedente retoma a entrada.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0442"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_EOS"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0441"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0442",
+      "F16"
+    ],
+    "new_pair": [
+      "F0449",
+      "F16"
+    ],
+    "historical": {
+      "unit": "F0442",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Torna explícito que a representação final considera o contexto anterior, em vez de tratar o marcador como um vetor fixo independente do texto. Apoio no mecanismo causal de Qwen consultado.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0442"
+        },
+        {
+          "ref": "M2425V2_P_EOS"
+        },
+        {
+          "ref": "M2425V2_U_F0441"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0449",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0449",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Torna explícito que a representação final considera o contexto anterior, em vez de tratar o marcador como um vetor fixo independente do texto. Apoio no mecanismo causal de Qwen consultado.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0442"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_EOS"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0441"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0443",
+      "F12"
+    ],
+    "new_pair": [
+      "F0450",
+      "F12"
+    ],
+    "historical": {
+      "unit": "F0443",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Codificador, vetor e benchmark retomam os papéis já acessíveis; pesos é empregado somente para delimitar o que não está sendo recuperado.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0443"
+        },
+        {
+          "ref": "M2425V2_U_F0441"
+        },
+        {
+          "ref": "M2425V2_U_F0442"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0450",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0450",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Codificador, vetor e benchmark retomam os papéis já acessíveis; pesos é empregado somente para delimitar o que não está sendo recuperado.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0443"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0441"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0442"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0443",
+      "F16"
+    ],
+    "new_pair": [
+      "F0450",
+      "F16"
+    ],
+    "historical": {
+      "unit": "F0443",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Delimita a ponte pública recém-explicada e não converte um exemplo em vetor observado. Não acrescenta promessa de reprodução integral.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0443"
+        },
+        {
+          "ref": "M2425V2_U_F0441"
+        },
+        {
+          "ref": "M2425V2_U_F0442"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0450",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0450",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Delimita a ponte pública recém-explicada e não converte um exemplo em vetor observado. Não acrescenta promessa de reprodução integral.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0443"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0441"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0442"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0444",
+      "F12"
+    ],
+    "new_pair": [
+      "F0451",
+      "F12"
+    ],
+    "historical": {
+      "unit": "F0444",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Literal qwen3-embedding:0.6b corresponde ao código observado e ao diagrama.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0444"
+        },
+        {
+          "ref": "M2425V2_P_MODEL"
+        },
+        {
+          "ref": "M2425V2_U_F0440"
+        },
+        {
+          "ref": "M2425V2_U_F0441"
+        },
+        {
+          "ref": "M2425V2_U_F0443"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0451",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0451",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Literal qwen3-embedding:0.6b corresponde ao código observado e ao diagrama.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0444"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_MODEL"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0440"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0441"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0443"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0444",
+      "F16"
+    ],
+    "new_pair": [
+      "F0451",
+      "F16"
+    ],
+    "historical": {
+      "unit": "F0444",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "No contexto F0440–F0443, nomeia a escolha implementada sem substituir a explicação por esse nome; input e descrições têm os mesmos papéis do contexto 23.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0444"
+        },
+        {
+          "ref": "M2425V2_P_MODEL"
+        },
+        {
+          "ref": "M2425V2_U_F0440"
+        },
+        {
+          "ref": "M2425V2_U_F0441"
+        },
+        {
+          "ref": "M2425V2_U_F0443"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0451",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0451",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "No contexto F0447–F0450, nomeia a escolha implementada sem substituir a explicação por esse nome; input e descrições têm os mesmos papéis do contexto 23.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0444"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_MODEL"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0440"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0441"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0443"
+        }
+      ]
+    },
+    "reason_id_transpositions": [
+      {
+        "old": "F0440",
+        "new": "F0447"
+      },
+      {
+        "old": "F0443",
+        "new": "F0450"
+      }
+    ]
+  },
+  {
+    "old_pair": [
+      "F0445",
+      "F12"
+    ],
+    "new_pair": [
+      "F0452",
+      "F12"
+    ],
+    "historical": {
+      "unit": "F0445",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Cosseno, produto interno, comprimento e não nulo são definidos e conectados às fórmulas projetadas.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0445"
+        },
+        {
+          "ref": "M2425V2_U_F0446"
+        },
+        {
+          "ref": "M2425V2_U_F0447"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0452",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0452",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Cosseno, produto interno, comprimento e não nulo são definidos e conectados às fórmulas projetadas.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0445"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0446"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0447"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0445",
+      "F16"
+    ],
+    "new_pair": [
+      "F0452",
+      "F16"
+    ],
+    "historical": {
+      "unit": "F0445",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Divisão e condição de domínio são recuperáveis e o exemplo F0447 permite refazer a operação; não houve modificação desse mecanismo.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0445"
+        },
+        {
+          "ref": "M2425V2_U_F0446"
+        },
+        {
+          "ref": "M2425V2_U_F0447"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0452",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0452",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Divisão e condição de domínio são recuperáveis e o exemplo F0454 permite refazer a operação; não houve modificação desse mecanismo.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0445"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0446"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0447"
+        }
+      ]
+    },
+    "reason_id_transpositions": [
+      {
+        "old": "F0447",
+        "new": "F0454"
+      }
+    ]
+  },
+  {
+    "old_pair": [
+      "F0446",
+      "F12"
+    ],
+    "new_pair": [
+      "F0453",
+      "F12"
+    ],
+    "historical": {
+      "unit": "F0446",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Coordenadas, produto interno e norma recebem definições operacionais explícitas.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0446"
+        },
+        {
+          "ref": "M2425V2_U_F0445"
+        },
+        {
+          "ref": "M2425V2_U_F0447"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0453",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0453",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Coordenadas, produto interno e norma recebem definições operacionais explícitas.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0446"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0445"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0447"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0446",
+      "F16"
+    ],
+    "new_pair": [
+      "F0453",
+      "F16"
+    ],
+    "historical": {
+      "unit": "F0446",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Soma dos produtos e raiz da soma dos quadrados produzem os intermediários necessários ao cálculo de cosseno.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0446"
+        },
+        {
+          "ref": "M2425V2_U_F0445"
+        },
+        {
+          "ref": "M2425V2_U_F0447"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0453",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0453",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Soma dos produtos e raiz da soma dos quadrados produzem os intermediários necessários ao cálculo de cosseno.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0446"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0445"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0447"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0447",
+      "F12"
+    ],
+    "new_pair": [
+      "F0454",
+      "F12"
+    ],
+    "historical": {
+      "unit": "F0447",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "u/v são atribuídos e as normas têm definição precedente.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0447"
+        },
+        {
+          "ref": "M2425V2_U_F0445"
+        },
+        {
+          "ref": "M2425V2_U_F0446"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0454",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0454",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "u/v são atribuídos e as normas têm definição precedente.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0447"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0445"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0446"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0447",
+      "F16"
+    ],
+    "new_pair": [
+      "F0454",
+      "F16"
+    ],
+    "historical": {
+      "unit": "F0447",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Refeito: u=(1;0), v=(0,8;0,6), normas 1, produto interno 0,8 e quociente 0,8. Estatuto sintético preservado.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0447"
+        },
+        {
+          "ref": "M2425V2_U_F0445"
+        },
+        {
+          "ref": "M2425V2_U_F0446"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0454",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0454",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Refeito: u=(1;0), v=(0,8;0,6), normas 1, produto interno 0,8 e quociente 0,8. Estatuto sintético preservado.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0447"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0445"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0446"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0448",
+      "F12"
+    ],
+    "new_pair": [
+      "F0455",
+      "F12"
+    ],
+    "historical": {
+      "unit": "F0448",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Embedding é definido em F0440 antes da ressalva negativa.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0448"
+        },
+        {
+          "ref": "M2425V2_U_F0440"
+        },
+        {
+          "ref": "M2425V2_U_F0447"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0455",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0455",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Embedding é definido em F0447 antes da ressalva negativa.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0448"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0440"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0447"
+        }
+      ]
+    },
+    "reason_id_transpositions": [
+      {
+        "old": "F0440",
+        "new": "F0447"
+      }
+    ]
+  },
+  {
+    "old_pair": [
+      "F0448",
+      "F16"
+    ],
+    "new_pair": [
+      "F0455",
+      "F16"
+    ],
+    "historical": {
+      "unit": "F0448",
+      "criterion": "F16",
+      "status": "NA",
+      "reason": "Declara apenas que o exemplo não é medição do codificador; não descreve nova transformação.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0448"
+        },
+        {
+          "ref": "M2425V2_U_F0440"
+        },
+        {
+          "ref": "M2425V2_U_F0447"
+        }
+      ],
+      "na_condition": "Não há descrição material de método, ferramenta, transformação ou procedimento."
+    },
+    "target_before": {
+      "unit": "F0455",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0455",
+      "criterion": "F16",
+      "status": "NA",
+      "reason": "Declara apenas que o exemplo não é medição do codificador; não descreve nova transformação.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0448"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0440"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0447"
+        }
+      ],
+      "na_condition": "Não há descrição material de método, ferramenta, transformação ou procedimento."
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0449",
+      "F12"
+    ],
+    "new_pair": [
+      "F0456",
+      "F12"
+    ],
+    "historical": {
+      "unit": "F0449",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Similaridade e compatibilidade técnica mantêm os sentidos preparados na tela e no exemplo.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0449"
+        },
+        {
+          "ref": "M2425V2_U_F0445"
+        },
+        {
+          "ref": "M2425V2_U_F0447"
+        },
+        {
+          "ref": "M2425V2_U_F0448"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0456",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0456",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Similaridade e compatibilidade técnica mantêm os sentidos preparados na tela e no exemplo.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0449"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0445"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0447"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0448"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0449",
+      "F16"
+    ],
+    "new_pair": [
+      "F0456",
+      "F16"
+    ],
+    "historical": {
+      "unit": "F0449",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "A limitação impede a conclusão indevida de que o valor calculado valida compatibilidade do serviço.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0449"
+        },
+        {
+          "ref": "M2425V2_U_F0445"
+        },
+        {
+          "ref": "M2425V2_U_F0447"
+        },
+        {
+          "ref": "M2425V2_U_F0448"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0456",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0456",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "A limitação impede a conclusão indevida de que o valor calculado valida compatibilidade do serviço.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0449"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0445"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0447"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0448"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0450",
+      "F12"
+    ],
+    "new_pair": [
+      "F0457",
+      "F12"
+    ],
+    "historical": {
+      "unit": "F0450",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Busca lexical é anunciada e imediatamente especificada na definição inicial da fala 25.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0450"
+        },
+        {
+          "ref": "M2425V2_U_F0475"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0457",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0457",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Busca lexical é anunciada e imediatamente especificada na definição inicial da fala 25.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0450"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0475"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0450",
+      "F16"
+    ],
+    "new_pair": [
+      "F0457",
+      "F16"
+    ],
+    "historical": {
+      "unit": "F0450",
+      "criterion": "F16",
+      "status": "NA",
+      "reason": "É uma transição de tópico que anuncia a próxima representação, não sua transformação.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0450"
+        },
+        {
+          "ref": "M2425V2_U_F0475"
+        }
+      ],
+      "na_condition": "Não há descrição material de método, ferramenta, transformação ou procedimento."
+    },
+    "target_before": {
+      "unit": "F0457",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0457",
+      "criterion": "F16",
+      "status": "NA",
+      "reason": "É uma transição de tópico que anuncia a próxima representação, não sua transformação.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0450"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0475"
+        }
+      ],
+      "na_condition": "Não há descrição material de método, ferramenta, transformação ou procedimento."
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "O0025",
+      "O02"
+    ],
+    "new_pair": [
+      "O0025",
+      "O02"
+    ],
+    "historical": {
+      "unit": "O0025",
+      "criterion": "O02",
+      "status": "PASS",
+      "reason": "Imagem reaberta: vocabulário, frequências, índices/valores e f,L,a,b,L₀ são recuperáveis. BM25 abre a explicação antes de percorrer a legenda negativa; IDF é definido na fala. Não se aprova a legenda isolada como texto autônomo.",
+      "anchors": [
+        {
+          "unit": "O0025",
+          "quote": "![](../render/slide-25.png)"
+        },
+        {
+          "ref": "M2425V2_U_F0475"
+        },
+        {
+          "ref": "M2425V2_U_F0484"
+        },
+        {
+          "ref": "M2425V2_U_F0485"
+        },
+        {
+          "ref": "M2425V2_U_F0489"
+        },
+        {
+          "ref": "M2425V2_U_F0490"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "O0025",
+      "criterion": "O02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "O0025",
+      "criterion": "O02",
+      "status": "PASS",
+      "reason": "Imagem reaberta: vocabulário, frequências, índices/valores e f,L,a,b,L₀ são recuperáveis. BM25 abre a explicação antes de percorrer a legenda negativa; IDF é definido na fala. Não se aprova a legenda isolada como texto autônomo.",
+      "anchors": [
+        {
+          "unit": "O0025",
+          "quote": "![](../render/slide-25.png)"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0475"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0484"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0485"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0489"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0490"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "O0025",
+      "O04"
+    ],
+    "new_pair": [
+      "O0025",
+      "O04"
+    ],
+    "historical": {
+      "unit": "O0025",
+      "criterion": "O04",
+      "status": "PASS",
+      "reason": "Recontados (1,1,1,0) e três valores unitários; a=1,2 e L=L₀ geram 1 e 1,375. Novo exemplo oral IDF dá log10(100/10)=1 e log10(100/100)=0. Todos continuam didáticos, não servidor histórico.",
+      "anchors": [
+        {
+          "unit": "O0025",
+          "quote": "![](../render/slide-25.png)"
+        },
+        {
+          "ref": "M2425V2_U_F0483"
+        },
+        {
+          "ref": "M2425V2_U_F0486"
+        },
+        {
+          "ref": "M2425V2_U_F0491"
+        },
+        {
+          "ref": "M2425V2_U_F0492"
+        },
+        {
+          "ref": "M2425V2_U_F0493"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "O0025",
+      "criterion": "O04",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "O0025",
+      "criterion": "O04",
+      "status": "PASS",
+      "reason": "Recontados (1,1,1,0) e três valores unitários; a=1,2 e L=L₀ geram 1 e 1,375. Novo exemplo oral IDF dá log10(100/10)=1 e log10(100/100)=0. Todos continuam didáticos, não servidor histórico.",
+      "anchors": [
+        {
+          "unit": "O0025",
+          "quote": "![](../render/slide-25.png)"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0483"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0486"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0491"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0492"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0493"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "O0025",
+      "O06"
+    ],
+    "new_pair": [
+      "O0025",
+      "O06"
+    ],
+    "historical": {
+      "unit": "O0025",
+      "criterion": "O06",
+      "status": "PASS",
+      "reason": "A fala explica preparo, hash/peso, BM25 e IDF. Equação e consulta unitária correspondem à dependência lida; ressalva e construtor mantêm desconhecido o estado histórico. O par imagem+fala não oculta os elos específicos apontados na v1.",
+      "anchors": [
+        {
+          "unit": "O0025",
+          "quote": "![](../render/slide-25.png)"
+        },
+        {
+          "ref": "M2425V2_U_F0476"
+        },
+        {
+          "ref": "M2425V2_U_F0477"
+        },
+        {
+          "ref": "M2425V2_U_F0478"
+        },
+        {
+          "ref": "M2425V2_U_F0479"
+        },
+        {
+          "ref": "M2425V2_U_F0480"
+        },
+        {
+          "ref": "M2425V2_U_F0488"
+        },
+        {
+          "ref": "M2425V2_U_F0489"
+        },
+        {
+          "ref": "M2425V2_U_F0490"
+        },
+        {
+          "ref": "M2425V2_U_F0494"
+        },
+        {
+          "ref": "M2425V2_U_F0495"
+        },
+        {
+          "ref": "M2425V2_P_PREP"
+        },
+        {
+          "ref": "M2425V2_P_QUERY"
+        },
+        {
+          "ref": "M2425V2_P_INDEX"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "O0025",
+      "criterion": "O06",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "O0025",
+      "criterion": "O06",
+      "status": "PASS",
+      "reason": "A fala explica preparo, hash/peso, BM25 e IDF. Equação e consulta unitária correspondem à dependência lida; ressalva e construtor mantêm desconhecido o estado histórico. O par imagem+fala não oculta os elos específicos apontados na v1.",
+      "anchors": [
+        {
+          "unit": "O0025",
+          "quote": "![](../render/slide-25.png)"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0476"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0477"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0478"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0479"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0480"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0488"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0489"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0490"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0494"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0495"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_PREP"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_QUERY"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_INDEX"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0475",
+      "F12"
+    ],
+    "new_pair": [
+      "F0482",
+      "F12"
+    ],
+    "historical": {
+      "unit": "F0475",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "BM25 é definido antes do exame do exemplo e da ressalva de que os valores não são pesos BM25. Raridade recebe sentido operacional no mesmo percurso em F0489/F0490.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0475"
+        },
+        {
+          "ref": "M2425V2_P_BM25"
+        },
+        {
+          "ref": "M2425V2_U_F0485"
+        },
+        {
+          "ref": "M2425V2_U_F0489"
+        },
+        {
+          "ref": "M2425V2_U_F0490"
+        },
+        {
+          "ref": "M2425V2_U_F0494"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0482",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0482",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "BM25 é definido antes do exame do exemplo e da ressalva de que os valores não são pesos BM25. Raridade recebe sentido operacional no mesmo percurso em F0496/F0497.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0475"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_BM25"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0485"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0489"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0490"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0494"
+        }
+      ]
+    },
+    "reason_id_transpositions": [
+      {
+        "old": "F0489",
+        "new": "F0496"
+      },
+      {
+        "old": "F0490",
+        "new": "F0497"
+      }
+    ]
+  },
+  {
+    "old_pair": [
+      "F0475",
+      "F16"
+    ],
+    "new_pair": [
+      "F0482",
+      "F16"
+    ],
+    "historical": {
+      "unit": "F0475",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "A finalidade e os fatores do escore são apresentados; fórmula documental, consulta e combinação serão explicitadas em F0485/F0488/F0494, não delegadas à marca.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0475"
+        },
+        {
+          "ref": "M2425V2_P_BM25"
+        },
+        {
+          "ref": "M2425V2_U_F0485"
+        },
+        {
+          "ref": "M2425V2_U_F0489"
+        },
+        {
+          "ref": "M2425V2_U_F0490"
+        },
+        {
+          "ref": "M2425V2_U_F0494"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0482",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0482",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "A finalidade e os fatores do escore são apresentados; fórmula documental, consulta e combinação serão explicitadas em F0492/F0495/F0501, não delegadas à marca.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0475"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_BM25"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0485"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0489"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0490"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0494"
+        }
+      ]
+    },
+    "reason_id_transpositions": [
+      {
+        "old": "F0485",
+        "new": "F0492"
+      },
+      {
+        "old": "F0488",
+        "new": "F0495"
+      },
+      {
+        "old": "F0494",
+        "new": "F0501"
+      }
+    ]
+  },
+  {
+    "old_pair": [
+      "F0476",
+      "F12"
+    ],
+    "new_pair": [
+      "F0483",
+      "F12"
+    ],
+    "historical": {
+      "unit": "F0476",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Marcas diacríticas/sinais combinantes são ligados à operação concreta e ao exemplo SIFÃO→SIFAO; Unicode é identificador de representação conhecido do público de Computação.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0476"
+        },
+        {
+          "ref": "M2425V2_P_ASCII"
+        },
+        {
+          "ref": "M2425V2_P_ASCII_QUERY"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0483",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0483",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Marcas diacríticas/sinais combinantes são ligados à operação concreta e ao exemplo SIFÃO→SIFAO; Unicode é identificador de representação conhecido do público de Computação.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0476"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_ASCII"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_ASCII_QUERY"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0476",
+      "F16"
+    ],
+    "new_pair": [
+      "F0483",
+      "F16"
+    ],
+    "historical": {
+      "unit": "F0476",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Código executa decomposição NFKD e remove caracteres combinantes; o exemplo foi executado isoladamente e produziu SIFAO. A afirmação se limita ao código inspecionado.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0476"
+        },
+        {
+          "ref": "M2425V2_P_ASCII"
+        },
+        {
+          "ref": "M2425V2_P_ASCII_QUERY"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0483",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0483",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Código executa decomposição NFKD e remove caracteres combinantes; o exemplo foi executado isoladamente e produziu SIFAO. A afirmação se limita ao código inspecionado.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0476"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_ASCII"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_ASCII_QUERY"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0477",
+      "F12"
+    ],
+    "new_pair": [
+      "F0484",
+      "F12"
+    ],
+    "historical": {
+      "unit": "F0477",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Mesma transformação retoma a remoção de diacríticos; documento e indexação foram preparados no contexto 23.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0477"
+        },
+        {
+          "ref": "M2425V2_U_F0476"
+        },
+        {
+          "ref": "M2425V2_P_ASCII_DOC"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0484",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0484",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Mesma transformação retoma a remoção de diacríticos; documento e indexação foram preparados no contexto 23.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0477"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0476"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_ASCII_DOC"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0477",
+      "F16"
+    ],
+    "new_pair": [
+      "F0484",
+      "F16"
+    ],
+    "historical": {
+      "unit": "F0477",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Preserva exatamente a condição normalize_content: texto documental é alterado apenas quando habilitada. Não transforma o default em fato experimental.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0477"
+        },
+        {
+          "ref": "M2425V2_U_F0476"
+        },
+        {
+          "ref": "M2425V2_P_ASCII_DOC"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0484",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0484",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Preserva exatamente a condição normalize_content: texto documental é alterado apenas quando habilitada. Não transforma o default em fato experimental.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0477"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0476"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_ASCII_DOC"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0478",
+      "F12"
+    ],
+    "new_pair": [
+      "F0485",
+      "F12"
+    ],
+    "historical": {
+      "unit": "F0478",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Limpeza e tokenizador são definidos pela própria transformação: substituição, minúsculas e divisão em termos.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0478"
+        },
+        {
+          "ref": "M2425V2_P_CLEAN"
+        },
+        {
+          "ref": "M2425V2_P_TOKENIZER"
+        },
+        {
+          "ref": "M2425V2_P_PREP"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0485",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0485",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Limpeza e tokenizador são definidos pela própria transformação: substituição, minúsculas e divisão em termos.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0478"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_CLEAN"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_TOKENIZER"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_PREP"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0478",
+      "F16"
+    ],
+    "new_pair": [
+      "F0485",
+      "F16"
+    ],
+    "historical": {
+      "unit": "F0478",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "As duas rotinas primárias consultadas sustentam essas operações. O código usa classes de caracteres Unicode, preservando alfanuméricos/sublinhado/espaços na limpeza; tokenização separa os termos.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0478"
+        },
+        {
+          "ref": "M2425V2_P_CLEAN"
+        },
+        {
+          "ref": "M2425V2_P_TOKENIZER"
+        },
+        {
+          "ref": "M2425V2_P_PREP"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0485",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0485",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "As duas rotinas primárias consultadas sustentam essas operações. O código usa classes de caracteres Unicode, preservando alfanuméricos/sublinhado/espaços na limpeza; tokenização separa os termos.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0478"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_CLEAN"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_TOKENIZER"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_PREP"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0479",
+      "F12"
+    ],
+    "new_pair": [
+      "F0486",
+      "F12"
+    ],
+    "historical": {
+      "unit": "F0479",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Redução morfológica é explicada imediatamente como regras linguísticas para reduzir variantes à forma contada; lista de exclusão tem papel explícito.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0479"
+        },
+        {
+          "ref": "M2425V2_P_STEM_OPTIONS"
+        },
+        {
+          "ref": "M2425V2_P_PREP"
+        },
+        {
+          "ref": "M2425V2_P_OPTIONS"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0486",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0486",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Redução morfológica é explicada imediatamente como regras linguísticas para reduzir variantes à forma contada; lista de exclusão tem papel explícito.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0479"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_STEM_OPTIONS"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_PREP"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_OPTIONS"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0479",
+      "F16"
+    ],
+    "new_pair": [
+      "F0486",
+      "F16"
+    ],
+    "historical": {
+      "unit": "F0479",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "As opções realmente controlam stopwords e stemmer. O texto é condicional e não inventa idioma histórico. Não se exige expor as regras internas completas de cada idioma neste argumento.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0479"
+        },
+        {
+          "ref": "M2425V2_P_STEM_OPTIONS"
+        },
+        {
+          "ref": "M2425V2_P_PREP"
+        },
+        {
+          "ref": "M2425V2_P_OPTIONS"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0486",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0486",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "As opções realmente controlam stopwords e stemmer. O texto é condicional e não inventa idioma histórico. Não se exige expor as regras internas completas de cada idioma neste argumento.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0479"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_STEM_OPTIONS"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_PREP"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_OPTIONS"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0480",
+      "F12"
+    ],
+    "new_pair": [
+      "F0487",
+      "F12"
+    ],
+    "historical": {
+      "unit": "F0480",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Hash é apresentado como transformação determinística termo→inteiro; índice e peso têm os papéis explicitados.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0480"
+        },
+        {
+          "ref": "M2425V2_P_WEIGHT"
+        },
+        {
+          "ref": "M2425V2_U_F0485"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0487",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0487",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Hash é apresentado como transformação determinística termo→inteiro; índice e peso têm os papéis explicitados.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0480"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_WEIGHT"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0485"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0480",
+      "F16"
+    ],
+    "new_pair": [
+      "F0487",
+      "F16"
+    ],
+    "historical": {
+      "unit": "F0480",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "abs(mmh3.hash(token)) corresponde à implementação. Peso documental é definido pela fórmula em F0485. Não há alegação de índices sequenciais reais nem de ausência de colisões.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0480"
+        },
+        {
+          "ref": "M2425V2_P_WEIGHT"
+        },
+        {
+          "ref": "M2425V2_U_F0485"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0487",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0487",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "abs(mmh3.hash(token)) corresponde à implementação. Peso documental é definido pela fórmula em F0492. Não há alegação de índices sequenciais reais nem de ausência de colisões.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0480"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_WEIGHT"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0485"
+        }
+      ]
+    },
+    "reason_id_transpositions": [
+      {
+        "old": "F0485",
+        "new": "F0492"
+      }
+    ]
+  },
+  {
+    "old_pair": [
+      "F0481",
+      "F12"
+    ],
+    "new_pair": [
+      "F0488",
+      "F12"
+    ],
+    "historical": {
+      "unit": "F0481",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Essa chave retoma o inteiro de hash; coordenada semântica é contrastada com a representação de embedding já preparada.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0481"
+        },
+        {
+          "ref": "M2425V2_U_F0480"
+        },
+        {
+          "ref": "M2425V2_P_WEIGHT"
+        },
+        {
+          "ref": "M2425V2_U_F0440"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0488",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0488",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Essa chave retoma o inteiro de hash; coordenada semântica é contrastada com a representação de embedding já preparada.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0481"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0480"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_WEIGHT"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0440"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0481",
+      "F16"
+    ],
+    "new_pair": [
+      "F0488",
+      "F16"
+    ],
+    "historical": {
+      "unit": "F0481",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "A diferença é recuperável do cálculo por hash; não se atribui aprendizado semântico ao índice lexical.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0481"
+        },
+        {
+          "ref": "M2425V2_U_F0480"
+        },
+        {
+          "ref": "M2425V2_P_WEIGHT"
+        },
+        {
+          "ref": "M2425V2_U_F0440"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0488",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0488",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "A diferença é recuperável do cálculo por hash; não se atribui aprendizado semântico ao índice lexical.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0481"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0480"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_WEIGHT"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0440"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0482",
+      "F12"
+    ],
+    "new_pair": [
+      "F0489",
+      "F12"
+    ],
+    "historical": {
+      "unit": "F0482",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Versão/idioma/opções/servidor histórico delimitam o alcance da inspeção presente, sem sigla nova.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0482"
+        },
+        {
+          "ref": "M2425V2_U_F0478"
+        },
+        {
+          "ref": "M2425V2_U_F0479"
+        },
+        {
+          "ref": "M2425V2_P_OPTIONS"
+        },
+        {
+          "ref": "M2425V2_P_SPARSE"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0489",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0489",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Versão/idioma/opções/servidor histórico delimitam o alcance da inspeção presente, sem sigla nova.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0482"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0478"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0479"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_OPTIONS"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_SPARSE"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0482",
+      "F16"
+    ],
+    "new_pair": [
+      "F0489",
+      "F16"
+    ],
+    "historical": {
+      "unit": "F0482",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Não promove default de biblioteca ou possibilidade pública a configuração efetivamente usada; é uma fronteira material corretamente preservada.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0482"
+        },
+        {
+          "ref": "M2425V2_U_F0478"
+        },
+        {
+          "ref": "M2425V2_U_F0479"
+        },
+        {
+          "ref": "M2425V2_P_OPTIONS"
+        },
+        {
+          "ref": "M2425V2_P_SPARSE"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0489",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0489",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Não promove default de biblioteca ou possibilidade pública a configuração efetivamente usada; é uma fronteira material corretamente preservada.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0482"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0478"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0479"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_OPTIONS"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_SPARSE"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0483",
+      "F12"
+    ],
+    "new_pair": [
+      "F0490",
+      "F12"
+    ],
+    "historical": {
+      "unit": "F0483",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Vocabulário, contagens e pares índice/valor têm correspondência explícita no exemplo e no objeto.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0483"
+        },
+        {
+          "ref": "M2425V2_U_F0480"
+        },
+        {
+          "ref": "M2425V2_U_F0484"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0490",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0490",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Vocabulário, contagens e pares índice/valor têm correspondência explícita no exemplo e no objeto.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0483"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0480"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0484"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0483",
+      "F16"
+    ],
+    "new_pair": [
+      "F0490",
+      "F16"
+    ],
+    "historical": {
+      "unit": "F0483",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Recontagem: tubo/pvc/100 presentes, 75 ausente; vetor (1,1,1,0) vira índices 0/1/2 e valores unitários. Nenhum resultado real é alegado.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0483"
+        },
+        {
+          "ref": "M2425V2_U_F0480"
+        },
+        {
+          "ref": "M2425V2_U_F0484"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0490",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0490",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Recontagem: tubo/pvc/100 presentes, 75 ausente; vetor (1,1,1,0) vira índices 0/1/2 e valores unitários. Nenhum resultado real é alegado.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0483"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0480"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0484"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0484",
+      "F12"
+    ],
+    "new_pair": [
+      "F0491",
+      "F12"
+    ],
+    "historical": {
+      "unit": "F0484",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "BM25 já foi definido na primeira frase da fala; a negação não é mais o primeiro contato conceitual do percurso oral.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0484"
+        },
+        {
+          "ref": "M2425V2_U_F0475"
+        },
+        {
+          "ref": "M2425V2_U_F0480"
+        },
+        {
+          "ref": "M2425V2_U_F0483"
+        },
+        {
+          "ref": "M2425V2_P_WEIGHT"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0491",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0491",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "BM25 já foi definido na primeira frase da fala; a negação não é mais o primeiro contato conceitual do percurso oral.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0484"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0475"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0480"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0483"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_WEIGHT"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0484",
+      "F16"
+    ],
+    "new_pair": [
+      "F0491",
+      "F16"
+    ],
+    "historical": {
+      "unit": "F0484",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Distingue hash real e peso calculado de uma convenção estrutural didática, necessária à correta leitura da figura.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0484"
+        },
+        {
+          "ref": "M2425V2_U_F0475"
+        },
+        {
+          "ref": "M2425V2_U_F0480"
+        },
+        {
+          "ref": "M2425V2_U_F0483"
+        },
+        {
+          "ref": "M2425V2_P_WEIGHT"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0491",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0491",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Distingue hash real e peso calculado de uma convenção estrutural didática, necessária à correta leitura da figura.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0484"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0475"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0480"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0483"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_WEIGHT"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0485",
+      "F12"
+    ],
+    "new_pair": [
+      "F0492",
+      "F12"
+    ],
+    "historical": {
+      "unit": "F0485",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "f,L,a,b,L₀ recebem definição; termos preparados têm agora a preparação explicada em F0476–F0479.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0485"
+        },
+        {
+          "ref": "M2425V2_P_WEIGHT"
+        },
+        {
+          "ref": "M2425V2_P_OPTIONS"
+        },
+        {
+          "ref": "M2425V2_U_F0478"
+        },
+        {
+          "ref": "M2425V2_U_F0479"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0492",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0492",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "f,L,a,b,L₀ recebem definição; termos preparados têm agora a preparação explicada em F0483–F0486.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0485"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_WEIGHT"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_OPTIONS"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0478"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0479"
+        }
+      ]
+    },
+    "reason_id_transpositions": [
+      {
+        "old": "F0476",
+        "new": "F0483"
+      },
+      {
+        "old": "F0479",
+        "new": "F0486"
+      }
+    ]
+  },
+  {
+    "old_pair": [
+      "F0485",
+      "F16"
+    ],
+    "new_pair": [
+      "F0492",
+      "F16"
+    ],
+    "historical": {
+      "unit": "F0485",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Parcela corresponde à implementação; a renomeia k de saturação e não é confundido com contagem de candidatos. Teoria e parâmetro histórico permanecem distintos.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0485"
+        },
+        {
+          "ref": "M2425V2_P_WEIGHT"
+        },
+        {
+          "ref": "M2425V2_P_OPTIONS"
+        },
+        {
+          "ref": "M2425V2_U_F0478"
+        },
+        {
+          "ref": "M2425V2_U_F0479"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0492",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0492",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Parcela corresponde à implementação; a renomeia k de saturação e não é confundido com contagem de candidatos. Teoria e parâmetro histórico permanecem distintos.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0485"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_WEIGHT"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_OPTIONS"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0478"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0479"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0486",
+      "F12"
+    ],
+    "new_pair": [
+      "F0493",
+      "F12"
+    ],
+    "historical": {
+      "unit": "F0486",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "a,L,L₀ e ocorrência foram preparados na frase anterior e no objeto.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0486"
+        },
+        {
+          "ref": "M2425V2_U_F0485"
+        },
+        {
+          "ref": "M2425V2_P_WEIGHT"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0493",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0493",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "a,L,L₀ e ocorrência foram preparados na frase anterior e no objeto.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0486"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0485"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_WEIGHT"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0486",
+      "F16"
+    ],
+    "new_pair": [
+      "F0493",
+      "F16"
+    ],
+    "historical": {
+      "unit": "F0486",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Cálculos refeitos: com a=1,2 e L=L₀, f=1 dá 1 e f=2 dá 1,375; a comparação é exclusivamente a esse exemplo.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0486"
+        },
+        {
+          "ref": "M2425V2_U_F0485"
+        },
+        {
+          "ref": "M2425V2_P_WEIGHT"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0493",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0493",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Cálculos refeitos: com a=1,2 e L=L₀, f=1 dá 1 e f=2 dá 1,375; a comparação é exclusivamente a esse exemplo.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0486"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0485"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_WEIGHT"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0487",
+      "F12"
+    ],
+    "new_pair": [
+      "F0494",
+      "F12"
+    ],
+    "historical": {
+      "unit": "F0487",
+      "criterion": "F12",
+      "status": "NA",
+      "reason": "Rótulo de estatuto em linguagem ordinária; não introduz sigla, símbolo ou termo técnico a definir.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0487"
+        },
+        {
+          "ref": "M2425V2_U_F0486"
+        }
+      ],
+      "na_condition": "Não há sigla, símbolo, notação, termo técnico ou identificador cuja interpretação dependa de definição."
+    },
+    "target_before": {
+      "unit": "F0494",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0494",
+      "criterion": "F12",
+      "status": "NA",
+      "reason": "Rótulo de estatuto em linguagem ordinária; não introduz sigla, símbolo ou termo técnico a definir.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0487"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0486"
+        }
+      ],
+      "na_condition": "Não há sigla, símbolo, notação, termo técnico ou identificador cuja interpretação dependa de definição."
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0487",
+      "F16"
+    ],
+    "new_pair": [
+      "F0494",
+      "F16"
+    ],
+    "historical": {
+      "unit": "F0487",
+      "criterion": "F16",
+      "status": "NA",
+      "reason": "Só classifica a proveniência estipulada das contas, sem descrever um mecanismo.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0487"
+        },
+        {
+          "ref": "M2425V2_U_F0486"
+        }
+      ],
+      "na_condition": "Não há descrição material de método, ferramenta, transformação ou procedimento."
+    },
+    "target_before": {
+      "unit": "F0494",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0494",
+      "criterion": "F16",
+      "status": "NA",
+      "reason": "Só classifica a proveniência estipulada das contas, sem descrever um mecanismo.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0487"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0486"
+        }
+      ],
+      "na_condition": "Não há descrição material de método, ferramenta, transformação ou procedimento."
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0488",
+      "F12"
+    ],
+    "new_pair": [
+      "F0495",
+      "F12"
+    ],
+    "historical": {
+      "unit": "F0488",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Consulta/índices/termos/peso já foram definidos antes de usar os únicos com peso um.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0488"
+        },
+        {
+          "ref": "M2425V2_P_QUERY"
+        },
+        {
+          "ref": "M2425V2_U_F0480"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0495",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0495",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Consulta/índices/termos/peso já foram definidos antes de usar os únicos com peso um.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0488"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_QUERY"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0480"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0488",
+      "F16"
+    ],
+    "new_pair": [
+      "F0495",
+      "F16"
+    ],
+    "historical": {
+      "unit": "F0488",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "query_embed usa conjunto de IDs e valores unitários; a frequência da consulta não é promovida a peso documental.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0488"
+        },
+        {
+          "ref": "M2425V2_P_QUERY"
+        },
+        {
+          "ref": "M2425V2_U_F0480"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0495",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0495",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "query_embed usa conjunto de IDs e valores unitários; a frequência da consulta não é promovida a peso documental.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0488"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_QUERY"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0480"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0489",
+      "F12"
+    ],
+    "new_pair": [
+      "F0496",
+      "F12"
+    ],
+    "historical": {
+      "unit": "F0489",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Define frequência documental e a distingue da contagem dentro de um documento antes de introduzir IDF.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0489"
+        },
+        {
+          "ref": "M2425V2_P_DF"
+        },
+        {
+          "ref": "M2425V2_U_F0490"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0496",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0496",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Define frequência documental e a distingue da contagem dentro de um documento antes de introduzir IDF.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0489"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_DF"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0490"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0489",
+      "F16"
+    ],
+    "new_pair": [
+      "F0496",
+      "F16"
+    ],
+    "historical": {
+      "unit": "F0489",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "O leitor consegue contar documentos que contêm o termo, em vez de somar suas repetições. A fonte primária faz essa distinção.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0489"
+        },
+        {
+          "ref": "M2425V2_P_DF"
+        },
+        {
+          "ref": "M2425V2_U_F0490"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0496",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0496",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "O leitor consegue contar documentos que contêm o termo, em vez de somar suas repetições. A fonte primária faz essa distinção.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0489"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_DF"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0490"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0490",
+      "F12"
+    ],
+    "new_pair": [
+      "F0497",
+      "F12"
+    ],
+    "historical": {
+      "unit": "F0490",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "IDF recebe expansão em português e efeito operacional imediatamente depois de df.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0490"
+        },
+        {
+          "ref": "M2425V2_P_IDF"
+        },
+        {
+          "ref": "M2425V2_U_F0489"
+        },
+        {
+          "ref": "M2425V2_U_F0494"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0497",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0497",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "IDF recebe expansão em português e efeito operacional imediatamente depois de df.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0490"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_IDF"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0489"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0494"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0490",
+      "F16"
+    ],
+    "new_pair": [
+      "F0497",
+      "F16"
+    ],
+    "historical": {
+      "unit": "F0490",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Explica a direção do fator: termos menos presentes em documentos recebem peso maior, preparando o produto do escore em F0494.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0490"
+        },
+        {
+          "ref": "M2425V2_P_IDF"
+        },
+        {
+          "ref": "M2425V2_U_F0489"
+        },
+        {
+          "ref": "M2425V2_U_F0494"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0497",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0497",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Explica a direção do fator: termos menos presentes em documentos recebem peso maior, preparando o produto do escore em F0501.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0490"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_IDF"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0489"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0494"
+        }
+      ]
+    },
+    "reason_id_transpositions": [
+      {
+        "old": "F0494",
+        "new": "F0501"
+      }
+    ]
+  },
+  {
+    "old_pair": [
+      "F0491",
+      "F12"
+    ],
+    "new_pair": [
+      "F0498",
+      "F12"
+    ],
+    "historical": {
+      "unit": "F0491",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "N e df são definidos na própria frase; log₁₀ usa notação matemática básica e base explícita. Considera-se termo presente na coleção, como nas frases e exemplos adjacentes.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0491"
+        },
+        {
+          "ref": "M2425V2_P_IDF"
+        },
+        {
+          "ref": "M2425V2_U_F0489"
+        },
+        {
+          "ref": "M2425V2_U_F0490"
+        },
+        {
+          "ref": "M2425V2_U_F0492"
+        },
+        {
+          "ref": "M2425V2_U_F0493"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0498",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0498",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "N e df são definidos na própria frase; log₁₀ usa notação matemática básica e base explícita. Considera-se termo presente na coleção, como nas frases e exemplos adjacentes.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0491"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_IDF"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0489"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0490"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0492"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0493"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0491",
+      "F16"
+    ],
+    "new_pair": [
+      "F0498",
+      "F16"
+    ],
+    "historical": {
+      "unit": "F0491",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Fórmula didática corresponde à definição de Manning e é expressamente afastada da fórmula histórica Qdrant em F0493. O domínio do log requer N>0 e df>0; exemplo usa 1≤df≤N e não promete tratamento de termos ausentes.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0491"
+        },
+        {
+          "ref": "M2425V2_P_IDF"
+        },
+        {
+          "ref": "M2425V2_U_F0489"
+        },
+        {
+          "ref": "M2425V2_U_F0490"
+        },
+        {
+          "ref": "M2425V2_U_F0492"
+        },
+        {
+          "ref": "M2425V2_U_F0493"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0498",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0498",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Fórmula didática corresponde à definição de Manning e é expressamente afastada da fórmula histórica Qdrant em F0500. O domínio do log requer N>0 e df>0; exemplo usa 1≤df≤N e não promete tratamento de termos ausentes.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0491"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_IDF"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0489"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0490"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0492"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0493"
+        }
+      ]
+    },
+    "reason_id_transpositions": [
+      {
+        "old": "F0493",
+        "new": "F0500"
+      }
+    ]
+  },
+  {
+    "old_pair": [
+      "F0492",
+      "F12"
+    ],
+    "new_pair": [
+      "F0499",
+      "F12"
+    ],
+    "historical": {
+      "unit": "F0492",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Cem documentos e número dos que contêm o termo fixam N e df; todos refere-se unicamente aos cem documentos do exemplo.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0492"
+        },
+        {
+          "ref": "M2425V2_U_F0491"
+        },
+        {
+          "ref": "M2425V2_P_IDF"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0499",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0499",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Cem documentos e número dos que contêm o termo fixam N e df; todos refere-se unicamente aos cem documentos do exemplo.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0492"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0491"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_IDF"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0492",
+      "F16"
+    ],
+    "new_pair": [
+      "F0499",
+      "F16"
+    ],
+    "historical": {
+      "unit": "F0492",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Contas executadas: log10(100/10)=1 e log10(100/100)=0. Caso comum e caso raro tornam o efeito interpretável, sem medição histórica.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0492"
+        },
+        {
+          "ref": "M2425V2_U_F0491"
+        },
+        {
+          "ref": "M2425V2_P_IDF"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0499",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0499",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Contas executadas: log10(100/10)=1 e log10(100/100)=0. Caso comum e caso raro tornam o efeito interpretável, sem medição histórica.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0492"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0491"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_IDF"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0493",
+      "F12"
+    ],
+    "new_pair": [
+      "F0500",
+      "F12"
+    ],
+    "historical": {
+      "unit": "F0493",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Livro, fórmula e configuração histórica têm antecedentes inequívocos nas frases anteriores.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0493"
+        },
+        {
+          "ref": "M2425V2_U_F0491"
+        },
+        {
+          "ref": "M2425V2_U_F0492"
+        },
+        {
+          "ref": "M2425V2_P_INDEX"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0500",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0500",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Livro, fórmula e configuração histórica têm antecedentes inequívocos nas frases anteriores.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0493"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0491"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0492"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_INDEX"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0493",
+      "F16"
+    ],
+    "new_pair": [
+      "F0500",
+      "F16"
+    ],
+    "historical": {
+      "unit": "F0493",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "A ressalva mantém o exemplo de Manning distinto do servidor; não se presume que Qdrant use a mesma forma de IDF.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0493"
+        },
+        {
+          "ref": "M2425V2_U_F0491"
+        },
+        {
+          "ref": "M2425V2_U_F0492"
+        },
+        {
+          "ref": "M2425V2_P_INDEX"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0500",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0500",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "A ressalva mantém o exemplo de Manning distinto do servidor; não se presume que Qdrant use a mesma forma de IDF.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0493"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0491"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0492"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_INDEX"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0494",
+      "F12"
+    ],
+    "new_pair": [
+      "F0501",
+      "F12"
+    ],
+    "historical": {
+      "unit": "F0494",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Termos coincidentes, parcela documental e IDF foram definidos e exemplificados antes da combinação.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0494"
+        },
+        {
+          "ref": "M2425V2_P_BM25"
+        },
+        {
+          "ref": "M2425V2_U_F0485"
+        },
+        {
+          "ref": "M2425V2_U_F0488"
+        },
+        {
+          "ref": "M2425V2_U_F0489"
+        },
+        {
+          "ref": "M2425V2_U_F0490"
+        },
+        {
+          "ref": "M2425V2_U_F0495"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0501",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0501",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Termos coincidentes, parcela documental e IDF foram definidos e exemplificados antes da combinação.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0494"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_BM25"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0485"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0488"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0489"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0490"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0495"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0494",
+      "F16"
+    ],
+    "new_pair": [
+      "F0501",
+      "F16"
+    ],
+    "historical": {
+      "unit": "F0494",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Reconstitui soma de contribuições e multiplicação peso documental×IDF, como a implementação documenta; a qualificação seguinte impede promover isso a configuração histórica observada.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0494"
+        },
+        {
+          "ref": "M2425V2_P_BM25"
+        },
+        {
+          "ref": "M2425V2_U_F0485"
+        },
+        {
+          "ref": "M2425V2_U_F0488"
+        },
+        {
+          "ref": "M2425V2_U_F0489"
+        },
+        {
+          "ref": "M2425V2_U_F0490"
+        },
+        {
+          "ref": "M2425V2_U_F0495"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0501",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0501",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Reconstitui soma de contribuições e multiplicação peso documental×IDF, como a implementação documenta; a qualificação seguinte impede promover isso a configuração histórica observada.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0494"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_BM25"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0485"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0488"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0489"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0490"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0495"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0495",
+      "F12"
+    ],
+    "new_pair": [
+      "F0502",
+      "F12"
+    ],
+    "historical": {
+      "unit": "F0495",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Modificador retoma o IDF no servidor; a ausência de declaração no construtor é específica e verificável.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0495"
+        },
+        {
+          "ref": "M2425V2_P_INDEX"
+        },
+        {
+          "ref": "M2425V2_P_BM25"
+        },
+        {
+          "ref": "M2425V2_U_F0494"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0502",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0502",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Modificador retoma o IDF no servidor; a ausência de declaração no construtor é específica e verificável.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0495"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_INDEX"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_BM25"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0494"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0495",
+      "F16"
+    ],
+    "new_pair": [
+      "F0502",
+      "F16"
+    ],
+    "historical": {
+      "unit": "F0495",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "A leitura do construtor confirma que não declara modifier. A conclusão correta é não afirmar atividade histórica, e não declarar desativação. Parcela documental não vira escore completo.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0495"
+        },
+        {
+          "ref": "M2425V2_P_INDEX"
+        },
+        {
+          "ref": "M2425V2_P_BM25"
+        },
+        {
+          "ref": "M2425V2_U_F0494"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0502",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0502",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "A leitura do construtor confirma que não declara modifier. A conclusão correta é não afirmar atividade histórica, e não declarar desativação. Parcela documental não vira escore completo.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0495"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_INDEX"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_BM25"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0494"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0496",
+      "F12"
+    ],
+    "new_pair": [
+      "F0503",
+      "F12"
+    ],
+    "historical": {
+      "unit": "F0496",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Qdrant/bm25 já aparece como dependência e modelo lexical no percurso explicado.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0496"
+        },
+        {
+          "ref": "M2425V2_P_SPARSE"
+        },
+        {
+          "ref": "M2425V2_U_F0482"
+        },
+        {
+          "ref": "M2425V2_U_F0495"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0503",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0503",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Qdrant/bm25 já aparece como dependência e modelo lexical no percurso explicado.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0496"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_SPARSE"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0482"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0495"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "F0496",
+      "F16"
+    ],
+    "new_pair": [
+      "F0503",
+      "F16"
+    ],
+    "historical": {
+      "unit": "F0496",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "O nome é associado à dependência configurada no código, sem ser usado como certificado de configuração integral.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0496"
+        },
+        {
+          "ref": "M2425V2_P_SPARSE"
+        },
+        {
+          "ref": "M2425V2_U_F0482"
+        },
+        {
+          "ref": "M2425V2_U_F0495"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "F0503",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "F0503",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "O nome é associado à dependência configurada no código, sem ser usado como certificado de configuração integral.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0496"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_SPARSE"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0482"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0495"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "S0140",
+      "S02"
+    ],
+    "new_pair": [
+      "S0140",
+      "S02"
+    ],
+    "historical": {
+      "unit": "S0140",
+      "criterion": "S02",
+      "status": "PASS",
+      "reason": "Figura e fala agora permitem acompanhar texto, função do codificador, posição pública de leitura EOS/última camada, vetor e comparação. O cálculo sintético é interpretado sem virar geração real. A ponte verbal adicional é proporcional; não exige um vetor medido.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0440"
+        },
+        {
+          "ref": "M2425V2_U_F0441"
+        },
+        {
+          "ref": "M2425V2_U_F0442"
+        },
+        {
+          "ref": "M2425V2_U_F0443"
+        },
+        {
+          "ref": "M2425V2_U_F0445"
+        },
+        {
+          "ref": "M2425V2_U_F0446"
+        },
+        {
+          "ref": "M2425V2_U_F0447"
+        },
+        {
+          "ref": "M2425V2_P_EOS"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "S0140",
+      "criterion": "S02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "S0140",
+      "criterion": "S02",
+      "status": "PASS",
+      "reason": "Figura e fala agora permitem acompanhar texto, função do codificador, posição pública de leitura EOS/última camada, vetor e comparação. O cálculo sintético é interpretado sem virar geração real. A ponte verbal adicional é proporcional; não exige um vetor medido.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0440"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0441"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0442"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0443"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0445"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0446"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0447"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_P_EOS"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  },
+  {
+    "old_pair": [
+      "S0146",
+      "S02"
+    ],
+    "new_pair": [
+      "S0146",
+      "S02"
+    ],
+    "historical": {
+      "unit": "S0146",
+      "criterion": "S02",
+      "status": "PASS",
+      "reason": "Abertura define BM25; preparo liga texto a termos, hash e pesos. Os exemplos esparso e documental continuam reconstruíveis. df/IDF, raridade e combinação do escore são explicados, preservando a fronteira histórica. Não é necessário exemplificar cada regra linguística.",
+      "anchors": [
+        {
+          "ref": "M2425V2_U_F0475"
+        },
+        {
+          "ref": "M2425V2_U_F0476"
+        },
+        {
+          "ref": "M2425V2_U_F0477"
+        },
+        {
+          "ref": "M2425V2_U_F0478"
+        },
+        {
+          "ref": "M2425V2_U_F0479"
+        },
+        {
+          "ref": "M2425V2_U_F0480"
+        },
+        {
+          "ref": "M2425V2_U_F0483"
+        },
+        {
+          "ref": "M2425V2_U_F0485"
+        },
+        {
+          "ref": "M2425V2_U_F0489"
+        },
+        {
+          "ref": "M2425V2_U_F0490"
+        },
+        {
+          "ref": "M2425V2_U_F0491"
+        },
+        {
+          "ref": "M2425V2_U_F0492"
+        },
+        {
+          "ref": "M2425V2_U_F0494"
+        },
+        {
+          "ref": "M2425V2_U_F0495"
+        }
+      ]
+    },
+    "target_before": {
+      "unit": "S0146",
+      "criterion": "S02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    "proposed": {
+      "unit": "S0146",
+      "criterion": "S02",
+      "status": "PASS",
+      "reason": "Abertura define BM25; preparo liga texto a termos, hash e pesos. Os exemplos esparso e documental continuam reconstruíveis. df/IDF, raridade e combinação do escore são explicados, preservando a fronteira histórica. Não é necessário exemplificar cada regra linguística.",
+      "anchors": [
+        {
+          "ref": "M2425V6_FROM_V4_U_F0475"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0476"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0477"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0478"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0479"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0480"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0483"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0485"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0489"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0490"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0491"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0492"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0494"
+        },
+        {
+          "ref": "M2425V6_FROM_V4_U_F0495"
+        }
+      ]
+    },
+    "reason_id_transpositions": []
+  }
+]

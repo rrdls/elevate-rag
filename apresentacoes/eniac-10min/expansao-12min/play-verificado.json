@@ -1,0 +1,58 @@
+{
+  "recorded_at": "2026-10-17T20:07:59.723Z",
+  "state": "PLAY_INSERTION_SEQUENCE_VERIFIED",
+  "projectId": "20261015231124-eniac-sinapi-vers-o-replanejada-h53x",
+  "requested": "http://127.0.0.1:4311/project/20261015231124-eniac-sinapi-vers-o-replanejada-h53x?slide=3&mode=play",
+  "actual": "http://127.0.0.1:4311/project/20261015231124-eniac-sinapi-vers-o-replanejada-h53x?slide=3&mode=play",
+  "sequence": [
+    3,
+    4,
+    5,
+    6
+  ],
+  "traversed": [
+    {
+      "index": 3,
+      "counter": "3 / 13",
+      "alt": "O mesmo tubo, condições diferentes",
+      "src": "http://127.0.0.1:4311/api/files/20261015231124-eniac-sinapi-vers-o-replanejada-h53x/03.png?t=1792108036056",
+      "naturalWidth": 1672,
+      "naturalHeight": 941,
+      "complete": true
+    },
+    {
+      "index": 4,
+      "counter": "4 / 13",
+      "alt": "Textos de custos: classificar e estruturar",
+      "src": "http://127.0.0.1:4311/api/files/20261015231124-eniac-sinapi-vers-o-replanejada-h53x/04.png?t=1792267351710",
+      "naturalWidth": 1672,
+      "naturalHeight": 941,
+      "complete": true,
+      "screenshot": "play-tela-4.png",
+      "screenshot_sha256": "45cf9449222bf08e6dbee8c581aa6dfee9e5ff3c447fe778db37dabc502dbcad"
+    },
+    {
+      "index": 5,
+      "counter": "5 / 13",
+      "alt": "Grafos com modelos de linguagem: qual tarefa?",
+      "src": "http://127.0.0.1:4311/api/files/20261015231124-eniac-sinapi-vers-o-replanejada-h53x/05.png?t=1792267350961",
+      "naturalWidth": 1672,
+      "naturalHeight": 941,
+      "complete": true,
+      "screenshot": "play-tela-5.png",
+      "screenshot_sha256": "4b4f1c317525bbb5ca974052a273a884300c34c2475f5c61611a9fad2eaf40ec"
+    },
+    {
+      "index": 6,
+      "counter": "6 / 13",
+      "alt": "A ontologia organiza o que será consultado",
+      "src": "http://127.0.0.1:4311/api/files/20261015231124-eniac-sinapi-vers-o-replanejada-h53x/06.png?t=1792107241486",
+      "naturalWidth": 1672,
+      "naturalHeight": 941,
+      "complete": true
+    }
+  ],
+  "errors": [],
+  "inEditorBrowserAvailable": false,
+  "verificationMode": "Independent headless Chromium; not Codex in-editor Browser"
+}

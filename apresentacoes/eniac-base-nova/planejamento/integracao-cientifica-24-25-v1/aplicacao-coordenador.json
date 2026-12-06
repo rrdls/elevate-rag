@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-10-18T03:29:49Z",
+  "reviewer": "/root",
+  "status": "APPLIED_LOCAL_JUDGMENTS_NOT_FULL_SCIENTIFIC_APPROVAL",
+  "original_review_sha256": "742bd4efda101aca2879a8ff71ed941ab43871c5f76bfbb686ada96959483857",
+  "authorized_candidate_sha256": "85c04e3200587ca44a1e2196a32709e5576d0998c2fe342128719994032052f5",
+  "application": "Após leitura do helper, parecer e razões, verify com hash explícito e 16 testes PASS, o coordenador aplicou o diff mecânico de 75 hunks com apply_patch. O SHA-256 do canônico resultante coincidiu exatamente com o candidato autorizado.",
+  "changed_checks": {
+    "PASS": 70,
+    "NA": 4,
+    "total": 74
+  },
+  "after_progress_update": {
+    "review_sha256": "b525905e5fde6420737afaab413cbf72f07f6ba5f70d02aa3294c14fd0c3b8f6",
+    "reason": "progress.py atualizou exclusivamente a atividade/próxima ação depois da aplicação; os julgamentos não foram ampliados.",
+    "global_checks_UNKNOWN": 42196
+  },
+  "gate": {
+    "state": "REJECTED",
+    "pending_diagnostics": 87215,
+    "added_package_errors": 0,
+    "interpretation": "Pendências do registro, não contagem de defeitos científicos demonstrados. Autoria/F21, referências, alertas e revisão global permanecem abertos."
+  },
+  "git_whitespace_check": {
+    "exit_code": 2,
+    "interpretation": "Espaços finais e linhas em branco nas cópias literais de fontes/HTML extraído e no material composto original foram preservados para manter os bytes e hashes consultados. Não se afirma que diff --check global foi limpo; os arquivos de controle/autoria foram conferidos separadamente."
+  },
+  "reproduction_note": "Os testes de pin do pacote são discriminadores pré-aplicação: depois desta aplicação, verify deve recusar a base canônica modificada. Para reproduzir o estado pré-aplicação, usar o snapshot original em cópia isolada; não reverter o canônico nem sobrescrever os recibos estáveis.",
+  "limits": "Figura acompanhada da fala canônica nas telas24/25. Não aprova legenda isolada, PDF autossuficiente, configuração histórica integral, referências ou apresentação completa."
+}

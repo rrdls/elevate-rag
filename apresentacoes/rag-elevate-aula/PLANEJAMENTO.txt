@@ -1,0 +1,326 @@
+REVISÃO DIDÁTICA DOS QUATRO MÓDULOS RAG ELEVATE
+
+Base examinada
+Usei a cópia local da conversa estruturada do ChatGPT e os quatro Markdown originais. Os identificadores [M:n] remetem ao número do módulo e ao índice do bloco de origem, contando a partir de zero no arquivo apresentacoes/rag-elevate-completo/src/content/source.json. As referências “ENIAC” são telas do PDF compacto preservado no projeto. Os módulos têm 20, 15, 25 e 20 minutos. O roteiro longo continua sendo o material de leitura do professor. As observações de duração guiam o ritmo da aula e a divisão entre pontos de passagem e demonstrações que merecem mais tempo.
+
+Padrão a recuperar
+Reli create-html-slides, a biblioteca visual de illustrate-dissertation e os critérios relevantes de write-scientific-text. Comparei os slides renderizados do ENIAC com as duas versões RAG. No ENIAC 4, os três exemplos físicos têm área comparável e as chamadas apontam diretamente para os atributos. O 8 separa setas de sequência e vínculos auxiliares. O 10 distingue classes de instâncias pela composição em dois painéis e identifica o significado das arestas. O 12 leva a mesma entrada de torneira até um resultado concreto. O 17 mantém a indexação em uma faixa separada e faz as buscas convergirem numa fusão visível. Os slides 18, 23, 24 e 25 usam contagens, rankings, estados e escalas comuns para mostrar exatamente onde cada comparação faz diferença. O 30 relaciona achados a pontos do sistema que podem ser inspecionados.
+Usar o canvas 1600 × 900, margens laterais de 56 px e a grade de 8 px do padrão ENIAC como base. Para projeção, reservar 22–26 px para rótulos gráficos e 17–19 px para créditos, com hierarquia tipográfica em Inter e dados técnicos em JetBrains Mono. Usar navy para estrutura, teal para foco e azul quando existir um comparador. Deixar o trajeto de cada seta reconhecível, ligar o rótulo ao elemento certo e comparar distâncias e tamanhos em escala consistente quando houver números. Conferir cada figura na tela inteira, no navegador e na saída para projeção. O critério para a futura produção de imagens é o high solicitado, com revisão da imagem já enquadrada no slide. Nenhuma imagem nova foi produzida nesta revisão.
+A versão de 60 telas oferece bons controles, respostas gráficas imediatas e previsibilidade para conduzir a aula. A integral de 355 preserva mais estados e exemplos, mas separa partes de certas comparações e põe legendas, texto e controles em competição. A cobertura deve ser auditada pelos conceitos e exemplos mapeados neste documento. Na tela, cada quadro precisa levar o professor a uma ação clara, como pedir uma previsão, acompanhar uma transformação ou conferir um resultado.
+
+MÓDULO 1 — LIMITAÇÕES E DESAFIOS DOS LLMS
+1.1 | [1:8,10,12,14] Abrir com a demanda por um assistente técnico. Recriar quatro fontes em grade (Confluence, GitHub, PDFs e banco) e posicionar o desenvolvedor diante do assistente, deixando visível a lacuna de acesso. Apresentar todas as perguntas reais do cenário como exemplos curtos: rollback de pagamentos, autenticação interna, retenção de logs, cancelamento e arquitetura a eventos. Em seguida, alinhar usuário, backend, API do LLM e resposta numa faixa horizontal e perguntar de onde viria a evidência interna.
+1.2 | Fazer a passagem pela origem do conhecimento antes de expor suas limitações.
+1.2.1 | [1:20,22] Começar pelo prefixo “O protocolo HTTP utiliza” e um gráfico de cinco valores hipotéticos, métodos 45%, códigos 25%, conexões 15%, cabeçalhos 10% e outros 5%. Encadear corpus, tokenização, treino e ajuste, modelo pré-treinado, pós-treinamento, inferência. Marcar o limite visual entre preparar o modelo e usá-lo.
+1.2.2 | [1:26,28] Redesenhar rede esquemática com destaque em várias conexões para representar conhecimento distribuído. Ao lado, manter os quatro exemplos REST, ACID, classe Java e TCP, cada um com o tipo de resposta. Indicar parâmetros fixos na inferência convencional.
+1.2.3 | [1:33] Organizar lado a lado registro consultável e geração probabilística. Rotular armazenamento, recuperação, atualização, rastreabilidade, garantia factual e finalidade por linhas alinhadas. A integridade do banco depende dos dados presentes.
+1.3 | [1:38] Apresentar três limites no mesmo conjunto visual. Retomar as três famílias nos exemplos abaixo.
+1.3.1 | [1:42,45] Linha temporal com marcador de data de corte, seguida de três mudanças da API. Preservar /api/v1/orders → /api/v2/orders, API Key → OAuth 2.0, 100 → 500 req/min. Marcar o exemplo como fictício.
+1.3.2 | [1:50–52] Pergunta e configuração YAML payment-service: timeout: 5000ms no mesmo enquadramento. O dado é privado dentro do cenário. Dar ao professor a pergunta “Que parte desse valor o modelo conseguiria inferir sem consultar a fonte?”
+1.3.3 | [1:54,57,59] Recriar a derivação pergunta → duas saídas igualmente plausíveis, distinguindo as saídas com texto de estado. Mostrar a transação fictícia de R$ 150 e apontar a linha enable_automatic_retry() como método inventado. SDK, configuração, referências e regras inventadas são exemplos de alucinação. Conferir que o layout não faz o aluno ler o código inteiro para localizar o erro.
+1.4 | Apresentar a mesma pergunta com evidência disponível durante a inferência.
+1.4.1 | [1:68–69] Quatro entradas com alinhamento comum, instruções, histórico, evidência externa e pergunta. Dar ao conhecimento externo uma subdivisão para documentos, banco e API. Unir as entradas antes do LLM e separar a saída no lado direito. Mostrar que os parâmetros seguem fixos.
+1.4.2 | [1:73–74] Dar a mesma área à rede de parâmetros e ao conjunto documentos/banco. Comparar localização, atualização, rastreabilidade, disponibilidade e dados corporativos em linhas curtas. Usar uma relação explícita entre a fonte externa e o contexto de inferência.
+1.4.3 | [1:78] Recuperar o desenho do playground #10 da primeira versão. Uma pergunta fixa e dois estados acionáveis. Sem documentação, a saída fictícia fala em 30 s e exponential backoff. Com o trecho de v2.1, destacar 5 s, até 3 tentativas, 2 s de intervalo e a exceção de estorno. Manter a possibilidade de copiar o prompt da fonte e manter visível a natureza simulada.
+1.4.4 | [1:82–83] Recriar pergunta e referências como duas entradas do modelo e ligar a evidência à afirmação por traço com legenda própria. Mostrar consistência com o trecho como ação de conferência. Mencionar a possibilidade de erro de interpretação e de uma fonte incorreta.
+1.5 | Fazer a pergunta da base inteira e dividir a resposta em seis pontos de passagem.
+1.5.1 | [1:91,94,98,99] Mostrar a frase do microsserviço com segmentação ilustrativa. Dividir janela de 32.000 em 1.000 instruções, 3.000 histórico, 24.000 documentos, 1.000 pergunta e 3.000 reserva. A área documental corresponde a 75%. Em escala comum, comparar 1.000.000 com 128.000 e 32.000. Manter as cinco fontes 180.000 APIs, 250.000 regras, 120.000 arquitetura, 300.000 manuais e 150.000 procedimentos, em quadro de dados curto.
+1.5.2 | [1:105–110] Deixar a fórmula da entrada/saída com unidades explícitas. Na simulação, usar quatro controles em coluna e dois cartões de custo + economia/redução. Ponto de partida da fonte 100.000 × 1.000 × 30, a US$ 2 por milhão, e seleção de 2.000, chegando a US$ 6.000 vs. 120, redução 98%, economia US$ 5.880. A captura da primeira revisão está em 110.000, um estado do controle. O cálculo didático representa entrada documental, com demais custos descritos na fonte.
+1.5.3 | [1:114,117] Redesenhar duas linhas no mesmo eixo. Prefill aparece antes da marca do primeiro token (TTFT) e decode depois. Usar largura para comparar contextos e pequenos tokens numerados para mostrar geração autorregressiva. Assinalar que o desenho é qualitativo.
+1.5.4 | [1:122,124] A consulta sobre timeout deve ficar fixa no alto. Exibir os documentos de RH, estoque 15 s, pagamento 5 s, logística 30 s, identidade visual e documentação da API de clientes 10 s. Destacar o único trecho que contém a resposta e usar estilo secundário para fontes parecidas ou irrelevantes. Mostrar como conflito e semelhança dificultam encontrar evidência.
+1.5.5 | [1:133,136,162] Redesenhar a curva conceitual com eixo posição e eixo desempenho, deixando explícito o caráter qualitativo. No playground, permutar o mesmo cartão entre início, meio e fim. As outras cartas permanecem comparáveis. A primeira imagem bibliográfica é um gráfico experimental de 20 documentos, aproximadamente 4K tokens, com uma linha de referência closed-book. Se mostrado como resultado empírico, checar pontos, modelo e fonte primária antes de redesenhar. Identificar no rótulo qual figura é conceitual e qual usa os valores experimentais.
+1.5.6 | [1:141] Apresentar capacidade como ganho parcial. Acesso e atualização, custo/latência, ruído/conflito e posição da evidência ocupam linhas próprias. Retomar quando uma janela longa pode bastar.
+1.6 | [1:147,150] Três variações com posições estáveis: LLM isolado, toda a base, base com recuperação seletiva. Redesenhar a terceira mostrando quais cartões passaram pelo recuperador, e dividir visualmente recuperação e geração. Recapitular paramétrico, limites, contexto e orçamento. A segunda imagem bibliográfica [1:164] é uma página do artigo de Lewis com a figura que combina memória paramétrica e não paramétrica. Representar o conceito no M2 com um diagrama próprio. Identificar a referência sem projetar uma captura de página com texto minúsculo. Manter nomenclatura formal de RAG para o módulo seguinte.
+
+MÓDULO 2 — ARQUITETURA RAG
+2.1 | [2:12] Redesenhar memória paramétrica e externa como duas contribuições ao sistema, preservando o papel distinto de cada. Explicitar recuperação sob demanda e resposta contextualizada.
+2.1.1 | [2:15,17,19] Duas faixas com pergunta e resposta alinhadas. Na segunda, mostrar a pergunta chegando ao recuperador e ao prompt, o índice entrando na recuperação e a evidência no prompt. Usar atualização, autorização, rastro e acesso dinâmico como eixos de comparação.
+2.1.2 | Mostrar o papel de busca vetorial opcional e os limites de usar banco vetorial, fine-tuning, ferramenta de busca isolada ou texto colado no prompt como sinônimos de toda a arquitetura. Ressaltar dependência da fonte, permissões e qualidade do fluxo.
+2.2 | [2:27] Reutilizar a mesma sequência R, A e G no exemplo seguinte.
+2.2.1 | [2:36,38] Consulta sobre retry com catálogo de cinco documentos. Manter os nomes e evidências de payment-service.md e payment-retry-policy.md e três alternativas, inventory-service.md, customer-api.md e payment-deployment.md. Destacar dois recuperados na mesma grade.
+2.2.2 | [2:44] Organizar o prompt em instruções, dois trechos identificados e a pergunta. Mostrar a regra de declarar insuficiência de informação no bloco de instruções.
+2.2.3 | [2:49] Montar a resposta com 3 tentativas, 2 s entre tentativas e timeout de 5 s. Permitir localizar o documento por trás de cada afirmação. A pergunta, os trechos e os números passam entre as três telas sem mudar.
+2.2.4 | [2:53] Mesma tarefa, resultados diferentes, lista de referências na busca e resposta sintetizada com fontes no RAG. Preservar o exemplo de consulta por termos.
+2.3 | Mostrar os dois fluxos com frequências de execução distintas.
+2.3.1 | [2:61] Compor a indexação na faixa superior e o caminho da pergunta na inferior, com o índice ancorado no ponto de consulta. Preservar PDFs, Markdown e APIs, processamento, chunking/metadados, índice lexical/vetorial/híbrido e saída com referências. Seguir a separação de faixas do ENIAC 17.
+2.3.2 | [2:65,66,70,72,74] Redesenhar a ingestão como transformação horizontal, identificando responsabilidades de fonte, loader, parser, splitter, metadados, embedding opcional e índice. Em outra composição, alinhar três seções Markdown aos IDs payment-001/002/003 e mostrar o JSON de payment-002 com conteúdo, service, version, section e source. Preservar 5 s, 3 tentativas/2 s e 5 falhas consecutivas.
+2.3.3 | [2:78,80] Redesenhar o diagrama de sequência com cinco raias (usuário, aplicação, retriever, índice, LLM), pareando solicitação e dados retornados. Distinguir preparação do contexto, montagem do prompt e entrega das referências como funções dentro da aplicação.
+2.3.4 | [2:84] Recuperar as cinco etapas do primeiro playground (#22) e usar os payloads do original em área fixa. A pergunta passa por consulta, recuperação, augmentation, geração e entrega. Manter navegação por etapas, estado visível e dados reais do exemplo fictício em cada quadro.
+2.3.5 | [2:87,89] Reservar um quadro para answer_question e outro para index_documents, com as linhas ativas em cada percurso. Manter chamadas, parâmetros e retorno como pseudocódigo conferível a partir dos trechos originais. Identificar as dependências abstratas.
+2.3.6 | [2:92,95] Comparar propósito, gatilho, entrada, saída, ritmo e dependência de latência. Usar v2.1 3 tentativas/2 s → atualização → reindexação → v2.2 5 tentativas/3 s como história visível. O índice disponibiliza a versão atual na próxima consulta.
+2.3.7 | [2:101] Seis pontos de falha no mesmo fluxo: fonte incorreta, ingestão incompleta, fragmentação, documento ausente na recuperação, evidência perdida na montagem e interpretação incorreta. Como no ENIAC 30, separar o que se observa do componente a investigar.
+2.4 | [2:109] Três miniaturas à mesma escala comparando intervenção nos parâmetros, entrada extensa e recuperação seletiva em execução.
+2.4.1 | [2:112–116] Exibir o relato “pagamento aprovado, pedido pendente” junto do JSON esperado PAYMENT_INCONSISTENCY, HIGH, PAYMENTS. O caso demonstra adequação a uma taxonomia operacional.
+2.4.2 | [2:120–122] Recriar documento de arquitetura de 30 páginas + pergunta → análise. Evidenciar que o documento necessário está disponível no momento da tarefa.
+2.4.3 | [2:126–127] Mostrar a escala de 20.000 documentos técnicos, a atualização diária e consultas diversas. Tornar visível a seleção de um subconjunto da coleção por pergunta.
+2.4.4 | [2:129,132] Manter mecanismo, alteração de parâmetros, objetivo, atualização, dependência de recuperação e exemplos. Refazer a arquitetura combinada mostrando evidência recuperada entrando em um LLM adaptado para saída corporativa.
+2.5 | Fazer o aluno escolher uma estratégia antes de apresentar a resposta.
+2.5.1 | [2:139] Usar exemplos curtos para disponibilidade externa, volume, atualização, variabilidade da consulta, evidência e conhecimento especializado.
+2.5.2 | [2:146,152,158] Mostrar desconto de R$ 250 × 0,85 = R$ 212,50 com a função Python. Mostrar saldo do cliente 123 com SQL parametrizado. Contrapor os dois a uma consulta de cancelamento que combina regras, política de cancelamento e estorno. Recriar o fluxo dessas fontes até a síntese. O cenário permite usar uma consulta estruturada dentro de uma arquitetura maior.
+2.5.3 | [2:161] Desenhar uma coluna de decisões e saídas laterais alinhadas, com Sim/Não junto da bifurcação. Manter ordem: determinismo, adaptação de comportamento, necessidade de conhecimento externo, conteúdo pequeno e disponível, recuperação dinâmica.
+2.5.4 | [2:164] Preservar os cinco desafios — 15.000 páginas internas em atualização, contrato de 12 páginas, classificação por taxonomia após prompting insuficiente, cálculo de impostos e centenas de ADRs — com as quatro opções, feedback e justificativas do original. Conduzir um cenário por vez, manter o contador em posição discreta e permitir revisão. Organizar escolhas usando a mesma árvore da tela anterior.
+2.6 | [2:168] Mostrar os seis usos com as perguntas e fontes do original. Engenharia de software (Kafka em pagamentos), atendimento (reembolso), conhecimento corporativo (acesso à produção), jurídico e compliance (cláusulas e responsabilidades), pesquisa (estudos que avaliaram uma metodologia) e DevOps/SRE (circuito de pagamentos aberto). 
+Fechamento | [2:172,178,182,186] Recriar resumo dos dois pipelines como preparação vs. execução com ponto de encontro no índice. A transição apresenta a pergunta de transformar PDFs e Markdown em unidades recuperáveis. Manter Lewis et al. e referências Microsoft como leitura, e usar as prioridades de origem para controlar o tempo.
+
+MÓDULO 3 — PREPARAÇÃO E INDEXAÇÃO
+3.1 | [3:12,14] Redesenhar a trajetória de PDF, Markdown, HTML e JSON até registros consultáveis. Dar a cada etapa uma saída visível, como texto com estrutura, trecho com metadados e vetor. O índice vetorial representa a trajetória em foco. A saída pode alimentar outros tipos de índice.
+3.2 | Contrastar a informação como se apresenta para leitura e como precisa chegar à recuperação.
+3.2.1 | [3:22,24] Dar espaço comparável aos seis grupos de fontes: documentos, repositórios, web, bancos, APIs e armazenamento. Diferenciar carregamento, parsing e documento preparado por saídas, selecionando uma fonte para atravessar a faixa.
+3.2.2 | [3:28,31] Recriar a tabela Payment Service com 5 s, 3 tentativas e 2 s. Da tabela, dois caminhos levam à sequência inadequada de palavras ou à estrutura com pares preservados. Mostrar as dificuldades de PDF, HTML, Markdown, DOCX, código-fonte e OCR em exemplos compactos, com o rótulo da estrutura em risco.
+3.2.3 | [3:38,40,42] Mostrar o documento ACME antes/depois. O conteúdo recuperável mantém o timeout de 5 s. Traços pontilhados levam página 12 e classificação de acesso a metadados. Cabeçalho, URL e rodapé repetitivos ficam marcados como elementos tratados. Adicionar uma comparação curta mostrando a perda do operador de timeout <= 5000ms para timeout 5000ms. Destacar também os riscos de remover indentação de Python, operadores matemáticos e caracteres de endpoints. Mencionar deduplicação, espaços, navegação e codificação.
+3.2.4 | [3:47,49,51] Projetar o JSON payment-001 por grupos de campos e incluir origem, página, versão, seção, departamento, nível de acesso, atualização e referência ao documento conforme os exemplos e a tabela. Mostrar 1.0/30 s e 2.1/5 s com mesma área. Destacar a passagem da versão 2.1 pelo filtro.
+3.3 | Introduzir o conceito de unidade recuperável antes de parametrizar o recorte.
+3.3.1 | [3:59] Recriar documento com três regiões e destinos correspondentes; manter cada região ligada por um trajeto curto ao chunk correspondente.
+3.3.2 | [3:63,65] Fazer a mesma consulta voltar como 100 páginas ou um trecho de timeout. Usar miniaturas alinhadas e uma marca para a localização da evidência. O aluno precisa ver por que granularidade afeta contexto, custo e recuperação.
+3.3.3 | [3:71,73] Mesmo enunciado de retry na origem e nos recortes. Marcar a fronteira que deixa a exceção de estorno no segundo chunk, e mostrar o que falta se só o primeiro for recuperado.
+3.3.4 | [3:80,82,85,87,89,91] Alinhar 2.000 tokens em quatro segmentos iguais de 500 e preservar o estado overlap=0. Usar as três quebras tortas de frase no exemplo textual. Dar foco ao laço do Python que separa por palavras e distinguir as unidades. Preservar vantagens, limitações e previsibilidade de tamanho.
+3.3.5 | [3:95,97,99,102,105] Redesenhar quatro segmentos num eixo comum com início 0, 400, 800, 1200 e 1600 como marcas, indicando 500 por segmento e 100 compartilhados quando há vizinho. Repetir a frase da exceção de estorno nas duas extremidades ilustradas. Mostrar passo = tamanho − overlap, validação 0 ≤ overlap < chunk_size e parada. Recuperar a tela #34, com sliders em palavras, texto original e recortes sincronizados. Manter 12/3 como início e os números 34 palavras, 4 fragmentos e 43 palavras indexadas. Disponibilizar reset e variação até overlap zero.
+3.3.6 | [3:113,117,119,121,123] Deixar visíveis as alternativas seções, parágrafos, frases, palavras e caracteres em ordem de preferência. Recriar a decisão “cabe?” com retorno apenas para o refinamento. Mostrar o Markdown do Payment Service e os três recortes com breadcrumbs desejados. O código com RecursiveCharacterTextSplitter usa 500 e 50 e a lista de separadores da fonte. Separação recursiva por caracteres e preservação estrutural de Markdown têm papéis distintos.
+3.3.7 | [3:132,135,136] Usar seis frases numa sequência legível, com afinidades consecutivas 0,93; 0,38; 0,91; 0,42; 0,89. Marcar as duas fronteiras em 0,38 e 0,42. O fluxo segmenta, gera embeddings, compara pares, corta e agrupa. Explicar o custo, a dependência do modelo e a variação de tamanho usando o mesmo visual.
+3.3.8 | [3:142–145] Redesenhar as grades de chunk pequeno vs. grande no mesmo tamanho, com a mesma área da evidência. Mostrar a resposta de estorno sem e com justificativa de idempotência e risco. Vincular granularidade, contexto, ruído, número de registros e volume para o mesmo Top-K ao caso.
+3.3.9 | [3:148,151,153] Comparar as três estratégias em colunas estáveis: critério, complexidade, custo, estrutura, embeddings e previsibilidade. Manter 300–500 tokens, 10–15% e os metadados sugeridos como ponto de partida a validar com perguntas do domínio. Incluir jurídicos, código, tabelas, manuais e conversas como casos de ajuste.
+3.4 | Ensinar o aluno a ler uma saída vetorial antes de mostrar o espaço ou as fórmulas.
+3.4.1 | [3:159,161] Apresentar a pergunta da senha esquecida com três resultados: redefinir credenciais, criar senhas fortes e timeout. Destacar resposta, assunto relacionado e assunto distante com texto de estado legível.
+3.4.2 | [3:171,173–177] Na primeira tela do mecanismo mostrar “O Payment Service possui timeout de 5 segundos.” → modelo de embeddings → [0,12; −0,34; 0,87; 0,21; −0,15; …]. Dar peso visual à saída, usar monoespaçada e indicar que os valores e o recorte são ilustrativos. A função fθ leva texto a um vetor real de dimensão d. Mostrar o que é uma coordenada antes de introduzir dimensão.
+3.4.3 | [3:181–182] Uma entrada “Serviço de pagamentos”, duas saídas. Sinalizar os segmentos “Serv”, “iço”, “de”, “pagamentos” e os IDs 1253, 394, 278, 8362. Comparar com [0,15; −0,24; 0,93; 0,08; …]. Valores ilustrativos. As duas linhas têm o mesmo início para distinguir sequência de IDs e vetor de dimensão fixa.
+3.4.4 | [3:187–188] Recriar as três frases (“Como recuperar minha senha?”, “Procedimento para redefinir credenciais esquecidas.” e a configuração de timeout) em três cartões antes de mostrar as posições de âncora, positivo e negativo. Dar sentido às setas como objetivo de aproximação/afastamento durante o treino.
+3.4.5 | [3:196,199] Recriar o gráfico 2D com todos os pontos. Grupos: Timeout, Tempo limite, Request timeout. Retry, Nova tentativa, Retentativa. Senha, Credenciais, Autenticação. Ajustar a posição de rótulos e inclinações das chamadas para evitar sobreposição, manter largura e altura comparáveis e dar nomes aos eixos apenas como Dimensão 1 e 2. Rotular o desenho como espaço bidimensional ilustrativo. Explicar a intuição de distância com um par próximo e um distante. Montar uma tela complementar ou rodapé útil com os cinco pares da fonte, incluindo timeout vs. retry moderado e retry vs. férias baixo.
+3.4.6 | [3:204–212] Recriar representações de 3, 384, 768 e 1.536 dimensões com rótulo numérico e reticências visíveis nos vetores abreviados. Explicitar 4 bytes por componente e fórmula N × d × 4. Playground de quantidade de chunks e dimensão com valor por vetor e total. Distinguir 6 KiB por vetor de 6,144 GB para um milhão a 1.536 dimensões. A capacidade de representação depende também de treino, arquitetura e tarefa.
+3.4.7 | [3:217–218] Mesma pergunta de timeout e duas colunas de resultado, vetor ilustrativo [0,21; −0,34; 0,87; …] e texto “O timeout é de 5 segundos”. Manter papéis em indexação, recuperação e geração.
+3.4.8 | [3:224] Dispor indexação e consulta em duas faixas. Mostrar chunks 1–3, o modelo compatível, os vetores já indexados e o vetor da pergunta comparado contra eles. Usar um elemento gráfico comum para dar continuidade à relação de compatibilidade.
+3.4.9 | [3:228–230] Organizar critérios de escolha por requisitos reais (português, domínio e qualidade), operação (dimensão, limite de entrada, custo e latência) e privacidade. Manter exemplos text-embedding-3-small/large, multilingual-e5-small/base e bge-m3, com as modalidades de disponibilização descritas pela fonte.
+3.5 | Apresentar o que muda em cada métrica com o mesmo par de vetores quando possível.
+3.5.1 | [3:240,242,243,248–253] Recriar as três pequenas cenas com mesma origem e comprimento para 0,98, 0 e −1. Manter também 0°, 45°, 90° e 180° com 1, 0,707, 0 e −1. Mostrar a fórmula em quadro separado ou na sequência e calcular A=[1,0], B=[0,8;0,6] com normas unitárias e cosseno 0,8. Vetores não nulos.
+3.5.2 | [3:257,259] Redesenhar A, B, o segmento da distância e os catetos Δx e Δy dentro da mesma escala, com distância euclidiana e sentido de ordenação.
+3.5.3 | [3:264–270] Dispor A=[1,2,3] e B=[4,5,6] com componentes alinhados e mostrar 4 + 10 + 18 = 32. Explicitar dependência das magnitudes e equivalência com cosseno sob normalização.
+3.5.4 | [3:274] Manter a composição do primeiro playground #40. Sliders para ângulo e magnitudes A/B num lado, plano e três resultados na outra. Ponto inicial 35°, A=B=1, valores 0,819 / 0,601 / 0,819. Mostrar distância como segmento entre pontas e etiquetar ordenação. Manter alternância de normalização e propor variar uma magnitude sem variar o ângulo.
+3.5.5 | [3:277–278] Tabela concisa com o que mede, se considera magnitude, intervalo e sentido. Encadear produto escalar = cosseno e distância² = 2 − 2 cosseno no caso unitário, de modo a justificar a equivalência do ranking. Preservar a exigência de métrica compatível com o modelo.
+3.5.6 | [3:283,285,288] Preservar instalação, modelo intfloat/multilingual-e5-small, cinco textos, prefixos de passagem/consulta, normalização e ranking. Na área de aula, mostrar uma entrada, recorte de vetor e os cinco resultados de retry, intervalo, circuit breaker, timeout e recuperação de senha, com scores hipotéticos 0,91/0,86/0,81/0,79/0,72 quando se usar a ilustração original. Separar visualmente a amostra realmente executada em produção, caso se opte por executar. “Pagamento pode ser repetido” e “tentativas” formam o gancho didático.
+3.6 | [3:293,295,297] Recriar registro payment-002 com ID, conteúdo, vetor e metadados em quatro linhas estáveis. Montar em seguida o percurso consulta vetorizada, índice, chunks relevantes, textos/metadados. Pontuar a função de recuperar o conteúdo original ou sua referência para o LLM.
+Fechamento | [3:301,302,305,309,312,315] Redesenhar todo payment-service.md em uma faixa com bifurcação horizontal para Timeout 5 s, Retry 3 tentativas e Circuit Breaker 5 falhas, metadados e fechamento em índice. A prova de fixação mantém perguntas e feedback sobre granularidade, overlap, chunking semântico, cosseno com magnitudes diferentes e compatibilidade entre modelos. Fazer a transição perguntar como decidir quais chunks o recuperador deve trazer. Manter referências e prioridades da fonte.
+
+MÓDULO 4 — RECUPERAÇÃO DE INFORMAÇÕES
+4.1 | Começar com o corpus e perguntar como achar a evidência.
+4.1.1 | [4:14] Redesenhar a arquitetura colocando o recuperador no foco, com índice e metadados chegando pelo lado e Augmentation/Generation em segundo plano. Explicitar a função pergunta → conjunto ordenado de candidatos.
+4.1.2 | [4:22] Montar painel consultável D1–D8 com IDs estáveis para tentativas, intervalo, estorno, timeout, PAY-042, PAY-043, política antiga e Inventory. Manter serviço, versão, status e texto. Continuar usando esses IDs nos exemplos com o corpus do laboratório.
+4.2 | Evidenciar correspondência exata, seleção de candidatos e ordenação antes da equação.
+4.2.1 | [4:29] Mesa de comparação da consulta “Payment Service timeout” com A, B e C. Destacar correspondência total no Payment, parcial no Inventory e nenhuma na recuperação de senha.
+4.2.2 | [4:38,40] Recriar o mini-índice invertido com os três documentos do exemplo. Usar a linha timeout → D1, D3 para conduzir a aula. Dar identidade própria ao mini-corpus para evitar confundir seus IDs com D1–D8. Desenhar o caminho consulta, termos, candidatos e ranking na mesma direção de leitura.
+4.2.3 | [4:45,49,53,57,64] Colocar TF, IDF e comprimento em três comparações. Curva de ganho decrescente com ocorrências 1, 5 e 20. Quatro barras de frequência documental em 1.000 documentos, service 900, payment 300, retry 80, PAY-042 2. Duas fichas de 100 vs. 2.000 palavras, ambas com três ocorrências. Preservar os controles e as variáveis de cada comparação.
+4.2.4 | [4:79] Apresentar a fórmula por fatores e depois o playground de um termo. Manter TF, DF, comprimento, k₁ e b, demo com 1.000 documentos, média de 100 termos, e os cartões IDF 2,520, TF ajustado 1,571 e score 3,961 no estado 3/80/100/1,2/0,75. Curva de TF antes de multiplicar por IDF, reset e variações propostas. A primeira versão #50 oferece também consulta textual com ranking de oito trechos. Serve de demonstração complementar, com o cálculo local identificado.
+4.2.5 | [4:84–87] Preservar pip install rank-bm25, tokenização, cinco documentos, execução de BM25Okapi, consulta e ordenação por score. Destacar a linha que devolve o ranking e manter a saída da demonstração com a origem identificada. O BM25Okapi da biblioteca e a fórmula de IDF positivo do simulador merecem identificação própria.
+4.2.6 | [4:91–96] A consulta “Quantas retentativas são permitidas?” perde a palavra “tentativas”. Mostrar a palavra buscada e a armazenada na mesma posição, com o erro de correspondência local. Mencionar o papel do analisador, vantagem em códigos exatos, custo e interpretabilidade relativa.
+4.3 | Introduzir o vetor da pergunta e acompanhar a comparação até o ranking.
+4.3.1 | [4:105] Reusar a pergunta de senha e colocar o falso positivo lexical e a resposta sobre redefinição lado a lado. Marcar explicação de correspondência, sem tratar os resultados como regra universal.
+4.3.2 | [4:110,114] Atualizar o desenho em duas faixas do M3, com os chunks indexados na primeira e, na segunda, pergunta → modelo → vetor → comparação com o índice → ranking. Distinguir direção de similaridade e distância.
+4.3.3 | [4:119,121,123] Recriar o gráfico com consulta e documentos D1/D2/D7/D3/D4/D5. Dar contraste à consulta e posicionar rótulos por proximidade ao ponto. Exibir ranking de cosseno didático na mesma ordem da fonte, 0,93 D1; 0,90 D7; 0,87 D2; 0,79 D3; 0,65 D4; 0,42 D5. Deixar D7 antiga bem identificada, mostrando relevância semântica e vigência como propriedades diferentes. Rotular plano e números como ilustrativos.
+4.3.4 | [4:127] Usar a implementação simplificada com multilingual-e5-small e exemplos originais. Destacar prefixos, normalização, produto escalar e seleção ordenada. Manter dimensões e saída legíveis ao fazer a demonstração.
+4.3.5 | [4:131,135] PAY-042 vs. PAY-043, com o mesmo alinhamento e apenas o último dígito salientado. Preservar código e significado exatos da fonte. Incluir o efeito de qualidade do modelo, scores, custo e relevância real.
+4.3.6 | [4:137] Exibir a matriz com base lexical/vetorial, exatidão, paráfrase, identificadores, dependência de IA e índice. Retomar capacidade multilíngue conforme o modelo. Usar um código exato e uma paráfrase para tornar a comparação concreta.
+4.4 | Dar a cada ranking sua própria entrada na fusão.
+4.4.1 | [4:147] Redesenhar consulta, ramificações lexical e densa à mesma altura e uma convergência ao lado direito. Dar espaço para índice, forma do score e ranking intermediário em cada trilha. Tratar posição relativa e operação de fusão em telas consecutivas.
+4.4.2 | [4:152] Manter as três perguntas da fonte (código exato, paráfrase, política de retry com os dois sinais), com destaque na parte da pergunta que pede cada evidência.
+4.4.3 | [4:159,161,164,166] Preservar as duas listas de exemplos, BM25 D3 12,50/D7 10,20/D1 8,70 e cosseno D1 0,93/D2 0,88/D7 0,85. Mostrar 12,50 e 0,93 em escalas rotuladas. Apresentar a soma bruta como tentativa inadequada e a normalização de scores como outra abordagem citada.
+4.4.4 | [4:176,184] Redesenhar os rankings com posições alinhadas e traços para acompanhar D1/D3/D7. Calcular D1 primeiro, com c=60, 1/63 + 1/61 ≈ 0,03227, e mostrar todos os cinco no resultado. Um documento ausente de uma lista só recebe contribuição das listas em que aparece. D8 equivale a 1/64; usar precisão consistente para evitar discrepância de arredondamento entre o cartão e a saída Python.
+4.4.5 | [4:188,190–192] Preservar implementação defaultdict, enumeração a partir de 1, acumulação 1/(c+rank), sort e a chamada com os dois rankings. Conferir a saída mostrada contra o código. Separar o exemplo final do playground integrado, que usa outros scores e ordenação inicial.
+4.4.6 | [4:195,197] Matriz qualitativa de tipo de consulta × BM25/Dense/Hybrid. Manter erro exato, paráfrase, endpoint/classe, linguagem natural e mistura de termos com significado, além de complexidade, índices, custo e parâmetros. A matriz descreve expectativas, rotular como qualitativa.
+4.5 | Dar ao filtro a pergunta “quais podem participar?” e a K “quantos passam?” com posições estáveis.
+4.5.1 | [4:206,208] Exibir o trecho top_k=3 e marcar a linha depois das posições 1–3, com seis resultados e scores do original. Distinguir máximo configurado e quantidade efetiva.
+4.5.2 | [4:212,214,215] Recriar duas faixas de seis cartões com K=1 e K=6. Marcar as três evidências exigidas — tentativas, intervalo e exceções — e os trechos extras. Usar a mesma posição em cada faixa para acompanhar omissão e ruído.
+4.5.3 | [4:219–222] Usar slides de aula com 10 × 500 = 5.000 e 10 × 2.000 = 20.000. Preservar a interação na composição da primeira versão #56, com janela de 16.000, reserva de 4.000, orçamento de 12.000 e estado inicial 3 × 500 = 1.500. A barra deve distinguir reserva, contexto recuperado e espaço livre, indicar excedente e explicar que é uma estimativa por tamanho médio. Conferir o rótulo percentual do estado inicial contra o cálculo adotado no simulador.
+4.5.4 | [4:228,230,232] Pergunta de férias recupera retry 0,34, timeout 0,29 e estorno 0,25. Mostrar a passagem dos candidatos pelo limiar de 0,70 do exemplo Python, deixando saída vazia visível. Limiar didático a validar no contexto de cada métrica.
+4.5.5 | [4:237,241] D1 3 tentativas v2.1 active e D7 5 v1.0 deprecated em dois cartões. Mostrar o exemplo de busca com filtros service, version e status e indicar no resultado por que D7 saiu.
+4.5.6 | [4:247,250,254,256] Recriar pré e pós-filtragem como duas faixas que partem do mesmo ranking D7, D1, D8, D2, D3. Pré exclui D7 e D8, retorna D1/D2/D3. Pós pega os três primeiros e exclui D7 e D8, sobrando D1. Preservar os scores e a hipótese de pós-filtragem sem reabastecer a lista.
+4.5.7 | [4:259,261] Mostrar filtros de serviço, versão, status, idioma, tenant, departamento e atualização. Recriar a autorização como identidade → permissões → filtro no backend → recuperação → documentos autorizados → contexto, com a pergunta entrando na recuperação. O caso de isolamento entre organizações mantém o limite antes de entregar contexto.
+4.6 | [4:266,268] Preservar a rapidez do playground #58 e recuperar da integral os trechos e justificativas de cobertura. Mostrar pergunta, estratégia, Top-K e filtros à esquerda. À direita, contagem de evidências, ranking, serviço/versão e score. Manter texto de evidência legível e visível a partir de cada resultado. Estado inicial híbrido, K=3, serviço e versão ativos, retorna D1/D3/D2 e 3/3. Experimentos: PAY-042 em BM25 e densa com K=1, paráfrase, híbrida, desligar versão, desligar serviço, aumentar K. Rankings lexicais/densos da simulação são predefinidos, enquanto a fusão, os filtros e a cobertura são calculados localmente.
+Fechamento | [4:272,273,278,282,285,288] Redesenhar mapa com dois sinais, fusão, elegibilidade e quantidade, terminando no contexto candidato. Manter as seis questões e justificativas sobre IDF, códigos exatos, escalas de score, posição no RRF, limite K e filtros de vigência. Concluir com a transição da recuperação para a seleção, montagem de contexto e geração. Preservar referências do BM25, DPR e RRF e a classificação de conteúdo da fonte.
+
+CRITÉRIOS PARA A PRÓXIMA IMPLEMENTAÇÃO
+1. Conferir tópico, subseção, exemplo, comando, saída e estado relevante do playground por vínculo com a fonte. Revisar a correspondência na direção inversa para encontrar telas repetidas sem função de aula.
+2. Dar a cada exemplo um enunciado curto, uma entrada reconhecível e uma transformação ou resultado. Códigos e fórmulas ganham destaque somente nas linhas que o professor precisa apontar naquele momento. Manter os trechos integrais acessíveis para consulta.
+3. Refazer as ilustrações e os diagramas em composição própria. Conferir respiros, alinhamento das colunas, distância entre figuras, setas e rótulos, legibilidade de valores e ausência de cruzamentos desnecessários. Explicitar a semântica de cor e da linha quando ela carrega significado.
+4. Preservar os estados iniciais, mudanças e reset das 13 interações do original, incluindo os três conjuntos de perguntas. Em aula, usar a sequência previsão → controle → resultado. O PDF deve guardar estados suficientes para entender a comparação quando não houver interação.
+5. Separar resultados de código efetivamente executado, estimativas e valores inventados para ensinar. Dar a cada gráfico um denominador, eixo, escala ou indicação explícita de que o desenho é conceitual.
+6. Estas propostas são decisões editoriais de revisão. A conferência dos 968 arquivos da referência ENIAC registrou zero diferenças.
+
+APÊNDICE DE RASTREABILIDADE
+Os números de slide são da versão integral. Se um bloco foi dividido em telas, a lista indica as telas associadas ao bloco. As fórmulas estão no índice para consulta junto às seções analisadas. O índice mantém também os caminhos dos elementos internos quando há mais de uma figura no mesmo bloco.
+
+Módulo 1
+1:10/[0] | svg | slides integrais 7 | 1.1. Problematização inicial
+1:14 | mermaid | slides integrais 8 | 1.1. Problematização inicial
+1:22 | mermaid | slides integrais 13 | 1.2.1. Treinamento de um LLM
+1:26/[0] | svg | slides integrais 15 | 1.2.2. Conhecimento paramétrico
+1:42/[0] | svg | slides integrais 19 | 1.3.1. Limitações temporais do conhecimento
+1:51/[4, 1, 1] | yaml | slides integrais 21 | 1.3.2. Ausência de conhecimento privado
+1:57 | python | slides integrais 24 | 1.3.3. Alucinações (Hallucinations)
+1:59/[0] | svg | slides integrais 25 | 1.3.3. Alucinações (Hallucinations)
+1:69/[0] | svg | slides integrais 28 | 1.4.1. O que é contexto?
+1:73/[0, 0, 0] | svg | slides integrais 29 | 1.4.2. Conhecimento paramétrico vs. não paramétrico
+1:73/[1, 0, 0] | svg | slides integrais 29 | 1.4.2. Conhecimento paramétrico vs. não paramétrico
+1:78 | interativo | slides integrais 31/32 | 1.4.3. Demonstração prática: com e sem contexto
+1:82 | mermaid | slides integrais 34 | 1.4.4. Grounding
+1:105 | math | slides integrais 40 | 1.5.2. Impacto no custo
+1:107/[0, 0, 0] | math | slides integrais 40 | 1.5.2. Impacto no custo
+1:107/[1, 0, 0] | math | slides integrais 40 | 1.5.2. Impacto no custo
+1:107/[2, 0, 0] | math | slides integrais 40 | 1.5.2. Impacto no custo
+1:107/[3, 0, 0] | math | slides integrais 40 | 1.5.2. Impacto no custo
+1:110 | interativo | slides integrais 41/42 | 1.5.2. Impacto no custo
+1:117/[1] | svg | slides integrais 45 | 1.5.3. Impacto na latência
+1:133/[1] | svg | slides integrais 50 | 1.5.5. Lost in the Middle
+1:136 | interativo | slides integrais 51/52/53 | 1.5.5. Lost in the Middle
+1:147/[1] | svg | slides integrais 58/59 | 1.6. A necessidade de recuperação de informações
+1:147/[4] | svg | slides integrais 58/59 | 1.6. A necessidade de recuperação de informações
+1:150/[1] | svg | slides integrais 60 | 1.6. A necessidade de recuperação de informações
+1:162/[0] | image | slides integrais 64 | Referências bibliográficas
+1:164/[0] | image | slides integrais 65 | Referências bibliográficas
+
+Módulo 2
+2:12/[1] | svg | slides integrais 71 | 2.1. O que é RAG?
+2:15 | mermaid | slides integrais 72 | 2.1.1. O que muda em relação a um LLM convencional?
+2:17 | mermaid | slides integrais 73 | 2.1.1. O que muda em relação a um LLM convencional?
+2:61/[1] | svg | slides integrais 87 | 2.3.1. Visão geral da arquitetura
+2:65 | mermaid | slides integrais 88 | 2.3.2. Pipeline de ingestão e indexação
+2:70 | markdown | slides integrais 90 | 2.3.2. Pipeline de ingestão e indexação
+2:74 | json | slides integrais 93 | 2.3.2. Pipeline de ingestão e indexação
+2:78 | mermaid | slides integrais 94 | 2.3.3. Pipeline de recuperação e geração
+2:84 | interativo | slides integrais 96/97/98/99/100 | 2.3.4. Simulação interativa do Query Pipeline
+2:87 | python | slides integrais 101 | 2.3.5. Representação em código
+2:89 | python | slides integrais 102 | 2.3.5. Representação em código
+2:109/[1] | svg | slides integrais 109 | 2.4. RAG vs. Fine-tuning vs. Long Context
+2:114 | text | slides integrais 110 | 2.4.1. Fine-tuning
+2:116 | json | slides integrais 111 | 2.4.1. Fine-tuning
+2:122 | mermaid | slides integrais 112 | 2.4.2. Long Context
+2:132 | mermaid | slides integrais 116 | 2.4.4. Comparação entre as abordagens
+2:146 | python | slides integrais 119 | 2.5.2. Quando não utilizar RAG?
+2:152 | sql | slides integrais 120 | 2.5.2. Quando não utilizar RAG?
+2:158 | mermaid | slides integrais 121 | 2.5.2. Quando não utilizar RAG?
+2:161/[0] | svg | slides integrais 122 | 2.5.3. Fluxograma de decisão arquitetural
+2:164 | interativo | slides integrais 124/125/126/127/128/129 | 2.5.4. Exercício rápido para a turma
+2:172/[0] | svg | slides integrais 134 | Recapitulação do módulo
+
+Módulo 3
+3:12/[1] | svg | slides integrais 143 | 3.1. Visão geral do pipeline de indexação
+3:24 | mermaid | slides integrais 146 | 3.2.1. Fontes de conhecimento
+3:40 | text | slides integrais 151 | 3.2.3. Limpeza e normalização
+3:42 | text | slides integrais 152 | 3.2.3. Limpeza e normalização
+3:47 | json | slides integrais 153 | 3.2.4. Metadados
+3:59/[0] | svg | slides integrais 158 | 3.3.1. O que é chunking?
+3:65/[0, 0, 0, 1] | svg | slides integrais 159 | 3.3.2. Por que precisamos de chunking?
+3:65/[0, 1, 0, 1] | svg | slides integrais 159 | 3.3.2. Por que precisamos de chunking?
+3:80 | python | slides integrais 163 | 3.3.4. Fixed-size Chunking
+3:82/[1] | svg | slides integrais 164 | 3.3.4. Fixed-size Chunking
+3:85 | python | slides integrais 165 | 3.3.4. Fixed-size Chunking
+3:87 | text | slides integrais 165 | 3.3.4. Fixed-size Chunking
+3:95 | python | slides integrais 168 | 3.3.5. Chunk Overlap
+3:97/[1] | svg | slides integrais 169 | 3.3.5. Chunk Overlap
+3:102 | python | slides integrais 171 | 3.3.5. Chunk Overlap
+3:105 | interativo | slides integrais 172 | 3.3.5. Chunk Overlap
+3:117 | markdown | slides integrais 176 | 3.3.6. Recursive Chunking
+3:121 | mermaid | slides integrais 178 | 3.3.6. Recursive Chunking
+3:123 | python | slides integrais 179 | 3.3.6. Recursive Chunking
+3:135 | mermaid | slides integrais 184 | 3.3.7. Semantic Chunking
+3:142/[0, 0, 0, 1] | svg | slides integrais 186 | 3.3.8. Chunk Size: pequeno ou grande?
+3:142/[0, 1, 0, 1] | svg | slides integrais 186 | 3.3.8. Chunk Size: pequeno ou grande?
+3:171/[0] | svg | slides integrais 196 | 3.4.2. O que são embeddings?
+3:173 | math | slides integrais 197 | 3.4.2. O que são embeddings?
+3:175/[0, 0, 0] | math | slides integrais 197 | 3.4.2. O que são embeddings?
+3:175/[1, 0, 0] | math | slides integrais 197 | 3.4.2. O que são embeddings?
+3:175/[2, 0, 0] | math | slides integrais 197 | 3.4.2. O que são embeddings?
+3:177 | math | slides integrais 197 | 3.4.2. O que são embeddings?
+3:188/[2] | svg | slides integrais 203/204 | 3.4.4. Como um modelo de embeddings aprende significado?
+3:196/[1] | svg | slides integrais 207 | 3.4.5. Espaço vetorial e proximidade semântica
+3:204/[0, 1, 0] | svg | slides integrais 210/211 | 3.4.6. Dimensionalidade
+3:204/[1, 1, 0] | svg | slides integrais 210/211 | 3.4.6. Dimensionalidade
+3:204/[2, 1, 0] | svg | slides integrais 210/211 | 3.4.6. Dimensionalidade
+3:204/[3, 1, 0] | svg | slides integrais 210/211 | 3.4.6. Dimensionalidade
+3:210 | math | slides integrais 212 | 3.4.6. Dimensionalidade
+3:211/[1] | math | slides integrais 212 | 3.4.6. Dimensionalidade
+3:211/[3] | math | slides integrais 212 | 3.4.6. Dimensionalidade
+3:212 | interativo | slides integrais 213 | 3.4.6. Dimensionalidade
+3:224/[0] | svg | slides integrais 216 | 3.4.8. Como os embeddings são utilizados no RAG?
+3:240 | math | slides integrais 220 | 3.5.1. Cosine Similarity
+3:242/[0] | svg | slides integrais 221 | 3.5.1. Cosine Similarity
+3:248 | math | slides integrais 222 | 3.5.1. Cosine Similarity
+3:249 | math | slides integrais 222 | 3.5.1. Cosine Similarity
+3:251 | math | slides integrais 223 | 3.5.1. Cosine Similarity
+3:253 | math | slides integrais 223 | 3.5.1. Cosine Similarity
+3:257 | math | slides integrais 224 | 3.5.2. Euclidean Distance
+3:259/[0] | svg | slides integrais 225 | 3.5.2. Euclidean Distance
+3:264 | math | slides integrais 226 | 3.5.3. Dot Product
+3:266 | math | slides integrais 226 | 3.5.3. Dot Product
+3:267 | math | slides integrais 226 | 3.5.3. Dot Product
+3:268 | math | slides integrais 226 | 3.5.3. Dot Product
+3:274/[1] | svg | slides integrais 227 | 3.5.4. Visualizador interativo de similaridade
+3:274 | interativo | slides integrais 227 | 3.5.4. Visualizador interativo de similaridade
+3:278/[1] | math | slides integrais 229 | 3.5.5. Comparação entre as métricas
+3:278/[3] | math | slides integrais 229 | 3.5.5. Comparação entre as métricas
+3:283 | bash | slides integrais 230 | 3.5.6. Demonstração: gerando embeddings reais
+3:285 | python | slides integrais 231/232 | 3.5.6. Demonstração: gerando embeddings reais
+3:293 | json | slides integrais 234 | 3.6. Armazenamento e indexação
+3:295/[1] | svg | slides integrais 235 | 3.6. Armazenamento e indexação
+3:297 | mermaid | slides integrais 236 | 3.6. Armazenamento e indexação
+3:301/[1] | svg | slides integrais 237 | Recapitulação do módulo
+3:305 | interativo | slides integrais 239/240/241/242/243/244 | Exercício de fixação
+
+Módulo 4
+4:14/[1] | svg | slides integrais 256 | 4.1.1. Information Retrieval
+4:15/[1] | math | slides integrais 256 | 4.1.1. Information Retrieval
+4:15/[3] | math | slides integrais 256 | 4.1.1. Information Retrieval
+4:16 | math | slides integrais 257 | 4.1.1. Information Retrieval
+4:40 | mermaid | slides integrais 267 | 4.2.2. Índice invertido (Inverted Index)
+4:53/[1] | svg | slides integrais 270 | 4.2.3. O que é BM25?
+4:71 | math | slides integrais 273 | 4.2.4. Fórmula do BM25
+4:73/[1, 0, 0, 0] | math | slides integrais 274 | 4.2.4. Fórmula do BM25
+4:73/[2, 0, 0, 0] | math | slides integrais 274 | 4.2.4. Fórmula do BM25
+4:73/[3, 0, 0, 0] | math | slides integrais 274 | 4.2.4. Fórmula do BM25
+4:73/[4, 0, 0, 0] | math | slides integrais 274 | 4.2.4. Fórmula do BM25
+4:73/[5, 0, 0, 0] | math | slides integrais 274 | 4.2.4. Fórmula do BM25
+4:73/[6, 0, 0, 0] | math | slides integrais 274 | 4.2.4. Fórmula do BM25
+4:73/[7, 0, 0, 0] | math | slides integrais 274 | 4.2.4. Fórmula do BM25
+4:73/[8, 0, 0, 0] | math | slides integrais 274 | 4.2.4. Fórmula do BM25
+4:73/[9, 0, 0, 0] | math | slides integrais 274 | 4.2.4. Fórmula do BM25
+4:75 | math | slides integrais 275 | 4.2.4. Fórmula do BM25
+4:76/[1] | math | slides integrais 275 | 4.2.4. Fórmula do BM25
+4:76/[3] | math | slides integrais 275 | 4.2.4. Fórmula do BM25
+4:79/[14] | svg | slides integrais 276 | 4.2.4. Fórmula do BM25
+4:79 | interativo | slides integrais 276 | 4.2.4. Fórmula do BM25
+4:84 | bash | slides integrais 278 | 4.2.5. Exemplo de implementação em Python
+4:85 | python | slides integrais 279/280 | 4.2.5. Exemplo de implementação em Python
+4:87 | text | slides integrais 281 | 4.2.5. Exemplo de implementação em Python
+4:110/[0] | svg | slides integrais 289 | 4.3.2. Como funciona a Dense Retrieval?
+4:112 | math | slides integrais 290 | 4.3.2. Como funciona a Dense Retrieval?
+4:113 | math | slides integrais 290 | 4.3.2. Como funciona a Dense Retrieval?
+4:114 | math | slides integrais 290 | 4.3.2. Como funciona a Dense Retrieval?
+4:121/[1] | svg | slides integrais 291 | 4.3.3. Exemplo visual de recuperação semântica
+4:127 | python | slides integrais 294/295/296 | 4.3.4. Implementação simplificada
+4:147/[1] | svg | slides integrais 303 | 4.4.1. O que é busca híbrida?
+4:164 | math | slides integrais 307 | 4.4.3. O problema da combinação de scores
+4:176 | math | slides integrais 308 | 4.4.4. Reciprocal Rank Fusion (RRF)
+4:178/[0, 0, 0] | math | slides integrais 309 | 4.4.4. Reciprocal Rank Fusion (RRF)
+4:178/[1, 0, 0] | math | slides integrais 309 | 4.4.4. Reciprocal Rank Fusion (RRF)
+4:178/[2, 0, 0] | math | slides integrais 309 | 4.4.4. Reciprocal Rank Fusion (RRF)
+4:178/[2, 0, 2] | math | slides integrais 309 | 4.4.4. Reciprocal Rank Fusion (RRF)
+4:178/[3, 0, 0] | math | slides integrais 309 | 4.4.4. Reciprocal Rank Fusion (RRF)
+4:180/[1] | math | slides integrais 309 | 4.4.4. Reciprocal Rank Fusion (RRF)
+4:185/[1] | math | slides integrais 312 | 4.4.4. Reciprocal Rank Fusion (RRF)
+4:185/[2] | math | slides integrais 312 | 4.4.4. Reciprocal Rank Fusion (RRF)
+4:185/[4] | math | slides integrais 312 | 4.4.4. Reciprocal Rank Fusion (RRF)
+4:185/[5] | math | slides integrais 312 | 4.4.4. Reciprocal Rank Fusion (RRF)
+4:188 | python | slides integrais 313 | 4.4.5. Implementação do RRF em Python
+4:190 | python | slides integrais 314 | 4.4.5. Implementação do RRF em Python
+4:192 | text | slides integrais 315 | 4.4.5. Implementação do RRF em Python
+4:206 | python | slides integrais 319 | 4.5.1. O que é Top-K?
+4:219 | python | slides integrais 323 | 4.5.3. Relação entre Top-K e Chunk Size
+4:220/[1] | math | slides integrais 323 | 4.5.3. Relação entre Top-K e Chunk Size
+4:220/[3] | math | slides integrais 323 | 4.5.3. Relação entre Top-K e Chunk Size
+4:222 | interativo | slides integrais 324 | 4.5.3. Relação entre Top-K e Chunk Size
+4:228 | python | slides integrais 325 | 4.5.4. Top-K não garante relevância
+4:232 | python | slides integrais 327 | 4.5.4. Top-K não garante relevância
+4:241 | python | slides integrais 329 | 4.5.5. Filtros por metadados
+4:247 | mermaid | slides integrais 330 | 4.5.6. Pre-filtering vs. Post-filtering
+4:250 | mermaid | slides integrais 330 | 4.5.6. Pre-filtering vs. Post-filtering
+4:261 | mermaid | slides integrais 334 | 4.5.7. Aplicações práticas dos filtros
+4:266 | interativo | slides integrais 336/337/338 | 4.6. Demonstração integrada — Retrieval Playground
+4:272/[1] | svg | slides integrais 340 | Recapitulação do módulo
+4:278 | interativo | slides integrais 343/344/345/346/347/348 | Exercício de fixação

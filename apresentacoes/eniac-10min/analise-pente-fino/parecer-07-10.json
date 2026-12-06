@@ -1,0 +1,867 @@
+{
+  "schema_version": 1,
+  "operation": "diagnostic_review",
+  "reviewer": {
+    "id": "/root/conferir_numeros_eniac",
+    "kind": "agent",
+    "independent": true,
+    "limit": "Agente distinto do autor; compartilha projeto e contexto, sem revisão por pares."
+  },
+  "scope": {
+    "slides": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "frontiers": [
+      "6→7",
+      "7→8",
+      "8→9",
+      "9→10",
+      "10→11"
+    ],
+    "version": "0557356a-881d-406f-aeb0-a0e1babee00b",
+    "project": "20261015231124-eniac-sinapi-vers-o-replanejada-h53x",
+    "audience": "Cientistas da Computação sem Engenharia Civil nem leitura prévia do artigo.",
+    "not_certified": [
+      "Restante do deck",
+      "Duração total ou execução oral",
+      "Projeção em equipamento físico",
+      "Reprodução histórica completa da construção",
+      "Gate científico integral"
+    ]
+  },
+  "status": "DIAGNOSTIC_COMPLETE_NOT_APPROVAL",
+  "inspected_at": "2026-10-17T21:22:32.777Z",
+  "integrity_begin": {
+    "project_sha256": "83f9f690e5d5d649a82ddfee0801a2c60ce406ecec4d9a9d7d0fd0c26fde3565",
+    "status": "ready",
+    "page_count": 14,
+    "matches": [
+      {
+        "index": 7,
+        "png": true,
+        "notes": true,
+        "description": true
+      },
+      {
+        "index": 8,
+        "png": true,
+        "notes": true,
+        "description": true
+      },
+      {
+        "index": 9,
+        "png": true,
+        "notes": true,
+        "description": true
+      },
+      {
+        "index": 10,
+        "png": true,
+        "notes": true,
+        "description": true
+      }
+    ]
+  },
+  "method": {
+    "scientific_skill": "write-scientific-text local, lida integralmente; critérios/protocolo/ciclo/fontes/atribuição consultados nesta sessão e hashes reconferidos.",
+    "scientific_skill_sha256": "fb0a918315deab85117c42ecd24277ea83e5394c68bcee5d9dd1eb3a38631f11",
+    "protocol_sha256": "6e88e0ee0de1d16a3e99f31aaccd71e5efe6611a0cf0604cea2f3322cff09571",
+    "visual": "Cada PNG7–10 aberto individualmente com view_image; árvore primária CAIXA image-0005.jpg também aberta. Falas completas7–10 e fronteiras6/11 lidas no snapshot e comparadas ao nativo.",
+    "sources_limit": "Fontes primárias locais e código, nunca dissertação como evidência do artigo. Scripts históricos de extração foram lidos como implementação documental, não executados. Nenhum README, credencial ou novo experimento.",
+    "gate": "Diagnóstico solicitado, sem recertificação ou aprovação. Nenhum gate novo ou alteração de material."
+  },
+  "sources": [
+    {
+      "id": "CONTRACT",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/analise-pente-fino/CONTRATO.md",
+      "sha256": "18c6f6994a95e72cb30291e5ee598c6f997246ec5e1f52e375e0520566f8328a"
+    },
+    {
+      "id": "STATE",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/analise-pente-fino/ESTADO-ANALISADO.json",
+      "sha256": "0ce6d081d5f2e77641880a429e762604b8ee2c74d88179cedbf877fdd8f32075"
+    },
+    {
+      "id": "ARTICLE",
+      "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+      "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+    },
+    {
+      "id": "SCHEMA",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/ontology/base.ttl",
+      "sha256": "83422971f40753ab21b1ec5ede8f3c2c096043db7313e30277881fe0599deba7"
+    },
+    {
+      "id": "PIPE",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/pipeline.py",
+      "sha256": "0bae46d982ba579bdf60a548de5b9fd21dd7e6b890965095929f14f3fb0d16f8"
+    },
+    {
+      "id": "STORE",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/graphdb_store.py",
+      "sha256": "439d645f6c7559005b26b7586d66953205227a97406669c180f09cff247ba0f1"
+    },
+    {
+      "id": "GRAPH",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/sinapi_graphdb/kg/sinapi_kg.ttl",
+      "sha256": "1b0da61a2bdf553784142da8dfc5cf77dc5fa52e5a2dd809c890f00ea2688db1"
+    },
+    {
+      "id": "CURATION",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/component_normalization/INHI/SINAPI-CT-INSTALACOES-PREDIAIS-DE-ESGOTO-TUBOS-E-CONEXOES.json",
+      "sha256": "9d04d3c3ad4ebdde86a8db4785c4e2cc68a26e8e3846bb4d7902c727918efa3c"
+    },
+    {
+      "id": "NORMALIZE",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/sinapi_graphdb/scripts/apply_component_normalization.py",
+      "sha256": "6e8641d74a4a6ef84c3dc3f50294f82b62a9b2a15e56530ba447acb455638a4c"
+    },
+    {
+      "id": "BUILDER",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/sinapi_graphdb/scripts/kg_builder.py",
+      "sha256": "661cf3fe8f9c9382defa423d0ad999dedeb637444249dc955016ab36c98c31f0"
+    },
+    {
+      "id": "EXTRACT",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/sinapi_extract_taxonomy_deprecated/generate_composicao_v2_pipeline.py",
+      "sha256": "6c1348aaeda039574f74ee8ca9955fc0f72a3b9d3ab5409f702d2f28f63ec692"
+    },
+    {
+      "id": "ENRICH",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/sinapi_extract_taxonomy_deprecated/enrich_composicao_v2_codes.py",
+      "sha256": "3d4404a1e654e3e8c75384672a174176eb7911149c5cf4272ab1f384ac50d973"
+    },
+    {
+      "id": "CAIXA",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/esgoto-89714.txt",
+      "sha256": "c57c1f3fbd373d0eb630b5a918e6f4b153db833fafdf599c8f4f35e3c83c8b4a"
+    },
+    {
+      "id": "HERMAN",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/herman-excerto.txt",
+      "sha256": "6261cc3104593bffcd41b2afdb37eabbadb18110e200f522ae6b25c5225f7f8e"
+    },
+    {
+      "id": "RDF",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/rdf-texto.txt",
+      "sha256": "d8348ce24d797ddf9257906dfadbb3ad30c14eb10d98fd8d86d50bc1edeed546"
+    },
+    {
+      "id": "CAIXA_IMAGE",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/sinapi_extract_taxonomy_deprecated/cadernos_tecnicos/selected/SINAPI-CT-INSTALACOES-PREDIAIS-DE-ESGOTO-TUBOS-E-CONEXOES/image-0005.jpg",
+      "sha256": "b61d83f189807fdd69067c81f28510ae3bee2fd6e7695cd0f6a2d33e40b714ae"
+    },
+    {
+      "id": "CAIXA89800",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/esgoto-89800.txt",
+      "sha256": "9d241848dfb0636f7fa188f7ce12a5e4c4096ae23e16318b6c505be59f8871ca"
+    },
+    {
+      "id": "CAIXA89848",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/esgoto-89848.txt",
+      "sha256": "1e317a39d4dce99bd6d94ac64be5d22d1ab7154899fe31fc1d2b187776dba42c"
+    }
+  ],
+  "shared_findings": [
+    {
+      "id": "PF-G01",
+      "type": "visual",
+      "priority": "P2",
+      "status": "DEFECT_IDENTIFIED",
+      "slides": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "location": "Contadores impressos: canto superior direito 7/9/10; inferior direito 8.",
+      "observation": "Os PNGs mostram respectivamente 04/11,05/11,06/11,07/11. O estado analisado contém 14 páginas e essas são as posições 7,8,9,10.",
+      "evidence": [
+        {
+          "kind": "pixel",
+          "slides": [
+            7,
+            8,
+            9,
+            10
+          ],
+          "quotes": [
+            "04 / 11",
+            "05 / 11",
+            "06 / 11",
+            "07 / 11"
+          ]
+        },
+        {
+          "source": "STATE",
+          "locator": "pages[].index; versionId"
+        }
+      ],
+      "effect": "Apresentador/público podem confundir posição real, quantidade de telas e indicação de avanço; não altera os resultados científicos.",
+      "suggestion": "Discutir remover contadores raster históricos ou uniformizá-los à sequência vigente em eventual rodada autorizada. Registrar uma ocorrência compartilhada, não quatro problemas científicos.",
+      "criteria": [
+        "O05",
+        "D02",
+        "D10"
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "index": 7,
+      "title": "A ontologia organiza o que será consultado",
+      "image": "/home/rrdls/codex-slides-eniac-piloto/data/projects/20261015231124-eniac-sinapi-vers-o-replanejada-h53x/07.png",
+      "image_sha256": "2ef5fcfc318049de5118a9c7e6dcaa96511246ae0c24d870164de662a2c09162",
+      "message": "Há um esquema explícito e uma ligação de cada componente original a uma família usada na navegação.",
+      "pixel_inventory": [
+        "Título navy/teal em duas linhas; subtítulo Esquema: tipos de entidade e propriedades.",
+        "Nó Serviço SINAPI à esquerda com três arestas saindo para Componente original, Caderno técnico e Valor de atributo.",
+        "Arestas COMPONENTE, pertenceAoCaderno e predicado do atributo, todas com direção serviço→destino.",
+        "Componente original→normalizadoComo→Família normalizada.",
+        "Rodapé TBox/ABox com Herman2005 e ressalva de não representar axiomas de domínio/alcance/cardinalidade.",
+        "Contador histórico04/11."
+      ],
+      "works": [
+        {
+          "observation": "Direção e predicados das relações correspondem à base e às triplas do serviço 89714; não há seta de equivalência entre originais e família.",
+          "evidence": [
+            {
+              "source": "SCHEMA",
+              "locator": "kg:Componente, NormalizedComponent, ServicoSinapi e propriedades COMPONENTE/normalizadoComo/pertenceAoCaderno"
+            },
+            {
+              "source": "GRAPH",
+              "locator": "serviço89714 linhas181009–181035; componente ramal306739–306749"
+            }
+          ],
+          "criteria": [
+            "O02",
+            "O03",
+            "O06",
+            "D02"
+          ]
+        },
+        {
+          "observation": "Distinção TBox/ABox é explicada em português tanto na fala quanto no rodapé; ressalva impede confundir projeção de relações com axiomatização completa.",
+          "evidence": [
+            {
+              "source": "HERMAN",
+              "locator": "excerto da página49 do PDF",
+              "quote": "“Terminological axioms”, “Terminological box”, “TBox”; and “Assertions”, “Assertion box”, “ABox”"
+            },
+            {
+              "kind": "speaker_notes",
+              "quote": "Aqui, essa distinção separa esquema e registros, sem alegar uma axiomatização completa do domínio."
+            }
+          ],
+          "criteria": [
+            "F07",
+            "F12",
+            "F22",
+            "O07"
+          ]
+        },
+        {
+          "observation": "Diagrama grande, sem cruzamentos materiais e com relações legíveis. Título é grande, mas não esconde as quatro ligações; cores têm contraste no PNG.",
+          "evidence": [
+            {
+              "kind": "pixel",
+              "slide": 7,
+              "location": "área central e rodapé"
+            }
+          ],
+          "criteria": [
+            "O01",
+            "O05"
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "ref": "PF-G01"
+        }
+      ],
+      "oral_visual_dependency": {
+        "level": "Moderada, esperada para esquema abstrato.",
+        "what_speech_supplies": [
+          "Sentido de conservar os originais: organizar navegação sem declarar variantes iguais.",
+          "Passagem de tipos de entidade para registros concretos, retomada na tela9.",
+          "Pergunta de transição: como preencher a representação a partir de documentos."
+        ],
+        "black_box_assessment": "Não há mecanismo só nomeado neste esquema: ele mostra as relações materiais e o propósito da família é explicado. Não exigir demonstração de raciocinador OWL, que não é alegada. Caderno e serviço recebem exemplo concreto nas telas 8/9.",
+        "presentation_load": "Precisa percorrer serviço→três destinos e depois original→família; rodapé TBox/ABox pode ser indicado sem ler a ressalva inteira. Não medi o tempo oral.",
+        "suggestion": "Manter a distinção esquema/instância e apontar as arestas ao explicar; não há reparo factual identificado."
+      }
+    },
+    {
+      "index": 8,
+      "title": "Da documentação ao grafo",
+      "image": "/home/rrdls/codex-slides-eniac-piloto/data/projects/20261015231124-eniac-sinapi-vers-o-replanejada-h53x/08.png",
+      "image_sha256": "a54c7d93bbea24d30d3c621ed1dd7dea327c3032ceed02eaf20754bbae0172f3",
+      "message": "Uma árvore documental fornece um caminho ativo, associado ao código e à proveniência, depois organizado em entidades e relações.",
+      "pixel_inventory": [
+        "Subtítulo composição89714, caderno de esgoto, página20, CAIXA2023.",
+        "Quatro painéis01Documento,02Caminho estruturado,03Código e origem,04Resumo do registro, ligados por setas.",
+        "Árvore com raiz TUBO PVC SÉRIE NORMAL INSTALADO EM RAMAL e quatro filhos40/50/75/100MM, só100MM ativo escuro.",
+        "Painel2 retém componente e100MM; painel3 lista código89714,documento,página20,fonteCAIXA2023.",
+        "Painel4 liga Serviço89714 a componente,100MM,código literal89714 e origem.",
+        "Faixa Organização e normalização→entidades e relações; aviso de proveniência sem garantia de perfeição; contador05/11."
+      ],
+      "works": [
+        {
+          "observation": "Árvore adaptada preserva exatamente as quatro alternativas, caminho preto e ausência de um nível inventado MATERIAL=PVC; fonte primária image-0005.jpg foi vista.",
+          "evidence": [
+            {
+              "source": "CAIXA_IMAGE",
+              "locator": "árvore primária de89714, p20",
+              "inspection": "view_image"
+            }
+          ],
+          "criteria": [
+            "F07",
+            "F15",
+            "O03",
+            "O07"
+          ]
+        },
+        {
+          "observation": "Leitura de caminho ativo e reunião de prefixos têm correspondente nos schemas/prompt e em insert_path/find_or_create. Associação de código/descrição/página é implementada no enriquecedor.",
+          "evidence": [
+            {
+              "source": "EXTRACT",
+              "locator": "CaminhoAtivoNode/ExtracaoImagem; SYSTEM_PROMPT linhas75–94; insert_path linhas417–429"
+            },
+            {
+              "source": "ENRICH",
+              "locator": "extract_composition_from_page; image_pages_by_number; atribuição pagina_pdf/imagem"
+            }
+          ],
+          "criteria": [
+            "F16",
+            "S02",
+            "O06"
+          ]
+        },
+        {
+          "observation": "Código 89714,página 20,dimensão nominal 100 MM e componente ramal conferem com documento e registro RDF. Resumo se declara conceitual, não serialização literal RDF.",
+          "evidence": [
+            {
+              "source": "CAIXA",
+              "locator": "composição89714,p20"
+            },
+            {
+              "source": "GRAPH",
+              "locator": "serviço89714 linhas181009–181035"
+            },
+            {
+              "kind": "pixel",
+              "quote": "Relações conceituais; rótulos abreviados"
+            }
+          ],
+          "criteria": [
+            "O02",
+            "O03",
+            "O06"
+          ]
+        },
+        {
+          "observation": "Ressalva de curadoria/erros aparece na fala e a ausência de garantia de extração perfeita é visível; não transforma rastreabilidade em correção semântica.",
+          "evidence": [
+            {
+              "kind": "speaker_notes",
+              "quote": "A construção inclui decisões de curadoria e permanece sujeita a erros."
+            },
+            {
+              "kind": "pixel",
+              "quote": "Proveniência não garante extração documental perfeita."
+            }
+          ],
+          "criteria": [
+            "F05",
+            "F17",
+            "D05"
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "ref": "PF-G01"
+        },
+        {
+          "id": "PF-08-01",
+          "type": "explicação",
+          "priority": "P2",
+          "status": "LOCAL_EXPLANATORY_GAP",
+          "location": "Faixa Organização e normalização→entidades e relações e passagem painel 2→4; fala 'incorporando organização e normalização'.",
+          "observation": "O resultado está desenhado, mas a fala não explica que rótulos e classes semânticas do caminho dão origem às entidades/predicados, nem localiza a camada de mapeamentos que liga os componentes à famíliaTUBO. 'Organização e normalização' permanece nome de uma transformação material.",
+          "effect": "O público consegue entender origem→registro, mas pode não distinguir o que veio visualmente do documento, o que o modelo interpretou e o que foi organizado/curado; justamente a construção central do grafo fica com uma pequena caixa-preta localizada.",
+          "evidence": [
+            {
+              "kind": "speaker_notes",
+              "quote": "Representamos essas informações como entidades e relações, incorporando organização e normalização."
+            },
+            {
+              "source": "EXTRACT",
+              "locator": "CaminhoAtivoNode.rotulo/classe_semantica; instruções de atribuição de classe semântica"
+            },
+            {
+              "source": "CURATION",
+              "locator": "normalized_component_id COMP_NORM_TUBO, original_components ramal/prumada/subcoletor"
+            },
+            {
+              "source": "NORMALIZE",
+              "locator": "_add_normalized_node e apply_curation: adição de normalizadoComo"
+            }
+          ],
+          "suggestion": "Discutir explicitar uma correspondência concreta documento→papel semântico→relação e localizar a normalização como camada de mapeamentos, preservando os originais. Pode ser resolvido com explicação apontada e um pequeno apoio visual, sem expandir para um tutorial completo ou alegar configuração histórica não demonstrada.",
+          "criteria": [
+            "F12",
+            "F16",
+            "S02",
+            "O06",
+            "D09"
+          ]
+        },
+        {
+          "id": "PF-08-02",
+          "type": "incerteza",
+          "priority": "P3",
+          "status": "PROJECTION_NOT_TESTED",
+          "location": "Textos pequenos do painel 4 e rodapé de proveniência.",
+          "observation": "Os textos são legíveis no PNG 1672×941 visto, mas significativamente menores que título/faixa. A explicação tem quatro painéis e a audiência precisa deslocar atenção entre eles.",
+          "effect": "Em projeção distante, nomes de arestas e origem podem depender da fala. Não há evidência de ilegibilidade no arquivo e não é defeito confirmado de projetor.",
+          "evidence": [
+            {
+              "kind": "pixel",
+              "slide": 8,
+              "locations": [
+                "painel4: dimensão nominal/código/origem",
+                "rodapéProveniência"
+              ]
+            }
+          ],
+          "suggestion": "No ensaio, testar a última fileira e percorrer painéis 01→04 com apontador. Só discutir ampliação se o teste material revelar necessidade; não regenerar por preferência.",
+          "criteria": [
+            "O05",
+            "D09"
+          ]
+        }
+      ],
+      "oral_visual_dependency": {
+        "level": "Moderada a alta no painel final de normalização.",
+        "what_speech_supplies": [
+          "O que significa caminho ativo e por que alternativas claras não são a escolha.",
+          "Reunião de caminhos com prefixos comuns, não mostrada como múltiplas entradas no diagrama.",
+          "Curadoria e limitação da fidelidade documental."
+        ],
+        "black_box_assessment": "Extração do caminho é explicada por exemplo real e código; reunião tem operação verbal recuperável. Transformação semântica/normalização é a lacunaPF-08-01, não prova de inexistência do procedimento.",
+        "presentation_load": "Quatro estados e duas explicações novas, mais a ressalva. Não inferi duração a partir do tempo histórico da nota."
+      }
+    },
+    {
+      "index": 9,
+      "title": "Um serviço concreto no grafo",
+      "image": "/home/rrdls/codex-slides-eniac-piloto/data/projects/20261015231124-eniac-sinapi-vers-o-replanejada-h53x/09.png",
+      "image_sha256": "bd10594dc62209417630f382cfaf0fe4e1b57aac1f822047984a0e567f7309d8",
+      "message": "O esquema é preenchido por 89714 e a família permite navegar de volta aos originais para consulta.",
+      "pixel_inventory": [
+        "Instância Serviço89714 com código literal89714.",
+        "COMPONENTE→tubo instalado em ramal; pertenceAoCaderno→caderno de esgoto; DIMENSAO_NOMINAL→recurso100MM.",
+        "Original→normalizadoComo→famíliaTUBO.",
+        "Arco azul tracejado família→original denominado navegação inversa; legenda diferencia relação e navegação.",
+        "Rodapé RDF:sujeito·predicado·objeto[W3C2014] e subgrafo selecionado/abreviações; contador06/11."
+      ],
+      "works": [
+        {
+          "observation": "Arestas de 89714 e natureza de 100 MM como recurso, não literal numérico, correspondem ao TTL. Código literal está separado da instância. Rótulosabreviados foram declarados.",
+          "evidence": [
+            {
+              "source": "GRAPH",
+              "locator": "linhas181009–181035 e325634–325639",
+              "quote": "kg:DIMENSAO_NOMINAL <https://example.org/sinapi-kg/resource/valor/DIMENSAO_NOMINAL/100_MM>"
+            },
+            {
+              "source": "GRAPH",
+              "locator": "serviço89714",
+              "quote": "kg:codigoSinapi \"89714\""
+            }
+          ],
+          "criteria": [
+            "O02",
+            "O03",
+            "O06"
+          ]
+        },
+        {
+          "observation": "Arco tracejado não cria uma relação inversa OWL fictícia: legenda diz navegação. O código consulta componentes como sujeitos de normalizadoComo cujo objeto é a família.",
+          "evidence": [
+            {
+              "source": "STORE",
+              "locator": "original_components_for_normalized, linhas401–437",
+              "quote": "?component rdf:type kg:Componente ;\n             kg:normalizadoComo ?normalized ;\n             rdfs:label ?componentLabel ."
+            }
+          ],
+          "criteria": [
+            "F16",
+            "O06"
+          ]
+        },
+        {
+          "observation": "Definição RDF em triplas encontra apoio direto na recomendação W 3 C 2014; explicação não pressupõe que todos conheçam a notação. Diagrama tem espaço e predicados legíveis.",
+          "evidence": [
+            {
+              "source": "RDF",
+              "locator": "Abstract; RDFgraphs",
+              "quote": "RDF graphs are sets of subject-predicate-object triples,"
+            },
+            {
+              "kind": "pixel",
+              "slide": 9,
+              "location": "três predicados centrais e rodapé"
+            }
+          ],
+          "criteria": [
+            "F07",
+            "F12",
+            "F22",
+            "O05",
+            "O07"
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "ref": "PF-G01"
+        },
+        {
+          "id": "PF-09-01",
+          "type": "explicação",
+          "priority": "P2",
+          "status": "LOCAL_VISUAL_OPPORTUNITY",
+          "location": "Arco navegação inversa e faixa 'componentes originais'.",
+          "observation": "O subgrafo mostra só um original e a seta retorna ao mesmo ramal. Isso é correto como subgrafo selecionado, mas não torna visível por que expandir família preserva alternativas de instalação, embora a fala use o plural.",
+          "effect": "A audiência pode perceber a ida e volta como operação redundante em vez de expansão do espaço de candidatos; o benefício operacional da normalização depende de memória da tela 4 e da fala.",
+          "evidence": [
+            {
+              "kind": "pixel",
+              "slide": 9,
+              "location": "único nó Componente original sob o arco"
+            },
+            {
+              "kind": "speaker_notes",
+              "quote": "percorremos a relação no sentido inverso para recuperar os originais, preservando as variantes para a vinculação."
+            },
+            {
+              "source": "CURATION",
+              "locator": "COMP_NORM_TUBO, três original_components:ramal/prumada/subcoletor"
+            }
+          ],
+          "suggestion": "Discutir mencionar/apontar explicitamente queTUBO possui os três originais já apresentados; se houver mudança autorizada, um apoio discreto às variantes explicaria o plural. Não é necessário transformar todo o slide num grafo maior.",
+          "criteria": [
+            "S02",
+            "O01",
+            "O06",
+            "D09"
+          ]
+        }
+      ],
+      "oral_visual_dependency": {
+        "level": "Baixa para triplas; moderada para a utilidade da expansão.",
+        "what_speech_supplies": [
+          "Como ler uma tripla concreta e separar recurso de valor de código literal.",
+          "O fato de a família conter variantes além do único original desenhado."
+        ],
+        "black_box_assessment": "RepresentaçãoRDF e consulta inversa são reconstruíveis. A lacuna é mostrar a multiplicidade útil, não corrigir a relação.",
+        "presentation_load": "Mais arestas que a tela 7, mas estrutura homóloga favorece retomada. Navegação e relação têm códigos visuais distintos; leitura do rodapé inteiro não é necessária."
+      }
+    },
+    {
+      "index": 10,
+      "title": "Interpretar, consultar, selecionar",
+      "image": "/home/rrdls/codex-slides-eniac-piloto/data/projects/20261015231124-eniac-sinapi-vers-o-replanejada-h53x/10.png",
+      "image_sha256": "d363827ddbf61ca18c929596dabf063dca9e2a319a4de40ab6b3a80cc5fdeec7",
+      "message": "O modelo toma decisões linguísticas em etapas; consulta/ordenação do grafo produz candidatos; o modelo recebe pedido de até três códigos.",
+      "pixel_inventory": [
+        "Três colunas comINTERPRETAR,CONSULTAR,SELECIONAR.",
+        "Interpretação lista categoria→grupo funcional→caderno→componente→atributos e exemplo hidrossanitárias/esgoto/caderno/TUBO/100MM.",
+        "Consulta: expandir originais→filtrar ramo→pontuar coincidências; reunir→deduplicar→ordenar→k.",
+        "Minioperações famíliaTUBO→navegação inversa→originais→consulta de serviços.",
+        "Excerto didático não observado com89714(ramal),89800(prumada),89848(subcoletor aéreo), CAIXA2023.",
+        "Seleção: PEDIDOATÉ3CÓDIGOSDALISTA; aviso de que copiar não garante validade; contador07/11."
+      ],
+      "works": [
+        {
+          "observation": "Separação interpretar/consultar/selecionar corresponde às etapas reais. Busca expandeoriginais, filtra caderno/componente/grupo quando informado e pontua coincidências, sem exigir todos atributos.",
+          "evidence": [
+            {
+              "source": "PIPE",
+              "locator": "_run_pipeline_class_component; _retrieve_class_component_branches linhas2505–2580"
+            },
+            {
+              "source": "STORE",
+              "locator": "search_services linhas518–629; OPTIONAL/COUNT DISTINCT e filtros estruturais"
+            }
+          ],
+          "criteria": [
+            "F16",
+            "S02",
+            "O06"
+          ]
+        },
+        {
+          "observation": "Reunir,deduplicar,ordenar,cortar têm implementação explícita: por código, pontuação decrescente e cortes por limite. Slide não inventa pontuações nem resultado de ranking para o excerto.",
+          "evidence": [
+            {
+              "source": "PIPE",
+              "locator": "_dedupe_service_candidates linhas1284–1313 e _retrieve_class_component_branches"
+            },
+            {
+              "kind": "pixel",
+              "quote": "Excerto didático, não retorno observado"
+            }
+          ],
+          "criteria": [
+            "F09",
+            "F17",
+            "O03",
+            "O04",
+            "O06"
+          ]
+        },
+        {
+          "observation": "Os três serviços ilustrativos constam do artigo como alternativas da descrição sem posição; exemplo foi rotulado, não apresentado como uma execução nova.",
+          "evidence": [
+            {
+              "source": "ARTICLE",
+              "locator": "sbc-template.tex:106, parágrafo LLM Disambiguation"
+            },
+            {
+              "source": "CAIXA",
+              "locator": "89714 ramalp20; alternativas89800/89848 referidas no artigo"
+            },
+            {
+              "source": "CAIXA89800",
+              "locator": "cabeçalho da composição89800, fornecimento/instalação em prumada de esgoto ou ventilação"
+            },
+            {
+              "source": "CAIXA89848",
+              "locator": "cabeçalho da composição89848, fornecimento/instalação em subcoletor aéreo"
+            }
+          ],
+          "criteria": [
+            "F07",
+            "F17",
+            "O03"
+          ]
+        },
+        {
+          "observation": "Seleção é pedido ao modelo, não garantia de validade. Códigousa prompt/saída estruturada; a ressalva evita transformar instrução em validação semântica.",
+          "evidence": [
+            {
+              "source": "PIPE",
+              "locator": "disambiguate_global_kg linhas2128–2211"
+            },
+            {
+              "kind": "pixel",
+              "quote": "Instruir a copiar códigos não garante, sozinho, sua validade."
+            }
+          ],
+          "criteria": [
+            "F05",
+            "F17",
+            "O06"
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "ref": "PF-G01"
+        },
+        {
+          "id": "PF-10-01",
+          "type": "explicação",
+          "priority": "P2",
+          "status": "SPEECH_CARRIES_MATERIAL_RELATION",
+          "location": "ColunaINTERPRETAR versus diagrama de consulta.",
+          "observation": "A fala diz que o modelo recebe descrição e opções obtidas do grafo, mas a coluna visual contém apenas decisões e valores: não mostra nem nomeia esse fornecimento de opções. As setas maiores são unidirecionais entre colunas.",
+          "effect": "Ao olhar rapidamente, o público pode entender classificação livre seguida de busca, perdendo que o grafo participa também das decisões linguísticas. Não é erro factual da fala, que explicita a relação.",
+          "evidence": [
+            {
+              "kind": "speaker_notes",
+              "quote": "Na interpretação, o modelo recebe a descrição e opções obtidas do grafo."
+            },
+            {
+              "kind": "pixel",
+              "slide": 10,
+              "location": "colunaINTERPRETAR:categoria/grupo/caderno/componente/atributos"
+            },
+            {
+              "source": "PIPE",
+              "locator": "classify_sinapi_classes:contexto disponível→prompt→_filter_sinapi_class_result; demais etapas com entradasdoKG"
+            }
+          ],
+          "suggestion": "No ensaio, apontar que essas listas vêm do grafo antes de enumerar os valores; em eventual edição autorizada, sinalizar essa entrada sem adicionar nova fase ou inferir validação que não existe.",
+          "criteria": [
+            "F16",
+            "S02",
+            "O06",
+            "D09"
+          ]
+        },
+        {
+          "id": "PF-10-02",
+          "type": "visual",
+          "priority": "P2",
+          "status": "HIGH_ORAL_VISUAL_LOAD",
+          "location": "Coluna central: texto superior, nota de coincidências, descrição, minioperações e três códigos.",
+          "observation": "É a tela mais densa deste bloco: há três encadeamentos concorrentes (decisões de interpretação, operações de busca e excerto) mais regra de pontuação/corte e ressalva final. O texto cabe e é legível no PNG; não identifiquei corte, mas tamanhos internos são menores que os títulos.",
+          "effect": "Leitura simultânea pode competir com a explicação do apresentador; risco de saltar uma etapa central ao tentar ler cada bloco. Não há cronometragem humana que prove excesso.",
+          "evidence": [
+            {
+              "kind": "pixel",
+              "slide": 10,
+              "location": "três colunas e dois subblocos centrais"
+            },
+            {
+              "kind": "speaker_notes",
+              "quote": "A vinculação tem três movimentos: interpretar, consultar e selecionar."
+            }
+          ],
+          "suggestion": "Ensaiar uma rota fixa pelas três colunas, deixando o excerto só como ilustração da lista. Preferir primeiro orientação oral/apontador; discutir redução de redundância ou revelação progressiva apenas se o ensaio mostrar necessidade, sem reescrever automaticamente.",
+          "criteria": [
+            "F14",
+            "O05",
+            "D09"
+          ]
+        },
+        {
+          "id": "PF-10-03",
+          "type": "preferência",
+          "priority": "P3",
+          "status": "OPTIONAL_PRECISION",
+          "location": "Regra 'Coincidências de atributos somam pontos'.",
+          "observation": "A regra qualitativa é correta e já evita a falsa leitura de filtro por todos os atributos. Para quem perguntar o cálculo exato, a implementação conta atributos distintos coincidentes e usa desempates que a abertura não detalha.",
+          "effect": "Não impede entender o mecanismo principal; pode gerar pergunta técnica sobre pesos/empates. O excerto não deve ser narrado como ranking observado.",
+          "evidence": [
+            {
+              "source": "STORE",
+              "locator": "search_services:COUNT(DISTINCT ?matchedAttrPredForScore),COALESCE(matchCount,0)"
+            },
+            {
+              "source": "PIPE",
+              "locator": "_dedupe_service_candidates:score/matched_attributes/branch_order/code/descricao"
+            }
+          ],
+          "suggestion": "Preparar explicação de um ponto por atributo distinto coincidente e dos desempates para perguntas, sem impor fórmula ou métrica nova na tela principal.",
+          "criteria": [
+            "F16",
+            "O06"
+          ]
+        }
+      ],
+      "oral_visual_dependency": {
+        "level": "Alta, mas com fala atualmente coerente.",
+        "what_speech_supplies": [
+          "O agente deINTERPRETAR/SELECIONAR é o modelo; o grafo oferece opções no próprio momento interpretativo.",
+          "Grupo funcional reúne serviços por função.",
+          "Filtragem estrutural versus pontuação de atributos; exemplo não é execução.",
+          "Sentido de k e limite final de atétrês saídas."
+        ],
+        "black_box_assessment": "Consulta e seleção não são caixas-pretas totais: transformações e limites são explicitados. Papel do grafo antes da consulta é semanticamente explicado só na fala(PF-10-01); regra qualitativa suficiente ao argumento, com cálculo exato preparável para perguntas.",
+        "presentation_load": "Tela exige coordenação de fala e apontamento;70 segundos é tempo editorial histórico, não medida nesta auditoria. Não propus corte ou reequilíbrio automático."
+      }
+    }
+  ],
+  "connections": [
+    {
+      "from": 6,
+      "to": 7,
+      "judgment": "COHERENT",
+      "relation": "Posicionamento por tarefa→entidades e relações próprias.",
+      "evidence": "Fala 6 termina 'O próximo passo é explicitar quais entidades e relações decidimos representar'; fala 7 começa pelo modelo de representação.",
+      "risk": "Nenhuma dependência de Engenharia Civil nova sem apoio identificada nesta fronteira."
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "judgment": "COHERENT_WITH_LOCAL_GAP",
+      "relation": "Esquema→como preencher a partir de documentos.",
+      "evidence": "Pergunta final 7 'Como preencher essa representação a partir dos documentos?' é respondida por árvore e código na 8.",
+      "risk": "PF-08-01: etapa semântica/curadoria resumida demais em organização/normalização."
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "judgment": "COHERENT",
+      "relation": "Registro construído→tripla concreta.",
+      "evidence": "89714/ramal/100 MM/caderno reaparecem sem troca de referente;9 declara subgrafo selecionado.",
+      "risk": "Parte de 9 retoma painel 4 da 8, mas acrescenta predicados literais, família e navegação; repetição tem função."
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "judgment": "COHERENT_WITH_LOCAL_OPPORTUNITY",
+      "relation": "Expansão inversa→consulta da vinculação.",
+      "evidence": "Faixa 9 anuncia recuperar originais; colunaCONSULTAR 10 repete expansão e segue para candidatos.",
+      "risk": "PF-09-01: a multiplicidade de originais precisa ser dita/lembrada; não há falsidade no subgrafo singular."
+    },
+    {
+      "from": 10,
+      "to": 11,
+      "judgment": "COHERENT",
+      "relation": "Como avaliar a combinação?→rotas experimentais e regra de acerto.",
+      "evidence": "Fala 10 termina com pergunta de avaliação e 11 define comparador/condições/Hit@3.",
+      "risk": "Não exige reabrir resultados nesta revisão; método já mantém distinção consulta e seleção."
+    }
+  ],
+  "summary": {
+    "factual_error_found": false,
+    "qualification": "Não identifiquei erro factual nas relações/árvore/89714 das quatro telas examinadas. Isso não aprova o deck nem prova ausência de outros defeitos.",
+    "material_discussion": [
+      "Contadores raster históricos incompatíveis com14telas.",
+      "Localizar transformação semântica/normalização na construção(PF-08-01).",
+      "Tornar explícita a utilidade de múltiplos originais(PF-09-01).",
+      "Garantir que o público perceba opções do grafo na interpretação(PF-10-01).",
+      "Testar carga visual da tela10 e projeção dos menores textos, sem assumir cronometragem."
+    ],
+    "P1_count": 0,
+    "no_changes_executed": true
+  },
+  "integrity_end": {
+    "project_sha256": "83f9f690e5d5d649a82ddfee0801a2c60ce406ecec4d9a9d7d0fd0c26fde3565",
+    "status": "ready",
+    "page_count": 14,
+    "matches": [
+      {
+        "index": 7,
+        "png": true,
+        "notes": true,
+        "description": true
+      },
+      {
+        "index": 8,
+        "png": true,
+        "notes": true,
+        "description": true
+      },
+      {
+        "index": 9,
+        "png": true,
+        "notes": true,
+        "description": true
+      },
+      {
+        "index": 10,
+        "png": true,
+        "notes": true,
+        "description": true
+      }
+    ],
+    "checked_at": "2026-10-17T21:23:11.271Z",
+    "updatedAt": "2026-10-17T21:01:28.183Z",
+    "note": "Project.json e quatro PNGs sem mudança entre as duas verificações; falas e descrições 7–10 idênticas ao snapshot da versão declarada."
+  }
+}

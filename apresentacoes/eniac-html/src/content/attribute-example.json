@@ -1,0 +1,21 @@
+{
+  "source": "../../src/sinapi_graphdb/kg/sinapi_kg.ttl",
+  "source_sha256": "1b0da61a2bdf553784142da8dfc5cf77dc5fa52e5a2dd809c890f00ea2688db1",
+  "status": "DIDACTIC_INPUT_AND_CALCULATION_NOT_MODEL_EXECUTION",
+  "description": "Torneira cromada de mesa para lavatório, com sensor de presença.",
+  "class": "INHI",
+  "document": "SINAPI-CT-LOUCAS-E-METAIS",
+  "family": "TORNEIRA",
+  "component_uri": "https://example.org/sinapi-kg/resource/componente/SINAPI_CT_LOUCAS_E_METAIS/TORNEIRA",
+  "attributes": [
+    {"key": "ACABAMENTO", "label": "Acabamento", "evidence": "cromada", "value": "CROMADA", "options": ["CROMADA"]},
+    {"key": "INSTALACAO", "label": "Instalação", "evidence": "de mesa", "value": "MESA", "options": ["MESA", "PAREDE"]},
+    {"key": "TIPO", "label": "Tipo", "evidence": "lavatório", "value": "LAVATORIO", "options": ["LAVATORIO", "TANQUE"]},
+    {"key": "ACIONAMENTO", "label": "Acionamento", "evidence": "sensor de presença", "value": "SENSOR DE PRESENÇA", "options": ["SENSOR DE PRESENÇA", "COM ALAVANCA"]}
+  ],
+  "candidates": [
+    {"code": "100854", "attributes": {"ACABAMENTO": "CROMADA", "INSTALACAO": "MESA", "TIPO": "LAVATORIO", "ACIONAMENTO": "SENSOR DE PRESENÇA"}},
+    {"code": "106779", "attributes": {"ACABAMENTO": "CROMADA", "INSTALACAO": "MESA", "TIPO": "LAVATORIO", "ACIONAMENTO": "FECHAMENTO AUTOMÁTICO"}},
+    {"code": "106778", "attributes": {"ACABAMENTO": "CROMADA", "INSTALACAO": "MESA", "TIPO": "LAVATORIO", "ACIONAMENTO": "COM ALAVANCA", "APLICACAO": "PCD"}}
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "schema_version": 1,
+  "document_sha256": "194ee9dedd5e458cef40d47fef7307a34c3f639816dbede7e66447ea0377d178",
+  "catalog_sha256": "516a705a154bd207268f16d67149109cdd23bd9a7a0ff23c1243662d70f6f856",
+  "protocol_sha256": "b26e4e5f1b4a6d606b959bc4a0e1b90a54ab13f28953cd1e0b47d5821f84e1a0",
+  "format": "markdown",
+  "scope": "fragment",
+  "profile": {
+    "path": "/home/rrdls/eqm-code-renato-ramos/perfil-escrita.json",
+    "sha256": "115e7ff7e58d6cd0eed4578bdc927176d3d340bfca70e80b40c7f1ead89e700d",
+    "data": {
+      "schema_version": 1,
+      "language": "pt-BR",
+      "audience": "Banca de mestrado e pesquisadores de Ciência da Computação",
+      "discipline": "Ciência da Computação aplicada à construção civil",
+      "reader_context": {
+        "assumed_knowledge": [
+          "Fundamentos de Ciência da Computação"
+        ],
+        "not_assumed": [
+          "Engenharia Civil",
+          "Orçamentação de obras",
+          "SINAPI e seus catálogos e cadernos técnicos"
+        ],
+        "explanation_policy": "Definir os conceitos da construção civil antes de depender deles; explicar objeto, função, relações e consequência para a pesquisa. Não tratar familiaridade com Computação como domínio automático de toda técnica especializada."
+      },
+      "citation_policy": {
+        "external_sentence_citation": true,
+        "consulted_support_required": true,
+        "verified_reference_required": true,
+        "common_knowledge_exemption": false
+      }
+    },
+    "selection": "explicit"
+  },
+  "units": [
+    {
+      "id": "H0001",
+      "kind": "heading",
+      "start": 2,
+      "end": 33,
+      "line": 1,
+      "text": "Da descrição ao catálogo SINAPI",
+      "level": 1
+    },
+    {
+      "id": "O0001",
+      "kind": "object",
+      "start": 35,
+      "end": 631,
+      "line": 3,
+      "text": "```text\nVinculação de entidades: descrição → serviço do catálogo [Sevgili et al., 2022].\n\nGrande modelo de linguagem (LLM)\n\nInterpreta a descrição entre opções.\n\nExemplo didático\n\nTorneira cromada\nde mesa para lavatório.\n\nAcionamento não informado.\n\nLimite nesta tarefa\n\nInterpretar o texto não comprova compatibilidade técnica.\n\nopções do grafo\nescolhas para consultar\nGrafo de conhecimento\n\nOferece opções e recupera serviços.\n\nTORNEIRA\nOpções de acionamento\nSensor de presença\nFechamento automático\nAlavanca\n\nServiços e atributos: [CAIXA, 2026].\n\nO acionamento omitido continua indefinido.\n```",
+      "object_type": "code"
+    },
+    {
+      "id": "P0001",
+      "kind": "paragraph",
+      "start": 633,
+      "end": 1314,
+      "line": 38,
+      "text": "Vincular entidades é associar uma expressão textual a uma entidade de uma base de referência [Sevgili et al., 2022]. Aqui, ligamos a descrição a serviços SINAPI. Um grande modelo de linguagem, ou LLM, interpreta o texto, mas essa interpretação não comprova a compatibilidade técnica com o catálogo. Neste método, fornecemos ao LLM opções do grafo; suas escolhas orientam as consultas que recuperam candidatos. A torneira ilustra acabamento, instalação e tipo já informados, enquanto o acionamento continua ausente [CAIXA, 2026]. O grafo oferece alternativas, mas não revela esse acionamento omitido nem garante uma seleção correta. Essa distinção motiva a pergunta da próxima tela."
+    },
+    {
+      "id": "F0001",
+      "kind": "sentence",
+      "start": 633,
+      "end": 749,
+      "line": 38,
+      "text": "Vincular entidades é associar uma expressão textual a uma entidade de uma base de referência [Sevgili et al., 2022].",
+      "parent": "P0001"
+    },
+    {
+      "id": "F0002",
+      "kind": "sentence",
+      "start": 750,
+      "end": 794,
+      "line": 38,
+      "text": "Aqui, ligamos a descrição a serviços SINAPI.",
+      "parent": "P0001"
+    },
+    {
+      "id": "F0003",
+      "kind": "sentence",
+      "start": 795,
+      "end": 931,
+      "line": 38,
+      "text": "Um grande modelo de linguagem, ou LLM, interpreta o texto, mas essa interpretação não comprova a compatibilidade técnica com o catálogo.",
+      "parent": "P0001"
+    },
+    {
+      "id": "F0004",
+      "kind": "sentence",
+      "start": 932,
+      "end": 1042,
+      "line": 38,
+      "text": "Neste método, fornecemos ao LLM opções do grafo; suas escolhas orientam as consultas que recuperam candidatos.",
+      "parent": "P0001"
+    },
+    {
+      "id": "F0005",
+      "kind": "sentence",
+      "start": 1043,
+      "end": 1161,
+      "line": 38,
+      "text": "A torneira ilustra acabamento, instalação e tipo já informados, enquanto o acionamento continua ausente [CAIXA, 2026].",
+      "parent": "P0001"
+    },
+    {
+      "id": "F0006",
+      "kind": "sentence",
+      "start": 1162,
+      "end": 1264,
+      "line": 38,
+      "text": "O grafo oferece alternativas, mas não revela esse acionamento omitido nem garante uma seleção correta.",
+      "parent": "P0001"
+    },
+    {
+      "id": "F0007",
+      "kind": "sentence",
+      "start": 1265,
+      "end": 1314,
+      "line": 38,
+      "text": "Essa distinção motiva a pergunta da próxima tela.",
+      "parent": "P0001"
+    },
+    {
+      "id": "T0001",
+      "kind": "transition",
+      "start": 633,
+      "end": 794,
+      "line": 38,
+      "text": "Vincular entidades é associar uma expressão textual a uma entidade de uma base de referência [Sevgili et al., 2022]. Aqui, ligamos a descrição a serviços SINAPI.",
+      "source": "F0001",
+      "target": "F0002",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0002",
+      "kind": "transition",
+      "start": 750,
+      "end": 931,
+      "line": 38,
+      "text": "Aqui, ligamos a descrição a serviços SINAPI. Um grande modelo de linguagem, ou LLM, interpreta o texto, mas essa interpretação não comprova a compatibilidade técnica com o catálogo.",
+      "source": "F0002",
+      "target": "F0003",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0003",
+      "kind": "transition",
+      "start": 795,
+      "end": 1042,
+      "line": 38,
+      "text": "Um grande modelo de linguagem, ou LLM, interpreta o texto, mas essa interpretação não comprova a compatibilidade técnica com o catálogo. Neste método, fornecemos ao LLM opções do grafo; suas escolhas orientam as consultas que recuperam candidatos.",
+      "source": "F0003",
+      "target": "F0004",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0004",
+      "kind": "transition",
+      "start": 932,
+      "end": 1161,
+      "line": 38,
+      "text": "Neste método, fornecemos ao LLM opções do grafo; suas escolhas orientam as consultas que recuperam candidatos. A torneira ilustra acabamento, instalação e tipo já informados, enquanto o acionamento continua ausente [CAIXA, 2026].",
+      "source": "F0004",
+      "target": "F0005",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0005",
+      "kind": "transition",
+      "start": 1043,
+      "end": 1264,
+      "line": 38,
+      "text": "A torneira ilustra acabamento, instalação e tipo já informados, enquanto o acionamento continua ausente [CAIXA, 2026]. O grafo oferece alternativas, mas não revela esse acionamento omitido nem garante uma seleção correta.",
+      "source": "F0005",
+      "target": "F0006",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0006",
+      "kind": "transition",
+      "start": 1162,
+      "end": 1314,
+      "line": 38,
+      "text": "O grafo oferece alternativas, mas não revela esse acionamento omitido nem garante uma seleção correta. Essa distinção motiva a pergunta da próxima tela.",
+      "source": "F0006",
+      "target": "F0007",
+      "boundary": "sentence"
+    },
+    {
+      "id": "H0002",
+      "kind": "heading",
+      "start": 1318,
+      "end": 1342,
+      "line": 40,
+      "text": "Pergunta e contribuições",
+      "level": 1
+    },
+    {
+      "id": "P0002",
+      "kind": "paragraph",
+      "start": 1344,
+      "end": 1589,
+      "line": 42,
+      "text": "em que medida um método em etapas, combinando modelos de linguagem e um grafo de conhecimento, melhora a vinculação de descrições de serviços a itens SINAPI, em comparação com recuperação híbrida seguida de desambiguação por modelo de linguagem?"
+    },
+    {
+      "id": "F0008",
+      "kind": "sentence",
+      "start": 1344,
+      "end": 1589,
+      "line": 42,
+      "text": "em que medida um método em etapas, combinando modelos de linguagem e um grafo de conhecimento, melhora a vinculação de descrições de serviços a itens SINAPI, em comparação com recuperação híbrida seguida de desambiguação por modelo de linguagem?",
+      "parent": "P0002"
+    },
+    {
+      "id": "S0001",
+      "kind": "section",
+      "start": 0,
+      "end": 1314,
+      "line": 1,
+      "text": "# Da descrição ao catálogo SINAPI\n\n```text\nVinculação de entidades: descrição → serviço do catálogo [Sevgili et al., 2022].\n\nGrande modelo de linguagem (LLM)\n\nInterpreta a descrição entre opções.\n\nExemplo didático\n\nTorneira cromada\nde mesa para lavatório.\n\nAcionamento não informado.\n\nLimite nesta tarefa\n\nInterpretar o texto não comprova compatibilidade técnica.\n\nopções do grafo\nescolhas para consultar\nGrafo de conhecimento\n\nOferece opções e recupera serviços.\n\nTORNEIRA\nOpções de acionamento\nSensor de presença\nFechamento automático\nAlavanca\n\nServiços e atributos: [CAIXA, 2026].\n\nO acionamento omitido continua indefinido.\n```\n\nVincular entidades é associar uma expressão textual a uma entidade de uma base de referência [Sevgili et al., 2022]. Aqui, ligamos a descrição a serviços SINAPI. Um grande modelo de linguagem, ou LLM, interpreta o texto, mas essa interpretação não comprova a compatibilidade técnica com o catálogo. Neste método, fornecemos ao LLM opções do grafo; suas escolhas orientam as consultas que recuperam candidatos. A torneira ilustra acabamento, instalação e tipo já informados, enquanto o acionamento continua ausente [CAIXA, 2026]. O grafo oferece alternativas, mas não revela esse acionamento omitido nem garante uma seleção correta. Essa distinção motiva a pergunta da próxima tela.",
+      "heading": "H0001",
+      "level": 1
+    },
+    {
+      "id": "S0002",
+      "kind": "section",
+      "start": 1316,
+      "end": 1589,
+      "line": 40,
+      "text": "# Pergunta e contribuições\n\nem que medida um método em etapas, combinando modelos de linguagem e um grafo de conhecimento, melhora a vinculação de descrições de serviços a itens SINAPI, em comparação com recuperação híbrida seguida de desambiguação por modelo de linguagem?",
+      "heading": "H0002",
+      "level": 1
+    },
+    {
+      "id": "T0007",
+      "kind": "transition",
+      "start": 633,
+      "end": 1589,
+      "line": 38,
+      "text": "Vincular entidades é associar uma expressão textual a uma entidade de uma base de referência [Sevgili et al., 2022]. Aqui, ligamos a descrição a serviços SINAPI. Um grande modelo de linguagem, ou LLM, interpreta o texto, mas essa interpretação não comprova a compatibilidade técnica com o catálogo. Neste método, fornecemos ao LLM opções do grafo; suas escolhas orientam as consultas que recuperam candidatos. A torneira ilustra acabamento, instalação e tipo já informados, enquanto o acionamento continua ausente [CAIXA, 2026]. O grafo oferece alternativas, mas não revela esse acionamento omitido nem garante uma seleção correta. Essa distinção motiva a pergunta da próxima tela.\n\n# Pergunta e contribuições\n\nem que medida um método em etapas, combinando modelos de linguagem e um grafo de conhecimento, melhora a vinculação de descrições de serviços a itens SINAPI, em comparação com recuperação híbrida seguida de desambiguação por modelo de linguagem?",
+      "source": "P0001",
+      "target": "P0002",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "D0001",
+      "kind": "document",
+      "start": 0,
+      "end": 1589,
+      "line": 1,
+      "text": "# Da descrição ao catálogo SINAPI\n\n```text\nVinculação de entidades: descrição → serviço do catálogo [Sevgili et al., 2022].\n\nGrande modelo de linguagem (LLM)\n\nInterpreta a descrição entre opções.\n\nExemplo didático\n\nTorneira cromada\nde mesa para lavatório.\n\nAcionamento não informado.\n\nLimite nesta tarefa\n\nInterpretar o texto não comprova compatibilidade técnica.\n\nopções do grafo\nescolhas para consultar\nGrafo de conhecimento\n\nOferece opções e recupera serviços.\n\nTORNEIRA\nOpções de acionamento\nSensor de presença\nFechamento automático\nAlavanca\n\nServiços e atributos: [CAIXA, 2026].\n\nO acionamento omitido continua indefinido.\n```\n\nVincular entidades é associar uma expressão textual a uma entidade de uma base de referência [Sevgili et al., 2022]. Aqui, ligamos a descrição a serviços SINAPI. Um grande modelo de linguagem, ou LLM, interpreta o texto, mas essa interpretação não comprova a compatibilidade técnica com o catálogo. Neste método, fornecemos ao LLM opções do grafo; suas escolhas orientam as consultas que recuperam candidatos. A torneira ilustra acabamento, instalação e tipo já informados, enquanto o acionamento continua ausente [CAIXA, 2026]. O grafo oferece alternativas, mas não revela esse acionamento omitido nem garante uma seleção correta. Essa distinção motiva a pergunta da próxima tela.\n\n# Pergunta e contribuições\n\nem que medida um método em etapas, combinando modelos de linguagem e um grafo de conhecimento, melhora a vinculação de descrições de serviços a itens SINAPI, em comparação com recuperação híbrida seguida de desambiguação por modelo de linguagem?",
+      "scope": "fragment"
+    },
+    {
+      "id": "G0001",
+      "kind": "fragment",
+      "start": 0,
+      "end": 1589,
+      "line": 1,
+      "text": "# Da descrição ao catálogo SINAPI\n\n```text\nVinculação de entidades: descrição → serviço do catálogo [Sevgili et al., 2022].\n\nGrande modelo de linguagem (LLM)\n\nInterpreta a descrição entre opções.\n\nExemplo didático\n\nTorneira cromada\nde mesa para lavatório.\n\nAcionamento não informado.\n\nLimite nesta tarefa\n\nInterpretar o texto não comprova compatibilidade técnica.\n\nopções do grafo\nescolhas para consultar\nGrafo de conhecimento\n\nOferece opções e recupera serviços.\n\nTORNEIRA\nOpções de acionamento\nSensor de presença\nFechamento automático\nAlavanca\n\nServiços e atributos: [CAIXA, 2026].\n\nO acionamento omitido continua indefinido.\n```\n\nVincular entidades é associar uma expressão textual a uma entidade de uma base de referência [Sevgili et al., 2022]. Aqui, ligamos a descrição a serviços SINAPI. Um grande modelo de linguagem, ou LLM, interpreta o texto, mas essa interpretação não comprova a compatibilidade técnica com o catálogo. Neste método, fornecemos ao LLM opções do grafo; suas escolhas orientam as consultas que recuperam candidatos. A torneira ilustra acabamento, instalação e tipo já informados, enquanto o acionamento continua ausente [CAIXA, 2026]. O grafo oferece alternativas, mas não revela esse acionamento omitido nem garante uma seleção correta. Essa distinção motiva a pergunta da próxima tela.\n\n# Pergunta e contribuições\n\nem que medida um método em etapas, combinando modelos de linguagem e um grafo de conhecimento, melhora a vinculação de descrições de serviços a itens SINAPI, em comparação com recuperação híbrida seguida de desambiguação por modelo de linguagem?"
+    }
+  ],
+  "exclusions": [],
+  "risks": [
+    {
+      "id": "R0001",
+      "unit": "F0003",
+      "category": "scope",
+      "quote": "comprova"
+    },
+    {
+      "id": "R0002",
+      "unit": "F0006",
+      "category": "scope",
+      "quote": "garante"
+    }
+  ],
+  "automatic_failures": []
+}

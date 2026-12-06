@@ -1,0 +1,91 @@
+{
+  "recorded_at": "2026-10-17T20:20:49.308Z",
+  "projectId": "20261015231124-eniac-sinapi-vers-o-replanejada-h53x",
+  "url": "http://127.0.0.1:4311/project/20261015231124-eniac-sinapi-vers-o-replanejada-h53x",
+  "newSlidesUrl": "http://127.0.0.1:4311/project/20261015231124-eniac-sinapi-vers-o-replanejada-h53x?slide=4",
+  "playUrl": "http://127.0.0.1:4311/project/20261015231124-eniac-sinapi-vers-o-replanejada-h53x?slide=1&mode=play",
+  "currentNativeVersion": "735d5195-0f0a-4d7d-ba90-f93ec136972a",
+  "reviewedExportVersion": "735d5195-0f0a-4d7d-ba90-f93ec136972a",
+  "currentVisualsAndNotesMatchReviewedVersion": true,
+  "nativeStatus": "ready",
+  "mainSlides": 13,
+  "plannedSeconds": 660,
+  "marginSeconds": 60,
+  "totalSlotSeconds": 720,
+  "newSlides": [
+    4,
+    5
+  ],
+  "originalSlidesPreserved": 11,
+  "originalsByteIdentical": true,
+  "acceptanceScope": "Acréscimos de texto, dois objetos renderizados e conexões com o contexto; onze páginas anteriores preservadas byte a byte, sem certificação científica nova de seu conteúdo.",
+  "newTextGate": {
+    "state": "ACCEPTED",
+    "sha256": "bcb6828fd8709101e08c80d32982a02671c91b3b99400961155f297a164d23b3",
+    "units": 84,
+    "checks": 1042,
+    "path": "expansao-12min/gate-texto.json"
+  },
+  "newObjectsGate": {
+    "state": "ACCEPTED",
+    "sha256": "4484023ac31ca879d6e381476e144ca65161bfaccf20d4cfdfd25f7d01a45a56",
+    "units": 10,
+    "checks": 120,
+    "path": "expansao-12min/gate-objetos.json"
+  },
+  "previousDelivery": "expansao-12min/VERSAO-10MIN-ANTERIOR.json",
+  "files": {
+    "pdf": "expansao-12min/entrega/eniac-sinapi-12min.pdf",
+    "pptx": "expansao-12min/entrega/eniac-sinapi-12min.pptx",
+    "spokenText": "expansao-12min/ROTEIRO-FALA-12MIN.md",
+    "newReferences": "expansao-12min/BIBLIOGRAFIA-TEXTO.md",
+    "unchangedReferences": "entrega/FONTES-ROTEIRO.md",
+    "storyboard": "expansao-12min/PLANEJAMENTO-12MIN.md",
+    "progress": "expansao-12min/ANDAMENTO.md",
+    "designSystem": "../padroes/renato-scientific-web/"
+  },
+  "exports": [
+    {
+      "format": "pdf",
+      "path": "expansao-12min/entrega/eniac-sinapi-12min.pdf",
+      "sha256": "012797d93da9578a89aa959e7a2e81f96e10dec07be0638f18a7ccb2551b7a2b",
+      "bytes": 18196509,
+      "url": "http://127.0.0.1:4311/api/projects/20261015231124-eniac-sinapi-vers-o-replanejada-h53x/versions/735d5195-0f0a-4d7d-ba90-f93ec136972a/export?format=pdf"
+    },
+    {
+      "format": "pptx",
+      "path": "expansao-12min/entrega/eniac-sinapi-12min.pptx",
+      "sha256": "760982aa7dcc34ec13522681f708989a45c497bc23bfaf95ea4ee555a0294788",
+      "bytes": 19479415,
+      "url": "http://127.0.0.1:4311/api/projects/20261015231124-eniac-sinapi-vers-o-replanejada-h53x/versions/735d5195-0f0a-4d7d-ba90-f93ec136972a/export?format=pptx"
+    }
+  ],
+  "verification": {
+    "pdfPages": 13,
+    "pptxSlides": 13,
+    "pptxNotes": 13,
+    "exactExportedImages": 13,
+    "oldImagesNotesContent": 11,
+    "newWorkspaceSlidesVisible": [
+      4,
+      5
+    ],
+    "playSequence": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "inEditorBrowserAvailable": false
+  },
+  "limitations": [
+    "Tempo é meta editorial; ainda é necessário ensaio humano cronometrado e teste no equipamento da apresentação.",
+    "Contadores impressos e acumulados das onze notas antigas permanecem históricos por determinação de preservação. O aplicativo navega13posições; o roteiro12mincontém os acumulados atuais.",
+    "PPTX contém o conteúdo visual como imagens e as notas como texto nativo.",
+    "Browser interno indisponível; imagens e superfície real verificadas em Chromium independente.",
+    "Quatro antecedentes selecionados entre as referências do artigo; não é revisão exaustiva nem o capítulo de trabalhos relacionados da dissertação.",
+    "Gate verifica integridade do registro; aceitação é localizada, não aprovação institucional, revisão por pares ou garantia universal contra plágio."
+  ],
+  "previousPointerSha256": "ab6fd4e457c97109fbd51653a2b9cda7eebf3eaac5750a39a9dc2a7f5caa31bd",
+  "integratedScriptSha256": "3d4d2aad53bbdaa3ee0187b9e9c820fa678e46a911c017dcd1598a174d2cee42"
+}

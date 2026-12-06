@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "brand": {
+    "name": "ENIAC · Chain KG",
+    "tagline": "",
+    "voice": "Científica, direta, didática, sem promessas não avaliadas",
+    "logoUsage": "Use the primary logo with clear space; never distort or recolor it.",
+    "assetMaterialIds": []
+  },
+  "style": {
+    "direction": "Web landing page aplicada a slides científicos, com diagramas precisos",
+    "keywords": "Modern research product keynote with a precise web landing-page visual system. White background, navy headlines, teal accents, generous whitespace, huge readable sans-serif typography. Three content slides, no cover. One unmistakable message per slide. Diagrams must have simple left-to-right arrows, no crossed lines, clear legend for LLM vs KG, and no invented validation. Scientific visual draft, not approved final presentation.",
+    "imageTreatment": "Sem fotografias ou decoração; diagrama e gráfico prioritários"
+  },
+  "colors": {
+    "primary": "#0F766E",
+    "primaryTint": "#E7F1F1",
+    "accent": "#2563EB",
+    "accentTint": "#EBECEE",
+    "ink": "#0F172A",
+    "surface": "#FFFFFF",
+    "background": "#F8FAFC",
+    "backgroundWarm": "#FBF7F2"
+  },
+  "typography": {
+    "headingFont": "Inter",
+    "bodyFont": "Inter",
+    "monoFont": "JetBrains Mono",
+    "headingWeight": 700,
+    "bodyWeight": 400,
+    "scale": "Títulos muito grandes; corpo mínimo24px; rodapés legíveis"
+  },
+  "effects": {
+    "shadow": "Soft, low-elevation shadow; avoid heavy floating cards",
+    "border": "1px hairline using Ink at 12% opacity",
+    "texture": "Clean surfaces; use texture only when it belongs to the selected visual direction"
+  },
+  "spacing": {
+    "density": "spacious",
+    "baseUnit": 8,
+    "sectionGap": 32
+  },
+  "radius": {
+    "card": 16,
+    "control": 10,
+    "pill": 999
+  }
+}

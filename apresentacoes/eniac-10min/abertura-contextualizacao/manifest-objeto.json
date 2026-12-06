@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "document_sha256": "beb6f5ac658f39dcc84cd0679908976343fb07f5894751387434abdfcdaad851",
+  "catalog_sha256": "516a705a154bd207268f16d67149109cdd23bd9a7a0ff23c1243662d70f6f856",
+  "protocol_sha256": "6e88e0ee0de1d16a3e99f31aaccd71e5efe6611a0cf0604cea2f3322cff09571",
+  "format": "markdown",
+  "scope": "fragment",
+  "profile": {
+    "path": "/home/rrdls/eqm-code-renato-ramos/perfil-escrita.json",
+    "sha256": "115e7ff7e58d6cd0eed4578bdc927176d3d340bfca70e80b40c7f1ead89e700d",
+    "data": {
+      "schema_version": 1,
+      "language": "pt-BR",
+      "audience": "Banca de mestrado e pesquisadores de Ciência da Computação",
+      "discipline": "Ciência da Computação aplicada à construção civil",
+      "reader_context": {
+        "assumed_knowledge": [
+          "Fundamentos de Ciência da Computação"
+        ],
+        "not_assumed": [
+          "Engenharia Civil",
+          "Orçamentação de obras",
+          "SINAPI e seus catálogos e cadernos técnicos"
+        ],
+        "explanation_policy": "Definir os conceitos da construção civil antes de depender deles; explicar objeto, função, relações e consequência para a pesquisa. Não tratar familiaridade com Computação como domínio automático de toda técnica especializada."
+      },
+      "citation_policy": {
+        "external_sentence_citation": true,
+        "consulted_support_required": true,
+        "verified_reference_required": true,
+        "common_knowledge_exemption": false
+      }
+    },
+    "selection": "nearest"
+  },
+  "units": [
+    {
+      "id": "H0001",
+      "kind": "heading",
+      "start": 2,
+      "end": 31,
+      "line": 1,
+      "text": "Objeto da abertura contextual",
+      "level": 1
+    },
+    {
+      "id": "O0001",
+      "kind": "object",
+      "start": 33,
+      "end": 1462,
+      "line": 3,
+      "text": "```text\nImagem: slides/abertura.png\nSHA256: bc5bbe423759d88a88c2d961fa5947a3a30819f69bba75db720813afcdbc3901\nTexto visível confrontado com os pixels:\nENIAC\nCONTEXTO\nDo projeto ao orçamento\nOrçamentar envolve identificar e quantificar serviços e avaliar seus custos unitários [TCU, 2014].\nProjeto → Serviços e quantidades → Custos de referência → Planilha orçamentária [TCU, 2014].\nEsquema simplificado; síntese visual autoral baseada em TCU [2014, páginas 18, 20–21 e 37–38].\nNosso recorte: descrição → serviço de referência.\nNão calculamos o orçamento completo.\nObservação visual localizada:\nCabeçalho ENIAC/CONTEXTO e título grande navy/teal. Quatro zonas conectadas por setas para a direita: prancha de projeto com edificação, relação tabular de serviços e quantidades, documento encadernado de custos de referência e planilha. As tabelas são esquemáticas e não exibem preços, quantidades ou dados de execução. A citação TCU aparece na frase explicativa, ao fim do fluxo e no crédito da síntese. A faixa inferior teal destaca a associação descrição → serviço de referência e a ressalva de que o orçamento completo não é calculado. As setas do percurso são uma simplificação didática, não um procedimento automatizado executado pelo método; a faixa inferior delimita seu recorte. Não há fórmula, resultado, código de serviço, alegação de acerto, contador ou duração. Ilustrações novas, não reproduções de figuras do manual.\n```",
+      "object_type": "code"
+    },
+    {
+      "id": "S0001",
+      "kind": "section",
+      "start": 0,
+      "end": 1462,
+      "line": 1,
+      "text": "# Objeto da abertura contextual\n\n```text\nImagem: slides/abertura.png\nSHA256: bc5bbe423759d88a88c2d961fa5947a3a30819f69bba75db720813afcdbc3901\nTexto visível confrontado com os pixels:\nENIAC\nCONTEXTO\nDo projeto ao orçamento\nOrçamentar envolve identificar e quantificar serviços e avaliar seus custos unitários [TCU, 2014].\nProjeto → Serviços e quantidades → Custos de referência → Planilha orçamentária [TCU, 2014].\nEsquema simplificado; síntese visual autoral baseada em TCU [2014, páginas 18, 20–21 e 37–38].\nNosso recorte: descrição → serviço de referência.\nNão calculamos o orçamento completo.\nObservação visual localizada:\nCabeçalho ENIAC/CONTEXTO e título grande navy/teal. Quatro zonas conectadas por setas para a direita: prancha de projeto com edificação, relação tabular de serviços e quantidades, documento encadernado de custos de referência e planilha. As tabelas são esquemáticas e não exibem preços, quantidades ou dados de execução. A citação TCU aparece na frase explicativa, ao fim do fluxo e no crédito da síntese. A faixa inferior teal destaca a associação descrição → serviço de referência e a ressalva de que o orçamento completo não é calculado. As setas do percurso são uma simplificação didática, não um procedimento automatizado executado pelo método; a faixa inferior delimita seu recorte. Não há fórmula, resultado, código de serviço, alegação de acerto, contador ou duração. Ilustrações novas, não reproduções de figuras do manual.\n```",
+      "heading": "H0001",
+      "level": 1
+    },
+    {
+      "id": "D0001",
+      "kind": "document",
+      "start": 0,
+      "end": 1462,
+      "line": 1,
+      "text": "# Objeto da abertura contextual\n\n```text\nImagem: slides/abertura.png\nSHA256: bc5bbe423759d88a88c2d961fa5947a3a30819f69bba75db720813afcdbc3901\nTexto visível confrontado com os pixels:\nENIAC\nCONTEXTO\nDo projeto ao orçamento\nOrçamentar envolve identificar e quantificar serviços e avaliar seus custos unitários [TCU, 2014].\nProjeto → Serviços e quantidades → Custos de referência → Planilha orçamentária [TCU, 2014].\nEsquema simplificado; síntese visual autoral baseada em TCU [2014, páginas 18, 20–21 e 37–38].\nNosso recorte: descrição → serviço de referência.\nNão calculamos o orçamento completo.\nObservação visual localizada:\nCabeçalho ENIAC/CONTEXTO e título grande navy/teal. Quatro zonas conectadas por setas para a direita: prancha de projeto com edificação, relação tabular de serviços e quantidades, documento encadernado de custos de referência e planilha. As tabelas são esquemáticas e não exibem preços, quantidades ou dados de execução. A citação TCU aparece na frase explicativa, ao fim do fluxo e no crédito da síntese. A faixa inferior teal destaca a associação descrição → serviço de referência e a ressalva de que o orçamento completo não é calculado. As setas do percurso são uma simplificação didática, não um procedimento automatizado executado pelo método; a faixa inferior delimita seu recorte. Não há fórmula, resultado, código de serviço, alegação de acerto, contador ou duração. Ilustrações novas, não reproduções de figuras do manual.\n```",
+      "scope": "fragment"
+    },
+    {
+      "id": "G0001",
+      "kind": "fragment",
+      "start": 0,
+      "end": 1462,
+      "line": 1,
+      "text": "# Objeto da abertura contextual\n\n```text\nImagem: slides/abertura.png\nSHA256: bc5bbe423759d88a88c2d961fa5947a3a30819f69bba75db720813afcdbc3901\nTexto visível confrontado com os pixels:\nENIAC\nCONTEXTO\nDo projeto ao orçamento\nOrçamentar envolve identificar e quantificar serviços e avaliar seus custos unitários [TCU, 2014].\nProjeto → Serviços e quantidades → Custos de referência → Planilha orçamentária [TCU, 2014].\nEsquema simplificado; síntese visual autoral baseada em TCU [2014, páginas 18, 20–21 e 37–38].\nNosso recorte: descrição → serviço de referência.\nNão calculamos o orçamento completo.\nObservação visual localizada:\nCabeçalho ENIAC/CONTEXTO e título grande navy/teal. Quatro zonas conectadas por setas para a direita: prancha de projeto com edificação, relação tabular de serviços e quantidades, documento encadernado de custos de referência e planilha. As tabelas são esquemáticas e não exibem preços, quantidades ou dados de execução. A citação TCU aparece na frase explicativa, ao fim do fluxo e no crédito da síntese. A faixa inferior teal destaca a associação descrição → serviço de referência e a ressalva de que o orçamento completo não é calculado. As setas do percurso são uma simplificação didática, não um procedimento automatizado executado pelo método; a faixa inferior delimita seu recorte. Não há fórmula, resultado, código de serviço, alegação de acerto, contador ou duração. Ilustrações novas, não reproduções de figuras do manual.\n```"
+    }
+  ],
+  "exclusions": [],
+  "risks": [],
+  "automatic_failures": []
+}

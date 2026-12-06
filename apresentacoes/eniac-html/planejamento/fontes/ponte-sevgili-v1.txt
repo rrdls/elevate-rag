@@ -1,0 +1,75 @@
+                                        Disclaimer: © Özge Sevgili, Artem Shelmanov, Mikhail Arkhipov, Alexander Panchenko, and Chris Biemann, 2022. The definitive, peer reviewed and edited
+                                        version of this article is published in the Semantic Web Journal, Special Issue on Deep Learning and Knowledge Graphs, 2022
+
+
+
+
+                                        Neural Entity Linking: A Survey of Models
+                                        Based on Deep Learning
+                                        Özge Sevgili a,* , Artem Shelmanov d,b,c,** , Mikhail Arkhipov e , Alexander Panchenko b , Chris Biemann a
+                                        a
+                                          Language Technology Group, Universität Hamburg, Informatikum, Vogt-Kölln-Straße 30, 22527 Hamburg,
+                                        Germany
+arXiv:2006.00575v4 [cs.CL] 7 Apr 2022
+
+
+
+
+                                        E-mails: oezge.sevgili.ergueven@studium.uni-hamburg.de, christian.biemann@uni-hamburg.de
+                                        b
+                                          Center for Artificial Intelligence Technologies, Skolkovo Institute of Science and Technology, Bolshoy Boulevard
+                                        30, bld. 1, 121205, Moscow, Russia
+                                        E-mail: a.panchenko@skoltech.ru
+                                        c
+                                          Research Computing Center, Lomonosov Moscow State University, GSP-1, Leninskie Gory, 119991, Moscow,
+                                        Russia
+                                        d
+                                          AIRI, Nizhny Susalny lane 5 p. 19, 105064, Moscow, Russia
+                                        E-mail: shelmanov@airi.net
+                                        e
+                                          Neural Networks and Deep Learning Laboratory, Moscow Institute of Physics and Technology, 9 Institutskiy per.,
+                                        Dolgoprudny, 141701, Moscow, Russia
+                                        E-mail: arkhipov@yahoo.com
+
+                                        Editors: Mehwish Alam, FIZ Karlsruhe - Leibniz Institute for Information Infrastructure, Germany; Davide Buscaldi, LIPN, Université
+                                        Sorbonne Paris Nord, France; Michael Cochez, Vrije University of Amsterdam, the Netherlands; Francesco Osborne, Knowledge Media
+                                        Institute, (KMi), The Open University, UK; Diego Reforgiato Recupero, University of Cagliari, Italy; Harald Sack, FIZ Karlsruhe - Leibniz
+                                        Institute for Information Infrastructure, Germany
+                                        Solicited reviews: Italo Lopes Oliveira, University or Company name, Country; Sahar Vahdati, University or Company name, Country;
+                                        Mojtaba Nayyeri, University or Company name, Country; Daza Cruz, University or Company name, Country; Anonymous, University or
+                                        Company name, Country
+                                        Open reviews: First Open Reviewer, University or Company name, Country; Second Open Reviewer, University or Company name, Country
+
+
+
+
+                                        Abstract. This survey presents a comprehensive description of recent neural entity linking (EL) systems developed since 2015
+                                        as a result of the “deep learning revolution” in natural language processing. Its goal is to systemize design features of neural
+                                        entity linking systems and compare their performance to the remarkable classic methods on common benchmarks. This work
+                                        distills a generic architecture of a neural EL system and discusses its components, such as candidate generation, mention-
+                                        context encoding, and entity ranking, summarizing prominent methods for each of them. The vast variety of modifications of this
+                                        general architecture are grouped by several common themes: joint entity mention detection and disambiguation, models for global
+                                        linking, domain-independent techniques including zero-shot and distant supervision methods, and cross-lingual approaches.
+                                        Since many neural models take advantage of entity and mention/context embeddings to represent their meaning, this work also
+                                        overviews prominent entity embedding techniques. Finally, the survey touches on applications of entity linking, focusing on the
+                                        recently emerged use-case of enhancing deep pre-trained masked language models based on the Transformer architecture.
+
+                                        Keywords: Entity Linking, Deep Learning, Neural Networks, Natural Language Processing, Knowledge Graphs
+1. Introduction                                             ing (see Section 5). This wide range of direct applica-
+                                                            tions is the reason why entity linking is enjoying great
+    Knowledge Graphs (KGs), such as Freebase [14],          interest from both academy and industry for more than
+DBpedia [92], and Wikidata [184], contain rich and          two decades.
+precise information about entities of all kinds, such as
+persons, locations, organizations, movies, and scien-       This is why Entity Linking (EL) – the process of        their deep layered architectures. This reduces the bur-
+matching a mention, e.g. “Michael Jordan”, in a tex-        den of manual feature engineering and enables signifi-
+tual context to a KG record (e.g. “basketball player” or    cant improvements in EL and other tasks.
+“mathematician”) fitting the context – is the key tech-        In this survey, we systemize recently proposed neu-
+                                                            ral models, distilling one generic architecture used by
+nology enabling various semantic applications. Thus,
+                                                            the majority of neural EL models (illustrated in Fig-
+EL is the task of identifying an entity mention in the
+                                                            ures 2 and 5). We describe the models used in each
+(unstructured) text and establishing a link to an entry
+                                                            component of this architecture, e.g. candidate genera-
+in a (structured) knowledge graph.
+                                                            tion, mention-context encoding, entity ranking. Promi-

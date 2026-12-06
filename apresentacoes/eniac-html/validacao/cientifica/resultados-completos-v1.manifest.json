@@ -1,0 +1,436 @@
+{
+  "schema_version": 1,
+  "document_sha256": "f2361b536d168bcfa785c003ebd60c9766c1791ab36691fe745ce772a09c3bfd",
+  "catalog_sha256": "516a705a154bd207268f16d67149109cdd23bd9a7a0ff23c1243662d70f6f856",
+  "protocol_sha256": "e879ffe4ec49d2503fd61e0a9b03a5637a3fabbd799a1018853f428eaf3c63c6",
+  "format": "markdown",
+  "scope": "fragment",
+  "profile": {
+    "path": "/home/rrdls/eqm-code-renato-ramos/perfil-escrita.json",
+    "sha256": "115e7ff7e58d6cd0eed4578bdc927176d3d340bfca70e80b40c7f1ead89e700d",
+    "data": {
+      "schema_version": 1,
+      "language": "pt-BR",
+      "audience": "Banca de mestrado e pesquisadores de Ciência da Computação",
+      "discipline": "Ciência da Computação aplicada à construção civil",
+      "reader_context": {
+        "assumed_knowledge": [
+          "Fundamentos de Ciência da Computação"
+        ],
+        "not_assumed": [
+          "Engenharia Civil",
+          "Orçamentação de obras",
+          "SINAPI e seus catálogos e cadernos técnicos"
+        ],
+        "explanation_policy": "Definir os conceitos da construção civil antes de depender deles; explicar objeto, função, relações e consequência para a pesquisa. Não tratar familiaridade com Computação como domínio automático de toda técnica especializada."
+      },
+      "citation_policy": {
+        "external_sentence_citation": true,
+        "consulted_support_required": true,
+        "verified_reference_required": true,
+        "common_knowledge_exemption": false
+      }
+    },
+    "selection": "explicit"
+  },
+  "units": [
+    {
+      "id": "P0001",
+      "kind": "paragraph",
+      "start": 0,
+      "end": 329,
+      "line": 1,
+      "text": "Agora comparamos as quatro etapas nos dois modelos. Esses resultados são iguais em k cinco, dez e quinze, com 354 descrições por modelo. A classe usa F1; os Hits de grupo, documentação e componente verificam ao menos uma alternativa compatível. São medidas das saídas de cada etapa, não percentuais cumulativos de um único funil."
+    },
+    {
+      "id": "F0001",
+      "kind": "sentence",
+      "start": 0,
+      "end": 51,
+      "line": 1,
+      "text": "Agora comparamos as quatro etapas nos dois modelos.",
+      "parent": "P0001"
+    },
+    {
+      "id": "F0002",
+      "kind": "sentence",
+      "start": 52,
+      "end": 136,
+      "line": 1,
+      "text": "Esses resultados são iguais em k cinco, dez e quinze, com 354 descrições por modelo.",
+      "parent": "P0001"
+    },
+    {
+      "id": "F0003",
+      "kind": "sentence",
+      "start": 137,
+      "end": 244,
+      "line": 1,
+      "text": "A classe usa F1; os Hits de grupo, documentação e componente verificam ao menos uma alternativa compatível.",
+      "parent": "P0001"
+    },
+    {
+      "id": "F0004",
+      "kind": "sentence",
+      "start": 245,
+      "end": 329,
+      "line": 1,
+      "text": "São medidas das saídas de cada etapa, não percentuais cumulativos de um único funil.",
+      "parent": "P0001"
+    },
+    {
+      "id": "T0001",
+      "kind": "transition",
+      "start": 0,
+      "end": 136,
+      "line": 1,
+      "text": "Agora comparamos as quatro etapas nos dois modelos. Esses resultados são iguais em k cinco, dez e quinze, com 354 descrições por modelo.",
+      "source": "F0001",
+      "target": "F0002",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0002",
+      "kind": "transition",
+      "start": 52,
+      "end": 244,
+      "line": 1,
+      "text": "Esses resultados são iguais em k cinco, dez e quinze, com 354 descrições por modelo. A classe usa F1; os Hits de grupo, documentação e componente verificam ao menos uma alternativa compatível.",
+      "source": "F0002",
+      "target": "F0003",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0003",
+      "kind": "transition",
+      "start": 137,
+      "end": 329,
+      "line": 1,
+      "text": "A classe usa F1; os Hits de grupo, documentação e componente verificam ao menos uma alternativa compatível. São medidas das saídas de cada etapa, não percentuais cumulativos de um único funil.",
+      "source": "F0003",
+      "target": "F0004",
+      "boundary": "sentence"
+    },
+    {
+      "id": "O0001",
+      "kind": "object",
+      "start": 331,
+      "end": 586,
+      "line": 3,
+      "text": "| Etapa | Métrica | GPT-5.4 nano | Gemini 3.1 Flash Lite |\n|---|---|---:|---:|\n| Classe SINAPI | F1 | 98,87% | 99,72% |\n| Grupo funcional | Hit | 93,79% | 98,87% |\n| Documentação | Hit | 90,68% | 97,74% |\n| Componente normalizado | Hit | 92,09% | 98,31% |",
+      "object_type": "table"
+    },
+    {
+      "id": "P0002",
+      "kind": "paragraph",
+      "start": 588,
+      "end": 937,
+      "line": 10,
+      "text": "A tabela reúne os dois modelos nos três valores de k. O F1 geral considera 348 descrições com atributos na referência. A condição de primeira opção de componente correta seleciona 277 casos para GPT e 325 para Gemini. Os F1 são médias por descrição; os subconjuntos diferem entre modelos. Isso não demonstra o efeito causal de corrigir o componente."
+    },
+    {
+      "id": "F0005",
+      "kind": "sentence",
+      "start": 588,
+      "end": 641,
+      "line": 10,
+      "text": "A tabela reúne os dois modelos nos três valores de k.",
+      "parent": "P0002"
+    },
+    {
+      "id": "F0006",
+      "kind": "sentence",
+      "start": 642,
+      "end": 706,
+      "line": 10,
+      "text": "O F1 geral considera 348 descrições com atributos na referência.",
+      "parent": "P0002"
+    },
+    {
+      "id": "F0007",
+      "kind": "sentence",
+      "start": 707,
+      "end": 805,
+      "line": 10,
+      "text": "A condição de primeira opção de componente correta seleciona 277 casos para GPT e 325 para Gemini.",
+      "parent": "P0002"
+    },
+    {
+      "id": "F0008",
+      "kind": "sentence",
+      "start": 806,
+      "end": 876,
+      "line": 10,
+      "text": "Os F1 são médias por descrição; os subconjuntos diferem entre modelos.",
+      "parent": "P0002"
+    },
+    {
+      "id": "F0009",
+      "kind": "sentence",
+      "start": 877,
+      "end": 937,
+      "line": 10,
+      "text": "Isso não demonstra o efeito causal de corrigir o componente.",
+      "parent": "P0002"
+    },
+    {
+      "id": "T0004",
+      "kind": "transition",
+      "start": 588,
+      "end": 706,
+      "line": 10,
+      "text": "A tabela reúne os dois modelos nos três valores de k. O F1 geral considera 348 descrições com atributos na referência.",
+      "source": "F0005",
+      "target": "F0006",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0005",
+      "kind": "transition",
+      "start": 642,
+      "end": 805,
+      "line": 10,
+      "text": "O F1 geral considera 348 descrições com atributos na referência. A condição de primeira opção de componente correta seleciona 277 casos para GPT e 325 para Gemini.",
+      "source": "F0006",
+      "target": "F0007",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0006",
+      "kind": "transition",
+      "start": 707,
+      "end": 876,
+      "line": 10,
+      "text": "A condição de primeira opção de componente correta seleciona 277 casos para GPT e 325 para Gemini. Os F1 são médias por descrição; os subconjuntos diferem entre modelos.",
+      "source": "F0007",
+      "target": "F0008",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0007",
+      "kind": "transition",
+      "start": 806,
+      "end": 937,
+      "line": 10,
+      "text": "Os F1 são médias por descrição; os subconjuntos diferem entre modelos. Isso não demonstra o efeito causal de corrigir o componente.",
+      "source": "F0008",
+      "target": "F0009",
+      "boundary": "sentence"
+    },
+    {
+      "id": "O0002",
+      "kind": "object",
+      "start": 939,
+      "end": 1357,
+      "line": 12,
+      "text": "| Modelo | k | F1 geral | n | F1 condicional | n |\n|---|---:|---:|---:|---:|---:|\n| GPT-5.4 nano | 5 | 78,50% | 348 | 84,90% | 277 |\n| GPT-5.4 nano | 10 | 79,07% | 348 | 84,90% | 277 |\n| GPT-5.4 nano | 15 | 78,78% | 348 | 84,90% | 277 |\n| Gemini 3.1 Flash Lite | 5 | 91,61% | 348 | 93,53% | 325 |\n| Gemini 3.1 Flash Lite | 10 | 91,32% | 348 | 93,22% | 325 |\n| Gemini 3.1 Flash Lite | 15 | 91,32% | 348 | 93,22% | 325 |",
+      "object_type": "table"
+    },
+    {
+      "id": "P0003",
+      "kind": "paragraph",
+      "start": 1359,
+      "end": 1482,
+      "line": 21,
+      "text": "As decisões anteriores à recuperação são reutilizadas ao variar k, sem repetir essas etapas para cada limite de candidatos."
+    },
+    {
+      "id": "F0010",
+      "kind": "sentence",
+      "start": 1359,
+      "end": 1482,
+      "line": 21,
+      "text": "As decisões anteriores à recuperação são reutilizadas ao variar k, sem repetir essas etapas para cada limite de candidatos.",
+      "parent": "P0003"
+    },
+    {
+      "id": "P0004",
+      "kind": "paragraph",
+      "start": 1484,
+      "end": 1549,
+      "line": 23,
+      "text": "Aqui, componente significa a família normalizada usada no método."
+    },
+    {
+      "id": "F0011",
+      "kind": "sentence",
+      "start": 1484,
+      "end": 1549,
+      "line": 23,
+      "text": "Aqui, componente significa a família normalizada usada no método.",
+      "parent": "P0004"
+    },
+    {
+      "id": "P0005",
+      "kind": "paragraph",
+      "start": 1551,
+      "end": 1694,
+      "line": 25,
+      "text": "O F1 da lista de classes também considera previsões indevidas e classes esperadas ausentes, portanto não é uma medida apenas da primeira opção."
+    },
+    {
+      "id": "F0012",
+      "kind": "sentence",
+      "start": 1551,
+      "end": 1694,
+      "line": 25,
+      "text": "O F1 da lista de classes também considera previsões indevidas e classes esperadas ausentes, portanto não é uma medida apenas da primeira opção.",
+      "parent": "P0005"
+    },
+    {
+      "id": "P0006",
+      "kind": "paragraph",
+      "start": 1696,
+      "end": 1838,
+      "line": 27,
+      "text": "A coluna geral considera as 348 descrições com algum atributo na referência; as seis descrições sem atributos anotados não entram nessa média."
+    },
+    {
+      "id": "F0013",
+      "kind": "sentence",
+      "start": 1696,
+      "end": 1838,
+      "line": 27,
+      "text": "A coluna geral considera as 348 descrições com algum atributo na referência; as seis descrições sem atributos anotados não entram nessa média.",
+      "parent": "P0006"
+    },
+    {
+      "id": "P0007",
+      "kind": "paragraph",
+      "start": 1840,
+      "end": 1929,
+      "line": 29,
+      "text": "A variação de alguns F1 com k não significa que o modelo repetiu a extração de atributos."
+    },
+    {
+      "id": "F0014",
+      "kind": "sentence",
+      "start": 1840,
+      "end": 1929,
+      "line": 29,
+      "text": "A variação de alguns F1 com k não significa que o modelo repetiu a extração de atributos.",
+      "parent": "P0007"
+    },
+    {
+      "id": "P0008",
+      "kind": "paragraph",
+      "start": 1931,
+      "end": 2102,
+      "line": 31,
+      "text": "O resultado avaliado usa um campo resumido de atributos, cujo ramo representativo pode mudar com os candidatos recuperados, mesmo com as extrações anteriores reutilizadas."
+    },
+    {
+      "id": "F0015",
+      "kind": "sentence",
+      "start": 1931,
+      "end": 2102,
+      "line": 31,
+      "text": "O resultado avaliado usa um campo resumido de atributos, cujo ramo representativo pode mudar com os candidatos recuperados, mesmo com as extrações anteriores reutilizadas.",
+      "parent": "P0008"
+    },
+    {
+      "id": "T0008",
+      "kind": "transition",
+      "start": 0,
+      "end": 937,
+      "line": 1,
+      "text": "Agora comparamos as quatro etapas nos dois modelos. Esses resultados são iguais em k cinco, dez e quinze, com 354 descrições por modelo. A classe usa F1; os Hits de grupo, documentação e componente verificam ao menos uma alternativa compatível. São medidas das saídas de cada etapa, não percentuais cumulativos de um único funil.\n\n| Etapa | Métrica | GPT-5.4 nano | Gemini 3.1 Flash Lite |\n|---|---|---:|---:|\n| Classe SINAPI | F1 | 98,87% | 99,72% |\n| Grupo funcional | Hit | 93,79% | 98,87% |\n| Documentação | Hit | 90,68% | 97,74% |\n| Componente normalizado | Hit | 92,09% | 98,31% |\n\nA tabela reúne os dois modelos nos três valores de k. O F1 geral considera 348 descrições com atributos na referência. A condição de primeira opção de componente correta seleciona 277 casos para GPT e 325 para Gemini. Os F1 são médias por descrição; os subconjuntos diferem entre modelos. Isso não demonstra o efeito causal de corrigir o componente.",
+      "source": "P0001",
+      "target": "P0002",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0009",
+      "kind": "transition",
+      "start": 588,
+      "end": 1482,
+      "line": 10,
+      "text": "A tabela reúne os dois modelos nos três valores de k. O F1 geral considera 348 descrições com atributos na referência. A condição de primeira opção de componente correta seleciona 277 casos para GPT e 325 para Gemini. Os F1 são médias por descrição; os subconjuntos diferem entre modelos. Isso não demonstra o efeito causal de corrigir o componente.\n\n| Modelo | k | F1 geral | n | F1 condicional | n |\n|---|---:|---:|---:|---:|---:|\n| GPT-5.4 nano | 5 | 78,50% | 348 | 84,90% | 277 |\n| GPT-5.4 nano | 10 | 79,07% | 348 | 84,90% | 277 |\n| GPT-5.4 nano | 15 | 78,78% | 348 | 84,90% | 277 |\n| Gemini 3.1 Flash Lite | 5 | 91,61% | 348 | 93,53% | 325 |\n| Gemini 3.1 Flash Lite | 10 | 91,32% | 348 | 93,22% | 325 |\n| Gemini 3.1 Flash Lite | 15 | 91,32% | 348 | 93,22% | 325 |\n\nAs decisões anteriores à recuperação são reutilizadas ao variar k, sem repetir essas etapas para cada limite de candidatos.",
+      "source": "P0002",
+      "target": "P0003",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0010",
+      "kind": "transition",
+      "start": 1359,
+      "end": 1549,
+      "line": 21,
+      "text": "As decisões anteriores à recuperação são reutilizadas ao variar k, sem repetir essas etapas para cada limite de candidatos.\n\nAqui, componente significa a família normalizada usada no método.",
+      "source": "P0003",
+      "target": "P0004",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0011",
+      "kind": "transition",
+      "start": 1484,
+      "end": 1694,
+      "line": 23,
+      "text": "Aqui, componente significa a família normalizada usada no método.\n\nO F1 da lista de classes também considera previsões indevidas e classes esperadas ausentes, portanto não é uma medida apenas da primeira opção.",
+      "source": "P0004",
+      "target": "P0005",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0012",
+      "kind": "transition",
+      "start": 1551,
+      "end": 1838,
+      "line": 25,
+      "text": "O F1 da lista de classes também considera previsões indevidas e classes esperadas ausentes, portanto não é uma medida apenas da primeira opção.\n\nA coluna geral considera as 348 descrições com algum atributo na referência; as seis descrições sem atributos anotados não entram nessa média.",
+      "source": "P0005",
+      "target": "P0006",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0013",
+      "kind": "transition",
+      "start": 1696,
+      "end": 1929,
+      "line": 27,
+      "text": "A coluna geral considera as 348 descrições com algum atributo na referência; as seis descrições sem atributos anotados não entram nessa média.\n\nA variação de alguns F1 com k não significa que o modelo repetiu a extração de atributos.",
+      "source": "P0006",
+      "target": "P0007",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0014",
+      "kind": "transition",
+      "start": 1840,
+      "end": 2102,
+      "line": 29,
+      "text": "A variação de alguns F1 com k não significa que o modelo repetiu a extração de atributos.\n\nO resultado avaliado usa um campo resumido de atributos, cujo ramo representativo pode mudar com os candidatos recuperados, mesmo com as extrações anteriores reutilizadas.",
+      "source": "P0007",
+      "target": "P0008",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "D0001",
+      "kind": "document",
+      "start": 0,
+      "end": 2102,
+      "line": 1,
+      "text": "Agora comparamos as quatro etapas nos dois modelos. Esses resultados são iguais em k cinco, dez e quinze, com 354 descrições por modelo. A classe usa F1; os Hits de grupo, documentação e componente verificam ao menos uma alternativa compatível. São medidas das saídas de cada etapa, não percentuais cumulativos de um único funil.\n\n| Etapa | Métrica | GPT-5.4 nano | Gemini 3.1 Flash Lite |\n|---|---|---:|---:|\n| Classe SINAPI | F1 | 98,87% | 99,72% |\n| Grupo funcional | Hit | 93,79% | 98,87% |\n| Documentação | Hit | 90,68% | 97,74% |\n| Componente normalizado | Hit | 92,09% | 98,31% |\n\nA tabela reúne os dois modelos nos três valores de k. O F1 geral considera 348 descrições com atributos na referência. A condição de primeira opção de componente correta seleciona 277 casos para GPT e 325 para Gemini. Os F1 são médias por descrição; os subconjuntos diferem entre modelos. Isso não demonstra o efeito causal de corrigir o componente.\n\n| Modelo | k | F1 geral | n | F1 condicional | n |\n|---|---:|---:|---:|---:|---:|\n| GPT-5.4 nano | 5 | 78,50% | 348 | 84,90% | 277 |\n| GPT-5.4 nano | 10 | 79,07% | 348 | 84,90% | 277 |\n| GPT-5.4 nano | 15 | 78,78% | 348 | 84,90% | 277 |\n| Gemini 3.1 Flash Lite | 5 | 91,61% | 348 | 93,53% | 325 |\n| Gemini 3.1 Flash Lite | 10 | 91,32% | 348 | 93,22% | 325 |\n| Gemini 3.1 Flash Lite | 15 | 91,32% | 348 | 93,22% | 325 |\n\nAs decisões anteriores à recuperação são reutilizadas ao variar k, sem repetir essas etapas para cada limite de candidatos.\n\nAqui, componente significa a família normalizada usada no método.\n\nO F1 da lista de classes também considera previsões indevidas e classes esperadas ausentes, portanto não é uma medida apenas da primeira opção.\n\nA coluna geral considera as 348 descrições com algum atributo na referência; as seis descrições sem atributos anotados não entram nessa média.\n\nA variação de alguns F1 com k não significa que o modelo repetiu a extração de atributos.\n\nO resultado avaliado usa um campo resumido de atributos, cujo ramo representativo pode mudar com os candidatos recuperados, mesmo com as extrações anteriores reutilizadas.",
+      "scope": "fragment"
+    },
+    {
+      "id": "G0001",
+      "kind": "fragment",
+      "start": 0,
+      "end": 2102,
+      "line": 1,
+      "text": "Agora comparamos as quatro etapas nos dois modelos. Esses resultados são iguais em k cinco, dez e quinze, com 354 descrições por modelo. A classe usa F1; os Hits de grupo, documentação e componente verificam ao menos uma alternativa compatível. São medidas das saídas de cada etapa, não percentuais cumulativos de um único funil.\n\n| Etapa | Métrica | GPT-5.4 nano | Gemini 3.1 Flash Lite |\n|---|---|---:|---:|\n| Classe SINAPI | F1 | 98,87% | 99,72% |\n| Grupo funcional | Hit | 93,79% | 98,87% |\n| Documentação | Hit | 90,68% | 97,74% |\n| Componente normalizado | Hit | 92,09% | 98,31% |\n\nA tabela reúne os dois modelos nos três valores de k. O F1 geral considera 348 descrições com atributos na referência. A condição de primeira opção de componente correta seleciona 277 casos para GPT e 325 para Gemini. Os F1 são médias por descrição; os subconjuntos diferem entre modelos. Isso não demonstra o efeito causal de corrigir o componente.\n\n| Modelo | k | F1 geral | n | F1 condicional | n |\n|---|---:|---:|---:|---:|---:|\n| GPT-5.4 nano | 5 | 78,50% | 348 | 84,90% | 277 |\n| GPT-5.4 nano | 10 | 79,07% | 348 | 84,90% | 277 |\n| GPT-5.4 nano | 15 | 78,78% | 348 | 84,90% | 277 |\n| Gemini 3.1 Flash Lite | 5 | 91,61% | 348 | 93,53% | 325 |\n| Gemini 3.1 Flash Lite | 10 | 91,32% | 348 | 93,22% | 325 |\n| Gemini 3.1 Flash Lite | 15 | 91,32% | 348 | 93,22% | 325 |\n\nAs decisões anteriores à recuperação são reutilizadas ao variar k, sem repetir essas etapas para cada limite de candidatos.\n\nAqui, componente significa a família normalizada usada no método.\n\nO F1 da lista de classes também considera previsões indevidas e classes esperadas ausentes, portanto não é uma medida apenas da primeira opção.\n\nA coluna geral considera as 348 descrições com algum atributo na referência; as seis descrições sem atributos anotados não entram nessa média.\n\nA variação de alguns F1 com k não significa que o modelo repetiu a extração de atributos.\n\nO resultado avaliado usa um campo resumido de atributos, cujo ramo representativo pode mudar com os candidatos recuperados, mesmo com as extrações anteriores reutilizadas."
+    }
+  ],
+  "exclusions": [],
+  "risks": [
+    {
+      "id": "R0001",
+      "unit": "F0009",
+      "category": "reference",
+      "quote": "Isso"
+    }
+  ],
+  "automatic_failures": []
+}

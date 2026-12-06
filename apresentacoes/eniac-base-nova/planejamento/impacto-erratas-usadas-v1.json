@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-10-18T04:17:58Z",
+  "reviewer": "/root",
+  "state": "SCOPED_NOTICE_IMPACT_EXAMINED_NOT_GLOBAL_APPROVAL",
+  "contract": {
+    "operation": "audit",
+    "audience": "Público de Computação no ENIAC, sem Engenharia Civil pressuposta",
+    "skills": ["write-scientific-text", "create-html-slides"],
+    "scope": "Impacto dos avisos Manning/RDF já identificados sobre as proposições efetivamente usadas; não recertifica toda a bibliografia ou o ambiente histórico.",
+    "excluded": ["Editar produção", "Preencher F21/C01 ou outro canônico", "Concluir ausência universal de avisos", "Reabrir a busca de quantitativos15"]
+  },
+  "versions": {
+    "master_sha256": "9cf1ca2965d9ef680d451ffe10e2f8ad6d8b47aca75fcb604df40b89217ff972",
+    "composed_sha256": "e36182004d9705554465b77a5a561045c610952c2a01d1c1c7bf1e8663c35c31",
+    "pdf_sha256": "bd95efaa3ba019b286b6354d3090a5448309a8f4e01607906e38b1ccea34ae88"
+  },
+  "checks": [
+    {
+      "id": "NOTICE-IIR-24",
+      "targets": ["S024/cosseno", "S024/norma"],
+      "status": "NO_CHANGE_REQUIRED_BY_CONSULTED_NOTICE",
+      "reason": "A correção de remissão do exemplo6.4 não substitui a definição usada; o exemplo de dois vetores é sintético e foi conferido separadamente.",
+      "notice": "IIR_ERRATA, capítulo6, correções da segunda impressão, pp109–115",
+      "support": "IIR_COSINE, seção Dot products",
+      "not_approved": ["F21 integral", "Histórico do codificador", "Todos os critérios da unidade"]
+    },
+    {
+      "id": "NOTICE-IIR-25",
+      "targets": ["S025/df", "S025/IDF didático"],
+      "status": "NO_CHANGE_REQUIRED_BY_CONSULTED_NOTICE",
+      "reason": "A correção textual referente a idf não altera N/df nem o exemplo próprio; fórmula do livro não foi atribuída ao Qdrant histórico.",
+      "notice": "IIR_ERRATA, capítulo6,p109",
+      "support": "IIR_IDF, seção Inverse document frequency",
+      "not_approved": ["Configuração histórica do servidor", "Todos os critérios da unidade"]
+    },
+    {
+      "id": "NOTICE-IIR-31",
+      "targets": ["S031/precisão", "S031/revocação", "S031/F1"],
+      "status": "NO_CHANGE_REQUIRED_BY_CONSULTED_NOTICE",
+      "reason": "O capítulo8 não consta das duas listas de impressões consultadas; as definições foram reconferidas no trecho primário. Não se generaliza para todo aviso possível.",
+      "notice": "IIR_ERRATA, ambas as listas completas",
+      "support": "IIR_PRF, Evaluation of unranked retrieval sets, equações38–41",
+      "not_approved": ["Todos os critérios da unidade", "Ausência universal de correções"]
+    },
+    {
+      "id": "NOTICE-RDF-12",
+      "targets": ["S012/tripla RDF", "S014/materialização", "S044/versão citada"],
+      "status": "NO_CHANGE_REQUIRED_BY_CONSULTED_NOTICE",
+      "reason": "A definição usada é a tripla; não se usa a comparação de datasets ou a terminologia de referências relativas afetadas pelos itens27/29. A menção histórica do item13 não altera essa proposição.",
+      "notice": "RDF_ERRATA, itens13/27/29, com detalhes27/29 abertos",
+      "support": "RDF_CONCEPTS, seções1.1 e3.1",
+      "not_approved": ["Correção de todo o grafo próprio", "Conformidade global RDF", "Histórico GraphDB", "F21 integral"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "IIR_COSINE",
+      "path": "apresentacoes/eniac-html/planejamento/integracao-cientifica-24-25-v1/fontes/manning.txt",
+      "sha256": "c2ed032f1f686e0a954f8637b78e58cb6d4b34814bb83b2e92042e00139790aa",
+      "url": "https://nlp.stanford.edu/IR-book/html/htmledition/dot-products-1.html",
+      "locator": "Linhas77–128; equação24 e definições seguintes; extrato primário local reaberto, não todo o livro."
+    },
+    {
+      "id": "IIR_IDF",
+      "path": "apresentacoes/eniac-html/planejamento/integracao-cientifica-24-25-v1/fontes/idf.txt",
+      "sha256": "ffd2b5fe03a7ce9d46cd22f3c760476457ef65d35a7c2397fb01957d0ecba286",
+      "url": "https://nlp.stanford.edu/IR-book/html/htmledition/inverse-document-frequency-1.html",
+      "locator": "Documento local completo; df, equação21 e explicação da base10."
+    },
+    {
+      "id": "IIR_PRF",
+      "path": "dissertacao-nova-versao-template-ufsc/validacao/avaliacao-experimental-mecanismos/fontes/manning-v6/metricas.txt",
+      "sha256": "15e21137ace82c77350c93b9300b0b3588c93b7d3d8ef0c1ed0e0af16a3070d5",
+      "locator": "Linhas12–51 e98–132; definições e F1. Arquivo primário extraído preservado, não recibo remoto novo."
+    }
+  ],
+  "web_consultation_note": "fontes/impacto-erratas-usadas-v1/consultas.json",
+  "path_policy": "sources[].path é relativo à raiz Git; web_consultation_note é relativo à pasta deste parecer. Consultas são relato autoral, não resposta HTTP bruta inventada.",
+  "workflow": {
+    "propositions_located": true,
+    "notices_opened": true,
+    "relevant_details_opened": true,
+    "support_reopened": true,
+    "scope_and_limits_recorded": true,
+    "canonical_gate_updated": false,
+    "global_scientific_approval": false
+  },
+  "remaining": [
+    "Integrar somente o exame de impacto à revisão das referências, não aprovar por consequência o restante.",
+    "Os três exames remotos inconclusivos IBGE/CAIXA/ACM permanecem separados.",
+    "QT-GRAFO-01 segue aguardando eventual informação do autor; não é pedido de baixar artigos."
+  ],
+  "no_changes": ["Produção", "Roteiro", "Artigo", "Dissertação", "Dados", "Código da pesquisa", "Registro canônico de julgamentos"]
+}

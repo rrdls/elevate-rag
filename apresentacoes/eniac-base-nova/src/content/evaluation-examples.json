@@ -1,0 +1,44 @@
+{
+  "spreadsheets": [
+    {
+      "discipline": "Instalações hidrossanitárias",
+      "context": "PVC Acessórios · PVC Esgoto",
+      "file": "hidrossanitario.xlsx",
+      "sheet": "Lista de Materiais",
+      "rows": [
+        {"row":54,"number":17,"description":"Tubo PVC ponta-bolsa c/ virola","item":"100 mm - 4\"","quantity":99.36,"unit":"m"},
+        {"row":55,"number":18,"description":"Tubo PVC ponta-bolsa c/ virola","item":"50 mm - 2\"","quantity":38.88,"unit":"m"},
+        {"row":56,"number":19,"description":"Tubo PVC ponta-bolsa c/ virola","item":"75 mm - 3\"","quantity":25.59,"unit":"m"}
+      ]
+    },
+    {
+      "discipline": "Instalações elétricas",
+      "context": "Elétrica · Acessórios p/ eletrodutos",
+      "file": "eletrico.xlsx",
+      "sheet": "Lista de Materiais",
+      "rows": [
+        {"row":9,"number":3,"description":"Caixa PVC","item":"4x2\"","quantity":290,"unit":"pç"},
+        {"row":10,"number":4,"description":"Caixa PVC octogonal","item":"3x3\"","quantity":86,"unit":"pç"},
+        {"row":13,"number":7,"description":"Curva 90º PVC longa rosca","item":"1.1/4\"","quantity":1,"unit":"pç"}
+      ]
+    }
+  ],
+  "gold": {
+    "chunk_id": "consolidated-spreadsheet-chunk-0523",
+    "text": "PVC ACESSÓRIOS - PVC ESGOTO - TUBO PVC PONTA-BOLSA C/ VIROLA - 100 MM - 4\"",
+    "classification": {
+      "class": "INHI",
+      "group": "ESGOTO_AGUAS_PLUVIAIS_CAIXAS_ENTERRADAS_E_TRATAMENTO_LOCAL",
+      "group_display": "Esgoto, águas pluviais, caixas enterradas e tratamento local",
+      "document": "SINAPI-CT-INSTALACOES-PREDIAIS-DE-ESGOTO-TUBOS-E-CONEXOES",
+      "document_display": "Instalações prediais de esgoto: tubos e conexões",
+      "component": "TUBO"
+    },
+    "attributes": {"DIMENSAO_NOMINAL":"100 MM"},
+    "services": [
+      {"code":"89714","application":"Ramal de descarga ou de esgoto sanitário"},
+      {"code":"89800","application":"Prumada de esgoto sanitário ou ventilação"},
+      {"code":"89848","application":"Subcoletor aéreo de esgoto sanitário"}
+    ]
+  }
+}

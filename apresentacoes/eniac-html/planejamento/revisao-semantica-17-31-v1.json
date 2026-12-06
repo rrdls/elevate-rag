@@ -1,0 +1,3712 @@
+{
+  "schema_version": 1,
+  "kind": "LOCALIZED_INDEPENDENT_PARTIAL_HTML_SEMANTIC_REVIEW",
+  "created_at": "2026-10-18T03:43:22.895248+00:00",
+  "reviewer": "/root/html_method_evidence",
+  "scope": {
+    "slides": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "criteria": [
+      "C02",
+      "C03",
+      "C04"
+    ],
+    "expected_pairs": 45,
+    "excluded": [
+      "C01",
+      "F21",
+      "demais critérios HTML",
+      "gate científico integral",
+      "aprovação do deck",
+      "reprodução do ambiente histórico"
+    ],
+    "audience": "Cientistas da Computação não especialistas em Engenharia Civil; conceitos materiais específicos explicados proporcionalmente na figura+fala.",
+    "status": "PARTIAL_REVIEW_WITH_LOCAL_FAILURES_NOT_APPROVAL",
+    "prior_74": "Relatório científico24–25v2 foi apenas apoio. Nenhum PASS foi transferido: pixels, fala, fonte e código foram reexaminados nesta rodada.",
+    "catalog_na_conditions": {
+      "C02": "Tela puramente institucional/autoria, sem mecanismo ou conceito científico.",
+      "C03": "Não há relação, fluxo, mecanismo ou diagrama no slide.",
+      "C04": "Não há representação quantitativa ou tabela de dados."
+    }
+  },
+  "versions": {
+    "inventory": {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v2.json",
+      "sha256": "f653652d1f00740acde492e72b197308957749fe10843e707f77723920cefc6d"
+    },
+    "master": {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+      "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab"
+    },
+    "deck": {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+      "sha256": "66d5d3b1c462dc58c60665db1b45194e80adf4c16733fcf4b591c3b6d66614a3"
+    },
+    "compound": {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/cientifica/material-composto-v4.md",
+      "sha256": "cfe90a2c9370225b0e6d3e0c7afec44e7dfcc33636eb0d3619e17a59e805890b"
+    },
+    "manifest": {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/cientifica/manifest-v4.json",
+      "sha256": "5379b41b9ab78c2a62c253388244f15520b2127d9f5b770413902b38751a1d8a"
+    },
+    "pdf": {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-draft.pdf",
+      "sha256": "7d10a5c50563233875bf36f6fa4fa2876a59da4e90d04c0ada6c2c06eff657b1"
+    },
+    "catalog": {
+      "path": "/home/rrdls/eqm-code-renato-ramos/.agents/skills/create-html-slides/references/review-criteria.json",
+      "sha256": "7bd23eed9972cd2f6ea601a49b005474aee532562fafef6e222c04194a3bafac"
+    }
+  },
+  "summary": {
+    "counts": {
+      "PASS": 39,
+      "FAIL": 3,
+      "UNKNOWN": 0,
+      "NA": 3
+    },
+    "slides_inspected_browser": 15,
+    "slides_inspected_pdf": 15,
+    "pairs": 45,
+    "findings": [
+      "F17_SINGLE_LABEL_BOUNDARY",
+      "F19_CLOSED_OPTIONS_UNIVERSE"
+    ],
+    "not_a_scientific_acceptance": true
+  },
+  "method": {
+    "skills_read": [
+      ".agents/skills/create-html-slides/SKILL.md",
+      "references/design-system.md",
+      "references/runtime-and-export.md",
+      "references/review-criteria.json",
+      "references/review-protocol.md",
+      ".agents/skills/write-scientific-text/SKILL.md",
+      "references/criteria.json",
+      "references/review-protocol.md",
+      "references/draft-source-workflow.md",
+      "references/evidence-and-reporting.md",
+      "references/attribution-and-references.md",
+      "references/acceptance-examples.md"
+    ],
+    "execution": "Leitura direta de fontes primárias locais e código real; 15 screenshots +15 páginas abertas; notas comparadas literalmente ao composto; recálculos e funções puras por AST, sem invocar serviços/LLMs/benchmarks. Não usar README como fonte de verdade.",
+    "no_changes": "Somente estes dois pareceres novos; nenhum conteúdo canônico, app, fonte de dados, review ou Git alterado."
+  },
+  "findings": [
+    {
+      "id": "F17_SINGLE_LABEL_BOUNDARY",
+      "slide": 17,
+      "criteria": [
+        "C03"
+      ],
+      "target_quote": "O protocolo solicita uma classe e admite até três opções nas etapas seguintes; isso é uma regra de execução solicitada, não uma garantia de que nenhuma saída possa violar o limite.",
+      "target_location": "ROTEIRO-MESTRE.md:221; composto-v4:737",
+      "source_anchors": [
+        {
+          "source_id": "ARTICLE",
+          "locator": "linha98",
+          "fact": "O artigo descreve single-labelclassselection."
+        },
+        {
+          "source_id": "PIPE",
+          "locator": "474–477;591;1072–1092;1616–1667",
+          "quote": "4. Não escolha uma única classe se o texto mencionar itens executáveis de classes diferentes.",
+          "fact": "Lista não limitada a1; filtro real remove classe desconhecida/duplicada, não mantém apenas primeira."
+        }
+      ],
+      "recalculation": "class_filter_actual em recalculations preservou INHI e INEL.",
+      "minimal_repair": "O artigo descreve a seleção de uma classe. Na implementação atual inspecionada, a etapa admite uma ou mais classes conhecidas; as decisões seguintes continuam condicionadas às opções do grafo. Os limites intermediários relatados no artigo são de até três opções.",
+      "history_boundary": "Código atual não prova o prompt/configuração histórica. Preservar a descrição do artigo como protocolo publicado, sem atribuí-la ao prompt atual."
+    },
+    {
+      "id": "F19_CLOSED_OPTIONS_UNIVERSE",
+      "slide": 19,
+      "criteria": [
+        "C03",
+        "C04"
+      ],
+      "target_quote": "Opções do ramo",
+      "target_location": "SlideBody.tsx:33; HTML mostra40MM,50MM,75MM,100MM",
+      "source_anchors": [
+        {
+          "source_id": "STORE",
+          "locator": "443–517",
+          "fact": "Atributos/valores reunidos a partir dos serviços de todos os originais da família no caderno."
+        },
+        {
+          "source_id": "KG",
+          "locator": "182618–182625;294868–294879;295942–295950",
+          "fact": "89849 DIMENSAO_NOMINAL150MM; componente subcoletor aponta para a mesma famíliaTUBO."
+        }
+      ],
+      "actual_family_dimensions": [
+        "40 MM",
+        "50 MM",
+        "75 MM",
+        "100 MM",
+        "150 MM"
+      ],
+      "minimal_repair": "Acrescentar150MM ao quadro ou mudar o rótulo para ‘Exemplos de opções do ramo’. Preservar a distinção correta entre instrução de vocabulário e limpeza sem validação completa.",
+      "history_boundary": "Achado sobre o grafo e o método atuais examinados, não sobre uma execução remota histórica."
+    }
+  ],
+  "sources": [
+    {
+      "id": "ARTICLE",
+      "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+      "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d",
+      "read_ranges": "98–106;116–122;131–146;151–157",
+      "scope": "Protocolo publicado; não prova byte a byte o ambiente histórico."
+    },
+    {
+      "id": "PIPE",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/pipeline.py",
+      "sha256": "0bae46d982ba579bdf60a548de5b9fd21dd7e6b890965095929f14f3fb0d16f8",
+      "read_ranges": "404–425;474–477;580–596;1072–1092;1284–1312;1616–1667;1886–1954;2137–2212;2505–2580;2596–2694;3100–3180;3233–3272;3290–3355",
+      "scope": "Código real atual: opções, limites, ramificações, pontuação, seleção e contadores."
+    },
+    {
+      "id": "STORE",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/graphdb_store.py",
+      "sha256": "439d645f6c7559005b26b7586d66953205227a97406669c180f09cff247ba0f1",
+      "read_ranges": "240–285;334–375;401–430;443–517;518–689",
+      "scope": "Consultas reais, leitura estática sem GraphDB."
+    },
+    {
+      "id": "ONTO",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/ontology/base.ttl",
+      "sha256": "83422971f40753ab21b1ec5ede8f3c2c096043db7313e30277881fe0599deba7",
+      "read_ranges": "13–25",
+      "scope": "Propriedade normalizadoComo sem inversa RDF declarada."
+    },
+    {
+      "id": "KG",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/sinapi_graphdb/kg/sinapi_kg.ttl",
+      "sha256": "1b0da61a2bdf553784142da8dfc5cf77dc5fa52e5a2dd809c890f00ea2688db1",
+      "read_ranges": "181009–181031;182618–182639;294868–294879;295942–295950;302347–302358;306739–306750; extração mecânica dos nove serviços ligados aos três originais TUBO do caderno de esgoto",
+      "scope": "Instâncias locais, não auditoria integral do grafo."
+    },
+    {
+      "id": "GROUP",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/config/functional_groups.json",
+      "sha256": "08743f2321b823dcff4dd19d96e87374e7568b47e61945ccceb44f9b925e5f90",
+      "read_ranges": "42–75",
+      "scope": "Configuração própria; contexto de esgoto é abreviação didática, não predicado."
+    },
+    {
+      "id": "DOCS",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/qdrant_documents.py",
+      "sha256": "90ab4d0fadf6b1f908dd2ddf7899812d905b74c06ed38bd49542679472998891",
+      "read_ranges": "43–126;148–158;180–206",
+      "scope": "Um serviço→Document; descrição textual e metadados distintos."
+    },
+    {
+      "id": "BASE",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/semantic_baseline/pipeline.py",
+      "sha256": "515ccccd36c7e57d5134da788c3ab36e4b91377c145d76f29c3201948c91c2cb",
+      "read_ranges": "92–124;137–208;455–493",
+      "scope": "Recuperação direta e pós-controles de pertencimento/cópia."
+    },
+    {
+      "id": "QS",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/sinapi/qdrant_simple.py",
+      "sha256": "afa356c478b29f55a2f7219288f5dee0ca97623c999cb55145185b98af5859cc",
+      "read_ranges": "29–36;44–91;94–128;139–163;170–193;349–397",
+      "scope": "ASCII folding, FastEmbed, coleção sem declaração de modifier IDF, recuperação e deduplicação."
+    },
+    {
+      "id": "CONCAT",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chunks/spreadsheet_materials.py",
+      "sha256": "47f39465aa7cb66698b61d79838584de3ba52c1c4c1d621ab30e9f3517ea24b0",
+      "read_ranges": "121–143;174–210",
+      "scope": "Concatenação real e compactação de seção/subseção/descrição/item."
+    },
+    {
+      "id": "CONSOL",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chunks/consolidate_chunks.py",
+      "sha256": "c252ca024eb6f50b6f2b9e4e82f593405b0054ccb751214952d36a246d31bc4c",
+      "read_ranges": "20–70;110–180",
+      "scope": "Deduplicação por casefold e compactação de espaços; proveniência."
+    },
+    {
+      "id": "LOADER",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/dataset/chunk_loader.py",
+      "sha256": "4eff28af9890e32ac82d42e59517cd49f4478eb0e37ddb3602b926b3bfad7114",
+      "read_ranges": "12–89",
+      "scope": "Predicado real de gold com código."
+    },
+    {
+      "id": "METRICS",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/evaluation_kg/metrics.py",
+      "sha256": "3ad1e210598de0b12a97db003890326468e55e803e70ec36b3d75a21127db8ef",
+      "read_ranges": "18–32;110–173",
+      "scope": "Normalização, extração e convenções."
+    },
+    {
+      "id": "EVAL",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/evaluation_kg/evaluator.py",
+      "sha256": "f3f70757b1292190bc03bb7ad42a3dedfd9f3102ba113cf10092f01c09135a59",
+      "read_ranges": "45–85;587–675;677–805;995–1027;1140–1146",
+      "scope": "Listas da classe; multiconjuntos por chave nos atributos; Hit/Recall e macro por descrição."
+    },
+    {
+      "id": "AUTHOR1",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/avaliacao-experimental-mecanismos/fontes/relato-autor-referencia-v1.txt",
+      "sha256": "b7dd3f19be10e37c0d40ac25e4e5c9ab85b316cae7eb384811881d23124ad9b4",
+      "read_ranges": "1–11",
+      "scope": "Relato primário transcrito: sugestões e conferência pelo autor, engenheiro civil; não valida todos os códigos."
+    },
+    {
+      "id": "AUTHOR2",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/avaliacao-experimental-mecanismos/fontes/relato-autor-referencia-v2.txt",
+      "sha256": "2bf8aa7ec87f45b65cc2e4965736192b1d2321a47fa406bfbe84d4ad86ade922",
+      "read_ranges": "1–17",
+      "scope": "Relato complementar de consulta ao grafo e documentos; sem segunda anotação independente."
+    },
+    {
+      "id": "CAIXA89714",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/esgoto-89714.txt",
+      "sha256": "c57c1f3fbd373d0eb630b5a918e6f4b153db833fafdf599c8f4f35e3c83c8b4a",
+      "read_ranges": "1–10;37–51; pp.20–21 do PDF primário",
+      "scope": "Descrição 89714, ramal e definições de posição."
+    },
+    {
+      "id": "CAIXA89800",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/esgoto-89800.txt",
+      "sha256": "9d241848dfb0636f7fa188f7ce12a5e4c4096ae23e16318b6c505be59f8871ca",
+      "read_ranges": "1–10;36–43; p.88 do PDF primário",
+      "scope": "Descrição 89800, prumada."
+    },
+    {
+      "id": "CAIXA89848",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/esgoto-89848.txt",
+      "sha256": "1e317a39d4dce99bd6d94ac64be5d22d1ab7154899fe31fc1d2b187776dba42c",
+      "read_ranges": "1–10;36–43; p.138 do PDF primário",
+      "scope": "Descrição 89848, subcoletor aéreo."
+    },
+    {
+      "id": "QWEN",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/qwen.txt",
+      "sha256": "1b87f8b52b1eb33349530db35db476977f8a4474a85d4b9515fc574a148d91be",
+      "read_ranges": "1–17",
+      "scope": "Artigo primário arXiv2506.05176v1: EOS/última camada publicados, não runtime histórico inferido."
+    },
+    {
+      "id": "FAST",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/fastembed.txt",
+      "sha256": "2e1b06b64056b5af2156cae8f6d0f2dd5063642e7415d6f8ad9b4a2d2be350c0",
+      "read_ranges": "1–30;35–81;103–134;145–195",
+      "scope": "Código primário FastEmbed v0.8.0, preparo, hash, pesos e consulta."
+    },
+    {
+      "id": "TOKEN",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-cientifica-24-25-v1/fontes/token.txt",
+      "sha256": "13e349f329aa69afdf8bb927bb0c173876d328d49baaaef23d97f74a95b125f0",
+      "read_ranges": "1–11",
+      "scope": "Código primário SimpleTokenizer v0.8.0, cópia durável."
+    },
+    {
+      "id": "CLEAN",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-cientifica-24-25-v1/fontes/clean.txt",
+      "sha256": "1e5b733b6c33dc1ac5cd1f3ffe76b477549392f0c45f8a46f6945b9a71b16f6d",
+      "read_ranges": "1–6",
+      "scope": "Código primário remove_non_alphanumeric v0.8.0, cópia durável."
+    },
+    {
+      "id": "COSINE",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-cientifica-24-25-v1/fontes/manning.txt",
+      "sha256": "c2ed032f1f686e0a954f8637b78e58cb6d4b34814bb83b2e92042e00139790aa",
+      "read_ranges": "95–119",
+      "scope": "Manning et al., IIR, eq.24, produto interno e norma."
+    },
+    {
+      "id": "IDF",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/ir-idf.txt",
+      "sha256": "ffd2b5fe03a7ce9d46cd22f3c760476457ef65d35a7c2397fb01957d0ecba286",
+      "read_ranges": "25–27;41–58",
+      "scope": "Manning et al., IIR, df e eq.21; log10 didático, não fórmula histórica Qdrant."
+    },
+    {
+      "id": "RRF",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/referencial/fontes/rrf.txt",
+      "sha256": "51f700e419a8787e7326847bbc674ddd37cfc4848862fe45f6bb94ec0ccc913e",
+      "read_ranges": "29–67; p.758, seção1",
+      "scope": "Cormack/Clarke/Büttcher2009: soma recíproca e constante60 da fonte/exemplo."
+    },
+    {
+      "id": "LQ",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/langchain-qdrant.txt",
+      "sha256": "bc4aaff5e17ee9168854f9c2d0e70e9538052bfe6b6d07a83e03530e4b4c7cdc",
+      "read_ranges": "1–31",
+      "scope": "Código primário langchain-qdrant1.1.0: dois prefetches e Fusion.RRF; versão inspecionada."
+    },
+    {
+      "id": "PRF",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/avaliacao-experimental-mecanismos/fontes/manning-v6/metricas.txt",
+      "sha256": "15e21137ace82c77350c93b9300b0b3588c93b7d3d8ef0c1ed0e0af16a3070d5",
+      "read_ranges": "12–50;98–131",
+      "scope": "Manning et al., IIR, eq.38/39/41, precisão/recall/F1."
+    },
+    {
+      "id": "UBS",
+      "path": "/home/rrdls/eqm-code-renato-ramos/data/ubs-porte-1/chunks/ubs-porte-1-all.jsonl",
+      "sha256": "767848ee0c57afc0616731a8a0a343ba04c2660ead635bb8f7ce1e931a944912",
+      "read_ranges": "Leitura mecânica completa",
+      "scope": "Contagem e metadados de origem; não auditoria individual das entradas."
+    },
+    {
+      "id": "CRECHE",
+      "path": "/home/rrdls/eqm-code-renato-ramos/data/creche-tipo-1/chunks/creche-tipo-1-all.jsonl",
+      "sha256": "3d7835811ecb630d059203ce7524ef1113ec0bd65dba196be1b64cbc86a75f85",
+      "read_ranges": "Leitura mecânica completa",
+      "scope": "Contagem e metadados de origem."
+    },
+    {
+      "id": "CEU",
+      "path": "/home/rrdls/eqm-code-renato-ramos/data/ceu-da-cultura/chunks/ceu-da-cultura-all.jsonl",
+      "sha256": "c1d325e3b6ffe9e84544279e3820c7bbbd873e322fc59e150791b754cb8dc6cf",
+      "read_ranges": "Leitura mecânica completa",
+      "scope": "Contagem e metadados de origem."
+    },
+    {
+      "id": "CONSOLIDATED",
+      "path": "/home/rrdls/eqm-code-renato-ramos/data/consolidated/chunks/consolidated-all.jsonl",
+      "sha256": "dab96b7170bc4f2c1ad30808e7359c7612f32db64a4d1b533806ed200cc1bfec",
+      "read_ranges": "Leitura mecânica completa",
+      "scope": "Contagem de 683 entradas consolidadas."
+    },
+    {
+      "id": "GOLD",
+      "path": "/home/rrdls/eqm-code-renato-ramos/data/consolidated/gold/dataset_gold.json",
+      "sha256": "acb6a34214d3e1fa6ef04b84f839fd30991219c3c0b68787e8be743465cb5c37",
+      "read_ranges": "Leitura mecânica completa",
+      "scope": "354 entradas codificadas,332 códigos,348 com atributos; não nova curadoria."
+    },
+    {
+      "id": "HTML_BODY",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/SlideBody.tsx",
+      "sha256": "4101e2eac184589c402067c15f192386b83063519b97cb96d9746733896e9991",
+      "read_ranges": "26–36",
+      "scope": "Casos17–21 e preparação12/16."
+    },
+    {
+      "id": "HTML_MORE",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/SlideBodyMore.tsx",
+      "sha256": "6f3d95a3139b3db6eacd7882f8e51f2fa8b06ffb5824c6c5ea7321a8f9063185",
+      "read_ranges": "48–59; caso stage-table34",
+      "scope": "Casos22–31 e conferência restrita de top-1 em34."
+    },
+    {
+      "id": "HTML_RETRIEVAL",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/RetrievalRepresentations.tsx",
+      "sha256": "fcadf2f25fd175bab67c32ab6e3dbfa8bc52be5c3dee10854bcb89b11909214d",
+      "read_ranges": "1–67",
+      "scope": "Composição24–25 confrontada com pixels."
+    }
+  ],
+  "slides": [
+    {
+      "id": 17,
+      "unit": "S017",
+      "title": "O grafo oferece opções em cada decisão",
+      "image_and_pdf_opened": true,
+      "notes_match_compound": true,
+      "compound_locator": {
+        "start": 19040,
+        "end": 20253,
+        "lines": [
+          689,
+          738
+        ]
+      },
+      "evidence": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-17.png",
+          "sha256": "76287b1734e98d816802fa63fe50451f4a41b1fb7a2ba445b50569b43af21f83"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-17.png",
+          "sha256": "628f4245f529f31f3c466f3ff002cfbe824e1a4daaa23c75e3ede67db8401cc2"
+        },
+        "script": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 221–221"
+        },
+        "markup": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/cientifica/extracao-material-v4.json",
+          "sha256": "94888174e10d555ccb66d72b80212dabc1a30a404e4ac98d3d14ec47687d0f78",
+          "locator": "/slides/16; objetos/outer_html, html_blocks, svg_texts e labels"
+        }
+      }
+    },
+    {
+      "id": 18,
+      "unit": "S018",
+      "title": "Uma família preserva componentes originais distintos",
+      "image_and_pdf_opened": true,
+      "notes_match_compound": true,
+      "compound_locator": {
+        "start": 20254,
+        "end": 21428,
+        "lines": [
+          739,
+          776
+        ]
+      },
+      "evidence": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-18.png",
+          "sha256": "af0511777e106ebb82edcacf208f2ada2ed487e9fb89c3d95e6bd9fd58009180"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-18.png",
+          "sha256": "ee7615a71b70b90f2e256cbbda3d0413b908b3ef54f38df6bc40c2e2bb9b51a6"
+        },
+        "script": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 234–234"
+        },
+        "markup": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/cientifica/extracao-material-v4.json",
+          "sha256": "94888174e10d555ccb66d72b80212dabc1a30a404e4ac98d3d14ec47687d0f78",
+          "locator": "/slides/17; objetos/outer_html, html_blocks, svg_texts e labels"
+        }
+      }
+    },
+    {
+      "id": 19,
+      "unit": "S019",
+      "title": "Atributos: contexto do ramo e saída do modelo",
+      "image_and_pdf_opened": true,
+      "notes_match_compound": true,
+      "compound_locator": {
+        "start": 21429,
+        "end": 22585,
+        "lines": [
+          777,
+          822
+        ]
+      },
+      "evidence": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-19.png",
+          "sha256": "93275a641d4d296ad5e600179acc4fe805c1a39c23dd74fb71f06ca4d8665bc4"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-19.png",
+          "sha256": "1f817ed718f602d43b3779a31287733af29a1352cb7de85763212104cdc93325"
+        },
+        "script": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 247–247"
+        },
+        "markup": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/cientifica/extracao-material-v4.json",
+          "sha256": "94888174e10d555ccb66d72b80212dabc1a30a404e4ac98d3d14ec47687d0f78",
+          "locator": "/slides/18; objetos/outer_html, html_blocks, svg_texts e labels"
+        }
+      }
+    },
+    {
+      "id": 20,
+      "unit": "S020",
+      "title": "Filtros estruturais e coincidências não são a mesma coisa",
+      "image_and_pdf_opened": true,
+      "notes_match_compound": true,
+      "compound_locator": {
+        "start": 22586,
+        "end": 24415,
+        "lines": [
+          823,
+          874
+        ]
+      },
+      "evidence": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-20.png",
+          "sha256": "e7e7241d920d092d8150ce6e76a579038573d30dfa5382fdc254125f1f06e267"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-20.png",
+          "sha256": "02417a9da2568a78e160c716ee9b53cef946831f60c6b3f3b29fc1ae861740d2"
+        },
+        "script": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 260–260"
+        },
+        "markup": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/cientifica/extracao-material-v4.json",
+          "sha256": "94888174e10d555ccb66d72b80212dabc1a30a404e4ac98d3d14ec47687d0f78",
+          "locator": "/slides/19; objetos/outer_html, html_blocks, svg_texts e labels"
+        }
+      }
+    },
+    {
+      "id": 21,
+      "unit": "S021",
+      "title": "Selecionar da lista: instrução e verificação",
+      "image_and_pdf_opened": true,
+      "notes_match_compound": true,
+      "compound_locator": {
+        "start": 24416,
+        "end": 25571,
+        "lines": [
+          875,
+          915
+        ]
+      },
+      "evidence": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-21.png",
+          "sha256": "bd02960206080da28299a87ef7273d9d8857781fc9f79c3f1b44b9adc534f932"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-21.png",
+          "sha256": "66394da8de87ccf9495d4756777fe2928e65eef7e36c7b460d238213dba6076e"
+        },
+        "script": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 273–273"
+        },
+        "markup": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/cientifica/extracao-material-v4.json",
+          "sha256": "94888174e10d555ccb66d72b80212dabc1a30a404e4ac98d3d14ec47687d0f78",
+          "locator": "/slides/20; objetos/outer_html, html_blocks, svg_texts e labels"
+        }
+      }
+    },
+    {
+      "id": 22,
+      "unit": "S022",
+      "title": "O percurso completo do exemplo",
+      "image_and_pdf_opened": true,
+      "notes_match_compound": true,
+      "compound_locator": {
+        "start": 25572,
+        "end": 26807,
+        "lines": [
+          916,
+          983
+        ]
+      },
+      "evidence": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-22.png",
+          "sha256": "4dace66dcef688b0dcdf49c93c911c117577ef4878f5cee25ffefc043818813a"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-22.png",
+          "sha256": "5535f0859d927fa0ee7aaebc52c29d37ce2e00ffcc16a6f89ab3a768cb218309"
+        },
+        "script": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 287–287"
+        },
+        "markup": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/cientifica/extracao-material-v4.json",
+          "sha256": "94888174e10d555ccb66d72b80212dabc1a30a404e4ac98d3d14ec47687d0f78",
+          "locator": "/slides/21; objetos/outer_html, html_blocks, svg_texts e labels"
+        }
+      }
+    },
+    {
+      "id": 23,
+      "unit": "S023",
+      "title": "O comparador indexa descrições e metadados",
+      "image_and_pdf_opened": true,
+      "notes_match_compound": true,
+      "compound_locator": {
+        "start": 26808,
+        "end": 27914,
+        "lines": [
+          984,
+          1019
+        ]
+      },
+      "evidence": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-23.png",
+          "sha256": "209178b8ecf648968e243697511eb490c8a4111765783317a604725866820505"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-23.png",
+          "sha256": "584ae67adb69b559e40b6430a1c28b55b91c620493d16f8a94daf2b3ef7be720"
+        },
+        "script": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 300–300"
+        },
+        "markup": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/cientifica/extracao-material-v4.json",
+          "sha256": "94888174e10d555ccb66d72b80212dabc1a30a404e4ac98d3d14ec47687d0f78",
+          "locator": "/slides/22; objetos/outer_html, html_blocks, svg_texts e labels"
+        }
+      }
+    },
+    {
+      "id": 24,
+      "unit": "S024",
+      "title": "Texto, embeddings e similaridade",
+      "image_and_pdf_opened": true,
+      "notes_match_compound": true,
+      "compound_locator": {
+        "start": 27915,
+        "end": 30162,
+        "lines": [
+          1020,
+          1071
+        ]
+      },
+      "evidence": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-24.png",
+          "sha256": "10f5d50fd54704a6550ae1ab923d63835312ee967c0b433a9ee1322f9d19df36"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-24.png",
+          "sha256": "37996fa72eb83ac16ac9014a89a4c651c1e5e826ceb5d7fc50a299d762038eb0"
+        },
+        "script": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 315–317"
+        },
+        "markup": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/cientifica/extracao-material-v4.json",
+          "sha256": "94888174e10d555ccb66d72b80212dabc1a30a404e4ac98d3d14ec47687d0f78",
+          "locator": "/slides/23; objetos/outer_html, html_blocks, svg_texts e labels"
+        }
+      }
+    },
+    {
+      "id": 25,
+      "unit": "S025",
+      "title": "Busca lexical: dos termos aos pesos",
+      "image_and_pdf_opened": true,
+      "notes_match_compound": true,
+      "compound_locator": {
+        "start": 30163,
+        "end": 34428,
+        "lines": [
+          1072,
+          1141
+        ]
+      },
+      "evidence": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-25.png",
+          "sha256": "4199ff3831e1666136a9e7220c0f65fd4538f17d18fd59e6333877f5848262e0"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-25.png",
+          "sha256": "56de98782c1310bed692c55b4e0a137cd83dc5c73915d061025f2ed95e9969ae"
+        },
+        "script": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 332–338"
+        },
+        "markup": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/cientifica/extracao-material-v4.json",
+          "sha256": "94888174e10d555ccb66d72b80212dabc1a30a404e4ac98d3d14ec47687d0f78",
+          "locator": "/slides/24; objetos/outer_html, html_blocks, svg_texts e labels"
+        }
+      }
+    },
+    {
+      "id": 26,
+      "unit": "S026",
+      "title": "Combinar posições, depois desambiguar",
+      "image_and_pdf_opened": true,
+      "notes_match_compound": true,
+      "compound_locator": {
+        "start": 34429,
+        "end": 35792,
+        "lines": [
+          1142,
+          1215
+        ]
+      },
+      "evidence": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-26.png",
+          "sha256": "03db58df62720ef616056875bfa01f8485b46641b6c3171c889db24e619d2f94"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-26.png",
+          "sha256": "7eefa0aa7462103e7e60f546ce28b6d74b0de6c44150840f7693c2fad04e4f62"
+        },
+        "script": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 351–351"
+        },
+        "markup": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/cientifica/extracao-material-v4.json",
+          "sha256": "94888174e10d555ccb66d72b80212dabc1a30a404e4ac98d3d14ec47687d0f78",
+          "locator": "/slides/25; objetos/outer_html, html_blocks, svg_texts e labels"
+        }
+      }
+    },
+    {
+      "id": 27,
+      "unit": "S027",
+      "title": "Das planilhas ao benchmark",
+      "image_and_pdf_opened": true,
+      "notes_match_compound": true,
+      "compound_locator": {
+        "start": 35793,
+        "end": 37197,
+        "lines": [
+          1216,
+          1265
+        ]
+      },
+      "evidence": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-27.png",
+          "sha256": "355e829e2fa03219124d053ef3dce94f39bef1b12f8d83c4e2349501a4eaa09c"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-27.png",
+          "sha256": "eb887dd27a3d2568258c1b45e0a27a1aaabe4c8884e42b680447d281afcba4ba"
+        },
+        "script": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 365–365"
+        },
+        "markup": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/cientifica/extracao-material-v4.json",
+          "sha256": "94888174e10d555ccb66d72b80212dabc1a30a404e4ac98d3d14ec47687d0f78",
+          "locator": "/slides/26; objetos/outer_html, html_blocks, svg_texts e labels"
+        }
+      }
+    },
+    {
+      "id": 28,
+      "unit": "S028",
+      "title": "A referência é um conjunto de códigos aceitáveis",
+      "image_and_pdf_opened": true,
+      "notes_match_compound": true,
+      "compound_locator": {
+        "start": 37198,
+        "end": 38459,
+        "lines": [
+          1266,
+          1304
+        ]
+      },
+      "evidence": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-28.png",
+          "sha256": "62be99af8cf6bbe83065fdafe403ec317ee9aa9e9529f949714ef28fc5d16590"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-28.png",
+          "sha256": "2f1604ee45195dba1f87c8815d8b71c56859819798b02660c90405974cc07b79"
+        },
+        "script": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 379–379"
+        },
+        "markup": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/cientifica/extracao-material-v4.json",
+          "sha256": "94888174e10d555ccb66d72b80212dabc1a30a404e4ac98d3d14ec47687d0f78",
+          "locator": "/slides/27; objetos/outer_html, html_blocks, svg_texts e labels"
+        }
+      }
+    },
+    {
+      "id": 29,
+      "unit": "S029",
+      "title": "O protocolo distingue k de K",
+      "image_and_pdf_opened": true,
+      "notes_match_compound": true,
+      "compound_locator": {
+        "start": 38460,
+        "end": 40544,
+        "lines": [
+          1305,
+          1354
+        ]
+      },
+      "evidence": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-29.png",
+          "sha256": "b825cb7aec38369f2bd9f6469aba2eebe03c772ef51330118ad52178d8fb2aa0"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-29.png",
+          "sha256": "cb1971cb0390013032f7f40102ea463ad8c8e1ee519d8ad9a2b91a2f57090842"
+        },
+        "script": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 394–394"
+        },
+        "markup": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/cientifica/extracao-material-v4.json",
+          "sha256": "94888174e10d555ccb66d72b80212dabc1a30a404e4ac98d3d14ec47687d0f78",
+          "locator": "/slides/28; objetos/outer_html, html_blocks, svg_texts e labels"
+        }
+      }
+    },
+    {
+      "id": 30,
+      "unit": "S030",
+      "title": "Recuperar um alvo não é o mesmo que selecioná-lo",
+      "image_and_pdf_opened": true,
+      "notes_match_compound": true,
+      "compound_locator": {
+        "start": 40545,
+        "end": 41695,
+        "lines": [
+          1355,
+          1400
+        ]
+      },
+      "evidence": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-30.png",
+          "sha256": "b6f186aa484b652c5d844e8d48106fc74a9cceb665431b077c0496e2196ac66f"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-30.png",
+          "sha256": "869925560158e91baee052c85b90298ea12acff1891f0414c6501b279817f3d8"
+        },
+        "script": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 408–408"
+        },
+        "markup": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/cientifica/extracao-material-v4.json",
+          "sha256": "94888174e10d555ccb66d72b80212dabc1a30a404e4ac98d3d14ec47687d0f78",
+          "locator": "/slides/29; objetos/outer_html, html_blocks, svg_texts e labels"
+        }
+      }
+    },
+    {
+      "id": 31,
+      "unit": "S031",
+      "title": "Precisão, revocação e F1 medem conjuntos de decisões",
+      "image_and_pdf_opened": true,
+      "notes_match_compound": true,
+      "compound_locator": {
+        "start": 41696,
+        "end": 43350,
+        "lines": [
+          1401,
+          1452
+        ]
+      },
+      "evidence": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-31.png",
+          "sha256": "09d69f10a259147a463b3b08980518573871b331582c2116a9c0404e072a1abd"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-31.png",
+          "sha256": "79e5c74f9a4a7447857715d4c644c1985a5b5998d4d1d6d08f97d65d6c898cc6"
+        },
+        "script": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 422–422"
+        },
+        "markup": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/cientifica/extracao-material-v4.json",
+          "sha256": "94888174e10d555ccb66d72b80212dabc1a30a404e4ac98d3d14ec47687d0f78",
+          "locator": "/slides/30; objetos/outer_html, html_blocks, svg_texts e labels"
+        }
+      }
+    }
+  ],
+  "graph_inventory": {
+    "S017": {
+      "nodes": [
+        "descrição de entrada",
+        "opções de classe do grafo",
+        "decisão Classe/INHI",
+        "opções de grupos",
+        "decisão Grupo/Contexto de esgoto",
+        "opções de documentação",
+        "decisão Documentação/Tubos e conexões"
+      ],
+      "edges": [
+        [
+          "opções de classe",
+          "decisão Classe",
+          "seta vertical; entrada"
+        ],
+        [
+          "opções de grupos",
+          "decisão Grupo",
+          "seta vertical; entrada"
+        ],
+        [
+          "opções de documentação",
+          "decisão Documentação",
+          "seta vertical; entrada"
+        ],
+        [
+          "Classe",
+          "Grupo",
+          "seta horizontal; condicionamento do próximo contexto"
+        ],
+        [
+          "Grupo",
+          "Documentação",
+          "seta horizontal; condicionamento do próximo contexto"
+        ]
+      ],
+      "prep": [
+        "16 descrição",
+        "5 posições e exemplo",
+        "12 serviço/caderno/família",
+        "15 INHI/INEL"
+      ],
+      "limit": "Fluxo correto; fala de cardinalidade precisa separar artigo single-label de código multilista."
+    },
+    "S018": {
+      "nodes": [
+        "família TUBO",
+        "original instalado em ramal",
+        "original instalado em prumada",
+        "original instalado em subcoletor aéreo"
+      ],
+      "edges": [
+        [
+          "TUBO",
+          "ramal",
+          "colchete: navegação inversa de normalizadoComo"
+        ],
+        [
+          "TUBO",
+          "prumada",
+          "colchete: navegação inversa"
+        ],
+        [
+          "TUBO",
+          "subcoletor aéreo",
+          "colchete: navegação inversa"
+        ]
+      ],
+      "prep": [
+        "5 definições de posição",
+        "12 original→normalizadoComo→família"
+      ],
+      "limit": "Relação armazenada é original→família; não owl:sameAs ou nova propriedade inversa."
+    },
+    "S019": {
+      "nodes": [
+        "descrição TuboPVC100mm",
+        "quadro de opções40/50/75/100MM",
+        "par DIMENSAO_NOMINAL=100MM"
+      ],
+      "edges": [
+        [
+          "descrição+opções",
+          "par",
+          "entrada conjunta ao modelo; seta de transformação, não validação"
+        ]
+      ],
+      "prep": [
+        "12 atributo como relação",
+        "18 contexto da família"
+      ],
+      "limit": "Conjunto da família inclui150MM; figura precisa declarar amostra ou incluir o quinto valor."
+    },
+    "S020": {
+      "nodes": [
+        "caderno/original/grupo informado",
+        "serviços elegíveis",
+        "par dimensão100MM",
+        "A100MMscore1/B75MMscore0/C40MMscore0",
+        "lista global até k"
+      ],
+      "edges": [
+        [
+          "filtros estruturais",
+          "serviços elegíveis",
+          "delimitação real"
+        ],
+        [
+          "par pedido",
+          "pontuação",
+          "OPTIONAL COUNT DISTINCT;zero permitido"
+        ],
+        [
+          "ramos",
+          "lista global",
+          "reunir→deduplicar→ordenar→cortar"
+        ]
+      ],
+      "prep": [
+        "18 originais",
+        "19 pares"
+      ],
+      "limit": "Nenhum escore certifica sozinho compatibilidade técnica; tabela é sintética."
+    },
+    "S021": {
+      "nodes": [
+        "até k candidatos",
+        "modelo+descrição+metadados",
+        "pedido até K3 ou vazio"
+      ],
+      "edges": [
+        [
+          "candidatos",
+          "modelo",
+          "entrada"
+        ],
+        [
+          "modelo",
+          "pedido de seleção",
+          "saída estruturada; não comprovação de validade"
+        ]
+      ],
+      "prep": [
+        "20 lista recuperada"
+      ],
+      "limit": "Proposta apenas limita quantidade; comparador verifica pertencimento/deduplica/copia descrição."
+    },
+    "S022": {
+      "nodes": [
+        "ClasseINHI",
+        "GrupoEsgoto",
+        "CadernoTubosConexões",
+        "FamíliaTUBO",
+        "Atributo100MM",
+        "Originais→serviços",
+        "Seleçãoaté3"
+      ],
+      "edges": [
+        [
+          "Classe",
+          "Grupo",
+          "decisão condiciona contexto"
+        ],
+        [
+          "Grupo",
+          "Caderno",
+          "decisão condiciona contexto"
+        ],
+        [
+          "Caderno",
+          "Família",
+          "seleção de par válido"
+        ],
+        [
+          "Família",
+          "Atributo",
+          "contexto do ramo"
+        ],
+        [
+          "Atributo",
+          "Recuperação",
+          "expansão da família antes da consulta"
+        ],
+        [
+          "Recuperação",
+          "Seleção",
+          "lista candidata, não garantia de aceitação"
+        ]
+      ],
+      "prep": [
+        "5 exemplo mantidoPVCsérienormal100mm",
+        "17–21 mecanismos"
+      ],
+      "limit": "Exemplo didático, não trace novo; abreviações não substituem identificadores do KG."
+    },
+    "S023": {
+      "nodes": [
+        "serviço do grafo offline",
+        "descrição oficial/page_content",
+        "metadados",
+        "índice híbrido",
+        "contexto da seleção final"
+      ],
+      "edges": [
+        [
+          "serviço",
+          "descrição",
+          "texto vetorizado"
+        ],
+        [
+          "serviço",
+          "metadados",
+          "armazenamento de contexto"
+        ],
+        [
+          "documento",
+          "índice",
+          "indexação offline"
+        ],
+        [
+          "metadados",
+          "seleção final",
+          "contexto ao modelo, explicado na fala"
+        ]
+      ],
+      "prep": [
+        "21 seleção por lista"
+      ],
+      "limit": "Filtro global de escopo não equivale a roteamento simbólico por entrada."
+    },
+    "S024": {
+      "nodes": [
+        "texto de entrada/descrição",
+        "Qwen3embedding0.6b",
+        "vetor por texto",
+        "u e v sintéticos",
+        "produto interno/normas",
+        "cosseno0.8"
+      ],
+      "edges": [
+        [
+          "texto",
+          "codificador",
+          "sequência comEOS na arquitetura publicada"
+        ],
+        [
+          "codificador",
+          "vetor",
+          "estado doEOS na última camada"
+        ],
+        [
+          "u+v",
+          "cosseno",
+          "produto interno dividido pelas normas não nulas"
+        ]
+      ],
+      "prep": [
+        "23 texto da busca"
+      ],
+      "limit": "2D e valores são sintéticos; dimensão/pesos/quantização históricos não inferidos."
+    },
+    "S025": {
+      "nodes": [
+        "consulta/documento",
+        "preparo próprioNFKD",
+        "preparoFastEmbed/tokenização/opções",
+        "termos",
+        "hash/índice",
+        "peso documental",
+        "consultaíndicesúnicospeso1",
+        "IDFdoServidor documentado"
+      ],
+      "edges": [
+        [
+          "texto",
+          "preparo",
+          "transformações distintas próprio/dependência"
+        ],
+        [
+          "termos",
+          "índice",
+          "hash determinístico, não coordenada semântica"
+        ],
+        [
+          "termos+f+L+a+b+L0",
+          "peso documental",
+          "fórmula da dependência"
+        ],
+        [
+          "índicescoincidentes",
+          "score documentado",
+          "soma de parcelas×IDF; ativação histórica não demonstrada"
+        ]
+      ],
+      "prep": [
+        "24 outra representação",
+        "fala25 definiçãoBM25 antes da figura"
+      ],
+      "limit": "Esparsofrequências/índicespequenos e log10 são didáticos; sem alegar IDF ativo no histórico."
+    },
+    "S026": {
+      "nodes": [
+        "rankingdensoA/B/C",
+        "rankinglexicalB/C/A",
+        "RRF",
+        "rankingfundidoB/A/C",
+        "dedup/corte k",
+        "modelo seletor"
+      ],
+      "edges": [
+        [
+          "doisrankings",
+          "RRF",
+          "contribuições1/(c+posição)"
+        ],
+        [
+          "RRF",
+          "rankingfundido",
+          "ordena soma"
+        ],
+        [
+          "rankingfundido",
+          "seleção",
+          "dedup por código→até k→modelo"
+        ]
+      ],
+      "prep": [
+        "24 densa",
+        "25 lexical",
+        "21 seleção"
+      ],
+      "limit": "c60 didático; versões examinadas não comprovam constante do servidor histórico."
+    },
+    "S027": {
+      "nodes": [
+        "trêsprojetos",
+        "setefontes",
+        "813descrições",
+        "683únicas",
+        "354comgoldcodificado",
+        "332códigosdistintos"
+      ],
+      "edges": [
+        [
+          "fontes",
+          "813",
+          "extração"
+        ],
+        [
+          "813",
+          "683",
+          "consolidação com proveniência"
+        ],
+        [
+          "683",
+          "354",
+          "recorte por referência com código; não segunda deduplicação"
+        ],
+        [
+          "354",
+          "332",
+          "cardinalidade do conjunto de códigos, não proporção de acerto"
+        ]
+      ],
+      "prep": [
+        "16 descrição derivada da planilha"
+      ],
+      "limit": "Não classificar individualmente todos os329vazios por inferência; não medir rejeição neles."
+    },
+    "S028": {
+      "nodes": [
+        "sugestões automáticas",
+        "conferência do autorengenheirocivil",
+        "grafo+documentosSINAPI",
+        "conjuntoaceitáveldoexemplo"
+      ],
+      "edges": [
+        [
+          "sugestões",
+          "conferência",
+          "auxílio de consulta"
+        ],
+        [
+          "grafo+documentos",
+          "conferência",
+          "evidência técnica relatada"
+        ],
+        [
+          "conferência",
+          "referência",
+          "decisão do autor, não segundo revisor"
+        ]
+      ],
+      "prep": [
+        "5 alternativas",
+        "27 benchmark"
+      ],
+      "limit": "Não há segunda anotação independente documentada; nenhum código foi reanotado nesta revisão."
+    },
+    "S029": {
+      "nodes": [
+        "2estratégias",
+        "2modelos",
+        "k5/10/15",
+        "K3",
+        "prefixocompartilhado",
+        "recuperação+seleçãopor k",
+        "rótulosnormalizados"
+      ],
+      "edges": [
+        [
+          "prefixo",
+          "variantes k",
+          "reúso real, fora do laço de recuperação"
+        ],
+        [
+          "k",
+          "listacandidata",
+          "limite global"
+        ],
+        [
+          "K",
+          "saídafinal",
+          "limite de quantidade"
+        ],
+        [
+          "rótulos",
+          "métricas",
+          "uppercase/removeacentos/espaços; atributos removem todos espaços"
+        ]
+      ],
+      "prep": [
+        "21 k/K e fronteiras",
+        "26 fusão",
+        "28 referência"
+      ],
+      "limit": "Não igualar pós-controles nem tratar temperatura0 como reprodução determinística garantida."
+    },
+    "S030": {
+      "nodes": [
+        "gold{A}",
+        "candidatos{A,B,C}",
+        "final{B}",
+        "CandidateRecall1",
+        "Hit0"
+      ],
+      "edges": [
+        [
+          "candidatos",
+          "final",
+          "decisão do modelo"
+        ],
+        [
+          "gold∩candidatos",
+          "CandidateRecall",
+          "teste existencial"
+        ],
+        [
+          "gold∩final",
+          "Hit",
+          "teste existencial"
+        ]
+      ],
+      "prep": [
+        "28 conjunto aceitável",
+        "29 k/K"
+      ],
+      "limit": "Para354casos locais umgold_item por descrição; sem generalizar a toda estrutura futura multigold."
+    },
+    "S031": {
+      "nodes": [
+        "esperadomaterialPVC/dimensão100mm",
+        "previstomaterialPVC/dimensão75mm",
+        "TP1FP1FN1",
+        "P/R/F1.5",
+        "médiapor descrição"
+      ],
+      "edges": [
+        [
+          "esperado+previsto",
+          "contagens",
+          "comparação de pares chave/valor normalizados"
+        ],
+        [
+          "contagens",
+          "P/R/F1",
+          "fórmulas e convençãozero"
+        ],
+        [
+          "F1dasdescrições elegíveis",
+          "macroF1",
+          "média, não soma global de pares"
+        ]
+      ],
+      "prep": [
+        "19 pares",
+        "fala31 definições antes da conta"
+      ],
+      "limit": "A implementação é por multiconjuntos de valores por chave; exemplo simples não pretende eliminar multiplicidades."
+    }
+  },
+  "recalculations": {
+    "execution": "read-only AST extraction of pure repository functions; no imports of application entrypoints, no service calls, no benchmark rerun",
+    "dedup_actual": {
+      "codes": [
+        "Z",
+        "C",
+        "A",
+        "B",
+        "D"
+      ],
+      "expected": [
+        "Z",
+        "C",
+        "A",
+        "B",
+        "D"
+      ],
+      "same_code_equal_score_keeps": "first"
+    },
+    "class_filter_actual": {
+      "known_multilabel_survives": [
+        "INHI",
+        "INEL"
+      ]
+    },
+    "reception_actual": {
+      "proposal_count": 3,
+      "proposal_outside_preserved": "OUTSIDE",
+      "baseline": [
+        {
+          "code": "A",
+          "description": "Official A",
+          "justification": "j",
+          "llm_description": "LLM desc"
+        },
+        {
+          "code": "B",
+          "description": "Official B",
+          "justification": "j",
+          "llm_description": "LLM desc"
+        }
+      ]
+    },
+    "normalization_actual": {
+      "label": "SIFAO SANITARIO",
+      "attribute100space": "100MM",
+      "attribute100nospace": "100MM"
+    },
+    "concatenation_actual": {
+      "input": [
+        " PVC ESGOTO ",
+        "",
+        "TUBO  PVC",
+        "100 MM"
+      ],
+      "output": "PVC ESGOTO - TUBO PVC - 100 MM"
+    },
+    "dataset": {
+      "counts": {
+        "ubs-porte-1": 273,
+        "creche-tipo-1": 301,
+        "ceu-da-cultura": 239
+      },
+      "input": 813,
+      "literal_unique": 683,
+      "casefold_collapse_unique": 683,
+      "sources": [
+        [
+          "ceu-da-cultura",
+          "NBE00-ELE500-LIST MAT-R00.xlsx"
+        ],
+        [
+          "ceu-da-cultura",
+          "NBE00-HDS500-LIST MAT-R00.xlsx"
+        ],
+        [
+          "creche-tipo-1",
+          "TIPO1-ELE110-PLQ_R03.xlsx"
+        ],
+        [
+          "creche-tipo-1",
+          "TIPO1-HAF-PLQ_R03.xlsx"
+        ],
+        [
+          "creche-tipo-1",
+          "TIPO1-HEP-PLQ_R03.xlsx"
+        ],
+        [
+          "ubs-porte-1",
+          "eletrico.xlsx"
+        ],
+        [
+          "ubs-porte-1",
+          "hidrossanitario.xlsx"
+        ]
+      ],
+      "gold_total": 683,
+      "coded": 354,
+      "distinct_codes": 332,
+      "all_gold_item_lengths_for_coded": {
+        "1": 354
+      },
+      "attribute_eligible": 348
+    },
+    "cosine": {
+      "u": [
+        1,
+        0
+      ],
+      "v": [
+        0.8,
+        0.6
+      ],
+      "norm_u": 1,
+      "norm_v": 1,
+      "dot": 0.8,
+      "cosine": 0.8
+    },
+    "sparse": {
+      "vocabulary": [
+        "tubo",
+        "pvc",
+        "100",
+        "75"
+      ],
+      "frequencies": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "indices": [
+        0,
+        1,
+        2
+      ],
+      "values": [
+        1,
+        1,
+        1
+      ],
+      "bm25_a": 1.2,
+      "L_equals_L0": true,
+      "weight_f1": 1,
+      "weight_f2": 1.375,
+      "idf_100_10": 1,
+      "idf_100_100": 0
+    },
+    "rrf": {
+      "constant": 60,
+      "positions_start": 1,
+      "scores": {
+        "A": 0.032266458495966696,
+        "B": 0.03252247488101534,
+        "C": 0.03200204813108039
+      },
+      "rounded_5": {
+        "A": "0.03227",
+        "B": "0.03252",
+        "C": "0.03200"
+      },
+      "order": [
+        "B",
+        "A",
+        "C"
+      ]
+    },
+    "hit_example": {
+      "gold": [
+        "A"
+      ],
+      "candidates": [
+        "A",
+        "B",
+        "C"
+      ],
+      "final": [
+        "B"
+      ],
+      "candidate_hit": true,
+      "final_hit": false,
+      "final_A_B_hit": true
+    },
+    "f1": {
+      "tp": 1,
+      "fp": 1,
+      "fn": 1,
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1": 0.5
+    }
+  },
+  "family_data_check": {
+    "source_id": "KG",
+    "method": "Leitura mecânica de stanzas Turtle locais: serviços do caderno de esgoto cujo COMPONENTE é um dos três originaisTUBO; extração de codigoSinapi e DIMENSAO_NOMINAL.",
+    "services": [
+      [
+        "89711",
+        "40 MM"
+      ],
+      [
+        "89712",
+        "50 MM"
+      ],
+      [
+        "89713",
+        "75 MM"
+      ],
+      [
+        "89714",
+        "100 MM"
+      ],
+      [
+        "89798",
+        "50 MM"
+      ],
+      [
+        "89799",
+        "75 MM"
+      ],
+      [
+        "89800",
+        "100 MM"
+      ],
+      [
+        "89848",
+        "100 MM"
+      ],
+      [
+        "89849",
+        "150 MM"
+      ]
+    ],
+    "scope": "Nove registros encontrados na representação local, sem conexão GraphDB."
+  },
+  "additional_top1_check": {
+    "scope": "Somente hipótese de classe top-1, sem julgamento formal deC02/C03/C04 na tela34.",
+    "slides": [
+      {
+        "id": 29,
+        "observation": "Não pressupõe top-1 da classe; distingue controles completos."
+      },
+      {
+        "id": 31,
+        "observation": "Métrica de atributos; não diz que classe é top-1."
+      },
+      {
+        "id": 34,
+        "master_locator": "linhas451–467; figura stage-table emSlideBodyMore.tsx",
+        "quote": "O F1 da classe avalia a lista produzida e não deve ser chamado de acerto da primeira opção prevista.",
+        "observation": "A ressalva é explícita; não reproduz a falha17."
+      }
+    ]
+  },
+  "historical_unknowns": [
+    {
+      "id": "HIST_RUNTIME",
+      "status": "UNKNOWN",
+      "reason": "Não foram reconstruídos prompts/versões exatos do ambiente que gerou o artigo; código atual prova implementação examinada, não estado remoto passado."
+    },
+    {
+      "id": "HIST_QWEN",
+      "status": "UNKNOWN",
+      "reason": "Pesos, quantização, dimensão efetiva e tratamento de instruções do serviço Qwen histórico não foram inferidos; geraçãoEOS é arquitetura publicada explicitamente qualificada."
+    },
+    {
+      "id": "HIST_IDF",
+      "status": "UNKNOWN",
+      "reason": "ModificadorIDF histórico não demonstrado; construtor local não o declara. Fórmula FastEmbed inspecionada e log10 do livro são explicações qualificadas, não pontuação histórica certificada."
+    },
+    {
+      "id": "HIST_RRF",
+      "status": "UNKNOWN",
+      "reason": "Constante60 foi usada somente no exemplo; configuração histórica de fusão não foi inferida."
+    }
+  ],
+  "judgments": [
+    {
+      "unit": "S017",
+      "criterion": "C02",
+      "status": "PASS",
+      "reason": "A fala parte da descrição construída na tela16 e distingue opções do grafo de decisões do modelo; classe, grupo e caderno têm papel sequencial identificável. INHI/esgoto/tubos são instâncias abreviadas, preparadas nas telas5/12/15. A acessibilidade do percurso não elimina a falha de fidelidade em C03.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-17.png",
+          "sha256": "76287b1734e98d816802fa63fe50451f4a41b1fb7a2ba445b50569b43af21f83",
+          "locator": "Tela 17, composição inteira, aberta e inspecionada; elementos descritos em graph_inventory/S017"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-17.png",
+          "sha256": "628f4245f529f31f3c466f3ff002cfbe824e1a4daaa23c75e3ede67db8401cc2",
+          "locator": "PDF 7d10…, página 17; composição inteira aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 221–221"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d",
+          "locator": "98–106;116–122;131–146;151–157",
+          "source_id": "ARTICLE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/pipeline.py",
+          "sha256": "0bae46d982ba579bdf60a548de5b9fd21dd7e6b890965095929f14f3fb0d16f8",
+          "locator": "404–425;474–477;580–596;1072–1092;1284–1312;1616–1667;1886–1954;2137–2212;2505–2580;2596–2694;3100–3180;3233–3272;3290–3355",
+          "source_id": "PIPE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/graphdb_store.py",
+          "sha256": "439d645f6c7559005b26b7586d66953205227a97406669c180f09cff247ba0f1",
+          "locator": "240–285;334–375;401–430;443–517;518–689",
+          "source_id": "STORE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chunks/spreadsheet_materials.py",
+          "sha256": "47f39465aa7cb66698b61d79838584de3ba52c1c4c1d621ab30e9f3517ea24b0",
+          "locator": "121–143;174–210",
+          "source_id": "CONCAT"
+        }
+      ],
+      "na_condition": null
+    },
+    {
+      "unit": "S017",
+      "criterion": "C03",
+      "status": "FAIL",
+      "reason": "A fala ‘O protocolo solicita uma classe’ não demarca a seleção single-label descrita no artigo da implementação atual mostrada como mecanismo. O prompt atual manda não escolher uma única classe se houver itens de classes diferentes; classes é lista sem max_length1 e o filtro conserva múltiplas classes conhecidas. A ressalva de que o modelo pode violar um limite não corrige uma solicitação que o prompt atual não faz.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-17.png",
+          "sha256": "76287b1734e98d816802fa63fe50451f4a41b1fb7a2ba445b50569b43af21f83",
+          "locator": "Tela 17, composição inteira, aberta e inspecionada; elementos descritos em graph_inventory/S017"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-17.png",
+          "sha256": "628f4245f529f31f3c466f3ff002cfbe824e1a4daaa23c75e3ede67db8401cc2",
+          "locator": "PDF 7d10…, página 17; composição inteira aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 221–221"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d",
+          "locator": "98–106;116–122;131–146;151–157",
+          "source_id": "ARTICLE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/pipeline.py",
+          "sha256": "0bae46d982ba579bdf60a548de5b9fd21dd7e6b890965095929f14f3fb0d16f8",
+          "locator": "404–425;474–477;580–596;1072–1092;1284–1312;1616–1667;1886–1954;2137–2212;2505–2580;2596–2694;3100–3180;3233–3272;3290–3355",
+          "source_id": "PIPE"
+        }
+      ],
+      "na_condition": null
+    },
+    {
+      "unit": "S017",
+      "criterion": "C04",
+      "status": "NA",
+      "reason": "Os numerais01–03 numeram decisões; INHI é identificador. A figura não codifica magnitude nem apresenta tabela de dados; a menção oral a limites não transforma essa sequência qualitativa em gráfico quantitativo.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-17.png",
+          "sha256": "76287b1734e98d816802fa63fe50451f4a41b1fb7a2ba445b50569b43af21f83",
+          "locator": "Tela 17, composição inteira, aberta e inspecionada; elementos descritos em graph_inventory/S017"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-17.png",
+          "sha256": "628f4245f529f31f3c466f3ff002cfbe824e1a4daaa23c75e3ede67db8401cc2",
+          "locator": "PDF 7d10…, página 17; composição inteira aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 221–221"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/SlideBody.tsx",
+          "sha256": "4101e2eac184589c402067c15f192386b83063519b97cb96d9746733896e9991",
+          "locator": "26–36",
+          "source_id": "HTML_BODY"
+        }
+      ],
+      "na_condition": "Não há representação quantitativa ou tabela de dados."
+    },
+    {
+      "unit": "S018",
+      "criterion": "C02",
+      "status": "PASS",
+      "reason": "Família foi preparada pela relação original→normalizadoComo→TUBO da tela12; ramal/prumada/subcoletor foram definidos na tela5. A fala explica seleção de família, expansão inversa e contextos separados por ramificação, sem exigir que o público conheça instalações prediais.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-18.png",
+          "sha256": "af0511777e106ebb82edcacf208f2ada2ed487e9fb89c3d95e6bd9fd58009180",
+          "locator": "Tela 18, composição inteira, aberta e inspecionada; elementos descritos em graph_inventory/S018"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-18.png",
+          "sha256": "ee7615a71b70b90f2e256cbbda3d0413b908b3ef54f38df6bc40c2e2bb9b51a6",
+          "locator": "PDF 7d10…, página 18; composição inteira aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 234–234"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/pipeline.py",
+          "sha256": "0bae46d982ba579bdf60a548de5b9fd21dd7e6b890965095929f14f3fb0d16f8",
+          "locator": "404–425;474–477;580–596;1072–1092;1284–1312;1616–1667;1886–1954;2137–2212;2505–2580;2596–2694;3100–3180;3233–3272;3290–3355",
+          "source_id": "PIPE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/graphdb_store.py",
+          "sha256": "439d645f6c7559005b26b7586d66953205227a97406669c180f09cff247ba0f1",
+          "locator": "240–285;334–375;401–430;443–517;518–689",
+          "source_id": "STORE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/sinapi_graphdb/kg/sinapi_kg.ttl",
+          "sha256": "1b0da61a2bdf553784142da8dfc5cf77dc5fa52e5a2dd809c890f00ea2688db1",
+          "locator": "181009–181031;182618–182639;294868–294879;295942–295950;302347–302358;306739–306750; extração mecânica dos nove serviços ligados aos três originais TUBO do caderno de esgoto",
+          "source_id": "KG"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/esgoto-89714.txt",
+          "sha256": "c57c1f3fbd373d0eb630b5a918e6f4b153db833fafdf599c8f4f35e3c83c8b4a",
+          "locator": "1–10;37–51; pp.20–21 do PDF primário",
+          "source_id": "CAIXA89714"
+        }
+      ],
+      "na_condition": null
+    },
+    {
+      "unit": "S018",
+      "criterion": "C03",
+      "status": "PASS",
+      "reason": "O colchete de TUBO para os três originais representa navegação inversa, declarada no aviso e na fala, não três novos predicados armazenados nem igualdade entre originais. No TTL cada original aponta para a mesma família; a consulta busca sujeitos de normalizadoComo no caderno selecionado.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-18.png",
+          "sha256": "af0511777e106ebb82edcacf208f2ada2ed487e9fb89c3d95e6bd9fd58009180",
+          "locator": "Tela 18, composição inteira, aberta e inspecionada; elementos descritos em graph_inventory/S018"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-18.png",
+          "sha256": "ee7615a71b70b90f2e256cbbda3d0413b908b3ef54f38df6bc40c2e2bb9b51a6",
+          "locator": "PDF 7d10…, página 18; composição inteira aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 234–234"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/ontology/base.ttl",
+          "sha256": "83422971f40753ab21b1ec5ede8f3c2c096043db7313e30277881fe0599deba7",
+          "locator": "13–25",
+          "source_id": "ONTO"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/graphdb_store.py",
+          "sha256": "439d645f6c7559005b26b7586d66953205227a97406669c180f09cff247ba0f1",
+          "locator": "240–285;334–375;401–430;443–517;518–689",
+          "source_id": "STORE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/sinapi_graphdb/kg/sinapi_kg.ttl",
+          "sha256": "1b0da61a2bdf553784142da8dfc5cf77dc5fa52e5a2dd809c890f00ea2688db1",
+          "locator": "181009–181031;182618–182639;294868–294879;295942–295950;302347–302358;306739–306750; extração mecânica dos nove serviços ligados aos três originais TUBO do caderno de esgoto",
+          "source_id": "KG"
+        }
+      ],
+      "na_condition": null
+    },
+    {
+      "unit": "S018",
+      "criterion": "C04",
+      "status": "NA",
+      "reason": "As três ilustrações distinguem posições, não quantidades, diâmetros em escala ou frequências; não há gráfico quantitativo nem tabela de dados. Seu número é cardinalidade do exemplo, não resultado empírico.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-18.png",
+          "sha256": "af0511777e106ebb82edcacf208f2ada2ed487e9fb89c3d95e6bd9fd58009180",
+          "locator": "Tela 18, composição inteira, aberta e inspecionada; elementos descritos em graph_inventory/S018"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-18.png",
+          "sha256": "ee7615a71b70b90f2e256cbbda3d0413b908b3ef54f38df6bc40c2e2bb9b51a6",
+          "locator": "PDF 7d10…, página 18; composição inteira aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 234–234"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/SlideBody.tsx",
+          "sha256": "4101e2eac184589c402067c15f192386b83063519b97cb96d9746733896e9991",
+          "locator": "26–36",
+          "source_id": "HTML_BODY"
+        }
+      ],
+      "na_condition": "Não há representação quantitativa ou tabela de dados."
+    },
+    {
+      "unit": "S019",
+      "criterion": "C02",
+      "status": "PASS",
+      "reason": "A figura mostra descrição e opções como entradas conjuntas e o par DIMENSAO_NOMINAL=100MM como saída; dimensão nominal já tem exemplo físico e RDF nas telas5/12. A fala explica contexto por ramo, formato estruturado e a diferença entre solicitar vocabulário fechado e apenas limpar nulos/vazios/n/a.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-19.png",
+          "sha256": "93275a641d4d296ad5e600179acc4fe805c1a39c23dd74fb71f06ca4d8665bc4",
+          "locator": "Tela 19, composição inteira, aberta e inspecionada; elementos descritos em graph_inventory/S019"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-19.png",
+          "sha256": "1f817ed718f602d43b3779a31287733af29a1352cb7de85763212104cdc93325",
+          "locator": "PDF 7d10…, página 19; composição inteira aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 247–247"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/graphdb_store.py",
+          "sha256": "439d645f6c7559005b26b7586d66953205227a97406669c180f09cff247ba0f1",
+          "locator": "240–285;334–375;401–430;443–517;518–689",
+          "source_id": "STORE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/pipeline.py",
+          "sha256": "0bae46d982ba579bdf60a548de5b9fd21dd7e6b890965095929f14f3fb0d16f8",
+          "locator": "404–425;474–477;580–596;1072–1092;1284–1312;1616–1667;1886–1954;2137–2212;2505–2580;2596–2694;3100–3180;3233–3272;3290–3355",
+          "source_id": "PIPE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/sinapi_graphdb/kg/sinapi_kg.ttl",
+          "sha256": "1b0da61a2bdf553784142da8dfc5cf77dc5fa52e5a2dd809c890f00ea2688db1",
+          "locator": "181009–181031;182618–182639;294868–294879;295942–295950;302347–302358;306739–306750; extração mecânica dos nove serviços ligados aos três originais TUBO do caderno de esgoto",
+          "source_id": "KG"
+        }
+      ],
+      "na_condition": null
+    },
+    {
+      "unit": "S019",
+      "criterion": "C03",
+      "status": "FAIL",
+      "reason": "O quadro rotulado ‘Opções do ramo’ mostra40/50/75/100MM, sem identificá-lo como amostra. O método consultado reúne atributos dos serviços de todos os originais TUBO no caderno; o TTL inclui também150MM no serviço89849, ligado ao original subcoletor e à mesma família. Como entrada aparentemente fechada do mecanismo, o quadro omite uma opção real. A distinção prompt/limpeza está correta e deve ser preservada.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-19.png",
+          "sha256": "93275a641d4d296ad5e600179acc4fe805c1a39c23dd74fb71f06ca4d8665bc4",
+          "locator": "Tela 19, composição inteira, aberta e inspecionada; elementos descritos em graph_inventory/S019"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-19.png",
+          "sha256": "1f817ed718f602d43b3779a31287733af29a1352cb7de85763212104cdc93325",
+          "locator": "PDF 7d10…, página 19; composição inteira aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 247–247"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/SlideBody.tsx",
+          "sha256": "4101e2eac184589c402067c15f192386b83063519b97cb96d9746733896e9991",
+          "locator": "26–36",
+          "source_id": "HTML_BODY"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/graphdb_store.py",
+          "sha256": "439d645f6c7559005b26b7586d66953205227a97406669c180f09cff247ba0f1",
+          "locator": "240–285;334–375;401–430;443–517;518–689",
+          "source_id": "STORE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/sinapi_graphdb/kg/sinapi_kg.ttl",
+          "sha256": "1b0da61a2bdf553784142da8dfc5cf77dc5fa52e5a2dd809c890f00ea2688db1",
+          "locator": "181009–181031;182618–182639;294868–294879;295942–295950;302347–302358;306739–306750; extração mecânica dos nove serviços ligados aos três originais TUBO do caderno de esgoto",
+          "source_id": "KG"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/pipeline.py",
+          "sha256": "0bae46d982ba579bdf60a548de5b9fd21dd7e6b890965095929f14f3fb0d16f8",
+          "locator": "404–425;474–477;580–596;1072–1092;1284–1312;1616–1667;1886–1954;2137–2212;2505–2580;2596–2694;3100–3180;3233–3272;3290–3355",
+          "source_id": "PIPE"
+        }
+      ],
+      "na_condition": null
+    },
+    {
+      "unit": "S019",
+      "criterion": "C04",
+      "status": "FAIL",
+      "reason": "Os valores dimensionais usam MM corretamente e100MM pertence ao contexto, mas o universo do quadro de opções não está marcado como subconjunto: falta150MM. A extração dos nove serviços ligados aos três originais TUBO dá40,50,75,100,150MM. Acrescentar150MM ou marcar explicitamente ‘Exemplos de opções do ramo’; não tratar a figura atual como lista exaustiva.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-19.png",
+          "sha256": "93275a641d4d296ad5e600179acc4fe805c1a39c23dd74fb71f06ca4d8665bc4",
+          "locator": "Tela 19, composição inteira, aberta e inspecionada; elementos descritos em graph_inventory/S019"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-19.png",
+          "sha256": "1f817ed718f602d43b3779a31287733af29a1352cb7de85763212104cdc93325",
+          "locator": "PDF 7d10…, página 19; composição inteira aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 247–247"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/SlideBody.tsx",
+          "sha256": "4101e2eac184589c402067c15f192386b83063519b97cb96d9746733896e9991",
+          "locator": "26–36",
+          "source_id": "HTML_BODY"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/graphdb_store.py",
+          "sha256": "439d645f6c7559005b26b7586d66953205227a97406669c180f09cff247ba0f1",
+          "locator": "240–285;334–375;401–430;443–517;518–689",
+          "source_id": "STORE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/sinapi_graphdb/kg/sinapi_kg.ttl",
+          "sha256": "1b0da61a2bdf553784142da8dfc5cf77dc5fa52e5a2dd809c890f00ea2688db1",
+          "locator": "181009–181031;182618–182639;294868–294879;295942–295950;302347–302358;306739–306750; extração mecânica dos nove serviços ligados aos três originais TUBO do caderno de esgoto",
+          "source_id": "KG"
+        }
+      ],
+      "na_condition": null
+    },
+    {
+      "unit": "S020",
+      "criterion": "C02",
+      "status": "PASS",
+      "reason": "Depois de família/atributos, a fala separa elegibilidade estrutural, pontuação opcional e corte global. O exemplo A/B/C ilustra justamente por que zero pontos não exclui um serviço. Ordenação local, merge, deduplicação e desempates globais são explicitados, não atribuídos genericamente a ‘SPARQL’.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-20.png",
+          "sha256": "e7e7241d920d092d8150ce6e76a579038573d30dfa5382fdc254125f1f06e267",
+          "locator": "Tela 20, composição inteira, aberta e inspecionada; elementos descritos em graph_inventory/S020"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-20.png",
+          "sha256": "02417a9da2568a78e160c716ee9b53cef946831f60c6b3f3b29fc1ae861740d2",
+          "locator": "PDF 7d10…, página 20; composição inteira aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 260–260"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/graphdb_store.py",
+          "sha256": "439d645f6c7559005b26b7586d66953205227a97406669c180f09cff247ba0f1",
+          "locator": "240–285;334–375;401–430;443–517;518–689",
+          "source_id": "STORE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/pipeline.py",
+          "sha256": "0bae46d982ba579bdf60a548de5b9fd21dd7e6b890965095929f14f3fb0d16f8",
+          "locator": "404–425;474–477;580–596;1072–1092;1284–1312;1616–1667;1886–1954;2137–2212;2505–2580;2596–2694;3100–3180;3233–3272;3290–3355",
+          "source_id": "PIPE"
+        }
+      ],
+      "na_condition": null
+    },
+    {
+      "unit": "S020",
+      "criterion": "C03",
+      "status": "PASS",
+      "reason": "Caderno e original são obrigatórios na consulta; grupo é filtro quando informado. Atributos entram em OPTIONAL com COUNT DISTINCT por predicado e COALESCE0, não conjunção obrigatória. A fala distingue ordem local(-score,código,descrição) e global(-score,-pares,primeiro ramo,código,descrição), seguida do corte. Nenhuma seta do quadro cria predicado RDF.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-20.png",
+          "sha256": "e7e7241d920d092d8150ce6e76a579038573d30dfa5382fdc254125f1f06e267",
+          "locator": "Tela 20, composição inteira, aberta e inspecionada; elementos descritos em graph_inventory/S020"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-20.png",
+          "sha256": "02417a9da2568a78e160c716ee9b53cef946831f60c6b3f3b29fc1ae861740d2",
+          "locator": "PDF 7d10…, página 20; composição inteira aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 260–260"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/graphdb_store.py",
+          "sha256": "439d645f6c7559005b26b7586d66953205227a97406669c180f09cff247ba0f1",
+          "locator": "240–285;334–375;401–430;443–517;518–689",
+          "source_id": "STORE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/pipeline.py",
+          "sha256": "0bae46d982ba579bdf60a548de5b9fd21dd7e6b890965095929f14f3fb0d16f8",
+          "locator": "404–425;474–477;580–596;1072–1092;1284–1312;1616–1667;1886–1954;2137–2212;2505–2580;2596–2694;3100–3180;3233–3272;3290–3355",
+          "source_id": "PIPE"
+        }
+      ],
+      "na_condition": null
+    },
+    {
+      "unit": "S020",
+      "criterion": "C04",
+      "status": "PASS",
+      "reason": "Exemplo declarado sintético/não observado: um pedido de dimensão100MM gera A=1 e B/C=0; esses números são contagens de coincidência, não probabilidades nem medidas de compatibilidade. A/B/C são rótulos sintéticos. O teste da função real de deduplicação preservou maior score e reproduziu os níveis de desempate declarados.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-20.png",
+          "sha256": "e7e7241d920d092d8150ce6e76a579038573d30dfa5382fdc254125f1f06e267",
+          "locator": "Tela 20, composição inteira, aberta e inspecionada; elementos descritos em graph_inventory/S020"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-20.png",
+          "sha256": "02417a9da2568a78e160c716ee9b53cef946831f60c6b3f3b29fc1ae861740d2",
+          "locator": "PDF 7d10…, página 20; composição inteira aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 260–260"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/graphdb_store.py",
+          "sha256": "439d645f6c7559005b26b7586d66953205227a97406669c180f09cff247ba0f1",
+          "locator": "240–285;334–375;401–430;443–517;518–689",
+          "source_id": "STORE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/pipeline.py",
+          "sha256": "0bae46d982ba579bdf60a548de5b9fd21dd7e6b890965095929f14f3fb0d16f8",
+          "locator": "404–425;474–477;580–596;1072–1092;1284–1312;1616–1667;1886–1954;2137–2212;2505–2580;2596–2694;3100–3180;3233–3272;3290–3355",
+          "source_id": "PIPE"
+        }
+      ],
+      "na_condition": null
+    },
+    {
+      "unit": "S021",
+      "criterion": "C02",
+      "status": "PASS",
+      "reason": "Descrição+lista+metadados alimentam a decisão; k limita candidatos e K=3 limita saídas, com possibilidade de vazio. A fala explicita o que o formato estruturado não garante, permitindo seguir a decisão sem confundir seleção com verdade técnica.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-21.png",
+          "sha256": "bd02960206080da28299a87ef7273d9d8857781fc9f79c3f1b44b9adc534f932",
+          "locator": "Tela 21, composição inteira, aberta e inspecionada; elementos descritos em graph_inventory/S021"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-21.png",
+          "sha256": "66394da8de87ccf9495d4756777fe2928e65eef7e36c7b460d238213dba6076e",
+          "locator": "PDF 7d10…, página 21; composição inteira aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 273–273"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/pipeline.py",
+          "sha256": "0bae46d982ba579bdf60a548de5b9fd21dd7e6b890965095929f14f3fb0d16f8",
+          "locator": "404–425;474–477;580–596;1072–1092;1284–1312;1616–1667;1886–1954;2137–2212;2505–2580;2596–2694;3100–3180;3233–3272;3290–3355",
+          "source_id": "PIPE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/semantic_baseline/pipeline.py",
+          "sha256": "515ccccd36c7e57d5134da788c3ab36e4b91377c145d76f29c3201948c91c2cb",
+          "locator": "92–124;137–208;455–493",
+          "source_id": "BASE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d",
+          "locator": "98–106;116–122;131–146;151–157",
+          "source_id": "ARTICLE"
+        }
+      ],
+      "na_condition": null
+    },
+    {
+      "unit": "S021",
+      "criterion": "C03",
+      "status": "PASS",
+      "reason": "As setas lista→modelo→pedido de cópia correspondem ao caminho real. A proposta coage a quantidade mas conserva código externo; o comparador exclui códigos ausentes/duplicados e recupera a descrição do candidato. O ícone de check acompanha pedido, com ressalva explícita logo abaixo, não constitui garantia irrestrita de validação.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-21.png",
+          "sha256": "bd02960206080da28299a87ef7273d9d8857781fc9f79c3f1b44b9adc534f932",
+          "locator": "Tela 21, composição inteira, aberta e inspecionada; elementos descritos em graph_inventory/S021"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-21.png",
+          "sha256": "66394da8de87ccf9495d4756777fe2928e65eef7e36c7b460d238213dba6076e",
+          "locator": "PDF 7d10…, página 21; composição inteira aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 273–273"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/pipeline.py",
+          "sha256": "0bae46d982ba579bdf60a548de5b9fd21dd7e6b890965095929f14f3fb0d16f8",
+          "locator": "404–425;474–477;580–596;1072–1092;1284–1312;1616–1667;1886–1954;2137–2212;2505–2580;2596–2694;3100–3180;3233–3272;3290–3355",
+          "source_id": "PIPE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/semantic_baseline/pipeline.py",
+          "sha256": "515ccccd36c7e57d5134da788c3ab36e4b91377c145d76f29c3201948c91c2cb",
+          "locator": "92–124;137–208;455–493",
+          "source_id": "BASE"
+        }
+      ],
+      "na_condition": null
+    },
+    {
+      "unit": "S021",
+      "criterion": "C04",
+      "status": "PASS",
+      "reason": "‘Até k’ e ‘até K=3’ são limites, não promessa de exatamente três saídas. Código SINAPI é identificador, não quantidade. O teste puro da recepção da proposta cortou quatro escolhas para três sem validar pertencimento; o comparador reteve apenas A/B conhecidos e únicos.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-21.png",
+          "sha256": "bd02960206080da28299a87ef7273d9d8857781fc9f79c3f1b44b9adc534f932",
+          "locator": "Tela 21, composição inteira, aberta e inspecionada; elementos descritos em graph_inventory/S021"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-21.png",
+          "sha256": "66394da8de87ccf9495d4756777fe2928e65eef7e36c7b460d238213dba6076e",
+          "locator": "PDF 7d10…, página 21; composição inteira aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 273–273"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/pipeline.py",
+          "sha256": "0bae46d982ba579bdf60a548de5b9fd21dd7e6b890965095929f14f3fb0d16f8",
+          "locator": "404–425;474–477;580–596;1072–1092;1284–1312;1616–1667;1886–1954;2137–2212;2505–2580;2596–2694;3100–3180;3233–3272;3290–3355",
+          "source_id": "PIPE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/semantic_baseline/pipeline.py",
+          "sha256": "515ccccd36c7e57d5134da788c3ab36e4b91377c145d76f29c3201948c91c2cb",
+          "locator": "92–124;137–208;455–493",
+          "source_id": "BASE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d",
+          "locator": "98–106;116–122;131–146;151–157",
+          "source_id": "ARTICLE"
+        }
+      ],
+      "na_condition": null
+    },
+    {
+      "unit": "S022",
+      "criterion": "C02",
+      "status": "PASS",
+      "reason": "A cadeia de sete passos retoma operações preparadas17–21: contexto→família→atributo→expansão/consulta→seleção. A fala recupera os passos internos que a caixa ‘Originais→serviços’ resume; não salta diretamente da família ao código.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-22.png",
+          "sha256": "4dace66dcef688b0dcdf49c93c911c117577ef4878f5cee25ffefc043818813a",
+          "locator": "Tela 22, composição inteira, aberta e inspecionada; elementos descritos em graph_inventory/S022"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-22.png",
+          "sha256": "5535f0859d927fa0ee7aaebc52c29d37ce2e00ffcc16a6f89ab3a768cb218309",
+          "locator": "PDF 7d10…, página 22; composição inteira aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 287–287"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/pipeline.py",
+          "sha256": "0bae46d982ba579bdf60a548de5b9fd21dd7e6b890965095929f14f3fb0d16f8",
+          "locator": "404–425;474–477;580–596;1072–1092;1284–1312;1616–1667;1886–1954;2137–2212;2505–2580;2596–2694;3100–3180;3233–3272;3290–3355",
+          "source_id": "PIPE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/graphdb_store.py",
+          "sha256": "439d645f6c7559005b26b7586d66953205227a97406669c180f09cff247ba0f1",
+          "locator": "240–285;334–375;401–430;443–517;518–689",
+          "source_id": "STORE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/esgoto-89714.txt",
+          "sha256": "c57c1f3fbd373d0eb630b5a918e6f4b153db833fafdf599c8f4f35e3c83c8b4a",
+          "locator": "1–10;37–51; pp.20–21 do PDF primário",
+          "source_id": "CAIXA89714"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/esgoto-89800.txt",
+          "sha256": "9d241848dfb0636f7fa188f7ce12a5e4c4096ae23e16318b6c505be59f8871ca",
+          "locator": "1–10;36–43; p.88 do PDF primário",
+          "source_id": "CAIXA89800"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/esgoto-89848.txt",
+          "sha256": "1e317a39d4dce99bd6d94ac64be5d22d1ab7154899fe31fc1d2b187776dba42c",
+          "locator": "1–10;36–43; p.138 do PDF primário",
+          "source_id": "CAIXA89848"
+        }
+      ],
+      "na_condition": null
+    },
+    {
+      "unit": "S022",
+      "criterion": "C03",
+      "status": "PASS",
+      "reason": "As seis setas são fluxo computacional ilustrativo, não relações RDF. INHI/esgoto/caderno são rótulos abreviados, e a expansão precede a recuperação de serviços. A fala e a legenda negam que se trate de trace novo ou de garantia de retorno das três alternativas em toda execução.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-22.png",
+          "sha256": "4dace66dcef688b0dcdf49c93c911c117577ef4878f5cee25ffefc043818813a",
+          "locator": "Tela 22, composição inteira, aberta e inspecionada; elementos descritos em graph_inventory/S022"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-22.png",
+          "sha256": "5535f0859d927fa0ee7aaebc52c29d37ce2e00ffcc16a6f89ab3a768cb218309",
+          "locator": "PDF 7d10…, página 22; composição inteira aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 287–287"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/pipeline.py",
+          "sha256": "0bae46d982ba579bdf60a548de5b9fd21dd7e6b890965095929f14f3fb0d16f8",
+          "locator": "404–425;474–477;580–596;1072–1092;1284–1312;1616–1667;1886–1954;2137–2212;2505–2580;2596–2694;3100–3180;3233–3272;3290–3355",
+          "source_id": "PIPE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/graphdb_store.py",
+          "sha256": "439d645f6c7559005b26b7586d66953205227a97406669c180f09cff247ba0f1",
+          "locator": "240–285;334–375;401–430;443–517;518–689",
+          "source_id": "STORE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/esgoto-89714.txt",
+          "sha256": "c57c1f3fbd373d0eb630b5a918e6f4b153db833fafdf599c8f4f35e3c83c8b4a",
+          "locator": "1–10;37–51; pp.20–21 do PDF primário",
+          "source_id": "CAIXA89714"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/esgoto-89800.txt",
+          "sha256": "9d241848dfb0636f7fa188f7ce12a5e4c4096ae23e16318b6c505be59f8871ca",
+          "locator": "1–10;36–43; p.88 do PDF primário",
+          "source_id": "CAIXA89800"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/esgoto-89848.txt",
+          "sha256": "1e317a39d4dce99bd6d94ac64be5d22d1ab7154899fe31fc1d2b187776dba42c",
+          "locator": "1–10;36–43; p.138 do PDF primário",
+          "source_id": "CAIXA89848"
+        }
+      ],
+      "na_condition": null
+    },
+    {
+      "unit": "S022",
+      "criterion": "C04",
+      "status": "PASS",
+      "reason": "100MM é dimensão, não quantidade de serviço;01–07 são ordem; os três códigos são alternativas identificadas, não amostra de desempenho. ‘Até3’ conserva o limite K, e a nota didática impede interpretar os códigos como saída empírica recém-observada.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-22.png",
+          "sha256": "4dace66dcef688b0dcdf49c93c911c117577ef4878f5cee25ffefc043818813a",
+          "locator": "Tela 22, composição inteira, aberta e inspecionada; elementos descritos em graph_inventory/S022"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-22.png",
+          "sha256": "5535f0859d927fa0ee7aaebc52c29d37ce2e00ffcc16a6f89ab3a768cb218309",
+          "locator": "PDF 7d10…, página 22; composição inteira aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 287–287"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d",
+          "locator": "98–106;116–122;131–146;151–157",
+          "source_id": "ARTICLE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/esgoto-89714.txt",
+          "sha256": "c57c1f3fbd373d0eb630b5a918e6f4b153db833fafdf599c8f4f35e3c83c8b4a",
+          "locator": "1–10;37–51; pp.20–21 do PDF primário",
+          "source_id": "CAIXA89714"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/esgoto-89800.txt",
+          "sha256": "9d241848dfb0636f7fa188f7ce12a5e4c4096ae23e16318b6c505be59f8871ca",
+          "locator": "1–10;36–43; p.88 do PDF primário",
+          "source_id": "CAIXA89800"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/esgoto-89848.txt",
+          "sha256": "1e317a39d4dce99bd6d94ac64be5d22d1ab7154899fe31fc1d2b187776dba42c",
+          "locator": "1–10;36–43; p.138 do PDF primário",
+          "source_id": "CAIXA89848"
+        }
+      ],
+      "na_condition": null
+    },
+    {
+      "unit": "S023",
+      "criterion": "C02",
+      "status": "PASS",
+      "reason": "A figura divide explicitamente texto de busca e metadados para decisão; a fala situa indexação offline e busca direta sem as etapas simbólicas da proposta. O índice híbrido é introduzido aqui e decomposto nas telas seguintes24–26; não é usado como explicação final do mecanismo.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-23.png",
+          "sha256": "209178b8ecf648968e243697511eb490c8a4111765783317a604725866820505",
+          "locator": "Tela 23, composição inteira, aberta e inspecionada; elementos descritos em graph_inventory/S023"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-23.png",
+          "sha256": "584ae67adb69b559e40b6430a1c28b55b91c620493d16f8a94daf2b3ef7be720",
+          "locator": "PDF 7d10…, página 23; composição inteira aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 300–300"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/qdrant_documents.py",
+          "sha256": "90ab4d0fadf6b1f908dd2ddf7899812d905b74c06ed38bd49542679472998891",
+          "locator": "43–126;148–158;180–206",
+          "source_id": "DOCS"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/semantic_baseline/pipeline.py",
+          "sha256": "515ccccd36c7e57d5134da788c3ab36e4b91377c145d76f29c3201948c91c2cb",
+          "locator": "92–124;137–208;455–493",
+          "source_id": "BASE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d",
+          "locator": "98–106;116–122;131–146;151–157",
+          "source_id": "ARTICLE"
+        }
+      ],
+      "na_condition": null
+    },
+    {
+      "unit": "S023",
+      "criterion": "C03",
+      "status": "PASS",
+      "reason": "Um serviço elegível vira Document(page_content=description,metadata=...). Classe/grupo/caderno/componente/atributos/composição não são apresentados como texto concatenado do embedding. A fonte é o grafo offline; a recuperação pode usar filtro global de escopo, mas não inventa escolhas simbólicas por entrada antes da busca.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-23.png",
+          "sha256": "209178b8ecf648968e243697511eb490c8a4111765783317a604725866820505",
+          "locator": "Tela 23, composição inteira, aberta e inspecionada; elementos descritos em graph_inventory/S023"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-23.png",
+          "sha256": "584ae67adb69b559e40b6430a1c28b55b91c620493d16f8a94daf2b3ef7be720",
+          "locator": "PDF 7d10…, página 23; composição inteira aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 300–300"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/qdrant_documents.py",
+          "sha256": "90ab4d0fadf6b1f908dd2ddf7899812d905b74c06ed38bd49542679472998891",
+          "locator": "43–126;148–158;180–206",
+          "source_id": "DOCS"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/semantic_baseline/pipeline.py",
+          "sha256": "515ccccd36c7e57d5134da788c3ab36e4b91377c145d76f29c3201948c91c2cb",
+          "locator": "92–124;137–208;455–493",
+          "source_id": "BASE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/sinapi/qdrant_simple.py",
+          "sha256": "afa356c478b29f55a2f7219288f5dee0ca97623c999cb55145185b98af5859cc",
+          "locator": "29–36;44–91;94–128;139–163;170–193;349–397",
+          "source_id": "QS"
+        }
+      ],
+      "na_condition": null
+    },
+    {
+      "unit": "S023",
+      "criterion": "C04",
+      "status": "PASS",
+      "reason": "A cardinalidade ‘um serviço→um documento’ corresponde ao laço de serviços com código e descrição não vazios, sem fragmentação em múltiplos documentos por atributo. Não é alegada cardinalidade para registros sem descrição/código, ignorados pelo construtor; não há eixo proporcional a conferir.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-23.png",
+          "sha256": "209178b8ecf648968e243697511eb490c8a4111765783317a604725866820505",
+          "locator": "Tela 23, composição inteira, aberta e inspecionada; elementos descritos em graph_inventory/S023"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-23.png",
+          "sha256": "584ae67adb69b559e40b6430a1c28b55b91c620493d16f8a94daf2b3ef7be720",
+          "locator": "PDF 7d10…, página 23; composição inteira aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 300–300"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/qdrant_documents.py",
+          "sha256": "90ab4d0fadf6b1f908dd2ddf7899812d905b74c06ed38bd49542679472998891",
+          "locator": "43–126;148–158;180–206",
+          "source_id": "DOCS"
+        }
+      ],
+      "na_condition": null
+    },
+    {
+      "unit": "S024",
+      "criterion": "C02",
+      "status": "PASS",
+      "reason": "Embedding e codificador são definidos; a fala proporcional apresenta sequência, marcador final EOS e leitura do estado da última camada como arquitetura publicada, sem inventar pesos/runtime histórico. Produto interno e norma são definidos antes da conta; condição de vetores não nulos está na figura e fala. O exemplo é necessário para ligar texto/vetor/comparação, não decoração.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-24.png",
+          "sha256": "10f5d50fd54704a6550ae1ab923d63835312ee967c0b433a9ee1322f9d19df36",
+          "locator": "Tela 24, composição inteira, aberta e inspecionada; elementos descritos em graph_inventory/S024"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-24.png",
+          "sha256": "37996fa72eb83ac16ac9014a89a4c651c1e5e826ceb5d7fc50a299d762038eb0",
+          "locator": "PDF 7d10…, página 24; composição inteira aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 315–317"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/qwen.txt",
+          "sha256": "1b87f8b52b1eb33349530db35db476977f8a4474a85d4b9515fc574a148d91be",
+          "locator": "1–17",
+          "source_id": "QWEN"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-cientifica-24-25-v1/fontes/manning.txt",
+          "sha256": "c2ed032f1f686e0a954f8637b78e58cb6d4b34814bb83b2e92042e00139790aa",
+          "locator": "95–119",
+          "source_id": "COSINE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/semantic_baseline/pipeline.py",
+          "sha256": "515ccccd36c7e57d5134da788c3ab36e4b91377c145d76f29c3201948c91c2cb",
+          "locator": "92–124;137–208;455–493",
+          "source_id": "BASE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/sinapi/qdrant_simple.py",
+          "sha256": "afa356c478b29f55a2f7219288f5dee0ca97623c999cb55145185b98af5859cc",
+          "locator": "29–36;44–91;94–128;139–163;170–193;349–397",
+          "source_id": "QS"
+        }
+      ],
+      "na_condition": null
+    },
+    {
+      "unit": "S024",
+      "criterion": "C03",
+      "status": "PASS",
+      "reason": "Entrada textual→codificador→vetor é mecanismo, não mera consulta a banco. A comparação usa duas representações e comprimentos euclidianos; a saída0,8 não é embedding Qwen medido nem certificado de compatibilidade. Qwen público e exemplo numérico são separados do uso experimental do modelo pelo artigo.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-24.png",
+          "sha256": "10f5d50fd54704a6550ae1ab923d63835312ee967c0b433a9ee1322f9d19df36",
+          "locator": "Tela 24, composição inteira, aberta e inspecionada; elementos descritos em graph_inventory/S024"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-24.png",
+          "sha256": "37996fa72eb83ac16ac9014a89a4c651c1e5e826ceb5d7fc50a299d762038eb0",
+          "locator": "PDF 7d10…, página 24; composição inteira aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 315–317"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/qwen.txt",
+          "sha256": "1b87f8b52b1eb33349530db35db476977f8a4474a85d4b9515fc574a148d91be",
+          "locator": "1–17",
+          "source_id": "QWEN"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-cientifica-24-25-v1/fontes/manning.txt",
+          "sha256": "c2ed032f1f686e0a954f8637b78e58cb6d4b34814bb83b2e92042e00139790aa",
+          "locator": "95–119",
+          "source_id": "COSINE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d",
+          "locator": "98–106;116–122;131–146;151–157",
+          "source_id": "ARTICLE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/sinapi/qdrant_simple.py",
+          "sha256": "afa356c478b29f55a2f7219288f5dee0ca97623c999cb55145185b98af5859cc",
+          "locator": "29–36;44–91;94–128;139–163;170–193;349–397",
+          "source_id": "QS"
+        }
+      ],
+      "na_condition": null
+    },
+    {
+      "unit": "S024",
+      "criterion": "C04",
+      "status": "PASS",
+      "reason": "Refeito: ||(1,0)||=1; ||(0,8,0,6)||=1; produto interno=0,8; cosseno=0,8. A notação com ponto-e-vírgula separa coordenadas da vírgula decimal, e a conta é explicitamente sintética, não medição do codificador nem vetor de dimensão histórica2.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-24.png",
+          "sha256": "10f5d50fd54704a6550ae1ab923d63835312ee967c0b433a9ee1322f9d19df36",
+          "locator": "Tela 24, composição inteira, aberta e inspecionada; elementos descritos em graph_inventory/S024"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-24.png",
+          "sha256": "37996fa72eb83ac16ac9014a89a4c651c1e5e826ceb5d7fc50a299d762038eb0",
+          "locator": "PDF 7d10…, página 24; composição inteira aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 315–317"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-cientifica-24-25-v1/fontes/manning.txt",
+          "sha256": "c2ed032f1f686e0a954f8637b78e58cb6d4b34814bb83b2e92042e00139790aa",
+          "locator": "95–119",
+          "source_id": "COSINE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/RetrievalRepresentations.tsx",
+          "sha256": "fcadf2f25fd175bab67c32ab6e3dbfa8bc52be5c3dee10854bcb89b11909214d",
+          "locator": "1–67",
+          "source_id": "HTML_RETRIEVAL"
+        }
+      ],
+      "na_condition": null
+    },
+    {
+      "unit": "S025",
+      "criterion": "C02",
+      "status": "PASS",
+      "reason": "A fala abre definindo BM25 antes de percorrer a figura. Explica preparo próprio, preparo/tokenização condicional da dependência, redução morfológica, hash/índice, frequência, documento/consulta, saturação, comprimento, df e IDF. Índices pequenos/frequências são ilustração da forma esparsa, não encobrem o mecanismo real por trás do nome FastEmbed.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-25.png",
+          "sha256": "4199ff3831e1666136a9e7220c0f65fd4538f17d18fd59e6333877f5848262e0",
+          "locator": "Tela 25, composição inteira, aberta e inspecionada; elementos descritos em graph_inventory/S025"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-25.png",
+          "sha256": "56de98782c1310bed692c55b4e0a137cd83dc5c73915d061025f2ed95e9969ae",
+          "locator": "PDF 7d10…, página 25; composição inteira aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 332–338"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/fastembed.txt",
+          "sha256": "2e1b06b64056b5af2156cae8f6d0f2dd5063642e7415d6f8ad9b4a2d2be350c0",
+          "locator": "1–30;35–81;103–134;145–195",
+          "source_id": "FAST"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-cientifica-24-25-v1/fontes/token.txt",
+          "sha256": "13e349f329aa69afdf8bb927bb0c173876d328d49baaaef23d97f74a95b125f0",
+          "locator": "1–11",
+          "source_id": "TOKEN"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-cientifica-24-25-v1/fontes/clean.txt",
+          "sha256": "1e5b733b6c33dc1ac5cd1f3ffe76b477549392f0c45f8a46f6945b9a71b16f6d",
+          "locator": "1–6",
+          "source_id": "CLEAN"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/sinapi/qdrant_simple.py",
+          "sha256": "afa356c478b29f55a2f7219288f5dee0ca97623c999cb55145185b98af5859cc",
+          "locator": "29–36;44–91;94–128;139–163;170–193;349–397",
+          "source_id": "QS"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/ir-idf.txt",
+          "sha256": "ffd2b5fe03a7ce9d46cd22f3c760476457ef65d35a7c2397fb01957d0ecba286",
+          "locator": "25–27;41–58",
+          "source_id": "IDF"
+        }
+      ],
+      "na_condition": null
+    },
+    {
+      "unit": "S025",
+      "criterion": "C03",
+      "status": "PASS",
+      "reason": "O índice real é hash determinístico e o peso documental vem da fórmula efetivamente inspecionada; consulta usa índices únicos com peso1. O fluxo de pontuação documentado multiplica pela parcela IDF no servidor, mas a fala ressalva que o construtor local não declara esse modificador. Não atribui idioma/opções/IDF ativo ao servidor histórico; NFKD próprio não é confundido com tokenizer da dependência.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-25.png",
+          "sha256": "4199ff3831e1666136a9e7220c0f65fd4538f17d18fd59e6333877f5848262e0",
+          "locator": "Tela 25, composição inteira, aberta e inspecionada; elementos descritos em graph_inventory/S025"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-25.png",
+          "sha256": "56de98782c1310bed692c55b4e0a137cd83dc5c73915d061025f2ed95e9969ae",
+          "locator": "PDF 7d10…, página 25; composição inteira aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 332–338"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/fastembed.txt",
+          "sha256": "2e1b06b64056b5af2156cae8f6d0f2dd5063642e7415d6f8ad9b4a2d2be350c0",
+          "locator": "1–30;35–81;103–134;145–195",
+          "source_id": "FAST"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-cientifica-24-25-v1/fontes/token.txt",
+          "sha256": "13e349f329aa69afdf8bb927bb0c173876d328d49baaaef23d97f74a95b125f0",
+          "locator": "1–11",
+          "source_id": "TOKEN"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-cientifica-24-25-v1/fontes/clean.txt",
+          "sha256": "1e5b733b6c33dc1ac5cd1f3ffe76b477549392f0c45f8a46f6945b9a71b16f6d",
+          "locator": "1–6",
+          "source_id": "CLEAN"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/sinapi/qdrant_simple.py",
+          "sha256": "afa356c478b29f55a2f7219288f5dee0ca97623c999cb55145185b98af5859cc",
+          "locator": "29–36;44–91;94–128;139–163;170–193;349–397",
+          "source_id": "QS"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/ir-idf.txt",
+          "sha256": "ffd2b5fe03a7ce9d46cd22f3c760476457ef65d35a7c2397fb01957d0ecba286",
+          "locator": "25–27;41–58",
+          "source_id": "IDF"
+        }
+      ],
+      "na_condition": null
+    },
+    {
+      "unit": "S025",
+      "criterion": "C04",
+      "status": "PASS",
+      "reason": "Refeito: vetor de frequências(1,1,1,0), índices0/1/2 e valores1/1/1 são coerentes com vocabulário dado. Com a=1,2 e L=L0, f=1 dá1 e f=2 dá1,375. IDF didático log10(100/10)=1 e log10(100/100)=0. Símbolo a evita confusão com k de candidatos; fórmula documental não é rotulada como score histórico completo.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-25.png",
+          "sha256": "4199ff3831e1666136a9e7220c0f65fd4538f17d18fd59e6333877f5848262e0",
+          "locator": "Tela 25, composição inteira, aberta e inspecionada; elementos descritos em graph_inventory/S025"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-25.png",
+          "sha256": "56de98782c1310bed692c55b4e0a137cd83dc5c73915d061025f2ed95e9969ae",
+          "locator": "PDF 7d10…, página 25; composição inteira aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 332–338"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/fastembed.txt",
+          "sha256": "2e1b06b64056b5af2156cae8f6d0f2dd5063642e7415d6f8ad9b4a2d2be350c0",
+          "locator": "1–30;35–81;103–134;145–195",
+          "source_id": "FAST"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/ir-idf.txt",
+          "sha256": "ffd2b5fe03a7ce9d46cd22f3c760476457ef65d35a7c2397fb01957d0ecba286",
+          "locator": "25–27;41–58",
+          "source_id": "IDF"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/RetrievalRepresentations.tsx",
+          "sha256": "fcadf2f25fd175bab67c32ab6e3dbfa8bc52be5c3dee10854bcb89b11909214d",
+          "locator": "1–67",
+          "source_id": "HTML_RETRIEVAL"
+        }
+      ],
+      "na_condition": null
+    },
+    {
+      "unit": "S026",
+      "criterion": "C02",
+      "status": "PASS",
+      "reason": "Densa e lexical remetem às representações24/25; a fala define RRF como soma de contribuições das posições e explica por que não se somam escores brutos de escalas distintas. Figura oferece duas listas, regra e lista fundida; a faixa final liga deduplicação/corte à seleção já explicada21.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-26.png",
+          "sha256": "03db58df62720ef616056875bfa01f8485b46641b6c3171c889db24e619d2f94",
+          "locator": "Tela 26, composição inteira, aberta e inspecionada; elementos descritos em graph_inventory/S026"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-26.png",
+          "sha256": "7eefa0aa7462103e7e60f546ce28b6d74b0de6c44150840f7693c2fad04e4f62",
+          "locator": "PDF 7d10…, página 26; composição inteira aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 351–351"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/referencial/fontes/rrf.txt",
+          "sha256": "51f700e419a8787e7326847bbc674ddd37cfc4848862fe45f6bb94ec0ccc913e",
+          "locator": "29–67; p.758, seção1",
+          "source_id": "RRF"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/langchain-qdrant.txt",
+          "sha256": "bc4aaff5e17ee9168854f9c2d0e70e9538052bfe6b6d07a83e03530e4b4c7cdc",
+          "locator": "1–31",
+          "source_id": "LQ"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/sinapi/qdrant_simple.py",
+          "sha256": "afa356c478b29f55a2f7219288f5dee0ca97623c999cb55145185b98af5859cc",
+          "locator": "29–36;44–91;94–128;139–163;170–193;349–397",
+          "source_id": "QS"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/semantic_baseline/pipeline.py",
+          "sha256": "515ccccd36c7e57d5134da788c3ab36e4b91377c145d76f29c3201948c91c2cb",
+          "locator": "92–124;137–208;455–493",
+          "source_id": "BASE"
+        }
+      ],
+      "na_condition": null
+    },
+    {
+      "unit": "S026",
+      "criterion": "C03",
+      "status": "PASS",
+      "reason": "As setas listas→RRF→lista fundida são fusão de rankings. A integração primária inspecionada usa dois prefetches e Fusion.RRF; o wrapper real sobrebusca2k quando deduplica e conserva a primeira ocorrência por código até k únicos. A constante60 é explicitamente didática, não alegação de configuração histórica.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-26.png",
+          "sha256": "03db58df62720ef616056875bfa01f8485b46641b6c3171c889db24e619d2f94",
+          "locator": "Tela 26, composição inteira, aberta e inspecionada; elementos descritos em graph_inventory/S026"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-26.png",
+          "sha256": "7eefa0aa7462103e7e60f546ce28b6d74b0de6c44150840f7693c2fad04e4f62",
+          "locator": "PDF 7d10…, página 26; composição inteira aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 351–351"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/referencial/fontes/rrf.txt",
+          "sha256": "51f700e419a8787e7326847bbc674ddd37cfc4848862fe45f6bb94ec0ccc913e",
+          "locator": "29–67; p.758, seção1",
+          "source_id": "RRF"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/langchain-qdrant.txt",
+          "sha256": "bc4aaff5e17ee9168854f9c2d0e70e9538052bfe6b6d07a83e03530e4b4c7cdc",
+          "locator": "1–31",
+          "source_id": "LQ"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/sinapi/qdrant_simple.py",
+          "sha256": "afa356c478b29f55a2f7219288f5dee0ca97623c999cb55145185b98af5859cc",
+          "locator": "29–36;44–91;94–128;139–163;170–193;349–397",
+          "source_id": "QS"
+        }
+      ],
+      "na_condition": null
+    },
+    {
+      "unit": "S026",
+      "criterion": "C04",
+      "status": "PASS",
+      "reason": "Refeito com posições desde1 e c=60: B=1/62+1/61=0,03252247; A=1/61+1/63=0,03226646; C=1/63+1/62=0,03200205. Ordem B>A>C e arredondamentos0,03252/0,03227/0,03200 corretos. Ranks são ordinais; não há soma de cosseno com score lexical.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-26.png",
+          "sha256": "03db58df62720ef616056875bfa01f8485b46641b6c3171c889db24e619d2f94",
+          "locator": "Tela 26, composição inteira, aberta e inspecionada; elementos descritos em graph_inventory/S026"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-26.png",
+          "sha256": "7eefa0aa7462103e7e60f546ce28b6d74b0de6c44150840f7693c2fad04e4f62",
+          "locator": "PDF 7d10…, página 26; composição inteira aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 351–351"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/referencial/fontes/rrf.txt",
+          "sha256": "51f700e419a8787e7326847bbc674ddd37cfc4848862fe45f6bb94ec0ccc913e",
+          "locator": "29–67; p.758, seção1",
+          "source_id": "RRF"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/SlideBodyMore.tsx",
+          "sha256": "6f3d95a3139b3db6eacd7882f8e51f2fa8b06ffb5824c6c5ea7321a8f9063185",
+          "locator": "48–59; caso stage-table34",
+          "source_id": "HTML_MORE"
+        }
+      ],
+      "na_condition": null
+    },
+    {
+      "unit": "S027",
+      "criterion": "C02",
+      "status": "PASS",
+      "reason": "As setas descrevem extração→consolidação→recorte avaliado, e a fala enuncia exclusões e a restrição a referências não vazias. Os prédios identificam projetos, não arquiteturas reproduzidas. A entrada concatenada foi preparada16; o público não precisa conhecer previamente UBS/creche/CEU para seguir a formação do benchmark.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-27.png",
+          "sha256": "355e829e2fa03219124d053ef3dce94f39bef1b12f8d83c4e2349501a4eaa09c",
+          "locator": "Tela 27, composição inteira, aberta e inspecionada; elementos descritos em graph_inventory/S027"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-27.png",
+          "sha256": "eb887dd27a3d2568258c1b45e0a27a1aaabe4c8884e42b680447d281afcba4ba",
+          "locator": "PDF 7d10…, página 27; composição inteira aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 365–365"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d",
+          "locator": "98–106;116–122;131–146;151–157",
+          "source_id": "ARTICLE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chunks/spreadsheet_materials.py",
+          "sha256": "47f39465aa7cb66698b61d79838584de3ba52c1c4c1d621ab30e9f3517ea24b0",
+          "locator": "121–143;174–210",
+          "source_id": "CONCAT"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chunks/consolidate_chunks.py",
+          "sha256": "c252ca024eb6f50b6f2b9e4e82f593405b0054ccb751214952d36a246d31bc4c",
+          "locator": "20–70;110–180",
+          "source_id": "CONSOL"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/dataset/chunk_loader.py",
+          "sha256": "4eff28af9890e32ac82d42e59517cd49f4478eb0e37ddb3602b926b3bfad7114",
+          "locator": "12–89",
+          "source_id": "LOADER"
+        }
+      ],
+      "na_condition": null
+    },
+    {
+      "unit": "S027",
+      "criterion": "C03",
+      "status": "PASS",
+      "reason": "Fluxo não implica que todas as813 linhas sejam avaliadas: a etapa683→354 é seleção por gold não vazio, não deduplicação adicional. Proveniência é preservada. O algoritmo usa casefold+compactação de espaços, mais geral que igualdade literal, mas os dois critérios produzem os mesmos683 textos neste corpus; nenhuma falsa divergência foi inferida.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-27.png",
+          "sha256": "355e829e2fa03219124d053ef3dce94f39bef1b12f8d83c4e2349501a4eaa09c",
+          "locator": "Tela 27, composição inteira, aberta e inspecionada; elementos descritos em graph_inventory/S027"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-27.png",
+          "sha256": "eb887dd27a3d2568258c1b45e0a27a1aaabe4c8884e42b680447d281afcba4ba",
+          "locator": "PDF 7d10…, página 27; composição inteira aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 365–365"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chunks/consolidate_chunks.py",
+          "sha256": "c252ca024eb6f50b6f2b9e4e82f593405b0054ccb751214952d36a246d31bc4c",
+          "locator": "20–70;110–180",
+          "source_id": "CONSOL"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/dataset/chunk_loader.py",
+          "sha256": "4eff28af9890e32ac82d42e59517cd49f4478eb0e37ddb3602b926b3bfad7114",
+          "locator": "12–89",
+          "source_id": "LOADER"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/data/ubs-porte-1/chunks/ubs-porte-1-all.jsonl",
+          "sha256": "767848ee0c57afc0616731a8a0a343ba04c2660ead635bb8f7ce1e931a944912",
+          "locator": "Leitura mecânica completa",
+          "source_id": "UBS"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/data/creche-tipo-1/chunks/creche-tipo-1-all.jsonl",
+          "sha256": "3d7835811ecb630d059203ce7524ef1113ec0bd65dba196be1b64cbc86a75f85",
+          "locator": "Leitura mecânica completa",
+          "source_id": "CRECHE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/data/ceu-da-cultura/chunks/ceu-da-cultura-all.jsonl",
+          "sha256": "c1d325e3b6ffe9e84544279e3820c7bbbd873e322fc59e150791b754cb8dc6cf",
+          "locator": "Leitura mecânica completa",
+          "source_id": "CEU"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/data/consolidated/gold/dataset_gold.json",
+          "sha256": "acb6a34214d3e1fa6ef04b84f839fd30991219c3c0b68787e8be743465cb5c37",
+          "locator": "Leitura mecânica completa",
+          "source_id": "GOLD"
+        }
+      ],
+      "na_condition": null
+    },
+    {
+      "unit": "S027",
+      "criterion": "C04",
+      "status": "PASS",
+      "reason": "Recontagem dos arquivos: UBS273+creche301+CEU239=813; sete pares projeto/arquivo de origem;683 textos únicos tanto literalmente quanto por normalização;354 entradas com código e332 códigos distintos. A figura não usa comprimento proporcional e não divide332 por354 como taxa. O recorte excluído não é usado para alegar rejeição correta.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-27.png",
+          "sha256": "355e829e2fa03219124d053ef3dce94f39bef1b12f8d83c4e2349501a4eaa09c",
+          "locator": "Tela 27, composição inteira, aberta e inspecionada; elementos descritos em graph_inventory/S027"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-27.png",
+          "sha256": "eb887dd27a3d2568258c1b45e0a27a1aaabe4c8884e42b680447d281afcba4ba",
+          "locator": "PDF 7d10…, página 27; composição inteira aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 365–365"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d",
+          "locator": "98–106;116–122;131–146;151–157",
+          "source_id": "ARTICLE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/data/ubs-porte-1/chunks/ubs-porte-1-all.jsonl",
+          "sha256": "767848ee0c57afc0616731a8a0a343ba04c2660ead635bb8f7ce1e931a944912",
+          "locator": "Leitura mecânica completa",
+          "source_id": "UBS"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/data/creche-tipo-1/chunks/creche-tipo-1-all.jsonl",
+          "sha256": "3d7835811ecb630d059203ce7524ef1113ec0bd65dba196be1b64cbc86a75f85",
+          "locator": "Leitura mecânica completa",
+          "source_id": "CRECHE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/data/ceu-da-cultura/chunks/ceu-da-cultura-all.jsonl",
+          "sha256": "c1d325e3b6ffe9e84544279e3820c7bbbd873e322fc59e150791b754cb8dc6cf",
+          "locator": "Leitura mecânica completa",
+          "source_id": "CEU"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/data/consolidated/chunks/consolidated-all.jsonl",
+          "sha256": "dab96b7170bc4f2c1ad30808e7359c7612f32db64a4d1b533806ed200cc1bfec",
+          "locator": "Leitura mecânica completa",
+          "source_id": "CONSOLIDATED"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/data/consolidated/gold/dataset_gold.json",
+          "sha256": "acb6a34214d3e1fa6ef04b84f839fd30991219c3c0b68787e8be743465cb5c37",
+          "locator": "Leitura mecânica completa",
+          "source_id": "GOLD"
+        }
+      ],
+      "na_condition": null
+    },
+    {
+      "unit": "S028",
+      "criterion": "C02",
+      "status": "PASS",
+      "reason": "Referência anotada é definida como conjunto usado para conferir uma entrada, distinto do catálogo. Sugestão→conferência técnica→conjunto aceitável é explicado em linguagem acessível; ambiguidades de posição já foram preparadas5/18/22.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-28.png",
+          "sha256": "62be99af8cf6bbe83065fdafe403ec317ee9aa9e9529f949714ef28fc5d16590",
+          "locator": "Tela 28, composição inteira, aberta e inspecionada; elementos descritos em graph_inventory/S028"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-28.png",
+          "sha256": "2f1604ee45195dba1f87c8815d8b71c56859819798b02660c90405974cc07b79",
+          "locator": "PDF 7d10…, página 28; composição inteira aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 379–379"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d",
+          "locator": "98–106;116–122;131–146;151–157",
+          "source_id": "ARTICLE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/avaliacao-experimental-mecanismos/fontes/relato-autor-referencia-v1.txt",
+          "sha256": "b7dd3f19be10e37c0d40ac25e4e5c9ab85b316cae7eb384811881d23124ad9b4",
+          "locator": "1–11",
+          "source_id": "AUTHOR1"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/avaliacao-experimental-mecanismos/fontes/relato-autor-referencia-v2.txt",
+          "sha256": "2bf8aa7ec87f45b65cc2e4965736192b1d2321a47fa406bfbe84d4ad86ade922",
+          "locator": "1–17",
+          "source_id": "AUTHOR2"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/esgoto-89714.txt",
+          "sha256": "c57c1f3fbd373d0eb630b5a918e6f4b153db833fafdf599c8f4f35e3c83c8b4a",
+          "locator": "1–10;37–51; pp.20–21 do PDF primário",
+          "source_id": "CAIXA89714"
+        }
+      ],
+      "na_condition": null
+    },
+    {
+      "unit": "S028",
+      "criterion": "C03",
+      "status": "PASS",
+      "reason": "Arestas representam procedimento relatado, não autovalidação do modelo. Relatos primários confirmam auxílio automático e conferência pelo autor com grafo/documentos; não há alegação de segundo anotador. O conjunto exibido pertence ao exemplo e não se torna regra de toda entrada ou auditoria independente de todos os códigos.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-28.png",
+          "sha256": "62be99af8cf6bbe83065fdafe403ec317ee9aa9e9529f949714ef28fc5d16590",
+          "locator": "Tela 28, composição inteira, aberta e inspecionada; elementos descritos em graph_inventory/S028"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-28.png",
+          "sha256": "2f1604ee45195dba1f87c8815d8b71c56859819798b02660c90405974cc07b79",
+          "locator": "PDF 7d10…, página 28; composição inteira aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 379–379"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d",
+          "locator": "98–106;116–122;131–146;151–157",
+          "source_id": "ARTICLE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/avaliacao-experimental-mecanismos/fontes/relato-autor-referencia-v1.txt",
+          "sha256": "b7dd3f19be10e37c0d40ac25e4e5c9ab85b316cae7eb384811881d23124ad9b4",
+          "locator": "1–11",
+          "source_id": "AUTHOR1"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/avaliacao-experimental-mecanismos/fontes/relato-autor-referencia-v2.txt",
+          "sha256": "2bf8aa7ec87f45b65cc2e4965736192b1d2321a47fa406bfbe84d4ad86ade922",
+          "locator": "1–17",
+          "source_id": "AUTHOR2"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/esgoto-89714.txt",
+          "sha256": "c57c1f3fbd373d0eb630b5a918e6f4b153db833fafdf599c8f4f35e3c83c8b4a",
+          "locator": "1–10;37–51; pp.20–21 do PDF primário",
+          "source_id": "CAIXA89714"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/esgoto-89800.txt",
+          "sha256": "9d241848dfb0636f7fa188f7ce12a5e4c4096ae23e16318b6c505be59f8871ca",
+          "locator": "1–10;36–43; p.88 do PDF primário",
+          "source_id": "CAIXA89800"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/esgoto-89848.txt",
+          "sha256": "1e317a39d4dce99bd6d94ac64be5d22d1ab7154899fe31fc1d2b187776dba42c",
+          "locator": "1–10;36–43; p.138 do PDF primário",
+          "source_id": "CAIXA89848"
+        }
+      ],
+      "na_condition": null
+    },
+    {
+      "unit": "S028",
+      "criterion": "C04",
+      "status": "NA",
+      "reason": "Os números entre chaves são identificadores SINAPI de alternativas, não medidas, frequências ou eixos quantitativos; o slide não apresenta tabela de dados nem gráfico quantitativo. A ressalva ‘alternativas do exemplo’ evita tomá-los por cardinalidade obrigatória.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-28.png",
+          "sha256": "62be99af8cf6bbe83065fdafe403ec317ee9aa9e9529f949714ef28fc5d16590",
+          "locator": "Tela 28, composição inteira, aberta e inspecionada; elementos descritos em graph_inventory/S028"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-28.png",
+          "sha256": "2f1604ee45195dba1f87c8815d8b71c56859819798b02660c90405974cc07b79",
+          "locator": "PDF 7d10…, página 28; composição inteira aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 379–379"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/SlideBodyMore.tsx",
+          "sha256": "6f3d95a3139b3db6eacd7882f8e51f2fa8b06ffb5824c6c5ea7321a8f9063185",
+          "locator": "48–59; caso stage-table34",
+          "source_id": "HTML_MORE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/esgoto-89714.txt",
+          "sha256": "c57c1f3fbd373d0eb630b5a918e6f4b153db833fafdf599c8f4f35e3c83c8b4a",
+          "locator": "1–10;37–51; pp.20–21 do PDF primário",
+          "source_id": "CAIXA89714"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/esgoto-89800.txt",
+          "sha256": "9d241848dfb0636f7fa188f7ce12a5e4c4096ae23e16318b6c505be59f8871ca",
+          "locator": "1–10;36–43; p.88 do PDF primário",
+          "source_id": "CAIXA89800"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/esgoto-89848.txt",
+          "sha256": "1e317a39d4dce99bd6d94ac64be5d22d1ab7154899fe31fc1d2b187776dba42c",
+          "locator": "1–10;36–43; p.138 do PDF primário",
+          "source_id": "CAIXA89848"
+        }
+      ],
+      "na_condition": "Não há representação quantitativa ou tabela de dados."
+    },
+    {
+      "unit": "S029",
+      "criterion": "C02",
+      "status": "PASS",
+      "reason": "k e K são nomeados pela função e contrapostos em cartões; a fala distingue limite de candidatos, limite final, chamadas compartilhadas e condições não resolvidas. Explica normalização com exemplo100MM, sem confundir temperatura0 com garantia de determinismo. Não pressupõe classe top-1.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-29.png",
+          "sha256": "b825cb7aec38369f2bd9f6469aba2eebe03c772ef51330118ad52178d8fb2aa0",
+          "locator": "Tela 29, composição inteira, aberta e inspecionada; elementos descritos em graph_inventory/S029"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-29.png",
+          "sha256": "cb1971cb0390013032f7f40102ea463ad8c8e1ee519d8ad9a2b91a2f57090842",
+          "locator": "PDF 7d10…, página 29; composição inteira aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 394–394"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d",
+          "locator": "98–106;116–122;131–146;151–157",
+          "source_id": "ARTICLE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/pipeline.py",
+          "sha256": "0bae46d982ba579bdf60a548de5b9fd21dd7e6b890965095929f14f3fb0d16f8",
+          "locator": "404–425;474–477;580–596;1072–1092;1284–1312;1616–1667;1886–1954;2137–2212;2505–2580;2596–2694;3100–3180;3233–3272;3290–3355",
+          "source_id": "PIPE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/evaluation_kg/metrics.py",
+          "sha256": "3ad1e210598de0b12a97db003890326468e55e803e70ec36b3d75a21127db8ef",
+          "locator": "18–32;110–173",
+          "source_id": "METRICS"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/semantic_baseline/pipeline.py",
+          "sha256": "515ccccd36c7e57d5134da788c3ab36e4b91377c145d76f29c3201948c91c2cb",
+          "locator": "92–124;137–208;455–493",
+          "source_id": "BASE"
+        }
+      ],
+      "na_condition": null
+    },
+    {
+      "unit": "S029",
+      "criterion": "C03",
+      "status": "PASS",
+      "reason": "O prefixo anterior à recuperação fica fora do laço de valores de k; somente recuperação/desambiguação variam. A fala distingue núcleo de instruções de controles de recepção diferentes e remete21; não transforma ‘mesmo limite’ em implementações idênticas. Normalização de rótulos e remoção adicional dos espaços em atributos conferidas no código.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-29.png",
+          "sha256": "b825cb7aec38369f2bd9f6469aba2eebe03c772ef51330118ad52178d8fb2aa0",
+          "locator": "Tela 29, composição inteira, aberta e inspecionada; elementos descritos em graph_inventory/S029"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-29.png",
+          "sha256": "cb1971cb0390013032f7f40102ea463ad8c8e1ee519d8ad9a2b91a2f57090842",
+          "locator": "PDF 7d10…, página 29; composição inteira aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 394–394"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/pipeline.py",
+          "sha256": "0bae46d982ba579bdf60a548de5b9fd21dd7e6b890965095929f14f3fb0d16f8",
+          "locator": "404–425;474–477;580–596;1072–1092;1284–1312;1616–1667;1886–1954;2137–2212;2505–2580;2596–2694;3100–3180;3233–3272;3290–3355",
+          "source_id": "PIPE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/evaluation_kg/metrics.py",
+          "sha256": "3ad1e210598de0b12a97db003890326468e55e803e70ec36b3d75a21127db8ef",
+          "locator": "18–32;110–173",
+          "source_id": "METRICS"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/semantic_baseline/pipeline.py",
+          "sha256": "515ccccd36c7e57d5134da788c3ab36e4b91377c145d76f29c3201948c91c2cb",
+          "locator": "92–124;137–208;455–493",
+          "source_id": "BASE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d",
+          "locator": "98–106;116–122;131–146;151–157",
+          "source_id": "ARTICLE"
+        }
+      ],
+      "na_condition": null
+    },
+    {
+      "unit": "S029",
+      "criterion": "C04",
+      "status": "PASS",
+      "reason": "Dois métodos, dois modelos, k∈{5,10,15}, K=3 e temperatura0 são parâmetros do protocolo publicado, não contagens inventadas de chamadas. O teste real normaliza ‘100 MM’ e ‘100MM’ para100MM. O relatório não soma novamente o prefixo compartilhado para alegar custo total entre condições.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-29.png",
+          "sha256": "b825cb7aec38369f2bd9f6469aba2eebe03c772ef51330118ad52178d8fb2aa0",
+          "locator": "Tela 29, composição inteira, aberta e inspecionada; elementos descritos em graph_inventory/S029"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-29.png",
+          "sha256": "cb1971cb0390013032f7f40102ea463ad8c8e1ee519d8ad9a2b91a2f57090842",
+          "locator": "PDF 7d10…, página 29; composição inteira aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 394–394"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d",
+          "locator": "98–106;116–122;131–146;151–157",
+          "source_id": "ARTICLE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/pipeline.py",
+          "sha256": "0bae46d982ba579bdf60a548de5b9fd21dd7e6b890965095929f14f3fb0d16f8",
+          "locator": "404–425;474–477;580–596;1072–1092;1284–1312;1616–1667;1886–1954;2137–2212;2505–2580;2596–2694;3100–3180;3233–3272;3290–3355",
+          "source_id": "PIPE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/evaluation_kg/metrics.py",
+          "sha256": "3ad1e210598de0b12a97db003890326468e55e803e70ec36b3d75a21127db8ef",
+          "locator": "18–32;110–173",
+          "source_id": "METRICS"
+        }
+      ],
+      "na_condition": null
+    },
+    {
+      "unit": "S030",
+      "criterion": "C02",
+      "status": "PASS",
+      "reason": "Referência e lista candidata foram preparadas28/29. A figura isola recuperação de seleção; as definições dizem ao menos um alvo em cada estágio, e a fala dá também o contrafactual A+B. Assim, Hit@3 não é confundido com precisão de todas as saídas.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-30.png",
+          "sha256": "b6f186aa484b652c5d844e8d48106fc74a9cceb665431b077c0496e2196ac66f",
+          "locator": "Tela 30, composição inteira, aberta e inspecionada; elementos descritos em graph_inventory/S030"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-30.png",
+          "sha256": "869925560158e91baee052c85b90298ea12acff1891f0414c6501b279817f3d8",
+          "locator": "PDF 7d10…, página 30; composição inteira aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 408–408"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d",
+          "locator": "98–106;116–122;131–146;151–157",
+          "source_id": "ARTICLE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/evaluation_kg/evaluator.py",
+          "sha256": "f3f70757b1292190bc03bb7ad42a3dedfd9f3102ba113cf10092f01c09135a59",
+          "locator": "45–85;587–675;677–805;995–1027;1140–1146",
+          "source_id": "EVAL"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/data/consolidated/gold/dataset_gold.json",
+          "sha256": "acb6a34214d3e1fa6ef04b84f839fd30991219c3c0b68787e8be743465cb5c37",
+          "locator": "Leitura mecânica completa",
+          "source_id": "GOLD"
+        }
+      ],
+      "na_condition": null
+    },
+    {
+      "unit": "S030",
+      "criterion": "C03",
+      "status": "PASS",
+      "reason": "Seta candidatos→saída representa decisão, não descarte automático de B por validação. Referência{A}, candidatos{A,B,C} e final{B} produzem presença intermediária e falha final. No corpus verificado cada uma das354 referências codificadas possui um gold_item; a forma por item do avaliador coincide aqui com o teste existencial por descrição do artigo, sem generalizá-la a formatos futuros.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-30.png",
+          "sha256": "b6f186aa484b652c5d844e8d48106fc74a9cceb665431b077c0496e2196ac66f",
+          "locator": "Tela 30, composição inteira, aberta e inspecionada; elementos descritos em graph_inventory/S030"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-30.png",
+          "sha256": "869925560158e91baee052c85b90298ea12acff1891f0414c6501b279817f3d8",
+          "locator": "PDF 7d10…, página 30; composição inteira aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 408–408"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d",
+          "locator": "98–106;116–122;131–146;151–157",
+          "source_id": "ARTICLE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/evaluation_kg/evaluator.py",
+          "sha256": "f3f70757b1292190bc03bb7ad42a3dedfd9f3102ba113cf10092f01c09135a59",
+          "locator": "45–85;587–675;677–805;995–1027;1140–1146",
+          "source_id": "EVAL"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/data/consolidated/gold/dataset_gold.json",
+          "sha256": "acb6a34214d3e1fa6ef04b84f839fd30991219c3c0b68787e8be743465cb5c37",
+          "locator": "Leitura mecânica completa",
+          "source_id": "GOLD"
+        }
+      ],
+      "na_condition": null
+    },
+    {
+      "unit": "S030",
+      "criterion": "C04",
+      "status": "PASS",
+      "reason": "Refeito: {A}∩{A,B,C} não vazio→CandidateRecall=1; {A}∩{B} vazio→Hit=0; final{A,B}→Hit=1 apesar do B indevido. Até três não exige exatamente três saídas. Não é chamada de recall de todos os códigos aceitáveis nem apresentada como resultado empírico.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-30.png",
+          "sha256": "b6f186aa484b652c5d844e8d48106fc74a9cceb665431b077c0496e2196ac66f",
+          "locator": "Tela 30, composição inteira, aberta e inspecionada; elementos descritos em graph_inventory/S030"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-30.png",
+          "sha256": "869925560158e91baee052c85b90298ea12acff1891f0414c6501b279817f3d8",
+          "locator": "PDF 7d10…, página 30; composição inteira aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 408–408"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d",
+          "locator": "98–106;116–122;131–146;151–157",
+          "source_id": "ARTICLE"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/evaluation_kg/evaluator.py",
+          "sha256": "f3f70757b1292190bc03bb7ad42a3dedfd9f3102ba113cf10092f01c09135a59",
+          "locator": "45–85;587–675;677–805;995–1027;1140–1146",
+          "source_id": "EVAL"
+        }
+      ],
+      "na_condition": null
+    },
+    {
+      "unit": "S031",
+      "criterion": "C02",
+      "status": "PASS",
+      "reason": "Precisão, revocação e média harmônica são definidas antes do exemplo; esperado/previsão tornam os pares corretos/indevidos/ausentes observáveis. A fala separa cálculo por descrição de agregação macro e do F1 micro. Não trata F1 de atributos como acurácia top-1 da classe; elegibilidade do resultado agregado é especificada na tela35, não usada como denominador do exemplo sintético.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-31.png",
+          "sha256": "09d69f10a259147a463b3b08980518573871b331582c2116a9c0404e072a1abd",
+          "locator": "Tela 31, composição inteira, aberta e inspecionada; elementos descritos em graph_inventory/S031"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-31.png",
+          "sha256": "79e5c74f9a4a7447857715d4c644c1985a5b5998d4d1d6d08f97d65d6c898cc6",
+          "locator": "PDF 7d10…, página 31; composição inteira aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 422–422"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/avaliacao-experimental-mecanismos/fontes/manning-v6/metricas.txt",
+          "sha256": "15e21137ace82c77350c93b9300b0b3588c93b7d3d8ef0c1ed0e0af16a3070d5",
+          "locator": "12–50;98–131",
+          "source_id": "PRF"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/evaluation_kg/evaluator.py",
+          "sha256": "f3f70757b1292190bc03bb7ad42a3dedfd9f3102ba113cf10092f01c09135a59",
+          "locator": "45–85;587–675;677–805;995–1027;1140–1146",
+          "source_id": "EVAL"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/evaluation_kg/metrics.py",
+          "sha256": "3ad1e210598de0b12a97db003890326468e55e803e70ec36b3d75a21127db8ef",
+          "locator": "18–32;110–173",
+          "source_id": "METRICS"
+        }
+      ],
+      "na_condition": null
+    },
+    {
+      "unit": "S031",
+      "criterion": "C03",
+      "status": "PASS",
+      "reason": "O confronto usa chave+valor: PVC coincide,75MM não satisfaz100MM e gera um FP e um FN, em vez de um único erro sem alvo. O avaliador usa contadores por chave e normalização por valor; soma métricas por descrição e faz média entre entradas com TP+FN>0. A figura ilustra um caso simples, sem prometer ignorar multiplicidade de pares no avaliador real.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-31.png",
+          "sha256": "09d69f10a259147a463b3b08980518573871b331582c2116a9c0404e072a1abd",
+          "locator": "Tela 31, composição inteira, aberta e inspecionada; elementos descritos em graph_inventory/S031"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-31.png",
+          "sha256": "79e5c74f9a4a7447857715d4c644c1985a5b5998d4d1d6d08f97d65d6c898cc6",
+          "locator": "PDF 7d10…, página 31; composição inteira aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 422–422"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/evaluation_kg/evaluator.py",
+          "sha256": "f3f70757b1292190bc03bb7ad42a3dedfd9f3102ba113cf10092f01c09135a59",
+          "locator": "45–85;587–675;677–805;995–1027;1140–1146",
+          "source_id": "EVAL"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/evaluation_kg/metrics.py",
+          "sha256": "3ad1e210598de0b12a97db003890326468e55e803e70ec36b3d75a21127db8ef",
+          "locator": "18–32;110–173",
+          "source_id": "METRICS"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/avaliacao-experimental-mecanismos/fontes/manning-v6/metricas.txt",
+          "sha256": "15e21137ace82c77350c93b9300b0b3588c93b7d3d8ef0c1ed0e0af16a3070d5",
+          "locator": "12–50;98–131",
+          "source_id": "PRF"
+        }
+      ],
+      "na_condition": null
+    },
+    {
+      "unit": "S031",
+      "criterion": "C04",
+      "status": "PASS",
+      "reason": "Refeito: TP1/FP1/FN1→P=1/2,R=1/2,F1=2×0,5×0,5/(0,5+0,5)=0,5=50%. Os dois conjuntos exibidos têm dois pares; convenção de denominador/soma nulos é explícita e corresponde ao código. A média final é de F1 por descrição elegível, não F1 sobre contagens globais.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-31.png",
+          "sha256": "09d69f10a259147a463b3b08980518573871b331582c2116a9c0404e072a1abd",
+          "locator": "Tela 31, composição inteira, aberta e inspecionada; elementos descritos em graph_inventory/S031"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-31.png",
+          "sha256": "79e5c74f9a4a7447857715d4c644c1985a5b5998d4d1d6d08f97d65d6c898cc6",
+          "locator": "PDF 7d10…, página 31; composição inteira aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "774b329fdd05a17a99240ba2116bb050c6a1e2904c1e88fc97cfb531b74b38ab",
+          "locator": "linhas 422–422"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/avaliacao-experimental-mecanismos/fontes/manning-v6/metricas.txt",
+          "sha256": "15e21137ace82c77350c93b9300b0b3588c93b7d3d8ef0c1ed0e0af16a3070d5",
+          "locator": "12–50;98–131",
+          "source_id": "PRF"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/evaluation_kg/evaluator.py",
+          "sha256": "f3f70757b1292190bc03bb7ad42a3dedfd9f3102ba113cf10092f01c09135a59",
+          "locator": "45–85;587–675;677–805;995–1027;1140–1146",
+          "source_id": "EVAL"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/evaluation_kg/metrics.py",
+          "sha256": "3ad1e210598de0b12a97db003890326468e55e803e70ec36b3d75a21127db8ef",
+          "locator": "18–32;110–173",
+          "source_id": "METRICS"
+        }
+      ],
+      "na_condition": null
+    }
+  ],
+  "handoff": "Coordenador deve reparar17/19, regenerar composto/deck/imagens/PDF afetados e reexaminar partes alteradas. Estes45julgamentos pertencem somente aos hashes registrados. Não aplicar por IDs ou declarar ciência/deck aprovados."
+}

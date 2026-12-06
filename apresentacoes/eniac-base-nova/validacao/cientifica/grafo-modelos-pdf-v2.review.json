@@ -1,0 +1,4022 @@
+{
+  "schema_version": 1,
+  "document_sha256": "b4ecba69cca0dbe4bd8b4789f84574da1e00cb02be5dbb90a4da169d1c06ac52",
+  "catalog_sha256": "516a705a154bd207268f16d67149109cdd23bd9a7a0ff23c1243662d70f6f856",
+  "protocol_sha256": "e879ffe4ec49d2503fd61e0a9b03a5637a3fabbd799a1018853f428eaf3c63c6",
+  "manifest_sha256": "24046f308558ddc0658041c08e263288b23fde105b4e37bfdca3d1f60a52df24",
+  "contract": {
+    "operation": "review",
+    "scope": "fragment",
+    "language": "pt-BR",
+    "audience": "Pesquisadores de Ciência da Computação no ENIAC, sem pressupor Engenharia Civil",
+    "discipline": "Ciência da Computação aplicada à construção civil",
+    "purpose": "Revisar cinco grupos de proposições únicas alteradas nas telas/falas ENIAC07/08/09/14/16/22/30, sem aprovar toda a apresentação, PDF, dissertação ou reexecução experimental.",
+    "position": "embedded",
+    "before_is_boundary": false,
+    "after_is_boundary": false,
+    "citation_policy": {
+      "external_sentence_citation": true,
+      "consulted_support_required": true,
+      "verified_reference_required": true,
+      "common_knowledge_exemption": false
+    },
+    "reader_context": {
+      "assumed_knowledge": [
+        "Fundamentos de Ciência da Computação"
+      ],
+      "not_assumed": [
+        "Engenharia Civil",
+        "Orçamentação de obras",
+        "SINAPI e seus catálogos e cadernos técnicos"
+      ],
+      "explanation_policy": "Definir os conceitos da construção civil antes de depender deles; explicar objeto, função, relações e consequência para a pesquisa. Não tratar familiaridade com Computação como domínio automático de toda técnica especializada."
+    },
+    "permitted_sources": [
+      "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+      "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/introducao-mecanismos/fontes/externas/gatto-transcricao-p1-v4.txt",
+      "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/gatto-crossref.json",
+      "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/fonte-ec32025_370.txt",
+      "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/introducao/fontes/extracoes/ec3-2025-454.txt",
+      "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/sousa-crossref.json",
+      "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/fonte-ec32025_454.txt",
+      "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/rdf-texto.txt",
+      "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/rdf-texto.txt",
+      "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/rdf-errata.html",
+      "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+      "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/textos/grafo-sinapi.tex",
+      "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/config/functional_groups.json",
+      "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/pipeline.py",
+      "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/graphdb_store.py",
+      "/home/rrdls/eqm-code-renato-ramos/src/config/models.py",
+      "/home/rrdls/eqm-code-renato-ramos/src/semantic_baseline/pipeline.py",
+      "/home/rrdls/eqm-code-renato-ramos/src/sinapi/qdrant_simple.py",
+      "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/ontology/base.ttl",
+      "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/compacta/deck.json",
+      "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/compacta/deck.json",
+      "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/compacta/ROTEIRO-ORAL-SEM-LIMITE.md",
+      "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/StudyDetails.tsx",
+      "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/results/consolidated-gemini-3.1-flash-lite-chain-kg-graphdb-consolidated-spreadsheet-fgtop3-cadtop3-ctop3-distop3-reasoning-low-k15/consolidated-spreadsheet-chunk-0523.json",
+      "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/results/consolidated-gpt-5.4-nano-openai-chain-kg-graphdb-consolidated-spreadsheet-fgtop3-cadtop3-ctop3-distop3-reasoning-low-k15/consolidated-spreadsheet-chunk-0523.json",
+      "/home/rrdls/eqm-code-renato-ramos/src/semantic_baseline/results/consolidated-gemini-3.1-flash-lite-semantic-baseline-consolidated-spreadsheet-inhi-inel-distop3-reasoning-low-k15/consolidated-spreadsheet-chunk-0523.json",
+      "/home/rrdls/eqm-code-renato-ramos/src/semantic_baseline/results/consolidated-gpt-5.4-nano-openai-semantic-baseline-consolidated-spreadsheet-inhi-inel-distop3-reasoning-low-k15/consolidated-spreadsheet-chunk-0523.json"
+    ],
+    "excluded_sources": [
+      "Alteração do artigo publicado, dissertação, dados, código dos experimentos e apresentação completa; especificações atuais de provedores usadas como configuração histórica; obras não efetivamente consultadas."
+    ]
+  },
+  "reviewer": {
+    "id": "root",
+    "kind": "agent",
+    "independent": false,
+    "independence_note": "Coordenador/editor: retomada contextual após mover recorte14para11. Evidências e revisão de proposições v1 preservadas; fontes materiais inalteradas verificadas. Não constitui segunda revisão independente."
+  },
+  "sources": [
+    {
+      "id": "DELTA_BIB",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+      "sha256": "b2ffeb8fcbdcd13ad6b4ba84fc0686ca5be50173a8342673fb36ed1378cf43b7",
+      "role": "bibliography"
+    },
+    {
+      "id": "DELTA_GATTO",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/introducao-mecanismos/fontes/externas/gatto-transcricao-p1-v4.txt",
+      "sha256": "8a210c8447dc236b83fbbac8945468bc428e0066dcccd31990c3d40ebf112133",
+      "role": "evidence",
+      "reference": "DELTA_GATTO2025",
+      "original_path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/introducao/fontes/originais/ec3-2025-370.pdf",
+      "original_sha256": "5f8dd0bc7e6fb057b20dfc8e287020ac2734ba7b212a34e29a1a957e841fc2e2",
+      "consulted_at": "2026-10-18T16:51:14Z",
+      "version": "EC3/CIB W78 2025, artigo publicado; original local preservado",
+      "extent": "abstract",
+      "identity_check": {
+        "status": "PASS",
+        "reason": "Título, três autores e evento/data conferidos no cabeçalho e na imagem da página1; transcrição limitada ao trecho do Abstract efetivamente usado.",
+        "quote": "TOWARDS AUTOMATION IN COST ESTIMATION: LLM-BASED METHODOLOGY\nFOR CLASSIFYING AND EXTRACTING COST DATA FROM TENDER DOCUMENTS\nChiara Gatto, Claudio Mirarchi, and Alberto Pavan\nPolitecnico di Milano, Milano, IT"
+      }
+    },
+    {
+      "id": "DELTA_GATTO_META",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/gatto-crossref.json",
+      "sha256": "c05881f2f4ab7cecdc752fada6f0febf5d4022869c05572f9cd56eb72b1b5289",
+      "role": "metadata",
+      "authority": "registry",
+      "url": "https://api.crossref.org/works/10.35490%2FEC3.2025.370",
+      "retrieved_at": "2026-10-18T02:59:34.472809+00:00"
+    },
+    {
+      "id": "DELTA_GATTO_PAGE",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/fonte-ec32025_370.txt",
+      "sha256": "8281eb89b6102510511aadd4ad103d846daa02361930cb3bc27b26dea1eac3c3",
+      "role": "metadata",
+      "authority": "publisher",
+      "original_path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/fonte-ec32025_370.html",
+      "original_sha256": "f8011bb0c1c7675ff9b47129eab2856c30181c0ba4fd788897823d143a917b9b",
+      "consulted_at": "2026-10-18T16:51:14Z"
+    },
+    {
+      "id": "DELTA_SOUSA",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/introducao/fontes/extracoes/ec3-2025-454.txt",
+      "sha256": "f583948024278f856e2ec23e11b8f7aeba762e529a1795efa1db20937a708ef7",
+      "role": "evidence",
+      "reference": "DELTA_SOUSA2025",
+      "original_path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/introducao/fontes/originais/ec3-2025-454.pdf",
+      "original_sha256": "e2507ff73a73ab44aba2c16e2adb8b0c474389f1a006e1f16d5efcaf764eb5a3",
+      "consulted_at": "2026-10-18T16:51:14Z",
+      "version": "EC3/CIB W78 2025, artigo publicado; original local preservado",
+      "extent": "excerpt",
+      "identity_check": {
+        "status": "PASS",
+        "reason": "Título e quatro autores conferidos no PDF extraído; leitura restrita ao Abstract e Methods, páginas1–3, sem atribuir todo o artigo à leitura desta rodada.",
+        "quote": "PORTUGUESE CONSTRUCTION DATASET FOR AI: BOQ TEXT EXTRACTION AND\n            SYNTHETIC DATA AUGMENTATION USING LLMS\n            Luís Jacques de Sousa1,2, João Poças Martins2, Luís Sanhudo1, and João Miguel Silva1"
+      }
+    },
+    {
+      "id": "DELTA_SOUSA_META",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/sousa-crossref.json",
+      "sha256": "82860446dff34742f5ec08baa6172885cdc7d424cf4f392a7b15ddb79a44c8d0",
+      "role": "metadata",
+      "authority": "registry",
+      "url": "https://api.crossref.org/works/10.35490%2FEC3.2025.454",
+      "retrieved_at": "2026-10-18T02:59:34.520425+00:00"
+    },
+    {
+      "id": "DELTA_SOUSA_PAGE",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/fonte-ec32025_454.txt",
+      "sha256": "292bd0a1da8a150a9d79a65431ba795fa3f2b0f1e7aedbe1b6d6794ed4be231b",
+      "role": "metadata",
+      "authority": "publisher",
+      "original_path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/fonte-ec32025_454.html",
+      "original_sha256": "49bc2a417b01016717169bc367879945cfb3f86d8bd9de0f2a71723bdcf48e96",
+      "consulted_at": "2026-10-18T16:51:14Z"
+    },
+    {
+      "id": "DELTA_RDF",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/rdf-texto.txt",
+      "sha256": "d8348ce24d797ddf9257906dfadbb3ad30c14eb10d98fd8d86d50bc1edeed546",
+      "role": "evidence",
+      "reference": "DELTA_RDF2014",
+      "version": "dated W3C recommendation",
+      "extent": "excerpt",
+      "url": "https://www.w3.org/TR/2014/REC-rdf11-concepts-20140225/",
+      "retrieved_at": "2026-10-13T19:09:06.359143+00:00",
+      "identity_check": {
+        "status": "PASS",
+        "reason": "Identidade reconferida na representação primária local: título, autoria e edição correspondem à bibliografia; conteúdo consultado limitado ao excerto indicado, sem certificação da obra inteira.",
+        "quote": "RDF 1.1 Concepts and Abstract Syntax\nRDF 1.1 Concepts and Abstract Syntax\nW3C\nRecommendation\n25 February 2014\nThis version:\nhttp://www.w3.org/TR/2014/REC-rdf11-concepts-20140225/\nLatest published version:\nhttp://www.w3.org/TR/rdf11-concepts/\nPrevious version:\nhttp://www.w3.org/TR/2014/PR-rdf11-concepts-20140109/\nPrevious Recommendation:\nhttp://www.w3.org/TR/rdf10-concepts/\nEditors:\nRichard Cyganiak\n,\nDERI, NUI Galway\nDavid Wood\n,\n3 Round Stones\nMarkus Lanthaler\n,\nGraz University of Technology"
+      }
+    },
+    {
+      "id": "DELTA_RDFMETA",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/rdf-texto.txt",
+      "sha256": "d8348ce24d797ddf9257906dfadbb3ad30c14eb10d98fd8d86d50bc1edeed546",
+      "role": "metadata",
+      "authority": "official_documentation",
+      "url": "https://www.w3.org/TR/2014/REC-rdf11-concepts-20140225/",
+      "retrieved_at": "2026-10-13T19:09:06.359143+00:00"
+    },
+    {
+      "id": "DELTA_RDFERR",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/rdf-errata.html",
+      "sha256": "aea23b6800cda21820f1ed9e9efd5478d49864d62ad60ae74b2bcec087d05e61",
+      "role": "metadata",
+      "url": "https://www.w3.org/2001/sw/wiki/RDF1.1_Errata",
+      "retrieved_at": "2026-10-13T19:28:15.408806+00:00",
+      "authority": "official_documentation"
+    },
+    {
+      "id": "ART",
+      "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+      "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d",
+      "role": "original"
+    },
+    {
+      "id": "DISS",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/textos/grafo-sinapi.tex",
+      "sha256": "007b749f45015334c2cbafafd9defc8c235e5b2853c68068a2699aad588c883f",
+      "role": "evidence"
+    },
+    {
+      "id": "GROUPS",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/config/functional_groups.json",
+      "sha256": "08743f2321b823dcff4dd19d96e87374e7568b47e61945ccceb44f9b925e5f90",
+      "role": "evidence"
+    },
+    {
+      "id": "PIPE",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/pipeline.py",
+      "sha256": "0bae46d982ba579bdf60a548de5b9fd21dd7e6b890965095929f14f3fb0d16f8",
+      "role": "evidence"
+    },
+    {
+      "id": "STORE",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/graphdb_store.py",
+      "sha256": "439d645f6c7559005b26b7586d66953205227a97406669c180f09cff247ba0f1",
+      "role": "evidence"
+    },
+    {
+      "id": "FACTORY",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/config/models.py",
+      "sha256": "2dba674bbabd12fd812ca58304b5bc492b27ddc8a41d7b0de4d244c68faf181a",
+      "role": "evidence"
+    },
+    {
+      "id": "BASELINE",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/semantic_baseline/pipeline.py",
+      "sha256": "515ccccd36c7e57d5134da788c3ab36e4b91377c145d76f29c3201948c91c2cb",
+      "role": "evidence"
+    },
+    {
+      "id": "QDRANT",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/sinapi/qdrant_simple.py",
+      "sha256": "afa356c478b29f55a2f7219288f5dee0ca97623c999cb55145185b98af5859cc",
+      "role": "evidence"
+    },
+    {
+      "id": "SCHEMA",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/ontology/base.ttl",
+      "sha256": "83422971f40753ab21b1ec5ede8f3c2c096043db7313e30277881fe0599deba7",
+      "role": "evidence"
+    },
+    {
+      "id": "DECK_BEFORE",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/compacta/deck.json",
+      "sha256": "c60d9635704abdfb6de73f4898524817c93798efb5aa21f577e94a11215f2856",
+      "role": "context_before"
+    },
+    {
+      "id": "DECK_AFTER",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/compacta/deck.json",
+      "sha256": "c60d9635704abdfb6de73f4898524817c93798efb5aa21f577e94a11215f2856",
+      "role": "context_after"
+    },
+    {
+      "id": "ORAL",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/compacta/ROTEIRO-ORAL-SEM-LIMITE.md",
+      "sha256": "6fd82dac1501ab7963852f7f66a0ed6a6cea4d9099e05310036bc18fbf0f9199",
+      "role": "evidence"
+    },
+    {
+      "id": "VIEW",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/StudyDetails.tsx",
+      "sha256": "7137b90b44c55d2bfdbb18164578b1e098d7157a40e594bf8adc72a96d530cf7",
+      "role": "evidence"
+    },
+    {
+      "id": "GEMKG",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/results/consolidated-gemini-3.1-flash-lite-chain-kg-graphdb-consolidated-spreadsheet-fgtop3-cadtop3-ctop3-distop3-reasoning-low-k15/consolidated-spreadsheet-chunk-0523.json",
+      "sha256": "ca0c07ee65f29e970e824fd42a088defbd3ae305a043bea5e19ca44ec477e945",
+      "role": "evidence"
+    },
+    {
+      "id": "GPTKG",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/results/consolidated-gpt-5.4-nano-openai-chain-kg-graphdb-consolidated-spreadsheet-fgtop3-cadtop3-ctop3-distop3-reasoning-low-k15/consolidated-spreadsheet-chunk-0523.json",
+      "sha256": "9b233b444162e2959cb0c7396cf546fa374f85b814853ef66633f6716d025d05",
+      "role": "evidence"
+    },
+    {
+      "id": "GEMBASE",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/semantic_baseline/results/consolidated-gemini-3.1-flash-lite-semantic-baseline-consolidated-spreadsheet-inhi-inel-distop3-reasoning-low-k15/consolidated-spreadsheet-chunk-0523.json",
+      "sha256": "fe6fe1dbe980cc2fe24b98e6c54a1aa6c53435a2a0ac1415fc7077b4b3c541c3",
+      "role": "evidence"
+    },
+    {
+      "id": "GPTBASE",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/semantic_baseline/results/consolidated-gpt-5.4-nano-openai-semantic-baseline-consolidated-spreadsheet-inhi-inel-distop3-reasoning-low-k15/consolidated-spreadsheet-chunk-0523.json",
+      "sha256": "d1ab60df06adc4da384d8967a92afc52c87bfcad8850a7ca9bdb508ffc6c1473",
+      "role": "evidence"
+    }
+  ],
+  "witnesses": {
+    "W1": {
+      "unit": "F0001",
+      "quote": "Na comparação delimitada dos trabalhos de custos, Gatto trata de classificação hierárquica e extração de informações, e Sousa apresenta dados em português para classificação multirrótulo [Gatto et al., 2025; Sousa et al., 2025]; essas saídas não determinam, por si, o código de serviço SINAPI, e a lacuna abordada é vincular entidades do catálogo usando restrições nas decisões e na recuperação, sem alegar que toda a literatura ignore Entity Linking ou seleção de produtos."
+    },
+    "W2": {
+      "unit": "F0002",
+      "quote": "O RDF representa relações por triplas de sujeito, predicado e objeto [W3C, 2014]; no artefato do estudo, a entrega conecta serviços, documentos, componentes e características em relações consultáveis, sem demonstrar adoção externa ou economia em orçamentos completos; o recorte INHI/INEL tem duas classes SINAPI, doze grupos funcionais e 500 componentes originais usados pelos serviços, enquanto a caracterização publicada apresenta 3.174 serviços, 35 cadernos, 307 grupos normalizados, 133 tipos de atributos e 1.227 valores; grupos funcionais não são grupos normalizados, os totais publicados não são recontagem do arquivo atual e nenhuma dessas contagens é todo o SINAPI."
+    },
+    "W3": {
+      "unit": "F0003",
+      "quote": "Cada predicado de atributo correspondente soma um ponto e zero é permitido, sem tornar todos os pares filtros obrigatórios; cada busca local ordena por escore decrescente, código textual e descrição, enquanto a união global deduplica códigos e ordena por escore, quantidade de atributos correspondentes, primeira posição de ramo em que o código apareceu, código textual e descrição, antes do corte estrito em k; com nove candidatos de escore maior e dois empatados no mesmo ramo e na mesma quantidade de coincidências, 100854 antecede 89714 como texto, mas um ramo anterior pode inverter sua prioridade, em um exemplo sintético, não ranking observado; o corte não inclui automaticamente o décimo primeiro empatado, e desempate operacional não comprova maior compatibilidade técnica."
+    },
+    "W4": {
+      "unit": "F0004",
+      "quote": "Os LLMs usados são openai/gpt-5.4-nano e google/gemini-3.1-flash-lite, com escolha reportada como orientada a custo e provedores distintos, temperatura zero e saídas estruturadas quando suportadas; os registros preservados complementam o artigo com reasoning_effort=low e execução densa via Ollama com dimensão configurada 1.024, usando qwen3-embedding:0.6b, enquanto o código configura cosseno e Qdrant/bm25 via FastEmbed para o comparador; janela de contexto e limite de tokens de saída não são informados no artigo, não foi identificado limite específico nos registros consultados e não há justificativa documental específica para escolher Qwen ou BM25 entre alternativas, portanto não se inventam esses valores ou razões nem a versão histórica do FastEmbed."
+    },
+    "W5": {
+      "unit": "F0005",
+      "quote": "O artigo relata descrições pouco específicas, atributos ausentes ou divergentes, confusões de caderno ou componente e ambiguidades entre serviços semelhantes; o diagnóstico confronta as saídas com todas as alternativas de referência, distinguindo nenhum ramo compatível preservado, ramo compatível sem código aceitável na lista e código aceitável oferecido mas nenhum selecionado; essa classificação orienta examinar encaminhamento, atributos e consulta, ordenação/corte ou seleção final, sem repetir a pipeline como outro experimento, apresentar frequências por motivo ou confundir local de perda com causa comprovada e raciocínio interno; por ramificação, o registro de consulta preserva a última expansão, não necessariamente todas."
+    },
+    "PW1": {
+      "unit": "P0001",
+      "quote": "Na comparação delimitada dos trabalhos de custos, Gatto trata de classificação hierárquica e extração de informações, e Sousa apresenta dados em português para classificação multirrótulo [Gatto et al., 2025; Sousa et al., 2025]; essas saídas não determinam, por si, o código de serviço SINAPI, e a lacuna abordada é vincular entidades do catálogo usando restrições nas decisões e na recuperação, sem alegar que toda a literatura ignore Entity Linking ou seleção de produtos."
+    },
+    "PW2": {
+      "unit": "P0002",
+      "quote": "O RDF representa relações por triplas de sujeito, predicado e objeto [W3C, 2014]; no artefato do estudo, a entrega conecta serviços, documentos, componentes e características em relações consultáveis, sem demonstrar adoção externa ou economia em orçamentos completos; o recorte INHI/INEL tem duas classes SINAPI, doze grupos funcionais e 500 componentes originais usados pelos serviços, enquanto a caracterização publicada apresenta 3.174 serviços, 35 cadernos, 307 grupos normalizados, 133 tipos de atributos e 1.227 valores; grupos funcionais não são grupos normalizados, os totais publicados não são recontagem do arquivo atual e nenhuma dessas contagens é todo o SINAPI."
+    },
+    "PW3": {
+      "unit": "P0003",
+      "quote": "Cada predicado de atributo correspondente soma um ponto e zero é permitido, sem tornar todos os pares filtros obrigatórios; cada busca local ordena por escore decrescente, código textual e descrição, enquanto a união global deduplica códigos e ordena por escore, quantidade de atributos correspondentes, primeira posição de ramo em que o código apareceu, código textual e descrição, antes do corte estrito em k; com nove candidatos de escore maior e dois empatados no mesmo ramo e na mesma quantidade de coincidências, 100854 antecede 89714 como texto, mas um ramo anterior pode inverter sua prioridade, em um exemplo sintético, não ranking observado; o corte não inclui automaticamente o décimo primeiro empatado, e desempate operacional não comprova maior compatibilidade técnica."
+    },
+    "PW4": {
+      "unit": "P0004",
+      "quote": "Os LLMs usados são openai/gpt-5.4-nano e google/gemini-3.1-flash-lite, com escolha reportada como orientada a custo e provedores distintos, temperatura zero e saídas estruturadas quando suportadas; os registros preservados complementam o artigo com reasoning_effort=low e execução densa via Ollama com dimensão configurada 1.024, usando qwen3-embedding:0.6b, enquanto o código configura cosseno e Qdrant/bm25 via FastEmbed para o comparador; janela de contexto e limite de tokens de saída não são informados no artigo, não foi identificado limite específico nos registros consultados e não há justificativa documental específica para escolher Qwen ou BM25 entre alternativas, portanto não se inventam esses valores ou razões nem a versão histórica do FastEmbed."
+    },
+    "PW5": {
+      "unit": "P0005",
+      "quote": "O artigo relata descrições pouco específicas, atributos ausentes ou divergentes, confusões de caderno ou componente e ambiguidades entre serviços semelhantes; o diagnóstico confronta as saídas com todas as alternativas de referência, distinguindo nenhum ramo compatível preservado, ramo compatível sem código aceitável na lista e código aceitável oferecido mas nenhum selecionado; essa classificação orienta examinar encaminhamento, atributos e consulta, ordenação/corte ou seleção final, sem repetir a pipeline como outro experimento, apresentar frequências por motivo ou confundir local de perda com causa comprovada e raciocínio interno; por ramificação, o registro de consulta preserva a última expansão, não necessariamente todas."
+    }
+  },
+  "coverage": {
+    "status": "PASS",
+    "reason": "Retomada dos16objetos/181critérios. Proposições e fontes materiais sem mudança; reexaminadas ordem, definição prévia, referentes, contagens e fronteiras06→07→08→09→10→11recorte→12exemplo→15/16→17,21→22→23 e29→30→31. Duas transições orais organizacionais atualizadas sem nova alegação. Evidências anteriores mantidas para conteúdos comprovadamente preservados; localizadores contextuais corrigidos. Não é auditoria integral.",
+    "anchors": [
+      {
+        "unit": "F0001",
+        "quote": "Na comparação delimitada dos trabalhos de custos, Gatto trata de classificação hierárquica e extração de informações, e Sousa apresenta dados em português para classificação multirrótulo [Gatto et al., 2025; Sousa et al., 2025]; essas saídas não determinam, por si, o código de serviço SINAPI, e a lacuna abordada é vincular entidades do catálogo usando restrições nas decisões e na recuperação, sem alegar que toda a literatura ignore Entity Linking ou seleção de produtos."
+      },
+      {
+        "unit": "F0005",
+        "quote": "O artigo relata descrições pouco específicas, atributos ausentes ou divergentes, confusões de caderno ou componente e ambiguidades entre serviços semelhantes; o diagnóstico confronta as saídas com todas as alternativas de referência, distinguindo nenhum ramo compatível preservado, ramo compatível sem código aceitável na lista e código aceitável oferecido mas nenhum selecionado; essa classificação orienta examinar encaminhamento, atributos e consulta, ordenação/corte ou seleção final, sem repetir a pipeline como outro experimento, apresentar frequências por motivo ou confundir local de perda com causa comprovada e raciocínio interno; por ramificação, o registro de consulta preserva a última expansão, não necessariamente todas."
+      },
+      {
+        "source": "ORAL",
+        "quote": "## 22 — Modelos e configuração experimental"
+      }
+    ]
+  },
+  "checks": [
+    {
+      "unit": "P0001",
+      "criterion": "P01",
+      "status": "PASS",
+      "reason": "Situar diferença de tarefa é a função dominante: antecedentes positivos antecedem alvo e limite da lacuna.",
+      "anchors": [
+        {
+          "ref": "W1"
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P02",
+      "status": "PASS",
+      "reason": "Premissas são as saídas explicitadas deGatto/Sousa; conclui-se apenas que campos/categorias não substituem a decisão própria de código, sem negar matching de outros autores.",
+      "anchors": [
+        {
+          "ref": "W1"
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P03",
+      "status": "PASS",
+      "reason": "Autores e suas saídas vêm antes de “essas saídas”; o objetivo específico vem antes do fluxo que o detalha.",
+      "anchors": [
+        {
+          "ref": "W1"
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P04",
+      "status": "PASS",
+      "reason": "Retoma extração/classificação de05para posicionar07, agora acrescentando relação com saída final; não é repetição sem avanço.",
+      "anchors": [
+        {
+          "ref": "W1"
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P05",
+      "status": "PASS",
+      "reason": "Trabalhosrelacionados07mantém função de posicionamento; não introduz resultado comparativo entre estudos de tarefas diferentes.",
+      "anchors": [
+        {
+          "ref": "W1"
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P06",
+      "status": "PASS",
+      "reason": "Citação conjunta é local às duas descrições externas, e lacuna se limita ao recorte; fontes não sustentam uma ausência universal.",
+      "anchors": [
+        {
+          "ref": "W1"
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P07",
+      "status": "PASS",
+      "reason": "O universo dos dois estudos não se torna toda a literatura; a mudança para o alvo SINAPI é explicitamente própria.",
+      "anchors": [
+        {
+          "ref": "W1"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F01",
+      "status": "PASS",
+      "reason": "Duas afirmações externas identificadas: Gatto classifica/extrai e Sousa fornece dados portugueses multirrótulo; restante é enquadramento do objetivo próprio e delimitação da ausência não alegada.",
+      "anchors": [
+        {
+          "ref": "W1"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F02",
+      "status": "PASS",
+      "reason": "Gatto e Sousa são sujeitos explícitos; saída é categoria/campo e alvo próprio é código de serviço SINAPI, sem elipse que troque as tarefas.",
+      "anchors": [
+        {
+          "ref": "W1"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F03",
+      "status": "PASS",
+      "reason": "Classificação, extração e vinculação têm saídas contrastadas; a lacuna designa a combinação concreta de catálogo, decisões e recuperação, não uma avaliação vaga de qualidade.",
+      "anchors": [
+        {
+          "ref": "W1"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F04",
+      "status": "PASS",
+      "reason": "“essas saídas” retoma classificação e extração imediatamente anteriores, não as saídas do sistema proposto.",
+      "anchors": [
+        {
+          "ref": "W1"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F05",
+      "status": "PASS",
+      "reason": "“delimitada”, “por si” e “sem alegar que toda a literatura” impedem converter os dois estudos em ausência universal de Entity Linking.",
+      "anchors": [
+        {
+          "ref": "W1"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F06",
+      "status": "PASS",
+      "reason": "Abstract Gatto e Abstract/método Sousa apoiam os dois objetivos; RelatedWork e ProposedApproach do artigo apoiam o alvo próprio e o uso de restrições.",
+      "anchors": [
+        {
+          "ref": "W1"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F07",
+      "status": "PASS",
+      "reason": "Cabeçalhos/abstracts primários foram reabertos: Gatto afirma taxonomia hierárquica/extração e Sousa corpus português multirrótulo; não se infere incapacidade de mecanismos não descritos.",
+      "anchors": [
+        {
+          "ref": "W1"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F08",
+      "status": "NA",
+      "reason": "Não é atribuída causalidade nem efeito da classificação; distingue-se natureza de saída e finalidade do método.",
+      "anchors": [
+        {
+          "ref": "W1"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F09",
+      "status": "NA",
+      "reason": "2025 é ano bibliográfico, não medida, frequência ou resultado quantitativo.",
+      "anchors": [
+        {
+          "ref": "W1"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F10",
+      "status": "PASS",
+      "reason": "Contraste é de tarefa/saída, não superioridade de desempenho entre nossos sistemas e os estudos relacionados.",
+      "anchors": [
+        {
+          "ref": "W1"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F11",
+      "status": "NA",
+      "reason": "Não há estimativa estatística, teste de significância nem certeza sobre observações empíricas nesse grupo.",
+      "anchors": [
+        {
+          "ref": "W1"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "SINAPI é expandido03; Entity Linking e LLM são apresentados05; tela07 e fala contrastam códigos com campos/categorias antes da proposta08.",
+      "anchors": [
+        {
+          "ref": "W1"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F13",
+      "status": "PASS",
+      "reason": "Código de serviço foi preparado pelo catálogo03 e exemplo de torneira04; não se pressupõe que o público conheça um orçamento civil.",
+      "anchors": [
+        {
+          "ref": "W1"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F14",
+      "status": "PASS",
+      "reason": "A frase de inventário agrupa antecedentes e alvo mantendo fronteira explícita por ponto e vírgula; o material publicado divide esses movimentos entre cards e fala07.",
+      "anchors": [
+        {
+          "ref": "W1"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F15",
+      "status": "PASS",
+      "reason": "Paráfrases preservam objetivo e saída dos abstracts sem copiar sua construção; autores e anos estão na mesma unidade externa.",
+      "anchors": [
+        {
+          "ref": "W1"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "O mecanismo ainda é visão do problema: restrições nas decisões/recuperação têm remissão real ao fluxo08 e exemplo12/16, não se promete funcionamento apenas pela marca do banco.",
+      "anchors": [
+        {
+          "ref": "W1"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F17",
+      "status": "PASS",
+      "reason": "“trata”, “apresenta” descrevem estudos existentes; “lacuna abordada” é posicionamento do trabalho próprio, sem reivindicação universal de ineditismo.",
+      "anchors": [
+        {
+          "ref": "W1"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F18",
+      "status": "PASS",
+      "reason": "Acentos de classificação/vinculação/extração, concordância de saídas e coordenação das duas fontes foram conferidos.",
+      "anchors": [
+        {
+          "ref": "W1"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F19",
+      "status": "NA",
+      "reason": "Não se introduz métrica ou critério de sucesso experimental; código é alvo da tarefa, não medida calculada.",
+      "anchors": [
+        {
+          "ref": "W1"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F20",
+      "status": "PASS",
+      "reason": "A não equivalência por si é distinção de saída; a frase rejeita explicitamente a inexistência universal e não converte resumo consultado em busca exaustiva.",
+      "anchors": [
+        {
+          "ref": "W1"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F21",
+      "status": "PASS",
+      "reason": "Trecho Gatto/Sousa tem crédito local, suportes distintos e referências primárias verificadas; alvo e delimitação são interpretação/método próprios identificados.",
+      "anchors": [
+        {
+          "ref": "W1"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F22",
+      "status": "PASS",
+      "reason": "Conteúdo comparado com a edição EC3/CIBW782025 identificada no cabeçalho; consulta focal não é promovida a leitura de toda a literatura.",
+      "anchors": [
+        {
+          "ref": "W1"
+        }
+      ]
+    },
+    {
+      "unit": "P0002",
+      "criterion": "P01",
+      "status": "PASS",
+      "reason": "Representação e caracterização da entrega compõem o grupo: definição RDF→relacionamentos→dimensão do recorte→limites.",
+      "anchors": [
+        {
+          "ref": "W2"
+        }
+      ]
+    },
+    {
+      "unit": "P0002",
+      "criterion": "P02",
+      "status": "PASS",
+      "reason": "Definição externa sustenta representação; código sustenta consulta; artigo/tabela sustentam números; a conclusão é entrega dimensionada, não adoção econômica.",
+      "anchors": [
+        {
+          "ref": "W2"
+        }
+      ]
+    },
+    {
+      "unit": "P0002",
+      "criterion": "P03",
+      "status": "PASS",
+      "reason": "RDFé definido antes do uso na caracterização; unidades funcional/normalizado são distinguidas e vinculadas ao percurso de contagem.",
+      "anchors": [
+        {
+          "ref": "W2"
+        }
+      ]
+    },
+    {
+      "unit": "P0002",
+      "criterion": "P04",
+      "status": "PASS",
+      "reason": "Retoma nomes do esquema09para quantificar11; nota de versão acrescenta condição não redundante.",
+      "anchors": [
+        {
+          "ref": "W2"
+        }
+      ]
+    },
+    {
+      "unit": "P0002",
+      "criterion": "P05",
+      "status": "PASS",
+      "reason": "Conteúdo ocupa proposta/construção; números são estatísticas do artefato, não desempenho da avaliação.",
+      "anchors": [
+        {
+          "ref": "W2"
+        }
+      ]
+    },
+    {
+      "unit": "P0002",
+      "criterion": "P06",
+      "status": "PASS",
+      "reason": "W3Ccrédito aplica-se só à tripla; contagens próprias têm artigo/artefato identificados e ressalva atual contígua.",
+      "anchors": [
+        {
+          "ref": "W2"
+        }
+      ]
+    },
+    {
+      "unit": "P0002",
+      "criterion": "P07",
+      "status": "PASS",
+      "reason": "MantémrecorteINHI/INEL, separa original/normalizado, atributo/valor e histórico/atual; não agrega unidades como equivalentes.",
+      "anchors": [
+        {
+          "ref": "W2"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F01",
+      "status": "PASS",
+      "reason": "Separadas definição externa RDF, entrega própria, contagens do recorte/publicadas, distinção funcional/normalizado e limites de caracterização.",
+      "anchors": [
+        {
+          "ref": "W2"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F02",
+      "status": "PASS",
+      "reason": "RDF é sujeito da definição; artefato é sujeito da entrega; INHI/INEL delimita os serviços de cujas relações vêm as contagens.",
+      "anchors": [
+        {
+          "ref": "W2"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F03",
+      "status": "PASS",
+      "reason": "“consultáveis” significa relações acessadas na implementação e “publicada” significa a caracterização do artigo, não qualidade geral ou contagem nova.",
+      "anchors": [
+        {
+          "ref": "W2"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F04",
+      "status": "PASS",
+      "reason": "“essas contagens” retoma somente os totais enumerados; “arquivo atual” é o RDF distinguido da caracterização histórica/publicada, não a literatura.",
+      "anchors": [
+        {
+          "ref": "W2"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F05",
+      "status": "PASS",
+      "reason": "Duas classes são INHI/INEL,12grupos são5INEL+7INHI;500conta componentes usados pelos serviços, não todos os componentes dos cadernos; não há universal SINAPI.",
+      "anchors": [
+        {
+          "ref": "W2"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F06",
+      "status": "PASS",
+      "reason": "W3C Abstract sustenta triplas; artigo KGConstruction sustenta3174/35/307/133/1227; tabela345–377grafo-sinapi delimita500 e diferença307histórico/306atual; functional_groups fornece12.",
+      "anchors": [
+        {
+          "ref": "W2"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F07",
+      "status": "PASS",
+      "reason": "A única definição externa nova é a tripla RDF, presente no Abstract oficial W3C2014 e citada nessa unidade; números do artefato são evidência própria, não atribuídos ao W3C.",
+      "anchors": [
+        {
+          "ref": "W2"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F08",
+      "status": "PASS",
+      "reason": "A entrega de relações consultáveis é constatada na implementação, mas a frase exclui demonstrar adoção ou economia; não promove artefato a efeito causal.",
+      "anchors": [
+        {
+          "ref": "W2"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F09",
+      "status": "PASS",
+      "reason": "Unidades distintas explicitadas: classe, grupo funcional, componente original, serviço, caderno, grupo normalizado, tipo de atributo e recurso de valor; totais publicados não equivalem ao percurso de recontagem atual.",
+      "anchors": [
+        {
+          "ref": "W2"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F10",
+      "status": "PASS",
+      "reason": "Comparação publicada/atual é de identidade de contagem e versão, não vantagem:307/133/1227 são mantidos como publicados, sem substituir por306/132/1215 atuais.",
+      "anchors": [
+        {
+          "ref": "W2"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F11",
+      "status": "PASS",
+      "reason": "As contagens inteiras são caracterização localizada, não estimativas populacionais; não há intervalo ou precisão estatística inventados.",
+      "anchors": [
+        {
+          "ref": "W2"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "RDF é definido no próprio primeiro uso08 e na notaN; classe/grupo/caderno/componente foram apresentados08–10 e concretizados12; funcional e normalizado são explicitamente distinguidos11.",
+      "anchors": [
+        {
+          "ref": "W2"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F13",
+      "status": "PASS",
+      "reason": "Ilustrações INHI/INEL e fala11 explicam função dos grupos e componentes; não se exige identificar siglas de instalação sem rótulos por extenso.",
+      "anchors": [
+        {
+          "ref": "W2"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F14",
+      "status": "PASS",
+      "reason": "As parcelas definição, entrega e estatísticas estão em telas08/09/11 diferentes; o parágrafo representa proposições únicas e mantém cada ressalva contígua ao total correspondente.",
+      "anchors": [
+        {
+          "ref": "W2"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F15",
+      "status": "PASS",
+      "reason": "A definição RDF é paráfrase curta fiel com créditoW3C; caracterização do artigo e tabela autoral não é apresentada como resultado de W3C.",
+      "anchors": [
+        {
+          "ref": "W2"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Sujeito/predicado/objeto definem representação; esquema09 e exemplo10 mostram relações concretas; consultas e normalização são reconstruídas08/12/16, não apenas nomeadasGraphDB.",
+      "anchors": [
+        {
+          "ref": "W2"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F17",
+      "status": "PASS",
+      "reason": "Representação implementada e números publicados são executados/relatados, enquanto adoção externa/economia são explicitamente não demonstradas.",
+      "anchors": [
+        {
+          "ref": "W2"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F18",
+      "status": "PASS",
+      "reason": "Concordância de classes/grupos/componentes e notação brasileira3174→3.174 foram examinadas; “não são grupos normalizados” preserva distinção terminológica.",
+      "anchors": [
+        {
+          "ref": "W2"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F19",
+      "status": "PASS",
+      "reason": "As contagens caracterizam o universo e não são métrica de acerto;500 segue componentes distintos usados pelos serviços selecionados, sem chamar integridade de fidelidade técnica.",
+      "anchors": [
+        {
+          "ref": "W2"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F20",
+      "status": "PASS",
+      "reason": "Negativas limitam a evidência: não certificam adoção, economia, todoSINAPI ou recontagem atual; tabela da dissertação mostra que convenções não são intercambiáveis.",
+      "anchors": [
+        {
+          "ref": "W2"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F21",
+      "status": "PASS",
+      "reason": "DefiniçãoW3C tem citação e suporte primário; relações/contagens são artefato e resultados próprios apoiados em código, artigo e tabela de inspeção.",
+      "anchors": [
+        {
+          "ref": "W2"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F22",
+      "status": "PASS",
+      "reason": "Reabertos título/data/editores e AbstractRDF1.1; errata preservada diz respeito a isomorfismo/IRI e não muda a afirmação restrita de triplas; não é alegada versão mais recente.",
+      "anchors": [
+        {
+          "ref": "W2"
+        }
+      ]
+    },
+    {
+      "unit": "P0003",
+      "criterion": "P01",
+      "status": "PASS",
+      "reason": "Explicar pontuação,ordenação e corte é uma única transformação material com exemplo.",
+      "anchors": [
+        {
+          "ref": "W3"
+        }
+      ]
+    },
+    {
+      "unit": "P0003",
+      "criterion": "P02",
+      "status": "PASS",
+      "reason": "Contagem ordena, critérios secundários desempatam e[:k]limita; caso9+2demonstra exclusão sem inferir compatibilidade.",
+      "anchors": [
+        {
+          "ref": "W3"
+        }
+      ]
+    },
+    {
+      "unit": "P0003",
+      "criterion": "P03",
+      "status": "PASS",
+      "reason": "Define pontuação antes deordem eordem antes decorte; só então mostra empate e prioridadelexical.",
+      "anchors": [
+        {
+          "ref": "W3"
+        }
+      ]
+    },
+    {
+      "unit": "P0003",
+      "criterion": "P04",
+      "status": "PASS",
+      "reason": "Termos código/ramo retornam para distinguir ordemlocal/global, não para repetir descrição do objeto.",
+      "anchors": [
+        {
+          "ref": "W3"
+        }
+      ]
+    },
+    {
+      "unit": "P0003",
+      "criterion": "P05",
+      "status": "PASS",
+      "reason": "Grupo pertence ao método16; não é resultado empírico de frequência deempates.",
+      "anchors": [
+        {
+          "ref": "W3"
+        }
+      ]
+    },
+    {
+      "unit": "P0003",
+      "criterion": "P06",
+      "status": "PASS",
+      "reason": "Nove+dois está identificado como sintético, com mesmas condições nas duas ordens; não é ranking observado.",
+      "anchors": [
+        {
+          "ref": "W3"
+        }
+      ]
+    },
+    {
+      "unit": "P0003",
+      "criterion": "P07",
+      "status": "PASS",
+      "reason": "Todos os critérios se aplicam a candidatos deduplicados; local/global e k/Knão são confundidos.",
+      "anchors": [
+        {
+          "ref": "W3"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F01",
+      "status": "PASS",
+      "reason": "Inventariados contagem por predicado, zero permitido, ordem local, deduplicação/ordem global, primeiro ramo, corte estrito, exemplo sintético e limite de compatibilidade.",
+      "anchors": [
+        {
+          "ref": "W3"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F02",
+      "status": "PASS",
+      "reason": "Cada busca e união têm operações identificadas; “o código apareceu” refere-se ao código do candidato e sua primeira ramificação, não ao ramo de maior escore.",
+      "anchors": [
+        {
+          "ref": "W3"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F03",
+      "status": "PASS",
+      "reason": "Escore é número de predicados coincidentes, não confiança; “texto” determina ordem lexical dos códigos; “compatibilidade técnica” não é inferida do desempate.",
+      "anchors": [
+        {
+          "ref": "W3"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F04",
+      "status": "PASS",
+      "reason": "“sua prioridade” retoma os candidatos100854/89714 do exemplo; “o corte” retoma a lista global emk, não o limiteKde respostas.",
+      "anchors": [
+        {
+          "ref": "W3"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F05",
+      "status": "PASS",
+      "reason": "“todos” aparece negando filtro conjuntivo e zero é permitido porCOALESCE; empate na décima posição não cria décimo primeiro serviço.",
+      "anchors": [
+        {
+          "ref": "W3"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F06",
+      "status": "PASS",
+      "reason": "GraphDB scoreblock COUNTDISTINCTpredicado/COALESCE0, sortlocal e PIPE1284–1311/2521–2578 sustentam regras; números do caso são declarados sintéticos.",
+      "anchors": [
+        {
+          "ref": "W3"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F07",
+      "status": "NA",
+      "reason": "Não há método externo emprestado atribuído nesse trecho: descreve implementação e exemplo autorais inspecionados, não uma teoria de ranking importada.",
+      "anchors": [
+        {
+          "ref": "W3"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F08",
+      "status": "PASS",
+      "reason": "Desempate é operação algorítmica examinada no código, sem alegar que causa maior correção semântica ou eficácia da ontologia.",
+      "anchors": [
+        {
+          "ref": "W3"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F09",
+      "status": "PASS",
+      "reason": "Ponto conta predicado distinto coincidente; nove+dois é cenário sintético para uma vaga emk10, sem frequência de empate atribuída ao experimento.",
+      "anchors": [
+        {
+          "ref": "W3"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F10",
+      "status": "PASS",
+      "reason": "A comparação textual100854antes89714 é correta lexicograficamente, não numericamente; ramo anterior precede a chave do código se score e número coincidem.",
+      "anchors": [
+        {
+          "ref": "W3"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F11",
+      "status": "NA",
+      "reason": "Não há inferência estatística nem frequência observada; exemplo condicionado não é apresentado como uma execução histórica.",
+      "anchors": [
+        {
+          "ref": "W3"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Atributos aparecem15, k é definido aqui como limite da lista; código textual é exemplificado, e o ramo/normalização foram apresentados08/12.",
+      "anchors": [
+        {
+          "ref": "W3"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F13",
+      "status": "PASS",
+      "reason": "Não se exige saber o serviço civil correspondente a cada código no exemplo de desempate: são identificadores usados em um cenário sintético explícito.",
+      "anchors": [
+        {
+          "ref": "W3"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F14",
+      "status": "PASS",
+      "reason": "Condições de empate são mantidas: mesmo ramo e mesma quantidade, com escore igual; a mudança para ramo anterior é anunciada e explica inversão.",
+      "anchors": [
+        {
+          "ref": "W3"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F15",
+      "status": "NA",
+      "reason": "Não há paráfrase ou figura de terceiros nessa nova regra; o cálculo ilustrativo é autoral e identificado como sintético.",
+      "anchors": [
+        {
+          "ref": "W3"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Entrada são candidatos comscore/atributos/ramo; operações deduplicar,ordenar,cortar são dadas em ordem e o caso9+2mostra a saída; limites incluem exclusão de alvo empatado.",
+      "anchors": [
+        {
+          "ref": "W3"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F17",
+      "status": "PASS",
+      "reason": "Código atual é descrito como inspeção da implementação e exemplo sintético, sem garantir que snapshot/API históricos não registrados sejam idênticos.",
+      "anchors": [
+        {
+          "ref": "W3"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F18",
+      "status": "PASS",
+      "reason": "Acentos de descrição/código e termos escore/pontuação são consistentes; “décimo primeiro” distingue posição do valor de código.",
+      "anchors": [
+        {
+          "ref": "W3"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F19",
+      "status": "PASS",
+      "reason": "O critério é contagem de coincidências para ordenar candidatos, não Hit@3 nem probabilidade; a fala16 explicita essa distinção.",
+      "anchors": [
+        {
+          "ref": "W3"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F20",
+      "status": "PASS",
+      "reason": "“não inclui automaticamente” é comprovado pelo fatiamento[:limit_candidates], e “não comprova compatibilidade” impede transformar a chave operacional em evidência semântica.",
+      "anchors": [
+        {
+          "ref": "W3"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F21",
+      "status": "PASS",
+      "reason": "Origem é método próprio confrontado no código; cenário nove+dois ésynthetic_example, não dado observado; nenhum crédito de terceiros é ocultado.",
+      "anchors": [
+        {
+          "ref": "W3"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F22",
+      "status": "NA",
+      "reason": "Nenhuma proposição nova deriva de obra de terceiros; código e exemplo são próprios, sem fonte externa a certificar.",
+      "anchors": [
+        {
+          "ref": "W3"
+        }
+      ]
+    },
+    {
+      "unit": "P0004",
+      "criterion": "P01",
+      "status": "PASS",
+      "reason": "Documentar modelos e fronteiras de configuração é a função dominante, com distinção entre relato e registros.",
+      "anchors": [
+        {
+          "ref": "W4"
+        }
+      ]
+    },
+    {
+      "unit": "P0004",
+      "criterion": "P02",
+      "status": "PASS",
+      "reason": "Artigo dá escolha/temperatura; registros dão parâmetros adicionais; ausência documental impede preencher janela/versão por memória.",
+      "anchors": [
+        {
+          "ref": "W4"
+        }
+      ]
+    },
+    {
+      "unit": "P0004",
+      "criterion": "P03",
+      "status": "PASS",
+      "reason": "IDs e papéis precedem parâmetros; limitesdecontexto/saída vêm depois para delimitar o que se sabe.",
+      "anchors": [
+        {
+          "ref": "W4"
+        }
+      ]
+    },
+    {
+      "unit": "P0004",
+      "criterion": "P04",
+      "status": "PASS",
+      "reason": "Temperatura retoma protocolo23por servir de ficha22; não é novo experimento ou recontagem de resultados.",
+      "anchors": [
+        {
+          "ref": "W4"
+        }
+      ]
+    },
+    {
+      "unit": "P0004",
+      "criterion": "P05",
+      "status": "PASS",
+      "reason": "Telaéconfiguração experimental, não propaganda de modelos nem fundamentação completa de redes neurais.",
+      "anchors": [
+        {
+          "ref": "W4"
+        }
+      ]
+    },
+    {
+      "unit": "P0004",
+      "criterion": "P06",
+      "status": "PASS",
+      "reason": "1024éconfigurada e lowéregistrado; ressalvas de nãoinformação não se tornam propriedades atuais do provedor.",
+      "anchors": [
+        {
+          "ref": "W4"
+        }
+      ]
+    },
+    {
+      "unit": "P0004",
+      "criterion": "P07",
+      "status": "PASS",
+      "reason": "Modelos e estratégia são os mesmos nas12condições; embeddings eLLMs não trocam parâmetros ou universo.",
+      "anchors": [
+        {
+          "ref": "W4"
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F01",
+      "status": "PASS",
+      "reason": "Identificados modelos e justificativa publicada, temperatura/saída estruturada, complementos históricoslow/Ollama/1024, recursos denso/lexical e limites de relato de contexto/saída/versão.",
+      "anchors": [
+        {
+          "ref": "W4"
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F02",
+      "status": "PASS",
+      "reason": "LLMs são os sujeitos de temperatura/saída; dimensão se refere apenas à configuração densa; cosseno é da coleção eBM25da recuperação lexical, não de ambos osLLMs.",
+      "anchors": [
+        {
+          "ref": "W4"
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F03",
+      "status": "PASS",
+      "reason": "“orientada a custo” reproduz motivo reportado, não preço comparado;1024é dimensão configurada e não vetor observado;low é parâmetro, não quantidade de tokens garantida.",
+      "anchors": [
+        {
+          "ref": "W4"
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F04",
+      "status": "PASS",
+      "reason": "“esses valores ou razões” retoma janelacontexto/limites e justificativa específica ausentes; “enquanto” distingue extra de registros e configuração no código.",
+      "anchors": [
+        {
+          "ref": "W4"
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F05",
+      "status": "PASS",
+      "reason": "Saídas estruturadas são condicionadas a suporte; ausência é limitada ao artigo/registros consultados, sem alegar que os provedores não tenham limites.",
+      "anchors": [
+        {
+          "ref": "W4"
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F06",
+      "status": "PASS",
+      "reason": "Artigo133/144/146 documenta IDs/temperatura/estrutura/motivo; registros dos quatro paresmodelométodo k15 mostramlow/Ollama/1024, confirmados nos4248registros12condições; factory eQdrant sustentam contrato.",
+      "anchors": [
+        {
+          "ref": "W4"
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F07",
+      "status": "NA",
+      "reason": "Relata escolha e configuração do estudo próprio, não capacidades gerais de modelos ou preços de provedores; nenhuma especificação externa atual é importada.",
+      "anchors": [
+        {
+          "ref": "W4"
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F08",
+      "status": "PASS",
+      "reason": "Não se atribui correção a temperatura0 nem ajsonválido; motivo custo é escolha reportada, não efeito causal demonstrado.",
+      "anchors": [
+        {
+          "ref": "W4"
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F09",
+      "status": "PASS",
+      "reason": "0é temperatura;1024é dimensão configurada;0.6bé parte do IDpublicado, não contagem de parâmetros medida; não há janela numérica inventada.",
+      "anchors": [
+        {
+          "ref": "W4"
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F10",
+      "status": "PASS",
+      "reason": "Dois provedores são distintos, mas não se afirma melhor custo/desempenho que alternativas; a escolhaQwen/BM25não ganha justificativa histórica fabricada.",
+      "anchors": [
+        {
+          "ref": "W4"
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F11",
+      "status": "NA",
+      "reason": "Nenhuma estimativa estatística ou certeza de execução determinística é inferida da configuração; o baixo raciocínio registrado não é desempenho.",
+      "anchors": [
+        {
+          "ref": "W4"
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "LLM foi expandido05, baseline17 apresenta busca densa/lexical;22identifica cada papel e sua configuração; limitaçãojanela/saídainforma ausência sem caixa-preta indevida.",
+      "anchors": [
+        {
+          "ref": "W4"
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F13",
+      "status": "PASS",
+      "reason": "Não há novo conceito de EngenhariaCivil pressuposto; os modelos são vinculados às tarefas já explicadas e não ao conhecimento privado do autor.",
+      "anchors": [
+        {
+          "ref": "W4"
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F14",
+      "status": "PASS",
+      "reason": "Tela22usa tabela por função e fala separa artigo/registros/ausências; parágrafo auditável junta a mesma informação sem misturar parâmetros dos quatro recursos.",
+      "anchors": [
+        {
+          "ref": "W4"
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F15",
+      "status": "NA",
+      "reason": "Os identificadores e parâmetros são método próprio registrado; não se copia especificação externa de capacidades ou arquitetura.",
+      "anchors": [
+        {
+          "ref": "W4"
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Factory passa temperatura e overridelow ao cliente; baseline codifica denso eQdrant geraBM25; função de cada recurso já foi reconstruída17; internos do provedor permanecem delimitados.",
+      "anchors": [
+        {
+          "ref": "W4"
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F17",
+      "status": "PASS",
+      "reason": "Configuração efetivamente preservada é distinguida de cadastro mutável atual e documentação consultada; janela/versão não documentadas não são narradas como executadas.",
+      "anchors": [
+        {
+          "ref": "W4"
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F18",
+      "status": "PASS",
+      "reason": "Grafia dos IDs éliteral e consistente;1.024usa separador de milhar português, não dimensão fracionária; termos eminglês permanecem identificadores.",
+      "anchors": [
+        {
+          "ref": "W4"
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F19",
+      "status": "NA",
+      "reason": "Não se introduz medida de desempenho ou critério de sucesso; temperatura/dimensão são parâmetros.",
+      "anchors": [
+        {
+          "ref": "W4"
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F20",
+      "status": "PASS",
+      "reason": "A ausência de janelacontexto/limites é do relato consultado; não se afirma inexistência de restrição do modelo nem inexistência universal de justificativa.",
+      "anchors": [
+        {
+          "ref": "W4"
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F21",
+      "status": "PASS",
+      "reason": "Origem é método próprio e configurações dos registros/código; não há alegação externa sobre preço, janela máxima ou vantagem deembedding a exigir fonte atual.",
+      "anchors": [
+        {
+          "ref": "W4"
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F22",
+      "status": "NA",
+      "reason": "Nenhuma característica de catálogo atual de provedor é usada como configuração histórica; IDs/contrato do experimento têm origem própria documentada.",
+      "anchors": [
+        {
+          "ref": "W4"
+        }
+      ]
+    },
+    {
+      "unit": "P0005",
+      "criterion": "P01",
+      "status": "PASS",
+      "reason": "Interpretar dificuldades eondeinvestigar é a função central, sem reexplicar a sequência como nova execução.",
+      "anchors": [
+        {
+          "ref": "W5"
+        }
+      ]
+    },
+    {
+      "unit": "P0005",
+      "criterion": "P02",
+      "status": "PASS",
+      "reason": "Dados qualitativos do artigo motivam investigação; estados observáveis orientam etapas, não causainterna.",
+      "anchors": [
+        {
+          "ref": "W5"
+        }
+      ]
+    },
+    {
+      "unit": "P0005",
+      "criterion": "P03",
+      "status": "PASS",
+      "reason": "Primeiro expõe dificuldades, depois sinais, depois limites; o gold e as etapas já foram definidos.",
+      "anchors": [
+        {
+          "ref": "W5"
+        }
+      ]
+    },
+    {
+      "unit": "P0005",
+      "criterion": "P04",
+      "status": "PASS",
+      "reason": "A retomada de nomes deetapas serve ao diagnóstico de perda, não a outra apresentação redundante da pipeline.",
+      "anchors": [
+        {
+          "ref": "W5"
+        }
+      ]
+    },
+    {
+      "unit": "P0005",
+      "criterion": "P05",
+      "status": "PASS",
+      "reason": "Grupoédiagnóstico30posterior a métricas/resultados; não relata experimento causal novo.",
+      "anchors": [
+        {
+          "ref": "W5"
+        }
+      ]
+    },
+    {
+      "unit": "P0005",
+      "criterion": "P06",
+      "status": "PASS",
+      "reason": "Ressalvas localdeperda≠causa e semfrequências estão junto da tabela; últimaconsulta limita reconstrução.",
+      "anchors": [
+        {
+          "ref": "W5"
+        }
+      ]
+    },
+    {
+      "unit": "P0005",
+      "criterion": "P07",
+      "status": "PASS",
+      "reason": "Referência multialvo permanece constante entre três sinais; acerto de algum alvo não é exigência de todos os códigos.",
+      "anchors": [
+        {
+          "ref": "W5"
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F01",
+      "status": "PASS",
+      "reason": "Inventariados dificuldades qualitativas do artigo, três estados de perda considerando todos osgold, investigações correspondentes, limites causal/frequência/raciocínio e última consulta preservada.",
+      "anchors": [
+        {
+          "ref": "W5"
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F02",
+      "status": "PASS",
+      "reason": "Artigo relata padrões; diagnóstico compara saídas à referência; registro por ramificação é sujeito da limitação de últimaexpansão, não todo o trace.",
+      "anchors": [
+        {
+          "ref": "W5"
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F03",
+      "status": "PASS",
+      "reason": "“local da perda” é o primeiro estágio sem qualquer alternativa aceitável, não a causa mental do modelo; “frequências” não são mostradas como se contadas.",
+      "anchors": [
+        {
+          "ref": "W5"
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F04",
+      "status": "PASS",
+      "reason": "“essa classificação” retoma os três estados, e “todas” retoma consultas/expansões, não alternativasgold; referentes não trocam motivo e etapa.",
+      "anchors": [
+        {
+          "ref": "W5"
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F05",
+      "status": "PASS",
+      "reason": "“todas as alternativas” define o teste de presença; nenhumramo/nenhumcódigo/nenhumselecionado impede diagnosticar erro apenas porque perdeu um de váriosalvos.",
+      "anchors": [
+        {
+          "ref": "W5"
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F06",
+      "status": "PASS",
+      "reason": "Artigo ErrorPatterns contém descrições insuficientes, atributos, caderno/componente e ambiguidades; PIPE2539–2557 guarda last_sparql_query depois das expansões e avaliador confronta conjuntos.",
+      "anchors": [
+        {
+          "ref": "W5"
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F07",
+      "status": "NA",
+      "reason": "Relato do próprio estudo e inspeção de código próprios, sem atribuir causa externa ou importar uma teoria de erro como resultado observado.",
+      "anchors": [
+        {
+          "ref": "W5"
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F08",
+      "status": "PASS",
+      "reason": "A frase recusa causa comprovada e raciocínio interno; estado intermediário é evidência de disponibilidade/perda, não explicação causal de decisão.",
+      "anchors": [
+        {
+          "ref": "W5"
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F09",
+      "status": "NA",
+      "reason": "Não é apresentada contagem de erros por motivo, proporção ou frequência; a ausência dessas frequências é explícita.",
+      "anchors": [
+        {
+          "ref": "W5"
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F10",
+      "status": "PASS",
+      "reason": "Contraste de três estados mantém a mesma referência multialvo; não há comparação de desempenho por motivo sem dados.",
+      "anchors": [
+        {
+          "ref": "W5"
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F11",
+      "status": "PASS",
+      "reason": "Padrões qualitativos são relatados como tais, sem significância, porcentagens de motivos ou certeza sobre processo mental doLLM.",
+      "anchors": [
+        {
+          "ref": "W5"
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Ramo, atributos, candidatos e seleção foram definidos08/12/16; referência multialvo é concretizada21 e métricas de presença24, antes do diagnóstico30.",
+      "anchors": [
+        {
+          "ref": "W5"
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F13",
+      "status": "PASS",
+      "reason": "Descrições de domínio e erro de atributos já têm exemplos; a tabela transforma os sinais em etapas examináveis sem exigir saber tubulação por conta própria.",
+      "anchors": [
+        {
+          "ref": "W5"
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F14",
+      "status": "PASS",
+      "reason": "As três linhas condicionais distinguem ramo perdido, ramo preservado sem candidato e candidato não selecionado; texto explicita limites em vez de repetir execução.",
+      "anchors": [
+        {
+          "ref": "W5"
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F15",
+      "status": "NA",
+      "reason": "A síntese relata artigo/código próprios e não paráfrase de obra alheia; não se apropria de figura externa.",
+      "anchors": [
+        {
+          "ref": "W5"
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Confrontar cada trace com todas as alternativas determina o primeiro ponto de perda; examina encaminhamento,consulta/ordem/corte e seleção; fonte deconsultaúltimaexpansão delimita a reconstituição.",
+      "anchors": [
+        {
+          "ref": "W5"
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F17",
+      "status": "PASS",
+      "reason": "Diagnóstico é possibilidade de inspeção e relato qualitativo publicado, não novo experimento de causalidade ou classificação independente de todos os erros.",
+      "anchors": [
+        {
+          "ref": "W5"
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F18",
+      "status": "PASS",
+      "reason": "Paralelismo entre nenhumramo, nenhumcódigo e nenhumselecionado e acentos de diagnóstico/ambiguidade conferidos; não há elipse que mude o teste de presença.",
+      "anchors": [
+        {
+          "ref": "W5"
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F19",
+      "status": "PASS",
+      "reason": "O acerto relevante é existência de ao menos um código aceitável, comoHit/Recall; ausência de uma alternativa não basta para declarar perda quando outra persiste.",
+      "anchors": [
+        {
+          "ref": "W5"
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F20",
+      "status": "PASS",
+      "reason": "Ausências são testáveis por conjuntos em cada caso; a ausência de todas asconsultas no registro é limite concreto de armazenamento, não inexistência de outrasexecuções.",
+      "anchors": [
+        {
+          "ref": "W5"
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F21",
+      "status": "PASS",
+      "reason": "Origem é resultado qualitativo próprio e descrição de diagnóstico próprio; propostas de investigação não são apresentadas como frequências medidas ou causaexterna.",
+      "anchors": [
+        {
+          "ref": "W5"
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F22",
+      "status": "NA",
+      "reason": "Não há obra ou material de terceiros novo nessa proposição; artigo, dados e código são do trabalho próprio.",
+      "anchors": [
+        {
+          "ref": "W5"
+        }
+      ]
+    },
+    {
+      "unit": "T0001",
+      "criterion": "T01",
+      "status": "PASS",
+      "reason": "Lacuna de uso do catálogo leva à representação que viabiliza esse uso; nos slides reais07→08→09, o fluxo anuncia a passagem.",
+      "anchors": [
+        {
+          "ref": "PW1"
+        },
+        {
+          "ref": "PW2"
+        }
+      ]
+    },
+    {
+      "unit": "T0001",
+      "criterion": "T02",
+      "status": "PASS",
+      "reason": "Não há “portanto” causal nem inferência de que RDF sozinho resolve o problema; a conexão é proposta de solução material.",
+      "anchors": [
+        {
+          "ref": "PW1"
+        },
+        {
+          "ref": "PW2"
+        }
+      ]
+    },
+    {
+      "unit": "T0001",
+      "criterion": "T03",
+      "status": "PASS",
+      "reason": "Catálogo/entidades07são especificados como serviços/documentos/componentes09e11, sem trocar entitylinking porclassificação.",
+      "anchors": [
+        {
+          "ref": "PW1"
+        },
+        {
+          "ref": "PW2"
+        }
+      ]
+    },
+    {
+      "unit": "T0001",
+      "criterion": "T04",
+      "status": "PASS",
+      "reason": "Limite de recorte07é mantido nas estatísticasINHI/INEL11; o artefato não ganha universalidade.",
+      "anchors": [
+        {
+          "ref": "PW1"
+        },
+        {
+          "ref": "PW2"
+        }
+      ]
+    },
+    {
+      "unit": "T0001",
+      "criterion": "T05",
+      "status": "PASS",
+      "reason": "Avança do problema comparado à organização da base; fala08anuncia primeiroconstrução,depoisuso.",
+      "anchors": [
+        {
+          "ref": "PW1"
+        },
+        {
+          "ref": "PW2"
+        }
+      ]
+    },
+    {
+      "unit": "T0002",
+      "criterion": "T01",
+      "status": "PASS",
+      "reason": "Da representação e recorte passa ao uso operacional de atributos na recuperação16; fala11anuncia essa retomada.",
+      "anchors": [
+        {
+          "ref": "PW2"
+        },
+        {
+          "ref": "PW3"
+        }
+      ]
+    },
+    {
+      "unit": "T0002",
+      "criterion": "T02",
+      "status": "PASS",
+      "reason": "Ponto e vírgula e posição não criam causa: são etapas de exposição, não dedução de desempenho pelos tamanhos do grafo.",
+      "anchors": [
+        {
+          "ref": "PW2"
+        },
+        {
+          "ref": "PW3"
+        }
+      ]
+    },
+    {
+      "unit": "T0002",
+      "criterion": "T03",
+      "status": "PASS",
+      "reason": "Componentes e atributos11mantêm identidade no ramo/score16; grupo funcional não é renomeado família normalizada.",
+      "anchors": [
+        {
+          "ref": "PW2"
+        },
+        {
+          "ref": "PW3"
+        }
+      ]
+    },
+    {
+      "unit": "T0002",
+      "criterion": "T04",
+      "status": "PASS",
+      "reason": "Contagens publicadas continuam caracterização; números do empate16sãoexplicitamente sintéticos, não estatísticas do recorte.",
+      "anchors": [
+        {
+          "ref": "PW2"
+        },
+        {
+          "ref": "PW3"
+        }
+      ]
+    },
+    {
+      "unit": "T0002",
+      "criterion": "T05",
+      "status": "PASS",
+      "reason": "Base11→exemplo12opcional→atributos15opcional→recuperação16tem percurso explícito; não se exige a tabela decontagens como prova de pontuação.",
+      "anchors": [
+        {
+          "ref": "PW2"
+        },
+        {
+          "ref": "PW3"
+        }
+      ]
+    },
+    {
+      "unit": "T0003",
+      "criterion": "T01",
+      "status": "PASS",
+      "reason": "Do método de candidatos16passa-se à configuração dos modelos22, com baseline/dados/gold17–21jáinterpostos e conferidos.",
+      "anchors": [
+        {
+          "ref": "PW3"
+        },
+        {
+          "ref": "PW4"
+        }
+      ]
+    },
+    {
+      "unit": "T0003",
+      "criterion": "T02",
+      "status": "PASS",
+      "reason": "Nenhuma vantagem ou causalidade é inferida do corte; o próximo grupo apenas documenta recursos do experimento.",
+      "anchors": [
+        {
+          "ref": "PW3"
+        },
+        {
+          "ref": "PW4"
+        }
+      ]
+    },
+    {
+      "unit": "T0003",
+      "criterion": "T03",
+      "status": "PASS",
+      "reason": "k continua limite de candidatos, modeloLLMcontinua interpretação/seleção eQwen/BM25ficamno comparador, não no scoredeatributos.",
+      "anchors": [
+        {
+          "ref": "PW3"
+        },
+        {
+          "ref": "PW4"
+        }
+      ]
+    },
+    {
+      "unit": "T0003",
+      "criterion": "T04",
+      "status": "PASS",
+      "reason": "Exemplo sintético16não vira resultado executado22; registros são identificados como parâmetros preservados.",
+      "anchors": [
+        {
+          "ref": "PW3"
+        },
+        {
+          "ref": "PW4"
+        }
+      ]
+    },
+    {
+      "unit": "T0003",
+      "criterion": "T05",
+      "status": "PASS",
+      "reason": "Mudança para avaliação é anunciada nas seções e após gold21; não há salto de tasksem alvo deavaliação.",
+      "anchors": [
+        {
+          "ref": "PW3"
+        },
+        {
+          "ref": "PW4"
+        }
+      ]
+    },
+    {
+      "unit": "T0004",
+      "criterion": "T01",
+      "status": "PASS",
+      "reason": "Configuração22/23estabelece condições; resultados24–29fornecem bases antes de30investigar falhas.",
+      "anchors": [
+        {
+          "ref": "PW4"
+        },
+        {
+          "ref": "PW5"
+        }
+      ]
+    },
+    {
+      "unit": "T0004",
+      "criterion": "T02",
+      "status": "PASS",
+      "reason": "Não há conectivo que transforme configuraçãolow outemperatura0em causadeerro;30separa local ecausa.",
+      "anchors": [
+        {
+          "ref": "PW4"
+        },
+        {
+          "ref": "PW5"
+        }
+      ]
+    },
+    {
+      "unit": "T0004",
+      "criterion": "T03",
+      "status": "PASS",
+      "reason": "LLM/seleção e listas mantêm os mesmos papéis; condições experimentais não são substituídas por novas configurações no diagnóstico.",
+      "anchors": [
+        {
+          "ref": "PW4"
+        },
+        {
+          "ref": "PW5"
+        }
+      ]
+    },
+    {
+      "unit": "T0004",
+      "criterion": "T04",
+      "status": "PASS",
+      "reason": "Ausências documentais22permanecem limitações; categorias qualitativas30não viram frequências ou prova causal.",
+      "anchors": [
+        {
+          "ref": "PW4"
+        },
+        {
+          "ref": "PW5"
+        }
+      ]
+    },
+    {
+      "unit": "T0004",
+      "criterion": "T05",
+      "status": "PASS",
+      "reason": "Diagnóstico vem depois de metricas/resultados;31consumoé anunciado como continuação dos custos de observabilidade.",
+      "anchors": [
+        {
+          "ref": "PW4"
+        },
+        {
+          "ref": "PW5"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D01",
+      "status": "NA",
+      "reason": "Fragmento dos deltas07/08/09/11/16/22/30; não certifica título, resumo ou conclusão externos à representação.",
+      "anchors": [
+        {
+          "ref": "W1"
+        },
+        {
+          "ref": "W2"
+        },
+        {
+          "ref": "W3"
+        },
+        {
+          "ref": "W4"
+        },
+        {
+          "ref": "W5"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D02",
+      "status": "PASS",
+      "reason": "Conferidos3174/35/307/133/1227publicados,2/12/500dorecorte,low/1024registrados eordem de ranking; original/normalizado e k/Kpermanecem distintos.",
+      "anchors": [
+        {
+          "ref": "W1"
+        },
+        {
+          "ref": "W2"
+        },
+        {
+          "ref": "W3"
+        },
+        {
+          "ref": "W4"
+        },
+        {
+          "ref": "W5"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D03",
+      "status": "PASS",
+      "reason": "Lacuna apresentada07tem método08/12/16ealvo de avaliação21/24; contribuição do grafo09é implementada, não promessa de adoção.",
+      "anchors": [
+        {
+          "ref": "W1"
+        },
+        {
+          "ref": "W2"
+        },
+        {
+          "ref": "W3"
+        },
+        {
+          "ref": "W4"
+        },
+        {
+          "ref": "W5"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D04",
+      "status": "PASS",
+      "reason": "Reuso dos abstracts/docW3C tem crédito e fontes locais primárias; artigo/artefato são próprios; não se inventa adoção, treinamento, licenciamento ouexperimento novo.",
+      "anchors": [
+        {
+          "ref": "W1"
+        },
+        {
+          "ref": "W2"
+        },
+        {
+          "ref": "W3"
+        },
+        {
+          "ref": "W4"
+        },
+        {
+          "ref": "W5"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D05",
+      "status": "PASS",
+      "reason": "Preservadas ausências decontexto/versão, limitações da contagem e do trace; erros qualitativos e possibilidade de excluir alvogoldno corte não são ocultados.",
+      "anchors": [
+        {
+          "ref": "W1"
+        },
+        {
+          "ref": "W2"
+        },
+        {
+          "ref": "W3"
+        },
+        {
+          "ref": "W4"
+        },
+        {
+          "ref": "W5"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D06",
+      "status": "PASS",
+      "reason": "Mecanismos confrontados no código: scoreDISTINCTpredicado,COALESCE0,sortlocal/global,primeiroramo,corte,overrideLLM eúltimaconsulta. Não se certifica reexecução completa neminternos do provedor.",
+      "anchors": [
+        {
+          "ref": "W1"
+        },
+        {
+          "ref": "W2"
+        },
+        {
+          "ref": "W3"
+        },
+        {
+          "ref": "W4"
+        },
+        {
+          "ref": "W5"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D07",
+      "status": "PASS",
+      "reason": "SomenteGatto2025,Sousa2025eW3C2014são externos novos; cabeçalhos/abstracts,registrosprimários,bibliografia eestado das versões reabertos e reconciliados.",
+      "anchors": [
+        {
+          "ref": "W1"
+        },
+        {
+          "ref": "W2"
+        },
+        {
+          "ref": "W3"
+        },
+        {
+          "ref": "W4"
+        },
+        {
+          "ref": "W5"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D08",
+      "status": "PASS",
+      "reason": "Consulta restrita a apresentaçãoENIAC,fontes primárias preservadas,artigo e artefatos/códigoautorizados; sem mudanças em artigo/dissertação/experimentos/completa.",
+      "anchors": [
+        {
+          "ref": "W1"
+        },
+        {
+          "ref": "W2"
+        },
+        {
+          "ref": "W3"
+        },
+        {
+          "ref": "W4"
+        },
+        {
+          "ref": "W5"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D09",
+      "status": "PASS",
+      "reason": "LeitorCSrecebe domínio03/04,EL/LLM05,fluxo08,RDFdefinido08,ontologia09eexemplos; contagens11e modelconfig22não dependem de conhecimento civil privado.",
+      "anchors": [
+        {
+          "ref": "W1"
+        },
+        {
+          "ref": "W2"
+        },
+        {
+          "ref": "W3"
+        },
+        {
+          "ref": "W4"
+        },
+        {
+          "ref": "W5"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D10",
+      "status": "PASS",
+      "reason": "Cinco grupos únicos foram comparados a telas/N/oral atuais e vizinhos reais; não se promove essa cobertura ao deck39inteiro nem ao PDF aindaaexportar.",
+      "anchors": [
+        {
+          "ref": "W1"
+        },
+        {
+          "ref": "W2"
+        },
+        {
+          "ref": "W3"
+        },
+        {
+          "ref": "W4"
+        },
+        {
+          "ref": "W5"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D11",
+      "status": "PASS",
+      "reason": "Três referências têm título/autoria/ano/DOIouversão conferidos; fonte de conteúdo e metadados são distintas, ecrédito está na mesmafrase externa; bibliografia existe no deck.",
+      "anchors": [
+        {
+          "ref": "W1"
+        },
+        {
+          "ref": "W2"
+        },
+        {
+          "ref": "W3"
+        },
+        {
+          "ref": "W4"
+        },
+        {
+          "ref": "W5"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D12",
+      "status": "PASS",
+      "reason": "As seis etapas são registradas por checkpoint após os exames reais; nenhuma necessidade de download está aberta, ausências documentais são delimitadas sem valoresfabricados.",
+      "anchors": [
+        {
+          "ref": "W1"
+        },
+        {
+          "ref": "W2"
+        },
+        {
+          "ref": "W3"
+        },
+        {
+          "ref": "W4"
+        },
+        {
+          "ref": "W5"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D13",
+      "status": "PASS",
+      "reason": "Concentração é apropriada ao escopo: Gatto/Sousasustentam somente seus próprios objetivos; W3CdefineRDF; código/artigo sustentam artefato próprio. Não se alega consenso ou inexistência geral com esses três apoios.",
+      "anchors": [
+        {
+          "ref": "W1"
+        },
+        {
+          "ref": "W2"
+        },
+        {
+          "ref": "W3"
+        },
+        {
+          "ref": "W4"
+        },
+        {
+          "ref": "W5"
+        }
+      ]
+    },
+    {
+      "unit": "G0001",
+      "criterion": "G01",
+      "status": "PASS",
+      "reason": "Os cinco grupos têm função comum de esclarecer entrega/mecanismos/configuração/diagnóstico, mantendo limites; não se contradizem contagens, outputs ou natureza das evidências.",
+      "anchors": [
+        {
+          "ref": "W1"
+        },
+        {
+          "ref": "W2"
+        },
+        {
+          "ref": "W3"
+        },
+        {
+          "ref": "W4"
+        },
+        {
+          "ref": "W5"
+        }
+      ]
+    },
+    {
+      "unit": "G0001",
+      "criterion": "G02",
+      "status": "PASS",
+      "reason": "Deltas autorizados preservam artigo/dados/resultados e apenas explicitam gap, RDF,stats,desempate,configuração eperdas; ausências não são completadas por invenção.",
+      "anchors": [
+        {
+          "ref": "W1"
+        },
+        {
+          "ref": "W2"
+        },
+        {
+          "ref": "W3"
+        },
+        {
+          "ref": "W4"
+        },
+        {
+          "ref": "W5"
+        }
+      ]
+    },
+    {
+      "unit": "G0001",
+      "criterion": "G03",
+      "status": "PASS",
+      "reason": "Fronteiras reais06/07/08/09/10/11/12,13/14/15/16/17,21/22/23e29/30/31conferidas no deck/roteiro; a representação não declara que esses cinco parágrafos são consecutivos na fala.",
+      "anchors": [
+        {
+          "ref": "W1"
+        },
+        {
+          "ref": "W2"
+        },
+        {
+          "ref": "W3"
+        },
+        {
+          "ref": "W4"
+        },
+        {
+          "ref": "W5"
+        }
+      ]
+    }
+  ],
+  "risk_reviews": [
+    {
+      "id": "R0001",
+      "status": "PASS",
+      "reason": "“todos” nega filtro conjuntivo: requested_pairs fica emOPTIONALcomCOALESCE0; candidatos não precisam satisfazer todosospredicados.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "Cada predicado de atributo correspondente soma um ponto e zero é permitido, sem tornar todos os pares filtros obrigatórios; cada busca local ordena por escore decrescente, código textual e descrição, enquanto a união global deduplica códigos e ordena por escore, quantidade de atributos correspondentes, primeira posição de ramo em que o código apareceu, código textual e descrição, antes do corte estrito em k; com nove candidatos de escore maior e dois empatados no mesmo ramo e na mesma quantidade de coincidências, 100854 antecede 89714 como texto, mas um ramo anterior pode inverter sua prioridade, em um exemplo sintético, não ranking observado; o corte não inclui automaticamente o décimo primeiro empatado, e desempate operacional não comprova maior compatibilidade técnica."
+        }
+      ]
+    },
+    {
+      "id": "R0002",
+      "status": "PASS",
+      "reason": "“comprova” está sob negação: desempate de ramo/código não demonstra compatibilidade técnica, sem alegação causal positiva.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "Cada predicado de atributo correspondente soma um ponto e zero é permitido, sem tornar todos os pares filtros obrigatórios; cada busca local ordena por escore decrescente, código textual e descrição, enquanto a união global deduplica códigos e ordena por escore, quantidade de atributos correspondentes, primeira posição de ramo em que o código apareceu, código textual e descrição, antes do corte estrito em k; com nove candidatos de escore maior e dois empatados no mesmo ramo e na mesma quantidade de coincidências, 100854 antecede 89714 como texto, mas um ramo anterior pode inverter sua prioridade, em um exemplo sintético, não ranking observado; o corte não inclui automaticamente o décimo primeiro empatado, e desempate operacional não comprova maior compatibilidade técnica."
+        }
+      ]
+    },
+    {
+      "id": "R0003",
+      "status": "PASS",
+      "reason": "“causa” está em limite explícito: local de perda é observável, mas não prova causa nem raciocínio interno.",
+      "anchors": [
+        {
+          "unit": "F0005",
+          "quote": "O artigo relata descrições pouco específicas, atributos ausentes ou divergentes, confusões de caderno ou componente e ambiguidades entre serviços semelhantes; o diagnóstico confronta as saídas com todas as alternativas de referência, distinguindo nenhum ramo compatível preservado, ramo compatível sem código aceitável na lista e código aceitável oferecido mas nenhum selecionado; essa classificação orienta examinar encaminhamento, atributos e consulta, ordenação/corte ou seleção final, sem repetir a pipeline como outro experimento, apresentar frequências por motivo ou confundir local de perda com causa comprovada e raciocínio interno; por ramificação, o registro de consulta preserva a última expansão, não necessariamente todas."
+        }
+      ]
+    }
+  ],
+  "profile_overrides": {
+    "audience": "Pesquisadores de Ciência da Computação no ENIAC, sem pressupor Engenharia Civil",
+    "reader_context": {
+      "assumed_knowledge": [
+        "Fundamentos de Ciência da Computação"
+      ],
+      "not_assumed": [
+        "Engenharia Civil",
+        "Orçamentação de obras",
+        "SINAPI e seus catálogos e cadernos técnicos"
+      ],
+      "explanation_policy": "Definir os conceitos da construção civil antes de depender deles; explicar objeto, função, relações e consequência para a pesquisa. Não tratar familiaridade com Computação como domínio automático de toda técnica especializada."
+    }
+  },
+  "references": [
+    {
+      "id": "DELTA_GATTO2025",
+      "citation_key": "Gatto et al., 2025",
+      "identity": {
+        "title": "Towards Automation in Cost Estimation: LLM-based Methodology for Classifying and Extracting Cost Data from Tender Documents",
+        "author": "Gatto",
+        "year": "2025",
+        "identifier": "10.35490/ec3.2025.370"
+      },
+      "entry": {
+        "source": "DELTA_BIB",
+        "quote": "GATTO, Chiara; MIRARCHI, Claudio; PAVAN, Alberto. Towards Automation in Cost Estimation: LLM-based Methodology for Classifying and Extracting Cost Data from Tender Documents. European Conference on Computing in Construction, 2025. [DOI: 10.35490/EC3.2025.370](https://doi.org/10.35490/EC3.2025.370)."
+      },
+      "verification": {
+        "status": "PASS",
+        "reason": "Reexame neste lote: DOI, título, três autores e2025 reconciliados entre Crossref, páginaEC3 e cabeçalho original. O depósito duplica nome em given/family; a entrada usa os três nomes uma vez, como na publicação.",
+        "anchor": {
+          "source": "DELTA_GATTO_META",
+          "quote": "Towards Automation in Cost Estimation: LLM-based Methodology for Classifying and Extracting Cost Data from Tender Documents"
+        }
+      },
+      "publication_status": {
+        "status": "PASS",
+        "state": "checked_no_notice",
+        "reason": "Reabertas as representações preservadas neste lote: Examinados o registroCrossref consultado em18/10/2026, sem relações de atualização, e a página primáriaEC3 preservada. Não há aviso de correção/retratação nessas representações consultadas; não se garante ausência universal nem outra versão não lida.",
+        "anchor": {
+          "source": "DELTA_GATTO_PAGE",
+          "quote": "DOI: 10.35490/EC3.2025.370"
+        }
+      },
+      "consulted_sources": [
+        "DELTA_GATTO"
+      ]
+    },
+    {
+      "id": "DELTA_SOUSA2025",
+      "citation_key": "Sousa et al., 2025",
+      "identity": {
+        "title": "Portuguese Construction Dataset for AI BOQ Text Extraction and Synthetic Data Augmentation Using LLMs",
+        "author": "Sousa",
+        "year": "2025",
+        "identifier": "10.35490/ec3.2025.454"
+      },
+      "entry": {
+        "source": "DELTA_BIB",
+        "quote": "SOUSA, Luís Jacques de; MARTINS, João Poças; SANHUDO, Luís; SILVA, João Miguel. Portuguese Construction Dataset for AI: BOQ Text Extraction and Synthetic Data Augmentation Using LLMs. European Conference on Computing in Construction, 2025. [DOI: 10.35490/EC3.2025.454](https://doi.org/10.35490/EC3.2025.454)."
+      },
+      "verification": {
+        "status": "PASS",
+        "reason": "Reexame neste lote: DOI, ano2025 e quatro autores reconciliados entre Crossref, páginaEC3 e cabeçalho. Dois-pontos após AI constam no original; metadados o omitem, sem mudança de identidade. Nomes completos usados uma vez, sem duplicação given/family do depósito.",
+        "anchor": {
+          "source": "DELTA_SOUSA_META",
+          "quote": "Portuguese Construction Dataset for AI BOQ Text Extraction and Synthetic Data Augmentation Using LLMs"
+        }
+      },
+      "publication_status": {
+        "status": "PASS",
+        "state": "checked_no_notice",
+        "reason": "Reabertas as representações preservadas neste lote: Examinados o registroCrossref consultado em18/10/2026, sem relações de atualização, e a página primáriaEC3 preservada. Não há aviso de correção/retratação nessas representações consultadas; não se garante ausência universal nem outra versão não lida. O resumo da página diz No datasets, enquanto o PDF diz Few; a apresentação não usa essa alegação e toma o PDF como suporte.",
+        "anchor": {
+          "source": "DELTA_SOUSA_PAGE",
+          "quote": "DOI: 10.35490/EC3.2025.454"
+        }
+      },
+      "consulted_sources": [
+        "DELTA_SOUSA"
+      ]
+    },
+    {
+      "id": "DELTA_RDF2014",
+      "citation_key": "W3C, 2014",
+      "identity": {
+        "title": "RDF 1.1 Concepts and Abstract Syntax",
+        "author": "Cyganiak",
+        "year": "2014",
+        "identifier": "REC-rdf11-concepts-20140225"
+      },
+      "entry": {
+        "source": "DELTA_BIB",
+        "quote": "W3C. [RDF 1.1 Concepts and Abstract Syntax](https://www.w3.org/TR/2014/REC-rdf11-concepts-20140225/). Editores: Richard Cyganiak, David Wood e Markus Lanthaler. W3C Recommendation, 25 fev. 2014."
+      },
+      "verification": {
+        "status": "PASS",
+        "reason": "Reexame neste lote: Título, três editores, Recommendation de25/02/2014 e identificador da versão conferidos no cabeçalho W3C e na entrada.",
+        "anchor": {
+          "source": "DELTA_RDFMETA",
+          "quote": "RDF 1.1 Concepts and Abstract Syntax\nRDF 1.1 Concepts and Abstract Syntax\nW3C\nRecommendation\n25 February 2014\nThis version:\nhttp://www.w3.org/TR/2014/REC-rdf11-concepts-20140225/\nLatest published version:\nhttp://www.w3.org/TR/rdf11-concepts/\nPrevious version:\nhttp://www.w3.org/TR/2014/PR-rdf11-concepts-20140109/\nPrevious Recommendation:\nhttp://www.w3.org/TR/rdf10-concepts/\nEditors:\nRichard Cyganiak\n,\nDERI, NUI Galway\nDavid Wood\n,\n3 Round Stones\nMarkus Lanthaler\n,\nGraz University of Technology"
+        }
+      },
+      "publication_status": {
+        "status": "PASS",
+        "state": "checked_no_notice",
+        "reason": "Reabertas as representações preservadas neste lote: Cabeçalho datado e errata oficial preservada foram reabertos. Avisos sobre isomorfismo de datasets, terminologia IRI e referências não alteram a definição de tripla aqui usada; não se declara RDF1.1 como versão mais recente nem ausência geral de errata.",
+        "anchor": {
+          "source": "DELTA_RDFERR",
+          "quote": "Error in the Dataset isomorphism definition"
+        }
+      },
+      "consulted_sources": [
+        "DELTA_RDF"
+      ]
+    }
+  ],
+  "source_requests": [],
+  "workflow": {
+    "steps": [
+      {
+        "id": "contract",
+        "status": "DONE",
+        "reason": "Retomada contextual delimitada: comparados39conteúdos/notas preservados e duas transições organizacionais; fontes materiais inalteradas, sem novas proposições ou pedidos. Reexaminadas definições08–10, recorte11 antes do exemplo12 e recuperação15/16; evidências do exame anterior permanecem pertinentes.",
+        "anchors": [
+          {
+            "unit": "F0001",
+            "quote": "Na comparação delimitada dos trabalhos de custos"
+          },
+          {
+            "unit": "F0002",
+            "quote": "o recorte INHI/INEL tem duas classes SINAPI, doze grupos funcionais e 500 componentes originais usados pelos serviços"
+          },
+          {
+            "unit": "F0003",
+            "quote": "primeira posição de ramo em que o código apareceu, código textual e descrição, antes do corte estrito em k"
+          },
+          {
+            "unit": "F0004",
+            "quote": "janela de contexto e limite de tokens de saída não são informados no artigo"
+          },
+          {
+            "unit": "F0005",
+            "quote": "sem repetir a pipeline como outro experimento, apresentar frequências por motivo ou confundir local de perda com causa comprovada"
+          },
+          {
+            "source": "DELTA_GATTO",
+            "quote": "classifies cost descriptions into a three-level hierarchical taxonomy and extracts relevant information"
+          },
+          {
+            "source": "DELTA_SOUSA",
+            "quote": "from Portuguese public procurement contracts, structured"
+          },
+          {
+            "source": "DELTA_RDF",
+            "quote": "RDF graphs are sets of subject-predicate-object triples,"
+          },
+          {
+            "source": "ART",
+            "quote": "All LLM calls use temperature 0."
+          },
+          {
+            "source": "PIPE",
+            "quote": "-len(item.matched_attributes),"
+          }
+        ],
+        "basis_sha256": "c100c758c4c02b0ce36047b8023510764cc4a1f71e22972735821130fa4cadb5",
+        "recorded_at": "2026-10-20T19:11:51.687218+00:00",
+        "reviewer": "root"
+      },
+      {
+        "id": "draft",
+        "status": "DONE",
+        "reason": "Retomada contextual delimitada: comparados39conteúdos/notas preservados e duas transições organizacionais; fontes materiais inalteradas, sem novas proposições ou pedidos. Reexaminadas definições08–10, recorte11 antes do exemplo12 e recuperação15/16; evidências do exame anterior permanecem pertinentes.",
+        "anchors": [
+          {
+            "unit": "F0001",
+            "quote": "Na comparação delimitada dos trabalhos de custos"
+          },
+          {
+            "unit": "F0002",
+            "quote": "o recorte INHI/INEL tem duas classes SINAPI, doze grupos funcionais e 500 componentes originais usados pelos serviços"
+          },
+          {
+            "unit": "F0003",
+            "quote": "primeira posição de ramo em que o código apareceu, código textual e descrição, antes do corte estrito em k"
+          },
+          {
+            "unit": "F0004",
+            "quote": "janela de contexto e limite de tokens de saída não são informados no artigo"
+          },
+          {
+            "unit": "F0005",
+            "quote": "sem repetir a pipeline como outro experimento, apresentar frequências por motivo ou confundir local de perda com causa comprovada"
+          },
+          {
+            "source": "DELTA_GATTO",
+            "quote": "classifies cost descriptions into a three-level hierarchical taxonomy and extracts relevant information"
+          },
+          {
+            "source": "DELTA_SOUSA",
+            "quote": "from Portuguese public procurement contracts, structured"
+          },
+          {
+            "source": "DELTA_RDF",
+            "quote": "RDF graphs are sets of subject-predicate-object triples,"
+          },
+          {
+            "source": "ART",
+            "quote": "All LLM calls use temperature 0."
+          },
+          {
+            "source": "PIPE",
+            "quote": "-len(item.matched_attributes),"
+          }
+        ],
+        "basis_sha256": "c100c758c4c02b0ce36047b8023510764cc4a1f71e22972735821130fa4cadb5",
+        "recorded_at": "2026-10-20T19:12:08.542654+00:00",
+        "reviewer": "root"
+      },
+      {
+        "id": "initial_review",
+        "status": "DONE",
+        "reason": "Retomada contextual delimitada: comparados39conteúdos/notas preservados e duas transições organizacionais; fontes materiais inalteradas, sem novas proposições ou pedidos. Reexaminadas definições08–10, recorte11 antes do exemplo12 e recuperação15/16; evidências do exame anterior permanecem pertinentes.",
+        "anchors": [
+          {
+            "unit": "F0001",
+            "quote": "Na comparação delimitada dos trabalhos de custos"
+          },
+          {
+            "unit": "F0002",
+            "quote": "o recorte INHI/INEL tem duas classes SINAPI, doze grupos funcionais e 500 componentes originais usados pelos serviços"
+          },
+          {
+            "unit": "F0003",
+            "quote": "primeira posição de ramo em que o código apareceu, código textual e descrição, antes do corte estrito em k"
+          },
+          {
+            "unit": "F0004",
+            "quote": "janela de contexto e limite de tokens de saída não são informados no artigo"
+          },
+          {
+            "unit": "F0005",
+            "quote": "sem repetir a pipeline como outro experimento, apresentar frequências por motivo ou confundir local de perda com causa comprovada"
+          },
+          {
+            "source": "DELTA_GATTO",
+            "quote": "classifies cost descriptions into a three-level hierarchical taxonomy and extracts relevant information"
+          },
+          {
+            "source": "DELTA_SOUSA",
+            "quote": "from Portuguese public procurement contracts, structured"
+          },
+          {
+            "source": "DELTA_RDF",
+            "quote": "RDF graphs are sets of subject-predicate-object triples,"
+          },
+          {
+            "source": "ART",
+            "quote": "All LLM calls use temperature 0."
+          },
+          {
+            "source": "PIPE",
+            "quote": "-len(item.matched_attributes),"
+          }
+        ],
+        "basis_sha256": "408caee83c8b2e1f216d0982bb54bc0344d8d25214ab5356bb6cf0281dafa986",
+        "recorded_at": "2026-10-20T19:12:08.612207+00:00",
+        "reviewer": "root"
+      },
+      {
+        "id": "source_search",
+        "status": "DONE",
+        "reason": "Retomada contextual delimitada: comparados39conteúdos/notas preservados e duas transições organizacionais; fontes materiais inalteradas, sem novas proposições ou pedidos. Reexaminadas definições08–10, recorte11 antes do exemplo12 e recuperação15/16; evidências do exame anterior permanecem pertinentes.",
+        "anchors": [
+          {
+            "unit": "F0001",
+            "quote": "Na comparação delimitada dos trabalhos de custos"
+          },
+          {
+            "unit": "F0002",
+            "quote": "o recorte INHI/INEL tem duas classes SINAPI, doze grupos funcionais e 500 componentes originais usados pelos serviços"
+          },
+          {
+            "unit": "F0003",
+            "quote": "primeira posição de ramo em que o código apareceu, código textual e descrição, antes do corte estrito em k"
+          },
+          {
+            "unit": "F0004",
+            "quote": "janela de contexto e limite de tokens de saída não são informados no artigo"
+          },
+          {
+            "unit": "F0005",
+            "quote": "sem repetir a pipeline como outro experimento, apresentar frequências por motivo ou confundir local de perda com causa comprovada"
+          },
+          {
+            "source": "DELTA_GATTO",
+            "quote": "classifies cost descriptions into a three-level hierarchical taxonomy and extracts relevant information"
+          },
+          {
+            "source": "DELTA_SOUSA",
+            "quote": "from Portuguese public procurement contracts, structured"
+          },
+          {
+            "source": "DELTA_RDF",
+            "quote": "RDF graphs are sets of subject-predicate-object triples,"
+          },
+          {
+            "source": "ART",
+            "quote": "All LLM calls use temperature 0."
+          },
+          {
+            "source": "PIPE",
+            "quote": "-len(item.matched_attributes),"
+          }
+        ],
+        "basis_sha256": "4eb0b566c02fe52faf5fa1de109db3260134e4313218fda5fae1600ce011dc03",
+        "recorded_at": "2026-10-20T19:12:08.671189+00:00",
+        "reviewer": "root"
+      },
+      {
+        "id": "source_validation",
+        "status": "DONE",
+        "reason": "Retomada contextual delimitada: comparados39conteúdos/notas preservados e duas transições organizacionais; fontes materiais inalteradas, sem novas proposições ou pedidos. Reexaminadas definições08–10, recorte11 antes do exemplo12 e recuperação15/16; evidências do exame anterior permanecem pertinentes.",
+        "anchors": [
+          {
+            "unit": "F0001",
+            "quote": "Na comparação delimitada dos trabalhos de custos"
+          },
+          {
+            "unit": "F0002",
+            "quote": "o recorte INHI/INEL tem duas classes SINAPI, doze grupos funcionais e 500 componentes originais usados pelos serviços"
+          },
+          {
+            "unit": "F0003",
+            "quote": "primeira posição de ramo em que o código apareceu, código textual e descrição, antes do corte estrito em k"
+          },
+          {
+            "unit": "F0004",
+            "quote": "janela de contexto e limite de tokens de saída não são informados no artigo"
+          },
+          {
+            "unit": "F0005",
+            "quote": "sem repetir a pipeline como outro experimento, apresentar frequências por motivo ou confundir local de perda com causa comprovada"
+          },
+          {
+            "source": "DELTA_GATTO",
+            "quote": "classifies cost descriptions into a three-level hierarchical taxonomy and extracts relevant information"
+          },
+          {
+            "source": "DELTA_SOUSA",
+            "quote": "from Portuguese public procurement contracts, structured"
+          },
+          {
+            "source": "DELTA_RDF",
+            "quote": "RDF graphs are sets of subject-predicate-object triples,"
+          },
+          {
+            "source": "ART",
+            "quote": "All LLM calls use temperature 0."
+          },
+          {
+            "source": "PIPE",
+            "quote": "-len(item.matched_attributes),"
+          }
+        ],
+        "basis_sha256": "4eb0b566c02fe52faf5fa1de109db3260134e4313218fda5fae1600ce011dc03",
+        "recorded_at": "2026-10-20T19:12:08.727952+00:00",
+        "reviewer": "root"
+      },
+      {
+        "id": "final_review",
+        "status": "DONE",
+        "reason": "Retomada contextual delimitada: comparados39conteúdos/notas preservados e duas transições organizacionais; fontes materiais inalteradas, sem novas proposições ou pedidos. Reexaminadas definições08–10, recorte11 antes do exemplo12 e recuperação15/16; evidências do exame anterior permanecem pertinentes.",
+        "anchors": [
+          {
+            "unit": "F0001",
+            "quote": "Na comparação delimitada dos trabalhos de custos"
+          },
+          {
+            "unit": "F0002",
+            "quote": "o recorte INHI/INEL tem duas classes SINAPI, doze grupos funcionais e 500 componentes originais usados pelos serviços"
+          },
+          {
+            "unit": "F0003",
+            "quote": "primeira posição de ramo em que o código apareceu, código textual e descrição, antes do corte estrito em k"
+          },
+          {
+            "unit": "F0004",
+            "quote": "janela de contexto e limite de tokens de saída não são informados no artigo"
+          },
+          {
+            "unit": "F0005",
+            "quote": "sem repetir a pipeline como outro experimento, apresentar frequências por motivo ou confundir local de perda com causa comprovada"
+          },
+          {
+            "source": "DELTA_GATTO",
+            "quote": "classifies cost descriptions into a three-level hierarchical taxonomy and extracts relevant information"
+          },
+          {
+            "source": "DELTA_SOUSA",
+            "quote": "from Portuguese public procurement contracts, structured"
+          },
+          {
+            "source": "DELTA_RDF",
+            "quote": "RDF graphs are sets of subject-predicate-object triples,"
+          },
+          {
+            "source": "ART",
+            "quote": "All LLM calls use temperature 0."
+          },
+          {
+            "source": "PIPE",
+            "quote": "-len(item.matched_attributes),"
+          }
+        ],
+        "basis_sha256": "191be9320c5d5a95c0c797c7ceb2821a8d8e6d7b598757c3e6ad36bd934400e8",
+        "recorded_at": "2026-10-20T19:12:08.781679+00:00",
+        "reviewer": "root"
+      }
+    ],
+    "history": [
+      {
+        "review_sha256": "9383aa7b4365321217c15a2bf158cc728fdd98f243462665d184c984e5079f85",
+        "document_sha256": "b4ecba69cca0dbe4bd8b4789f84574da1e00cb02be5dbb90a4da169d1c06ac52",
+        "protocol_sha256": "e879ffe4ec49d2503fd61e0a9b03a5637a3fabbd799a1018853f428eaf3c63c6",
+        "claims": {
+          "GMP-F0001-1": {
+            "id": "GMP-F0001-1",
+            "start": 0,
+            "end": 228,
+            "quote": "Na comparação delimitada dos trabalhos de custos, Gatto trata de classificação hierárquica e extração de informações, e Sousa apresenta dados em português para classificação multirrótulo [Gatto et al., 2025; Sousa et al., 2025];",
+            "origin": "external",
+            "mode": "paraphrase",
+            "status": "PASS",
+            "reason": "Dois objetivos positivos dos estudos, sem extrapolar para ausência de matching.",
+            "support": [
+              {
+                "source": "DELTA_GATTO",
+                "quote": "classifies cost descriptions into a three-level hierarchical taxonomy and extracts relevant information",
+                "locator": "Abstract p.1"
+              },
+              {
+                "source": "DELTA_SOUSA",
+                "quote": "from Portuguese public procurement contracts, structured",
+                "locator": "Abstract p.1"
+              },
+              {
+                "source": "DELTA_SOUSA",
+                "quote": "for multilabel classification. Synthetic augmentation",
+                "locator": "Abstract p.1"
+              }
+            ],
+            "citations": [
+              {
+                "reference": "DELTA_GATTO2025",
+                "quote": "[Gatto et al., 2025; Sousa et al., 2025]"
+              },
+              {
+                "reference": "DELTA_SOUSA2025",
+                "quote": "[Gatto et al., 2025; Sousa et al., 2025]"
+              }
+            ],
+            "unit": "F0001"
+          },
+          "GMP-F0001-2": {
+            "id": "GMP-F0001-2",
+            "start": 228,
+            "end": 474,
+            "quote": " essas saídas não determinam, por si, o código de serviço SINAPI, e a lacuna abordada é vincular entidades do catálogo usando restrições nas decisões e na recuperação, sem alegar que toda a literatura ignore Entity Linking ou seleção de produtos.",
+            "origin": "own_inference",
+            "mode": "authorial",
+            "status": "PASS",
+            "reason": "Diferença entre saída dos antecedentes e alvo próprio, e lacuna delimitada; não é ausência universal.",
+            "support": [
+              {
+                "source": "ART",
+                "quote": "This paper differs from these lines of work by using a SINAPI-derived KG not only as a semantic representation, but as a constraint layer for staged entity linking.",
+                "locator": "Related Work último parágrafo"
+              }
+            ],
+            "citations": [],
+            "unit": "F0001"
+          },
+          "GMP-F0002-1": {
+            "id": "GMP-F0002-1",
+            "start": 0,
+            "end": 81,
+            "quote": "O RDF representa relações por triplas de sujeito, predicado e objeto [W3C, 2014];",
+            "origin": "external",
+            "mode": "paraphrase",
+            "status": "PASS",
+            "reason": "Definição RDF de relações por triplas, sem alegar especificação mais recente.",
+            "support": [
+              {
+                "source": "DELTA_RDF",
+                "quote": "RDF graphs are sets of subject-predicate-object triples,",
+                "locator": "Abstract"
+              }
+            ],
+            "citations": [
+              {
+                "reference": "DELTA_RDF2014",
+                "quote": "[W3C, 2014]"
+              }
+            ],
+            "unit": "F0002"
+          },
+          "GMP-F0002-2": {
+            "id": "GMP-F0002-2",
+            "start": 81,
+            "end": 674,
+            "quote": " no artefato do estudo, a entrega conecta serviços, documentos, componentes e características em relações consultáveis, sem demonstrar adoção externa ou economia em orçamentos completos; o recorte INHI/INEL tem duas classes SINAPI, doze grupos funcionais e 500 componentes originais usados pelos serviços, enquanto a caracterização publicada apresenta 3.174 serviços, 35 cadernos, 307 grupos normalizados, 133 tipos de atributos e 1.227 valores; grupos funcionais não são grupos normalizados, os totais publicados não são recontagem do arquivo atual e nenhuma dessas contagens é todo o SINAPI.",
+            "origin": "own_result",
+            "mode": "authorial",
+            "status": "PASS",
+            "reason": "Entrega implementada e caracterização do recorte, distinguindo fonte publicada e definição atual das contagens.",
+            "support": [
+              {
+                "source": "ART",
+                "quote": "This scope comprises 3,174 SINAPI services, 35 technical documentation units, 307 normalized component groups, 133 attribute types, and 1,227 attribute values.",
+                "locator": "SINAPI Knowledge Graph Construction"
+              },
+              {
+                "source": "DISS",
+                "quote": "Componentes originais usados pelos serviços & 500 & 500",
+                "locator": "Tabela caracterização"
+              },
+              {
+                "source": "GROUPS",
+                "quote": "\"INEL\"",
+                "locator": "config funcional5INEL/7INHI"
+              }
+            ],
+            "citations": [],
+            "unit": "F0002"
+          },
+          "GMP-F0003-1": {
+            "id": "GMP-F0003-1",
+            "start": 0,
+            "end": 411,
+            "quote": "Cada predicado de atributo correspondente soma um ponto e zero é permitido, sem tornar todos os pares filtros obrigatórios; cada busca local ordena por escore decrescente, código textual e descrição, enquanto a união global deduplica códigos e ordena por escore, quantidade de atributos correspondentes, primeira posição de ramo em que o código apareceu, código textual e descrição, antes do corte estrito em k;",
+            "origin": "own_method",
+            "mode": "authorial",
+            "status": "PASS",
+            "reason": "Pontuação/ordem/corte observados no código atual, sem documento externo.",
+            "support": [
+              {
+                "source": "STORE",
+                "quote": "COUNT(DISTINCT ?matchedAttrPredForScore)",
+                "locator": "search_services scoreblock"
+              },
+              {
+                "source": "PIPE",
+                "quote": "-len(item.matched_attributes),",
+                "locator": "_dedupe_service_candidates"
+              }
+            ],
+            "citations": [],
+            "unit": "F0003"
+          },
+          "GMP-F0003-2": {
+            "id": "GMP-F0003-2",
+            "start": 411,
+            "end": 651,
+            "quote": " com nove candidatos de escore maior e dois empatados no mesmo ramo e na mesma quantidade de coincidências, 100854 antecede 89714 como texto, mas um ramo anterior pode inverter sua prioridade, em um exemplo sintético, não ranking observado;",
+            "origin": "synthetic_example",
+            "mode": "authorial",
+            "status": "PASS",
+            "reason": "Exemplo construído nove+dois mostra ordenação textual e prioridade de ramo; explicitamente não observado.",
+            "support": [],
+            "citations": [],
+            "unit": "F0003"
+          },
+          "GMP-F0003-3": {
+            "id": "GMP-F0003-3",
+            "start": 651,
+            "end": 782,
+            "quote": " o corte não inclui automaticamente o décimo primeiro empatado, e desempate operacional não comprova maior compatibilidade técnica.",
+            "origin": "own_method",
+            "mode": "authorial",
+            "status": "PASS",
+            "reason": "Corte estrito e interpretação limitada do desempate.",
+            "support": [
+              {
+                "source": "PIPE",
+                "quote": ")[:limit_candidates]",
+                "locator": "_retrieve_class_component_branches/global"
+              }
+            ],
+            "citations": [],
+            "unit": "F0003"
+          },
+          "GMP-F0004-1": {
+            "id": "GMP-F0004-1",
+            "start": 0,
+            "end": 441,
+            "quote": "Os LLMs usados são openai/gpt-5.4-nano e google/gemini-3.1-flash-lite, com escolha reportada como orientada a custo e provedores distintos, temperatura zero e saídas estruturadas quando suportadas; os registros preservados complementam o artigo com reasoning_effort=low e execução densa via Ollama com dimensão configurada 1.024, usando qwen3-embedding:0.6b, enquanto o código configura cosseno e Qdrant/bm25 via FastEmbed para o comparador;",
+            "origin": "own_method",
+            "mode": "authorial",
+            "status": "PASS",
+            "reason": "Configuração publicada e registrada do experimento, não características atuais externas dos fornecedores.",
+            "support": [
+              {
+                "source": "ART",
+                "quote": "All LLM calls use temperature 0.",
+                "locator": "Implementation and Model Configuration"
+              },
+              {
+                "source": "ART",
+                "quote": "selected as cost-conscious LLMs from different providers.",
+                "locator": "Implementation and Model Configuration"
+              },
+              {
+                "source": "GEMBASE",
+                "quote": "\"reasoning_effort\": \"low\"",
+                "locator": "registro0523"
+              },
+              {
+                "source": "GPTBASE",
+                "quote": "\"dense_vector_size\": 1024",
+                "locator": "registro0523"
+              },
+              {
+                "source": "QDRANT",
+                "quote": "FastEmbedSparse(model_name=\"Qdrant/bm25\")",
+                "locator": "QdrantSinapi.__init__"
+              }
+            ],
+            "citations": [],
+            "unit": "F0004"
+          },
+          "GMP-F0004-2": {
+            "id": "GMP-F0004-2",
+            "start": 441,
+            "end": 761,
+            "quote": " janela de contexto e limite de tokens de saída não são informados no artigo, não foi identificado limite específico nos registros consultados e não há justificativa documental específica para escolher Qwen ou BM25 entre alternativas, portanto não se inventam esses valores ou razões nem a versão histórica do FastEmbed.",
+            "origin": "own_inference",
+            "mode": "authorial",
+            "status": "PASS",
+            "reason": "Limites do relato e da evidência histórica; ausência documental não é propriedade inventada dos modelos.",
+            "support": [
+              {
+                "source": "BASELINE",
+                "quote": "DEFAULT_DENSE_VECTOR_SIZE = 1024",
+                "locator": "config padrão, confrontada com registros"
+              },
+              {
+                "source": "FACTORY",
+                "quote": "return ChatOpenAI(**kwargs_or)",
+                "locator": "get_llm não configura janela/max_tokens"
+              }
+            ],
+            "citations": [],
+            "unit": "F0004"
+          },
+          "GMP-F0005-1": {
+            "id": "GMP-F0005-1",
+            "start": 0,
+            "end": 158,
+            "quote": "O artigo relata descrições pouco específicas, atributos ausentes ou divergentes, confusões de caderno ou componente e ambiguidades entre serviços semelhantes;",
+            "origin": "own_result",
+            "mode": "authorial",
+            "status": "PASS",
+            "reason": "Padrões qualitativos relatados no artigo, sem contagem independente de motivo.",
+            "support": [
+              {
+                "source": "ART",
+                "quote": "Remaining errors are associated with underspecified spreadsheet descriptions, missing or mismatched attributes, occasional documentation-unit or component confusions, and final ambiguities among technically close SINAPI services.",
+                "locator": "Error Patterns and Limitations"
+              }
+            ],
+            "citations": [],
+            "unit": "F0005"
+          },
+          "GMP-F0005-2": {
+            "id": "GMP-F0005-2",
+            "start": 158,
+            "end": 380,
+            "quote": " o diagnóstico confronta as saídas com todas as alternativas de referência, distinguindo nenhum ramo compatível preservado, ramo compatível sem código aceitável na lista e código aceitável oferecido mas nenhum selecionado;",
+            "origin": "own_method",
+            "mode": "authorial",
+            "status": "PASS",
+            "reason": "Confronto multialvo distingue perda de todososcaminhos/candidatos/saídas.",
+            "support": [
+              {
+                "source": "ORAL",
+                "quote": "Para localizar o primeiro ponto de perda, confrontamos as saídas de cada caso com todas as alternativas aceitáveis da referência, não apenas as médias de etapas.",
+                "locator": "fala30"
+              }
+            ],
+            "citations": [],
+            "unit": "F0005"
+          },
+          "GMP-F0005-3": {
+            "id": "GMP-F0005-3",
+            "start": 380,
+            "end": 640,
+            "quote": " essa classificação orienta examinar encaminhamento, atributos e consulta, ordenação/corte ou seleção final, sem repetir a pipeline como outro experimento, apresentar frequências por motivo ou confundir local de perda com causa comprovada e raciocínio interno;",
+            "origin": "own_inference",
+            "mode": "authorial",
+            "status": "PASS",
+            "reason": "Sinais orientam investigação, não frequências nem causa ou raciocínio interno.",
+            "support": [
+              {
+                "source": "VIEW",
+                "quote": "Local da perda não é causa comprovada. Esta síntese não apresenta frequências por motivo.",
+                "locator": "ErrorDiagnosis"
+              }
+            ],
+            "citations": [],
+            "unit": "F0005"
+          },
+          "GMP-F0005-4": {
+            "id": "GMP-F0005-4",
+            "start": 640,
+            "end": 735,
+            "quote": " por ramificação, o registro de consulta preserva a última expansão, não necessariamente todas.",
+            "origin": "own_method",
+            "mode": "authorial",
+            "status": "PASS",
+            "reason": "sparql_query é lida depois do loop deexpansões, então conserva apenas última consulta dobackendporramo.",
+            "support": [
+              {
+                "source": "PIPE",
+                "quote": "sparql_query = getattr(kg_store, \"last_sparql_query\", None)",
+                "locator": "_retrieve_class_component_branches, após original_components loop"
+              }
+            ],
+            "citations": [],
+            "unit": "F0005"
+          }
+        },
+        "source_requests": [],
+        "steps": [
+          {
+            "id": "contract",
+            "status": "DONE",
+            "reason": "Escopo de cinco grupos novos nas telas ENIAC e fronteiras acordadas; perfil de pesquisadores de Computação sem Engenharia Civil, fontes autorizadas e exclusões registradas, sem certificação global ou alteração da produção.",
+            "anchors": [
+              {
+                "unit": "F0001",
+                "quote": "Na comparação delimitada dos trabalhos de custos"
+              },
+              {
+                "unit": "F0002",
+                "quote": "o recorte INHI/INEL tem duas classes SINAPI, doze grupos funcionais e 500 componentes originais usados pelos serviços"
+              },
+              {
+                "unit": "F0003",
+                "quote": "primeira posição de ramo em que o código apareceu, código textual e descrição, antes do corte estrito em k"
+              },
+              {
+                "unit": "F0004",
+                "quote": "janela de contexto e limite de tokens de saída não são informados no artigo"
+              },
+              {
+                "unit": "F0005",
+                "quote": "sem repetir a pipeline como outro experimento, apresentar frequências por motivo ou confundir local de perda com causa comprovada"
+              },
+              {
+                "source": "DELTA_GATTO",
+                "quote": "classifies cost descriptions into a three-level hierarchical taxonomy and extracts relevant information"
+              },
+              {
+                "source": "DELTA_SOUSA",
+                "quote": "from Portuguese public procurement contracts, structured"
+              },
+              {
+                "source": "DELTA_RDF",
+                "quote": "RDF graphs are sets of subject-predicate-object triples,"
+              },
+              {
+                "source": "ART",
+                "quote": "All LLM calls use temperature 0."
+              },
+              {
+                "source": "PIPE",
+                "quote": "-len(item.matched_attributes),"
+              }
+            ],
+            "basis_sha256": "c100c758c4c02b0ce36047b8023510764cc4a1f71e22972735821130fa4cadb5",
+            "recorded_at": "2026-10-19T19:10:58.343313+00:00",
+            "reviewer": "model_specs_related_gap"
+          },
+          {
+            "id": "draft",
+            "status": "DONE",
+            "reason": "Inventário atual de cinco parágrafos compostos conferido contra deck39, notas e fala oral; mesmas proposições agrupadas sem duplicar cada aparição, nenhum include ou marcador pendente.",
+            "anchors": [
+              {
+                "unit": "F0001",
+                "quote": "Na comparação delimitada dos trabalhos de custos"
+              },
+              {
+                "unit": "F0002",
+                "quote": "o recorte INHI/INEL tem duas classes SINAPI, doze grupos funcionais e 500 componentes originais usados pelos serviços"
+              },
+              {
+                "unit": "F0003",
+                "quote": "primeira posição de ramo em que o código apareceu, código textual e descrição, antes do corte estrito em k"
+              },
+              {
+                "unit": "F0004",
+                "quote": "janela de contexto e limite de tokens de saída não são informados no artigo"
+              },
+              {
+                "unit": "F0005",
+                "quote": "sem repetir a pipeline como outro experimento, apresentar frequências por motivo ou confundir local de perda com causa comprovada"
+              },
+              {
+                "source": "DELTA_GATTO",
+                "quote": "classifies cost descriptions into a three-level hierarchical taxonomy and extracts relevant information"
+              },
+              {
+                "source": "DELTA_SOUSA",
+                "quote": "from Portuguese public procurement contracts, structured"
+              },
+              {
+                "source": "DELTA_RDF",
+                "quote": "RDF graphs are sets of subject-predicate-object triples,"
+              },
+              {
+                "source": "ART",
+                "quote": "All LLM calls use temperature 0."
+              },
+              {
+                "source": "PIPE",
+                "quote": "-len(item.matched_attributes),"
+              }
+            ],
+            "basis_sha256": "c100c758c4c02b0ce36047b8023510764cc4a1f71e22972735821130fa4cadb5",
+            "recorded_at": "2026-10-19T19:10:58.439711+00:00",
+            "reviewer": "model_specs_related_gap"
+          },
+          {
+            "id": "initial_review",
+            "status": "DONE",
+            "reason": "Examinados181 critérios com justificativas localizadas e três alertas; contraexemplos de gold multialvo e empate conduziram à tabela plural e distinção de ordem local/global. Limites e origem das proposições identificados.",
+            "anchors": [
+              {
+                "unit": "F0001",
+                "quote": "Na comparação delimitada dos trabalhos de custos"
+              },
+              {
+                "unit": "F0002",
+                "quote": "o recorte INHI/INEL tem duas classes SINAPI, doze grupos funcionais e 500 componentes originais usados pelos serviços"
+              },
+              {
+                "unit": "F0003",
+                "quote": "primeira posição de ramo em que o código apareceu, código textual e descrição, antes do corte estrito em k"
+              },
+              {
+                "unit": "F0004",
+                "quote": "janela de contexto e limite de tokens de saída não são informados no artigo"
+              },
+              {
+                "unit": "F0005",
+                "quote": "sem repetir a pipeline como outro experimento, apresentar frequências por motivo ou confundir local de perda com causa comprovada"
+              },
+              {
+                "source": "DELTA_GATTO",
+                "quote": "classifies cost descriptions into a three-level hierarchical taxonomy and extracts relevant information"
+              },
+              {
+                "source": "DELTA_SOUSA",
+                "quote": "from Portuguese public procurement contracts, structured"
+              },
+              {
+                "source": "DELTA_RDF",
+                "quote": "RDF graphs are sets of subject-predicate-object triples,"
+              },
+              {
+                "source": "ART",
+                "quote": "All LLM calls use temperature 0."
+              },
+              {
+                "source": "PIPE",
+                "quote": "-len(item.matched_attributes),"
+              }
+            ],
+            "basis_sha256": "55abee072cc0bd98645451303f84c1f4b8ff3676ad7b4bdd911d8f8a115a5583",
+            "recorded_at": "2026-10-19T19:10:58.532501+00:00",
+            "reviewer": "model_specs_related_gap"
+          },
+          {
+            "id": "source_search",
+            "status": "DONE",
+            "reason": "Reabertos artigo, código material, quatro registros de condição, tabela de caracterização e fontes primárias locais de Gatto/Sousa/RDF com metadados; nenhuma afirmação externa necessária depende de download indisponível.",
+            "anchors": [
+              {
+                "unit": "F0001",
+                "quote": "Na comparação delimitada dos trabalhos de custos"
+              },
+              {
+                "unit": "F0002",
+                "quote": "o recorte INHI/INEL tem duas classes SINAPI, doze grupos funcionais e 500 componentes originais usados pelos serviços"
+              },
+              {
+                "unit": "F0003",
+                "quote": "primeira posição de ramo em que o código apareceu, código textual e descrição, antes do corte estrito em k"
+              },
+              {
+                "unit": "F0004",
+                "quote": "janela de contexto e limite de tokens de saída não são informados no artigo"
+              },
+              {
+                "unit": "F0005",
+                "quote": "sem repetir a pipeline como outro experimento, apresentar frequências por motivo ou confundir local de perda com causa comprovada"
+              },
+              {
+                "source": "DELTA_GATTO",
+                "quote": "classifies cost descriptions into a three-level hierarchical taxonomy and extracts relevant information"
+              },
+              {
+                "source": "DELTA_SOUSA",
+                "quote": "from Portuguese public procurement contracts, structured"
+              },
+              {
+                "source": "DELTA_RDF",
+                "quote": "RDF graphs are sets of subject-predicate-object triples,"
+              },
+              {
+                "source": "ART",
+                "quote": "All LLM calls use temperature 0."
+              },
+              {
+                "source": "PIPE",
+                "quote": "-len(item.matched_attributes),"
+              }
+            ],
+            "basis_sha256": "69bc0e786375a33461c79ba0059d97ed8c4afd1997dd5629ba622b0bf7dd477b",
+            "recorded_at": "2026-10-19T19:10:58.629353+00:00",
+            "reviewer": "model_specs_related_gap"
+          },
+          {
+            "id": "source_validation",
+            "status": "DONE",
+            "reason": "Suportes externos confrontados com abstracts e identidade/versão/bibliografia, referências locais na frase; artigo e registros distinguem configurações publicadas e complementares, ausência de contexto/versão não preenchida por memória.",
+            "anchors": [
+              {
+                "unit": "F0001",
+                "quote": "Na comparação delimitada dos trabalhos de custos"
+              },
+              {
+                "unit": "F0002",
+                "quote": "o recorte INHI/INEL tem duas classes SINAPI, doze grupos funcionais e 500 componentes originais usados pelos serviços"
+              },
+              {
+                "unit": "F0003",
+                "quote": "primeira posição de ramo em que o código apareceu, código textual e descrição, antes do corte estrito em k"
+              },
+              {
+                "unit": "F0004",
+                "quote": "janela de contexto e limite de tokens de saída não são informados no artigo"
+              },
+              {
+                "unit": "F0005",
+                "quote": "sem repetir a pipeline como outro experimento, apresentar frequências por motivo ou confundir local de perda com causa comprovada"
+              },
+              {
+                "source": "DELTA_GATTO",
+                "quote": "classifies cost descriptions into a three-level hierarchical taxonomy and extracts relevant information"
+              },
+              {
+                "source": "DELTA_SOUSA",
+                "quote": "from Portuguese public procurement contracts, structured"
+              },
+              {
+                "source": "DELTA_RDF",
+                "quote": "RDF graphs are sets of subject-predicate-object triples,"
+              },
+              {
+                "source": "ART",
+                "quote": "All LLM calls use temperature 0."
+              },
+              {
+                "source": "PIPE",
+                "quote": "-len(item.matched_attributes),"
+              }
+            ],
+            "basis_sha256": "69bc0e786375a33461c79ba0059d97ed8c4afd1997dd5629ba622b0bf7dd477b",
+            "recorded_at": "2026-10-19T19:10:58.729157+00:00",
+            "reviewer": "model_specs_related_gap"
+          },
+          {
+            "id": "final_review",
+            "status": "DONE",
+            "reason": "Reexaminados cinco grupos e conexões reais, todos181 julgamentos e3 alertas resolvidos, cadeia de atribuição atual válida; deltas congruentes com deck39/ORAL congelados. PDF e visual final continuam fora do gate científico.",
+            "anchors": [
+              {
+                "unit": "F0001",
+                "quote": "Na comparação delimitada dos trabalhos de custos"
+              },
+              {
+                "unit": "F0002",
+                "quote": "o recorte INHI/INEL tem duas classes SINAPI, doze grupos funcionais e 500 componentes originais usados pelos serviços"
+              },
+              {
+                "unit": "F0003",
+                "quote": "primeira posição de ramo em que o código apareceu, código textual e descrição, antes do corte estrito em k"
+              },
+              {
+                "unit": "F0004",
+                "quote": "janela de contexto e limite de tokens de saída não são informados no artigo"
+              },
+              {
+                "unit": "F0005",
+                "quote": "sem repetir a pipeline como outro experimento, apresentar frequências por motivo ou confundir local de perda com causa comprovada"
+              },
+              {
+                "source": "DELTA_GATTO",
+                "quote": "classifies cost descriptions into a three-level hierarchical taxonomy and extracts relevant information"
+              },
+              {
+                "source": "DELTA_SOUSA",
+                "quote": "from Portuguese public procurement contracts, structured"
+              },
+              {
+                "source": "DELTA_RDF",
+                "quote": "RDF graphs are sets of subject-predicate-object triples,"
+              },
+              {
+                "source": "ART",
+                "quote": "All LLM calls use temperature 0."
+              },
+              {
+                "source": "PIPE",
+                "quote": "-len(item.matched_attributes),"
+              }
+            ],
+            "basis_sha256": "d0bc52dd6e3e20c2d2749ea3fc2220e24fc374ebf073524f433c6a8fa05f86d2",
+            "recorded_at": "2026-10-19T19:10:58.828431+00:00",
+            "reviewer": "model_specs_related_gap"
+          }
+        ],
+        "snapshot_sha256": "99d98729c739c408be9083c74bff1aa11be10c34bf9031f860713f968ba20bed"
+      }
+    ],
+    "reconciliation": {
+      "status": "PASS",
+      "reason": "Representação científica e fontes materiais idênticas. Comparação estrutural dos39itens confirma só ordem/IDs; fala alterou duas transições organizacionais examinadas. Reavaliadas definições e fronteiras09/10→11recorte→12exemplo→15/16recuperação. Nenhum pedido anterior desapareceu, fila segue vazia.",
+      "anchors": [
+        {
+          "source": "DECK_AFTER",
+          "quote": "O recorte do grafo avaliado"
+        },
+        {
+          "source": "ORAL",
+          "quote": "Com esse recorte dimensionado, acompanhamos o fluxo de vinculação no exemplo da torneira."
+        },
+        {
+          "unit": "D0001",
+          "quote": "o recorte INHI/INEL tem duas classes SINAPI, doze grupos funcionais e 500 componentes originais usados pelos serviços"
+        }
+      ]
+    }
+  },
+  "attribution_reviews": [
+    {
+      "unit": "F0001",
+      "unit_sha256": "1917414261bc15c30a14ba328eb55bc0af18c1fddff6f933364a1c2352b307c4",
+      "status": "PASS",
+      "reason": "Proposições de origem e condições examinadas: Duas afirmações externas identificadas: Gatto classifica/extrai e Sousa fornece dados portugueses multirrótulo; restante é enquadramento do objetivo próprio e delimitação da ausência não alegada.",
+      "claims": [
+        {
+          "id": "GMP-F0001-1",
+          "start": 0,
+          "end": 228,
+          "quote": "Na comparação delimitada dos trabalhos de custos, Gatto trata de classificação hierárquica e extração de informações, e Sousa apresenta dados em português para classificação multirrótulo [Gatto et al., 2025; Sousa et al., 2025];",
+          "origin": "external",
+          "mode": "paraphrase",
+          "status": "PASS",
+          "reason": "Dois objetivos positivos dos estudos, sem extrapolar para ausência de matching.",
+          "support": [
+            {
+              "source": "DELTA_GATTO",
+              "quote": "classifies cost descriptions into a three-level hierarchical taxonomy and extracts relevant information",
+              "locator": "Abstract p.1"
+            },
+            {
+              "source": "DELTA_SOUSA",
+              "quote": "from Portuguese public procurement contracts, structured",
+              "locator": "Abstract p.1"
+            },
+            {
+              "source": "DELTA_SOUSA",
+              "quote": "for multilabel classification. Synthetic augmentation",
+              "locator": "Abstract p.1"
+            }
+          ],
+          "citations": [
+            {
+              "reference": "DELTA_GATTO2025",
+              "quote": "[Gatto et al., 2025; Sousa et al., 2025]"
+            },
+            {
+              "reference": "DELTA_SOUSA2025",
+              "quote": "[Gatto et al., 2025; Sousa et al., 2025]"
+            }
+          ]
+        },
+        {
+          "id": "GMP-F0001-2",
+          "start": 228,
+          "end": 474,
+          "quote": " essas saídas não determinam, por si, o código de serviço SINAPI, e a lacuna abordada é vincular entidades do catálogo usando restrições nas decisões e na recuperação, sem alegar que toda a literatura ignore Entity Linking ou seleção de produtos.",
+          "origin": "own_inference",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Diferença entre saída dos antecedentes e alvo próprio, e lacuna delimitada; não é ausência universal.",
+          "support": [
+            {
+              "source": "ART",
+              "quote": "This paper differs from these lines of work by using a SINAPI-derived KG not only as a semantic representation, but as a constraint layer for staged entity linking.",
+              "locator": "Related Work último parágrafo"
+            }
+          ],
+          "citations": []
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "unit_sha256": "48d60e6af9cfc352e638691f5a0f97ecc2b3e50f1f4263f8762b45a81042a3e3",
+      "status": "PASS",
+      "reason": "Proposições de origem e condições examinadas: Separadas definição externa RDF, entrega própria, contagens do recorte/publicadas, distinção funcional/normalizado e limites de caracterização.",
+      "claims": [
+        {
+          "id": "GMP-F0002-1",
+          "start": 0,
+          "end": 81,
+          "quote": "O RDF representa relações por triplas de sujeito, predicado e objeto [W3C, 2014];",
+          "origin": "external",
+          "mode": "paraphrase",
+          "status": "PASS",
+          "reason": "Definição RDF de relações por triplas, sem alegar especificação mais recente.",
+          "support": [
+            {
+              "source": "DELTA_RDF",
+              "quote": "RDF graphs are sets of subject-predicate-object triples,",
+              "locator": "Abstract"
+            }
+          ],
+          "citations": [
+            {
+              "reference": "DELTA_RDF2014",
+              "quote": "[W3C, 2014]"
+            }
+          ]
+        },
+        {
+          "id": "GMP-F0002-2",
+          "start": 81,
+          "end": 674,
+          "quote": " no artefato do estudo, a entrega conecta serviços, documentos, componentes e características em relações consultáveis, sem demonstrar adoção externa ou economia em orçamentos completos; o recorte INHI/INEL tem duas classes SINAPI, doze grupos funcionais e 500 componentes originais usados pelos serviços, enquanto a caracterização publicada apresenta 3.174 serviços, 35 cadernos, 307 grupos normalizados, 133 tipos de atributos e 1.227 valores; grupos funcionais não são grupos normalizados, os totais publicados não são recontagem do arquivo atual e nenhuma dessas contagens é todo o SINAPI.",
+          "origin": "own_result",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Entrega implementada e caracterização do recorte, distinguindo fonte publicada e definição atual das contagens.",
+          "support": [
+            {
+              "source": "ART",
+              "quote": "This scope comprises 3,174 SINAPI services, 35 technical documentation units, 307 normalized component groups, 133 attribute types, and 1,227 attribute values.",
+              "locator": "SINAPI Knowledge Graph Construction"
+            },
+            {
+              "source": "DISS",
+              "quote": "Componentes originais usados pelos serviços & 500 & 500",
+              "locator": "Tabela caracterização"
+            },
+            {
+              "source": "GROUPS",
+              "quote": "\"INEL\"",
+              "locator": "config funcional5INEL/7INHI"
+            }
+          ],
+          "citations": []
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "unit_sha256": "4a9d3e3696902100b2feb165e7d8dfd9850586413ec5e03ce6971deb7f725811",
+      "status": "PASS",
+      "reason": "Proposições de origem e condições examinadas: Inventariados contagem por predicado, zero permitido, ordem local, deduplicação/ordem global, primeiro ramo, corte estrito, exemplo sintético e limite de compatibilidade.",
+      "claims": [
+        {
+          "id": "GMP-F0003-1",
+          "start": 0,
+          "end": 411,
+          "quote": "Cada predicado de atributo correspondente soma um ponto e zero é permitido, sem tornar todos os pares filtros obrigatórios; cada busca local ordena por escore decrescente, código textual e descrição, enquanto a união global deduplica códigos e ordena por escore, quantidade de atributos correspondentes, primeira posição de ramo em que o código apareceu, código textual e descrição, antes do corte estrito em k;",
+          "origin": "own_method",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Pontuação/ordem/corte observados no código atual, sem documento externo.",
+          "support": [
+            {
+              "source": "STORE",
+              "quote": "COUNT(DISTINCT ?matchedAttrPredForScore)",
+              "locator": "search_services scoreblock"
+            },
+            {
+              "source": "PIPE",
+              "quote": "-len(item.matched_attributes),",
+              "locator": "_dedupe_service_candidates"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "GMP-F0003-2",
+          "start": 411,
+          "end": 651,
+          "quote": " com nove candidatos de escore maior e dois empatados no mesmo ramo e na mesma quantidade de coincidências, 100854 antecede 89714 como texto, mas um ramo anterior pode inverter sua prioridade, em um exemplo sintético, não ranking observado;",
+          "origin": "synthetic_example",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Exemplo construído nove+dois mostra ordenação textual e prioridade de ramo; explicitamente não observado.",
+          "support": [],
+          "citations": []
+        },
+        {
+          "id": "GMP-F0003-3",
+          "start": 651,
+          "end": 782,
+          "quote": " o corte não inclui automaticamente o décimo primeiro empatado, e desempate operacional não comprova maior compatibilidade técnica.",
+          "origin": "own_method",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Corte estrito e interpretação limitada do desempate.",
+          "support": [
+            {
+              "source": "PIPE",
+              "quote": ")[:limit_candidates]",
+              "locator": "_retrieve_class_component_branches/global"
+            }
+          ],
+          "citations": []
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "unit_sha256": "fbdd086be51175832c36c5b0904f583247a0b70d7c22a346176a88e0314d1ba1",
+      "status": "PASS",
+      "reason": "Proposições de origem e condições examinadas: Identificados modelos e justificativa publicada, temperatura/saída estruturada, complementos históricoslow/Ollama/1024, recursos denso/lexical e limites de relato de contexto/saída/versão.",
+      "claims": [
+        {
+          "id": "GMP-F0004-1",
+          "start": 0,
+          "end": 441,
+          "quote": "Os LLMs usados são openai/gpt-5.4-nano e google/gemini-3.1-flash-lite, com escolha reportada como orientada a custo e provedores distintos, temperatura zero e saídas estruturadas quando suportadas; os registros preservados complementam o artigo com reasoning_effort=low e execução densa via Ollama com dimensão configurada 1.024, usando qwen3-embedding:0.6b, enquanto o código configura cosseno e Qdrant/bm25 via FastEmbed para o comparador;",
+          "origin": "own_method",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Configuração publicada e registrada do experimento, não características atuais externas dos fornecedores.",
+          "support": [
+            {
+              "source": "ART",
+              "quote": "All LLM calls use temperature 0.",
+              "locator": "Implementation and Model Configuration"
+            },
+            {
+              "source": "ART",
+              "quote": "selected as cost-conscious LLMs from different providers.",
+              "locator": "Implementation and Model Configuration"
+            },
+            {
+              "source": "GEMBASE",
+              "quote": "\"reasoning_effort\": \"low\"",
+              "locator": "registro0523"
+            },
+            {
+              "source": "GPTBASE",
+              "quote": "\"dense_vector_size\": 1024",
+              "locator": "registro0523"
+            },
+            {
+              "source": "QDRANT",
+              "quote": "FastEmbedSparse(model_name=\"Qdrant/bm25\")",
+              "locator": "QdrantSinapi.__init__"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "GMP-F0004-2",
+          "start": 441,
+          "end": 761,
+          "quote": " janela de contexto e limite de tokens de saída não são informados no artigo, não foi identificado limite específico nos registros consultados e não há justificativa documental específica para escolher Qwen ou BM25 entre alternativas, portanto não se inventam esses valores ou razões nem a versão histórica do FastEmbed.",
+          "origin": "own_inference",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Limites do relato e da evidência histórica; ausência documental não é propriedade inventada dos modelos.",
+          "support": [
+            {
+              "source": "BASELINE",
+              "quote": "DEFAULT_DENSE_VECTOR_SIZE = 1024",
+              "locator": "config padrão, confrontada com registros"
+            },
+            {
+              "source": "FACTORY",
+              "quote": "return ChatOpenAI(**kwargs_or)",
+              "locator": "get_llm não configura janela/max_tokens"
+            }
+          ],
+          "citations": []
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "unit_sha256": "cbb8e616e4e53dfa8510f98db988b7f1e2a17121faac663a370abdb17ceb9c03",
+      "status": "PASS",
+      "reason": "Proposições de origem e condições examinadas: Inventariados dificuldades qualitativas do artigo, três estados de perda considerando todos osgold, investigações correspondentes, limites causal/frequência/raciocínio e última consulta preservada.",
+      "claims": [
+        {
+          "id": "GMP-F0005-1",
+          "start": 0,
+          "end": 158,
+          "quote": "O artigo relata descrições pouco específicas, atributos ausentes ou divergentes, confusões de caderno ou componente e ambiguidades entre serviços semelhantes;",
+          "origin": "own_result",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Padrões qualitativos relatados no artigo, sem contagem independente de motivo.",
+          "support": [
+            {
+              "source": "ART",
+              "quote": "Remaining errors are associated with underspecified spreadsheet descriptions, missing or mismatched attributes, occasional documentation-unit or component confusions, and final ambiguities among technically close SINAPI services.",
+              "locator": "Error Patterns and Limitations"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "GMP-F0005-2",
+          "start": 158,
+          "end": 380,
+          "quote": " o diagnóstico confronta as saídas com todas as alternativas de referência, distinguindo nenhum ramo compatível preservado, ramo compatível sem código aceitável na lista e código aceitável oferecido mas nenhum selecionado;",
+          "origin": "own_method",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Confronto multialvo distingue perda de todososcaminhos/candidatos/saídas.",
+          "support": [
+            {
+              "source": "ORAL",
+              "quote": "Para localizar o primeiro ponto de perda, confrontamos as saídas de cada caso com todas as alternativas aceitáveis da referência, não apenas as médias de etapas.",
+              "locator": "fala30"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "GMP-F0005-3",
+          "start": 380,
+          "end": 640,
+          "quote": " essa classificação orienta examinar encaminhamento, atributos e consulta, ordenação/corte ou seleção final, sem repetir a pipeline como outro experimento, apresentar frequências por motivo ou confundir local de perda com causa comprovada e raciocínio interno;",
+          "origin": "own_inference",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Sinais orientam investigação, não frequências nem causa ou raciocínio interno.",
+          "support": [
+            {
+              "source": "VIEW",
+              "quote": "Local da perda não é causa comprovada. Esta síntese não apresenta frequências por motivo.",
+              "locator": "ErrorDiagnosis"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "GMP-F0005-4",
+          "start": 640,
+          "end": 735,
+          "quote": " por ramificação, o registro de consulta preserva a última expansão, não necessariamente todas.",
+          "origin": "own_method",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "sparql_query é lida depois do loop deexpansões, então conserva apenas última consulta dobackendporramo.",
+          "support": [
+            {
+              "source": "PIPE",
+              "quote": "sparql_query = getattr(kg_store, \"last_sparql_query\", None)",
+              "locator": "_retrieve_class_component_branches, após original_components loop"
+            }
+          ],
+          "citations": []
+        }
+      ]
+    }
+  ]
+}

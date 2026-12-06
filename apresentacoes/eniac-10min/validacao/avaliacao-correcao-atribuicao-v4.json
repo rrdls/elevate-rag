@@ -1,0 +1,130 @@
+{
+  "document_sha256": "548194a00974395ecfafa9b209c7c6d3e9b4491978064ab17136a8733a7fe24b",
+  "supersedes": {
+    "file": "revisor-avaliacao-v4.json",
+    "scope": "Somente attribution_reviews de F0047 e fundamentação correspondente F21/F22; texto, imagens e demais julgamentos não alterados."
+  },
+  "attribution_reviews": [
+    {
+      "unit": "F0047",
+      "unit_sha256": "6d20cbd101929bc782e53156035ceef822034947de6aaa8850ebb180906ed32b",
+      "status": "PASS",
+      "reason": "Reexaminadas separadamente a definição pública de RRF, a posição da recuperação antes do modelo no comparador próprio e o marcador editorial de crédito. Não se atribui o código de integração AL à documentação Qdrant.",
+      "claims": [
+        {
+          "id": "A4-F0047-01",
+          "start": 0,
+          "end": 73,
+          "quote": "A fusão RRF, Reciprocal Rank Fusion, combina as posições nas duas listas ",
+          "origin": "external",
+          "mode": "paraphrase",
+          "status": "PASS",
+          "reason": "A documentação oficial define RRF como fusão baseada nas posições dos resultados; a sigla expandida e a combinação das duas listas são uma paráfrase operacional dessa definição. A frase contém crédito explícito à mesma obra.",
+          "support": [
+            {
+              "source": "E_QHY",
+              "quote": "RRF considers the positions of results within each query and boosts those that appear closer to the top in multiple sets of results.",
+              "locator": "Hybrid and Multi-Stage Queries, Reciprocal Rank Fusion"
+            }
+          ],
+          "citations": [
+            {
+              "reference": "R_QHY",
+              "quote": "[Qdrant, s.d.]"
+            }
+          ]
+        },
+        {
+          "id": "A4-F0047-02",
+          "start": 73,
+          "end": 100,
+          "quote": "antes da decisão do modelo ",
+          "origin": "own_method",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Na implementação própria do comparador, candidatos são obtidos ou recebidos pré-computados antes da montagem do prompt e da chamada estruturada ao modelo; a frase não afirma que toda recuperação necessariamente produz chamada quando a lista é vazia.",
+          "support": [
+            {
+              "source": "BASELINE",
+              "quote": "    if precomputed_candidates is None:\n        candidates = retrieve_candidates(",
+              "locator": "run_baseline, recuperação de candidatos, linhas358–360"
+            },
+            {
+              "source": "BASELINE",
+              "quote": "    prompt = format_rerank_prompt(\n        chunk_text=source_text,\n        candidates=_format_candidates_for_prompt(candidates),\n        disambiguation_top_k=disambiguation_top_k,\n    )\n    raw_rerank_result = _invoke_structured(",
+              "locator": "run_baseline, candidatos no prompt e invocação, linhas443–448"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "A4-F0047-03",
+          "start": 100,
+          "end": 115,
+          "quote": "[Qdrant, s.d.].",
+          "origin": "organizational",
+          "mode": "label",
+          "status": "PASS",
+          "reason": "Marcador editorial que credita a definição pública de RRF à obra Qdrant já vinculada à proposição01; não é uma terceira afirmação factual nem atribuição do procedimento próprio ao fornecedor.",
+          "support": [],
+          "citations": []
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "unit": "F0047",
+      "criterion": "F21",
+      "status": "PASS",
+      "reason": "Origem integral agora decomposta: definição de fusão por posições é externa e liga somente E_QHY↔R_QHY↔[Qdrant,s.d.]; posição antes do modelo descreve execução própria comprovada em BASELINE; marcador bibliográfico é organizacional. AL foi retirado do suporte externo, sem inventar referência ou crédito.",
+      "anchors": [
+        {
+          "unit": "F0047",
+          "quote": "A fusão RRF, Reciprocal Rank Fusion, combina as posições nas duas listas antes da decisão do modelo [Qdrant, s.d.]."
+        },
+        {
+          "source": "E_QHY",
+          "quote": "RRF considers the positions of results within each query"
+        },
+        {
+          "source": "BASELINE",
+          "quote": "    raw_rerank_result = _invoke_structured("
+        }
+      ]
+    },
+    {
+      "unit": "F0047",
+      "criterion": "F22",
+      "status": "PASS",
+      "reason": "Releitura de Reciprocal Rank Fusion na fonte oficial preservada sustenta exclusivamente a operação por posições; não é usada como evidência da sequência particular da implementação. Esta sequência foi reconferida em run_baseline, recuperação→prompt com candidatos→invocação. A chave canônica Qdrant é decisão de vinculação bibliográfica, sem mudança da obra R_QHY.",
+      "anchors": [
+        {
+          "unit": "F0047",
+          "quote": "A fusão RRF, Reciprocal Rank Fusion, combina as posições nas duas listas "
+        },
+        {
+          "unit": "F0047",
+          "quote": "antes da decisão do modelo "
+        },
+        {
+          "source": "E_QHY",
+          "quote": "RRF considers the positions of results within each query and boosts those that appear closer to the top in multiple sets of results."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "BASELINE",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/semantic_baseline/pipeline.py",
+      "sha256": "515ccccd36c7e57d5134da788c3ab36e4b91377c145d76f29c3201948c91c2cb",
+      "role": "evidence"
+    }
+  ],
+  "reconciliation": {
+    "claim": "A4-F0047-01",
+    "status": "PASS",
+    "reason": "Mantida identidade da definição RRF, com escopo reduzido à proposição externa que já estava na frase. Adicionadas02/03 para explicitar, sem perda, procedimento próprio e marcador bibliográfico antes amalgamados. Não houve alteração da redação ou desaparecimento de pedido de fonte."
+  }
+}

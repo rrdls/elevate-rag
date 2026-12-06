@@ -1,0 +1,2277 @@
+{
+  "schema_version": 1,
+  "document_sha256": "1da9e6accfce486c4f087389cd1df51fb786b896bfe6731ee6ed886073a716c8",
+  "catalog_sha256": "516a705a154bd207268f16d67149109cdd23bd9a7a0ff23c1243662d70f6f856",
+  "protocol_sha256": "e879ffe4ec49d2503fd61e0a9b03a5637a3fabbd799a1018853f428eaf3c63c6",
+  "manifest_sha256": "4b5492ace9e675a7b994fd2136a1aa023ef35b8db0f9cfb6c9a944fe558a7116",
+  "contract": {
+    "operation": "revise",
+    "scope": "fragment",
+    "language": "pt-BR",
+    "audience": "Pesquisadores de Ciência da Computação no ENIAC, sem domínio pressuposto de Engenharia Civil",
+    "discipline": "Ciência da Computação aplicada à construção civil",
+    "purpose": "Proposições únicas dos novos exemplos19/21, conclusão31, agenda32 e dependentes da retirada da antiga17/definição token23; alinhamento23 examinado no navegador. Não aprova integralmente38 telas, outras pesquisas ou a dissertação.",
+    "position": "embedded",
+    "before_is_boundary": false,
+    "after_is_boundary": false,
+    "citation_policy": {
+      "external_sentence_citation": true,
+      "consulted_support_required": true,
+      "verified_reference_required": true,
+      "common_knowledge_exemption": false
+    },
+    "reader_context": {
+      "assumed_knowledge": [
+        "Fundamentos de Ciência da Computação"
+      ],
+      "not_assumed": [
+        "Engenharia Civil",
+        "Orçamentação de obras",
+        "SINAPI e seus catálogos e cadernos técnicos"
+      ],
+      "explanation_policy": "Definir os conceitos da construção civil antes de depender deles; explicar objeto, função, relações e consequência para a pesquisa. Não tratar familiaridade com Computação como domínio automático de toda técnica especializada."
+    },
+    "permitted_sources": [
+      "Originais XLSX/CSV, chunks/gold e código atuais, nova dissertação e artigo ENIAC",
+      "Caderno CAIXA2023 primário local e documentação oficial Google consultados",
+      "Slides/roteiros ENIAC e parecer independente html_article_coverage"
+    ],
+    "excluded_sources": [
+      "Alterar gold, resultados experimentais, completa ou dissertação"
+    ]
+  },
+  "reviewer": {
+    "id": "Codex/root",
+    "kind": "agent",
+    "independent": false
+  },
+  "sources": [
+    {
+      "id": "HYDRO",
+      "path": "/home/rrdls/eqm-code-renato-ramos/data/ubs-porte-1/csv/elementos-planilha-hidrossanitario.csv",
+      "sha256": "ae469b4eb6f0434c9998e9abcf26ea8addc9bfc1c150935ba0173c43dd4a8c87",
+      "role": "evidence"
+    },
+    {
+      "id": "ELEC",
+      "path": "/home/rrdls/eqm-code-renato-ramos/data/ubs-porte-1/csv/elementos-planilha-eletrico.csv",
+      "sha256": "0dad2406813383a5aebd6e14267a1778a9765f51318174cca0eb22e0472c8155",
+      "role": "evidence"
+    },
+    {
+      "id": "PREP",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chunks/spreadsheet_materials.py",
+      "sha256": "47f39465aa7cb66698b61d79838584de3ba52c1c4c1d621ab30e9f3517ea24b0",
+      "role": "evidence"
+    },
+    {
+      "id": "CHUNKS",
+      "path": "/home/rrdls/eqm-code-renato-ramos/data/consolidated/chunks/consolidated-all.jsonl",
+      "sha256": "dab96b7170bc4f2c1ad30808e7359c7612f32db64a4d1b533806ed200cc1bfec",
+      "role": "evidence"
+    },
+    {
+      "id": "GOLD",
+      "path": "/home/rrdls/eqm-code-renato-ramos/data/consolidated/gold/dataset_gold.json",
+      "sha256": "acb6a34214d3e1fa6ef04b84f839fd30991219c3c0b68787e8be743465cb5c37",
+      "role": "evidence"
+    },
+    {
+      "id": "RUN",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/benchmark_runner.py",
+      "sha256": "e1cfd68654b1644c233ddd47baacc51320d0199daccf740456d4caafeef5bff9",
+      "role": "evidence"
+    },
+    {
+      "id": "EVAL",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/evaluation_kg/evaluator.py",
+      "sha256": "f3f70757b1292190bc03bb7ad42a3dedfd9f3102ba113cf10092f01c09135a59",
+      "role": "evidence"
+    },
+    {
+      "id": "ARTICLE",
+      "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+      "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d",
+      "role": "evidence"
+    },
+    {
+      "id": "RESULTS",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/results.json",
+      "sha256": "341df51c713987c1687b6c8395429782971451af9668d652413962b9b70cdd76",
+      "role": "evidence"
+    },
+    {
+      "id": "VALUES",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/evaluation-examples.json",
+      "sha256": "19724861ac04fdffdc5b4c0934c6a43bcd9d2b16e85f54af17ed448b91ed5011",
+      "role": "evidence"
+    },
+    {
+      "id": "DATA",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/compacta/deck.json",
+      "sha256": "e00b7f6d507d37468a5a5fdc4480bb4b6bf494dbdace2f8864cc124567f0b238",
+      "role": "context_before"
+    },
+    {
+      "id": "ORAL",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/compacta/ROTEIRO-ORAL-SEM-LIMITE.md",
+      "sha256": "74b3331989386854d09c556be5a7ba54333104cb0b5b197a794699f791256e27",
+      "role": "context_after"
+    },
+    {
+      "id": "UI",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/EvaluationExamples.tsx",
+      "sha256": "518477ec923282b5f502a8dc90c626f91f2eaf79e0c871b849ad1eb965dd931c",
+      "role": "rendered"
+    },
+    {
+      "id": "BIB",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+      "sha256": "b2ffeb8fcbdcd13ad6b4ba84fc0686ca5be50173a8342673fb36ed1378cf43b7",
+      "role": "bibliography"
+    },
+    {
+      "id": "C6V6_ESGOTO_EXCERPT",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/avaliacao-experimental-mecanismos/fontes/esgoto-dados-v6-excerto.txt",
+      "sha256": "ba2c34973932f220a17fd582d956ac2db3314514b7e13a7f0fc7400dcb23d8a6",
+      "role": "evidence",
+      "reference": "R_CAIXA2023",
+      "original_path": "/home/rrdls/eqm-code-renato-ramos/src/sinapi_extract_taxonomy_deprecated/cadernos_tecnicos/pdfs/SINAPI-CT-INSTALACOES-PREDIAIS-DE-ESGOTO-TUBOS-E-CONEXOES.pdf",
+      "original_sha256": "3f537d5dc4073d4cebce0f15e845dc995ca3241da281fb06ba8fa019a445e994",
+      "consulted_at": "2026-10-15T13:52:26.250942+00:00",
+      "version": "Edição documental local: última atualização08/2023; aferida08/2022",
+      "extent": "excerpt",
+      "identity_check": {
+        "status": "PASS",
+        "reason": "Capa com logo CAIXA, título e datas conferida visualmente; páginas20/88/138 identificam códigos89714/89800/89848.",
+        "quote": "                   SINAPI\n\n   SISTEMA NACIONAL DE PESQUISA DE\nCUSTOS E ÍNDICES DA CONSTRUÇÃO CIVIL\n\n\n\n  CADERNO TÉCNICO DE COMPOSIÇÕES\nINSTALAÇÕES PREDIAIS DE ESGOTO - TUBOS\n             E CONEXÕES\n\n\n\n\n                Aferido em: 08/2022\n             Última Atualização: 08/2023\n\f\n\n"
+      }
+    },
+    {
+      "id": "C6V6_ESGOTO_META",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/avaliacao-experimental-mecanismos/fontes/esgoto-dados-v6-metadados.json",
+      "sha256": "79c0dc84e7bc814903477d58c8edf89e58ae987a2a72fec015d306bb3d9b9282",
+      "role": "metadata",
+      "authority": "institution",
+      "original_path": "/home/rrdls/eqm-code-renato-ramos/src/sinapi_extract_taxonomy_deprecated/cadernos_tecnicos/pdfs/SINAPI-CT-INSTALACOES-PREDIAIS-DE-ESGOTO-TUBOS-E-CONEXOES.pdf",
+      "original_sha256": "3f537d5dc4073d4cebce0f15e845dc995ca3241da281fb06ba8fa019a445e994",
+      "consulted_at": "2026-10-15T13:52:26.250942+00:00"
+    },
+    {
+      "id": "GOOGLE",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/google-tokens-excerto-v2.txt",
+      "sha256": "c3a9b9f1784199b707b9a78c804f23e3540b22d9b10240e952a8a2b8b6936353",
+      "role": "evidence",
+      "reference": "R_GOOGLE",
+      "url": "https://ai.google.dev/gemini-api/docs/tokens",
+      "retrieved_at": "2026-10-19T18:30:00+00:00",
+      "version": "Last updated2026-10-13UTC",
+      "extent": "excerpt",
+      "identity_check": {
+        "status": "PASS",
+        "reason": "Cabeçalho Understand and count tokens, Google/Gemini API e URL oficial consultados diretamente; apenas definição conceitual, sem inferir configuração histórica.",
+        "quote": "Understand and count tokens"
+      }
+    },
+    {
+      "id": "GOOGLE_META",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/google-tokens-excerto-v2.txt",
+      "sha256": "c3a9b9f1784199b707b9a78c804f23e3540b22d9b10240e952a8a2b8b6936353",
+      "role": "metadata",
+      "reference": "R_GOOGLE",
+      "url": "https://ai.google.dev/gemini-api/docs/tokens",
+      "retrieved_at": "2026-10-19T18:30:00+00:00",
+      "version": "Last updated2026-10-13UTC",
+      "extent": "excerpt",
+      "identity_check": {
+        "status": "PASS",
+        "reason": "Cabeçalho Understand and count tokens, Google/Gemini API e URL oficial consultados diretamente; apenas definição conceitual, sem inferir configuração histórica.",
+        "quote": "Understand and count tokens"
+      },
+      "authority": "official_documentation"
+    },
+    {
+      "id": "UI_EVID",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/EvaluationExamples.tsx",
+      "sha256": "518477ec923282b5f502a8dc90c626f91f2eaf79e0c871b849ad1eb965dd931c",
+      "role": "evidence"
+    },
+    {
+      "id": "ORAL_EVID",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/compacta/ROTEIRO-ORAL-SEM-LIMITE.md",
+      "sha256": "74b3331989386854d09c556be5a7ba54333104cb0b5b197a794699f791256e27",
+      "role": "evidence"
+    }
+  ],
+  "witnesses": {
+    "F0001": {
+      "unit": "F0001",
+      "quote": "As duas tabelas transcrevem seis linhas reais das listas de materiais do grupo UBS do acervo, com descrição, item, quantidade e unidade, identificando arquivos, folha e linhas; as três linhas hidrossanitárias 54–56 mostram tubo PVC com 100, 50 e 75 mm e quantidades 99,36, 38,88 e 25,59 m, enquanto as elétricas 9, 10 e 13 mostram duas caixas PVC e uma curva, com 290, 86 e 1 peças; a preparação combina seção, subseção, descrição e item, elimina campos inteiros vazios ou repetidos, consolida espaços e converte o texto para maiúsculas; quantidade, unidade e origem permanecem nos metadados, e os códigos internos da planilha não são alvos SINAPI já vinculados."
+    },
+    "F0002": {
+      "unit": "F0002",
+      "quote": "O registro 0523 contém a descrição PVC ACESSÓRIOS - PVC ESGOTO - TUBO PVC PONTA-BOLSA C/ VIROLA - 100 MM - 4\", um item em gold_items, classificação INHI no grupo de esgoto e caderno de instalações prediais de esgoto, componente normalizado TUBO, atributo DIMENSAO_NOMINAL=100 MM e códigos 89714, 89800, 89848; os serviços distinguem instalação em ramal, prumada ou subcoletor aéreo [CAIXA, 2023]; a entrada não especifica essa posição e a anotação preserva três alternativas para um item, sem exigir seleção de todos; trata-se do registro anotado preservado, não resposta do modelo nem nova validação independente; o executor usa a descrição na inferência e associa o gold ao resultado depois da predição, e Hit@3 verifica presença de ao menos um código aceitável."
+    },
+    "F0003": {
+      "unit": "F0003",
+      "quote": "Token é uma unidade de texto processada pelo modelo e pode corresponder a parte de uma palavra [Google, Gemini API, s.d.]; no recorte INHI/INEL de 354 descrições, a proposta teve Hit@3 maior nos seis pares modelo×k avaliados, chegando a 96,61% contra 82,49% com Gemini 3.1 Flash Lite/k15, diferença de 14,12 pontos percentuais, com mais chamadas e razões de tokens proposta/híbrido entre 2,49 e 5,66; a contribuição combina Entity Linking a serviços SINAPI, interpretação por LLM, opções do grafo e registro das decisões intermediárias que permite localizar perdas, sem isolar causalmente o efeito da ontologia; retirar a tela de seleção conserva sua explicação na fala da recuperação e da baseline, e a agenda mantém apenas ampliar classes, avaliar textos narrativos e outros LLMs, como propostas autorais de continuidade, não resultados já demonstrados."
+    }
+  },
+  "coverage": {
+    "status": "PASS",
+    "reason": "Três grupos de proposições únicos das telas/falas19/21/31/32 e dependências16/23 confrontados com originais/código; não aprova herdados22/25 nem a dissertação. Revisor html_article_coverage confirmou valores, referências e composição, glosa token reparada.",
+    "anchors": [
+      {
+        "ref": "F0001"
+      },
+      {
+        "ref": "F0002"
+      },
+      {
+        "ref": "F0003"
+      },
+      {
+        "source": "GOLD",
+        "quote": "\"DIMENSAO_NOMINAL\": \"100 MM\"",
+        "locator": "Registro chunk_id0523, gold_items único e três serviços"
+      },
+      {
+        "source": "RESULTS",
+        "quote": "\"graphHit\": 96.61",
+        "locator": "performance Gemini/k15; demais cinco pares e consumption no mesmo arquivo"
+      }
+    ]
+  },
+  "checks": [
+    {
+      "unit": "P0001",
+      "criterion": "P01",
+      "status": "PASS",
+      "reason": "Mostrar como são entradas reais é função central.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P02",
+      "status": "PASS",
+      "reason": "Linhas sustentam exemplos; preparação explica transformação e separação dos metadados.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P03",
+      "status": "PASS",
+      "reason": "Contagens18 precedem recortes19;0523 prepara registro21.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P04",
+      "status": "PASS",
+      "reason": "Mesma descrição com diâmetros distintos mostra papel da colunaItem, não redundância vazia.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P05",
+      "status": "PASS",
+      "reason": "Tabela permanece nos dados da avaliação, não abre método novo.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P06",
+      "status": "PASS",
+      "reason": "Arquivo/folha/linha e colunas selecionadas visíveis; contexto não rebatizado orçamento de serviços.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P07",
+      "status": "PASS",
+      "reason": "Unidade passa linha→descrição consolidada, distinção anunciada.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F01",
+      "status": "PASS",
+      "reason": "Seis linhas, campos e procedimento de preparação inventariados; contexto UBS vem do acervo, não de suposta edição do portal.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F02",
+      "status": "PASS",
+      "reason": "Tabelas transcrevem; programa prepara o texto; quantidade/unidade são metadados.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F03",
+      "status": "PASS",
+      "reason": "Descrição e Item são colunas distintas; códigos internos não são códigos-alvo.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F04",
+      "status": "PASS",
+      "reason": "As elétricas retoma as três linhas9/10/13; metadados pertencem às respectivas origens.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F05",
+      "status": "PASS",
+      "reason": "Vazios/repetidos refere-se a campos inteiros; colunas selecionadas não são toda a planilha.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F06",
+      "status": "PASS",
+      "reason": "Originais XLSX/CSV e preparação131–143/194 consultados; tabela não inventa dados de custo.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F07",
+      "status": "NA",
+      "reason": "transcrição do corpus do estudo e preparação própria, com arquivos/origem visíveis, não alegação bibliográfica externa.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F08",
+      "status": "NA",
+      "reason": "preparação não implica efeito causal no desempenho.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F09",
+      "status": "PASS",
+      "reason": "54–56 e9/10/13 são linhas, Nº são índices, quantidades preservam m/pç; decimal brasileiro fiel.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F10",
+      "status": "PASS",
+      "reason": "Não compara desempenho hidráulico/elétrico; são exemplos de entrada de duas disciplinas.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F11",
+      "status": "NA",
+      "reason": "transcrição de linhas, sem amostragem inferencial ou significância.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Planilhas e disciplinas apresentados18; seção/subseção explicitadas como contexto, não jargão pressuposto.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F13",
+      "status": "PASS",
+      "reason": "Tubo, caixas e curva descritos por nome e dimensões; leitor vê registros reais sem formação civil.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F14",
+      "status": "PASS",
+      "reason": "Representação composta corresponde a duas tabelas e faixa de preparação, não a uma fala de período longo.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F15",
+      "status": "PASS",
+      "reason": "Transcrição identificada como acervo, colunas selecionadas; sem apropriação de imagem de terceiro.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Entrada de preparação é seção/subseção/descrição/item; operações e saída uppercase exemplificadas por0523.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F17",
+      "status": "PASS",
+      "reason": "Preparação descreve código e corpus existentes, não nova coleta dos projetos.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F18",
+      "status": "PASS",
+      "reason": "Quantidades com vírgula e unidades originais; descrição/seção/consolidação acentuadas.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F19",
+      "status": "PASS",
+      "reason": "Quantidade não é atributo semântico nem códigoSINAPI; colunaItem não é alvo vinculado.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F20",
+      "status": "PASS",
+      "reason": "Não são códigos vinculados é estado do corpus de entrada mostrado, não inexistência de serviços correspondentes.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F21",
+      "status": "PASS",
+      "reason": "Corpus próprio/proveniência visível e código próprio sustentam relato; nenhuma fonte decorativa inventada.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F22",
+      "status": "NA",
+      "reason": "arquivos/código do estudo, não afirmação externa citada.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "P0002",
+      "criterion": "P01",
+      "status": "PASS",
+      "reason": "Abrir um registro de referência e seu uso é função central.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "P0002",
+      "criterion": "P02",
+      "status": "PASS",
+      "reason": "Campos sustentam anotação; falta de posição justifica alternativas, não corrige automaticamente todas as saídas.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "P0002",
+      "criterion": "P03",
+      "status": "PASS",
+      "reason": "Processo de anotação20 precede exemplo21; uso pós-predição prepara métricas23.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "P0002",
+      "criterion": "P04",
+      "status": "PASS",
+      "reason": "Um item/três códigos repetido para evitar confundir unidades de avaliação.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "P0002",
+      "criterion": "P05",
+      "status": "PASS",
+      "reason": "Gold permanece na avaliação, não confunde com inferência do sistema.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "P0002",
+      "criterion": "P06",
+      "status": "PASS",
+      "reason": "Crédito CAIXA junto de aplicações; origem anotada do estudo e limite de independência explícitos.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "P0002",
+      "criterion": "P07",
+      "status": "PASS",
+      "reason": "Um registro possui um item e três alternativas, não três amostras independentes.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F01",
+      "status": "PASS",
+      "reason": "Texto0523, classificação/atributo/códigos, aplicações, ambiguidade e uso pós-predição discriminados.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F02",
+      "status": "PASS",
+      "reason": "Registro anotado contém campos; executor infere sem gold; avaliador compara depois.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F03",
+      "status": "PASS",
+      "reason": "Um item e três alternativas não significam três entradas nem seleção obrigatória de todas.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F04",
+      "status": "PASS",
+      "reason": "Essa posição retoma ramal/prumada/subcoletor; referência e predição têm papéis separados.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F05",
+      "status": "PASS",
+      "reason": "Ao menos um é regra existencial; todos é seleção negada, não generalização universal.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F06",
+      "status": "PASS",
+      "reason": "Gold0523, chunks523, executor210/256 e evaluator732–757 sustentam método; CAIXA sustenta aplicações.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F07",
+      "status": "PASS",
+      "reason": "CAIXA2023 p20/88/138 corresponde exatamente às três posições; não apoia suposta nova execução doLLM.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F08",
+      "status": "NA",
+      "reason": "conjunto anotado não demonstra causa de acerto.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F09",
+      "status": "PASS",
+      "reason": "0523/códigos são identificadores;100MM é nominal, um item tem três códigos alternativos.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F10",
+      "status": "PASS",
+      "reason": "Compara posições de instalação para justificar alternativas, não equivalência técnica universal.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F11",
+      "status": "NA",
+      "reason": "um registro real anotado, sem estimativa de confiabilidade entre anotadores.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Gold apresentado20; blocos literais e nomes legíveis21, INHI já expandida no recorte; posições explicadas na fala.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F13",
+      "status": "PASS",
+      "reason": "Posição de instalação é explicitada como diferença; não se exige reconstruir projeto hidráulico.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F14",
+      "status": "PASS",
+      "reason": "Tela separa entrada/classificação/atributo/códigos; fala explica um bloco por parágrafo.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F15",
+      "status": "PASS",
+      "reason": "Descrições/aplicações resumidas e creditadas; transcrição do gold não vira dado novo independente.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Referência real liga entrada, classificação, atributo e alvos; regra Hit e uso pós-predição explicados sem caixa-preta.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F17",
+      "status": "PASS",
+      "reason": "Registro preservado, sem nova inferência ou revisão independente alegada; gold associado depois da predição.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F18",
+      "status": "PASS",
+      "reason": "Identificadores preservados literalmente; classificação, código e descrição acentuados nas legendas.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F19",
+      "status": "PASS",
+      "reason": "Hit aceita interseção não vazia, não certifica todas as saídas nem exige todos os códigos.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F20",
+      "status": "PASS",
+      "reason": "Entrada não informa posição: inspeção literal0523, sem alegar que nenhuma outra fonte poderia informá-la.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F21",
+      "status": "PASS",
+      "reason": "Proposições próprias apoiadas pelo gold; aplicações externas possuem CAIXA na mesma unidade.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F22",
+      "status": "PASS",
+      "reason": "Original CAIXA e metadados da consulta local reconciliados com entrada bibliográfica e páginas dos códigos.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "P0003",
+      "criterion": "P01",
+      "status": "PASS",
+      "reason": "Concluir resultados e delimitar continuidade é função central.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "P0003",
+      "criterion": "P02",
+      "status": "PASS",
+      "reason": "Condição/valores sustentam comparação restrita; consumo acompanha qualidade, não deriva causalidade.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "P0003",
+      "criterion": "P03",
+      "status": "PASS",
+      "reason": "Métricas e gráficos precedem conclusão31; agenda32 vem depois da síntese.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "P0003",
+      "criterion": "P04",
+      "status": "PASS",
+      "reason": "Repetir limitesmodelok e razões na conclusão preserva interpretação, sem outro resultado.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "P0003",
+      "criterion": "P05",
+      "status": "PASS",
+      "reason": "Síntese após consumo30 e antes agenda32, mantendo narrativa acadêmica.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "P0003",
+      "criterion": "P06",
+      "status": "PASS",
+      "reason": "Definição Google citada; conclusão própria e futuro claramente proposto.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "P0003",
+      "criterion": "P07",
+      "status": "PASS",
+      "reason": "354descrições mantidas; seis condições não significam seis corpora ou ensaios independentes completos.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F01",
+      "status": "PASS",
+      "reason": "Definição, seis comparações, condição máxima, razões, contribuição, conservação e três propostas separados.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F02",
+      "status": "PASS",
+      "reason": "Token é unidade; proposta/comparador são sistemas; agenda é futura, não comportamento observado.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F03",
+      "status": "PASS",
+      "reason": "Maior é comparação dos seis pares definidos; localizar perdas não significa causalidade isolada.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F04",
+      "status": "PASS",
+      "reason": "Seis pares retoma dois modelos×três k; apenas restringe a nova agenda de continuidade.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F05",
+      "status": "PASS",
+      "reason": "Recorte354/INHI/INEL e seis pares restringem superioridade; propostas não demonstradas.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F06",
+      "status": "PASS",
+      "reason": "Tabelas1/3 do artigo e results.json sustentam números; Google sustenta apenas granularidade token.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F07",
+      "status": "PASS",
+      "reason": "Google About tokens apoia parte de palavra; não se atribuem a essa fonte resultados ou contribuições próprias.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F08",
+      "status": "PASS",
+      "reason": "Comparação de sistemas explicitamente não isola contribuição causal da ontologia.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F09",
+      "status": "PASS",
+      "reason": "96,61−82,49=14,12pp; razão adimensional2,49–5,66, não porcentagem de custo.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F10",
+      "status": "PASS",
+      "reason": "Mesmo modelo/k compara sistemas; seis pares cobrem2modelos×3k, sem misturar condições.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F11",
+      "status": "PASS",
+      "reason": "Percentuais publicados, sem testes de significância ou previsão universal.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Token definido antes do consumo; Entity Linking/LLM/grafo preparados05–08; k eHit preparados22/23.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F13",
+      "status": "PASS",
+      "reason": "Leitor de Computação já viu catálogo/serviços e comparação proposta/híbrido; conclusão explicita escopo.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F14",
+      "status": "PASS",
+      "reason": "Tela31 separa resultado/contribuição/consumo; token23 e agenda32 são dependências locais explicitadas.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F15",
+      "status": "PASS",
+      "reason": "Definição parafraseada e citada; números próprios publicados não vendidos como experimento inédito.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Conclusão usa mecanismos já exemplificados; definição de token basta ao indicador, não requer ensinar tokenizer.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F17",
+      "status": "PASS",
+      "reason": "Teve relata números publicados; permite localizar perdas é acesso ao registro, não prova de causalidade.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F18",
+      "status": "PASS",
+      "reason": "Conclusão, interpretação e avaliação acentuadas; pontos percentuais e multiplicador corretos.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F19",
+      "status": "PASS",
+      "reason": "Hit maior não significa todos retornos corretos; tokens não são preço/latência; comparação não é ablação.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F20",
+      "status": "PASS",
+      "reason": "Não isola causalidade é limite do desenho; não se declara inexistência de outras soluções.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F21",
+      "status": "PASS",
+      "reason": "Google citado na definição; resultados, interpretação e agenda têm estatutos próprios distintos.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F22",
+      "status": "PASS",
+      "reason": "Google oficial aberto, About tokens e rodapé consultados; ano original não inventado, uso apenas conceitual.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "T0001",
+      "criterion": "T01",
+      "status": "PASS",
+      "reason": "Exemplos de entrada→anotação da descrição0523, especificação concreta.",
+      "anchors": [
+        {
+          "unit": "P0001",
+          "quote": "As duas tabelas transcrevem seis linhas reais das listas de materiais do grupo UBS do acervo, com descrição, item, quantidade e unidade, identificando arquivos, folha e linhas; as três linhas hidrossanitárias 54–56 mostram tubo PVC com 100, 50 e 75 mm e quantidades 99,36, 38,88 e 25,59 m, enquanto as elétricas 9, 10 e 13 mostram duas caixas PVC e uma curva, com 290, 86 e 1 peças; a preparação combina seção, subseção, descrição e item, elimina campos inteiros vazios ou repetidos, consolida espaços e converte o texto para maiúsculas; quantidade, unidade e origem permanecem nos metadados, e os códigos internos da planilha não são alvos SINAPI já vinculados."
+        },
+        {
+          "unit": "P0002",
+          "quote": "O registro 0523 contém a descrição PVC ACESSÓRIOS - PVC ESGOTO - TUBO PVC PONTA-BOLSA C/ VIROLA - 100 MM - 4\", um item em gold_items, classificação INHI no grupo de esgoto e caderno de instalações prediais de esgoto, componente normalizado TUBO, atributo DIMENSAO_NOMINAL=100 MM e códigos 89714, 89800, 89848; os serviços distinguem instalação em ramal, prumada ou subcoletor aéreo [CAIXA, 2023]; a entrada não especifica essa posição e a anotação preserva três alternativas para um item, sem exigir seleção de todos; trata-se do registro anotado preservado, não resposta do modelo nem nova validação independente; o executor usa a descrição na inferência e associa o gold ao resultado depois da predição, e Hit@3 verifica presença de ao menos um código aceitável."
+        }
+      ]
+    },
+    {
+      "unit": "T0001",
+      "criterion": "T02",
+      "status": "PASS",
+      "reason": "Sem conector que transforme preparação em garantia de qualidade.",
+      "anchors": [
+        {
+          "unit": "P0001",
+          "quote": "As duas tabelas transcrevem seis linhas reais das listas de materiais do grupo UBS do acervo, com descrição, item, quantidade e unidade, identificando arquivos, folha e linhas; as três linhas hidrossanitárias 54–56 mostram tubo PVC com 100, 50 e 75 mm e quantidades 99,36, 38,88 e 25,59 m, enquanto as elétricas 9, 10 e 13 mostram duas caixas PVC e uma curva, com 290, 86 e 1 peças; a preparação combina seção, subseção, descrição e item, elimina campos inteiros vazios ou repetidos, consolida espaços e converte o texto para maiúsculas; quantidade, unidade e origem permanecem nos metadados, e os códigos internos da planilha não são alvos SINAPI já vinculados."
+        },
+        {
+          "unit": "P0002",
+          "quote": "O registro 0523 contém a descrição PVC ACESSÓRIOS - PVC ESGOTO - TUBO PVC PONTA-BOLSA C/ VIROLA - 100 MM - 4\", um item em gold_items, classificação INHI no grupo de esgoto e caderno de instalações prediais de esgoto, componente normalizado TUBO, atributo DIMENSAO_NOMINAL=100 MM e códigos 89714, 89800, 89848; os serviços distinguem instalação em ramal, prumada ou subcoletor aéreo [CAIXA, 2023]; a entrada não especifica essa posição e a anotação preserva três alternativas para um item, sem exigir seleção de todos; trata-se do registro anotado preservado, não resposta do modelo nem nova validação independente; o executor usa a descrição na inferência e associa o gold ao resultado depois da predição, e Hit@3 verifica presença de ao menos um código aceitável."
+        }
+      ]
+    },
+    {
+      "unit": "T0001",
+      "criterion": "T03",
+      "status": "PASS",
+      "reason": "Mesmo tubo100MM liga recorte original a descrição consolidada.",
+      "anchors": [
+        {
+          "unit": "P0001",
+          "quote": "As duas tabelas transcrevem seis linhas reais das listas de materiais do grupo UBS do acervo, com descrição, item, quantidade e unidade, identificando arquivos, folha e linhas; as três linhas hidrossanitárias 54–56 mostram tubo PVC com 100, 50 e 75 mm e quantidades 99,36, 38,88 e 25,59 m, enquanto as elétricas 9, 10 e 13 mostram duas caixas PVC e uma curva, com 290, 86 e 1 peças; a preparação combina seção, subseção, descrição e item, elimina campos inteiros vazios ou repetidos, consolida espaços e converte o texto para maiúsculas; quantidade, unidade e origem permanecem nos metadados, e os códigos internos da planilha não são alvos SINAPI já vinculados."
+        },
+        {
+          "unit": "P0002",
+          "quote": "O registro 0523 contém a descrição PVC ACESSÓRIOS - PVC ESGOTO - TUBO PVC PONTA-BOLSA C/ VIROLA - 100 MM - 4\", um item em gold_items, classificação INHI no grupo de esgoto e caderno de instalações prediais de esgoto, componente normalizado TUBO, atributo DIMENSAO_NOMINAL=100 MM e códigos 89714, 89800, 89848; os serviços distinguem instalação em ramal, prumada ou subcoletor aéreo [CAIXA, 2023]; a entrada não especifica essa posição e a anotação preserva três alternativas para um item, sem exigir seleção de todos; trata-se do registro anotado preservado, não resposta do modelo nem nova validação independente; o executor usa a descrição na inferência e associa o gold ao resultado depois da predição, e Hit@3 verifica presença de ao menos um código aceitável."
+        }
+      ]
+    },
+    {
+      "unit": "T0001",
+      "criterion": "T04",
+      "status": "PASS",
+      "reason": "Quantidade é metadado; não vira rótulo ao entrar no gold.",
+      "anchors": [
+        {
+          "unit": "P0001",
+          "quote": "As duas tabelas transcrevem seis linhas reais das listas de materiais do grupo UBS do acervo, com descrição, item, quantidade e unidade, identificando arquivos, folha e linhas; as três linhas hidrossanitárias 54–56 mostram tubo PVC com 100, 50 e 75 mm e quantidades 99,36, 38,88 e 25,59 m, enquanto as elétricas 9, 10 e 13 mostram duas caixas PVC e uma curva, com 290, 86 e 1 peças; a preparação combina seção, subseção, descrição e item, elimina campos inteiros vazios ou repetidos, consolida espaços e converte o texto para maiúsculas; quantidade, unidade e origem permanecem nos metadados, e os códigos internos da planilha não são alvos SINAPI já vinculados."
+        },
+        {
+          "unit": "P0002",
+          "quote": "O registro 0523 contém a descrição PVC ACESSÓRIOS - PVC ESGOTO - TUBO PVC PONTA-BOLSA C/ VIROLA - 100 MM - 4\", um item em gold_items, classificação INHI no grupo de esgoto e caderno de instalações prediais de esgoto, componente normalizado TUBO, atributo DIMENSAO_NOMINAL=100 MM e códigos 89714, 89800, 89848; os serviços distinguem instalação em ramal, prumada ou subcoletor aéreo [CAIXA, 2023]; a entrada não especifica essa posição e a anotação preserva três alternativas para um item, sem exigir seleção de todos; trata-se do registro anotado preservado, não resposta do modelo nem nova validação independente; o executor usa a descrição na inferência e associa o gold ao resultado depois da predição, e Hit@3 verifica presença de ao menos um código aceitável."
+        }
+      ]
+    },
+    {
+      "unit": "T0001",
+      "criterion": "T05",
+      "status": "PASS",
+      "reason": "Transição real19→20→21 explicita anotador antes de abrir registro.",
+      "anchors": [
+        {
+          "unit": "P0001",
+          "quote": "As duas tabelas transcrevem seis linhas reais das listas de materiais do grupo UBS do acervo, com descrição, item, quantidade e unidade, identificando arquivos, folha e linhas; as três linhas hidrossanitárias 54–56 mostram tubo PVC com 100, 50 e 75 mm e quantidades 99,36, 38,88 e 25,59 m, enquanto as elétricas 9, 10 e 13 mostram duas caixas PVC e uma curva, com 290, 86 e 1 peças; a preparação combina seção, subseção, descrição e item, elimina campos inteiros vazios ou repetidos, consolida espaços e converte o texto para maiúsculas; quantidade, unidade e origem permanecem nos metadados, e os códigos internos da planilha não são alvos SINAPI já vinculados."
+        },
+        {
+          "unit": "P0002",
+          "quote": "O registro 0523 contém a descrição PVC ACESSÓRIOS - PVC ESGOTO - TUBO PVC PONTA-BOLSA C/ VIROLA - 100 MM - 4\", um item em gold_items, classificação INHI no grupo de esgoto e caderno de instalações prediais de esgoto, componente normalizado TUBO, atributo DIMENSAO_NOMINAL=100 MM e códigos 89714, 89800, 89848; os serviços distinguem instalação em ramal, prumada ou subcoletor aéreo [CAIXA, 2023]; a entrada não especifica essa posição e a anotação preserva três alternativas para um item, sem exigir seleção de todos; trata-se do registro anotado preservado, não resposta do modelo nem nova validação independente; o executor usa a descrição na inferência e associa o gold ao resultado depois da predição, e Hit@3 verifica presença de ao menos um código aceitável."
+        }
+      ]
+    },
+    {
+      "unit": "T0002",
+      "criterion": "T01",
+      "status": "PASS",
+      "reason": "Anotação→avaliação/síntese; complementação do papel do gabarito.",
+      "anchors": [
+        {
+          "unit": "P0002",
+          "quote": "O registro 0523 contém a descrição PVC ACESSÓRIOS - PVC ESGOTO - TUBO PVC PONTA-BOLSA C/ VIROLA - 100 MM - 4\", um item em gold_items, classificação INHI no grupo de esgoto e caderno de instalações prediais de esgoto, componente normalizado TUBO, atributo DIMENSAO_NOMINAL=100 MM e códigos 89714, 89800, 89848; os serviços distinguem instalação em ramal, prumada ou subcoletor aéreo [CAIXA, 2023]; a entrada não especifica essa posição e a anotação preserva três alternativas para um item, sem exigir seleção de todos; trata-se do registro anotado preservado, não resposta do modelo nem nova validação independente; o executor usa a descrição na inferência e associa o gold ao resultado depois da predição, e Hit@3 verifica presença de ao menos um código aceitável."
+        },
+        {
+          "unit": "P0003",
+          "quote": "Token é uma unidade de texto processada pelo modelo e pode corresponder a parte de uma palavra [Google, Gemini API, s.d.]; no recorte INHI/INEL de 354 descrições, a proposta teve Hit@3 maior nos seis pares modelo×k avaliados, chegando a 96,61% contra 82,49% com Gemini 3.1 Flash Lite/k15, diferença de 14,12 pontos percentuais, com mais chamadas e razões de tokens proposta/híbrido entre 2,49 e 5,66; a contribuição combina Entity Linking a serviços SINAPI, interpretação por LLM, opções do grafo e registro das decisões intermediárias que permite localizar perdas, sem isolar causalmente o efeito da ontologia; retirar a tela de seleção conserva sua explicação na fala da recuperação e da baseline, e a agenda mantém apenas ampliar classes, avaliar textos narrativos e outros LLMs, como propostas autorais de continuidade, não resultados já demonstrados."
+        }
+      ]
+    },
+    {
+      "unit": "T0002",
+      "criterion": "T02",
+      "status": "PASS",
+      "reason": "Presença de código aceitável não implica causalidade do grafo.",
+      "anchors": [
+        {
+          "unit": "P0002",
+          "quote": "O registro 0523 contém a descrição PVC ACESSÓRIOS - PVC ESGOTO - TUBO PVC PONTA-BOLSA C/ VIROLA - 100 MM - 4\", um item em gold_items, classificação INHI no grupo de esgoto e caderno de instalações prediais de esgoto, componente normalizado TUBO, atributo DIMENSAO_NOMINAL=100 MM e códigos 89714, 89800, 89848; os serviços distinguem instalação em ramal, prumada ou subcoletor aéreo [CAIXA, 2023]; a entrada não especifica essa posição e a anotação preserva três alternativas para um item, sem exigir seleção de todos; trata-se do registro anotado preservado, não resposta do modelo nem nova validação independente; o executor usa a descrição na inferência e associa o gold ao resultado depois da predição, e Hit@3 verifica presença de ao menos um código aceitável."
+        },
+        {
+          "unit": "P0003",
+          "quote": "Token é uma unidade de texto processada pelo modelo e pode corresponder a parte de uma palavra [Google, Gemini API, s.d.]; no recorte INHI/INEL de 354 descrições, a proposta teve Hit@3 maior nos seis pares modelo×k avaliados, chegando a 96,61% contra 82,49% com Gemini 3.1 Flash Lite/k15, diferença de 14,12 pontos percentuais, com mais chamadas e razões de tokens proposta/híbrido entre 2,49 e 5,66; a contribuição combina Entity Linking a serviços SINAPI, interpretação por LLM, opções do grafo e registro das decisões intermediárias que permite localizar perdas, sem isolar causalmente o efeito da ontologia; retirar a tela de seleção conserva sua explicação na fala da recuperação e da baseline, e a agenda mantém apenas ampliar classes, avaliar textos narrativos e outros LLMs, como propostas autorais de continuidade, não resultados já demonstrados."
+        }
+      ]
+    },
+    {
+      "unit": "T0002",
+      "criterion": "T03",
+      "status": "PASS",
+      "reason": "354eHit pertencem ao experimento completo, não só ao0523.",
+      "anchors": [
+        {
+          "unit": "P0002",
+          "quote": "O registro 0523 contém a descrição PVC ACESSÓRIOS - PVC ESGOTO - TUBO PVC PONTA-BOLSA C/ VIROLA - 100 MM - 4\", um item em gold_items, classificação INHI no grupo de esgoto e caderno de instalações prediais de esgoto, componente normalizado TUBO, atributo DIMENSAO_NOMINAL=100 MM e códigos 89714, 89800, 89848; os serviços distinguem instalação em ramal, prumada ou subcoletor aéreo [CAIXA, 2023]; a entrada não especifica essa posição e a anotação preserva três alternativas para um item, sem exigir seleção de todos; trata-se do registro anotado preservado, não resposta do modelo nem nova validação independente; o executor usa a descrição na inferência e associa o gold ao resultado depois da predição, e Hit@3 verifica presença de ao menos um código aceitável."
+        },
+        {
+          "unit": "P0003",
+          "quote": "Token é uma unidade de texto processada pelo modelo e pode corresponder a parte de uma palavra [Google, Gemini API, s.d.]; no recorte INHI/INEL de 354 descrições, a proposta teve Hit@3 maior nos seis pares modelo×k avaliados, chegando a 96,61% contra 82,49% com Gemini 3.1 Flash Lite/k15, diferença de 14,12 pontos percentuais, com mais chamadas e razões de tokens proposta/híbrido entre 2,49 e 5,66; a contribuição combina Entity Linking a serviços SINAPI, interpretação por LLM, opções do grafo e registro das decisões intermediárias que permite localizar perdas, sem isolar causalmente o efeito da ontologia; retirar a tela de seleção conserva sua explicação na fala da recuperação e da baseline, e a agenda mantém apenas ampliar classes, avaliar textos narrativos e outros LLMs, como propostas autorais de continuidade, não resultados já demonstrados."
+        }
+      ]
+    },
+    {
+      "unit": "T0002",
+      "criterion": "T04",
+      "status": "PASS",
+      "reason": "Registro real de referência não vira resposta real do exemplo da torneira.",
+      "anchors": [
+        {
+          "unit": "P0002",
+          "quote": "O registro 0523 contém a descrição PVC ACESSÓRIOS - PVC ESGOTO - TUBO PVC PONTA-BOLSA C/ VIROLA - 100 MM - 4\", um item em gold_items, classificação INHI no grupo de esgoto e caderno de instalações prediais de esgoto, componente normalizado TUBO, atributo DIMENSAO_NOMINAL=100 MM e códigos 89714, 89800, 89848; os serviços distinguem instalação em ramal, prumada ou subcoletor aéreo [CAIXA, 2023]; a entrada não especifica essa posição e a anotação preserva três alternativas para um item, sem exigir seleção de todos; trata-se do registro anotado preservado, não resposta do modelo nem nova validação independente; o executor usa a descrição na inferência e associa o gold ao resultado depois da predição, e Hit@3 verifica presença de ao menos um código aceitável."
+        },
+        {
+          "unit": "P0003",
+          "quote": "Token é uma unidade de texto processada pelo modelo e pode corresponder a parte de uma palavra [Google, Gemini API, s.d.]; no recorte INHI/INEL de 354 descrições, a proposta teve Hit@3 maior nos seis pares modelo×k avaliados, chegando a 96,61% contra 82,49% com Gemini 3.1 Flash Lite/k15, diferença de 14,12 pontos percentuais, com mais chamadas e razões de tokens proposta/híbrido entre 2,49 e 5,66; a contribuição combina Entity Linking a serviços SINAPI, interpretação por LLM, opções do grafo e registro das decisões intermediárias que permite localizar perdas, sem isolar causalmente o efeito da ontologia; retirar a tela de seleção conserva sua explicação na fala da recuperação e da baseline, e a agenda mantém apenas ampliar classes, avaliar textos narrativos e outros LLMs, como propostas autorais de continuidade, não resultados já demonstrados."
+        }
+      ]
+    },
+    {
+      "unit": "T0002",
+      "criterion": "T05",
+      "status": "PASS",
+      "reason": "Sequência real22–30 prepara conclusão31; representação não finge adjacência direta21→31.",
+      "anchors": [
+        {
+          "unit": "P0002",
+          "quote": "O registro 0523 contém a descrição PVC ACESSÓRIOS - PVC ESGOTO - TUBO PVC PONTA-BOLSA C/ VIROLA - 100 MM - 4\", um item em gold_items, classificação INHI no grupo de esgoto e caderno de instalações prediais de esgoto, componente normalizado TUBO, atributo DIMENSAO_NOMINAL=100 MM e códigos 89714, 89800, 89848; os serviços distinguem instalação em ramal, prumada ou subcoletor aéreo [CAIXA, 2023]; a entrada não especifica essa posição e a anotação preserva três alternativas para um item, sem exigir seleção de todos; trata-se do registro anotado preservado, não resposta do modelo nem nova validação independente; o executor usa a descrição na inferência e associa o gold ao resultado depois da predição, e Hit@3 verifica presença de ao menos um código aceitável."
+        },
+        {
+          "unit": "P0003",
+          "quote": "Token é uma unidade de texto processada pelo modelo e pode corresponder a parte de uma palavra [Google, Gemini API, s.d.]; no recorte INHI/INEL de 354 descrições, a proposta teve Hit@3 maior nos seis pares modelo×k avaliados, chegando a 96,61% contra 82,49% com Gemini 3.1 Flash Lite/k15, diferença de 14,12 pontos percentuais, com mais chamadas e razões de tokens proposta/híbrido entre 2,49 e 5,66; a contribuição combina Entity Linking a serviços SINAPI, interpretação por LLM, opções do grafo e registro das decisões intermediárias que permite localizar perdas, sem isolar causalmente o efeito da ontologia; retirar a tela de seleção conserva sua explicação na fala da recuperação e da baseline, e a agenda mantém apenas ampliar classes, avaliar textos narrativos e outros LLMs, como propostas autorais de continuidade, não resultados já demonstrados."
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D01",
+      "status": "PASS",
+      "reason": "Conclusão local31 retoma pergunta/proposta e resultados; não certifica título/resumo do artigo.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D02",
+      "status": "PASS",
+      "reason": "Valores/códigos/campos correspondem aJSON, tela, notas e fala; numeração38 sincronizada.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D03",
+      "status": "PASS",
+      "reason": "Vinculação e registro intermediário retomam contribuições06; comparação restrita não vira causalidade.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D04",
+      "status": "PASS",
+      "reason": "Transcrição do acervo identificada; CAIXA e Google creditados; nenhum arquivo sensível novo ou nova imagem externa.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D05",
+      "status": "PASS",
+      "reason": "Três alternativas não escondem ambiguidade, um anotador não vira independência, consumo adicional não omitido.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D06",
+      "status": "PASS",
+      "reason": "XLSX lidos, código de preparação/executor/avaliador e gold inspecionados; não se alega reexecução do experimento.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D07",
+      "status": "PASS",
+      "reason": "CAIXA2023/Google reconciliados com bibliografia existente e conteúdos consultados; nenhuma referência fictícia.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D08",
+      "status": "PASS",
+      "reason": "SomenteENIAC alterado; completa, diagramas principais, dados e dissertação preservados; revisão26/27 integrada autorizadamente.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D09",
+      "status": "PASS",
+      "reason": "Exemplos concretos de linha e gold permitem ao público de Computação acompanhar o domínio sem conhecimento civil.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D10",
+      "status": "PASS",
+      "reason": "Três grupos únicos,10unidades/113critérios; repetições DOM/notas não contadas como nova ciência.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D11",
+      "status": "PASS",
+      "reason": "Identidade primária CAIXA/caderno2023 e Google/docs/undated conferida; créditos visíveis e entradas existentes.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D12",
+      "status": "PASS",
+      "reason": "Contrato/rascunho/exame inicial/consulta/confronto/finalização com checkpoints e gate; sem downloads pendentes.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D13",
+      "status": "PASS",
+      "reason": "CAIXA basta às três descrições oficiais; Google basta à definição local; resultados próprios apoiados em artigo/dados, sem consenso amplo.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "G0001",
+      "criterion": "G01",
+      "status": "PASS",
+      "reason": "Exemplos de dados e referência tornam avaliação compreensível; conclusão reúne resultado/contribuição/limite.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "G0001",
+      "criterion": "G02",
+      "status": "PASS",
+      "reason": "Retirada autorizada17 conserva seleção na fala16/17; futuros removidos, demais resultados/diagramas preservados.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "G0001",
+      "criterion": "G03",
+      "status": "PASS",
+      "reason": "Fronteiras18→19→20→21→22,30→31→32 e16→17 examinadas; glosa23 corrige dependência token antes de30.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    }
+  ],
+  "risk_reviews": [
+    {
+      "id": "R0001",
+      "status": "PASS",
+      "reason": "Todos pertence à negação de obrigação de selecionar os três; avaliador usa presença de pelo menos um alvo.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "O registro 0523 contém a descrição PVC ACESSÓRIOS - PVC ESGOTO - TUBO PVC PONTA-BOLSA C/ VIROLA - 100 MM - 4\", um item em gold_items, classificação INHI no grupo de esgoto e caderno de instalações prediais de esgoto, componente normalizado TUBO, atributo DIMENSAO_NOMINAL=100 MM e códigos 89714, 89800, 89848; os serviços distinguem instalação em ramal, prumada ou subcoletor aéreo [CAIXA, 2023]; a entrada não especifica essa posição e a anotação preserva três alternativas para um item, sem exigir seleção de todos; trata-se do registro anotado preservado, não resposta do modelo nem nova validação independente; o executor usa a descrição na inferência e associa o gold ao resultado depois da predição, e Hit@3 verifica presença de ao menos um código aceitável."
+        },
+        {
+          "source": "EVAL",
+          "quote": "# -- Disambiguation (Hit@K: any predicted code in acceptable gold set)",
+          "locator": "evaluate_single,732–757"
+        }
+      ]
+    },
+    {
+      "id": "R0002",
+      "status": "PASS",
+      "reason": "Percentuais correspondem ao mesmo modelo/k15 e354descrições; diferença14,12pp, não porcentagem relativa.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "Token é uma unidade de texto processada pelo modelo e pode corresponder a parte de uma palavra [Google, Gemini API, s.d.]; no recorte INHI/INEL de 354 descrições, a proposta teve Hit@3 maior nos seis pares modelo×k avaliados, chegando a 96,61% contra 82,49% com Gemini 3.1 Flash Lite/k15, diferença de 14,12 pontos percentuais, com mais chamadas e razões de tokens proposta/híbrido entre 2,49 e 5,66; a contribuição combina Entity Linking a serviços SINAPI, interpretação por LLM, opções do grafo e registro das decisões intermediárias que permite localizar perdas, sem isolar causalmente o efeito da ontologia; retirar a tela de seleção conserva sua explicação na fala da recuperação e da baseline, e a agenda mantém apenas ampliar classes, avaliar textos narrativos e outros LLMs, como propostas autorais de continuidade, não resultados já demonstrados."
+        },
+        {
+          "source": "RESULTS",
+          "quote": "\"graphHit\": 96.61",
+          "locator": "performance Gemini/k15; demais cinco pares e consumption no mesmo arquivo"
+        }
+      ]
+    },
+    {
+      "id": "R0003",
+      "status": "PASS",
+      "reason": "Percentuais correspondem ao mesmo modelo/k15 e354descrições; diferença14,12pp, não porcentagem relativa.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "Token é uma unidade de texto processada pelo modelo e pode corresponder a parte de uma palavra [Google, Gemini API, s.d.]; no recorte INHI/INEL de 354 descrições, a proposta teve Hit@3 maior nos seis pares modelo×k avaliados, chegando a 96,61% contra 82,49% com Gemini 3.1 Flash Lite/k15, diferença de 14,12 pontos percentuais, com mais chamadas e razões de tokens proposta/híbrido entre 2,49 e 5,66; a contribuição combina Entity Linking a serviços SINAPI, interpretação por LLM, opções do grafo e registro das decisões intermediárias que permite localizar perdas, sem isolar causalmente o efeito da ontologia; retirar a tela de seleção conserva sua explicação na fala da recuperação e da baseline, e a agenda mantém apenas ampliar classes, avaliar textos narrativos e outros LLMs, como propostas autorais de continuidade, não resultados já demonstrados."
+        },
+        {
+          "source": "RESULTS",
+          "quote": "\"graphHit\": 96.61",
+          "locator": "performance Gemini/k15; demais cinco pares e consumption no mesmo arquivo"
+        }
+      ]
+    }
+  ],
+  "profile_overrides": {
+    "audience": "Pesquisadores de Ciência da Computação no ENIAC, sem domínio pressuposto de Engenharia Civil",
+    "reader_context": {
+      "assumed_knowledge": [
+        "Fundamentos de Ciência da Computação"
+      ],
+      "not_assumed": [
+        "Engenharia Civil",
+        "Orçamentação de obras",
+        "SINAPI e seus catálogos e cadernos técnicos"
+      ],
+      "explanation_policy": "Definir os conceitos da construção civil antes de depender deles; explicar objeto, função, relações e consequência para a pesquisa. Não tratar familiaridade com Computação como domínio automático de toda técnica especializada."
+    }
+  },
+  "references": [
+    {
+      "id": "R_CAIXA2023",
+      "citation_key": "CAIXA, 2023",
+      "identity": {
+        "title": "Caderno Técnico de Composições: Instalações Prediais de Esgoto -- Tubos e Conexões",
+        "author": "CAIXA",
+        "year": "2023",
+        "identifier": "SINAPI"
+      },
+      "entry": {
+        "source": "BIB",
+        "quote": "CAIXA ECONÔMICA FEDERAL. [SINAPI: caderno técnico de composições — instalações prediais de esgoto: tubos e conexões](https://www.caixa.gov.br/sinapi). Última atualização: ago. 2023; aferição: ago. 2022. Versão documental preservada localmente."
+      },
+      "verification": {
+        "status": "PASS",
+        "reason": "Capa/histórico e páginas20/88/138 reexaminados: título, autoria CAIXA, atualização2023, códigos e posições correspondem; entrada do roteiro-mestre reconciliada, sem garantir edição mais recente online.",
+        "anchor": {
+          "source": "C6V6_ESGOTO_META",
+          "quote": "{\n  \"kind\": \"actual_local_primary_consultation\",\n  \"authority\": \"institution\",\n  \"original_path\": \"/home/rrdls/eqm-code-renato-ramos/src/sinapi_extract_taxonomy_deprecated/cadernos_tecnicos/pdfs/SINAPI-CT-INSTALACOES-PREDIAIS-DE-ESGOTO-TUBOS-E-CONEXOES.pdf\",\n  \"original_sha256\": \"3f537d5dc4073d4cebce0f15e845dc995ca3241da281fb06ba8fa019a445e994\",\n  \"consulted_at\": \"2026-10-15T13:52:26.250942+00:00\",\n  \"method\": \"Extração pdftotext da capa/histórico e inspeção visual do logo CAIXA na capa. Campos normalizados abaixo são identificação editorial explícita, não metadados embutidos atribuídos ao PDF.\",\n  \"verified_identity\": {\n    \"title_normalized\": \"Caderno Técnico de Composições: Instalações Prediais de Esgoto -- Tubos e Conexões\",\n    \"author_visible\": \"CAIXA\",\n    \"identifier\": \"SINAPI-CT-INSTALACOES-PREDIAIS-DE-ESGOTO-TUBOS-E-CONEXOES.pdf\",\n    \"year_of_preserved_update\": \"2023\"\n  },\n  \"primary_cover_text\": \"                   SINAPI\\n\\n   SISTEMA NACIONAL DE PESQUISA DE\\nCUSTOS E ÍNDICES DA CONSTRUÇÃO CIVIL\\n\\n\\n\\n  CADERNO TÉCNICO DE COMPOSIÇÕES\\nINSTALAÇÕES PREDIAIS DE ESGOTO - TUBOS\\n             E CONEXÕES\\n\\n\\n\\n\\n                Aferido em: 08/2022\\n             Última Atualização: 08/2023\\n\\f\",\n  \"primary_revision_history_text\": \"                        CADERNO TÉCNICO DE COMPOSIÇÕES SINAPI\\n\\nHISTÓRICO DE REVISÕES\\nData      Revisão\\n08/2022   - Atualização dos coeficientes aferidos no Ciclo 1.\\n10/2022   - Descontinuação das composições de códigos 89862, 89863, 104331 a 104340,\\n          104342 e 104349.\\n11/2022   - Descontinuação da composição de código 89859.\\n08/2023   - Revisão do texto de introdução do grupo de composições.\\n\\n\\n\\n\\n                     INSTALAÇÕES PREDIAIS DE ESGOTO - TUBOS E CONEXÕES            2\\n\\f\",\n  \"visual_identity\": {\n    \"path\": \"/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/avaliacao-experimental-mecanismos/render-principal-v6/revisao-dados-esgoto-1.png\",\n    \"sha256\": \"5b61f5571b3838531c72278132f223c83a2503f159f99543eb999761c8ab8464\",\n    \"observation\": \"Logo CAIXA no alto da capa; título do caderno, aferição08/2022 e última atualização08/2023 visíveis.\"\n  },\n  \"status_limit\": \"Versão documental local preservada e histórico nela contido foram conferidos; não se afirma que seja a edição mais recente disponível no portal.\"\n}"
+        }
+      },
+      "publication_status": {
+        "status": "PASS",
+        "state": "corrected",
+        "reason": "Histórico do PDF inclui revisões até08/2023, incorporadas à edição lida. Descrições dos três códigos constam ATIVO. Não se afirma edição remota mais atual ou estado histórico de servidor.",
+        "anchor": {
+          "source": "C6V6_ESGOTO_META",
+          "quote": "{\n  \"kind\": \"actual_local_primary_consultation\",\n  \"authority\": \"institution\",\n  \"original_path\": \"/home/rrdls/eqm-code-renato-ramos/src/sinapi_extract_taxonomy_deprecated/cadernos_tecnicos/pdfs/SINAPI-CT-INSTALACOES-PREDIAIS-DE-ESGOTO-TUBOS-E-CONEXOES.pdf\",\n  \"original_sha256\": \"3f537d5dc4073d4cebce0f15e845dc995ca3241da281fb06ba8fa019a445e994\",\n  \"consulted_at\": \"2026-10-15T13:52:26.250942+00:00\",\n  \"method\": \"Extração pdftotext da capa/histórico e inspeção visual do logo CAIXA na capa. Campos normalizados abaixo são identificação editorial explícita, não metadados embutidos atribuídos ao PDF.\",\n  \"verified_identity\": {\n    \"title_normalized\": \"Caderno Técnico de Composições: Instalações Prediais de Esgoto -- Tubos e Conexões\",\n    \"author_visible\": \"CAIXA\",\n    \"identifier\": \"SINAPI-CT-INSTALACOES-PREDIAIS-DE-ESGOTO-TUBOS-E-CONEXOES.pdf\",\n    \"year_of_preserved_update\": \"2023\"\n  },\n  \"primary_cover_text\": \"                   SINAPI\\n\\n   SISTEMA NACIONAL DE PESQUISA DE\\nCUSTOS E ÍNDICES DA CONSTRUÇÃO CIVIL\\n\\n\\n\\n  CADERNO TÉCNICO DE COMPOSIÇÕES\\nINSTALAÇÕES PREDIAIS DE ESGOTO - TUBOS\\n             E CONEXÕES\\n\\n\\n\\n\\n                Aferido em: 08/2022\\n             Última Atualização: 08/2023\\n\\f\",\n  \"primary_revision_history_text\": \"                        CADERNO TÉCNICO DE COMPOSIÇÕES SINAPI\\n\\nHISTÓRICO DE REVISÕES\\nData      Revisão\\n08/2022   - Atualização dos coeficientes aferidos no Ciclo 1.\\n10/2022   - Descontinuação das composições de códigos 89862, 89863, 104331 a 104340,\\n          104342 e 104349.\\n11/2022   - Descontinuação da composição de código 89859.\\n08/2023   - Revisão do texto de introdução do grupo de composições.\\n\\n\\n\\n\\n                     INSTALAÇÕES PREDIAIS DE ESGOTO - TUBOS E CONEXÕES            2\\n\\f\",\n  \"visual_identity\": {\n    \"path\": \"/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/avaliacao-experimental-mecanismos/render-principal-v6/revisao-dados-esgoto-1.png\",\n    \"sha256\": \"5b61f5571b3838531c72278132f223c83a2503f159f99543eb999761c8ab8464\",\n    \"observation\": \"Logo CAIXA no alto da capa; título do caderno, aferição08/2022 e última atualização08/2023 visíveis.\"\n  },\n  \"status_limit\": \"Versão documental local preservada e histórico nela contido foram conferidos; não se afirma que seja a edição mais recente disponível no portal.\"\n}"
+        }
+      },
+      "consulted_sources": [
+        "C6V6_ESGOTO_EXCERPT"
+      ]
+    },
+    {
+      "id": "R_GOOGLE",
+      "citation_key": "Google, Gemini API, s.d.",
+      "identity": {
+        "title": "Understand and count tokens",
+        "author": "Google",
+        "year": "s.d.",
+        "identifier": "https://ai.google.dev/gemini-api/docs/tokens"
+      },
+      "entry": {
+        "source": "BIB",
+        "quote": "GOOGLE. [Understand and count tokens](https://ai.google.dev/gemini-api/docs/tokens). Gemini API — Google AI for Developers, s.d. Acesso em: 18 out. 2026. Fonte conceitual; não comprova o tokenizador histórico do experimento."
+      },
+      "verification": {
+        "status": "PASS",
+        "date_state": "undated",
+        "reason": "Página oficial aberta19out2026, título/Google/Gemini API/URL conferidos; data original de publicação não estabelecida, rodapé atualizado13out2026 não equivale ao ano original.",
+        "anchor": {
+          "source": "GOOGLE_META",
+          "quote": "Understand and count tokens\nGoogle — Gemini API — Google AI for Developers\nhttps://ai.google.dev/gemini-api/docs/tokens\nConsulta direta pelo coordenador: 19/10/2026, abertura/About tokens e rodapé da página oficial.\nAtualização indicada na página: 2026-10-13. Uso conceitual, não configuração histórica do experimento.\n\nTrechos consultados na abertura e em About tokens:\ngranularity called a token\nLong words are broken up into several tokens.\n"
+        }
+      },
+      "publication_status": {
+        "status": "PASS",
+        "state": "checked_no_notice",
+        "reason": "Rodapé oficial examinado registra atualização2026-10-13; uso conceitual do snapshot, sem afirmar tokenizer histórico ou ausência universal de avisos.",
+        "anchor": {
+          "source": "GOOGLE_META",
+          "quote": "2026-10-13"
+        }
+      },
+      "consulted_sources": [
+        "GOOGLE"
+      ]
+    }
+  ],
+  "source_requests": [],
+  "workflow": {
+    "steps": [
+      {
+        "id": "contract",
+        "status": "DONE",
+        "reason": "Contrato ENIAC localizado e fronteiras preservadas, sem alterar a dissertação.",
+        "anchors": [
+          {
+            "ref": "F0001"
+          },
+          {
+            "ref": "F0002"
+          },
+          {
+            "ref": "F0003"
+          },
+          {
+            "source": "GOLD",
+            "quote": "\"DIMENSAO_NOMINAL\": \"100 MM\"",
+            "locator": "Registro chunk_id0523, gold_items único e três serviços"
+          },
+          {
+            "source": "EVAL",
+            "quote": "# -- Disambiguation (Hit@K: any predicted code in acceptable gold set)",
+            "locator": "evaluate_single,732–757"
+          },
+          {
+            "source": "PREP",
+            "quote": "return \" - \".join(output).upper()",
+            "locator": "_compact_join131–143, preparação e omissão de campos"
+          },
+          {
+            "source": "GOOGLE",
+            "quote": "Long words are broken up into several tokens.",
+            "locator": "About tokens; abertura define granularidade"
+          },
+          {
+            "source": "C6V6_ESGOTO_EXCERPT",
+            "quote": "89848 FORNECIDO E INSTALADO EM SUBCOLETOR AÉREO DE ESGOTO M",
+            "locator": "p138; ramal p20/89714 e prumada p88/89800, mesmas dimensões"
+          },
+          {
+            "source": "RESULTS",
+            "quote": "\"graphHit\": 96.61",
+            "locator": "performance Gemini/k15; demais cinco pares e consumption no mesmo arquivo"
+          }
+        ],
+        "basis_sha256": "7d26cd8363d37243fb0d2e926ed7830c257fd335741e7dfa48aafbc292f48e50",
+        "recorded_at": "2026-10-19T18:42:10.720652+00:00",
+        "reviewer": "Codex/root"
+      },
+      {
+        "id": "draft",
+        "status": "DONE",
+        "reason": "Três conjuntos únicos inventariados, correspondentes à composição e fala atuais.",
+        "anchors": [
+          {
+            "ref": "F0001"
+          },
+          {
+            "ref": "F0002"
+          },
+          {
+            "ref": "F0003"
+          },
+          {
+            "source": "GOLD",
+            "quote": "\"DIMENSAO_NOMINAL\": \"100 MM\"",
+            "locator": "Registro chunk_id0523, gold_items único e três serviços"
+          },
+          {
+            "source": "EVAL",
+            "quote": "# -- Disambiguation (Hit@K: any predicted code in acceptable gold set)",
+            "locator": "evaluate_single,732–757"
+          },
+          {
+            "source": "PREP",
+            "quote": "return \" - \".join(output).upper()",
+            "locator": "_compact_join131–143, preparação e omissão de campos"
+          },
+          {
+            "source": "GOOGLE",
+            "quote": "Long words are broken up into several tokens.",
+            "locator": "About tokens; abertura define granularidade"
+          },
+          {
+            "source": "C6V6_ESGOTO_EXCERPT",
+            "quote": "89848 FORNECIDO E INSTALADO EM SUBCOLETOR AÉREO DE ESGOTO M",
+            "locator": "p138; ramal p20/89714 e prumada p88/89800, mesmas dimensões"
+          },
+          {
+            "source": "RESULTS",
+            "quote": "\"graphHit\": 96.61",
+            "locator": "performance Gemini/k15; demais cinco pares e consumption no mesmo arquivo"
+          }
+        ],
+        "basis_sha256": "7d26cd8363d37243fb0d2e926ed7830c257fd335741e7dfa48aafbc292f48e50",
+        "recorded_at": "2026-10-19T18:42:10.784151+00:00",
+        "reviewer": "Codex/root"
+      },
+      {
+        "id": "initial_review",
+        "status": "DONE",
+        "reason": "113 julgamentos localizados e três alertas examinados, nenhum defeito material aberto.",
+        "anchors": [
+          {
+            "ref": "F0001"
+          },
+          {
+            "ref": "F0002"
+          },
+          {
+            "ref": "F0003"
+          },
+          {
+            "source": "GOLD",
+            "quote": "\"DIMENSAO_NOMINAL\": \"100 MM\"",
+            "locator": "Registro chunk_id0523, gold_items único e três serviços"
+          },
+          {
+            "source": "EVAL",
+            "quote": "# -- Disambiguation (Hit@K: any predicted code in acceptable gold set)",
+            "locator": "evaluate_single,732–757"
+          },
+          {
+            "source": "PREP",
+            "quote": "return \" - \".join(output).upper()",
+            "locator": "_compact_join131–143, preparação e omissão de campos"
+          },
+          {
+            "source": "GOOGLE",
+            "quote": "Long words are broken up into several tokens.",
+            "locator": "About tokens; abertura define granularidade"
+          },
+          {
+            "source": "C6V6_ESGOTO_EXCERPT",
+            "quote": "89848 FORNECIDO E INSTALADO EM SUBCOLETOR AÉREO DE ESGOTO M",
+            "locator": "p138; ramal p20/89714 e prumada p88/89800, mesmas dimensões"
+          },
+          {
+            "source": "RESULTS",
+            "quote": "\"graphHit\": 96.61",
+            "locator": "performance Gemini/k15; demais cinco pares e consumption no mesmo arquivo"
+          }
+        ],
+        "basis_sha256": "bc295025185b1834f28ea8a48384149b80ca8308215ee79386fb612478355186",
+        "recorded_at": "2026-10-19T18:42:10.851966+00:00",
+        "reviewer": "Codex/root"
+      },
+      {
+        "id": "source_search",
+        "status": "DONE",
+        "reason": "Fontes locais e primários CAIXA/Google consultados e identidades reconciliadas; sem necessidade de download.",
+        "anchors": [
+          {
+            "ref": "F0001"
+          },
+          {
+            "ref": "F0002"
+          },
+          {
+            "ref": "F0003"
+          },
+          {
+            "source": "GOLD",
+            "quote": "\"DIMENSAO_NOMINAL\": \"100 MM\"",
+            "locator": "Registro chunk_id0523, gold_items único e três serviços"
+          },
+          {
+            "source": "EVAL",
+            "quote": "# -- Disambiguation (Hit@K: any predicted code in acceptable gold set)",
+            "locator": "evaluate_single,732–757"
+          },
+          {
+            "source": "PREP",
+            "quote": "return \" - \".join(output).upper()",
+            "locator": "_compact_join131–143, preparação e omissão de campos"
+          },
+          {
+            "source": "GOOGLE",
+            "quote": "Long words are broken up into several tokens.",
+            "locator": "About tokens; abertura define granularidade"
+          },
+          {
+            "source": "C6V6_ESGOTO_EXCERPT",
+            "quote": "89848 FORNECIDO E INSTALADO EM SUBCOLETOR AÉREO DE ESGOTO M",
+            "locator": "p138; ramal p20/89714 e prumada p88/89800, mesmas dimensões"
+          },
+          {
+            "source": "RESULTS",
+            "quote": "\"graphHit\": 96.61",
+            "locator": "performance Gemini/k15; demais cinco pares e consumption no mesmo arquivo"
+          }
+        ],
+        "basis_sha256": "b514ada7e7217b502fba5325a7ee486e4a86361292ccb92b6a1a37ecbb9ee736",
+        "recorded_at": "2026-10-19T18:42:10.914355+00:00",
+        "reviewer": "Codex/root"
+      },
+      {
+        "id": "source_validation",
+        "status": "DONE",
+        "reason": "Linhas XLSX/CSV, gold, código, valores publicados e definição externa confrontados; limites e créditos verificados.",
+        "anchors": [
+          {
+            "ref": "F0001"
+          },
+          {
+            "ref": "F0002"
+          },
+          {
+            "ref": "F0003"
+          },
+          {
+            "source": "GOLD",
+            "quote": "\"DIMENSAO_NOMINAL\": \"100 MM\"",
+            "locator": "Registro chunk_id0523, gold_items único e três serviços"
+          },
+          {
+            "source": "EVAL",
+            "quote": "# -- Disambiguation (Hit@K: any predicted code in acceptable gold set)",
+            "locator": "evaluate_single,732–757"
+          },
+          {
+            "source": "PREP",
+            "quote": "return \" - \".join(output).upper()",
+            "locator": "_compact_join131–143, preparação e omissão de campos"
+          },
+          {
+            "source": "GOOGLE",
+            "quote": "Long words are broken up into several tokens.",
+            "locator": "About tokens; abertura define granularidade"
+          },
+          {
+            "source": "C6V6_ESGOTO_EXCERPT",
+            "quote": "89848 FORNECIDO E INSTALADO EM SUBCOLETOR AÉREO DE ESGOTO M",
+            "locator": "p138; ramal p20/89714 e prumada p88/89800, mesmas dimensões"
+          },
+          {
+            "source": "RESULTS",
+            "quote": "\"graphHit\": 96.61",
+            "locator": "performance Gemini/k15; demais cinco pares e consumption no mesmo arquivo"
+          }
+        ],
+        "basis_sha256": "b514ada7e7217b502fba5325a7ee486e4a86361292ccb92b6a1a37ecbb9ee736",
+        "recorded_at": "2026-10-19T18:42:10.979594+00:00",
+        "reviewer": "Codex/root"
+      },
+      {
+        "id": "final_review",
+        "status": "DONE",
+        "reason": "Revisor independente integrado, glosa token reparada; navegador38/38 e PDF38 com comparação sem divergência material.",
+        "anchors": [
+          {
+            "ref": "F0001"
+          },
+          {
+            "ref": "F0002"
+          },
+          {
+            "ref": "F0003"
+          },
+          {
+            "source": "GOLD",
+            "quote": "\"DIMENSAO_NOMINAL\": \"100 MM\"",
+            "locator": "Registro chunk_id0523, gold_items único e três serviços"
+          },
+          {
+            "source": "EVAL",
+            "quote": "# -- Disambiguation (Hit@K: any predicted code in acceptable gold set)",
+            "locator": "evaluate_single,732–757"
+          },
+          {
+            "source": "PREP",
+            "quote": "return \" - \".join(output).upper()",
+            "locator": "_compact_join131–143, preparação e omissão de campos"
+          },
+          {
+            "source": "GOOGLE",
+            "quote": "Long words are broken up into several tokens.",
+            "locator": "About tokens; abertura define granularidade"
+          },
+          {
+            "source": "C6V6_ESGOTO_EXCERPT",
+            "quote": "89848 FORNECIDO E INSTALADO EM SUBCOLETOR AÉREO DE ESGOTO M",
+            "locator": "p138; ramal p20/89714 e prumada p88/89800, mesmas dimensões"
+          },
+          {
+            "source": "RESULTS",
+            "quote": "\"graphHit\": 96.61",
+            "locator": "performance Gemini/k15; demais cinco pares e consumption no mesmo arquivo"
+          }
+        ],
+        "basis_sha256": "0a16a5b2fd4a0582bc42217d937397a72785719cd56a47a545f42aef51bb0d2e",
+        "recorded_at": "2026-10-19T18:42:11.045393+00:00",
+        "reviewer": "Codex/root"
+      }
+    ],
+    "history": [],
+    "reconciliation": null
+  },
+  "attribution_reviews": [
+    {
+      "unit": "F0001",
+      "unit_sha256": "9bd0b31b20de1358cca6de15f5d1c513dc7382a9648f9bc5d2f5b3b13deef4d3",
+      "status": "PASS",
+      "reason": "Seis linhas originais XLSX conferidas diretamente e CSV correspondente, separadas da preparação própria; metadados não são alvos SINAPI.",
+      "claims": [
+        {
+          "id": "GP-SHEETS",
+          "start": 0,
+          "end": 662,
+          "quote": "As duas tabelas transcrevem seis linhas reais das listas de materiais do grupo UBS do acervo, com descrição, item, quantidade e unidade, identificando arquivos, folha e linhas; as três linhas hidrossanitárias 54–56 mostram tubo PVC com 100, 50 e 75 mm e quantidades 99,36, 38,88 e 25,59 m, enquanto as elétricas 9, 10 e 13 mostram duas caixas PVC e uma curva, com 290, 86 e 1 peças; a preparação combina seção, subseção, descrição e item, elimina campos inteiros vazios ou repetidos, consolida espaços e converte o texto para maiúsculas; quantidade, unidade e origem permanecem nos metadados, e os códigos internos da planilha não são alvos SINAPI já vinculados.",
+          "origin": "own_method",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Transcrição, método ou síntese do próprio estudo confrontados com artefatos; proposta de continuidade permanece proposta, sem inventar observação.",
+          "support": [
+            {
+              "source": "PREP",
+              "quote": "return \" - \".join(output).upper()",
+              "locator": "_compact_join131–143, preparação e omissão de campos"
+            },
+            {
+              "source": "HYDRO",
+              "quote": "Tubo PVC ponta-bolsa c/ virola",
+              "locator": "RowIndex54/55/56, também conferido nos XLSX"
+            },
+            {
+              "source": "ELEC",
+              "quote": "Caixa PVC octogonal",
+              "locator": "RowIndex10, junto a9/13"
+            }
+          ],
+          "citations": []
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "unit_sha256": "d16366f5cd641c77f9b02232d4b14102af2149a9c34fc6ebe688d2e5cab2730f",
+      "status": "PASS",
+      "reason": "Anotação existente transcrita, aplicações externas creditadas a CAIXA; não é nova curadoria, resposta do LLM ou anotação independente.",
+      "claims": [
+        {
+          "id": "GP-GOLD",
+          "start": 0,
+          "end": 308,
+          "quote": "O registro 0523 contém a descrição PVC ACESSÓRIOS - PVC ESGOTO - TUBO PVC PONTA-BOLSA C/ VIROLA - 100 MM - 4\", um item em gold_items, classificação INHI no grupo de esgoto e caderno de instalações prediais de esgoto, componente normalizado TUBO, atributo DIMENSAO_NOMINAL=100 MM e códigos 89714, 89800, 89848",
+          "origin": "own_result",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Transcrição, método ou síntese do próprio estudo confrontados com artefatos; proposta de continuidade permanece proposta, sem inventar observação.",
+          "support": [
+            {
+              "source": "GOLD",
+              "quote": "\"DIMENSAO_NOMINAL\": \"100 MM\"",
+              "locator": "Registro chunk_id0523, gold_items único e três serviços"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "GP-APPS",
+          "start": 308,
+          "end": 395,
+          "quote": "; os serviços distinguem instalação em ramal, prumada ou subcoletor aéreo [CAIXA, 2023]",
+          "origin": "external",
+          "mode": "paraphrase",
+          "status": "PASS",
+          "reason": "Paráfrase delimitada ao suporte primário consultado e creditado na própria unidade.",
+          "support": [
+            {
+              "source": "C6V6_ESGOTO_EXCERPT",
+              "quote": "89848 FORNECIDO E INSTALADO EM SUBCOLETOR AÉREO DE ESGOTO M",
+              "locator": "p138; ramal p20/89714 e prumada p88/89800, mesmas dimensões"
+            }
+          ],
+          "citations": [
+            {
+              "reference": "R_CAIXA2023",
+              "quote": "[CAIXA, 2023]"
+            }
+          ]
+        },
+        {
+          "id": "GP-USE",
+          "start": 395,
+          "end": 764,
+          "quote": "; a entrada não especifica essa posição e a anotação preserva três alternativas para um item, sem exigir seleção de todos; trata-se do registro anotado preservado, não resposta do modelo nem nova validação independente; o executor usa a descrição na inferência e associa o gold ao resultado depois da predição, e Hit@3 verifica presença de ao menos um código aceitável.",
+          "origin": "own_method",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Transcrição, método ou síntese do próprio estudo confrontados com artefatos; proposta de continuidade permanece proposta, sem inventar observação.",
+          "support": [
+            {
+              "source": "GOLD",
+              "quote": "\"DIMENSAO_NOMINAL\": \"100 MM\"",
+              "locator": "Registro chunk_id0523, gold_items único e três serviços"
+            },
+            {
+              "source": "RUN",
+              "quote": "gold_items = gold.get(\"gold_items\") if gold else None",
+              "locator": "Após pipeline.extract, associação da referência256"
+            },
+            {
+              "source": "EVAL",
+              "quote": "# -- Disambiguation (Hit@K: any predicted code in acceptable gold set)",
+              "locator": "evaluate_single,732–757"
+            }
+          ],
+          "citations": []
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "unit_sha256": "08ae3eddbff20613559c6b0ae08be4466ada07b8c93342b35e5122aec34aa11f",
+      "status": "PASS",
+      "reason": "Definição externa separada de resultados próprios, interpretação limitada e organização/propostas futuras; token não é preço ou tokenizer histórico.",
+      "claims": [
+        {
+          "id": "GP-TOKEN",
+          "start": 0,
+          "end": 121,
+          "quote": "Token é uma unidade de texto processada pelo modelo e pode corresponder a parte de uma palavra [Google, Gemini API, s.d.]",
+          "origin": "external",
+          "mode": "paraphrase",
+          "status": "PASS",
+          "reason": "Paráfrase delimitada ao suporte primário consultado e creditado na própria unidade.",
+          "support": [
+            {
+              "source": "GOOGLE",
+              "quote": "Long words are broken up into several tokens.",
+              "locator": "About tokens; abertura define granularidade"
+            }
+          ],
+          "citations": [
+            {
+              "reference": "R_GOOGLE",
+              "quote": "[Google, Gemini API, s.d.]"
+            }
+          ]
+        },
+        {
+          "id": "GP-RESULT",
+          "start": 121,
+          "end": 399,
+          "quote": "; no recorte INHI/INEL de 354 descrições, a proposta teve Hit@3 maior nos seis pares modelo×k avaliados, chegando a 96,61% contra 82,49% com Gemini 3.1 Flash Lite/k15, diferença de 14,12 pontos percentuais, com mais chamadas e razões de tokens proposta/híbrido entre 2,49 e 5,66",
+          "origin": "own_result",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Transcrição, método ou síntese do próprio estudo confrontados com artefatos; proposta de continuidade permanece proposta, sem inventar observação.",
+          "support": [
+            {
+              "source": "RESULTS",
+              "quote": "\"graphHit\": 96.61",
+              "locator": "performance Gemini/k15; demais cinco pares e consumption no mesmo arquivo"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "GP-CONCLUSION",
+          "start": 399,
+          "end": 610,
+          "quote": "; a contribuição combina Entity Linking a serviços SINAPI, interpretação por LLM, opções do grafo e registro das decisões intermediárias que permite localizar perdas, sem isolar causalmente o efeito da ontologia",
+          "origin": "own_inference",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Transcrição, método ou síntese do próprio estudo confrontados com artefatos; proposta de continuidade permanece proposta, sem inventar observação.",
+          "support": [
+            {
+              "source": "RESULTS",
+              "quote": "\"graphHit\": 96.61",
+              "locator": "performance Gemini/k15; demais cinco pares e consumption no mesmo arquivo"
+            },
+            {
+              "source": "UI_EVID",
+              "quote": "Comparação de sistemas completos: não isola a contribuição causal da ontologia.",
+              "locator": "StudyConclusions, limite visível"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "GP-AGENDA",
+          "start": 610,
+          "end": 855,
+          "quote": "; retirar a tela de seleção conserva sua explicação na fala da recuperação e da baseline, e a agenda mantém apenas ampliar classes, avaliar textos narrativos e outros LLMs, como propostas autorais de continuidade, não resultados já demonstrados.",
+          "origin": "own_proposal",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Transcrição, método ou síntese do próprio estudo confrontados com artefatos; proposta de continuidade permanece proposta, sem inventar observação.",
+          "support": [
+            {
+              "source": "ORAL_EVID",
+              "quote": "A etapa final usa essa lista, a descrição original e os metadados para pedir ao LLM até três serviços ou uma saída vazia.",
+              "locator": "fala16 preserva explicação da seleção após remoção da tela antiga17"
+            }
+          ],
+          "citations": []
+        }
+      ]
+    }
+  ]
+}

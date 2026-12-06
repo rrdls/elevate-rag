@@ -1,0 +1,40 @@
+TAP version 13
+# Subtest: T01 atual: 46 páginas reais, tela lógica, impressão uniforme e PNGs na dimensão contratada
+ok 1 - T01 atual: 46 páginas reais, tela lógica, impressão uniforme e PNGs na dimensão contratada
+  ---
+  duration_ms: 9.729239
+  type: 'test'
+  ...
+# Subtest: T01: A4/rotação, página extra/ausente e metadado divergente do PDF real são rejeitados
+ok 2 - T01: A4/rotação, página extra/ausente e metadado divergente do PDF real são rejeitados
+  ---
+  duration_ms: 6.08621
+  type: 'test'
+  ...
+# Subtest: T01: ordens, escala, canvas e realocação de texto não são aprovados pelo status geral
+ok 3 - T01: ordens, escala, canvas e realocação de texto não são aprovados pelo status geral
+  ---
+  duration_ms: 180.22243
+  type: 'test'
+  ...
+# Subtest: T01: ler dimensão PNG não aceita arquivo de outro formato nem cabeçalho incompleto
+ok 4 - T01: ler dimensão PNG não aceita arquivo de outro formato nem cabeçalho incompleto
+  ---
+  duration_ms: 4.183936
+  type: 'test'
+  ...
+# Subtest: T01: mesclagem exata preserva os outros critérios e recusa conflito/omissão/duplicação
+ok 5 - T01: mesclagem exata preserva os outros critérios e recusa conflito/omissão/duplicação
+  ---
+  duration_ms: 5.827657
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 438.331956

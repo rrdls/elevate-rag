@@ -1,0 +1,184 @@
+{
+  "scope": "Bundle de preparação de fontes para roteiro textual futuro, não roteiro ou aprovação de prosa/figuras.",
+  "consulted_at": "2026-10-15T22:31:09Z",
+  "reviewer": "/root/revisar_slides_metodo",
+  "sources": [
+    {
+      "id": "REP_HERMAN",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/herman-excerto.txt",
+      "sha256": "6261cc3104593bffcd41b2afdb37eabbadb18110e200f522ae6b25c5225f7f8e",
+      "role": "evidence",
+      "reference": "HERMAN2005",
+      "url": "https://www.w3.org/2005/Talks/1214-Trento-IH/Overview.pdf",
+      "retrieved_at": "2026-10-13T20:01:01.130886+00:00",
+      "consulted_at": "2026-10-15T22:31:09Z",
+      "version": "Tutorial Trento, 14 December 2005",
+      "extent": "excerpt",
+      "identity_check": {
+        "status": "PASS",
+        "reason": "Capa, identificação do autor e data do tutorial conferidas novamente; p.49comparada ao trecho Schema Example in RDF/XML da página oficial, aberta nesta rodada. Uso somente da distinção terminologia/asserções, não das demais afirmações do tutorial.",
+        "quote": "Tutorial on Semantic Web Technologies\n         Trento, Italy, on the 14th December, 2005"
+      }
+    },
+    {
+      "id": "REP_HERMAN_META",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/replanejamento/fontes-herman-metadados.txt",
+      "sha256": "d73ad92473d689690fe57da2c375c5679806e6d71ad395e64e7a222296739f56",
+      "role": "metadata",
+      "url": "https://www.w3.org/2005/Talks/1214-Trento-IH/Overview.html",
+      "retrieved_at": "2026-10-15T22:31:09Z",
+      "authority": "official_documentation"
+    },
+    {
+      "id": "REP_RDF",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/rdf-texto.txt",
+      "sha256": "d8348ce24d797ddf9257906dfadbb3ad30c14eb10d98fd8d86d50bc1edeed546",
+      "role": "evidence",
+      "reference": "RDF2014",
+      "url": "https://www.w3.org/TR/2014/REC-rdf11-concepts-20140225/",
+      "retrieved_at": "2026-10-13T19:09:06.359143+00:00",
+      "consulted_at": "2026-10-15T22:31:09Z",
+      "version": "W3C Recommendation25February2014; REC-rdf11-concepts-20140225",
+      "extent": "excerpt",
+      "identity_check": {
+        "status": "PASS",
+        "reason": "Título/edição2014 e editores atuais confrontados no cabeçalho primário; conteúdo consultado em Abstract e seções1.1/1.2/3.1. Página fixa oficial aberta novamente, sem a tratar como recomendação mais recente.",
+        "quote": "RDF 1.1 Concepts and Abstract Syntax"
+      }
+    },
+    {
+      "id": "REP_RDF_META",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/rdf-texto.txt",
+      "sha256": "d8348ce24d797ddf9257906dfadbb3ad30c14eb10d98fd8d86d50bc1edeed546",
+      "role": "metadata",
+      "url": "https://www.w3.org/TR/2014/REC-rdf11-concepts-20140225/",
+      "retrieved_at": "2026-10-13T19:09:06.359143+00:00",
+      "consulted_at": "2026-10-15T22:31:09Z",
+      "authority": "official_documentation"
+    },
+    {
+      "id": "REP_RDF_ERRATA",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/referencial/fontes/rdf-errata.txt",
+      "sha256": "95dc4d4f16626dbc3eb8d0885b99b8824862be0297561b225a0b8868850a237a",
+      "role": "metadata",
+      "url": "https://www.w3.org/2001/sw/wiki/RDF1.1_Errata",
+      "retrieved_at": "2026-10-13T19:25:29.442627+00:00",
+      "consulted_at": "2026-10-15T22:31:09Z",
+      "authority": "official_documentation"
+    },
+    {
+      "id": "REP_BIB",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/ReferenciasGrafoSinapi.bib",
+      "sha256": "a7b70719e6c22b09108682bf26e8c00d6ab458d80ae38c663017ae82d40faee9",
+      "role": "bibliography"
+    }
+  ],
+  "references": [
+    {
+      "id": "HERMAN2005",
+      "citation_key": "Herman",
+      "identity": {
+        "title": "Tutorial on Semantic Web Technologies",
+        "author": "Herman",
+        "year": "2005",
+        "identifier": "https://www.w3.org/2005/Talks/1214-Trento-IH/Overview.pdf"
+      },
+      "entry": {
+        "source": "REP_BIB",
+        "quote": "@misc{herman2005tutorial,\n  author = {Herman, Ivan},\n  title = {Tutorial on Semantic Web Technologies},\n  organization = {World Wide Web Consortium},\n  year = {2005},\n  note = {Tutorial apresentado em Trento, Itália, em 14 de dezembro de 2005, no SWAP2005. Página 49 do PDF consultada para a nomenclatura TBox/ABox},\n  url = {https://www.w3.org/2005/Talks/1214-Trento-IH/Overview.pdf},\n  urlaccessdate = {13 out. 2026}\n}"
+      },
+      "verification": {
+        "status": "PASS",
+        "reason": "Cabeçalho identifica título, autor Ivan Herman e data 14/12/2005. Página W3C aberta novamente e seu link printable version in PDF seguido até o PDF referido na entrada; a URL da âncora é proveniência explicitamente separada, não simulada como texto da capa.",
+        "anchor": {
+          "source": "REP_HERMAN_META",
+          "quote": "Tutorial on Semantic Web Technologies\nTrento, Italy, on the 14th December, 2005\nIvan Herman, W3C\n\nProveniência verificada nesta rodada: https://www.w3.org/2005/Talks/1214-Trento-IH/Overview.html\nNa página institucional, a ligação rotulada \"printable version in PDF\" foi aberta e resolveu para:\nhttps://www.w3.org/2005/Talks/1214-Trento-IH/Overview.pdf"
+        }
+      },
+      "publication_status": {
+        "status": "PASS",
+        "state": "checked_no_notice",
+        "reason": "Reconferido tutorial histórico de 2005 na página W3C e no PDF ligado; busca textual errata na página integral não encontrou ocorrência. Não há aviso invalidante no material consultado para o uso delimitado TBox/ABox; não se infere ausência global/futura de correções nem se trata o tutorial como norma atual.",
+        "anchor": {
+          "source": "REP_HERMAN_META",
+          "quote": "Busca de \"errata\" na página integral não encontrou ocorrência. Não se deduz daí ausência global, histórica ou futura de correções, nem validade de todas as afirmações do tutorial."
+        }
+      },
+      "consulted_sources": [
+        "REP_HERMAN"
+      ]
+    },
+    {
+      "id": "RDF2014",
+      "citation_key": "W3C",
+      "identity": {
+        "title": "RDF 1.1 Concepts and Abstract Syntax",
+        "author": "W3C",
+        "year": "2014",
+        "identifier": "REC-rdf11-concepts-20140225"
+      },
+      "entry": {
+        "source": "REP_BIB",
+        "quote": "@manual{w3c2014rdf,\n  author = {Cyganiak, Richard and Wood, David and Lanthaler, Markus},\n  title = {{RDF} 1.1 Concepts and Abstract Syntax},\n  organization = {World Wide Web Consortium},\n  year = {2014},\n  note = {W3C Recommendation, 25 February 2014},\n  url = {https://www.w3.org/TR/2014/REC-rdf11-concepts-20140225/},\n  urlaccessdate = {13 out. 2026}\n}"
+      },
+      "verification": {
+        "status": "PASS",
+        "reason": "A autoria usada na citação é institucional W3C, órgão emissor da Recommendation; a entrada preserva Richard Cyganiak, David Wood e Markus Lanthaler, identificados como Editors no cabeçalho, não Previous Editors. Título, data e URI de edição conferem integralmente. A marca W3C não atribui edição a entidade diferente.",
+        "anchor": {
+          "source": "REP_RDF_META",
+          "quote": "RDF 1.1 Concepts and Abstract Syntax\nRDF 1.1 Concepts and Abstract Syntax\nW3C\nRecommendation\n25 February 2014\nThis version:\nhttp://www.w3.org/TR/2014/REC-rdf11-concepts-20140225/\nLatest published version:\nhttp://www.w3.org/TR/rdf11-concepts/\nPrevious version:\nhttp://www.w3.org/TR/2014/PR-rdf11-concepts-20140109/\nPrevious Recommendation:\nhttp://www.w3.org/TR/rdf10-concepts/\nEditors:\nRichard Cyganiak\n,\nDERI, NUI Galway\nDavid Wood\n,\n3 Round Stones\nMarkus Lanthaler\n,\nGraz University of Technology"
+        }
+      },
+      "publication_status": {
+        "status": "PASS",
+        "state": "checked_no_notice",
+        "reason": "Página de errata oficial relida e reaberta nesta rodada. Existem avisos em Concepts, incluindo isomorfismo de datasets e terminologia IRI; não se afirma ausência de errata. O uso permitido é a estrutura de triplas/recursos e não envolve isomorfismo, alinhamento de blank nodes ou garantia de URI/IRI. Não se promete que 2014 seja a versão mais recente nem se aplicam implicitamente correções RDF 1.2.",
+        "anchor": {
+          "source": "REP_RDF_ERRATA",
+          "quote": "27\nError in the Dataset isomorphism definition\n[21]\nRachel Arnold, Ivan Herman\nConcepts\ntechnical\nSee email\nFixed in RDF 1.2\n28\nTypos in RDF 1.1 Primer\n[22]\nRené Witte\nPrimer\neditorial\nSee email\nOpen\n29\nTerminology about IRIs\n[23]\nPierre-Antoine Champin\nConcepts, Turtle, TriG, RDF/XML\neditorial\nSee email\nFixed in RDF 1.2"
+        }
+      },
+      "consulted_sources": [
+        "REP_RDF"
+      ]
+    }
+  ],
+  "support": [
+    {
+      "id": "REP-SUPPORT-TBOX",
+      "reference": "HERMAN2005",
+      "source": "REP_HERMAN",
+      "locator": "p.49doPDF; Schema Example in RDF/XML",
+      "quote": "In traditional knowledge representation this separation is often referred to as: “Terminological\n                 axioms”, “Terminological box”, “TBox”; and “Assertions”, “Assertion box”, “ABox”",
+      "authorizes": "Nomear a distinção entre conhecimento terminológico/esquema e asserções sobre instâncias, ilustrada pelo tipoSVGEntity e o recursoDatalines.",
+      "does_not_authorize": "Não autoriza afirmar axiomatização completa, inferência OWL, restrições de cardinalidade ou validação documental do grafo desenvolvido.",
+      "citation": "[Herman, 2005]"
+    },
+    {
+      "id": "REP-SUPPORT-TRIPLES",
+      "reference": "RDF2014",
+      "source": "REP_RDF",
+      "locator": "§1.1Graph-based Data Model",
+      "quote": "The core structure of the abstract syntax is a set of\ntriples\n, each consisting of a\nsubject\n,\n    a\npredicate\nand an\nobject\n. A set of such triples is called\n    an\nRDF graph",
+      "authorizes": "Definir grafoRDFcomo conjunto de triplas sujeito–predicado–objeto e usar representação visual de nós e relações.",
+      "does_not_authorize": "Não converte qualquer seta de fluxo ou qualquer desenho em tripla real do artefato; instâncias próprias precisam de evidência no arquivoRDF.",
+      "citation": "[W3C, 2014]"
+    },
+    {
+      "id": "REP-SUPPORT-RESOURCES",
+      "reference": "RDF2014",
+      "source": "REP_RDF",
+      "locator": "§1.2Resources and Statements",
+      "quote": "Anything can be a resource,\n    including physical things, documents, abstract concepts, numbers\n    and strings",
+      "authorizes": "Explicar que entidades representadas podem ser componentes, documentos ou conceitos; não confundir recurso representado com peça física dentro do sistema.",
+      "does_not_authorize": "Não demonstra que os identificadores do projeto sejam URLsresolúveis, códigosoficiais próprios daontologia ou que cada relação do grafo esteja tecnicamente correta.",
+      "citation": "[W3C, 2014]"
+    }
+  ],
+  "limits": [
+    "Fontes locais primárias relidas; páginas oficiais HTML/PDF e errata reabertas nesta rodada. Datas retrieved_at dos snapshots antigos preservadas; consulted_at indica reexame atual, sem fingir novo download desses arquivos.",
+    "Aplicação da nomenclaturaTBox/ABoxà representação própria deve ser apoiada adicionalmente no esquema/código e nos registros reais do projeto.",
+    "As chavesHerman/W3Cnão incluem vírgula; marcas locais completas [Herman, 2005] / [W3C, 2014].",
+    "Este bundle não valida futuro texto nem autoriza chamar o grafo de artefato oficialCAIXA."
+  ]
+}

@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import crypto from 'node:crypto';
+const base=path.dirname(new URL(import.meta.url).pathname),source=path.join(base,'slides-v2.json');
+const spec=JSON.parse(fs.readFileSync(source,'utf8'));
+spec.previous_spec_sha256=crypto.createHash('sha256').update(fs.readFileSync(source)).digest('hex');
+spec.slides[1].design+=' SCIENTIFIC VISUAL CORRECTION: the service illustration on the right MUST NOT have clamps, brackets, fixings, support bases or concrete pedestals. CAIXA excludes these from composition89714, and they must not be the visual transformation from material to service. Instead show the tube connected as a horizontal sewage branch leading from a sanitary collection point, with no support hardware depicted. Preserve the large isolated pipe on the left and all existing scientific text/citations. This is an installation-context illustration, not a bill of included components.';
+spec.change_notes.push('Tela2: remover suportes/bases da comparação material→serviço, pois não integram a composição89714.');
+fs.writeFileSync(path.join(base,'slides-v3.json'),JSON.stringify(spec,null,2)+'\n');
+console.log(JSON.stringify({created:'slides-v3.json',previous_sha256:spec.previous_spec_sha256}));

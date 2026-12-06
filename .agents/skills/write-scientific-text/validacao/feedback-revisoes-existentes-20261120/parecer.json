@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "review_type": "delegated_ai",
+  "delegated_by_user": true,
+  "human_review_performed": false,
+  "delegation": {
+    "policy": ".agents/skills/AVAL-DELEGADO.md",
+    "assigned_by": "/root",
+    "authorization": "AGENTS.md: aprendizado da skill a cada rodada e aval técnico delegado autorizado; escopo delimitado pelo coordenador."
+  },
+  "reviewer": {
+    "agent": "/root/aval_skill_identificadores",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "independent_from_editor": true
+  },
+  "reviewed_at": "2026-11-20T03:08:02.929381+00:00",
+  "scope": "Somente o acréscimo na célula Rejeitar quando da linha Motivo científico da síntese em references/opening-organization.md. Não inclui análise da lista de revisões, auditoria das fontes ou aprovação de prosa, PDF, corpus ou capítulo.",
+  "sources": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "eadf38caa160a57901e3f6931c8f7752e9c69b011b46a6745e278fc01aa6192f"
+    },
+    {
+      "path": ".agents/skills/AVAL-DELEGADO.md",
+      "sha256": "376ea8caa13b8be0c83903ec9248a3fb233db696554e30f9db798c76df8e3aaa"
+    },
+    {
+      "path": ".agents/skills/write-scientific-text/SKILL.md",
+      "sha256": "4a09c03cf56191043a9ccf2bd55c313039fd4b35dd81f71240b5d6940c65ab86"
+    },
+    {
+      "path": ".agents/skills/write-scientific-text/references/opening-organization.md",
+      "sha256": "30982fbcdc8e3c483aa9be4b83e9da23ca7378b922eacd382c560369970bd92f"
+    },
+    {
+      "path": ".agents/skills/write-scientific-text/references/criteria.json",
+      "sha256": "708f797d786587a56437233364aa7377af029e0afb7a423caf05b4d57e518496"
+    }
+  ],
+  "reviewed_change": {
+    "path": ".agents/skills/write-scientific-text/references/opening-organization.md",
+    "anchor": "Tabela Testes de aceitação da progressão argumentativa, linha Motivo científico da síntese, coluna Rejeitar quando",
+    "git_head": "1bf27d8d8d5c04ebc2bd118b5bd86d07332fb631",
+    "head_file_sha256": "f2af0266c07bc23ec1e062d7501464b511e3b15e69decd901b4057b3221a055a",
+    "diff_sha256": "59bc705a80d73bfcb6e91d1c7dc179c003017b99c8269b8545440e8786bea1b8",
+    "diff_added_lines": 1,
+    "diff_removed_lines": 1,
+    "added_clause": "um corpus de investigações primárias que excluiu estudos secundários é usado como prova de inexistência de revisões anteriores."
+  },
+  "decision": "approved",
+  "recommendation": "Integrar o acréscimo localizado. É uma concretização útil do limite entre seleção do corpus primário e evidência sobre sínteses anteriores, sem criar outro critério, processo ou obrigação de incluir revisões no corpus de estudos primários.",
+  "mandatory_corrections": [],
+  "localized_decisions": [
+    {
+      "id": "V01",
+      "anchor": "um corpus de investigações primárias que excluiu estudos secundários é usado como prova de inexistência de revisões anteriores",
+      "decision": "approve",
+      "reason": "A ausência de estudos secundários num conjunto que os exclui por desenho não discrimina existência de inexistência desses estudos. O veto identifica precisamente essa inferência inválida; não proíbe manter critérios de elegibilidade voltados a estudos primários."
+    },
+    {
+      "id": "V02",
+      "anchor": "Motivo científico da síntese; P02, S02/S03, D03",
+      "decision": "approve",
+      "reason": "O defeito afeta a premissa usada para justificar uma síntese. A célula de rejeição já verifica motivações insuficientes; o novo caso cabe nesse teste e preserva os critérios existentes. F20 já exige delimitar a capacidade de detecção, mas não explicitava o caso em que revisões foram excluídas por desenho."
+    },
+    {
+      "id": "V03",
+      "anchor": "Ao usar revisões anteriores, organizar a comparação por uma questão ou dimensão pertinente",
+      "decision": "approve",
+      "reason": "A orientação vigente já exige comparação por dimensão, suporte consultado, reconhecimento de sobreposição e rejeição de lacuna artificial. O delta não repete essas instruções: acrescenta somente o erro distinto de usar um corpus inelegível para essa pergunta como evidência da ausência de sínteses."
+    },
+    {
+      "id": "V04",
+      "anchor": "Os testes de síntese e corpus só se aplicam quando esses objetos existem",
+      "decision": "approve",
+      "reason": "A condição de aplicação permanece preservada na referência. A regra é transferível a outros mapeamentos e revisões que excluam estudos secundários; não universaliza a lista local de 99 revisões, não fixa quantidade mínima de fontes e não obriga estudos primários a motivar um levantamento que não realizam."
+    },
+    {
+      "id": "V05",
+      "anchor": "Uma necessidade de síntese para a pesquisa pode justificar o capítulo sem alegar inexistência ou insuficiência geral de revisões",
+      "decision": "approve",
+      "reason": "O acréscimo é coerente com a motivação positiva já permitida: uma pesquisa pode precisar organizar evidências próprias sem provar ausência geral de revisões. Ele impede uma justificativa inválida sem exigir novidade absoluta, outra busca bibliográfica ou exclusão de evidência por falta de acesso."
+    }
+  ],
+  "verification": [
+    {
+      "kind": "diff_inspection",
+      "result": "PASS",
+      "evidence": "Diff atual contém uma linha adicionada e uma removida somente na referência; a única alteração é o acréscimo de uma cláusula na célula de rejeição delimitada."
+    },
+    {
+      "kind": "existing_tests_output_inspected",
+      "path": "/tmp/testes-skill-revisoes-existentes-20261120.txt",
+      "sha256": "1c2388bd1978fb98360d85327650c068baa63c22666b8adacaad75170a19be6d",
+      "result": "PASS",
+      "evidence": "Arquivo de saída da suíte existente inspecionado: Ran 206 tests in 2.099s; OK. O revisor não atribui a si a execução dessa suíte nem criou novos testes."
+    },
+    {
+      "kind": "quick_validate",
+      "command": "/home/rrdls/miniconda3/bin/python3 /home/rrdls/.codex/skills/.system/skill-creator/scripts/quick_validate.py .agents/skills/write-scientific-text",
+      "result": "PASS",
+      "exit_code": 0,
+      "evidence": "Skill is valid! Executado pelo revisor nesta rodada."
+    }
+  ],
+  "limitations": [
+    "Aval técnico delegado por IA distinta do autor; não constitui leitura ou decisão humana, revisão por pares ou aprovação institucional.",
+    "A regra é aprovada como orientação editorial/metodológica; sua aplicação concreta exige conferir o protocolo e a evidência da investigação correspondente. Não se certifica neste parecer que algum corpus específico excluiu revisões.",
+    "Nenhum gate científico da futura abertura foi antecipado; texto e fontes estabilizados ainda precisam de revisão própria."
+  ]
+}

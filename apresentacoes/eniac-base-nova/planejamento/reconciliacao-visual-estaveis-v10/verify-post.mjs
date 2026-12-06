@@ -1,0 +1,11 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import assert from 'node:assert/strict';
+import {execFileSync} from 'node:child_process';
+import {directory,project,repository,target,baseline,sha,spliceDelta,checkBindings} from './helper.mjs';
+const read=file=>JSON.parse(fs.readFileSync(file)),packet=read(path.join(directory,'correspondencia.json')),receipt=read(path.join(directory,'aplicacao.json'));
+checkBindings(packet.bindings.filter(b=>b.path!==target));checkBindings(receipt.evidence);assert.equal(sha(fs.readFileSync(target)),receipt.review.sha256);
+const original=execFileSync('git',['show',`${baseline}:apresentacoes/eniac-html/validacao/slides-review-v7.json`],{cwd:repository,encoding:'utf8'});assert.equal(sha(original),packet.target_before_sha256);
+assert.equal(spliceDelta(original,packet.delta,read(path.join(repository,'.agents/skills/create-html-slides/references/review-criteria.json'))),fs.readFileSync(target,'utf8'));
+const states=read(target).judgments.reduce((a,j)=>(a[j.status]=(a[j.status]??0)+1,a),{});assert.deepEqual(states,{PASS:274,NA:23,UNKNOWN:260});
+console.log(JSON.stringify({state:'APPLIED_BYTES_REPRODUCED_EXACTLY_NOT_DECK_APPROVAL',review:receipt.review,changed:66,untouched_literal_objects:491,states}));

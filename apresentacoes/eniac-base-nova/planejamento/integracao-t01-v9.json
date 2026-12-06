@@ -1,0 +1,77 @@
+{
+  "status": "T01_CURRENT_ACTUAL_GEOMETRY_APPLIED_NOT_DECK_APPROVAL",
+  "baseline_commit": "742127f5535e0538e3bbc197e1f6eae97e832c9b",
+  "review": {
+    "path": "apresentacoes/eniac-html/validacao/slides-review-v6.json",
+    "sha256": "0e82c7d3af3571b012eddd13be84d781ec3cb20d1d72ee33656c19e929c76675"
+  },
+  "changed_pairs": [
+    "S001/T01",
+    "S002/T01",
+    "S003/T01",
+    "S004/T01",
+    "S005/T01",
+    "S006/T01",
+    "S007/T01",
+    "S008/T01",
+    "S009/T01",
+    "S010/T01",
+    "S011/T01",
+    "S012/T01",
+    "S013/T01",
+    "S014/T01",
+    "S015/T01",
+    "S016/T01",
+    "S017/T01",
+    "S018/T01",
+    "S019/T01",
+    "S020/T01",
+    "S021/T01",
+    "S022/T01",
+    "S023/T01",
+    "S024/T01",
+    "S025/T01",
+    "S026/T01",
+    "S027/T01",
+    "S028/T01",
+    "S029/T01",
+    "S030/T01",
+    "S031/T01",
+    "S032/T01",
+    "S033/T01",
+    "S034/T01",
+    "S035/T01",
+    "S036/T01",
+    "S037/T01",
+    "S038/T01",
+    "S039/T01",
+    "S040/T01",
+    "S041/T01",
+    "S042/T01",
+    "S043/T01",
+    "S044/T01",
+    "S045/T01",
+    "S046/T01"
+  ],
+  "other_judgments_preserved_literal_bytes": 511,
+  "gate": {
+    "decision": "REJECTED_RECORD",
+    "statuses": {
+      "PASS": 93,
+      "UNKNOWN": 464
+    },
+    "errors": 1392,
+    "evidence_references": 372,
+    "source_files": 217
+  },
+  "tests": {
+    "command": "node --test apresentacoes/eniac-html/planejamento/ferramentas/test-geometria-slides-v1.mjs",
+    "observed_pass": 5,
+    "observed_fail": 0,
+    "test_source_sha256": "fbffcd96a8ef90e065b5e987c71b5a85a14d925bbdc517a78fafe292d866eaf9"
+  },
+  "limits": [
+    "T01 cobre dimensões, ordem e correspondência de layout dentro do orçamento declarado; não é inspeção de tinta, beleza ou ciência.",
+    "A aprovação não foi transposta para T02, V*, C* ou G*. T03 e o reexame V05/15 preservam seus escopos próprios."
+  ]
+}

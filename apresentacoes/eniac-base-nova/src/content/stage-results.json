@@ -1,0 +1,224 @@
+{
+  "models": [
+    "GPT-5.4 nano",
+    "Gemini 3.1 Flash Lite"
+  ],
+  "stages": [
+    {
+      "label": "Classe SINAPI",
+      "metric": "F1"
+    },
+    {
+      "label": "Grupo funcional",
+      "metric": "Hit"
+    },
+    {
+      "label": "Documentação",
+      "metric": "Hit"
+    },
+    {
+      "label": "Componente normalizado",
+      "metric": "Hit"
+    }
+  ],
+  "runs": [
+    {
+      "model": "GPT-5.4 nano",
+      "k": 5,
+      "stages": [
+        {
+          "score": 0.9887,
+          "n": 354
+        },
+        {
+          "score": 0.9379,
+          "n": 354
+        },
+        {
+          "score": 0.9068,
+          "n": 354
+        },
+        {
+          "score": 0.9209,
+          "n": 354
+        }
+      ],
+      "attributes": {
+        "general": {
+          "score": 0.785,
+          "n": 348
+        },
+        "conditional": {
+          "score": 0.849,
+          "n": 277
+        }
+      },
+      "source": "../../src/chain_kg/results/consolidated-gpt-5.4-nano-openai-chain-kg-graphdb-consolidated-spreadsheet-fgtop3-cadtop3-ctop3-distop3-reasoning-low-k5/report.json"
+    },
+    {
+      "model": "GPT-5.4 nano",
+      "k": 10,
+      "stages": [
+        {
+          "score": 0.9887,
+          "n": 354
+        },
+        {
+          "score": 0.9379,
+          "n": 354
+        },
+        {
+          "score": 0.9068,
+          "n": 354
+        },
+        {
+          "score": 0.9209,
+          "n": 354
+        }
+      ],
+      "attributes": {
+        "general": {
+          "score": 0.7907,
+          "n": 348
+        },
+        "conditional": {
+          "score": 0.849,
+          "n": 277
+        }
+      },
+      "source": "../../src/chain_kg/results/consolidated-gpt-5.4-nano-openai-chain-kg-graphdb-consolidated-spreadsheet-fgtop3-cadtop3-ctop3-distop3-reasoning-low-k10/report.json"
+    },
+    {
+      "model": "GPT-5.4 nano",
+      "k": 15,
+      "stages": [
+        {
+          "score": 0.9887,
+          "n": 354
+        },
+        {
+          "score": 0.9379,
+          "n": 354
+        },
+        {
+          "score": 0.9068,
+          "n": 354
+        },
+        {
+          "score": 0.9209,
+          "n": 354
+        }
+      ],
+      "attributes": {
+        "general": {
+          "score": 0.7878,
+          "n": 348
+        },
+        "conditional": {
+          "score": 0.849,
+          "n": 277
+        }
+      },
+      "source": "../../src/chain_kg/results/consolidated-gpt-5.4-nano-openai-chain-kg-graphdb-consolidated-spreadsheet-fgtop3-cadtop3-ctop3-distop3-reasoning-low-k15/report.json"
+    },
+    {
+      "model": "Gemini 3.1 Flash Lite",
+      "k": 5,
+      "stages": [
+        {
+          "score": 0.9972,
+          "n": 354
+        },
+        {
+          "score": 0.9887,
+          "n": 354
+        },
+        {
+          "score": 0.9774,
+          "n": 354
+        },
+        {
+          "score": 0.9831,
+          "n": 354
+        }
+      ],
+      "attributes": {
+        "general": {
+          "score": 0.9161,
+          "n": 348
+        },
+        "conditional": {
+          "score": 0.9353,
+          "n": 325
+        }
+      },
+      "source": "../../src/chain_kg/results/consolidated-gemini-3.1-flash-lite-chain-kg-graphdb-consolidated-spreadsheet-fgtop3-cadtop3-ctop3-distop3-reasoning-low-k5/report.json"
+    },
+    {
+      "model": "Gemini 3.1 Flash Lite",
+      "k": 10,
+      "stages": [
+        {
+          "score": 0.9972,
+          "n": 354
+        },
+        {
+          "score": 0.9887,
+          "n": 354
+        },
+        {
+          "score": 0.9774,
+          "n": 354
+        },
+        {
+          "score": 0.9831,
+          "n": 354
+        }
+      ],
+      "attributes": {
+        "general": {
+          "score": 0.9132,
+          "n": 348
+        },
+        "conditional": {
+          "score": 0.9322,
+          "n": 325
+        }
+      },
+      "source": "../../src/chain_kg/results/consolidated-gemini-3.1-flash-lite-chain-kg-graphdb-consolidated-spreadsheet-fgtop3-cadtop3-ctop3-distop3-reasoning-low-k10/report.json"
+    },
+    {
+      "model": "Gemini 3.1 Flash Lite",
+      "k": 15,
+      "stages": [
+        {
+          "score": 0.9972,
+          "n": 354
+        },
+        {
+          "score": 0.9887,
+          "n": 354
+        },
+        {
+          "score": 0.9774,
+          "n": 354
+        },
+        {
+          "score": 0.9831,
+          "n": 354
+        }
+      ],
+      "attributes": {
+        "general": {
+          "score": 0.9132,
+          "n": 348
+        },
+        "conditional": {
+          "score": 0.9322,
+          "n": 325
+        }
+      },
+      "source": "../../src/chain_kg/results/consolidated-gemini-3.1-flash-lite-chain-kg-graphdb-consolidated-spreadsheet-fgtop3-cadtop3-ctop3-distop3-reasoning-low-k15/report.json"
+    }
+  ]
+}

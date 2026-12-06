@@ -1,0 +1,195 @@
+{
+  "recorded_at": "2026-10-15T23:22:09.113Z",
+  "state": "DRAFT_VISUAL_NOT_YET_APPROVED",
+  "source": "dissertacao-nova-versao-template-ufsc/textos/resultados-discussao.tex",
+  "source_sha256": "540a1baf6e345ee4fdf36edae38b9de95a9c734d1cc3c9a2b2e6081ee05dcaa9",
+  "source_locator": "Tabela tab:resultados-hit e nota com as seis contagens híbridas",
+  "N": 354,
+  "rows": [
+    {
+      "model": "GPT-5.4 nano",
+      "k": 5,
+      "graph_hits": 307,
+      "graph_rate": 86.72,
+      "hybrid_rate": 61.86,
+      "delta_pp": 24.86,
+      "hybrid_hits": 219
+    },
+    {
+      "model": "GPT-5.4 nano",
+      "k": 10,
+      "graph_hits": 311,
+      "graph_rate": 87.85,
+      "hybrid_rate": 71.47,
+      "delta_pp": 16.38,
+      "hybrid_hits": 253
+    },
+    {
+      "model": "GPT-5.4 nano",
+      "k": 15,
+      "graph_hits": 311,
+      "graph_rate": 87.85,
+      "hybrid_rate": 77.12,
+      "delta_pp": 10.73,
+      "hybrid_hits": 273
+    },
+    {
+      "model": "Gemini 3.1 Flash Lite",
+      "k": 5,
+      "graph_hits": 337,
+      "graph_rate": 95.2,
+      "hybrid_rate": 62.43,
+      "delta_pp": 32.77,
+      "hybrid_hits": 221
+    },
+    {
+      "model": "Gemini 3.1 Flash Lite",
+      "k": 10,
+      "graph_hits": 341,
+      "graph_rate": 96.33,
+      "hybrid_rate": 72.6,
+      "delta_pp": 23.73,
+      "hybrid_hits": 257
+    },
+    {
+      "model": "Gemini 3.1 Flash Lite",
+      "k": 15,
+      "graph_hits": 342,
+      "graph_rate": 96.61,
+      "hybrid_rate": 82.49,
+      "delta_pp": 14.12,
+      "hybrid_hits": 292
+    }
+  ],
+  "geometry": [
+    {
+      "model": "GPT-5.4 nano",
+      "k": 5,
+      "series": "Grafo",
+      "percentage": 86.72,
+      "x": 240,
+      "width": 754.4639999999999,
+      "axis_width": 870,
+      "label": "86,72%"
+    },
+    {
+      "model": "GPT-5.4 nano",
+      "k": 5,
+      "series": "Híbrido",
+      "percentage": 61.86,
+      "x": 240,
+      "width": 538.182,
+      "axis_width": 870,
+      "label": "61,86%"
+    },
+    {
+      "model": "GPT-5.4 nano",
+      "k": 10,
+      "series": "Grafo",
+      "percentage": 87.85,
+      "x": 240,
+      "width": 764.295,
+      "axis_width": 870,
+      "label": "87,85%"
+    },
+    {
+      "model": "GPT-5.4 nano",
+      "k": 10,
+      "series": "Híbrido",
+      "percentage": 71.47,
+      "x": 240,
+      "width": 621.789,
+      "axis_width": 870,
+      "label": "71,47%"
+    },
+    {
+      "model": "GPT-5.4 nano",
+      "k": 15,
+      "series": "Grafo",
+      "percentage": 87.85,
+      "x": 240,
+      "width": 764.295,
+      "axis_width": 870,
+      "label": "87,85%"
+    },
+    {
+      "model": "GPT-5.4 nano",
+      "k": 15,
+      "series": "Híbrido",
+      "percentage": 77.12,
+      "x": 240,
+      "width": 670.9440000000001,
+      "axis_width": 870,
+      "label": "77,12%"
+    },
+    {
+      "model": "Gemini 3.1 Flash Lite",
+      "k": 5,
+      "series": "Grafo",
+      "percentage": 95.2,
+      "x": 240,
+      "width": 828.24,
+      "axis_width": 870,
+      "label": "95,20%"
+    },
+    {
+      "model": "Gemini 3.1 Flash Lite",
+      "k": 5,
+      "series": "Híbrido",
+      "percentage": 62.43,
+      "x": 240,
+      "width": 543.141,
+      "axis_width": 870,
+      "label": "62,43%"
+    },
+    {
+      "model": "Gemini 3.1 Flash Lite",
+      "k": 10,
+      "series": "Grafo",
+      "percentage": 96.33,
+      "x": 240,
+      "width": 838.0709999999999,
+      "axis_width": 870,
+      "label": "96,33%"
+    },
+    {
+      "model": "Gemini 3.1 Flash Lite",
+      "k": 10,
+      "series": "Híbrido",
+      "percentage": 72.6,
+      "x": 240,
+      "width": 631.6199999999999,
+      "axis_width": 870,
+      "label": "72,60%"
+    },
+    {
+      "model": "Gemini 3.1 Flash Lite",
+      "k": 15,
+      "series": "Grafo",
+      "percentage": 96.61,
+      "x": 240,
+      "width": 840.507,
+      "axis_width": 870,
+      "label": "96,61%"
+    },
+    {
+      "model": "Gemini 3.1 Flash Lite",
+      "k": 15,
+      "series": "Híbrido",
+      "percentage": 82.49,
+      "x": 240,
+      "width": 717.6629999999999,
+      "axis_width": 870,
+      "label": "82,49%"
+    }
+  ],
+  "svg_sha256": "578a500e34f177382fd804cee899d22df487520760bd6e99798cf5d1828a6460",
+  "checks": [
+    "6pares/12barras",
+    "Taxas = arredondamento das contagens/N",
+    "Eixo comum0–100, origem0",
+    "Largura de cada barra =870*taxa/100",
+    "342vs292/14,12pp na mesma condição",
+    "Sem inferência causal ou marca de significância"
+  ]
+}

@@ -1,0 +1,11 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import crypto from 'node:crypto';
+const base=path.dirname(new URL(import.meta.url).pathname),source=path.join(base,'slides-v3.json');
+const spec=JSON.parse(fs.readFileSync(source,'utf8'));
+spec.previous_spec_sha256=crypto.createHash('sha256').update(fs.readFileSync(source)).digest('hex');
+spec.slides[4].design+=' SCIENTIFIC LABEL CORRECTION: the left tree is a faithful REDRAW, not an unmodified facsimile; label it Árvore adaptada de CAIXA,2023·p.20. Preserve exactly the original component and40/50/75/100MMalternatives, only100MMactive. The final mini-network is a human-readable summary, not literal RDF triples: label the panel RESUMO DO REGISTRO with subtitle relações conceituais; rótulos abreviados. In particular origem summarizes document/page/source and must not be presented as an implemented RDF predicate. Slide6shows exact predicates separately. Preserve intermediate path, code89714and provenance.';
+spec.slides[5].design+=' SCIENTIFIC LABEL CORRECTION: central89714resource is a concrete INSTANCE of ServicoSinapi, never a class/type89714. Its small header must read INSTÂNCIA · ServicoSinapi, not TIPO DE SERVIÇO. Preserve literal-code distinction, all directed predicates,100MMas resource and dashed inverse navigation.';
+spec.change_notes.push('Tela5: identificar árvore adaptada e rede final como resumo conceitual, não fac-símile/triplas literais.','Tela6: cabeçalho explícito de instância, não tipo de serviço.');
+fs.writeFileSync(path.join(base,'slides-v4.json'),JSON.stringify(spec,null,2)+'\n');
+console.log(JSON.stringify({created:'slides-v4.json',previous_sha256:spec.previous_spec_sha256}));

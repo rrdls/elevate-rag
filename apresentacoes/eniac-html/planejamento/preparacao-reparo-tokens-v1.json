@@ -1,0 +1,911 @@
+{
+  "schema_version": 1,
+  "version": "v1",
+  "report_type": "PREPARATION_FOR_LOCALIZED_REPAIR_NOT_INTEGRATED_APPROVAL",
+  "stable": true,
+  "recorded_at": "2026-10-18T04:00:05.906403+00:00",
+  "reviewer": "/root/html_article_coverage",
+  "contract": {
+    "operation": "review_and_propose",
+    "language": "pt-BR",
+    "audience": "Cientistas da Computação sem Engenharia Civil pressuposta",
+    "scope": "Preparar definição de token antes dos valores da tela 36 e verificar o sentido operacional retomado na tela 41.",
+    "profile": "perfil-escrita.json",
+    "permitted": [
+      "Código e registros preservados dos experimentos",
+      "Roteiro atual e artigo",
+      "Documentação oficial do provedor, consultada apenas para definição conceitual"
+    ],
+    "excluded": [
+      "Alteração de apresentação, artigo, dados, bibliografia ou revisão canônica",
+      "Inferência de preço, latência, tokenizador histórico, precisão semântica ou custo integral"
+    ],
+    "authorized_outputs": [
+      "apresentacoes/eniac-html/planejamento/preparacao-reparo-tokens-v1.md",
+      "apresentacoes/eniac-html/planejamento/preparacao-reparo-tokens-v1.json"
+    ]
+  },
+  "skills": {
+    "scientific": ".agents/skills/write-scientific-text/SKILL.md",
+    "mandatory_resources_read": [
+      "references/criteria.json",
+      "references/review-protocol.md",
+      "references/draft-source-workflow.md",
+      "references/evidence-and-reporting.md",
+      "references/attribution-and-references.md",
+      "perfil-escrita.json"
+    ],
+    "html": "Catálogo create-html-slides C02/C04 para a preparação e o significado da medida; nenhum gate de renderização nesta frente."
+  },
+  "proposal": {
+    "location": "Início da fala da tela 36, antes do atual primeiro período e antes da leitura da tabela.",
+    "text": "Token é uma unidade de texto processada pelo modelo e pode ser só parte de uma palavra [Google, Gemini API]. Nesta tabela, calculamos a média por descrição dos totais de tokens de entrada e saída registrados nas chamadas de LLM atribuídas a cada caminho completo.",
+    "citation_marker": "[Google, Gemini API]",
+    "full_reference": "GOOGLE. Understand and count tokens. Gemini API — Google AI for Developers. https://ai.google.dev/gemini-api/docs/tokens. Consultado em 18 out. 2026. Data original de publicação não estabelecida; Last-Modified HTTP consultado: 13 out. 2026.",
+    "reference_date_caution": "Não transformar data de acesso ou Last-Modified HTTP em ano original de publicação.",
+    "source_sentence_scope": {
+      "first": "Definição externa, com citação explícita ao provedor.",
+      "second": "Procedimento/medida próprios confrontados com coletor, agregadores e 4.248 registros; não depende da documentação atual para reconstruir configuração histórica."
+    },
+    "integration_required": "O coordenador deve inserir a definição e a referência explícita correspondente, recompilar notas/material composto e rever as conexões 35→36→37 e a retomada 41. Este parecer não altera esses materiais."
+  },
+  "official_source": {
+    "id": "G1",
+    "authority": "official_documentation",
+    "provider": "Google",
+    "title": "Understand and count tokens",
+    "product": "Gemini API — Google AI for Developers",
+    "url": "https://ai.google.dev/gemini-api/docs/tokens",
+    "identity_check": {
+      "status": "PASS",
+      "reason": "Página oficial no domínio ai.google.dev com título e identidade do produto conferidos na consulta real."
+    },
+    "extent": "Abertura e seção About tokens; não é leitura de documentação histórica de uma versão/tokenizador experimental.",
+    "quotes": [
+      {
+        "locator": "Abertura, web linhas 90–95",
+        "quote": "process input and output at a granularity called a token"
+      },
+      {
+        "locator": "About tokens, web linha 95",
+        "quote": "Long words are broken up into several tokens."
+      }
+    ],
+    "support_paraphrase": "O provedor apresenta token como granularidade do processamento de entrada/saída; seus exemplos admitem caracteres, palavras inteiras e divisão de palavras longas. Isso sustenta a definição didática e a ressalva de não equivalência a palavra inteira, não uma segmentação específica de PVC/100 MM.",
+    "receipt": {
+      "requested_url": "https://ai.google.dev/gemini-api/docs/tokens",
+      "resolved_url": "https://ai.google.dev/gemini-api/docs/tokens",
+      "http_status": 200,
+      "retrieved_at": "2026-10-18T03:58:37.575876+00:00",
+      "body_sha256": "a9eec4e2d311287b9dd1c1556eb6ebaf8eade54618183494a4a96d7980ec206a",
+      "body_bytes": 240367,
+      "headers": {
+        "last-modified": "Tue, 13 Oct 2026 15:57:43 GMT",
+        "content-type": "text/html; charset=utf-8",
+        "date": "Sun, 18 Oct 2026 03:58:37 GMT"
+      }
+    },
+    "preservation": "Passagens breves e recibo real preservados neste JSON. HTML integral não foi salvo em arquivo separado; não há autorização para ampliar o conjunto de artefatos desta frente.",
+    "publication_status": {
+      "status": "BOUNDED_CURRENT_DOCUMENTATION_CHECK",
+      "scope": "Página atual e cabeçalhos de atualização consultados em 18/10/2026; não alegada ausência universal de avisos nem equivalência à documentação de junho de 2026."
+    },
+    "provenance_note": "A busca nominal nos diretórios de fontes da apresentação não localizou snapshot de tokens/usage; isso foi apenas uma busca delimitada por nomes. A fonte oficial acessível foi consultada diretamente, sem pedido de download ao usuário."
+  },
+  "sources": [
+    {
+      "id": "L1",
+      "path": "src/chain_kg/pipeline.py",
+      "sha256": "0bae46d982ba579bdf60a548de5b9fd21dd7e6b890965095929f14f3fb0d16f8"
+    },
+    {
+      "id": "L2",
+      "path": "src/chain_kg/benchmark_runner.py",
+      "sha256": "e1cfd68654b1644c233ddd47baacc51320d0199daccf740456d4caafeef5bff9"
+    },
+    {
+      "id": "L3",
+      "path": "src/semantic_baseline/pipeline.py",
+      "sha256": "515ccccd36c7e57d5134da788c3ab36e4b91377c145d76f29c3201948c91c2cb"
+    },
+    {
+      "id": "L4",
+      "path": "src/semantic_baseline/benchmark_runner.py",
+      "sha256": "7678dc7ce5f1623a466072716cfb157878f2de7537854a45f45ad7324705d257"
+    },
+    {
+      "id": "L5",
+      "path": "src/evaluation_kg/evaluator.py",
+      "sha256": "f3f70757b1292190bc03bb7ad42a3dedfd9f3102ba113cf10092f01c09135a59"
+    },
+    {
+      "id": "L6",
+      "path": "src/evaluation/evaluator.py",
+      "sha256": "92c3396bf89db269dcd7852f70352b5664c227d492544cb1dffbd28b66e6686c"
+    },
+    {
+      "id": "L7",
+      "path": "artefatos-artigo/template-latex/sbc-template.tex",
+      "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+    },
+    {
+      "id": "L8",
+      "path": "apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+      "sha256": "cf2135605c085a91f497b8e29e73d902e992de7c3e80f0702776e9c3f41b4ad2"
+    },
+    {
+      "id": "L9",
+      "path": "perfil-escrita.json",
+      "sha256": "115e7ff7e58d6cd0eed4578bdc927176d3d340bfca70e80b40c7f1ead89e700d"
+    },
+    {
+      "id": "L10",
+      "path": ".agents/skills/write-scientific-text/SKILL.md",
+      "sha256": "fb0a918315deab85117c42ecd24277ea83e5394c68bcee5d9dd1eb3a38631f11"
+    },
+    {
+      "id": "L11",
+      "path": ".agents/skills/write-scientific-text/references/criteria.json",
+      "sha256": "516a705a154bd207268f16d67149109cdd23bd9a7a0ff23c1243662d70f6f856"
+    },
+    {
+      "id": "L12",
+      "path": ".agents/skills/create-html-slides/references/review-criteria.json",
+      "sha256": "7bd23eed9972cd2f6ea601a49b005474aee532562fafef6e222c04194a3bafac"
+    }
+  ],
+  "code_trace": [
+    {
+      "path": "src/chain_kg/pipeline.py",
+      "lines": "91–129",
+      "mechanism": "_extract_usage_from_dict lê input_tokens/prompt_tokens, output_tokens/completion_tokens, reasoning e total_tokens. Preserva total_tokens recebido; somente se ausente usa input+output. Campos faltantes viram zero apenas depois de verificar presença de algum contador.",
+      "anchor": "total_tokens = total_tokens if total_tokens is not None else input_tokens + output_tokens"
+    },
+    {
+      "path": "src/chain_kg/pipeline.py",
+      "lines": "132–156",
+      "mechanism": "Busca metadados de uso em LLMResult.llm_output; depois AIMessage.usage_metadata e response_metadata. Não tokeniza localmente o texto para recalcular esses contadores.",
+      "anchor": "usage_metadata = getattr(message, \"usage_metadata\", None)"
+    },
+    {
+      "path": "src/chain_kg/pipeline.py",
+      "lines": "177–215; 240–248",
+      "mechanism": "Callback registra cada chamada, has_usage e quatro contadores. Totais somam apenas chamadas com has_usage; call_count e calls_with_usage são preservados separadamente.",
+      "anchor": "\"total_tokens\": sum(call[\"total_tokens\"] for call in calls_with_usage),"
+    },
+    {
+      "path": "src/chain_kg/benchmark_runner.py",
+      "lines": "229–237; 259–293",
+      "mechanism": "Resultado do caminho fornece token_usage; em falha preserva eventual uso anexado à exceção e grava token_usage por descrição.",
+      "anchor": "\"token_usage\": token_usage,"
+    },
+    {
+      "path": "src/chain_kg/pipeline.py",
+      "lines": "218–223; 3324–3357; 3384–3389",
+      "mechanism": "A execução conjunta por k clona o coletor do prefixo comum para cada condição e acrescenta a desambiguação daquela condição. É consumo atribuído ao caminho completo, não promessa de gasto físico independente de cada execução de prefixo.",
+      "anchor": "variant_token_usage_collector = _clone_token_usage_collector("
+    },
+    {
+      "path": "src/semantic_baseline/pipeline.py",
+      "lines": "14–18; 518–549",
+      "mechanism": "O comparador importa e usa o mesmo TokenUsageCollector, retornando seus contadores por descrição.",
+      "anchor": "TokenUsageCollector,"
+    },
+    {
+      "path": "src/evaluation_kg/evaluator.py",
+      "lines": "858–909",
+      "mechanism": "Lê totals presentes por resultado e calcula soma/média/desvio. Média de total_tokens usa o número de descrições com totais, queries_with_token_data; não divide por número de chamadas.",
+      "anchor": "\"mean\": round(_mean(total_tokens), 2),"
+    },
+    {
+      "path": "src/evaluation/evaluator.py",
+      "lines": "273–325",
+      "mechanism": "Na implementação deste agregador, exige status success e totals presentes, depois calcula as médias. Diferença de condição não foi omitida; todos os 354 registros por condição examinada têm totais.",
+      "anchor": "if r.get(\"status\") != \"success\":"
+    }
+  ],
+  "recount": {
+    "operation": "READ_ONLY_RECOUNT_NOT_NEW_EXPERIMENT",
+    "conditions": [
+      {
+        "report_path": "src/chain_kg/results/consolidated-gpt-5.4-nano-openai-chain-kg-graphdb-consolidated-spreadsheet-fgtop3-cadtop3-ctop3-distop3-reasoning-low-k5/report.json",
+        "report_sha256": "fb2bd6404cedde4b16e8b2854de4f5385ad87dbdc3dba518f6a2ef56f82ae5fa",
+        "n_files": 354,
+        "n_with_token_data": 354,
+        "calls": 2234,
+        "calls_without_usage": 0,
+        "totals": {
+          "input_tokens": 4665319,
+          "output_tokens": 489332,
+          "reasoning_tokens": 99030,
+          "total_tokens": 5154651
+        },
+        "mean_total_tokens": 14561.161016949152,
+        "call_field_sum_mismatches": 0,
+        "record_total_not_equal_input_plus_output": 0,
+        "reported_token_usage": {
+          "queries_with_token_data": 354,
+          "input_tokens": {
+            "total": 4665319,
+            "mean": 13178.87,
+            "std": 2412.17
+          },
+          "output_tokens": {
+            "total": 489332,
+            "mean": 1382.29,
+            "std": 351.14
+          },
+          "reasoning_tokens": {
+            "total": 99030,
+            "mean": 279.75,
+            "std": 196.07
+          },
+          "total_tokens": {
+            "total": 5154651,
+            "mean": 14561.16,
+            "std": 2608.32
+          },
+          "llm_calls": {
+            "total": 2234,
+            "mean": 6.31,
+            "std": 0.91
+          }
+        }
+      },
+      {
+        "report_path": "src/chain_kg/results/consolidated-gpt-5.4-nano-openai-chain-kg-graphdb-consolidated-spreadsheet-fgtop3-cadtop3-ctop3-distop3-reasoning-low-k10/report.json",
+        "report_sha256": "ba2119d7a765d8e1b78ee1bfb8446bf2d76790a0a8f8b1466c50b05aee1f084f",
+        "n_files": 354,
+        "n_with_token_data": 354,
+        "calls": 2234,
+        "calls_without_usage": 0,
+        "totals": {
+          "input_tokens": 5231615,
+          "output_tokens": 490695,
+          "reasoning_tokens": 99726,
+          "total_tokens": 5722310
+        },
+        "mean_total_tokens": 16164.717514124293,
+        "call_field_sum_mismatches": 0,
+        "record_total_not_equal_input_plus_output": 0,
+        "reported_token_usage": {
+          "queries_with_token_data": 354,
+          "input_tokens": {
+            "total": 5231615,
+            "mean": 14778.57,
+            "std": 2786
+          },
+          "output_tokens": {
+            "total": 490695,
+            "mean": 1386.14,
+            "std": 349.25
+          },
+          "reasoning_tokens": {
+            "total": 99726,
+            "mean": 281.71,
+            "std": 197.02
+          },
+          "total_tokens": {
+            "total": 5722310,
+            "mean": 16164.72,
+            "std": 2993.41
+          },
+          "llm_calls": {
+            "total": 2234,
+            "mean": 6.31,
+            "std": 0.91
+          }
+        }
+      },
+      {
+        "report_path": "src/chain_kg/results/consolidated-gpt-5.4-nano-openai-chain-kg-graphdb-consolidated-spreadsheet-fgtop3-cadtop3-ctop3-distop3-reasoning-low-k15/report.json",
+        "report_sha256": "803727cb3e1306e2c3a56e56da0c596a0e4e92bb490dfb39a3e73bda256a3f2e",
+        "n_files": 354,
+        "n_with_token_data": 354,
+        "calls": 2234,
+        "calls_without_usage": 0,
+        "totals": {
+          "input_tokens": 5680677,
+          "output_tokens": 492118,
+          "reasoning_tokens": 100405,
+          "total_tokens": 6172795
+        },
+        "mean_total_tokens": 17437.274011299436,
+        "call_field_sum_mismatches": 0,
+        "record_total_not_equal_input_plus_output": 0,
+        "reported_token_usage": {
+          "queries_with_token_data": 354,
+          "input_tokens": {
+            "total": 5680677,
+            "mean": 16047.11,
+            "std": 3297.49
+          },
+          "output_tokens": {
+            "total": 492118,
+            "mean": 1390.16,
+            "std": 354.34
+          },
+          "reasoning_tokens": {
+            "total": 100405,
+            "mean": 283.63,
+            "std": 201.57
+          },
+          "total_tokens": {
+            "total": 6172795,
+            "mean": 17437.27,
+            "std": 3512.25
+          },
+          "llm_calls": {
+            "total": 2234,
+            "mean": 6.31,
+            "std": 0.91
+          }
+        }
+      },
+      {
+        "report_path": "src/chain_kg/results/consolidated-gemini-3.1-flash-lite-chain-kg-graphdb-consolidated-spreadsheet-fgtop3-cadtop3-ctop3-distop3-reasoning-low-k5/report.json",
+        "report_sha256": "2711072e3fc6804a5ba4e59b89487c64ba606d0ff7146a0326316b3cfb74203e",
+        "n_files": 354,
+        "n_with_token_data": 354,
+        "calls": 2248,
+        "calls_without_usage": 0,
+        "totals": {
+          "input_tokens": 4850709,
+          "output_tokens": 853323,
+          "reasoning_tokens": 440099,
+          "total_tokens": 5704032
+        },
+        "mean_total_tokens": 16113.084745762711,
+        "call_field_sum_mismatches": 0,
+        "record_total_not_equal_input_plus_output": 0,
+        "reported_token_usage": {
+          "queries_with_token_data": 354,
+          "input_tokens": {
+            "total": 4850709,
+            "mean": 13702.57,
+            "std": 2243.14
+          },
+          "output_tokens": {
+            "total": 853323,
+            "mean": 2410.52,
+            "std": 3362.63
+          },
+          "reasoning_tokens": {
+            "total": 440099,
+            "mean": 1243.22,
+            "std": 3352.79
+          },
+          "total_tokens": {
+            "total": 5704032,
+            "mean": 16113.08,
+            "std": 4048.08
+          },
+          "llm_calls": {
+            "total": 2248,
+            "mean": 6.35,
+            "std": 0.67
+          }
+        }
+      },
+      {
+        "report_path": "src/chain_kg/results/consolidated-gemini-3.1-flash-lite-chain-kg-graphdb-consolidated-spreadsheet-fgtop3-cadtop3-ctop3-distop3-reasoning-low-k10/report.json",
+        "report_sha256": "8d31973b90e13213357563d46f70d8cbc825efba858b4ba89e227438a960853d",
+        "n_files": 354,
+        "n_with_token_data": 354,
+        "calls": 2248,
+        "calls_without_usage": 0,
+        "totals": {
+          "input_tokens": 5480210,
+          "output_tokens": 828283,
+          "reasoning_tokens": 414451,
+          "total_tokens": 6308493
+        },
+        "mean_total_tokens": 17820.601694915254,
+        "call_field_sum_mismatches": 0,
+        "record_total_not_equal_input_plus_output": 0,
+        "reported_token_usage": {
+          "queries_with_token_data": 354,
+          "input_tokens": {
+            "total": 5480210,
+            "mean": 15480.82,
+            "std": 2488.67
+          },
+          "output_tokens": {
+            "total": 828283,
+            "mean": 2339.78,
+            "std": 620.07
+          },
+          "reasoning_tokens": {
+            "total": 414451,
+            "mean": 1170.77,
+            "std": 502.37
+          },
+          "total_tokens": {
+            "total": 6308493,
+            "mean": 17820.6,
+            "std": 2803.69
+          },
+          "llm_calls": {
+            "total": 2248,
+            "mean": 6.35,
+            "std": 0.67
+          }
+        }
+      },
+      {
+        "report_path": "src/chain_kg/results/consolidated-gemini-3.1-flash-lite-chain-kg-graphdb-consolidated-spreadsheet-fgtop3-cadtop3-ctop3-distop3-reasoning-low-k15/report.json",
+        "report_sha256": "d2febfb8ffb2a7e8ab7a0e001f7fcabe8cc91b81fce19f1989c1871b2f7b9ca1",
+        "n_files": 354,
+        "n_with_token_data": 354,
+        "calls": 2248,
+        "calls_without_usage": 0,
+        "totals": {
+          "input_tokens": 5969948,
+          "output_tokens": 905766,
+          "reasoning_tokens": 491683,
+          "total_tokens": 6875714
+        },
+        "mean_total_tokens": 19422.9209039548,
+        "call_field_sum_mismatches": 0,
+        "record_total_not_equal_input_plus_output": 0,
+        "reported_token_usage": {
+          "queries_with_token_data": 354,
+          "input_tokens": {
+            "total": 5969948,
+            "mean": 16864.26,
+            "std": 3029.22
+          },
+          "output_tokens": {
+            "total": 905766,
+            "mean": 2558.66,
+            "std": 3366.57
+          },
+          "reasoning_tokens": {
+            "total": 491683,
+            "mean": 1388.94,
+            "std": 3355.93
+          },
+          "total_tokens": {
+            "total": 6875714,
+            "mean": 19422.92,
+            "std": 4480.61
+          },
+          "llm_calls": {
+            "total": 2248,
+            "mean": 6.35,
+            "std": 0.67
+          }
+        }
+      },
+      {
+        "report_path": "src/semantic_baseline/results/consolidated-gpt-5.4-nano-openai-semantic-baseline-consolidated-spreadsheet-inhi-inel-distop3-reasoning-low-k5/report.json",
+        "report_sha256": "2cae9ace28ebd8afef6844adfc7751996ee69d31081cfd15a97ebf24e50a86ca",
+        "n_files": 354,
+        "n_with_token_data": 354,
+        "calls": 354,
+        "calls_without_usage": 0,
+        "totals": {
+          "input_tokens": 919677,
+          "output_tokens": 113888,
+          "reasoning_tokens": 16499,
+          "total_tokens": 1033565
+        },
+        "mean_total_tokens": 2919.675141242938,
+        "call_field_sum_mismatches": 0,
+        "record_total_not_equal_input_plus_output": 0,
+        "reported_token_usage": {
+          "queries_with_token_data": 354,
+          "input_tokens": {
+            "total": 919677,
+            "mean": 2597.96,
+            "std": 320.29
+          },
+          "output_tokens": {
+            "total": 113888,
+            "mean": 321.72,
+            "std": 119.88
+          },
+          "reasoning_tokens": {
+            "total": 16499,
+            "mean": 46.61,
+            "std": 76.69
+          },
+          "total_tokens": {
+            "total": 1033565,
+            "mean": 2919.68,
+            "std": 329.16
+          },
+          "llm_calls": {
+            "total": 354,
+            "mean": 1,
+            "std": 0
+          }
+        }
+      },
+      {
+        "report_path": "src/semantic_baseline/results/consolidated-gpt-5.4-nano-openai-semantic-baseline-consolidated-spreadsheet-inhi-inel-distop3-reasoning-low-k10/report.json",
+        "report_sha256": "10c8bd5a4df1653e86bf407596b778bfb4616bd01b6034b2223b93fbe6274da1",
+        "n_files": 354,
+        "n_with_token_data": 354,
+        "calls": 354,
+        "calls_without_usage": 0,
+        "totals": {
+          "input_tokens": 1638335,
+          "output_tokens": 122298,
+          "reasoning_tokens": 18711,
+          "total_tokens": 1760633
+        },
+        "mean_total_tokens": 4973.539548022599,
+        "call_field_sum_mismatches": 0,
+        "record_total_not_equal_input_plus_output": 0,
+        "reported_token_usage": {
+          "queries_with_token_data": 354,
+          "input_tokens": {
+            "total": 1638335,
+            "mean": 4628.06,
+            "std": 718.6
+          },
+          "output_tokens": {
+            "total": 122298,
+            "mean": 345.47,
+            "std": 124.21
+          },
+          "reasoning_tokens": {
+            "total": 18711,
+            "mean": 52.86,
+            "std": 87
+          },
+          "total_tokens": {
+            "total": 1760633,
+            "mean": 4973.54,
+            "std": 700.47
+          },
+          "llm_calls": {
+            "total": 354,
+            "mean": 1,
+            "std": 0
+          }
+        }
+      },
+      {
+        "report_path": "src/semantic_baseline/results/consolidated-gpt-5.4-nano-openai-semantic-baseline-consolidated-spreadsheet-inhi-inel-distop3-reasoning-low-k15/report.json",
+        "report_sha256": "6129c49b4037f67373ac27b95574ff37aa85b3f5e074e1815101a2600486f056",
+        "n_files": 354,
+        "n_with_token_data": 354,
+        "calls": 354,
+        "calls_without_usage": 0,
+        "totals": {
+          "input_tokens": 2359956,
+          "output_tokens": 122629,
+          "reasoning_tokens": 20809,
+          "total_tokens": 2482585
+        },
+        "mean_total_tokens": 7012.95197740113,
+        "call_field_sum_mismatches": 0,
+        "record_total_not_equal_input_plus_output": 0,
+        "reported_token_usage": {
+          "queries_with_token_data": 354,
+          "input_tokens": {
+            "total": 2359956,
+            "mean": 6666.54,
+            "std": 1100.66
+          },
+          "output_tokens": {
+            "total": 122629,
+            "mean": 346.41,
+            "std": 122.14
+          },
+          "reasoning_tokens": {
+            "total": 20809,
+            "mean": 58.78,
+            "std": 89.7
+          },
+          "total_tokens": {
+            "total": 2482585,
+            "mean": 7012.95,
+            "std": 1093.73
+          },
+          "llm_calls": {
+            "total": 354,
+            "mean": 1,
+            "std": 0
+          }
+        }
+      },
+      {
+        "report_path": "src/semantic_baseline/results/consolidated-gemini-3.1-flash-lite-semantic-baseline-consolidated-spreadsheet-inhi-inel-distop3-reasoning-low-k5/report.json",
+        "report_sha256": "caf87d0b7b6d61f93abc7f431a92b8fbdedd4f2d54adcdadb5ea6bbaead2bfb8",
+        "n_files": 354,
+        "n_with_token_data": 354,
+        "calls": 354,
+        "calls_without_usage": 0,
+        "totals": {
+          "input_tokens": 912930,
+          "output_tokens": 95652,
+          "reasoning_tokens": 49643,
+          "total_tokens": 1008582
+        },
+        "mean_total_tokens": 2849.101694915254,
+        "call_field_sum_mismatches": 0,
+        "record_total_not_equal_input_plus_output": 0,
+        "reported_token_usage": {
+          "queries_with_token_data": 354,
+          "input_tokens": {
+            "total": 912930,
+            "mean": 2578.9,
+            "std": 342.51
+          },
+          "output_tokens": {
+            "total": 95652,
+            "mean": 270.2,
+            "std": 138.27
+          },
+          "reasoning_tokens": {
+            "total": 49643,
+            "mean": 140.23,
+            "std": 77.17
+          },
+          "total_tokens": {
+            "total": 1008582,
+            "mean": 2849.1,
+            "std": 373.16
+          },
+          "llm_calls": {
+            "total": 354,
+            "mean": 1,
+            "std": 0
+          }
+        }
+      },
+      {
+        "report_path": "src/semantic_baseline/results/consolidated-gemini-3.1-flash-lite-semantic-baseline-consolidated-spreadsheet-inhi-inel-distop3-reasoning-low-k10/report.json",
+        "report_sha256": "7024775a060aea3da02feb09ee90490ef61da8852bac620508969b4d1d76e817",
+        "n_files": 354,
+        "n_with_token_data": 354,
+        "calls": 354,
+        "calls_without_usage": 0,
+        "totals": {
+          "input_tokens": 1683851,
+          "output_tokens": 117489,
+          "reasoning_tokens": 63589,
+          "total_tokens": 1801340
+        },
+        "mean_total_tokens": 5088.531073446327,
+        "call_field_sum_mismatches": 0,
+        "record_total_not_equal_input_plus_output": 0,
+        "reported_token_usage": {
+          "queries_with_token_data": 354,
+          "input_tokens": {
+            "total": 1683851,
+            "mean": 4756.64,
+            "std": 735.94
+          },
+          "output_tokens": {
+            "total": 117489,
+            "mean": 331.89,
+            "std": 209.56
+          },
+          "reasoning_tokens": {
+            "total": 63589,
+            "mean": 179.63,
+            "std": 180.71
+          },
+          "total_tokens": {
+            "total": 1801340,
+            "mean": 5088.53,
+            "std": 812.49
+          },
+          "llm_calls": {
+            "total": 354,
+            "mean": 1,
+            "std": 0
+          }
+        }
+      },
+      {
+        "report_path": "src/semantic_baseline/results/consolidated-gemini-3.1-flash-lite-semantic-baseline-consolidated-spreadsheet-inhi-inel-distop3-reasoning-low-k15/report.json",
+        "report_sha256": "e43d1fdafb8c54c26d4345ab6449638935886d669ff9de878a1d4d21dcd97ee8",
+        "n_files": 354,
+        "n_with_token_data": 354,
+        "calls": 354,
+        "calls_without_usage": 0,
+        "totals": {
+          "input_tokens": 2463412,
+          "output_tokens": 144666,
+          "reasoning_tokens": 86484,
+          "total_tokens": 2608078
+        },
+        "mean_total_tokens": 7367.45197740113,
+        "call_field_sum_mismatches": 0,
+        "record_total_not_equal_input_plus_output": 0,
+        "reported_token_usage": {
+          "queries_with_token_data": 354,
+          "input_tokens": {
+            "total": 2463412,
+            "mean": 6958.79,
+            "std": 1127.73
+          },
+          "output_tokens": {
+            "total": 144666,
+            "mean": 408.66,
+            "std": 292.16
+          },
+          "reasoning_tokens": {
+            "total": 86484,
+            "mean": 244.31,
+            "std": 287.29
+          },
+          "total_tokens": {
+            "total": 2608078,
+            "mean": 7367.45,
+            "std": 1257.77
+          },
+          "llm_calls": {
+            "total": 354,
+            "mean": 1,
+            "std": 0
+          }
+        }
+      }
+    ],
+    "example": {
+      "path": "src/chain_kg/results/consolidated-gemini-3.1-flash-lite-chain-kg-graphdb-consolidated-spreadsheet-fgtop3-cadtop3-ctop3-distop3-reasoning-low-k15/consolidated-spreadsheet-chunk-0523.json",
+      "sha256": "ca0c07ee65f29e970e824fd42a088defbd3ae305a043bea5e19ca44ec477e945",
+      "status": "success",
+      "totals": {
+        "input_tokens": 15130,
+        "output_tokens": 2029,
+        "reasoning_tokens": 730,
+        "total_tokens": 17159
+      },
+      "call_count": 6,
+      "calls_with_usage": 6,
+      "calls": [
+        {
+          "step": "classification_sinapi_class",
+          "has_usage": true,
+          "input_tokens": 1144,
+          "output_tokens": 251,
+          "reasoning_tokens": 129,
+          "total_tokens": 1395
+        },
+        {
+          "step": "functional_group_classification",
+          "has_usage": true,
+          "input_tokens": 3799,
+          "output_tokens": 443,
+          "reasoning_tokens": 124,
+          "total_tokens": 4242
+        },
+        {
+          "step": "caderno_classification_by_functional_group",
+          "has_usage": true,
+          "input_tokens": 3044,
+          "output_tokens": 334,
+          "reasoning_tokens": 117,
+          "total_tokens": 3378
+        },
+        {
+          "step": "component_resolution_by_caderno",
+          "has_usage": true,
+          "input_tokens": 2226,
+          "output_tokens": 291,
+          "reasoning_tokens": 116,
+          "total_tokens": 2517
+        },
+        {
+          "step": "attribute_resolution",
+          "has_usage": true,
+          "input_tokens": 1007,
+          "output_tokens": 238,
+          "reasoning_tokens": 144,
+          "total_tokens": 1245
+        },
+        {
+          "step": "global_disambiguation",
+          "has_usage": true,
+          "input_tokens": 3910,
+          "output_tokens": 472,
+          "reasoning_tokens": 100,
+          "total_tokens": 4382
+        }
+      ]
+    },
+    "raw_file_count": 4248,
+    "inventory_sha256": "ffc69eb72708b832b55e40993ea470fc8ee01799d8d08fb326757fd36cc7802e",
+    "inventory_convention": "UTF8 json.dumps(sorted(paths by Python str),ensure_ascii=False,separators=(comma,colon)) of path/sha256 pairs",
+    "conclusion": "Nas 12 populações de 354 registros, todos têm totais; nenhuma chamada registrada ficou sem usage. Em todos os 4248 registros, total_tokens=input_tokens+output_tokens e os totais por registro coincidem com as somas das chamadas com uso. Essa equivalência observada não altera a regra geral do código que preserva total reportado.",
+    "not_a_new_claim_about_provider": "Não foi acrescentado reasoning_tokens outra vez ao total. O recálculo não estabelece propriedades universais de tokenização/faturamento."
+  },
+  "formula": {
+    "per_description": "T_i = soma do campo total_tokens das chamadas com has_usage atribuídas ao caminho completo i.",
+    "condition_mean": "media = soma_i T_i / N_with_token_data; nas condições conferidas N_with_token_data = 354.",
+    "two_route_ratio": "Razão KG/baseline dos totais não arredondados em uma mesma condição. Não é razão de preços nem latências."
+  },
+  "localized_checks": [
+    {
+      "id": "TK01",
+      "status": "PASS",
+      "criterion": "F12/F13/C02 preparação conceitual candidata",
+      "reason": "A primeira frase define a unidade sem pressupor que um token seja uma palavra ou usar um exemplo de segmentação não observado.",
+      "sources": [
+        "G1"
+      ],
+      "limit": "A definição ainda não foi integrada antes da tabela."
+    },
+    {
+      "id": "TK02",
+      "status": "PASS",
+      "criterion": "F06/F09/F19/O03 suporte da medida",
+      "reason": "Campos/normalização/coleta/agregação rastreados em código real e recálculo dos 4248 registros. O denominador de média é descrição com totais, não chamadas.",
+      "sources": [
+        "L1",
+        "L5",
+        "L6"
+      ]
+    },
+    {
+      "id": "TK03",
+      "status": "PASS",
+      "criterion": "D06/P07 escopo atribuído",
+      "reason": "Clone do prefixo por condição inspecionado; texto candidato usa chamadas atribuídas ao caminho completo, sem confundir com soma de toda execução física conjunta.",
+      "sources": [
+        "L1"
+      ]
+    },
+    {
+      "id": "TK04",
+      "status": "PASS",
+      "criterion": "F17/F20 limites",
+      "reason": "Fonte atual usada para conceito, não para fixar tokenizador/configuração histórica; não há preço/latência/energia/custo total inferidos."
+    },
+    {
+      "id": "TK05",
+      "status": "UNKNOWN",
+      "criterion": "Integração e regressão 35→36→37/41",
+      "reason": "Não houve edição, nova extração do material composto ou reexame de render/notas finais. A proposta não equivale à aprovação do texto de produção."
+    }
+  ],
+  "limits": [
+    "Token de LLM não é a mesma unidade operacional dos termos do tokenizador lexical BM25 explicado antes; não os apresentar como contadores intercambiáveis.",
+    "Contadores foram recebidos por metadados dos adaptadores/provedores; não houve execução do tokenizador histórico para identificar uma segmentação específica.",
+    "Não converter em preço, dinheiro, latência, FLOPs, energia ou custo integral da solução.",
+    "Não afirmar que os contadores abrangem construção do grafo, preparação/indexação, embeddings ou consultas vetoriais/SPARQL: o instrumento inspecionado acompanha chamadas de LLM desta rota.",
+    "O prefixo compartilhado é atribuído a cada k no arquivo daquela condição; somar condições como se fossem gastos físicos independentes mudaria o estimando.",
+    "Os campos de reasoning não devem ser acrescentados novamente ao total desta tabela; o recálculo apenas confirmou os totais registrados.",
+    "Fonte conceitual atual não fixa vocabulário, tokenizador, detalhes de cache ou regra de faturamento experimental.",
+    "Não há aprovação científica/global ou verificação de renderização por consequência deste exame."
+  ],
+  "workflow": {
+    "contract": "DONE",
+    "draft": "Candidato separado nesta proposta; produção intocada.",
+    "initial_review": "Exame das duas proposições e das conexões numéricas.",
+    "source_search": "DONE, uma fonte oficial suficiente; sem busca extensa.",
+    "source_validation": "Definição, coletor e recálculo confrontados; limites de temporalidade explícitos.",
+    "final_review": "PENDING integração; sem gate de aprovação."
+  },
+  "commands": [
+    {
+      "id": "remote_primary_definition",
+      "executed": true,
+      "exit_code": 0,
+      "command": ".venv/bin/python - <<'PY'\nimport urllib.request,hashlib,datetime,json,re\nfrom html.parser import HTMLParser\nclass Text(HTMLParser):\n def __init__(self):super().__init__();self.t=[];self.skip=0\n def handle_starttag(self,tag,attrs):\n  if tag in ['script','style']:self.skip+=1\n def handle_endtag(self,tag):\n  if tag in ['script','style'] and self.skip:self.skip-=1\n def handle_data(self,d):\n  if not self.skip:self.t.append(d)\nurl='https://ai.google.dev/gemini-api/docs/tokens'\nwith urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0','Accept-Language':'en'}),timeout=25)as r:\n raw=r.read();p=Text();p.feed(raw.decode());txt=re.sub(r'\\s+',' ',' '.join(p.t));i=txt.find('Gemini and other');j=txt.find('About tokens',i);k=txt.find('Count tokens',j)\n print(json.dumps({'requested_url':url,'resolved_url':r.url,'http_status':r.status,'retrieved_at':datetime.datetime.now(datetime.timezone.utc).isoformat(),'body_sha256':hashlib.sha256(raw).hexdigest(),'body_bytes':len(raw),'headers':{k:v for k,v in r.headers.items()if k.lower()in{'content-type','date','last-modified','etag'}},'title':'Understand and count tokens','definition_excerpt':txt[i:k]if i>=0 and k>=0 else txt[txt.find('About tokens')-100:txt.find('About tokens')+900]},ensure_ascii=False))\nPY",
+      "result": "official_source.receipt e passagens em official_source.quotes"
+    },
+    {
+      "id": "recount_preserved_usage",
+      "executed": true,
+      "exit_code": 0,
+      "command": ".venv/bin/python - <<'PY'\nimport json,hashlib,re\nfrom pathlib import Path\nindex=json.loads(Path('apresentacoes/eniac-10min/analise-pente-fino/parecer-11-14.json').read_text())['quantitative_recount']['report_hashes']\nrows=[];inv=[];example=None\nfor x in index:\n p=Path(x['path']);files=sorted(p.parent.glob('consolidated-spreadsheet-chunk-*.json'));acc={k:0 for k in ['input_tokens','output_tokens','reasoning_tokens','total_tokens']};usage_queries=0;missing_calls=0;call_count=0;bad_sums=0;total_vs_in_out=0\n for f in files:\n  raw=f.read_bytes();inv.append({'path':str(f),'sha256':hashlib.sha256(raw).hexdigest()});d=json.loads(raw);u=d.get('token_usage')or{};t=u.get('totals')\n  if t:\n   usage_queries+=1\n   for k in acc:acc[k]+=t.get(k,0)or 0\n   total_vs_in_out+=t.get('total_tokens',0)!=(t.get('input_tokens',0)+t.get('output_tokens',0))\n   calls=u.get('calls')or[];bad_sums+=any((t.get(k,0)or 0)!=sum((c.get(k,0)or 0)for c in calls if c.get('has_usage'))for k in acc)\n  call_count+=u.get('call_count',0)or 0;missing_calls+=(u.get('call_count',0)or 0)-(u.get('calls_with_usage',0)or 0)\n  if 'gemini-3.1-flash-lite-chain-kg' in str(f)and str(f).endswith('reasoning-low-k15/consolidated-spreadsheet-chunk-0523.json'):\n   example={'path':str(f),'sha256':hashlib.sha256(raw).hexdigest(),'status':d.get('status'),'totals':t,'call_count':u.get('call_count'),'calls_with_usage':u.get('calls_with_usage'),'calls':[{k:c.get(k)for k in ['step','has_usage','input_tokens','output_tokens','reasoning_tokens','total_tokens']}for c in u.get('calls',[])]}\n rd=json.loads(p.read_text());rows.append({'report_path':str(p),'report_sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'n_files':len(files),'n_with_token_data':usage_queries,'calls':call_count,'calls_without_usage':missing_calls,'totals':acc,'mean_total_tokens':acc['total_tokens']/usage_queries,'call_field_sum_mismatches':bad_sums,'record_total_not_equal_input_plus_output':total_vs_in_out,'reported_token_usage':rd['summary'].get('token_usage')})\nraw=json.dumps(sorted(inv,key=lambda x:x['path']),ensure_ascii=False,separators=(',',':')).encode()\nprint(json.dumps({'conditions':rows,'example':example,'raw_file_count':len(inv),'inventory_sha256':hashlib.sha256(raw).hexdigest(),'inventory_convention':'UTF8 json.dumps(sorted(paths by Python str),ensure_ascii=False,separators=(comma,colon)) of path/sha256 pairs'},ensure_ascii=False))\nPY",
+      "result": "recount"
+    }
+  ],
+  "no_changes": {
+    "production": true,
+    "canonical_reviews": true,
+    "data": true,
+    "article": true,
+    "git": true
+  },
+  "no_user_download_requested": true
+}

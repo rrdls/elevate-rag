@@ -1,0 +1,19 @@
+{
+  "reviewer": "/root/html_skill_review_gate",
+  "reason_for_revision": "O coordenador identificou que a razão inicial V05 da capa chamava de catálogo um ícone terminal não nomeado na superfície/fala. A função semântica não pode ser inferida da expectativa do revisor. Não se altera V01 nem se vota sobre C03.",
+  "judgments": [
+    {
+      "unit": "S001",
+      "criterion": "V05",
+      "status": "UNKNOWN",
+      "reason": "O motivo secundário contém página, nós/arestas, setas e um símbolo semelhante a livro. Sua hierarquia é subordinada ao título, mas o papel do terminal não está nomeado na tela/fala: não é possível confirmar a função explicativa de cada elemento nem chamar esse símbolo de catálogo apenas pela imagem. Precisa de papel explícito ou remoção da relação ambígua; o achado C03 é tratado separadamente.",
+      "supersedes": {
+        "status": "PASS",
+        "reason": "Documento→grafo→catálogo introduz o tema sem fingir demonstrar o mecanismo; setas pequenas e desenho secundário não competem com o título. Logos funcionam como identificação institucional, não como diagrama científico.",
+        "source": "observacoes-manuais.json, /slides/0/V05",
+        "previous_complete_peer_sha256": "60043ad47dd3f11bb2835c76dfd8a897fea1037b3c8d5d7d5cf5434f21bd5c2a",
+        "history_path": "historico-parecer-inicial/revisao-hierarquia-contraste-funcao-v1.json"
+      }
+    }
+  ]
+}

@@ -1,0 +1,291 @@
+{
+  "schema_version": 1,
+  "reviewer": "/root/html_method_evidence",
+  "author_under_review": "/root/html_skill_review_gate",
+  "recorded_at": "2026-10-18T04:21:42Z",
+  "kind": "INDEPENDENT_MECHANICAL_REVIEW_NOT_VISUAL_OR_SCIENTIFIC_APPROVAL",
+  "status": "PASS_WITH_BOUNDED_SCOPE",
+  "contract": {
+    "operation": "review",
+    "scope": "Transporte e rejeição mecânicos da proposta visual v4; não reexame dos pixels, da ciência, de C01 ou do conjunto.",
+    "steps": [
+      "Ler integralmente helper/testes e contrato do coordenador",
+      "Executar suite e conferência independente dos artefatos",
+      "Aplicar sensores somente em memória/scratch e registrar"
+    ],
+    "forbidden": [
+      "Aplicar candidato",
+      "Alterar canônico ou produção",
+      "Alterar helper/testes de produção",
+      "Commit/push"
+    ]
+  },
+  "skill": {
+    "name": "tlc-spec-driven",
+    "references_read": [
+      "SKILL.md",
+      "references/validate.md"
+    ],
+    "adaptation": "Verificador independente já delegado; relatório no destino explícito do coordenador, sem criar implementação, especs adicionais, commits ou novo agente."
+  },
+  "artifacts": {
+    "helper": {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-visual-v4/helper.mjs",
+      "sha256": "e09bf98329653e0c384e92cd2ba379ee1498bfac6e7578c8543a8f8534802340"
+    },
+    "tests": {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-visual-v4/test-helper.mjs",
+      "sha256": "a7f9d9765e56c425e764e6c6808e16e6a7529823935151b4e1016d5e35336dc0"
+    },
+    "candidate": {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-visual-v4/candidato/proposta-review.json",
+      "sha256": "e2d81d54b2f1578217f325c8eef374d54b8709536600ffccfb6bd5b24893bb43"
+    },
+    "execution": {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-visual-v4/candidato/execucao.json",
+      "sha256": "9fcff443fa7ea6b71402b0e5cb26ddd8df7447148840beccd0a9b7a382650020"
+    },
+    "canonical_before": "7bdfe45d489f3154cdbd9e92c2a8464fab9ab430625820cc91d2e59a5350a7ee",
+    "canonical_after": "7bdfe45d489f3154cdbd9e92c2a8464fab9ab430625820cc91d2e59a5350a7ee"
+  },
+  "acceptance_checks": [
+    {
+      "id": "M01",
+      "status": "PASS",
+      "requirement": "O candidato exato só substitui 360 pares T*/V* e preserva literalmente 185 pares C*/G*.",
+      "evidence": "helper.mjs:55–64; test-helper.mjs:50–61; candidato real reconstruído com spliceCandidate e comparado byte a byte; 185 objetos intactos em suas strings originais.",
+      "observed": {
+        "visual": 360,
+        "preserved": 185,
+        "total": 545
+      }
+    },
+    {
+      "id": "M02",
+      "status": "PASS",
+      "requirement": "Os campos fora de judgments não mudam.",
+      "evidence": "Conferência independente deepEqual de original/candidato após excluir judgments; mesmos schema_version, inventário, catálogo e demais campos."
+    },
+    {
+      "id": "M03",
+      "status": "PASS",
+      "requirement": "Cada par aponta para o par/estado/razão/hash exatos de origem.",
+      "evidence": "helper.mjs:145–163; leitura independente do arquivo e índice import_origin.source.locator de todos os 360 pares; confronto de key, original_status, original_reason e original_reason_sha256.",
+      "origin_counts": {
+        "repair2": 16,
+        "base": 318,
+        "supplement": 5,
+        "repair1": 21
+      }
+    },
+    {
+      "id": "M04",
+      "status": "PASS",
+      "requirement": "Fontes e versão atual são identificadas por bytes e hashes, sem transferência por ID.",
+      "evidence": "helper.mjs:88–138; assertHash de 283 source_snapshot, evidências de cada par, candidato/recibo/reconciliação/gate; PDF e inventário continuam bd95…/12e4….",
+      "source_snapshot_hashes_checked": 283
+    },
+    {
+      "id": "M05",
+      "status": "PASS",
+      "requirement": "Omissões, duplicações e transposição para ciência/conjunto são rejeitadas.",
+      "evidence": "helper.mjs:24–42; test-helper.mjs:12–16,29–47; contraexemplos independentes com par ausente, repetido, C01, G01 e troca de unidade sem a origem correspondente."
+    },
+    {
+      "id": "M06",
+      "status": "PASS",
+      "requirement": "Uma premissa material falsa não herda PASS; FAIL/UNKNOWN anteriores não são promovidos.",
+      "evidence": "reconcileState helper.mjs:37–43; test-helper.mjs:36–47; dez campos individualmente retirados produziram UNKNOWN na seleção pertinente; mutante ignore-unmet morto nos testes4/5."
+    },
+    {
+      "id": "M07",
+      "status": "PASS",
+      "requirement": "A suite detecta alteração comportamental, não apenas igualdade feliz.",
+      "evidence": "Seis testes atuais passaram; três cópias de helper e testes em scratch receberam mutações; todos os mutantes produziram exit1 com falhas de asserção específicas, não erro de importação/sintaxe.",
+      "mutations": [
+        {
+          "name": "ignore-unmet",
+          "from": "status:origin.status==='PASS'&&unmet.length?'UNKNOWN':origin.status",
+          "to": "status:origin.status",
+          "exit": 1,
+          "output_summary": [
+            "not ok 4 - same pixels do not approve changed typography, roles, geometry, or V05 speech",
+            "not ok 5 - resource/contrast/overlap/clipping assumptions are criterion-specific and a prior FAIL is not promoted",
+            "# tests 6",
+            "# pass 4",
+            "# fail 2"
+          ]
+        },
+        {
+          "name": "approve-c01",
+          "from": " return text;\n}",
+          "to": " const corrupted=JSON.parse(text);corrupted.judgments.find(j=>j.criterion==='C01').status='PASS';return JSON.stringify(corrupted,null,2)+'\\n';\n}",
+          "exit": 1,
+          "output_summary": [
+            "not ok 6 - candidate changes only visual objects; all 185 scientific/deck objects retain literal bytes and states",
+            "# tests 6",
+            "# pass 5",
+            "# fail 1"
+          ]
+        },
+        {
+          "name": "base-for-changed",
+          "from": "return supplemental.has(pair)?'supplement':[1,45].includes(id)?'repair2':[19,32,33].includes(id)?'repair1':'base';",
+          "to": "return 'base';",
+          "exit": 1,
+          "output_summary": [
+            "not ok 1 - origin selection cannot transfer base approval across changed visual pairs or missing V02 reexamination",
+            "# tests 6",
+            "# pass 5",
+            "# fail 1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M08",
+      "status": "PASS",
+      "requirement": "O gate diagnóstico não mascara os UNKNOWN C*/G* como aprovação.",
+      "evidence": "Nova execução do gate real sobre o candidato exato produziu REJECTED_RECORD, exit1, 360PASS/185UNKNOWN e 555erros; cada erro pertence exclusivamente a uma das três exigências esperadas dos185pares não examinados.",
+      "gate": {
+        "exit": 1,
+        "decision": "REJECTED_RECORD",
+        "statuses": {
+          "PASS": 360,
+          "UNKNOWN": 185
+        },
+        "errors": 555,
+        "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-visual-v4/candidato/gate-diagnostico.json",
+        "sha256": "5fc6a33ed68987263814cc22c3dd8ccd2ea502878f5e9854350a4a8d8c3ffc47",
+        "scratch_path": "/tmp/visual-v4-verifier-cHWTev/gate.json",
+        "byte_hash_equal_to_saved_gate": true
+      }
+    }
+  ],
+  "test_execution": {
+    "command": "node --test apresentacoes/eniac-html/planejamento/integracao-visual-v4/test-helper.mjs",
+    "exit": 0,
+    "tests": 6,
+    "passed": 6,
+    "failed": 0,
+    "skipped": 0,
+    "independent_counterexamples": [
+      {
+        "name": "candidate byte mutation against explicit expected SHA",
+        "outcome": "REJECTED"
+      },
+      {
+        "name": "missing imported pair",
+        "outcome": "REJECTED"
+      },
+      {
+        "name": "duplicate imported pair",
+        "outcome": "REJECTED"
+      },
+      {
+        "name": "C01 transposition",
+        "outcome": "REJECTED"
+      },
+      {
+        "name": "deck G01 transposition",
+        "outcome": "REJECTED"
+      },
+      {
+        "name": "pair substitution missing exact original source binding",
+        "outcome": "REJECTED"
+      },
+      {
+        "name": "overwrite occupied target",
+        "outcome": "REJECTED"
+      },
+      {
+        "name": "missing premise source_pair_exact",
+        "outcome": "DOWNGRADED_TO_UNKNOWN"
+      },
+      {
+        "name": "missing premise image_pair_identical_to_origin",
+        "outcome": "DOWNGRADED_TO_UNKNOWN"
+      },
+      {
+        "name": "missing premise current_geometry_verified",
+        "outcome": "DOWNGRADED_TO_UNKNOWN"
+      },
+      {
+        "name": "missing premise current_typography_equal_to_origin",
+        "outcome": "DOWNGRADED_TO_UNKNOWN"
+      },
+      {
+        "name": "missing premise literal_roles_equal_to_origin",
+        "outcome": "DOWNGRADED_TO_UNKNOWN"
+      },
+      {
+        "name": "missing premise current_local_resources_verified",
+        "outcome": "DOWNGRADED_TO_UNKNOWN"
+      },
+      {
+        "name": "missing premise current_no_overflow",
+        "outcome": "DOWNGRADED_TO_UNKNOWN"
+      },
+      {
+        "name": "missing premise current_contrast_verified",
+        "outcome": "DOWNGRADED_TO_UNKNOWN"
+      },
+      {
+        "name": "missing premise current_no_independent_overlap",
+        "outcome": "DOWNGRADED_TO_UNKNOWN"
+      },
+      {
+        "name": "missing premise speech_equal_or_explicitly_reexamined",
+        "outcome": "DOWNGRADED_TO_UNKNOWN"
+      }
+    ],
+    "mutations": [
+      {
+        "name": "ignore-unmet",
+        "from": "status:origin.status==='PASS'&&unmet.length?'UNKNOWN':origin.status",
+        "to": "status:origin.status",
+        "exit": 1,
+        "output_summary": [
+          "not ok 4 - same pixels do not approve changed typography, roles, geometry, or V05 speech",
+          "not ok 5 - resource/contrast/overlap/clipping assumptions are criterion-specific and a prior FAIL is not promoted",
+          "# tests 6",
+          "# pass 4",
+          "# fail 2"
+        ]
+      },
+      {
+        "name": "approve-c01",
+        "from": " return text;\n}",
+        "to": " const corrupted=JSON.parse(text);corrupted.judgments.find(j=>j.criterion==='C01').status='PASS';return JSON.stringify(corrupted,null,2)+'\\n';\n}",
+        "exit": 1,
+        "output_summary": [
+          "not ok 6 - candidate changes only visual objects; all 185 scientific/deck objects retain literal bytes and states",
+          "# tests 6",
+          "# pass 5",
+          "# fail 1"
+        ]
+      },
+      {
+        "name": "base-for-changed",
+        "from": "return supplemental.has(pair)?'supplement':[1,45].includes(id)?'repair2':[19,32,33].includes(id)?'repair1':'base';",
+        "to": "return 'base';",
+        "exit": 1,
+        "output_summary": [
+          "not ok 1 - origin selection cannot transfer base approval across changed visual pairs or missing V02 reexamination",
+          "# tests 6",
+          "# pass 5",
+          "# fail 1"
+        ]
+      }
+    ]
+  },
+  "scope_limits": [
+    "O PASS é de transporte/rejeição do pacote exato, não revisão visual nova nem aprovação dos 360 conteúdos por este revisor.",
+    "As cinco decisões supplement e os pareceres visuais das origens foram preservados e vinculados; seu mérito de pixels não foi refeito.",
+    "O candidato permanece proposta; não foi executado prepare de novo nem apply; o helper não oferece comando apply.",
+    "O gate permanece rejeitado pelos185UNKNOWN, não há aprovação científica ou integral.",
+    "Aplicação futura exige SHA explícito e canônico ainda igual a7bdfe45d…; alteração de fonte/candidato exige nova conferência.",
+    "Resultados de testes/mutantes estão descritos neste registro durável; scratch não é a única prova."
+  ],
+  "handoff": "Sem defeito material de transporte identificado na versão exata examinada. Retomar a atribuição23–45; não editar canônico ou conteúdo."
+}

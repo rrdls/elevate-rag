@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "document_sha256": "4484023ac31ca879d6e381476e144ca65161bfaccf20d4cfdfd25f7d01a45a56",
+  "catalog_sha256": "516a705a154bd207268f16d67149109cdd23bd9a7a0ff23c1243662d70f6f856",
+  "protocol_sha256": "6e88e0ee0de1d16a3e99f31aaccd71e5efe6611a0cf0604cea2f3322cff09571",
+  "format": "markdown",
+  "scope": "fragment",
+  "profile": {
+    "path": "/home/rrdls/eqm-code-renato-ramos/perfil-escrita.json",
+    "sha256": "115e7ff7e58d6cd0eed4578bdc927176d3d340bfca70e80b40c7f1ead89e700d",
+    "data": {
+      "schema_version": 1,
+      "language": "pt-BR",
+      "audience": "Banca de mestrado e pesquisadores de Ciência da Computação",
+      "discipline": "Ciência da Computação aplicada à construção civil",
+      "reader_context": {
+        "assumed_knowledge": [
+          "Fundamentos de Ciência da Computação"
+        ],
+        "not_assumed": [
+          "Engenharia Civil",
+          "Orçamentação de obras",
+          "SINAPI e seus catálogos e cadernos técnicos"
+        ],
+        "explanation_policy": "Definir os conceitos da construção civil antes de depender deles; explicar objeto, função, relações e consequência para a pesquisa. Não tratar familiaridade com Computação como domínio automático de toda técnica especializada."
+      },
+      "citation_policy": {
+        "external_sentence_citation": true,
+        "consulted_support_required": true,
+        "verified_reference_required": true,
+        "common_knowledge_exemption": false
+      }
+    },
+    "selection": "explicit"
+  },
+  "units": [
+    {
+      "id": "H0001",
+      "kind": "heading",
+      "start": 2,
+      "end": 36,
+      "line": 1,
+      "text": "Objetos novos — apresentação ENIAC",
+      "level": 1
+    },
+    {
+      "id": "H0002",
+      "kind": "heading",
+      "start": 41,
+      "end": 49,
+      "line": 3,
+      "text": "Objeto A",
+      "level": 2
+    },
+    {
+      "id": "O0001",
+      "kind": "object",
+      "start": 51,
+      "end": 1287,
+      "line": 5,
+      "text": "```text\nImagem: slides/slide-4.png\nSHA256: 74f2017c69cbb3d04e3cd00a0b9c25e300805109bed7cf8fa5a43a89d67b3706\nTexto visível confrontado com a imagem:\nENIAC\nTextos de custos: classificar e estruturar\nTrabalhos relacionados · 1/2\nDescrições de custos → taxonomia de três níveis e extração de informações [Gatto et al., 2025].\nItens de contratação em português → conjunto rotulado para classificação multirrótulo [Sousa et al., 2025].\nAmpliação do treinamento com dados sintéticos [Sousa et al., 2025].\nNosso alvo: descrição de projeto → códigos de serviços SINAPI.\nSíntese visual autoral dos trabalhos citados; não reproduz amostras dos estudos.\nObservação visual localizada:\nFaixa superior ENIAC e marcador Trabalhos relacionados1/2. Título navy/teal em duas linhas. Duas faixas horizontais: Gatto associa documentos a árvore de três níveis e campos; Sousa associa documentos e uma ramificação sintética a linhas com múltiplos rótulos. Nós, campos e rótulos não têm valores de amostras publicadas. A faixa inferior explicita nosso alvo, descrição para códigos SINAPI. Citações Gatto/Sousa ficam junto às afirmações. Rodapé identifica síntese autoral, não amostras reproduzidas. Nenhuma métrica ou garantia de superioridade é desenhada.\n```",
+      "object_type": "code"
+    },
+    {
+      "id": "H0003",
+      "kind": "heading",
+      "start": 1292,
+      "end": 1300,
+      "line": 21,
+      "text": "Objeto B",
+      "level": 2
+    },
+    {
+      "id": "O0002",
+      "kind": "object",
+      "start": 1302,
+      "end": 2571,
+      "line": 23,
+      "text": "```text\nImagem: slides/slide-5.png\nSHA256: 38d4ee4b4fc7aec97db867f8df6ec33c9acd039ca6fcbfde15dc63cd4908f560\nTexto visível confrontado com a imagem:\nENIAC\nGrafos com modelos de linguagem: qual tarefa?\nTrabalhos relacionados · 2/2\nGestão de informações de ativos construídos: proposta com grafos e modelos de linguagem [Boscariol et al., 2024].\nConsulta a propriedades e relações de modelos de edificações [Iranmanesh et al., 2025].\nNosso recorte: descrição → decisões intermediárias e consultas ao grafo → candidatos → códigos SINAPI.\nComparação de tarefas, não de desempenho entre estudos.\nSíntese visual autoral dos trabalhos citados; não reproduz seus diagramas.\nObservação visual localizada:\nFaixa superior ENIAC e marcador Trabalhos relacionados2/2. Título navy/teal. Duas zonas de antecedentes: Boscariol tem edificação, documentos e rede, com proposta destacada; Iranmanesh tem pergunta, edificação e entidades relacionadas. A faixa inferior mais ampla mostra descrição, decisões intermediárias/consultas, candidatos e códigos SINAPI. Não há nomes de propriedades, dados observados ou restrições exclusivas inventados. Citações Boscariol/Iranmanesh acompanham as afirmações. Rodapé delimita comparação de tarefas, não desempenho, e identifica síntese autoral.\n```",
+      "object_type": "code"
+    },
+    {
+      "id": "S0001",
+      "kind": "section",
+      "start": 0,
+      "end": 2571,
+      "line": 1,
+      "text": "# Objetos novos — apresentação ENIAC\n\n## Objeto A\n\n```text\nImagem: slides/slide-4.png\nSHA256: 74f2017c69cbb3d04e3cd00a0b9c25e300805109bed7cf8fa5a43a89d67b3706\nTexto visível confrontado com a imagem:\nENIAC\nTextos de custos: classificar e estruturar\nTrabalhos relacionados · 1/2\nDescrições de custos → taxonomia de três níveis e extração de informações [Gatto et al., 2025].\nItens de contratação em português → conjunto rotulado para classificação multirrótulo [Sousa et al., 2025].\nAmpliação do treinamento com dados sintéticos [Sousa et al., 2025].\nNosso alvo: descrição de projeto → códigos de serviços SINAPI.\nSíntese visual autoral dos trabalhos citados; não reproduz amostras dos estudos.\nObservação visual localizada:\nFaixa superior ENIAC e marcador Trabalhos relacionados1/2. Título navy/teal em duas linhas. Duas faixas horizontais: Gatto associa documentos a árvore de três níveis e campos; Sousa associa documentos e uma ramificação sintética a linhas com múltiplos rótulos. Nós, campos e rótulos não têm valores de amostras publicadas. A faixa inferior explicita nosso alvo, descrição para códigos SINAPI. Citações Gatto/Sousa ficam junto às afirmações. Rodapé identifica síntese autoral, não amostras reproduzidas. Nenhuma métrica ou garantia de superioridade é desenhada.\n```\n\n## Objeto B\n\n```text\nImagem: slides/slide-5.png\nSHA256: 38d4ee4b4fc7aec97db867f8df6ec33c9acd039ca6fcbfde15dc63cd4908f560\nTexto visível confrontado com a imagem:\nENIAC\nGrafos com modelos de linguagem: qual tarefa?\nTrabalhos relacionados · 2/2\nGestão de informações de ativos construídos: proposta com grafos e modelos de linguagem [Boscariol et al., 2024].\nConsulta a propriedades e relações de modelos de edificações [Iranmanesh et al., 2025].\nNosso recorte: descrição → decisões intermediárias e consultas ao grafo → candidatos → códigos SINAPI.\nComparação de tarefas, não de desempenho entre estudos.\nSíntese visual autoral dos trabalhos citados; não reproduz seus diagramas.\nObservação visual localizada:\nFaixa superior ENIAC e marcador Trabalhos relacionados2/2. Título navy/teal. Duas zonas de antecedentes: Boscariol tem edificação, documentos e rede, com proposta destacada; Iranmanesh tem pergunta, edificação e entidades relacionadas. A faixa inferior mais ampla mostra descrição, decisões intermediárias/consultas, candidatos e códigos SINAPI. Não há nomes de propriedades, dados observados ou restrições exclusivas inventados. Citações Boscariol/Iranmanesh acompanham as afirmações. Rodapé delimita comparação de tarefas, não desempenho, e identifica síntese autoral.\n```",
+      "heading": "H0001",
+      "level": 1
+    },
+    {
+      "id": "S0002",
+      "kind": "section",
+      "start": 38,
+      "end": 1287,
+      "line": 3,
+      "text": "## Objeto A\n\n```text\nImagem: slides/slide-4.png\nSHA256: 74f2017c69cbb3d04e3cd00a0b9c25e300805109bed7cf8fa5a43a89d67b3706\nTexto visível confrontado com a imagem:\nENIAC\nTextos de custos: classificar e estruturar\nTrabalhos relacionados · 1/2\nDescrições de custos → taxonomia de três níveis e extração de informações [Gatto et al., 2025].\nItens de contratação em português → conjunto rotulado para classificação multirrótulo [Sousa et al., 2025].\nAmpliação do treinamento com dados sintéticos [Sousa et al., 2025].\nNosso alvo: descrição de projeto → códigos de serviços SINAPI.\nSíntese visual autoral dos trabalhos citados; não reproduz amostras dos estudos.\nObservação visual localizada:\nFaixa superior ENIAC e marcador Trabalhos relacionados1/2. Título navy/teal em duas linhas. Duas faixas horizontais: Gatto associa documentos a árvore de três níveis e campos; Sousa associa documentos e uma ramificação sintética a linhas com múltiplos rótulos. Nós, campos e rótulos não têm valores de amostras publicadas. A faixa inferior explicita nosso alvo, descrição para códigos SINAPI. Citações Gatto/Sousa ficam junto às afirmações. Rodapé identifica síntese autoral, não amostras reproduzidas. Nenhuma métrica ou garantia de superioridade é desenhada.\n```",
+      "heading": "H0002",
+      "level": 2
+    },
+    {
+      "id": "S0003",
+      "kind": "section",
+      "start": 1289,
+      "end": 2571,
+      "line": 21,
+      "text": "## Objeto B\n\n```text\nImagem: slides/slide-5.png\nSHA256: 38d4ee4b4fc7aec97db867f8df6ec33c9acd039ca6fcbfde15dc63cd4908f560\nTexto visível confrontado com a imagem:\nENIAC\nGrafos com modelos de linguagem: qual tarefa?\nTrabalhos relacionados · 2/2\nGestão de informações de ativos construídos: proposta com grafos e modelos de linguagem [Boscariol et al., 2024].\nConsulta a propriedades e relações de modelos de edificações [Iranmanesh et al., 2025].\nNosso recorte: descrição → decisões intermediárias e consultas ao grafo → candidatos → códigos SINAPI.\nComparação de tarefas, não de desempenho entre estudos.\nSíntese visual autoral dos trabalhos citados; não reproduz seus diagramas.\nObservação visual localizada:\nFaixa superior ENIAC e marcador Trabalhos relacionados2/2. Título navy/teal. Duas zonas de antecedentes: Boscariol tem edificação, documentos e rede, com proposta destacada; Iranmanesh tem pergunta, edificação e entidades relacionadas. A faixa inferior mais ampla mostra descrição, decisões intermediárias/consultas, candidatos e códigos SINAPI. Não há nomes de propriedades, dados observados ou restrições exclusivas inventados. Citações Boscariol/Iranmanesh acompanham as afirmações. Rodapé delimita comparação de tarefas, não desempenho, e identifica síntese autoral.\n```",
+      "heading": "H0003",
+      "level": 2
+    },
+    {
+      "id": "D0001",
+      "kind": "document",
+      "start": 0,
+      "end": 2571,
+      "line": 1,
+      "text": "# Objetos novos — apresentação ENIAC\n\n## Objeto A\n\n```text\nImagem: slides/slide-4.png\nSHA256: 74f2017c69cbb3d04e3cd00a0b9c25e300805109bed7cf8fa5a43a89d67b3706\nTexto visível confrontado com a imagem:\nENIAC\nTextos de custos: classificar e estruturar\nTrabalhos relacionados · 1/2\nDescrições de custos → taxonomia de três níveis e extração de informações [Gatto et al., 2025].\nItens de contratação em português → conjunto rotulado para classificação multirrótulo [Sousa et al., 2025].\nAmpliação do treinamento com dados sintéticos [Sousa et al., 2025].\nNosso alvo: descrição de projeto → códigos de serviços SINAPI.\nSíntese visual autoral dos trabalhos citados; não reproduz amostras dos estudos.\nObservação visual localizada:\nFaixa superior ENIAC e marcador Trabalhos relacionados1/2. Título navy/teal em duas linhas. Duas faixas horizontais: Gatto associa documentos a árvore de três níveis e campos; Sousa associa documentos e uma ramificação sintética a linhas com múltiplos rótulos. Nós, campos e rótulos não têm valores de amostras publicadas. A faixa inferior explicita nosso alvo, descrição para códigos SINAPI. Citações Gatto/Sousa ficam junto às afirmações. Rodapé identifica síntese autoral, não amostras reproduzidas. Nenhuma métrica ou garantia de superioridade é desenhada.\n```\n\n## Objeto B\n\n```text\nImagem: slides/slide-5.png\nSHA256: 38d4ee4b4fc7aec97db867f8df6ec33c9acd039ca6fcbfde15dc63cd4908f560\nTexto visível confrontado com a imagem:\nENIAC\nGrafos com modelos de linguagem: qual tarefa?\nTrabalhos relacionados · 2/2\nGestão de informações de ativos construídos: proposta com grafos e modelos de linguagem [Boscariol et al., 2024].\nConsulta a propriedades e relações de modelos de edificações [Iranmanesh et al., 2025].\nNosso recorte: descrição → decisões intermediárias e consultas ao grafo → candidatos → códigos SINAPI.\nComparação de tarefas, não de desempenho entre estudos.\nSíntese visual autoral dos trabalhos citados; não reproduz seus diagramas.\nObservação visual localizada:\nFaixa superior ENIAC e marcador Trabalhos relacionados2/2. Título navy/teal. Duas zonas de antecedentes: Boscariol tem edificação, documentos e rede, com proposta destacada; Iranmanesh tem pergunta, edificação e entidades relacionadas. A faixa inferior mais ampla mostra descrição, decisões intermediárias/consultas, candidatos e códigos SINAPI. Não há nomes de propriedades, dados observados ou restrições exclusivas inventados. Citações Boscariol/Iranmanesh acompanham as afirmações. Rodapé delimita comparação de tarefas, não desempenho, e identifica síntese autoral.\n```",
+      "scope": "fragment"
+    },
+    {
+      "id": "G0001",
+      "kind": "fragment",
+      "start": 0,
+      "end": 2571,
+      "line": 1,
+      "text": "# Objetos novos — apresentação ENIAC\n\n## Objeto A\n\n```text\nImagem: slides/slide-4.png\nSHA256: 74f2017c69cbb3d04e3cd00a0b9c25e300805109bed7cf8fa5a43a89d67b3706\nTexto visível confrontado com a imagem:\nENIAC\nTextos de custos: classificar e estruturar\nTrabalhos relacionados · 1/2\nDescrições de custos → taxonomia de três níveis e extração de informações [Gatto et al., 2025].\nItens de contratação em português → conjunto rotulado para classificação multirrótulo [Sousa et al., 2025].\nAmpliação do treinamento com dados sintéticos [Sousa et al., 2025].\nNosso alvo: descrição de projeto → códigos de serviços SINAPI.\nSíntese visual autoral dos trabalhos citados; não reproduz amostras dos estudos.\nObservação visual localizada:\nFaixa superior ENIAC e marcador Trabalhos relacionados1/2. Título navy/teal em duas linhas. Duas faixas horizontais: Gatto associa documentos a árvore de três níveis e campos; Sousa associa documentos e uma ramificação sintética a linhas com múltiplos rótulos. Nós, campos e rótulos não têm valores de amostras publicadas. A faixa inferior explicita nosso alvo, descrição para códigos SINAPI. Citações Gatto/Sousa ficam junto às afirmações. Rodapé identifica síntese autoral, não amostras reproduzidas. Nenhuma métrica ou garantia de superioridade é desenhada.\n```\n\n## Objeto B\n\n```text\nImagem: slides/slide-5.png\nSHA256: 38d4ee4b4fc7aec97db867f8df6ec33c9acd039ca6fcbfde15dc63cd4908f560\nTexto visível confrontado com a imagem:\nENIAC\nGrafos com modelos de linguagem: qual tarefa?\nTrabalhos relacionados · 2/2\nGestão de informações de ativos construídos: proposta com grafos e modelos de linguagem [Boscariol et al., 2024].\nConsulta a propriedades e relações de modelos de edificações [Iranmanesh et al., 2025].\nNosso recorte: descrição → decisões intermediárias e consultas ao grafo → candidatos → códigos SINAPI.\nComparação de tarefas, não de desempenho entre estudos.\nSíntese visual autoral dos trabalhos citados; não reproduz seus diagramas.\nObservação visual localizada:\nFaixa superior ENIAC e marcador Trabalhos relacionados2/2. Título navy/teal. Duas zonas de antecedentes: Boscariol tem edificação, documentos e rede, com proposta destacada; Iranmanesh tem pergunta, edificação e entidades relacionadas. A faixa inferior mais ampla mostra descrição, decisões intermediárias/consultas, candidatos e códigos SINAPI. Não há nomes de propriedades, dados observados ou restrições exclusivas inventados. Citações Boscariol/Iranmanesh acompanham as afirmações. Rodapé delimita comparação de tarefas, não desempenho, e identifica síntese autoral.\n```"
+    }
+  ],
+  "exclusions": [],
+  "risks": [],
+  "automatic_failures": []
+}

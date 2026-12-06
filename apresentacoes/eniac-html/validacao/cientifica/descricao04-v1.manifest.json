@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "document_sha256": "781b801df180c1edf09b1a92566013941d59d72f47e46c89383d91667dfc9227",
+  "catalog_sha256": "516a705a154bd207268f16d67149109cdd23bd9a7a0ff23c1243662d70f6f856",
+  "protocol_sha256": "e879ffe4ec49d2503fd61e0a9b03a5637a3fabbd799a1018853f428eaf3c63c6",
+  "format": "markdown",
+  "scope": "fragment",
+  "profile": {
+    "path": "/home/rrdls/eqm-code-renato-ramos/perfil-escrita.json",
+    "sha256": "115e7ff7e58d6cd0eed4578bdc927176d3d340bfca70e80b40c7f1ead89e700d",
+    "data": {
+      "schema_version": 1,
+      "language": "pt-BR",
+      "audience": "Banca de mestrado e pesquisadores de Ciência da Computação",
+      "discipline": "Ciência da Computação aplicada à construção civil",
+      "reader_context": {
+        "assumed_knowledge": [
+          "Fundamentos de Ciência da Computação"
+        ],
+        "not_assumed": [
+          "Engenharia Civil",
+          "Orçamentação de obras",
+          "SINAPI e seus catálogos e cadernos técnicos"
+        ],
+        "explanation_policy": "Definir os conceitos da construção civil antes de depender deles; explicar objeto, função, relações e consequência para a pesquisa. Não tratar familiaridade com Computação como domínio automático de toda técnica especializada."
+      },
+      "citation_policy": {
+        "external_sentence_citation": true,
+        "consulted_support_required": true,
+        "verified_reference_required": true,
+        "common_knowledge_exemption": false
+      }
+    },
+    "selection": "explicit"
+  },
+  "units": [
+    {
+      "id": "P0001",
+      "kind": "paragraph",
+      "start": 0,
+      "end": 66,
+      "line": 1,
+      "text": "Torneira cromada, de mesa, para lavatório, com sensor de presença."
+    },
+    {
+      "id": "F0001",
+      "kind": "sentence",
+      "start": 0,
+      "end": 66,
+      "line": 1,
+      "text": "Torneira cromada, de mesa, para lavatório, com sensor de presença.",
+      "parent": "P0001"
+    },
+    {
+      "id": "P0002",
+      "kind": "paragraph",
+      "start": 68,
+      "end": 114,
+      "line": 3,
+      "text": "Os quatro atributos estão destacados no texto."
+    },
+    {
+      "id": "F0002",
+      "kind": "sentence",
+      "start": 68,
+      "end": 114,
+      "line": 3,
+      "text": "Os quatro atributos estão destacados no texto.",
+      "parent": "P0002"
+    },
+    {
+      "id": "P0003",
+      "kind": "paragraph",
+      "start": 116,
+      "end": 166,
+      "line": 5,
+      "text": "Retomamos a mesma descrição apresentada no início."
+    },
+    {
+      "id": "F0003",
+      "kind": "sentence",
+      "start": 116,
+      "end": 166,
+      "line": 5,
+      "text": "Retomamos a mesma descrição apresentada no início.",
+      "parent": "P0003"
+    },
+    {
+      "id": "T0001",
+      "kind": "transition",
+      "start": 0,
+      "end": 114,
+      "line": 1,
+      "text": "Torneira cromada, de mesa, para lavatório, com sensor de presença.\n\nOs quatro atributos estão destacados no texto.",
+      "source": "P0001",
+      "target": "P0002",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0002",
+      "kind": "transition",
+      "start": 68,
+      "end": 166,
+      "line": 3,
+      "text": "Os quatro atributos estão destacados no texto.\n\nRetomamos a mesma descrição apresentada no início.",
+      "source": "P0002",
+      "target": "P0003",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "D0001",
+      "kind": "document",
+      "start": 0,
+      "end": 166,
+      "line": 1,
+      "text": "Torneira cromada, de mesa, para lavatório, com sensor de presença.\n\nOs quatro atributos estão destacados no texto.\n\nRetomamos a mesma descrição apresentada no início.",
+      "scope": "fragment"
+    },
+    {
+      "id": "G0001",
+      "kind": "fragment",
+      "start": 0,
+      "end": 166,
+      "line": 1,
+      "text": "Torneira cromada, de mesa, para lavatório, com sensor de presença.\n\nOs quatro atributos estão destacados no texto.\n\nRetomamos a mesma descrição apresentada no início."
+    }
+  ],
+  "exclusions": [],
+  "risks": [],
+  "automatic_failures": []
+}

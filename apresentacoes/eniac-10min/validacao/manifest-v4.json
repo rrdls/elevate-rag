@@ -1,0 +1,2526 @@
+{
+  "schema_version": 1,
+  "document_sha256": "548194a00974395ecfafa9b209c7c6d3e9b4491978064ab17136a8733a7fe24b",
+  "catalog_sha256": "516a705a154bd207268f16d67149109cdd23bd9a7a0ff23c1243662d70f6f856",
+  "protocol_sha256": "6e88e0ee0de1d16a3e99f31aaccd71e5efe6611a0cf0604cea2f3322cff09571",
+  "format": "markdown",
+  "scope": "document",
+  "profile": {
+    "path": "/home/rrdls/eqm-code-renato-ramos/perfil-escrita.json",
+    "sha256": "115e7ff7e58d6cd0eed4578bdc927176d3d340bfca70e80b40c7f1ead89e700d",
+    "data": {
+      "schema_version": 1,
+      "language": "pt-BR",
+      "audience": "Banca de mestrado e pesquisadores de Ciência da Computação",
+      "discipline": "Ciência da Computação aplicada à construção civil",
+      "reader_context": {
+        "assumed_knowledge": [
+          "Fundamentos de Ciência da Computação"
+        ],
+        "not_assumed": [
+          "Engenharia Civil",
+          "Orçamentação de obras",
+          "SINAPI e seus catálogos e cadernos técnicos"
+        ],
+        "explanation_policy": "Definir os conceitos da construção civil antes de depender deles; explicar objeto, função, relações e consequência para a pesquisa. Não tratar familiaridade com Computação como domínio automático de toda técnica especializada."
+      },
+      "citation_policy": {
+        "external_sentence_citation": true,
+        "consulted_support_required": true,
+        "verified_reference_required": true,
+        "common_knowledge_exemption": false
+      }
+    },
+    "selection": "explicit"
+  },
+  "units": [
+    {
+      "id": "H0001",
+      "kind": "heading",
+      "start": 3,
+      "end": 42,
+      "line": 1,
+      "text": "Slide 1 — Da descrição ao código SINAPI",
+      "level": 2
+    },
+    {
+      "id": "P0001",
+      "kind": "paragraph",
+      "start": 44,
+      "end": 126,
+      "line": 3,
+      "text": "Vinculação de itens de construção com modelos de linguagem e grafo de conhecimento"
+    },
+    {
+      "id": "F0001",
+      "kind": "sentence",
+      "start": 44,
+      "end": 126,
+      "line": 3,
+      "text": "Vinculação de itens de construção com modelos de linguagem e grafo de conhecimento",
+      "parent": "P0001"
+    },
+    {
+      "id": "O0001",
+      "kind": "object",
+      "start": 128,
+      "end": 920,
+      "line": 5,
+      "text": "```json\n{\n  \"section\": \"ARTIGO · ENIAC\",\n  \"labels\": [\n    \"Descrição do projeto\",\n    \"Grafo + modelo de linguagem\",\n    \"Códigos do catálogo\",\n    \"SINAPI: Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil [IBGE, 2017]\"\n  ],\n  \"paper_title\": \"Knowledge Graph-Guided Entity Linking with LLMs for the Identification of Construction Cost Items\",\n  \"authors\": [\n    {\n      \"name\": \"Renato Ramos\",\n      \"affiliation\": 1\n    },\n    {\n      \"name\": \"Renato Fileto\",\n      \"affiliation\": 1\n    },\n    {\n      \"name\": \"Diego Calvetti\",\n      \"affiliation\": 2\n    }\n  ],\n  \"affiliations\": [\n    \"Universidade Federal de Santa Catarina · UFSC\",\n    \"Pontificia Universidad Católica de Chile\"\n  ],\n  \"source\": \"Artigo: título e autoria; afiliações confirmadas pelos autores.\"\n}\n```",
+      "object_type": "code"
+    },
+    {
+      "id": "P0002",
+      "kind": "paragraph",
+      "start": 922,
+      "end": 1473,
+      "line": 37,
+      "text": "Olá, eu sou Renato Ramos, da UFSC. Este é um trabalho com Renato Fileto, também da UFSC, e Diego Calvetti, da Pontificia Universidad Católica de Chile. SINAPI significa Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil [IBGE, 2017]. Investigamos como associar descrições de serviços de construção aos códigos desse sistema. A proposta combina a interpretação de um modelo de linguagem com a estrutura técnica de um grafo de conhecimento. Vou mostrar o problema, como o método funciona e o que encontramos na comparação experimental."
+    },
+    {
+      "id": "F0002",
+      "kind": "sentence",
+      "start": 922,
+      "end": 956,
+      "line": 37,
+      "text": "Olá, eu sou Renato Ramos, da UFSC.",
+      "parent": "P0002"
+    },
+    {
+      "id": "F0003",
+      "kind": "sentence",
+      "start": 957,
+      "end": 1073,
+      "line": 37,
+      "text": "Este é um trabalho com Renato Fileto, também da UFSC, e Diego Calvetti, da Pontificia Universidad Católica de Chile.",
+      "parent": "P0002"
+    },
+    {
+      "id": "F0004",
+      "kind": "sentence",
+      "start": 1074,
+      "end": 1173,
+      "line": 37,
+      "text": "SINAPI significa Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil [IBGE, 2017].",
+      "parent": "P0002"
+    },
+    {
+      "id": "F0005",
+      "kind": "sentence",
+      "start": 1174,
+      "end": 1264,
+      "line": 37,
+      "text": "Investigamos como associar descrições de serviços de construção aos códigos desse sistema.",
+      "parent": "P0002"
+    },
+    {
+      "id": "F0006",
+      "kind": "sentence",
+      "start": 1265,
+      "end": 1378,
+      "line": 37,
+      "text": "A proposta combina a interpretação de um modelo de linguagem com a estrutura técnica de um grafo de conhecimento.",
+      "parent": "P0002"
+    },
+    {
+      "id": "F0007",
+      "kind": "sentence",
+      "start": 1379,
+      "end": 1473,
+      "line": 37,
+      "text": "Vou mostrar o problema, como o método funciona e o que encontramos na comparação experimental.",
+      "parent": "P0002"
+    },
+    {
+      "id": "T0001",
+      "kind": "transition",
+      "start": 922,
+      "end": 1073,
+      "line": 37,
+      "text": "Olá, eu sou Renato Ramos, da UFSC. Este é um trabalho com Renato Fileto, também da UFSC, e Diego Calvetti, da Pontificia Universidad Católica de Chile.",
+      "source": "F0002",
+      "target": "F0003",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0002",
+      "kind": "transition",
+      "start": 957,
+      "end": 1173,
+      "line": 37,
+      "text": "Este é um trabalho com Renato Fileto, também da UFSC, e Diego Calvetti, da Pontificia Universidad Católica de Chile. SINAPI significa Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil [IBGE, 2017].",
+      "source": "F0003",
+      "target": "F0004",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0003",
+      "kind": "transition",
+      "start": 1074,
+      "end": 1264,
+      "line": 37,
+      "text": "SINAPI significa Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil [IBGE, 2017]. Investigamos como associar descrições de serviços de construção aos códigos desse sistema.",
+      "source": "F0004",
+      "target": "F0005",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0004",
+      "kind": "transition",
+      "start": 1174,
+      "end": 1378,
+      "line": 37,
+      "text": "Investigamos como associar descrições de serviços de construção aos códigos desse sistema. A proposta combina a interpretação de um modelo de linguagem com a estrutura técnica de um grafo de conhecimento.",
+      "source": "F0005",
+      "target": "F0006",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0005",
+      "kind": "transition",
+      "start": 1265,
+      "end": 1473,
+      "line": 37,
+      "text": "A proposta combina a interpretação de um modelo de linguagem com a estrutura técnica de um grafo de conhecimento. Vou mostrar o problema, como o método funciona e o que encontramos na comparação experimental.",
+      "source": "F0006",
+      "target": "F0007",
+      "boundary": "sentence"
+    },
+    {
+      "id": "H0002",
+      "kind": "heading",
+      "start": 1478,
+      "end": 1526,
+      "line": 39,
+      "text": "Slide 2 — Uma descrição, mais de uma alternativa",
+      "level": 2
+    },
+    {
+      "id": "P0003",
+      "kind": "paragraph",
+      "start": 1528,
+      "end": 1606,
+      "line": 41,
+      "text": "No exemplo do artigo, o texto informa o tubo, mas não a posição de instalação."
+    },
+    {
+      "id": "F0008",
+      "kind": "sentence",
+      "start": 1528,
+      "end": 1606,
+      "line": 41,
+      "text": "No exemplo do artigo, o texto informa o tubo, mas não a posição de instalação.",
+      "parent": "P0003"
+    },
+    {
+      "id": "O0002",
+      "kind": "object",
+      "start": 1608,
+      "end": 2230,
+      "line": 43,
+      "text": "```json\n{\n  \"section\": \"01 · PROBLEMA\",\n  \"labels\": [\n    \"EXEMPLO DIDÁTICO DO ARTIGO\",\n    \"Tubo PVC para esgoto · 100 mm\",\n    \"Posição de instalação não informada\",\n    \"89714 · ramal: trecho horizontal dos pontos de coleta [CAIXA, 2023]\",\n    \"89800 · prumada: encaminhamento vertical [CAIXA, 2023]\",\n    \"89848 · subcoletor aéreo: trecho inferior que conduz às tubulações enterradas [CAIXA, 2023]\",\n    \"Objetivo: vincular a descrição a códigos tecnicamente aceitáveis do catálogo.\"\n  ],\n  \"source\": \"Artigo, §3.3; CAIXA (2023), Caderno de esgoto, item 5: rótulos abreviados, não descrições oficiais completas.\"\n}\n```",
+      "object_type": "code"
+    },
+    {
+      "id": "P0004",
+      "kind": "paragraph",
+      "start": 2232,
+      "end": 3038,
+      "line": 59,
+      "text": "Comecemos pelo exemplo do artigo, aqui abreviado: um tubo de PVC para esgoto com dimensão nominal de cem milímetros. A descrição não informa onde o tubo será instalado. Na referência do estudo, há alternativas para ramal, prumada e subcoletor aéreo. O ramal é um trecho horizontal dos pontos de coleta; a prumada é o encaminhamento vertical; o subcoletor é o trecho inferior que conduz às tubulações enterradas [CAIXA, 2023]. Portanto, não estamos simplesmente escolhendo a descrição com palavras mais parecidas. Queremos ligar o texto a códigos tecnicamente aceitáveis, respeitando o que foi informado e sem inventar a informação que falta. Essa ausência também explica por que admitimos mais de um código como resposta. O exemplo é didático: não representa uma nova execução feita para esta apresentação."
+    },
+    {
+      "id": "F0009",
+      "kind": "sentence",
+      "start": 2232,
+      "end": 2348,
+      "line": 59,
+      "text": "Comecemos pelo exemplo do artigo, aqui abreviado: um tubo de PVC para esgoto com dimensão nominal de cem milímetros.",
+      "parent": "P0004"
+    },
+    {
+      "id": "F0010",
+      "kind": "sentence",
+      "start": 2349,
+      "end": 2400,
+      "line": 59,
+      "text": "A descrição não informa onde o tubo será instalado.",
+      "parent": "P0004"
+    },
+    {
+      "id": "F0011",
+      "kind": "sentence",
+      "start": 2401,
+      "end": 2481,
+      "line": 59,
+      "text": "Na referência do estudo, há alternativas para ramal, prumada e subcoletor aéreo.",
+      "parent": "P0004"
+    },
+    {
+      "id": "F0012",
+      "kind": "sentence",
+      "start": 2482,
+      "end": 2657,
+      "line": 59,
+      "text": "O ramal é um trecho horizontal dos pontos de coleta; a prumada é o encaminhamento vertical; o subcoletor é o trecho inferior que conduz às tubulações enterradas [CAIXA, 2023].",
+      "parent": "P0004"
+    },
+    {
+      "id": "F0013",
+      "kind": "sentence",
+      "start": 2658,
+      "end": 2744,
+      "line": 59,
+      "text": "Portanto, não estamos simplesmente escolhendo a descrição com palavras mais parecidas.",
+      "parent": "P0004"
+    },
+    {
+      "id": "F0014",
+      "kind": "sentence",
+      "start": 2745,
+      "end": 2873,
+      "line": 59,
+      "text": "Queremos ligar o texto a códigos tecnicamente aceitáveis, respeitando o que foi informado e sem inventar a informação que falta.",
+      "parent": "P0004"
+    },
+    {
+      "id": "F0015",
+      "kind": "sentence",
+      "start": 2874,
+      "end": 2953,
+      "line": 59,
+      "text": "Essa ausência também explica por que admitimos mais de um código como resposta.",
+      "parent": "P0004"
+    },
+    {
+      "id": "F0016",
+      "kind": "sentence",
+      "start": 2954,
+      "end": 3038,
+      "line": 59,
+      "text": "O exemplo é didático: não representa uma nova execução feita para esta apresentação.",
+      "parent": "P0004"
+    },
+    {
+      "id": "T0006",
+      "kind": "transition",
+      "start": 2232,
+      "end": 2400,
+      "line": 59,
+      "text": "Comecemos pelo exemplo do artigo, aqui abreviado: um tubo de PVC para esgoto com dimensão nominal de cem milímetros. A descrição não informa onde o tubo será instalado.",
+      "source": "F0009",
+      "target": "F0010",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0007",
+      "kind": "transition",
+      "start": 2349,
+      "end": 2481,
+      "line": 59,
+      "text": "A descrição não informa onde o tubo será instalado. Na referência do estudo, há alternativas para ramal, prumada e subcoletor aéreo.",
+      "source": "F0010",
+      "target": "F0011",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0008",
+      "kind": "transition",
+      "start": 2401,
+      "end": 2657,
+      "line": 59,
+      "text": "Na referência do estudo, há alternativas para ramal, prumada e subcoletor aéreo. O ramal é um trecho horizontal dos pontos de coleta; a prumada é o encaminhamento vertical; o subcoletor é o trecho inferior que conduz às tubulações enterradas [CAIXA, 2023].",
+      "source": "F0011",
+      "target": "F0012",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0009",
+      "kind": "transition",
+      "start": 2482,
+      "end": 2744,
+      "line": 59,
+      "text": "O ramal é um trecho horizontal dos pontos de coleta; a prumada é o encaminhamento vertical; o subcoletor é o trecho inferior que conduz às tubulações enterradas [CAIXA, 2023]. Portanto, não estamos simplesmente escolhendo a descrição com palavras mais parecidas.",
+      "source": "F0012",
+      "target": "F0013",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0010",
+      "kind": "transition",
+      "start": 2658,
+      "end": 2873,
+      "line": 59,
+      "text": "Portanto, não estamos simplesmente escolhendo a descrição com palavras mais parecidas. Queremos ligar o texto a códigos tecnicamente aceitáveis, respeitando o que foi informado e sem inventar a informação que falta.",
+      "source": "F0013",
+      "target": "F0014",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0011",
+      "kind": "transition",
+      "start": 2745,
+      "end": 2953,
+      "line": 59,
+      "text": "Queremos ligar o texto a códigos tecnicamente aceitáveis, respeitando o que foi informado e sem inventar a informação que falta. Essa ausência também explica por que admitimos mais de um código como resposta.",
+      "source": "F0014",
+      "target": "F0015",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0012",
+      "kind": "transition",
+      "start": 2874,
+      "end": 3038,
+      "line": 59,
+      "text": "Essa ausência também explica por que admitimos mais de um código como resposta. O exemplo é didático: não representa uma nova execução feita para esta apresentação.",
+      "source": "F0015",
+      "target": "F0016",
+      "boundary": "sentence"
+    },
+    {
+      "id": "H0003",
+      "kind": "heading",
+      "start": 3043,
+      "end": 3093,
+      "line": 61,
+      "text": "Slide 3 — O catálogo vira uma estrutura de decisão",
+      "level": 2
+    },
+    {
+      "id": "P0005",
+      "kind": "paragraph",
+      "start": 3095,
+      "end": 3176,
+      "line": 63,
+      "text": "No nosso grafo, entidades e relações tornam os caminhos do catálogo consultáveis."
+    },
+    {
+      "id": "F0017",
+      "kind": "sentence",
+      "start": 3095,
+      "end": 3176,
+      "line": 63,
+      "text": "No nosso grafo, entidades e relações tornam os caminhos do catálogo consultáveis.",
+      "parent": "P0005"
+    },
+    {
+      "id": "O0003",
+      "kind": "object",
+      "start": 3178,
+      "end": 3626,
+      "line": 65,
+      "text": "```json\n{\n  \"section\": \"02 · REPRESENTAÇÃO\",\n  \"labels\": [\n    \"Classe\",\n    \"Grupo funcional\",\n    \"Caderno técnico\",\n    \"Componente\",\n    \"Serviço SINAPI\",\n    \"Atributo → valor\",\n    \"3.174 serviços no recorte avaliado\",\n    \"Instalações hidrossanitárias · instalações elétricas\",\n    \"Cadernos → entidades e relações → consultas estruturadas\"\n  ],\n  \"source\": \"Artigo, §3.2; grafo RDF local e consultas em src/chain_kg/graphdb_store.py.\"\n}\n```",
+      "object_type": "code"
+    },
+    {
+      "id": "P0006",
+      "kind": "paragraph",
+      "start": 3628,
+      "end": 4266,
+      "line": 83,
+      "text": "Em vez de tratar o SINAPI apenas como uma lista de textos, representamos seus serviços por entidades e relações. O recorte experimental reúne três mil cento e setenta e quatro serviços de instalações hidrossanitárias e elétricas. A estrutura conecta classe, grupo funcional, caderno técnico, componente, serviço e seus atributos e valores. Na nossa representação, o caderno identifica a documentação técnica daquela família de serviços. Essa organização permite consultar quais opções existem em cada contexto. Não estamos afirmando que o grafo comprova a compatibilidade sozinho: ele fornece opções e relações para as decisões seguintes."
+    },
+    {
+      "id": "F0018",
+      "kind": "sentence",
+      "start": 3628,
+      "end": 3740,
+      "line": 83,
+      "text": "Em vez de tratar o SINAPI apenas como uma lista de textos, representamos seus serviços por entidades e relações.",
+      "parent": "P0006"
+    },
+    {
+      "id": "F0019",
+      "kind": "sentence",
+      "start": 3741,
+      "end": 3857,
+      "line": 83,
+      "text": "O recorte experimental reúne três mil cento e setenta e quatro serviços de instalações hidrossanitárias e elétricas.",
+      "parent": "P0006"
+    },
+    {
+      "id": "F0020",
+      "kind": "sentence",
+      "start": 3858,
+      "end": 3967,
+      "line": 83,
+      "text": "A estrutura conecta classe, grupo funcional, caderno técnico, componente, serviço e seus atributos e valores.",
+      "parent": "P0006"
+    },
+    {
+      "id": "F0021",
+      "kind": "sentence",
+      "start": 3968,
+      "end": 4064,
+      "line": 83,
+      "text": "Na nossa representação, o caderno identifica a documentação técnica daquela família de serviços.",
+      "parent": "P0006"
+    },
+    {
+      "id": "F0022",
+      "kind": "sentence",
+      "start": 4065,
+      "end": 4138,
+      "line": 83,
+      "text": "Essa organização permite consultar quais opções existem em cada contexto.",
+      "parent": "P0006"
+    },
+    {
+      "id": "F0023",
+      "kind": "sentence",
+      "start": 4139,
+      "end": 4266,
+      "line": 83,
+      "text": "Não estamos afirmando que o grafo comprova a compatibilidade sozinho: ele fornece opções e relações para as decisões seguintes.",
+      "parent": "P0006"
+    },
+    {
+      "id": "T0013",
+      "kind": "transition",
+      "start": 3628,
+      "end": 3857,
+      "line": 83,
+      "text": "Em vez de tratar o SINAPI apenas como uma lista de textos, representamos seus serviços por entidades e relações. O recorte experimental reúne três mil cento e setenta e quatro serviços de instalações hidrossanitárias e elétricas.",
+      "source": "F0018",
+      "target": "F0019",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0014",
+      "kind": "transition",
+      "start": 3741,
+      "end": 3967,
+      "line": 83,
+      "text": "O recorte experimental reúne três mil cento e setenta e quatro serviços de instalações hidrossanitárias e elétricas. A estrutura conecta classe, grupo funcional, caderno técnico, componente, serviço e seus atributos e valores.",
+      "source": "F0019",
+      "target": "F0020",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0015",
+      "kind": "transition",
+      "start": 3858,
+      "end": 4064,
+      "line": 83,
+      "text": "A estrutura conecta classe, grupo funcional, caderno técnico, componente, serviço e seus atributos e valores. Na nossa representação, o caderno identifica a documentação técnica daquela família de serviços.",
+      "source": "F0020",
+      "target": "F0021",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0016",
+      "kind": "transition",
+      "start": 3968,
+      "end": 4138,
+      "line": 83,
+      "text": "Na nossa representação, o caderno identifica a documentação técnica daquela família de serviços. Essa organização permite consultar quais opções existem em cada contexto.",
+      "source": "F0021",
+      "target": "F0022",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0017",
+      "kind": "transition",
+      "start": 4065,
+      "end": 4266,
+      "line": 83,
+      "text": "Essa organização permite consultar quais opções existem em cada contexto. Não estamos afirmando que o grafo comprova a compatibilidade sozinho: ele fornece opções e relações para as decisões seguintes.",
+      "source": "F0022",
+      "target": "F0023",
+      "boundary": "sentence"
+    },
+    {
+      "id": "H0004",
+      "kind": "heading",
+      "start": 4271,
+      "end": 4319,
+      "line": 85,
+      "text": "Slide 4 — Interpretar o texto, consultar o grafo",
+      "level": 2
+    },
+    {
+      "id": "P0007",
+      "kind": "paragraph",
+      "start": 4321,
+      "end": 4411,
+      "line": 87,
+      "text": "Cinco etapas de interpretação antecedem a recuperação; o modelo decide novamente ao final."
+    },
+    {
+      "id": "F0024",
+      "kind": "sentence",
+      "start": 4321,
+      "end": 4411,
+      "line": 87,
+      "text": "Cinco etapas de interpretação antecedem a recuperação; o modelo decide novamente ao final.",
+      "parent": "P0007"
+    },
+    {
+      "id": "O0004",
+      "kind": "object",
+      "start": 4413,
+      "end": 4986,
+      "line": 89,
+      "text": "```json\n{\n  \"section\": \"03 · MÉTODO\",\n  \"labels\": [\n    \"Entrada: descrição do projeto\",\n    \"1 · Classe\",\n    \"2 · Grupo funcional\",\n    \"3 · Caderno\",\n    \"4 · Componente\",\n    \"5 · Atributos\",\n    \"6 · Recuperação no grafo\",\n    \"7 · Desambiguação final\",\n    \"Modelo de linguagem: interpreta o texto entre opções fornecidas\",\n    \"Grafo: fornece opções, expande componentes e recupera candidatos\",\n    \"Até k candidatos → até K = 3 códigos finais\"\n  ],\n  \"source\": \"Artigo, §3.3; pipeline.py e graphdb_store.py: implementação, não garantia de correção semântica.\"\n}\n```",
+      "object_type": "code"
+    },
+    {
+      "id": "P0008",
+      "kind": "paragraph",
+      "start": 4988,
+      "end": 5825,
+      "line": 109,
+      "text": "O método tem sete etapas. Nas cinco primeiras, o modelo de linguagem interpreta a descrição para selecionar classe, grupo funcional, caderno, componente e atributos. As opções oferecidas são obtidas do grafo. Um componente normalizado agrupa nomes originais do catálogo: TUBO reúne variantes de instalação. O código verifica rótulos e prepara as consultas; uma instrução ao modelo, sozinha, não seria uma garantia de validade. Na sexta etapa, o grafo expande esse agrupamento para componentes originais e recupera uma lista de serviços. Na sétima, o modelo faz a desambiguação, isto é, escolhe os códigos finais a partir dos candidatos apresentados. Aqui é importante distinguir dois limites: k minúsculo limita os candidatos; K maiúsculo vale três e limita a saída final. Sete etapas não significam sete chamadas obrigatórias ao modelo."
+    },
+    {
+      "id": "F0025",
+      "kind": "sentence",
+      "start": 4988,
+      "end": 5013,
+      "line": 109,
+      "text": "O método tem sete etapas.",
+      "parent": "P0008"
+    },
+    {
+      "id": "F0026",
+      "kind": "sentence",
+      "start": 5014,
+      "end": 5153,
+      "line": 109,
+      "text": "Nas cinco primeiras, o modelo de linguagem interpreta a descrição para selecionar classe, grupo funcional, caderno, componente e atributos.",
+      "parent": "P0008"
+    },
+    {
+      "id": "F0027",
+      "kind": "sentence",
+      "start": 5154,
+      "end": 5196,
+      "line": 109,
+      "text": "As opções oferecidas são obtidas do grafo.",
+      "parent": "P0008"
+    },
+    {
+      "id": "F0028",
+      "kind": "sentence",
+      "start": 5197,
+      "end": 5294,
+      "line": 109,
+      "text": "Um componente normalizado agrupa nomes originais do catálogo: TUBO reúne variantes de instalação.",
+      "parent": "P0008"
+    },
+    {
+      "id": "F0029",
+      "kind": "sentence",
+      "start": 5295,
+      "end": 5414,
+      "line": 109,
+      "text": "O código verifica rótulos e prepara as consultas; uma instrução ao modelo, sozinha, não seria uma garantia de validade.",
+      "parent": "P0008"
+    },
+    {
+      "id": "F0030",
+      "kind": "sentence",
+      "start": 5415,
+      "end": 5524,
+      "line": 109,
+      "text": "Na sexta etapa, o grafo expande esse agrupamento para componentes originais e recupera uma lista de serviços.",
+      "parent": "P0008"
+    },
+    {
+      "id": "F0031",
+      "kind": "sentence",
+      "start": 5525,
+      "end": 5637,
+      "line": 109,
+      "text": "Na sétima, o modelo faz a desambiguação, isto é, escolhe os códigos finais a partir dos candidatos apresentados.",
+      "parent": "P0008"
+    },
+    {
+      "id": "F0032",
+      "kind": "sentence",
+      "start": 5638,
+      "end": 5760,
+      "line": 109,
+      "text": "Aqui é importante distinguir dois limites: k minúsculo limita os candidatos; K maiúsculo vale três e limita a saída final.",
+      "parent": "P0008"
+    },
+    {
+      "id": "F0033",
+      "kind": "sentence",
+      "start": 5761,
+      "end": 5825,
+      "line": 109,
+      "text": "Sete etapas não significam sete chamadas obrigatórias ao modelo.",
+      "parent": "P0008"
+    },
+    {
+      "id": "T0018",
+      "kind": "transition",
+      "start": 4988,
+      "end": 5153,
+      "line": 109,
+      "text": "O método tem sete etapas. Nas cinco primeiras, o modelo de linguagem interpreta a descrição para selecionar classe, grupo funcional, caderno, componente e atributos.",
+      "source": "F0025",
+      "target": "F0026",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0019",
+      "kind": "transition",
+      "start": 5014,
+      "end": 5196,
+      "line": 109,
+      "text": "Nas cinco primeiras, o modelo de linguagem interpreta a descrição para selecionar classe, grupo funcional, caderno, componente e atributos. As opções oferecidas são obtidas do grafo.",
+      "source": "F0026",
+      "target": "F0027",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0020",
+      "kind": "transition",
+      "start": 5154,
+      "end": 5294,
+      "line": 109,
+      "text": "As opções oferecidas são obtidas do grafo. Um componente normalizado agrupa nomes originais do catálogo: TUBO reúne variantes de instalação.",
+      "source": "F0027",
+      "target": "F0028",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0021",
+      "kind": "transition",
+      "start": 5197,
+      "end": 5414,
+      "line": 109,
+      "text": "Um componente normalizado agrupa nomes originais do catálogo: TUBO reúne variantes de instalação. O código verifica rótulos e prepara as consultas; uma instrução ao modelo, sozinha, não seria uma garantia de validade.",
+      "source": "F0028",
+      "target": "F0029",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0022",
+      "kind": "transition",
+      "start": 5295,
+      "end": 5524,
+      "line": 109,
+      "text": "O código verifica rótulos e prepara as consultas; uma instrução ao modelo, sozinha, não seria uma garantia de validade. Na sexta etapa, o grafo expande esse agrupamento para componentes originais e recupera uma lista de serviços.",
+      "source": "F0029",
+      "target": "F0030",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0023",
+      "kind": "transition",
+      "start": 5415,
+      "end": 5637,
+      "line": 109,
+      "text": "Na sexta etapa, o grafo expande esse agrupamento para componentes originais e recupera uma lista de serviços. Na sétima, o modelo faz a desambiguação, isto é, escolhe os códigos finais a partir dos candidatos apresentados.",
+      "source": "F0030",
+      "target": "F0031",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0024",
+      "kind": "transition",
+      "start": 5525,
+      "end": 5760,
+      "line": 109,
+      "text": "Na sétima, o modelo faz a desambiguação, isto é, escolhe os códigos finais a partir dos candidatos apresentados. Aqui é importante distinguir dois limites: k minúsculo limita os candidatos; K maiúsculo vale três e limita a saída final.",
+      "source": "F0031",
+      "target": "F0032",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0025",
+      "kind": "transition",
+      "start": 5638,
+      "end": 5825,
+      "line": 109,
+      "text": "Aqui é importante distinguir dois limites: k minúsculo limita os candidatos; K maiúsculo vale três e limita a saída final. Sete etapas não significam sete chamadas obrigatórias ao modelo.",
+      "source": "F0032",
+      "target": "F0033",
+      "boundary": "sentence"
+    },
+    {
+      "id": "H0005",
+      "kind": "heading",
+      "start": 5830,
+      "end": 5884,
+      "line": 111,
+      "text": "Slide 5 — Do tubo descrito às alternativas do catálogo",
+      "level": 2
+    },
+    {
+      "id": "P0009",
+      "kind": "paragraph",
+      "start": 5886,
+      "end": 5953,
+      "line": 113,
+      "text": "Exemplo didático do artigo · a informação ausente continua ausente."
+    },
+    {
+      "id": "F0034",
+      "kind": "sentence",
+      "start": 5886,
+      "end": 5953,
+      "line": 113,
+      "text": "Exemplo didático do artigo · a informação ausente continua ausente.",
+      "parent": "P0009"
+    },
+    {
+      "id": "O0005",
+      "kind": "object",
+      "start": 5955,
+      "end": 6696,
+      "line": 115,
+      "text": "```json\n{\n  \"section\": \"03 · MÉTODO EM AÇÃO\",\n  \"labels\": [\n    \"Texto: tubo PVC para esgoto · 100 mm\",\n    \"Classe: instalações hidrossanitárias\",\n    \"Grupo: esgoto sanitário\",\n    \"Caderno: tubos e conexões de esgoto\",\n    \"Componente normalizado: TUBO\",\n    \"Atributo: DIMENSAO_NOMINAL = 100 MM\",\n    \"Expansão: componentes originais de ramal, prumada e subcoletor\",\n    \"Consulta: filtrar ramo → pontuar coincidências de atributos → deduplicar → cortar em k\",\n    \"Alternativas na referência: 89714 · 89800 · 89848 [CAIXA, 2023]\",\n    \"Atributos pontuam candidatos; não são uma garantia de que todos os atributos coincidem.\"\n  ],\n  \"source\": \"Artigo, §3.3; CAIXA (2023), Caderno de esgoto; código: pipeline.py e graphdb_store.py.\"\n}\n```",
+      "object_type": "code"
+    },
+    {
+      "id": "P0010",
+      "kind": "paragraph",
+      "start": 6698,
+      "end": 7464,
+      "line": 134,
+      "text": "Retomando o tubo, a interpretação identifica instalações hidrossanitárias, o grupo de esgoto, o caderno de tubos e conexões e o componente normalizado TUBO. A dimensão informada vira o par atributo–valor dimensão nominal igual a cem milímetros. O grafo expande esse componente para as variantes originais. A consulta restringe o ramo e pontua os serviços pelas coincidências exatas com os atributos extraídos. Depois, os candidatos são reunidos, deduplicados e limitados a k. Essa pontuação não exige que todo atributo coincida: não devemos confundir preferência de ordenação com uma restrição absoluta. Como a posição de instalação não foi informada, os três códigos mostrados são alternativas da referência, não uma promessa de que toda execução retornará os três."
+    },
+    {
+      "id": "F0035",
+      "kind": "sentence",
+      "start": 6698,
+      "end": 6854,
+      "line": 134,
+      "text": "Retomando o tubo, a interpretação identifica instalações hidrossanitárias, o grupo de esgoto, o caderno de tubos e conexões e o componente normalizado TUBO.",
+      "parent": "P0010"
+    },
+    {
+      "id": "F0036",
+      "kind": "sentence",
+      "start": 6855,
+      "end": 6942,
+      "line": 134,
+      "text": "A dimensão informada vira o par atributo–valor dimensão nominal igual a cem milímetros.",
+      "parent": "P0010"
+    },
+    {
+      "id": "F0037",
+      "kind": "sentence",
+      "start": 6943,
+      "end": 7003,
+      "line": 134,
+      "text": "O grafo expande esse componente para as variantes originais.",
+      "parent": "P0010"
+    },
+    {
+      "id": "F0038",
+      "kind": "sentence",
+      "start": 7004,
+      "end": 7107,
+      "line": 134,
+      "text": "A consulta restringe o ramo e pontua os serviços pelas coincidências exatas com os atributos extraídos.",
+      "parent": "P0010"
+    },
+    {
+      "id": "F0039",
+      "kind": "sentence",
+      "start": 7108,
+      "end": 7173,
+      "line": 134,
+      "text": "Depois, os candidatos são reunidos, deduplicados e limitados a k.",
+      "parent": "P0010"
+    },
+    {
+      "id": "F0040",
+      "kind": "sentence",
+      "start": 7174,
+      "end": 7301,
+      "line": 134,
+      "text": "Essa pontuação não exige que todo atributo coincida: não devemos confundir preferência de ordenação com uma restrição absoluta.",
+      "parent": "P0010"
+    },
+    {
+      "id": "F0041",
+      "kind": "sentence",
+      "start": 7302,
+      "end": 7464,
+      "line": 134,
+      "text": "Como a posição de instalação não foi informada, os três códigos mostrados são alternativas da referência, não uma promessa de que toda execução retornará os três.",
+      "parent": "P0010"
+    },
+    {
+      "id": "T0026",
+      "kind": "transition",
+      "start": 6698,
+      "end": 6942,
+      "line": 134,
+      "text": "Retomando o tubo, a interpretação identifica instalações hidrossanitárias, o grupo de esgoto, o caderno de tubos e conexões e o componente normalizado TUBO. A dimensão informada vira o par atributo–valor dimensão nominal igual a cem milímetros.",
+      "source": "F0035",
+      "target": "F0036",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0027",
+      "kind": "transition",
+      "start": 6855,
+      "end": 7003,
+      "line": 134,
+      "text": "A dimensão informada vira o par atributo–valor dimensão nominal igual a cem milímetros. O grafo expande esse componente para as variantes originais.",
+      "source": "F0036",
+      "target": "F0037",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0028",
+      "kind": "transition",
+      "start": 6943,
+      "end": 7107,
+      "line": 134,
+      "text": "O grafo expande esse componente para as variantes originais. A consulta restringe o ramo e pontua os serviços pelas coincidências exatas com os atributos extraídos.",
+      "source": "F0037",
+      "target": "F0038",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0029",
+      "kind": "transition",
+      "start": 7004,
+      "end": 7173,
+      "line": 134,
+      "text": "A consulta restringe o ramo e pontua os serviços pelas coincidências exatas com os atributos extraídos. Depois, os candidatos são reunidos, deduplicados e limitados a k.",
+      "source": "F0038",
+      "target": "F0039",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0030",
+      "kind": "transition",
+      "start": 7108,
+      "end": 7301,
+      "line": 134,
+      "text": "Depois, os candidatos são reunidos, deduplicados e limitados a k. Essa pontuação não exige que todo atributo coincida: não devemos confundir preferência de ordenação com uma restrição absoluta.",
+      "source": "F0039",
+      "target": "F0040",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0031",
+      "kind": "transition",
+      "start": 7174,
+      "end": 7464,
+      "line": 134,
+      "text": "Essa pontuação não exige que todo atributo coincida: não devemos confundir preferência de ordenação com uma restrição absoluta. Como a posição de instalação não foi informada, os três códigos mostrados são alternativas da referência, não uma promessa de que toda execução retornará os três.",
+      "source": "F0040",
+      "target": "F0041",
+      "boundary": "sentence"
+    },
+    {
+      "id": "H0006",
+      "kind": "heading",
+      "start": 7469,
+      "end": 7526,
+      "line": 136,
+      "text": "Slide 6 — Comparar métodos completos, nas mesmas entradas",
+      "level": 2
+    },
+    {
+      "id": "P0011",
+      "kind": "paragraph",
+      "start": 7528,
+      "end": 7606,
+      "line": 138,
+      "text": "354 descrições com referência não vazia · 3 projetos públicos · 3.174 serviços"
+    },
+    {
+      "id": "F0042",
+      "kind": "sentence",
+      "start": 7528,
+      "end": 7606,
+      "line": 138,
+      "text": "354 descrições com referência não vazia · 3 projetos públicos · 3.174 serviços",
+      "parent": "P0011"
+    },
+    {
+      "id": "O0006",
+      "kind": "object",
+      "start": 7608,
+      "end": 8478,
+      "line": 140,
+      "text": "```json\n{\n  \"section\": \"04 · AVALIAÇÃO\",\n  \"labels\": [\n    \"Proposta: interpretação em etapas + recuperação no grafo → modelo → até 3 códigos\",\n    \"Comparador híbrido: busca densa + busca lexical → fusão das listas → modelo → até 3 códigos\",\n    \"Densa: texto → vetor numérico → similaridade entre vetores [Qwen3-Embedding]\",\n    \"Lexical: termos → pesos BM25 → ordenação por correspondência [FastEmbed 0.8.0]\",\n    \"RRF (Reciprocal Rank Fusion): combina posições nas duas listas [Qdrant, s.d.]\",\n    \"GPT-5.4 nano · Gemini 3.1 Flash Lite\",\n    \"k = 5, 10 ou 15 candidatos\",\n    \"Hit@3: percentual de descrições com ao menos um código aceitável na saída\",\n    \"Mesmo núcleo de regras; contexto e pós-validação não são idênticos.\"\n  ],\n  \"source\": \"Artigo, §4; semantic_baseline/pipeline.py; sinapi/qdrant_simple.py; Qdrant: Hybrid and Multi-Stage Queries (s.d.).\"\n}\n```",
+      "object_type": "code"
+    },
+    {
+      "id": "P0012",
+      "kind": "paragraph",
+      "start": 8480,
+      "end": 9313,
+      "line": 158,
+      "text": "A avaliação usa as mesmas trezentas e cinquenta e quatro descrições elegíveis de três projetos públicos. O comparador troca as decisões intermediárias por uma busca híbrida. A parte densa transforma o texto em um vetor numérico e compara vetores [Qwen3-Embedding]. A parte lexical pondera correspondências de termos com a implementação BM25 do FastEmbed [FastEmbed 0.8.0]. A fusão RRF, Reciprocal Rank Fusion, combina as posições nas duas listas antes da decisão do modelo [Qdrant, s.d.]. Avaliamos dois modelos e três limites de candidatos: cinco, dez e quinze. O indicador principal, Hit em três, conta uma descrição como acerto quando pelo menos um dos até três códigos finais é aceitável. É uma comparação de métodos completos: há diferenças no contexto final e na pós-validação, então não isolamos causalmente o efeito do grafo."
+    },
+    {
+      "id": "F0043",
+      "kind": "sentence",
+      "start": 8480,
+      "end": 8584,
+      "line": 158,
+      "text": "A avaliação usa as mesmas trezentas e cinquenta e quatro descrições elegíveis de três projetos públicos.",
+      "parent": "P0012"
+    },
+    {
+      "id": "F0044",
+      "kind": "sentence",
+      "start": 8585,
+      "end": 8653,
+      "line": 158,
+      "text": "O comparador troca as decisões intermediárias por uma busca híbrida.",
+      "parent": "P0012"
+    },
+    {
+      "id": "F0045",
+      "kind": "sentence",
+      "start": 8654,
+      "end": 8744,
+      "line": 158,
+      "text": "A parte densa transforma o texto em um vetor numérico e compara vetores [Qwen3-Embedding].",
+      "parent": "P0012"
+    },
+    {
+      "id": "F0046",
+      "kind": "sentence",
+      "start": 8745,
+      "end": 8852,
+      "line": 158,
+      "text": "A parte lexical pondera correspondências de termos com a implementação BM25 do FastEmbed [FastEmbed 0.8.0].",
+      "parent": "P0012"
+    },
+    {
+      "id": "F0047",
+      "kind": "sentence",
+      "start": 8853,
+      "end": 8968,
+      "line": 158,
+      "text": "A fusão RRF, Reciprocal Rank Fusion, combina as posições nas duas listas antes da decisão do modelo [Qdrant, s.d.].",
+      "parent": "P0012"
+    },
+    {
+      "id": "F0048",
+      "kind": "sentence",
+      "start": 8969,
+      "end": 9042,
+      "line": 158,
+      "text": "Avaliamos dois modelos e três limites de candidatos: cinco, dez e quinze.",
+      "parent": "P0012"
+    },
+    {
+      "id": "F0049",
+      "kind": "sentence",
+      "start": 9043,
+      "end": 9172,
+      "line": 158,
+      "text": "O indicador principal, Hit em três, conta uma descrição como acerto quando pelo menos um dos até três códigos finais é aceitável.",
+      "parent": "P0012"
+    },
+    {
+      "id": "F0050",
+      "kind": "sentence",
+      "start": 9173,
+      "end": 9313,
+      "line": 158,
+      "text": "É uma comparação de métodos completos: há diferenças no contexto final e na pós-validação, então não isolamos causalmente o efeito do grafo.",
+      "parent": "P0012"
+    },
+    {
+      "id": "T0032",
+      "kind": "transition",
+      "start": 8480,
+      "end": 8653,
+      "line": 158,
+      "text": "A avaliação usa as mesmas trezentas e cinquenta e quatro descrições elegíveis de três projetos públicos. O comparador troca as decisões intermediárias por uma busca híbrida.",
+      "source": "F0043",
+      "target": "F0044",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0033",
+      "kind": "transition",
+      "start": 8585,
+      "end": 8744,
+      "line": 158,
+      "text": "O comparador troca as decisões intermediárias por uma busca híbrida. A parte densa transforma o texto em um vetor numérico e compara vetores [Qwen3-Embedding].",
+      "source": "F0044",
+      "target": "F0045",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0034",
+      "kind": "transition",
+      "start": 8654,
+      "end": 8852,
+      "line": 158,
+      "text": "A parte densa transforma o texto em um vetor numérico e compara vetores [Qwen3-Embedding]. A parte lexical pondera correspondências de termos com a implementação BM25 do FastEmbed [FastEmbed 0.8.0].",
+      "source": "F0045",
+      "target": "F0046",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0035",
+      "kind": "transition",
+      "start": 8745,
+      "end": 8968,
+      "line": 158,
+      "text": "A parte lexical pondera correspondências de termos com a implementação BM25 do FastEmbed [FastEmbed 0.8.0]. A fusão RRF, Reciprocal Rank Fusion, combina as posições nas duas listas antes da decisão do modelo [Qdrant, s.d.].",
+      "source": "F0046",
+      "target": "F0047",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0036",
+      "kind": "transition",
+      "start": 8853,
+      "end": 9042,
+      "line": 158,
+      "text": "A fusão RRF, Reciprocal Rank Fusion, combina as posições nas duas listas antes da decisão do modelo [Qdrant, s.d.]. Avaliamos dois modelos e três limites de candidatos: cinco, dez e quinze.",
+      "source": "F0047",
+      "target": "F0048",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0037",
+      "kind": "transition",
+      "start": 8969,
+      "end": 9172,
+      "line": 158,
+      "text": "Avaliamos dois modelos e três limites de candidatos: cinco, dez e quinze. O indicador principal, Hit em três, conta uma descrição como acerto quando pelo menos um dos até três códigos finais é aceitável.",
+      "source": "F0048",
+      "target": "F0049",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0038",
+      "kind": "transition",
+      "start": 9043,
+      "end": 9313,
+      "line": 158,
+      "text": "O indicador principal, Hit em três, conta uma descrição como acerto quando pelo menos um dos até três códigos finais é aceitável. É uma comparação de métodos completos: há diferenças no contexto final e na pós-validação, então não isolamos causalmente o efeito do grafo.",
+      "source": "F0049",
+      "target": "F0050",
+      "boundary": "sentence"
+    },
+    {
+      "id": "H0007",
+      "kind": "heading",
+      "start": 9318,
+      "end": 9372,
+      "line": 160,
+      "text": "Slide 7 — Hit@3 maior nas seis configurações avaliadas",
+      "level": 2
+    },
+    {
+      "id": "P0013",
+      "kind": "paragraph",
+      "start": 9374,
+      "end": 9450,
+      "line": 162,
+      "text": "Ganho observado: 10,73 a 32,77 pontos percentuais · N = 354 por configuração"
+    },
+    {
+      "id": "F0051",
+      "kind": "sentence",
+      "start": 9374,
+      "end": 9450,
+      "line": 162,
+      "text": "Ganho observado: 10,73 a 32,77 pontos percentuais · N = 354 por configuração",
+      "parent": "P0013"
+    },
+    {
+      "id": "O0007",
+      "kind": "object",
+      "start": 9452,
+      "end": 10271,
+      "line": 164,
+      "text": "```json\n{\n  \"section\": \"05 · RESULTADO PRINCIPAL\",\n  \"labels\": [\n    \"Proposta com grafo\",\n    \"Comparador híbrido\",\n    \"GPT-5.4 nano\",\n    \"Gemini 3.1 Flash Lite\",\n    \"Hit@3 (%) · escala de 0 a 100\",\n    \"k = 5\",\n    \"k = 10\",\n    \"k = 15\",\n    \"Melhor condição: 96,61% com grafo versus 82,49% com busca híbrida.\",\n    \"Comparação descritiva; sem teste de significância reportado.\"\n  ],\n  \"data\": {\n    \"k\": [\n      5,\n      10,\n      15\n    ],\n    \"gpt_kg\": [\n      86.72,\n      87.85,\n      87.85\n    ],\n    \"gpt_hybrid\": [\n      61.86,\n      71.47,\n      77.12\n    ],\n    \"gemini_kg\": [\n      95.2,\n      96.33,\n      96.61\n    ],\n    \"gemini_hybrid\": [\n      62.43,\n      72.6,\n      82.49\n    ]\n  },\n  \"source\": \"Artigo, Tabela 1; valores confrontados com os 4.248 registros preservados das 12 condições.\"\n}\n```",
+      "object_type": "code"
+    },
+    {
+      "id": "P0014",
+      "kind": "paragraph",
+      "start": 10273,
+      "end": 10987,
+      "line": 210,
+      "text": "Os gráficos mostram o resultado final para todas as seis configurações, sempre com a mesma base de avaliação. Em azul está o comparador híbrido; em turquesa, a proposta com grafo. A proposta apresentou Hit em três maior em todas as configurações, com diferenças entre dez vírgula setenta e três e trinta e dois vírgula setenta e sete pontos percentuais. O comparador melhora quando ampliamos a lista de candidatos. A melhor condição foi Gemini com quinze candidatos: noventa e seis vírgula sessenta e um por cento, contra oitenta e dois vírgula quarenta e nove do comparador. São diferenças observadas neste conjunto, não uma afirmação de significância estatística ou de superioridade em toda descrição individual."
+    },
+    {
+      "id": "F0052",
+      "kind": "sentence",
+      "start": 10273,
+      "end": 10382,
+      "line": 210,
+      "text": "Os gráficos mostram o resultado final para todas as seis configurações, sempre com a mesma base de avaliação.",
+      "parent": "P0014"
+    },
+    {
+      "id": "F0053",
+      "kind": "sentence",
+      "start": 10383,
+      "end": 10452,
+      "line": 210,
+      "text": "Em azul está o comparador híbrido; em turquesa, a proposta com grafo.",
+      "parent": "P0014"
+    },
+    {
+      "id": "F0054",
+      "kind": "sentence",
+      "start": 10453,
+      "end": 10626,
+      "line": 210,
+      "text": "A proposta apresentou Hit em três maior em todas as configurações, com diferenças entre dez vírgula setenta e três e trinta e dois vírgula setenta e sete pontos percentuais.",
+      "parent": "P0014"
+    },
+    {
+      "id": "F0055",
+      "kind": "sentence",
+      "start": 10627,
+      "end": 10687,
+      "line": 210,
+      "text": "O comparador melhora quando ampliamos a lista de candidatos.",
+      "parent": "P0014"
+    },
+    {
+      "id": "F0056",
+      "kind": "sentence",
+      "start": 10688,
+      "end": 10848,
+      "line": 210,
+      "text": "A melhor condição foi Gemini com quinze candidatos: noventa e seis vírgula sessenta e um por cento, contra oitenta e dois vírgula quarenta e nove do comparador.",
+      "parent": "P0014"
+    },
+    {
+      "id": "F0057",
+      "kind": "sentence",
+      "start": 10849,
+      "end": 10987,
+      "line": 210,
+      "text": "São diferenças observadas neste conjunto, não uma afirmação de significância estatística ou de superioridade em toda descrição individual.",
+      "parent": "P0014"
+    },
+    {
+      "id": "T0039",
+      "kind": "transition",
+      "start": 10273,
+      "end": 10452,
+      "line": 210,
+      "text": "Os gráficos mostram o resultado final para todas as seis configurações, sempre com a mesma base de avaliação. Em azul está o comparador híbrido; em turquesa, a proposta com grafo.",
+      "source": "F0052",
+      "target": "F0053",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0040",
+      "kind": "transition",
+      "start": 10383,
+      "end": 10626,
+      "line": 210,
+      "text": "Em azul está o comparador híbrido; em turquesa, a proposta com grafo. A proposta apresentou Hit em três maior em todas as configurações, com diferenças entre dez vírgula setenta e três e trinta e dois vírgula setenta e sete pontos percentuais.",
+      "source": "F0053",
+      "target": "F0054",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0041",
+      "kind": "transition",
+      "start": 10453,
+      "end": 10687,
+      "line": 210,
+      "text": "A proposta apresentou Hit em três maior em todas as configurações, com diferenças entre dez vírgula setenta e três e trinta e dois vírgula setenta e sete pontos percentuais. O comparador melhora quando ampliamos a lista de candidatos.",
+      "source": "F0054",
+      "target": "F0055",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0042",
+      "kind": "transition",
+      "start": 10627,
+      "end": 10848,
+      "line": 210,
+      "text": "O comparador melhora quando ampliamos a lista de candidatos. A melhor condição foi Gemini com quinze candidatos: noventa e seis vírgula sessenta e um por cento, contra oitenta e dois vírgula quarenta e nove do comparador.",
+      "source": "F0055",
+      "target": "F0056",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0043",
+      "kind": "transition",
+      "start": 10688,
+      "end": 10987,
+      "line": 210,
+      "text": "A melhor condição foi Gemini com quinze candidatos: noventa e seis vírgula sessenta e um por cento, contra oitenta e dois vírgula quarenta e nove do comparador. São diferenças observadas neste conjunto, não uma afirmação de significância estatística ou de superioridade em toda descrição individual.",
+      "source": "F0056",
+      "target": "F0057",
+      "boundary": "sentence"
+    },
+    {
+      "id": "H0008",
+      "kind": "heading",
+      "start": 10992,
+      "end": 11053,
+      "line": 212,
+      "text": "Slide 8 — Recuperar um código não basta: é preciso escolhê-lo",
+      "level": 2
+    },
+    {
+      "id": "P0015",
+      "kind": "paragraph",
+      "start": 11055,
+      "end": 11113,
+      "line": 214,
+      "text": "Melhor condição · Gemini 3.1 Flash Lite · k = 15 · N = 354"
+    },
+    {
+      "id": "F0058",
+      "kind": "sentence",
+      "start": 11055,
+      "end": 11113,
+      "line": 214,
+      "text": "Melhor condição · Gemini 3.1 Flash Lite · k = 15 · N = 354",
+      "parent": "P0015"
+    },
+    {
+      "id": "O0008",
+      "kind": "object",
+      "start": 11115,
+      "end": 11638,
+      "line": 216,
+      "text": "```json\n{\n  \"section\": \"06 · ONDE O ACERTO SE PERDE\",\n  \"labels\": [\n    \"345 / 354\",\n    \"Com ao menos um código aceitável entre os candidatos\",\n    \"Candidate Recall@15 = 97,46%\",\n    \"342 / 354\",\n    \"Com ao menos um código aceitável na saída final\",\n    \"Hit@3 = 96,61%\",\n    \"3 descrições perdem o acerto na decisão final\",\n    \"As duas medidas verificam a presença de algum alvo; não a correção de todos os códigos.\"\n  ],\n  \"source\": \"Artigo, Tabelas 1 e 2; contagens conferidas nos registros da mesma condição.\"\n}\n```",
+      "object_type": "code"
+    },
+    {
+      "id": "P0016",
+      "kind": "paragraph",
+      "start": 11640,
+      "end": 12280,
+      "line": 233,
+      "text": "Podemos separar a recuperação da escolha final. Na melhor condição, trezentas e quarenta e cinco descrições tinham pelo menos um código aceitável entre os quinze candidatos. Esse é o Candidate Recall usado no artigo: presença de algum alvo, não recuperação de todos os alvos possíveis. Após a decisão final, trezentas e quarenta e duas descrições continuaram com algum código aceitável. Portanto, três casos perderam esse acerto na última etapa. Essa distinção ajuda a localizar o problema sem concluir que uma boa recuperação garante uma boa resposta. E nenhum dos dois indicadores garante que todos os códigos devolvidos estejam corretos."
+    },
+    {
+      "id": "F0059",
+      "kind": "sentence",
+      "start": 11640,
+      "end": 11687,
+      "line": 233,
+      "text": "Podemos separar a recuperação da escolha final.",
+      "parent": "P0016"
+    },
+    {
+      "id": "F0060",
+      "kind": "sentence",
+      "start": 11688,
+      "end": 11813,
+      "line": 233,
+      "text": "Na melhor condição, trezentas e quarenta e cinco descrições tinham pelo menos um código aceitável entre os quinze candidatos.",
+      "parent": "P0016"
+    },
+    {
+      "id": "F0061",
+      "kind": "sentence",
+      "start": 11814,
+      "end": 11925,
+      "line": 233,
+      "text": "Esse é o Candidate Recall usado no artigo: presença de algum alvo, não recuperação de todos os alvos possíveis.",
+      "parent": "P0016"
+    },
+    {
+      "id": "F0062",
+      "kind": "sentence",
+      "start": 11926,
+      "end": 12026,
+      "line": 233,
+      "text": "Após a decisão final, trezentas e quarenta e duas descrições continuaram com algum código aceitável.",
+      "parent": "P0016"
+    },
+    {
+      "id": "F0063",
+      "kind": "sentence",
+      "start": 12027,
+      "end": 12085,
+      "line": 233,
+      "text": "Portanto, três casos perderam esse acerto na última etapa.",
+      "parent": "P0016"
+    },
+    {
+      "id": "F0064",
+      "kind": "sentence",
+      "start": 12086,
+      "end": 12192,
+      "line": 233,
+      "text": "Essa distinção ajuda a localizar o problema sem concluir que uma boa recuperação garante uma boa resposta.",
+      "parent": "P0016"
+    },
+    {
+      "id": "F0065",
+      "kind": "sentence",
+      "start": 12193,
+      "end": 12280,
+      "line": 233,
+      "text": "E nenhum dos dois indicadores garante que todos os códigos devolvidos estejam corretos.",
+      "parent": "P0016"
+    },
+    {
+      "id": "T0044",
+      "kind": "transition",
+      "start": 11640,
+      "end": 11813,
+      "line": 233,
+      "text": "Podemos separar a recuperação da escolha final. Na melhor condição, trezentas e quarenta e cinco descrições tinham pelo menos um código aceitável entre os quinze candidatos.",
+      "source": "F0059",
+      "target": "F0060",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0045",
+      "kind": "transition",
+      "start": 11688,
+      "end": 11925,
+      "line": 233,
+      "text": "Na melhor condição, trezentas e quarenta e cinco descrições tinham pelo menos um código aceitável entre os quinze candidatos. Esse é o Candidate Recall usado no artigo: presença de algum alvo, não recuperação de todos os alvos possíveis.",
+      "source": "F0060",
+      "target": "F0061",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0046",
+      "kind": "transition",
+      "start": 11814,
+      "end": 12026,
+      "line": 233,
+      "text": "Esse é o Candidate Recall usado no artigo: presença de algum alvo, não recuperação de todos os alvos possíveis. Após a decisão final, trezentas e quarenta e duas descrições continuaram com algum código aceitável.",
+      "source": "F0061",
+      "target": "F0062",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0047",
+      "kind": "transition",
+      "start": 11926,
+      "end": 12085,
+      "line": 233,
+      "text": "Após a decisão final, trezentas e quarenta e duas descrições continuaram com algum código aceitável. Portanto, três casos perderam esse acerto na última etapa.",
+      "source": "F0062",
+      "target": "F0063",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0048",
+      "kind": "transition",
+      "start": 12027,
+      "end": 12192,
+      "line": 233,
+      "text": "Portanto, três casos perderam esse acerto na última etapa. Essa distinção ajuda a localizar o problema sem concluir que uma boa recuperação garante uma boa resposta.",
+      "source": "F0063",
+      "target": "F0064",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0049",
+      "kind": "transition",
+      "start": 12086,
+      "end": 12280,
+      "line": 233,
+      "text": "Essa distinção ajuda a localizar o problema sem concluir que uma boa recuperação garante uma boa resposta. E nenhum dos dois indicadores garante que todos os códigos devolvidos estejam corretos.",
+      "source": "F0064",
+      "target": "F0065",
+      "boundary": "sentence"
+    },
+    {
+      "id": "H0009",
+      "kind": "heading",
+      "start": 12285,
+      "end": 12335,
+      "line": 235,
+      "text": "Slide 9 — O ganho veio com mais consumo registrado",
+      "level": 2
+    },
+    {
+      "id": "P0017",
+      "kind": "paragraph",
+      "start": 12337,
+      "end": 12424,
+      "line": 237,
+      "text": "Indicadores operacionais por descrição · não são custo monetário nem medida de latência"
+    },
+    {
+      "id": "F0066",
+      "kind": "sentence",
+      "start": 12337,
+      "end": 12424,
+      "line": 237,
+      "text": "Indicadores operacionais por descrição · não são custo monetário nem medida de latência",
+      "parent": "P0017"
+    },
+    {
+      "id": "O0009",
+      "kind": "object",
+      "start": 12426,
+      "end": 13044,
+      "line": 239,
+      "text": "```json\n{\n  \"section\": \"07 · CONTRAPARTIDA E LIMITES\",\n  \"labels\": [\n    \"2,49–5,66×\",\n    \"Tokens médios da proposta / comparador, nas seis configurações\",\n    \"6,31–6,35\",\n    \"Chamadas médias atribuídas à proposta, por modelo\",\n    \"1\",\n    \"Chamada atribuída ao comparador\",\n    \"Recorte: apenas instalações hidrossanitárias e elétricas\",\n    \"Só 354 referências não vazias: não mede rejeição dos 329 casos excluídos\",\n    \"Sem repetições independentes nem concordância entre anotadores documentada\"\n  ],\n  \"source\": \"Artigo, Tabela 3; avaliação e registros de uso; prefixo compartilhado entre valores de k.\"\n}\n```",
+      "object_type": "code"
+    },
+    {
+      "id": "P0018",
+      "kind": "paragraph",
+      "start": 13046,
+      "end": 13740,
+      "line": 257,
+      "text": "O ganho não veio de graça em termos operacionais. Os tokens médios registrados foram de duas vírgula quarenta e nove a cinco vírgula sessenta e seis vezes os do comparador. A proposta teve cerca de seis vírgula três chamadas atribuídas por descrição, contra uma no comparador. Esses contadores não medem diretamente dinheiro ou latência, e o prefixo compartilhado entre valores de k impede somar as variantes como execuções totalmente independentes. Há também limites de validade: o recorte cobre duas classes de instalações, a avaliação usa apenas referências não vazias e não mede rejeição dos casos excluídos. Não temos repetições independentes nem concordância entre anotadores documentada."
+    },
+    {
+      "id": "F0067",
+      "kind": "sentence",
+      "start": 13046,
+      "end": 13095,
+      "line": 257,
+      "text": "O ganho não veio de graça em termos operacionais.",
+      "parent": "P0018"
+    },
+    {
+      "id": "F0068",
+      "kind": "sentence",
+      "start": 13096,
+      "end": 13218,
+      "line": 257,
+      "text": "Os tokens médios registrados foram de duas vírgula quarenta e nove a cinco vírgula sessenta e seis vezes os do comparador.",
+      "parent": "P0018"
+    },
+    {
+      "id": "F0069",
+      "kind": "sentence",
+      "start": 13219,
+      "end": 13322,
+      "line": 257,
+      "text": "A proposta teve cerca de seis vírgula três chamadas atribuídas por descrição, contra uma no comparador.",
+      "parent": "P0018"
+    },
+    {
+      "id": "F0070",
+      "kind": "sentence",
+      "start": 13323,
+      "end": 13495,
+      "line": 257,
+      "text": "Esses contadores não medem diretamente dinheiro ou latência, e o prefixo compartilhado entre valores de k impede somar as variantes como execuções totalmente independentes.",
+      "parent": "P0018"
+    },
+    {
+      "id": "F0071",
+      "kind": "sentence",
+      "start": 13496,
+      "end": 13658,
+      "line": 257,
+      "text": "Há também limites de validade: o recorte cobre duas classes de instalações, a avaliação usa apenas referências não vazias e não mede rejeição dos casos excluídos.",
+      "parent": "P0018"
+    },
+    {
+      "id": "F0072",
+      "kind": "sentence",
+      "start": 13659,
+      "end": 13740,
+      "line": 257,
+      "text": "Não temos repetições independentes nem concordância entre anotadores documentada.",
+      "parent": "P0018"
+    },
+    {
+      "id": "T0050",
+      "kind": "transition",
+      "start": 13046,
+      "end": 13218,
+      "line": 257,
+      "text": "O ganho não veio de graça em termos operacionais. Os tokens médios registrados foram de duas vírgula quarenta e nove a cinco vírgula sessenta e seis vezes os do comparador.",
+      "source": "F0067",
+      "target": "F0068",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0051",
+      "kind": "transition",
+      "start": 13096,
+      "end": 13322,
+      "line": 257,
+      "text": "Os tokens médios registrados foram de duas vírgula quarenta e nove a cinco vírgula sessenta e seis vezes os do comparador. A proposta teve cerca de seis vírgula três chamadas atribuídas por descrição, contra uma no comparador.",
+      "source": "F0068",
+      "target": "F0069",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0052",
+      "kind": "transition",
+      "start": 13219,
+      "end": 13495,
+      "line": 257,
+      "text": "A proposta teve cerca de seis vírgula três chamadas atribuídas por descrição, contra uma no comparador. Esses contadores não medem diretamente dinheiro ou latência, e o prefixo compartilhado entre valores de k impede somar as variantes como execuções totalmente independentes.",
+      "source": "F0069",
+      "target": "F0070",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0053",
+      "kind": "transition",
+      "start": 13323,
+      "end": 13658,
+      "line": 257,
+      "text": "Esses contadores não medem diretamente dinheiro ou latência, e o prefixo compartilhado entre valores de k impede somar as variantes como execuções totalmente independentes. Há também limites de validade: o recorte cobre duas classes de instalações, a avaliação usa apenas referências não vazias e não mede rejeição dos casos excluídos.",
+      "source": "F0070",
+      "target": "F0071",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0054",
+      "kind": "transition",
+      "start": 13496,
+      "end": 13740,
+      "line": 257,
+      "text": "Há também limites de validade: o recorte cobre duas classes de instalações, a avaliação usa apenas referências não vazias e não mede rejeição dos casos excluídos. Não temos repetições independentes nem concordância entre anotadores documentada.",
+      "source": "F0071",
+      "target": "F0072",
+      "boundary": "sentence"
+    },
+    {
+      "id": "H0010",
+      "kind": "heading",
+      "start": 13745,
+      "end": 13805,
+      "line": 259,
+      "text": "Slide 10 — Interpretar com o modelo. Estruturar com o grafo.",
+      "level": 2
+    },
+    {
+      "id": "P0019",
+      "kind": "paragraph",
+      "start": 13807,
+      "end": 13883,
+      "line": 261,
+      "text": "No recorte estudado, a proposta alcançou Hit@3 maior nas seis configurações."
+    },
+    {
+      "id": "F0073",
+      "kind": "sentence",
+      "start": 13807,
+      "end": 13883,
+      "line": 261,
+      "text": "No recorte estudado, a proposta alcançou Hit@3 maior nas seis configurações.",
+      "parent": "P0019"
+    },
+    {
+      "id": "O0010",
+      "kind": "object",
+      "start": 13885,
+      "end": 14503,
+      "line": 263,
+      "text": "```json\n{\n  \"section\": \"08 · CONCLUSÃO\",\n  \"labels\": [\n    \"Representação: catálogo técnico organizado em entidades e relações\",\n    \"Método: decisões intermediárias + candidatos do grafo + escolha final\",\n    \"Evidência: até 96,61% de Hit@3, com maior consumo de tokens\",\n    \"Próximos passos: ampliar o recorte e avaliar a rejeição de entradas sem correspondência\",\n    \"Obrigado. Perguntas?\",\n    \"Renato Ramos · Renato Fileto — UFSC\",\n    \"Diego Calvetti — Pontificia Universidad Católica de Chile\"\n  ],\n  \"source\": \"Síntese dos resultados e limites do artigo; próximos passos são propostas, não resultados.\"\n}\n```",
+      "object_type": "code"
+    },
+    {
+      "id": "P0020",
+      "kind": "paragraph",
+      "start": 14505,
+      "end": 15083,
+      "line": 279,
+      "text": "Para concluir: a contribuição é combinar a interpretação do texto com uma representação consultável do catálogo técnico. O modelo faz as escolhas linguísticas; o grafo organiza opções e candidatos, sem substituir a necessidade de avaliar os erros. No recorte estudado, a proposta teve Hit em três maior nas seis configurações e chegou a noventa e seis vírgula sessenta e um por cento, com mais consumo de tokens. Ampliar o recorte e avaliar entradas sem correspondência são próximos passos, não capacidades demonstradas aqui. Muito obrigado. Fico à disposição para as perguntas."
+    },
+    {
+      "id": "F0074",
+      "kind": "sentence",
+      "start": 14505,
+      "end": 14625,
+      "line": 279,
+      "text": "Para concluir: a contribuição é combinar a interpretação do texto com uma representação consultável do catálogo técnico.",
+      "parent": "P0020"
+    },
+    {
+      "id": "F0075",
+      "kind": "sentence",
+      "start": 14626,
+      "end": 14752,
+      "line": 279,
+      "text": "O modelo faz as escolhas linguísticas; o grafo organiza opções e candidatos, sem substituir a necessidade de avaliar os erros.",
+      "parent": "P0020"
+    },
+    {
+      "id": "F0076",
+      "kind": "sentence",
+      "start": 14753,
+      "end": 14917,
+      "line": 279,
+      "text": "No recorte estudado, a proposta teve Hit em três maior nas seis configurações e chegou a noventa e seis vírgula sessenta e um por cento, com mais consumo de tokens.",
+      "parent": "P0020"
+    },
+    {
+      "id": "F0077",
+      "kind": "sentence",
+      "start": 14918,
+      "end": 15030,
+      "line": 279,
+      "text": "Ampliar o recorte e avaliar entradas sem correspondência são próximos passos, não capacidades demonstradas aqui.",
+      "parent": "P0020"
+    },
+    {
+      "id": "F0078",
+      "kind": "sentence",
+      "start": 15031,
+      "end": 15046,
+      "line": 279,
+      "text": "Muito obrigado.",
+      "parent": "P0020"
+    },
+    {
+      "id": "F0079",
+      "kind": "sentence",
+      "start": 15047,
+      "end": 15083,
+      "line": 279,
+      "text": "Fico à disposição para as perguntas.",
+      "parent": "P0020"
+    },
+    {
+      "id": "T0055",
+      "kind": "transition",
+      "start": 14505,
+      "end": 14752,
+      "line": 279,
+      "text": "Para concluir: a contribuição é combinar a interpretação do texto com uma representação consultável do catálogo técnico. O modelo faz as escolhas linguísticas; o grafo organiza opções e candidatos, sem substituir a necessidade de avaliar os erros.",
+      "source": "F0074",
+      "target": "F0075",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0056",
+      "kind": "transition",
+      "start": 14626,
+      "end": 14917,
+      "line": 279,
+      "text": "O modelo faz as escolhas linguísticas; o grafo organiza opções e candidatos, sem substituir a necessidade de avaliar os erros. No recorte estudado, a proposta teve Hit em três maior nas seis configurações e chegou a noventa e seis vírgula sessenta e um por cento, com mais consumo de tokens.",
+      "source": "F0075",
+      "target": "F0076",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0057",
+      "kind": "transition",
+      "start": 14753,
+      "end": 15030,
+      "line": 279,
+      "text": "No recorte estudado, a proposta teve Hit em três maior nas seis configurações e chegou a noventa e seis vírgula sessenta e um por cento, com mais consumo de tokens. Ampliar o recorte e avaliar entradas sem correspondência são próximos passos, não capacidades demonstradas aqui.",
+      "source": "F0076",
+      "target": "F0077",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0058",
+      "kind": "transition",
+      "start": 14918,
+      "end": 15046,
+      "line": 279,
+      "text": "Ampliar o recorte e avaliar entradas sem correspondência são próximos passos, não capacidades demonstradas aqui. Muito obrigado.",
+      "source": "F0077",
+      "target": "F0078",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0059",
+      "kind": "transition",
+      "start": 15031,
+      "end": 15083,
+      "line": 279,
+      "text": "Muito obrigado. Fico à disposição para as perguntas.",
+      "source": "F0078",
+      "target": "F0079",
+      "boundary": "sentence"
+    },
+    {
+      "id": "H0011",
+      "kind": "heading",
+      "start": 15088,
+      "end": 15126,
+      "line": 281,
+      "text": "Slide 11 — Os seis pares de comparação",
+      "level": 2
+    },
+    {
+      "id": "P0021",
+      "kind": "paragraph",
+      "start": 15128,
+      "end": 15204,
+      "line": 283,
+      "text": "N = 354 · k: candidatos · K = 3: saídas finais · ganho em pontos percentuais"
+    },
+    {
+      "id": "F0080",
+      "kind": "sentence",
+      "start": 15128,
+      "end": 15204,
+      "line": 283,
+      "text": "N = 354 · k: candidatos · K = 3: saídas finais · ganho em pontos percentuais",
+      "parent": "P0021"
+    },
+    {
+      "id": "O0011",
+      "kind": "object",
+      "start": 15206,
+      "end": 16399,
+      "line": 285,
+      "text": "```json\n{\n  \"section\": \"APOIO · RESULTADOS COMPLETOS\",\n  \"labels\": [\n    \"Modelo\",\n    \"k\",\n    \"Hit@3 grafo\",\n    \"Hit@3 híbrido\",\n    \"Ganho pp\",\n    \"Candidatos grafo\",\n    \"Candidatos híbrido\",\n    \"Candidatos: percentual com ao menos um alvo aceitável entre os k candidatos.\"\n  ],\n  \"data\": {\n    \"rows\": [\n      [\n        \"GPT-5.4 nano\",\n        5,\n        86.72,\n        61.86,\n        24.86,\n        87.01,\n        62.71\n      ],\n      [\n        \"GPT-5.4 nano\",\n        10,\n        87.85,\n        71.47,\n        16.38,\n        88.42,\n        74.01\n      ],\n      [\n        \"GPT-5.4 nano\",\n        15,\n        87.85,\n        77.12,\n        10.73,\n        88.42,\n        82.77\n      ],\n      [\n        \"Gemini 3.1 Flash Lite\",\n        5,\n        95.2,\n        62.43,\n        32.77,\n        96.05,\n        62.99\n      ],\n      [\n        \"Gemini 3.1 Flash Lite\",\n        10,\n        96.33,\n        72.6,\n        23.73,\n        96.89,\n        73.73\n      ],\n      [\n        \"Gemini 3.1 Flash Lite\",\n        15,\n        96.61,\n        82.49,\n        14.12,\n        97.46,\n        83.05\n      ]\n    ]\n  },\n  \"source\": \"Artigo, Tabela 1; todas as taxas percentuais, exceto k e ganho pp.\"\n}\n```",
+      "object_type": "code"
+    },
+    {
+      "id": "P0022",
+      "kind": "paragraph",
+      "start": 16401,
+      "end": 16811,
+      "line": 360,
+      "text": "Slide de apoio, fora dos nove minutos estimados. Usar se houver pergunta sobre uma configuração específica. Comparar sempre mesmo modelo e mesmo k. O ganho é a subtração das taxas de Hit em três, em pontos percentuais; não é variação percentual relativa. As colunas de candidatos usam a presença de ao menos um código aceitável. Não chamar essa medida de recuperação integral de todos os códigos da referência."
+    },
+    {
+      "id": "F0081",
+      "kind": "sentence",
+      "start": 16401,
+      "end": 16449,
+      "line": 360,
+      "text": "Slide de apoio, fora dos nove minutos estimados.",
+      "parent": "P0022"
+    },
+    {
+      "id": "F0082",
+      "kind": "sentence",
+      "start": 16450,
+      "end": 16508,
+      "line": 360,
+      "text": "Usar se houver pergunta sobre uma configuração específica.",
+      "parent": "P0022"
+    },
+    {
+      "id": "F0083",
+      "kind": "sentence",
+      "start": 16509,
+      "end": 16548,
+      "line": 360,
+      "text": "Comparar sempre mesmo modelo e mesmo k.",
+      "parent": "P0022"
+    },
+    {
+      "id": "F0084",
+      "kind": "sentence",
+      "start": 16549,
+      "end": 16655,
+      "line": 360,
+      "text": "O ganho é a subtração das taxas de Hit em três, em pontos percentuais; não é variação percentual relativa.",
+      "parent": "P0022"
+    },
+    {
+      "id": "F0085",
+      "kind": "sentence",
+      "start": 16656,
+      "end": 16729,
+      "line": 360,
+      "text": "As colunas de candidatos usam a presença de ao menos um código aceitável.",
+      "parent": "P0022"
+    },
+    {
+      "id": "F0086",
+      "kind": "sentence",
+      "start": 16730,
+      "end": 16811,
+      "line": 360,
+      "text": "Não chamar essa medida de recuperação integral de todos os códigos da referência.",
+      "parent": "P0022"
+    },
+    {
+      "id": "T0060",
+      "kind": "transition",
+      "start": 16401,
+      "end": 16508,
+      "line": 360,
+      "text": "Slide de apoio, fora dos nove minutos estimados. Usar se houver pergunta sobre uma configuração específica.",
+      "source": "F0081",
+      "target": "F0082",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0061",
+      "kind": "transition",
+      "start": 16450,
+      "end": 16548,
+      "line": 360,
+      "text": "Usar se houver pergunta sobre uma configuração específica. Comparar sempre mesmo modelo e mesmo k.",
+      "source": "F0082",
+      "target": "F0083",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0062",
+      "kind": "transition",
+      "start": 16509,
+      "end": 16655,
+      "line": 360,
+      "text": "Comparar sempre mesmo modelo e mesmo k. O ganho é a subtração das taxas de Hit em três, em pontos percentuais; não é variação percentual relativa.",
+      "source": "F0083",
+      "target": "F0084",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0063",
+      "kind": "transition",
+      "start": 16549,
+      "end": 16729,
+      "line": 360,
+      "text": "O ganho é a subtração das taxas de Hit em três, em pontos percentuais; não é variação percentual relativa. As colunas de candidatos usam a presença de ao menos um código aceitável.",
+      "source": "F0084",
+      "target": "F0085",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0064",
+      "kind": "transition",
+      "start": 16656,
+      "end": 16811,
+      "line": 360,
+      "text": "As colunas de candidatos usam a presença de ao menos um código aceitável. Não chamar essa medida de recuperação integral de todos os códigos da referência.",
+      "source": "F0085",
+      "target": "F0086",
+      "boundary": "sentence"
+    },
+    {
+      "id": "H0012",
+      "kind": "heading",
+      "start": 16816,
+      "end": 16859,
+      "line": 362,
+      "text": "Slide 12 — Como a referência foi construída",
+      "level": 2
+    },
+    {
+      "id": "P0023",
+      "kind": "paragraph",
+      "start": 16861,
+      "end": 16945,
+      "line": 364,
+      "text": "Anotação pelo autor, engenheiro civil · sugestões automáticas conferidas manualmente"
+    },
+    {
+      "id": "F0087",
+      "kind": "sentence",
+      "start": 16861,
+      "end": 16945,
+      "line": 364,
+      "text": "Anotação pelo autor, engenheiro civil · sugestões automáticas conferidas manualmente",
+      "parent": "P0023"
+    },
+    {
+      "id": "O0012",
+      "kind": "object",
+      "start": 16947,
+      "end": 17602,
+      "line": 366,
+      "text": "```json\n{\n  \"section\": \"APOIO · REFERÊNCIA E ESCOPO\",\n  \"labels\": [\n    \"813 descrições extraídas\",\n    \"683 descrições únicas\",\n    \"354 com referência não vazia\",\n    \"329 com referência vazia, fora da avaliação reportada\",\n    \"332 códigos aceitáveis distintos\",\n    \"Conferência das sugestões: grafo e documentação SINAPI\",\n    \"Alternativas de códigos são aceitas quando o texto não distingue variantes compatíveis\",\n    \"Sem segundo anotador independente documentado\",\n    \"Os motivos individuais das 329 exclusões não estão documentados.\"\n  ],\n  \"source\": \"Artigo, §4.1; avaliação da dissertação; dataset_gold.json; esclarecimentos do autor.\"\n}\n```",
+      "object_type": "code"
+    },
+    {
+      "id": "P0024",
+      "kind": "paragraph",
+      "start": 17604,
+      "end": 18259,
+      "line": 384,
+      "text": "Slide de apoio. As oitocentas e treze descrições extraídas foram consolidadas em seiscentas e oitenta e três únicas. O benchmark usa as trezentas e cinquenta e quatro com códigos de referência; as outras trezentas e vinte e nove não entram nas métricas reportadas. A referência foi anotada por Renato Ramos, engenheiro civil, com sugestões automáticas e conferência no grafo e na documentação SINAPI. Um código sugerido não era aceito automaticamente. Quando a descrição permite variantes compatíveis, a referência pode aceitar mais de um código. Não há segundo anotador independente documentado, nem motivos individuais completos para todas as exclusões."
+    },
+    {
+      "id": "F0088",
+      "kind": "sentence",
+      "start": 17604,
+      "end": 17619,
+      "line": 384,
+      "text": "Slide de apoio.",
+      "parent": "P0024"
+    },
+    {
+      "id": "F0089",
+      "kind": "sentence",
+      "start": 17620,
+      "end": 17720,
+      "line": 384,
+      "text": "As oitocentas e treze descrições extraídas foram consolidadas em seiscentas e oitenta e três únicas.",
+      "parent": "P0024"
+    },
+    {
+      "id": "F0090",
+      "kind": "sentence",
+      "start": 17721,
+      "end": 17868,
+      "line": 384,
+      "text": "O benchmark usa as trezentas e cinquenta e quatro com códigos de referência; as outras trezentas e vinte e nove não entram nas métricas reportadas.",
+      "parent": "P0024"
+    },
+    {
+      "id": "F0091",
+      "kind": "sentence",
+      "start": 17869,
+      "end": 18004,
+      "line": 384,
+      "text": "A referência foi anotada por Renato Ramos, engenheiro civil, com sugestões automáticas e conferência no grafo e na documentação SINAPI.",
+      "parent": "P0024"
+    },
+    {
+      "id": "F0092",
+      "kind": "sentence",
+      "start": 18005,
+      "end": 18055,
+      "line": 384,
+      "text": "Um código sugerido não era aceito automaticamente.",
+      "parent": "P0024"
+    },
+    {
+      "id": "F0093",
+      "kind": "sentence",
+      "start": 18056,
+      "end": 18150,
+      "line": 384,
+      "text": "Quando a descrição permite variantes compatíveis, a referência pode aceitar mais de um código.",
+      "parent": "P0024"
+    },
+    {
+      "id": "F0094",
+      "kind": "sentence",
+      "start": 18151,
+      "end": 18259,
+      "line": 384,
+      "text": "Não há segundo anotador independente documentado, nem motivos individuais completos para todas as exclusões.",
+      "parent": "P0024"
+    },
+    {
+      "id": "T0065",
+      "kind": "transition",
+      "start": 17604,
+      "end": 17720,
+      "line": 384,
+      "text": "Slide de apoio. As oitocentas e treze descrições extraídas foram consolidadas em seiscentas e oitenta e três únicas.",
+      "source": "F0088",
+      "target": "F0089",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0066",
+      "kind": "transition",
+      "start": 17620,
+      "end": 17868,
+      "line": 384,
+      "text": "As oitocentas e treze descrições extraídas foram consolidadas em seiscentas e oitenta e três únicas. O benchmark usa as trezentas e cinquenta e quatro com códigos de referência; as outras trezentas e vinte e nove não entram nas métricas reportadas.",
+      "source": "F0089",
+      "target": "F0090",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0067",
+      "kind": "transition",
+      "start": 17721,
+      "end": 18004,
+      "line": 384,
+      "text": "O benchmark usa as trezentas e cinquenta e quatro com códigos de referência; as outras trezentas e vinte e nove não entram nas métricas reportadas. A referência foi anotada por Renato Ramos, engenheiro civil, com sugestões automáticas e conferência no grafo e na documentação SINAPI.",
+      "source": "F0090",
+      "target": "F0091",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0068",
+      "kind": "transition",
+      "start": 17869,
+      "end": 18055,
+      "line": 384,
+      "text": "A referência foi anotada por Renato Ramos, engenheiro civil, com sugestões automáticas e conferência no grafo e na documentação SINAPI. Um código sugerido não era aceito automaticamente.",
+      "source": "F0091",
+      "target": "F0092",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0069",
+      "kind": "transition",
+      "start": 18005,
+      "end": 18150,
+      "line": 384,
+      "text": "Um código sugerido não era aceito automaticamente. Quando a descrição permite variantes compatíveis, a referência pode aceitar mais de um código.",
+      "source": "F0092",
+      "target": "F0093",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0070",
+      "kind": "transition",
+      "start": 18056,
+      "end": 18259,
+      "line": 384,
+      "text": "Quando a descrição permite variantes compatíveis, a referência pode aceitar mais de um código. Não há segundo anotador independente documentado, nem motivos individuais completos para todas as exclusões.",
+      "source": "F0093",
+      "target": "F0094",
+      "boundary": "sentence"
+    },
+    {
+      "id": "S0001",
+      "kind": "section",
+      "start": 0,
+      "end": 1473,
+      "line": 1,
+      "text": "## Slide 1 — Da descrição ao código SINAPI\n\nVinculação de itens de construção com modelos de linguagem e grafo de conhecimento\n\n```json\n{\n  \"section\": \"ARTIGO · ENIAC\",\n  \"labels\": [\n    \"Descrição do projeto\",\n    \"Grafo + modelo de linguagem\",\n    \"Códigos do catálogo\",\n    \"SINAPI: Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil [IBGE, 2017]\"\n  ],\n  \"paper_title\": \"Knowledge Graph-Guided Entity Linking with LLMs for the Identification of Construction Cost Items\",\n  \"authors\": [\n    {\n      \"name\": \"Renato Ramos\",\n      \"affiliation\": 1\n    },\n    {\n      \"name\": \"Renato Fileto\",\n      \"affiliation\": 1\n    },\n    {\n      \"name\": \"Diego Calvetti\",\n      \"affiliation\": 2\n    }\n  ],\n  \"affiliations\": [\n    \"Universidade Federal de Santa Catarina · UFSC\",\n    \"Pontificia Universidad Católica de Chile\"\n  ],\n  \"source\": \"Artigo: título e autoria; afiliações confirmadas pelos autores.\"\n}\n```\n\nOlá, eu sou Renato Ramos, da UFSC. Este é um trabalho com Renato Fileto, também da UFSC, e Diego Calvetti, da Pontificia Universidad Católica de Chile. SINAPI significa Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil [IBGE, 2017]. Investigamos como associar descrições de serviços de construção aos códigos desse sistema. A proposta combina a interpretação de um modelo de linguagem com a estrutura técnica de um grafo de conhecimento. Vou mostrar o problema, como o método funciona e o que encontramos na comparação experimental.",
+      "heading": "H0001",
+      "level": 2
+    },
+    {
+      "id": "S0002",
+      "kind": "section",
+      "start": 1475,
+      "end": 3038,
+      "line": 39,
+      "text": "## Slide 2 — Uma descrição, mais de uma alternativa\n\nNo exemplo do artigo, o texto informa o tubo, mas não a posição de instalação.\n\n```json\n{\n  \"section\": \"01 · PROBLEMA\",\n  \"labels\": [\n    \"EXEMPLO DIDÁTICO DO ARTIGO\",\n    \"Tubo PVC para esgoto · 100 mm\",\n    \"Posição de instalação não informada\",\n    \"89714 · ramal: trecho horizontal dos pontos de coleta [CAIXA, 2023]\",\n    \"89800 · prumada: encaminhamento vertical [CAIXA, 2023]\",\n    \"89848 · subcoletor aéreo: trecho inferior que conduz às tubulações enterradas [CAIXA, 2023]\",\n    \"Objetivo: vincular a descrição a códigos tecnicamente aceitáveis do catálogo.\"\n  ],\n  \"source\": \"Artigo, §3.3; CAIXA (2023), Caderno de esgoto, item 5: rótulos abreviados, não descrições oficiais completas.\"\n}\n```\n\nComecemos pelo exemplo do artigo, aqui abreviado: um tubo de PVC para esgoto com dimensão nominal de cem milímetros. A descrição não informa onde o tubo será instalado. Na referência do estudo, há alternativas para ramal, prumada e subcoletor aéreo. O ramal é um trecho horizontal dos pontos de coleta; a prumada é o encaminhamento vertical; o subcoletor é o trecho inferior que conduz às tubulações enterradas [CAIXA, 2023]. Portanto, não estamos simplesmente escolhendo a descrição com palavras mais parecidas. Queremos ligar o texto a códigos tecnicamente aceitáveis, respeitando o que foi informado e sem inventar a informação que falta. Essa ausência também explica por que admitimos mais de um código como resposta. O exemplo é didático: não representa uma nova execução feita para esta apresentação.",
+      "heading": "H0002",
+      "level": 2
+    },
+    {
+      "id": "S0003",
+      "kind": "section",
+      "start": 3040,
+      "end": 4266,
+      "line": 61,
+      "text": "## Slide 3 — O catálogo vira uma estrutura de decisão\n\nNo nosso grafo, entidades e relações tornam os caminhos do catálogo consultáveis.\n\n```json\n{\n  \"section\": \"02 · REPRESENTAÇÃO\",\n  \"labels\": [\n    \"Classe\",\n    \"Grupo funcional\",\n    \"Caderno técnico\",\n    \"Componente\",\n    \"Serviço SINAPI\",\n    \"Atributo → valor\",\n    \"3.174 serviços no recorte avaliado\",\n    \"Instalações hidrossanitárias · instalações elétricas\",\n    \"Cadernos → entidades e relações → consultas estruturadas\"\n  ],\n  \"source\": \"Artigo, §3.2; grafo RDF local e consultas em src/chain_kg/graphdb_store.py.\"\n}\n```\n\nEm vez de tratar o SINAPI apenas como uma lista de textos, representamos seus serviços por entidades e relações. O recorte experimental reúne três mil cento e setenta e quatro serviços de instalações hidrossanitárias e elétricas. A estrutura conecta classe, grupo funcional, caderno técnico, componente, serviço e seus atributos e valores. Na nossa representação, o caderno identifica a documentação técnica daquela família de serviços. Essa organização permite consultar quais opções existem em cada contexto. Não estamos afirmando que o grafo comprova a compatibilidade sozinho: ele fornece opções e relações para as decisões seguintes.",
+      "heading": "H0003",
+      "level": 2
+    },
+    {
+      "id": "S0004",
+      "kind": "section",
+      "start": 4268,
+      "end": 5825,
+      "line": 85,
+      "text": "## Slide 4 — Interpretar o texto, consultar o grafo\n\nCinco etapas de interpretação antecedem a recuperação; o modelo decide novamente ao final.\n\n```json\n{\n  \"section\": \"03 · MÉTODO\",\n  \"labels\": [\n    \"Entrada: descrição do projeto\",\n    \"1 · Classe\",\n    \"2 · Grupo funcional\",\n    \"3 · Caderno\",\n    \"4 · Componente\",\n    \"5 · Atributos\",\n    \"6 · Recuperação no grafo\",\n    \"7 · Desambiguação final\",\n    \"Modelo de linguagem: interpreta o texto entre opções fornecidas\",\n    \"Grafo: fornece opções, expande componentes e recupera candidatos\",\n    \"Até k candidatos → até K = 3 códigos finais\"\n  ],\n  \"source\": \"Artigo, §3.3; pipeline.py e graphdb_store.py: implementação, não garantia de correção semântica.\"\n}\n```\n\nO método tem sete etapas. Nas cinco primeiras, o modelo de linguagem interpreta a descrição para selecionar classe, grupo funcional, caderno, componente e atributos. As opções oferecidas são obtidas do grafo. Um componente normalizado agrupa nomes originais do catálogo: TUBO reúne variantes de instalação. O código verifica rótulos e prepara as consultas; uma instrução ao modelo, sozinha, não seria uma garantia de validade. Na sexta etapa, o grafo expande esse agrupamento para componentes originais e recupera uma lista de serviços. Na sétima, o modelo faz a desambiguação, isto é, escolhe os códigos finais a partir dos candidatos apresentados. Aqui é importante distinguir dois limites: k minúsculo limita os candidatos; K maiúsculo vale três e limita a saída final. Sete etapas não significam sete chamadas obrigatórias ao modelo.",
+      "heading": "H0004",
+      "level": 2
+    },
+    {
+      "id": "S0005",
+      "kind": "section",
+      "start": 5827,
+      "end": 7464,
+      "line": 111,
+      "text": "## Slide 5 — Do tubo descrito às alternativas do catálogo\n\nExemplo didático do artigo · a informação ausente continua ausente.\n\n```json\n{\n  \"section\": \"03 · MÉTODO EM AÇÃO\",\n  \"labels\": [\n    \"Texto: tubo PVC para esgoto · 100 mm\",\n    \"Classe: instalações hidrossanitárias\",\n    \"Grupo: esgoto sanitário\",\n    \"Caderno: tubos e conexões de esgoto\",\n    \"Componente normalizado: TUBO\",\n    \"Atributo: DIMENSAO_NOMINAL = 100 MM\",\n    \"Expansão: componentes originais de ramal, prumada e subcoletor\",\n    \"Consulta: filtrar ramo → pontuar coincidências de atributos → deduplicar → cortar em k\",\n    \"Alternativas na referência: 89714 · 89800 · 89848 [CAIXA, 2023]\",\n    \"Atributos pontuam candidatos; não são uma garantia de que todos os atributos coincidem.\"\n  ],\n  \"source\": \"Artigo, §3.3; CAIXA (2023), Caderno de esgoto; código: pipeline.py e graphdb_store.py.\"\n}\n```\n\nRetomando o tubo, a interpretação identifica instalações hidrossanitárias, o grupo de esgoto, o caderno de tubos e conexões e o componente normalizado TUBO. A dimensão informada vira o par atributo–valor dimensão nominal igual a cem milímetros. O grafo expande esse componente para as variantes originais. A consulta restringe o ramo e pontua os serviços pelas coincidências exatas com os atributos extraídos. Depois, os candidatos são reunidos, deduplicados e limitados a k. Essa pontuação não exige que todo atributo coincida: não devemos confundir preferência de ordenação com uma restrição absoluta. Como a posição de instalação não foi informada, os três códigos mostrados são alternativas da referência, não uma promessa de que toda execução retornará os três.",
+      "heading": "H0005",
+      "level": 2
+    },
+    {
+      "id": "S0006",
+      "kind": "section",
+      "start": 7466,
+      "end": 9313,
+      "line": 136,
+      "text": "## Slide 6 — Comparar métodos completos, nas mesmas entradas\n\n354 descrições com referência não vazia · 3 projetos públicos · 3.174 serviços\n\n```json\n{\n  \"section\": \"04 · AVALIAÇÃO\",\n  \"labels\": [\n    \"Proposta: interpretação em etapas + recuperação no grafo → modelo → até 3 códigos\",\n    \"Comparador híbrido: busca densa + busca lexical → fusão das listas → modelo → até 3 códigos\",\n    \"Densa: texto → vetor numérico → similaridade entre vetores [Qwen3-Embedding]\",\n    \"Lexical: termos → pesos BM25 → ordenação por correspondência [FastEmbed 0.8.0]\",\n    \"RRF (Reciprocal Rank Fusion): combina posições nas duas listas [Qdrant, s.d.]\",\n    \"GPT-5.4 nano · Gemini 3.1 Flash Lite\",\n    \"k = 5, 10 ou 15 candidatos\",\n    \"Hit@3: percentual de descrições com ao menos um código aceitável na saída\",\n    \"Mesmo núcleo de regras; contexto e pós-validação não são idênticos.\"\n  ],\n  \"source\": \"Artigo, §4; semantic_baseline/pipeline.py; sinapi/qdrant_simple.py; Qdrant: Hybrid and Multi-Stage Queries (s.d.).\"\n}\n```\n\nA avaliação usa as mesmas trezentas e cinquenta e quatro descrições elegíveis de três projetos públicos. O comparador troca as decisões intermediárias por uma busca híbrida. A parte densa transforma o texto em um vetor numérico e compara vetores [Qwen3-Embedding]. A parte lexical pondera correspondências de termos com a implementação BM25 do FastEmbed [FastEmbed 0.8.0]. A fusão RRF, Reciprocal Rank Fusion, combina as posições nas duas listas antes da decisão do modelo [Qdrant, s.d.]. Avaliamos dois modelos e três limites de candidatos: cinco, dez e quinze. O indicador principal, Hit em três, conta uma descrição como acerto quando pelo menos um dos até três códigos finais é aceitável. É uma comparação de métodos completos: há diferenças no contexto final e na pós-validação, então não isolamos causalmente o efeito do grafo.",
+      "heading": "H0006",
+      "level": 2
+    },
+    {
+      "id": "S0007",
+      "kind": "section",
+      "start": 9315,
+      "end": 10987,
+      "line": 160,
+      "text": "## Slide 7 — Hit@3 maior nas seis configurações avaliadas\n\nGanho observado: 10,73 a 32,77 pontos percentuais · N = 354 por configuração\n\n```json\n{\n  \"section\": \"05 · RESULTADO PRINCIPAL\",\n  \"labels\": [\n    \"Proposta com grafo\",\n    \"Comparador híbrido\",\n    \"GPT-5.4 nano\",\n    \"Gemini 3.1 Flash Lite\",\n    \"Hit@3 (%) · escala de 0 a 100\",\n    \"k = 5\",\n    \"k = 10\",\n    \"k = 15\",\n    \"Melhor condição: 96,61% com grafo versus 82,49% com busca híbrida.\",\n    \"Comparação descritiva; sem teste de significância reportado.\"\n  ],\n  \"data\": {\n    \"k\": [\n      5,\n      10,\n      15\n    ],\n    \"gpt_kg\": [\n      86.72,\n      87.85,\n      87.85\n    ],\n    \"gpt_hybrid\": [\n      61.86,\n      71.47,\n      77.12\n    ],\n    \"gemini_kg\": [\n      95.2,\n      96.33,\n      96.61\n    ],\n    \"gemini_hybrid\": [\n      62.43,\n      72.6,\n      82.49\n    ]\n  },\n  \"source\": \"Artigo, Tabela 1; valores confrontados com os 4.248 registros preservados das 12 condições.\"\n}\n```\n\nOs gráficos mostram o resultado final para todas as seis configurações, sempre com a mesma base de avaliação. Em azul está o comparador híbrido; em turquesa, a proposta com grafo. A proposta apresentou Hit em três maior em todas as configurações, com diferenças entre dez vírgula setenta e três e trinta e dois vírgula setenta e sete pontos percentuais. O comparador melhora quando ampliamos a lista de candidatos. A melhor condição foi Gemini com quinze candidatos: noventa e seis vírgula sessenta e um por cento, contra oitenta e dois vírgula quarenta e nove do comparador. São diferenças observadas neste conjunto, não uma afirmação de significância estatística ou de superioridade em toda descrição individual.",
+      "heading": "H0007",
+      "level": 2
+    },
+    {
+      "id": "S0008",
+      "kind": "section",
+      "start": 10989,
+      "end": 12280,
+      "line": 212,
+      "text": "## Slide 8 — Recuperar um código não basta: é preciso escolhê-lo\n\nMelhor condição · Gemini 3.1 Flash Lite · k = 15 · N = 354\n\n```json\n{\n  \"section\": \"06 · ONDE O ACERTO SE PERDE\",\n  \"labels\": [\n    \"345 / 354\",\n    \"Com ao menos um código aceitável entre os candidatos\",\n    \"Candidate Recall@15 = 97,46%\",\n    \"342 / 354\",\n    \"Com ao menos um código aceitável na saída final\",\n    \"Hit@3 = 96,61%\",\n    \"3 descrições perdem o acerto na decisão final\",\n    \"As duas medidas verificam a presença de algum alvo; não a correção de todos os códigos.\"\n  ],\n  \"source\": \"Artigo, Tabelas 1 e 2; contagens conferidas nos registros da mesma condição.\"\n}\n```\n\nPodemos separar a recuperação da escolha final. Na melhor condição, trezentas e quarenta e cinco descrições tinham pelo menos um código aceitável entre os quinze candidatos. Esse é o Candidate Recall usado no artigo: presença de algum alvo, não recuperação de todos os alvos possíveis. Após a decisão final, trezentas e quarenta e duas descrições continuaram com algum código aceitável. Portanto, três casos perderam esse acerto na última etapa. Essa distinção ajuda a localizar o problema sem concluir que uma boa recuperação garante uma boa resposta. E nenhum dos dois indicadores garante que todos os códigos devolvidos estejam corretos.",
+      "heading": "H0008",
+      "level": 2
+    },
+    {
+      "id": "S0009",
+      "kind": "section",
+      "start": 12282,
+      "end": 13740,
+      "line": 235,
+      "text": "## Slide 9 — O ganho veio com mais consumo registrado\n\nIndicadores operacionais por descrição · não são custo monetário nem medida de latência\n\n```json\n{\n  \"section\": \"07 · CONTRAPARTIDA E LIMITES\",\n  \"labels\": [\n    \"2,49–5,66×\",\n    \"Tokens médios da proposta / comparador, nas seis configurações\",\n    \"6,31–6,35\",\n    \"Chamadas médias atribuídas à proposta, por modelo\",\n    \"1\",\n    \"Chamada atribuída ao comparador\",\n    \"Recorte: apenas instalações hidrossanitárias e elétricas\",\n    \"Só 354 referências não vazias: não mede rejeição dos 329 casos excluídos\",\n    \"Sem repetições independentes nem concordância entre anotadores documentada\"\n  ],\n  \"source\": \"Artigo, Tabela 3; avaliação e registros de uso; prefixo compartilhado entre valores de k.\"\n}\n```\n\nO ganho não veio de graça em termos operacionais. Os tokens médios registrados foram de duas vírgula quarenta e nove a cinco vírgula sessenta e seis vezes os do comparador. A proposta teve cerca de seis vírgula três chamadas atribuídas por descrição, contra uma no comparador. Esses contadores não medem diretamente dinheiro ou latência, e o prefixo compartilhado entre valores de k impede somar as variantes como execuções totalmente independentes. Há também limites de validade: o recorte cobre duas classes de instalações, a avaliação usa apenas referências não vazias e não mede rejeição dos casos excluídos. Não temos repetições independentes nem concordância entre anotadores documentada.",
+      "heading": "H0009",
+      "level": 2
+    },
+    {
+      "id": "S0010",
+      "kind": "section",
+      "start": 13742,
+      "end": 15083,
+      "line": 259,
+      "text": "## Slide 10 — Interpretar com o modelo. Estruturar com o grafo.\n\nNo recorte estudado, a proposta alcançou Hit@3 maior nas seis configurações.\n\n```json\n{\n  \"section\": \"08 · CONCLUSÃO\",\n  \"labels\": [\n    \"Representação: catálogo técnico organizado em entidades e relações\",\n    \"Método: decisões intermediárias + candidatos do grafo + escolha final\",\n    \"Evidência: até 96,61% de Hit@3, com maior consumo de tokens\",\n    \"Próximos passos: ampliar o recorte e avaliar a rejeição de entradas sem correspondência\",\n    \"Obrigado. Perguntas?\",\n    \"Renato Ramos · Renato Fileto — UFSC\",\n    \"Diego Calvetti — Pontificia Universidad Católica de Chile\"\n  ],\n  \"source\": \"Síntese dos resultados e limites do artigo; próximos passos são propostas, não resultados.\"\n}\n```\n\nPara concluir: a contribuição é combinar a interpretação do texto com uma representação consultável do catálogo técnico. O modelo faz as escolhas linguísticas; o grafo organiza opções e candidatos, sem substituir a necessidade de avaliar os erros. No recorte estudado, a proposta teve Hit em três maior nas seis configurações e chegou a noventa e seis vírgula sessenta e um por cento, com mais consumo de tokens. Ampliar o recorte e avaliar entradas sem correspondência são próximos passos, não capacidades demonstradas aqui. Muito obrigado. Fico à disposição para as perguntas.",
+      "heading": "H0010",
+      "level": 2
+    },
+    {
+      "id": "S0011",
+      "kind": "section",
+      "start": 15085,
+      "end": 16811,
+      "line": 281,
+      "text": "## Slide 11 — Os seis pares de comparação\n\nN = 354 · k: candidatos · K = 3: saídas finais · ganho em pontos percentuais\n\n```json\n{\n  \"section\": \"APOIO · RESULTADOS COMPLETOS\",\n  \"labels\": [\n    \"Modelo\",\n    \"k\",\n    \"Hit@3 grafo\",\n    \"Hit@3 híbrido\",\n    \"Ganho pp\",\n    \"Candidatos grafo\",\n    \"Candidatos híbrido\",\n    \"Candidatos: percentual com ao menos um alvo aceitável entre os k candidatos.\"\n  ],\n  \"data\": {\n    \"rows\": [\n      [\n        \"GPT-5.4 nano\",\n        5,\n        86.72,\n        61.86,\n        24.86,\n        87.01,\n        62.71\n      ],\n      [\n        \"GPT-5.4 nano\",\n        10,\n        87.85,\n        71.47,\n        16.38,\n        88.42,\n        74.01\n      ],\n      [\n        \"GPT-5.4 nano\",\n        15,\n        87.85,\n        77.12,\n        10.73,\n        88.42,\n        82.77\n      ],\n      [\n        \"Gemini 3.1 Flash Lite\",\n        5,\n        95.2,\n        62.43,\n        32.77,\n        96.05,\n        62.99\n      ],\n      [\n        \"Gemini 3.1 Flash Lite\",\n        10,\n        96.33,\n        72.6,\n        23.73,\n        96.89,\n        73.73\n      ],\n      [\n        \"Gemini 3.1 Flash Lite\",\n        15,\n        96.61,\n        82.49,\n        14.12,\n        97.46,\n        83.05\n      ]\n    ]\n  },\n  \"source\": \"Artigo, Tabela 1; todas as taxas percentuais, exceto k e ganho pp.\"\n}\n```\n\nSlide de apoio, fora dos nove minutos estimados. Usar se houver pergunta sobre uma configuração específica. Comparar sempre mesmo modelo e mesmo k. O ganho é a subtração das taxas de Hit em três, em pontos percentuais; não é variação percentual relativa. As colunas de candidatos usam a presença de ao menos um código aceitável. Não chamar essa medida de recuperação integral de todos os códigos da referência.",
+      "heading": "H0011",
+      "level": 2
+    },
+    {
+      "id": "S0012",
+      "kind": "section",
+      "start": 16813,
+      "end": 18259,
+      "line": 362,
+      "text": "## Slide 12 — Como a referência foi construída\n\nAnotação pelo autor, engenheiro civil · sugestões automáticas conferidas manualmente\n\n```json\n{\n  \"section\": \"APOIO · REFERÊNCIA E ESCOPO\",\n  \"labels\": [\n    \"813 descrições extraídas\",\n    \"683 descrições únicas\",\n    \"354 com referência não vazia\",\n    \"329 com referência vazia, fora da avaliação reportada\",\n    \"332 códigos aceitáveis distintos\",\n    \"Conferência das sugestões: grafo e documentação SINAPI\",\n    \"Alternativas de códigos são aceitas quando o texto não distingue variantes compatíveis\",\n    \"Sem segundo anotador independente documentado\",\n    \"Os motivos individuais das 329 exclusões não estão documentados.\"\n  ],\n  \"source\": \"Artigo, §4.1; avaliação da dissertação; dataset_gold.json; esclarecimentos do autor.\"\n}\n```\n\nSlide de apoio. As oitocentas e treze descrições extraídas foram consolidadas em seiscentas e oitenta e três únicas. O benchmark usa as trezentas e cinquenta e quatro com códigos de referência; as outras trezentas e vinte e nove não entram nas métricas reportadas. A referência foi anotada por Renato Ramos, engenheiro civil, com sugestões automáticas e conferência no grafo e na documentação SINAPI. Um código sugerido não era aceito automaticamente. Quando a descrição permite variantes compatíveis, a referência pode aceitar mais de um código. Não há segundo anotador independente documentado, nem motivos individuais completos para todas as exclusões.",
+      "heading": "H0012",
+      "level": 2
+    },
+    {
+      "id": "T0071",
+      "kind": "transition",
+      "start": 44,
+      "end": 1473,
+      "line": 3,
+      "text": "Vinculação de itens de construção com modelos de linguagem e grafo de conhecimento\n\n```json\n{\n  \"section\": \"ARTIGO · ENIAC\",\n  \"labels\": [\n    \"Descrição do projeto\",\n    \"Grafo + modelo de linguagem\",\n    \"Códigos do catálogo\",\n    \"SINAPI: Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil [IBGE, 2017]\"\n  ],\n  \"paper_title\": \"Knowledge Graph-Guided Entity Linking with LLMs for the Identification of Construction Cost Items\",\n  \"authors\": [\n    {\n      \"name\": \"Renato Ramos\",\n      \"affiliation\": 1\n    },\n    {\n      \"name\": \"Renato Fileto\",\n      \"affiliation\": 1\n    },\n    {\n      \"name\": \"Diego Calvetti\",\n      \"affiliation\": 2\n    }\n  ],\n  \"affiliations\": [\n    \"Universidade Federal de Santa Catarina · UFSC\",\n    \"Pontificia Universidad Católica de Chile\"\n  ],\n  \"source\": \"Artigo: título e autoria; afiliações confirmadas pelos autores.\"\n}\n```\n\nOlá, eu sou Renato Ramos, da UFSC. Este é um trabalho com Renato Fileto, também da UFSC, e Diego Calvetti, da Pontificia Universidad Católica de Chile. SINAPI significa Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil [IBGE, 2017]. Investigamos como associar descrições de serviços de construção aos códigos desse sistema. A proposta combina a interpretação de um modelo de linguagem com a estrutura técnica de um grafo de conhecimento. Vou mostrar o problema, como o método funciona e o que encontramos na comparação experimental.",
+      "source": "P0001",
+      "target": "P0002",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0072",
+      "kind": "transition",
+      "start": 922,
+      "end": 1606,
+      "line": 37,
+      "text": "Olá, eu sou Renato Ramos, da UFSC. Este é um trabalho com Renato Fileto, também da UFSC, e Diego Calvetti, da Pontificia Universidad Católica de Chile. SINAPI significa Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil [IBGE, 2017]. Investigamos como associar descrições de serviços de construção aos códigos desse sistema. A proposta combina a interpretação de um modelo de linguagem com a estrutura técnica de um grafo de conhecimento. Vou mostrar o problema, como o método funciona e o que encontramos na comparação experimental.\n\n## Slide 2 — Uma descrição, mais de uma alternativa\n\nNo exemplo do artigo, o texto informa o tubo, mas não a posição de instalação.",
+      "source": "P0002",
+      "target": "P0003",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0073",
+      "kind": "transition",
+      "start": 1528,
+      "end": 3038,
+      "line": 41,
+      "text": "No exemplo do artigo, o texto informa o tubo, mas não a posição de instalação.\n\n```json\n{\n  \"section\": \"01 · PROBLEMA\",\n  \"labels\": [\n    \"EXEMPLO DIDÁTICO DO ARTIGO\",\n    \"Tubo PVC para esgoto · 100 mm\",\n    \"Posição de instalação não informada\",\n    \"89714 · ramal: trecho horizontal dos pontos de coleta [CAIXA, 2023]\",\n    \"89800 · prumada: encaminhamento vertical [CAIXA, 2023]\",\n    \"89848 · subcoletor aéreo: trecho inferior que conduz às tubulações enterradas [CAIXA, 2023]\",\n    \"Objetivo: vincular a descrição a códigos tecnicamente aceitáveis do catálogo.\"\n  ],\n  \"source\": \"Artigo, §3.3; CAIXA (2023), Caderno de esgoto, item 5: rótulos abreviados, não descrições oficiais completas.\"\n}\n```\n\nComecemos pelo exemplo do artigo, aqui abreviado: um tubo de PVC para esgoto com dimensão nominal de cem milímetros. A descrição não informa onde o tubo será instalado. Na referência do estudo, há alternativas para ramal, prumada e subcoletor aéreo. O ramal é um trecho horizontal dos pontos de coleta; a prumada é o encaminhamento vertical; o subcoletor é o trecho inferior que conduz às tubulações enterradas [CAIXA, 2023]. Portanto, não estamos simplesmente escolhendo a descrição com palavras mais parecidas. Queremos ligar o texto a códigos tecnicamente aceitáveis, respeitando o que foi informado e sem inventar a informação que falta. Essa ausência também explica por que admitimos mais de um código como resposta. O exemplo é didático: não representa uma nova execução feita para esta apresentação.",
+      "source": "P0003",
+      "target": "P0004",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0074",
+      "kind": "transition",
+      "start": 2232,
+      "end": 3176,
+      "line": 59,
+      "text": "Comecemos pelo exemplo do artigo, aqui abreviado: um tubo de PVC para esgoto com dimensão nominal de cem milímetros. A descrição não informa onde o tubo será instalado. Na referência do estudo, há alternativas para ramal, prumada e subcoletor aéreo. O ramal é um trecho horizontal dos pontos de coleta; a prumada é o encaminhamento vertical; o subcoletor é o trecho inferior que conduz às tubulações enterradas [CAIXA, 2023]. Portanto, não estamos simplesmente escolhendo a descrição com palavras mais parecidas. Queremos ligar o texto a códigos tecnicamente aceitáveis, respeitando o que foi informado e sem inventar a informação que falta. Essa ausência também explica por que admitimos mais de um código como resposta. O exemplo é didático: não representa uma nova execução feita para esta apresentação.\n\n## Slide 3 — O catálogo vira uma estrutura de decisão\n\nNo nosso grafo, entidades e relações tornam os caminhos do catálogo consultáveis.",
+      "source": "P0004",
+      "target": "P0005",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0075",
+      "kind": "transition",
+      "start": 3095,
+      "end": 4266,
+      "line": 63,
+      "text": "No nosso grafo, entidades e relações tornam os caminhos do catálogo consultáveis.\n\n```json\n{\n  \"section\": \"02 · REPRESENTAÇÃO\",\n  \"labels\": [\n    \"Classe\",\n    \"Grupo funcional\",\n    \"Caderno técnico\",\n    \"Componente\",\n    \"Serviço SINAPI\",\n    \"Atributo → valor\",\n    \"3.174 serviços no recorte avaliado\",\n    \"Instalações hidrossanitárias · instalações elétricas\",\n    \"Cadernos → entidades e relações → consultas estruturadas\"\n  ],\n  \"source\": \"Artigo, §3.2; grafo RDF local e consultas em src/chain_kg/graphdb_store.py.\"\n}\n```\n\nEm vez de tratar o SINAPI apenas como uma lista de textos, representamos seus serviços por entidades e relações. O recorte experimental reúne três mil cento e setenta e quatro serviços de instalações hidrossanitárias e elétricas. A estrutura conecta classe, grupo funcional, caderno técnico, componente, serviço e seus atributos e valores. Na nossa representação, o caderno identifica a documentação técnica daquela família de serviços. Essa organização permite consultar quais opções existem em cada contexto. Não estamos afirmando que o grafo comprova a compatibilidade sozinho: ele fornece opções e relações para as decisões seguintes.",
+      "source": "P0005",
+      "target": "P0006",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0076",
+      "kind": "transition",
+      "start": 3628,
+      "end": 4411,
+      "line": 83,
+      "text": "Em vez de tratar o SINAPI apenas como uma lista de textos, representamos seus serviços por entidades e relações. O recorte experimental reúne três mil cento e setenta e quatro serviços de instalações hidrossanitárias e elétricas. A estrutura conecta classe, grupo funcional, caderno técnico, componente, serviço e seus atributos e valores. Na nossa representação, o caderno identifica a documentação técnica daquela família de serviços. Essa organização permite consultar quais opções existem em cada contexto. Não estamos afirmando que o grafo comprova a compatibilidade sozinho: ele fornece opções e relações para as decisões seguintes.\n\n## Slide 4 — Interpretar o texto, consultar o grafo\n\nCinco etapas de interpretação antecedem a recuperação; o modelo decide novamente ao final.",
+      "source": "P0006",
+      "target": "P0007",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0077",
+      "kind": "transition",
+      "start": 4321,
+      "end": 5825,
+      "line": 87,
+      "text": "Cinco etapas de interpretação antecedem a recuperação; o modelo decide novamente ao final.\n\n```json\n{\n  \"section\": \"03 · MÉTODO\",\n  \"labels\": [\n    \"Entrada: descrição do projeto\",\n    \"1 · Classe\",\n    \"2 · Grupo funcional\",\n    \"3 · Caderno\",\n    \"4 · Componente\",\n    \"5 · Atributos\",\n    \"6 · Recuperação no grafo\",\n    \"7 · Desambiguação final\",\n    \"Modelo de linguagem: interpreta o texto entre opções fornecidas\",\n    \"Grafo: fornece opções, expande componentes e recupera candidatos\",\n    \"Até k candidatos → até K = 3 códigos finais\"\n  ],\n  \"source\": \"Artigo, §3.3; pipeline.py e graphdb_store.py: implementação, não garantia de correção semântica.\"\n}\n```\n\nO método tem sete etapas. Nas cinco primeiras, o modelo de linguagem interpreta a descrição para selecionar classe, grupo funcional, caderno, componente e atributos. As opções oferecidas são obtidas do grafo. Um componente normalizado agrupa nomes originais do catálogo: TUBO reúne variantes de instalação. O código verifica rótulos e prepara as consultas; uma instrução ao modelo, sozinha, não seria uma garantia de validade. Na sexta etapa, o grafo expande esse agrupamento para componentes originais e recupera uma lista de serviços. Na sétima, o modelo faz a desambiguação, isto é, escolhe os códigos finais a partir dos candidatos apresentados. Aqui é importante distinguir dois limites: k minúsculo limita os candidatos; K maiúsculo vale três e limita a saída final. Sete etapas não significam sete chamadas obrigatórias ao modelo.",
+      "source": "P0007",
+      "target": "P0008",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0078",
+      "kind": "transition",
+      "start": 4988,
+      "end": 5953,
+      "line": 109,
+      "text": "O método tem sete etapas. Nas cinco primeiras, o modelo de linguagem interpreta a descrição para selecionar classe, grupo funcional, caderno, componente e atributos. As opções oferecidas são obtidas do grafo. Um componente normalizado agrupa nomes originais do catálogo: TUBO reúne variantes de instalação. O código verifica rótulos e prepara as consultas; uma instrução ao modelo, sozinha, não seria uma garantia de validade. Na sexta etapa, o grafo expande esse agrupamento para componentes originais e recupera uma lista de serviços. Na sétima, o modelo faz a desambiguação, isto é, escolhe os códigos finais a partir dos candidatos apresentados. Aqui é importante distinguir dois limites: k minúsculo limita os candidatos; K maiúsculo vale três e limita a saída final. Sete etapas não significam sete chamadas obrigatórias ao modelo.\n\n## Slide 5 — Do tubo descrito às alternativas do catálogo\n\nExemplo didático do artigo · a informação ausente continua ausente.",
+      "source": "P0008",
+      "target": "P0009",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0079",
+      "kind": "transition",
+      "start": 5886,
+      "end": 7464,
+      "line": 113,
+      "text": "Exemplo didático do artigo · a informação ausente continua ausente.\n\n```json\n{\n  \"section\": \"03 · MÉTODO EM AÇÃO\",\n  \"labels\": [\n    \"Texto: tubo PVC para esgoto · 100 mm\",\n    \"Classe: instalações hidrossanitárias\",\n    \"Grupo: esgoto sanitário\",\n    \"Caderno: tubos e conexões de esgoto\",\n    \"Componente normalizado: TUBO\",\n    \"Atributo: DIMENSAO_NOMINAL = 100 MM\",\n    \"Expansão: componentes originais de ramal, prumada e subcoletor\",\n    \"Consulta: filtrar ramo → pontuar coincidências de atributos → deduplicar → cortar em k\",\n    \"Alternativas na referência: 89714 · 89800 · 89848 [CAIXA, 2023]\",\n    \"Atributos pontuam candidatos; não são uma garantia de que todos os atributos coincidem.\"\n  ],\n  \"source\": \"Artigo, §3.3; CAIXA (2023), Caderno de esgoto; código: pipeline.py e graphdb_store.py.\"\n}\n```\n\nRetomando o tubo, a interpretação identifica instalações hidrossanitárias, o grupo de esgoto, o caderno de tubos e conexões e o componente normalizado TUBO. A dimensão informada vira o par atributo–valor dimensão nominal igual a cem milímetros. O grafo expande esse componente para as variantes originais. A consulta restringe o ramo e pontua os serviços pelas coincidências exatas com os atributos extraídos. Depois, os candidatos são reunidos, deduplicados e limitados a k. Essa pontuação não exige que todo atributo coincida: não devemos confundir preferência de ordenação com uma restrição absoluta. Como a posição de instalação não foi informada, os três códigos mostrados são alternativas da referência, não uma promessa de que toda execução retornará os três.",
+      "source": "P0009",
+      "target": "P0010",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0080",
+      "kind": "transition",
+      "start": 6698,
+      "end": 7606,
+      "line": 134,
+      "text": "Retomando o tubo, a interpretação identifica instalações hidrossanitárias, o grupo de esgoto, o caderno de tubos e conexões e o componente normalizado TUBO. A dimensão informada vira o par atributo–valor dimensão nominal igual a cem milímetros. O grafo expande esse componente para as variantes originais. A consulta restringe o ramo e pontua os serviços pelas coincidências exatas com os atributos extraídos. Depois, os candidatos são reunidos, deduplicados e limitados a k. Essa pontuação não exige que todo atributo coincida: não devemos confundir preferência de ordenação com uma restrição absoluta. Como a posição de instalação não foi informada, os três códigos mostrados são alternativas da referência, não uma promessa de que toda execução retornará os três.\n\n## Slide 6 — Comparar métodos completos, nas mesmas entradas\n\n354 descrições com referência não vazia · 3 projetos públicos · 3.174 serviços",
+      "source": "P0010",
+      "target": "P0011",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0081",
+      "kind": "transition",
+      "start": 7528,
+      "end": 9313,
+      "line": 138,
+      "text": "354 descrições com referência não vazia · 3 projetos públicos · 3.174 serviços\n\n```json\n{\n  \"section\": \"04 · AVALIAÇÃO\",\n  \"labels\": [\n    \"Proposta: interpretação em etapas + recuperação no grafo → modelo → até 3 códigos\",\n    \"Comparador híbrido: busca densa + busca lexical → fusão das listas → modelo → até 3 códigos\",\n    \"Densa: texto → vetor numérico → similaridade entre vetores [Qwen3-Embedding]\",\n    \"Lexical: termos → pesos BM25 → ordenação por correspondência [FastEmbed 0.8.0]\",\n    \"RRF (Reciprocal Rank Fusion): combina posições nas duas listas [Qdrant, s.d.]\",\n    \"GPT-5.4 nano · Gemini 3.1 Flash Lite\",\n    \"k = 5, 10 ou 15 candidatos\",\n    \"Hit@3: percentual de descrições com ao menos um código aceitável na saída\",\n    \"Mesmo núcleo de regras; contexto e pós-validação não são idênticos.\"\n  ],\n  \"source\": \"Artigo, §4; semantic_baseline/pipeline.py; sinapi/qdrant_simple.py; Qdrant: Hybrid and Multi-Stage Queries (s.d.).\"\n}\n```\n\nA avaliação usa as mesmas trezentas e cinquenta e quatro descrições elegíveis de três projetos públicos. O comparador troca as decisões intermediárias por uma busca híbrida. A parte densa transforma o texto em um vetor numérico e compara vetores [Qwen3-Embedding]. A parte lexical pondera correspondências de termos com a implementação BM25 do FastEmbed [FastEmbed 0.8.0]. A fusão RRF, Reciprocal Rank Fusion, combina as posições nas duas listas antes da decisão do modelo [Qdrant, s.d.]. Avaliamos dois modelos e três limites de candidatos: cinco, dez e quinze. O indicador principal, Hit em três, conta uma descrição como acerto quando pelo menos um dos até três códigos finais é aceitável. É uma comparação de métodos completos: há diferenças no contexto final e na pós-validação, então não isolamos causalmente o efeito do grafo.",
+      "source": "P0011",
+      "target": "P0012",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0082",
+      "kind": "transition",
+      "start": 8480,
+      "end": 9450,
+      "line": 158,
+      "text": "A avaliação usa as mesmas trezentas e cinquenta e quatro descrições elegíveis de três projetos públicos. O comparador troca as decisões intermediárias por uma busca híbrida. A parte densa transforma o texto em um vetor numérico e compara vetores [Qwen3-Embedding]. A parte lexical pondera correspondências de termos com a implementação BM25 do FastEmbed [FastEmbed 0.8.0]. A fusão RRF, Reciprocal Rank Fusion, combina as posições nas duas listas antes da decisão do modelo [Qdrant, s.d.]. Avaliamos dois modelos e três limites de candidatos: cinco, dez e quinze. O indicador principal, Hit em três, conta uma descrição como acerto quando pelo menos um dos até três códigos finais é aceitável. É uma comparação de métodos completos: há diferenças no contexto final e na pós-validação, então não isolamos causalmente o efeito do grafo.\n\n## Slide 7 — Hit@3 maior nas seis configurações avaliadas\n\nGanho observado: 10,73 a 32,77 pontos percentuais · N = 354 por configuração",
+      "source": "P0012",
+      "target": "P0013",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0083",
+      "kind": "transition",
+      "start": 9374,
+      "end": 10987,
+      "line": 162,
+      "text": "Ganho observado: 10,73 a 32,77 pontos percentuais · N = 354 por configuração\n\n```json\n{\n  \"section\": \"05 · RESULTADO PRINCIPAL\",\n  \"labels\": [\n    \"Proposta com grafo\",\n    \"Comparador híbrido\",\n    \"GPT-5.4 nano\",\n    \"Gemini 3.1 Flash Lite\",\n    \"Hit@3 (%) · escala de 0 a 100\",\n    \"k = 5\",\n    \"k = 10\",\n    \"k = 15\",\n    \"Melhor condição: 96,61% com grafo versus 82,49% com busca híbrida.\",\n    \"Comparação descritiva; sem teste de significância reportado.\"\n  ],\n  \"data\": {\n    \"k\": [\n      5,\n      10,\n      15\n    ],\n    \"gpt_kg\": [\n      86.72,\n      87.85,\n      87.85\n    ],\n    \"gpt_hybrid\": [\n      61.86,\n      71.47,\n      77.12\n    ],\n    \"gemini_kg\": [\n      95.2,\n      96.33,\n      96.61\n    ],\n    \"gemini_hybrid\": [\n      62.43,\n      72.6,\n      82.49\n    ]\n  },\n  \"source\": \"Artigo, Tabela 1; valores confrontados com os 4.248 registros preservados das 12 condições.\"\n}\n```\n\nOs gráficos mostram o resultado final para todas as seis configurações, sempre com a mesma base de avaliação. Em azul está o comparador híbrido; em turquesa, a proposta com grafo. A proposta apresentou Hit em três maior em todas as configurações, com diferenças entre dez vírgula setenta e três e trinta e dois vírgula setenta e sete pontos percentuais. O comparador melhora quando ampliamos a lista de candidatos. A melhor condição foi Gemini com quinze candidatos: noventa e seis vírgula sessenta e um por cento, contra oitenta e dois vírgula quarenta e nove do comparador. São diferenças observadas neste conjunto, não uma afirmação de significância estatística ou de superioridade em toda descrição individual.",
+      "source": "P0013",
+      "target": "P0014",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0084",
+      "kind": "transition",
+      "start": 10273,
+      "end": 11113,
+      "line": 210,
+      "text": "Os gráficos mostram o resultado final para todas as seis configurações, sempre com a mesma base de avaliação. Em azul está o comparador híbrido; em turquesa, a proposta com grafo. A proposta apresentou Hit em três maior em todas as configurações, com diferenças entre dez vírgula setenta e três e trinta e dois vírgula setenta e sete pontos percentuais. O comparador melhora quando ampliamos a lista de candidatos. A melhor condição foi Gemini com quinze candidatos: noventa e seis vírgula sessenta e um por cento, contra oitenta e dois vírgula quarenta e nove do comparador. São diferenças observadas neste conjunto, não uma afirmação de significância estatística ou de superioridade em toda descrição individual.\n\n## Slide 8 — Recuperar um código não basta: é preciso escolhê-lo\n\nMelhor condição · Gemini 3.1 Flash Lite · k = 15 · N = 354",
+      "source": "P0014",
+      "target": "P0015",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0085",
+      "kind": "transition",
+      "start": 11055,
+      "end": 12280,
+      "line": 214,
+      "text": "Melhor condição · Gemini 3.1 Flash Lite · k = 15 · N = 354\n\n```json\n{\n  \"section\": \"06 · ONDE O ACERTO SE PERDE\",\n  \"labels\": [\n    \"345 / 354\",\n    \"Com ao menos um código aceitável entre os candidatos\",\n    \"Candidate Recall@15 = 97,46%\",\n    \"342 / 354\",\n    \"Com ao menos um código aceitável na saída final\",\n    \"Hit@3 = 96,61%\",\n    \"3 descrições perdem o acerto na decisão final\",\n    \"As duas medidas verificam a presença de algum alvo; não a correção de todos os códigos.\"\n  ],\n  \"source\": \"Artigo, Tabelas 1 e 2; contagens conferidas nos registros da mesma condição.\"\n}\n```\n\nPodemos separar a recuperação da escolha final. Na melhor condição, trezentas e quarenta e cinco descrições tinham pelo menos um código aceitável entre os quinze candidatos. Esse é o Candidate Recall usado no artigo: presença de algum alvo, não recuperação de todos os alvos possíveis. Após a decisão final, trezentas e quarenta e duas descrições continuaram com algum código aceitável. Portanto, três casos perderam esse acerto na última etapa. Essa distinção ajuda a localizar o problema sem concluir que uma boa recuperação garante uma boa resposta. E nenhum dos dois indicadores garante que todos os códigos devolvidos estejam corretos.",
+      "source": "P0015",
+      "target": "P0016",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0086",
+      "kind": "transition",
+      "start": 11640,
+      "end": 12424,
+      "line": 233,
+      "text": "Podemos separar a recuperação da escolha final. Na melhor condição, trezentas e quarenta e cinco descrições tinham pelo menos um código aceitável entre os quinze candidatos. Esse é o Candidate Recall usado no artigo: presença de algum alvo, não recuperação de todos os alvos possíveis. Após a decisão final, trezentas e quarenta e duas descrições continuaram com algum código aceitável. Portanto, três casos perderam esse acerto na última etapa. Essa distinção ajuda a localizar o problema sem concluir que uma boa recuperação garante uma boa resposta. E nenhum dos dois indicadores garante que todos os códigos devolvidos estejam corretos.\n\n## Slide 9 — O ganho veio com mais consumo registrado\n\nIndicadores operacionais por descrição · não são custo monetário nem medida de latência",
+      "source": "P0016",
+      "target": "P0017",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0087",
+      "kind": "transition",
+      "start": 12337,
+      "end": 13740,
+      "line": 237,
+      "text": "Indicadores operacionais por descrição · não são custo monetário nem medida de latência\n\n```json\n{\n  \"section\": \"07 · CONTRAPARTIDA E LIMITES\",\n  \"labels\": [\n    \"2,49–5,66×\",\n    \"Tokens médios da proposta / comparador, nas seis configurações\",\n    \"6,31–6,35\",\n    \"Chamadas médias atribuídas à proposta, por modelo\",\n    \"1\",\n    \"Chamada atribuída ao comparador\",\n    \"Recorte: apenas instalações hidrossanitárias e elétricas\",\n    \"Só 354 referências não vazias: não mede rejeição dos 329 casos excluídos\",\n    \"Sem repetições independentes nem concordância entre anotadores documentada\"\n  ],\n  \"source\": \"Artigo, Tabela 3; avaliação e registros de uso; prefixo compartilhado entre valores de k.\"\n}\n```\n\nO ganho não veio de graça em termos operacionais. Os tokens médios registrados foram de duas vírgula quarenta e nove a cinco vírgula sessenta e seis vezes os do comparador. A proposta teve cerca de seis vírgula três chamadas atribuídas por descrição, contra uma no comparador. Esses contadores não medem diretamente dinheiro ou latência, e o prefixo compartilhado entre valores de k impede somar as variantes como execuções totalmente independentes. Há também limites de validade: o recorte cobre duas classes de instalações, a avaliação usa apenas referências não vazias e não mede rejeição dos casos excluídos. Não temos repetições independentes nem concordância entre anotadores documentada.",
+      "source": "P0017",
+      "target": "P0018",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0088",
+      "kind": "transition",
+      "start": 13046,
+      "end": 13883,
+      "line": 257,
+      "text": "O ganho não veio de graça em termos operacionais. Os tokens médios registrados foram de duas vírgula quarenta e nove a cinco vírgula sessenta e seis vezes os do comparador. A proposta teve cerca de seis vírgula três chamadas atribuídas por descrição, contra uma no comparador. Esses contadores não medem diretamente dinheiro ou latência, e o prefixo compartilhado entre valores de k impede somar as variantes como execuções totalmente independentes. Há também limites de validade: o recorte cobre duas classes de instalações, a avaliação usa apenas referências não vazias e não mede rejeição dos casos excluídos. Não temos repetições independentes nem concordância entre anotadores documentada.\n\n## Slide 10 — Interpretar com o modelo. Estruturar com o grafo.\n\nNo recorte estudado, a proposta alcançou Hit@3 maior nas seis configurações.",
+      "source": "P0018",
+      "target": "P0019",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0089",
+      "kind": "transition",
+      "start": 13807,
+      "end": 15083,
+      "line": 261,
+      "text": "No recorte estudado, a proposta alcançou Hit@3 maior nas seis configurações.\n\n```json\n{\n  \"section\": \"08 · CONCLUSÃO\",\n  \"labels\": [\n    \"Representação: catálogo técnico organizado em entidades e relações\",\n    \"Método: decisões intermediárias + candidatos do grafo + escolha final\",\n    \"Evidência: até 96,61% de Hit@3, com maior consumo de tokens\",\n    \"Próximos passos: ampliar o recorte e avaliar a rejeição de entradas sem correspondência\",\n    \"Obrigado. Perguntas?\",\n    \"Renato Ramos · Renato Fileto — UFSC\",\n    \"Diego Calvetti — Pontificia Universidad Católica de Chile\"\n  ],\n  \"source\": \"Síntese dos resultados e limites do artigo; próximos passos são propostas, não resultados.\"\n}\n```\n\nPara concluir: a contribuição é combinar a interpretação do texto com uma representação consultável do catálogo técnico. O modelo faz as escolhas linguísticas; o grafo organiza opções e candidatos, sem substituir a necessidade de avaliar os erros. No recorte estudado, a proposta teve Hit em três maior nas seis configurações e chegou a noventa e seis vírgula sessenta e um por cento, com mais consumo de tokens. Ampliar o recorte e avaliar entradas sem correspondência são próximos passos, não capacidades demonstradas aqui. Muito obrigado. Fico à disposição para as perguntas.",
+      "source": "P0019",
+      "target": "P0020",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0090",
+      "kind": "transition",
+      "start": 14505,
+      "end": 15204,
+      "line": 279,
+      "text": "Para concluir: a contribuição é combinar a interpretação do texto com uma representação consultável do catálogo técnico. O modelo faz as escolhas linguísticas; o grafo organiza opções e candidatos, sem substituir a necessidade de avaliar os erros. No recorte estudado, a proposta teve Hit em três maior nas seis configurações e chegou a noventa e seis vírgula sessenta e um por cento, com mais consumo de tokens. Ampliar o recorte e avaliar entradas sem correspondência são próximos passos, não capacidades demonstradas aqui. Muito obrigado. Fico à disposição para as perguntas.\n\n## Slide 11 — Os seis pares de comparação\n\nN = 354 · k: candidatos · K = 3: saídas finais · ganho em pontos percentuais",
+      "source": "P0020",
+      "target": "P0021",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0091",
+      "kind": "transition",
+      "start": 15128,
+      "end": 16811,
+      "line": 283,
+      "text": "N = 354 · k: candidatos · K = 3: saídas finais · ganho em pontos percentuais\n\n```json\n{\n  \"section\": \"APOIO · RESULTADOS COMPLETOS\",\n  \"labels\": [\n    \"Modelo\",\n    \"k\",\n    \"Hit@3 grafo\",\n    \"Hit@3 híbrido\",\n    \"Ganho pp\",\n    \"Candidatos grafo\",\n    \"Candidatos híbrido\",\n    \"Candidatos: percentual com ao menos um alvo aceitável entre os k candidatos.\"\n  ],\n  \"data\": {\n    \"rows\": [\n      [\n        \"GPT-5.4 nano\",\n        5,\n        86.72,\n        61.86,\n        24.86,\n        87.01,\n        62.71\n      ],\n      [\n        \"GPT-5.4 nano\",\n        10,\n        87.85,\n        71.47,\n        16.38,\n        88.42,\n        74.01\n      ],\n      [\n        \"GPT-5.4 nano\",\n        15,\n        87.85,\n        77.12,\n        10.73,\n        88.42,\n        82.77\n      ],\n      [\n        \"Gemini 3.1 Flash Lite\",\n        5,\n        95.2,\n        62.43,\n        32.77,\n        96.05,\n        62.99\n      ],\n      [\n        \"Gemini 3.1 Flash Lite\",\n        10,\n        96.33,\n        72.6,\n        23.73,\n        96.89,\n        73.73\n      ],\n      [\n        \"Gemini 3.1 Flash Lite\",\n        15,\n        96.61,\n        82.49,\n        14.12,\n        97.46,\n        83.05\n      ]\n    ]\n  },\n  \"source\": \"Artigo, Tabela 1; todas as taxas percentuais, exceto k e ganho pp.\"\n}\n```\n\nSlide de apoio, fora dos nove minutos estimados. Usar se houver pergunta sobre uma configuração específica. Comparar sempre mesmo modelo e mesmo k. O ganho é a subtração das taxas de Hit em três, em pontos percentuais; não é variação percentual relativa. As colunas de candidatos usam a presença de ao menos um código aceitável. Não chamar essa medida de recuperação integral de todos os códigos da referência.",
+      "source": "P0021",
+      "target": "P0022",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0092",
+      "kind": "transition",
+      "start": 16401,
+      "end": 16945,
+      "line": 360,
+      "text": "Slide de apoio, fora dos nove minutos estimados. Usar se houver pergunta sobre uma configuração específica. Comparar sempre mesmo modelo e mesmo k. O ganho é a subtração das taxas de Hit em três, em pontos percentuais; não é variação percentual relativa. As colunas de candidatos usam a presença de ao menos um código aceitável. Não chamar essa medida de recuperação integral de todos os códigos da referência.\n\n## Slide 12 — Como a referência foi construída\n\nAnotação pelo autor, engenheiro civil · sugestões automáticas conferidas manualmente",
+      "source": "P0022",
+      "target": "P0023",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0093",
+      "kind": "transition",
+      "start": 16861,
+      "end": 18259,
+      "line": 364,
+      "text": "Anotação pelo autor, engenheiro civil · sugestões automáticas conferidas manualmente\n\n```json\n{\n  \"section\": \"APOIO · REFERÊNCIA E ESCOPO\",\n  \"labels\": [\n    \"813 descrições extraídas\",\n    \"683 descrições únicas\",\n    \"354 com referência não vazia\",\n    \"329 com referência vazia, fora da avaliação reportada\",\n    \"332 códigos aceitáveis distintos\",\n    \"Conferência das sugestões: grafo e documentação SINAPI\",\n    \"Alternativas de códigos são aceitas quando o texto não distingue variantes compatíveis\",\n    \"Sem segundo anotador independente documentado\",\n    \"Os motivos individuais das 329 exclusões não estão documentados.\"\n  ],\n  \"source\": \"Artigo, §4.1; avaliação da dissertação; dataset_gold.json; esclarecimentos do autor.\"\n}\n```\n\nSlide de apoio. As oitocentas e treze descrições extraídas foram consolidadas em seiscentas e oitenta e três únicas. O benchmark usa as trezentas e cinquenta e quatro com códigos de referência; as outras trezentas e vinte e nove não entram nas métricas reportadas. A referência foi anotada por Renato Ramos, engenheiro civil, com sugestões automáticas e conferência no grafo e na documentação SINAPI. Um código sugerido não era aceito automaticamente. Quando a descrição permite variantes compatíveis, a referência pode aceitar mais de um código. Não há segundo anotador independente documentado, nem motivos individuais completos para todas as exclusões.",
+      "source": "P0023",
+      "target": "P0024",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "D0001",
+      "kind": "document",
+      "start": 0,
+      "end": 18259,
+      "line": 1,
+      "text": "## Slide 1 — Da descrição ao código SINAPI\n\nVinculação de itens de construção com modelos de linguagem e grafo de conhecimento\n\n```json\n{\n  \"section\": \"ARTIGO · ENIAC\",\n  \"labels\": [\n    \"Descrição do projeto\",\n    \"Grafo + modelo de linguagem\",\n    \"Códigos do catálogo\",\n    \"SINAPI: Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil [IBGE, 2017]\"\n  ],\n  \"paper_title\": \"Knowledge Graph-Guided Entity Linking with LLMs for the Identification of Construction Cost Items\",\n  \"authors\": [\n    {\n      \"name\": \"Renato Ramos\",\n      \"affiliation\": 1\n    },\n    {\n      \"name\": \"Renato Fileto\",\n      \"affiliation\": 1\n    },\n    {\n      \"name\": \"Diego Calvetti\",\n      \"affiliation\": 2\n    }\n  ],\n  \"affiliations\": [\n    \"Universidade Federal de Santa Catarina · UFSC\",\n    \"Pontificia Universidad Católica de Chile\"\n  ],\n  \"source\": \"Artigo: título e autoria; afiliações confirmadas pelos autores.\"\n}\n```\n\nOlá, eu sou Renato Ramos, da UFSC. Este é um trabalho com Renato Fileto, também da UFSC, e Diego Calvetti, da Pontificia Universidad Católica de Chile. SINAPI significa Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil [IBGE, 2017]. Investigamos como associar descrições de serviços de construção aos códigos desse sistema. A proposta combina a interpretação de um modelo de linguagem com a estrutura técnica de um grafo de conhecimento. Vou mostrar o problema, como o método funciona e o que encontramos na comparação experimental.\n\n## Slide 2 — Uma descrição, mais de uma alternativa\n\nNo exemplo do artigo, o texto informa o tubo, mas não a posição de instalação.\n\n```json\n{\n  \"section\": \"01 · PROBLEMA\",\n  \"labels\": [\n    \"EXEMPLO DIDÁTICO DO ARTIGO\",\n    \"Tubo PVC para esgoto · 100 mm\",\n    \"Posição de instalação não informada\",\n    \"89714 · ramal: trecho horizontal dos pontos de coleta [CAIXA, 2023]\",\n    \"89800 · prumada: encaminhamento vertical [CAIXA, 2023]\",\n    \"89848 · subcoletor aéreo: trecho inferior que conduz às tubulações enterradas [CAIXA, 2023]\",\n    \"Objetivo: vincular a descrição a códigos tecnicamente aceitáveis do catálogo.\"\n  ],\n  \"source\": \"Artigo, §3.3; CAIXA (2023), Caderno de esgoto, item 5: rótulos abreviados, não descrições oficiais completas.\"\n}\n```\n\nComecemos pelo exemplo do artigo, aqui abreviado: um tubo de PVC para esgoto com dimensão nominal de cem milímetros. A descrição não informa onde o tubo será instalado. Na referência do estudo, há alternativas para ramal, prumada e subcoletor aéreo. O ramal é um trecho horizontal dos pontos de coleta; a prumada é o encaminhamento vertical; o subcoletor é o trecho inferior que conduz às tubulações enterradas [CAIXA, 2023]. Portanto, não estamos simplesmente escolhendo a descrição com palavras mais parecidas. Queremos ligar o texto a códigos tecnicamente aceitáveis, respeitando o que foi informado e sem inventar a informação que falta. Essa ausência também explica por que admitimos mais de um código como resposta. O exemplo é didático: não representa uma nova execução feita para esta apresentação.\n\n## Slide 3 — O catálogo vira uma estrutura de decisão\n\nNo nosso grafo, entidades e relações tornam os caminhos do catálogo consultáveis.\n\n```json\n{\n  \"section\": \"02 · REPRESENTAÇÃO\",\n  \"labels\": [\n    \"Classe\",\n    \"Grupo funcional\",\n    \"Caderno técnico\",\n    \"Componente\",\n    \"Serviço SINAPI\",\n    \"Atributo → valor\",\n    \"3.174 serviços no recorte avaliado\",\n    \"Instalações hidrossanitárias · instalações elétricas\",\n    \"Cadernos → entidades e relações → consultas estruturadas\"\n  ],\n  \"source\": \"Artigo, §3.2; grafo RDF local e consultas em src/chain_kg/graphdb_store.py.\"\n}\n```\n\nEm vez de tratar o SINAPI apenas como uma lista de textos, representamos seus serviços por entidades e relações. O recorte experimental reúne três mil cento e setenta e quatro serviços de instalações hidrossanitárias e elétricas. A estrutura conecta classe, grupo funcional, caderno técnico, componente, serviço e seus atributos e valores. Na nossa representação, o caderno identifica a documentação técnica daquela família de serviços. Essa organização permite consultar quais opções existem em cada contexto. Não estamos afirmando que o grafo comprova a compatibilidade sozinho: ele fornece opções e relações para as decisões seguintes.\n\n## Slide 4 — Interpretar o texto, consultar o grafo\n\nCinco etapas de interpretação antecedem a recuperação; o modelo decide novamente ao final.\n\n```json\n{\n  \"section\": \"03 · MÉTODO\",\n  \"labels\": [\n    \"Entrada: descrição do projeto\",\n    \"1 · Classe\",\n    \"2 · Grupo funcional\",\n    \"3 · Caderno\",\n    \"4 · Componente\",\n    \"5 · Atributos\",\n    \"6 · Recuperação no grafo\",\n    \"7 · Desambiguação final\",\n    \"Modelo de linguagem: interpreta o texto entre opções fornecidas\",\n    \"Grafo: fornece opções, expande componentes e recupera candidatos\",\n    \"Até k candidatos → até K = 3 códigos finais\"\n  ],\n  \"source\": \"Artigo, §3.3; pipeline.py e graphdb_store.py: implementação, não garantia de correção semântica.\"\n}\n```\n\nO método tem sete etapas. Nas cinco primeiras, o modelo de linguagem interpreta a descrição para selecionar classe, grupo funcional, caderno, componente e atributos. As opções oferecidas são obtidas do grafo. Um componente normalizado agrupa nomes originais do catálogo: TUBO reúne variantes de instalação. O código verifica rótulos e prepara as consultas; uma instrução ao modelo, sozinha, não seria uma garantia de validade. Na sexta etapa, o grafo expande esse agrupamento para componentes originais e recupera uma lista de serviços. Na sétima, o modelo faz a desambiguação, isto é, escolhe os códigos finais a partir dos candidatos apresentados. Aqui é importante distinguir dois limites: k minúsculo limita os candidatos; K maiúsculo vale três e limita a saída final. Sete etapas não significam sete chamadas obrigatórias ao modelo.\n\n## Slide 5 — Do tubo descrito às alternativas do catálogo\n\nExemplo didático do artigo · a informação ausente continua ausente.\n\n```json\n{\n  \"section\": \"03 · MÉTODO EM AÇÃO\",\n  \"labels\": [\n    \"Texto: tubo PVC para esgoto · 100 mm\",\n    \"Classe: instalações hidrossanitárias\",\n    \"Grupo: esgoto sanitário\",\n    \"Caderno: tubos e conexões de esgoto\",\n    \"Componente normalizado: TUBO\",\n    \"Atributo: DIMENSAO_NOMINAL = 100 MM\",\n    \"Expansão: componentes originais de ramal, prumada e subcoletor\",\n    \"Consulta: filtrar ramo → pontuar coincidências de atributos → deduplicar → cortar em k\",\n    \"Alternativas na referência: 89714 · 89800 · 89848 [CAIXA, 2023]\",\n    \"Atributos pontuam candidatos; não são uma garantia de que todos os atributos coincidem.\"\n  ],\n  \"source\": \"Artigo, §3.3; CAIXA (2023), Caderno de esgoto; código: pipeline.py e graphdb_store.py.\"\n}\n```\n\nRetomando o tubo, a interpretação identifica instalações hidrossanitárias, o grupo de esgoto, o caderno de tubos e conexões e o componente normalizado TUBO. A dimensão informada vira o par atributo–valor dimensão nominal igual a cem milímetros. O grafo expande esse componente para as variantes originais. A consulta restringe o ramo e pontua os serviços pelas coincidências exatas com os atributos extraídos. Depois, os candidatos são reunidos, deduplicados e limitados a k. Essa pontuação não exige que todo atributo coincida: não devemos confundir preferência de ordenação com uma restrição absoluta. Como a posição de instalação não foi informada, os três códigos mostrados são alternativas da referência, não uma promessa de que toda execução retornará os três.\n\n## Slide 6 — Comparar métodos completos, nas mesmas entradas\n\n354 descrições com referência não vazia · 3 projetos públicos · 3.174 serviços\n\n```json\n{\n  \"section\": \"04 · AVALIAÇÃO\",\n  \"labels\": [\n    \"Proposta: interpretação em etapas + recuperação no grafo → modelo → até 3 códigos\",\n    \"Comparador híbrido: busca densa + busca lexical → fusão das listas → modelo → até 3 códigos\",\n    \"Densa: texto → vetor numérico → similaridade entre vetores [Qwen3-Embedding]\",\n    \"Lexical: termos → pesos BM25 → ordenação por correspondência [FastEmbed 0.8.0]\",\n    \"RRF (Reciprocal Rank Fusion): combina posições nas duas listas [Qdrant, s.d.]\",\n    \"GPT-5.4 nano · Gemini 3.1 Flash Lite\",\n    \"k = 5, 10 ou 15 candidatos\",\n    \"Hit@3: percentual de descrições com ao menos um código aceitável na saída\",\n    \"Mesmo núcleo de regras; contexto e pós-validação não são idênticos.\"\n  ],\n  \"source\": \"Artigo, §4; semantic_baseline/pipeline.py; sinapi/qdrant_simple.py; Qdrant: Hybrid and Multi-Stage Queries (s.d.).\"\n}\n```\n\nA avaliação usa as mesmas trezentas e cinquenta e quatro descrições elegíveis de três projetos públicos. O comparador troca as decisões intermediárias por uma busca híbrida. A parte densa transforma o texto em um vetor numérico e compara vetores [Qwen3-Embedding]. A parte lexical pondera correspondências de termos com a implementação BM25 do FastEmbed [FastEmbed 0.8.0]. A fusão RRF, Reciprocal Rank Fusion, combina as posições nas duas listas antes da decisão do modelo [Qdrant, s.d.]. Avaliamos dois modelos e três limites de candidatos: cinco, dez e quinze. O indicador principal, Hit em três, conta uma descrição como acerto quando pelo menos um dos até três códigos finais é aceitável. É uma comparação de métodos completos: há diferenças no contexto final e na pós-validação, então não isolamos causalmente o efeito do grafo.\n\n## Slide 7 — Hit@3 maior nas seis configurações avaliadas\n\nGanho observado: 10,73 a 32,77 pontos percentuais · N = 354 por configuração\n\n```json\n{\n  \"section\": \"05 · RESULTADO PRINCIPAL\",\n  \"labels\": [\n    \"Proposta com grafo\",\n    \"Comparador híbrido\",\n    \"GPT-5.4 nano\",\n    \"Gemini 3.1 Flash Lite\",\n    \"Hit@3 (%) · escala de 0 a 100\",\n    \"k = 5\",\n    \"k = 10\",\n    \"k = 15\",\n    \"Melhor condição: 96,61% com grafo versus 82,49% com busca híbrida.\",\n    \"Comparação descritiva; sem teste de significância reportado.\"\n  ],\n  \"data\": {\n    \"k\": [\n      5,\n      10,\n      15\n    ],\n    \"gpt_kg\": [\n      86.72,\n      87.85,\n      87.85\n    ],\n    \"gpt_hybrid\": [\n      61.86,\n      71.47,\n      77.12\n    ],\n    \"gemini_kg\": [\n      95.2,\n      96.33,\n      96.61\n    ],\n    \"gemini_hybrid\": [\n      62.43,\n      72.6,\n      82.49\n    ]\n  },\n  \"source\": \"Artigo, Tabela 1; valores confrontados com os 4.248 registros preservados das 12 condições.\"\n}\n```\n\nOs gráficos mostram o resultado final para todas as seis configurações, sempre com a mesma base de avaliação. Em azul está o comparador híbrido; em turquesa, a proposta com grafo. A proposta apresentou Hit em três maior em todas as configurações, com diferenças entre dez vírgula setenta e três e trinta e dois vírgula setenta e sete pontos percentuais. O comparador melhora quando ampliamos a lista de candidatos. A melhor condição foi Gemini com quinze candidatos: noventa e seis vírgula sessenta e um por cento, contra oitenta e dois vírgula quarenta e nove do comparador. São diferenças observadas neste conjunto, não uma afirmação de significância estatística ou de superioridade em toda descrição individual.\n\n## Slide 8 — Recuperar um código não basta: é preciso escolhê-lo\n\nMelhor condição · Gemini 3.1 Flash Lite · k = 15 · N = 354\n\n```json\n{\n  \"section\": \"06 · ONDE O ACERTO SE PERDE\",\n  \"labels\": [\n    \"345 / 354\",\n    \"Com ao menos um código aceitável entre os candidatos\",\n    \"Candidate Recall@15 = 97,46%\",\n    \"342 / 354\",\n    \"Com ao menos um código aceitável na saída final\",\n    \"Hit@3 = 96,61%\",\n    \"3 descrições perdem o acerto na decisão final\",\n    \"As duas medidas verificam a presença de algum alvo; não a correção de todos os códigos.\"\n  ],\n  \"source\": \"Artigo, Tabelas 1 e 2; contagens conferidas nos registros da mesma condição.\"\n}\n```\n\nPodemos separar a recuperação da escolha final. Na melhor condição, trezentas e quarenta e cinco descrições tinham pelo menos um código aceitável entre os quinze candidatos. Esse é o Candidate Recall usado no artigo: presença de algum alvo, não recuperação de todos os alvos possíveis. Após a decisão final, trezentas e quarenta e duas descrições continuaram com algum código aceitável. Portanto, três casos perderam esse acerto na última etapa. Essa distinção ajuda a localizar o problema sem concluir que uma boa recuperação garante uma boa resposta. E nenhum dos dois indicadores garante que todos os códigos devolvidos estejam corretos.\n\n## Slide 9 — O ganho veio com mais consumo registrado\n\nIndicadores operacionais por descrição · não são custo monetário nem medida de latência\n\n```json\n{\n  \"section\": \"07 · CONTRAPARTIDA E LIMITES\",\n  \"labels\": [\n    \"2,49–5,66×\",\n    \"Tokens médios da proposta / comparador, nas seis configurações\",\n    \"6,31–6,35\",\n    \"Chamadas médias atribuídas à proposta, por modelo\",\n    \"1\",\n    \"Chamada atribuída ao comparador\",\n    \"Recorte: apenas instalações hidrossanitárias e elétricas\",\n    \"Só 354 referências não vazias: não mede rejeição dos 329 casos excluídos\",\n    \"Sem repetições independentes nem concordância entre anotadores documentada\"\n  ],\n  \"source\": \"Artigo, Tabela 3; avaliação e registros de uso; prefixo compartilhado entre valores de k.\"\n}\n```\n\nO ganho não veio de graça em termos operacionais. Os tokens médios registrados foram de duas vírgula quarenta e nove a cinco vírgula sessenta e seis vezes os do comparador. A proposta teve cerca de seis vírgula três chamadas atribuídas por descrição, contra uma no comparador. Esses contadores não medem diretamente dinheiro ou latência, e o prefixo compartilhado entre valores de k impede somar as variantes como execuções totalmente independentes. Há também limites de validade: o recorte cobre duas classes de instalações, a avaliação usa apenas referências não vazias e não mede rejeição dos casos excluídos. Não temos repetições independentes nem concordância entre anotadores documentada.\n\n## Slide 10 — Interpretar com o modelo. Estruturar com o grafo.\n\nNo recorte estudado, a proposta alcançou Hit@3 maior nas seis configurações.\n\n```json\n{\n  \"section\": \"08 · CONCLUSÃO\",\n  \"labels\": [\n    \"Representação: catálogo técnico organizado em entidades e relações\",\n    \"Método: decisões intermediárias + candidatos do grafo + escolha final\",\n    \"Evidência: até 96,61% de Hit@3, com maior consumo de tokens\",\n    \"Próximos passos: ampliar o recorte e avaliar a rejeição de entradas sem correspondência\",\n    \"Obrigado. Perguntas?\",\n    \"Renato Ramos · Renato Fileto — UFSC\",\n    \"Diego Calvetti — Pontificia Universidad Católica de Chile\"\n  ],\n  \"source\": \"Síntese dos resultados e limites do artigo; próximos passos são propostas, não resultados.\"\n}\n```\n\nPara concluir: a contribuição é combinar a interpretação do texto com uma representação consultável do catálogo técnico. O modelo faz as escolhas linguísticas; o grafo organiza opções e candidatos, sem substituir a necessidade de avaliar os erros. No recorte estudado, a proposta teve Hit em três maior nas seis configurações e chegou a noventa e seis vírgula sessenta e um por cento, com mais consumo de tokens. Ampliar o recorte e avaliar entradas sem correspondência são próximos passos, não capacidades demonstradas aqui. Muito obrigado. Fico à disposição para as perguntas.\n\n## Slide 11 — Os seis pares de comparação\n\nN = 354 · k: candidatos · K = 3: saídas finais · ganho em pontos percentuais\n\n```json\n{\n  \"section\": \"APOIO · RESULTADOS COMPLETOS\",\n  \"labels\": [\n    \"Modelo\",\n    \"k\",\n    \"Hit@3 grafo\",\n    \"Hit@3 híbrido\",\n    \"Ganho pp\",\n    \"Candidatos grafo\",\n    \"Candidatos híbrido\",\n    \"Candidatos: percentual com ao menos um alvo aceitável entre os k candidatos.\"\n  ],\n  \"data\": {\n    \"rows\": [\n      [\n        \"GPT-5.4 nano\",\n        5,\n        86.72,\n        61.86,\n        24.86,\n        87.01,\n        62.71\n      ],\n      [\n        \"GPT-5.4 nano\",\n        10,\n        87.85,\n        71.47,\n        16.38,\n        88.42,\n        74.01\n      ],\n      [\n        \"GPT-5.4 nano\",\n        15,\n        87.85,\n        77.12,\n        10.73,\n        88.42,\n        82.77\n      ],\n      [\n        \"Gemini 3.1 Flash Lite\",\n        5,\n        95.2,\n        62.43,\n        32.77,\n        96.05,\n        62.99\n      ],\n      [\n        \"Gemini 3.1 Flash Lite\",\n        10,\n        96.33,\n        72.6,\n        23.73,\n        96.89,\n        73.73\n      ],\n      [\n        \"Gemini 3.1 Flash Lite\",\n        15,\n        96.61,\n        82.49,\n        14.12,\n        97.46,\n        83.05\n      ]\n    ]\n  },\n  \"source\": \"Artigo, Tabela 1; todas as taxas percentuais, exceto k e ganho pp.\"\n}\n```\n\nSlide de apoio, fora dos nove minutos estimados. Usar se houver pergunta sobre uma configuração específica. Comparar sempre mesmo modelo e mesmo k. O ganho é a subtração das taxas de Hit em três, em pontos percentuais; não é variação percentual relativa. As colunas de candidatos usam a presença de ao menos um código aceitável. Não chamar essa medida de recuperação integral de todos os códigos da referência.\n\n## Slide 12 — Como a referência foi construída\n\nAnotação pelo autor, engenheiro civil · sugestões automáticas conferidas manualmente\n\n```json\n{\n  \"section\": \"APOIO · REFERÊNCIA E ESCOPO\",\n  \"labels\": [\n    \"813 descrições extraídas\",\n    \"683 descrições únicas\",\n    \"354 com referência não vazia\",\n    \"329 com referência vazia, fora da avaliação reportada\",\n    \"332 códigos aceitáveis distintos\",\n    \"Conferência das sugestões: grafo e documentação SINAPI\",\n    \"Alternativas de códigos são aceitas quando o texto não distingue variantes compatíveis\",\n    \"Sem segundo anotador independente documentado\",\n    \"Os motivos individuais das 329 exclusões não estão documentados.\"\n  ],\n  \"source\": \"Artigo, §4.1; avaliação da dissertação; dataset_gold.json; esclarecimentos do autor.\"\n}\n```\n\nSlide de apoio. As oitocentas e treze descrições extraídas foram consolidadas em seiscentas e oitenta e três únicas. O benchmark usa as trezentas e cinquenta e quatro com códigos de referência; as outras trezentas e vinte e nove não entram nas métricas reportadas. A referência foi anotada por Renato Ramos, engenheiro civil, com sugestões automáticas e conferência no grafo e na documentação SINAPI. Um código sugerido não era aceito automaticamente. Quando a descrição permite variantes compatíveis, a referência pode aceitar mais de um código. Não há segundo anotador independente documentado, nem motivos individuais completos para todas as exclusões.",
+      "scope": "document"
+    }
+  ],
+  "exclusions": [],
+  "risks": [
+    {
+      "id": "R0001",
+      "unit": "F0023",
+      "category": "scope",
+      "quote": "comprova"
+    },
+    {
+      "id": "R0002",
+      "unit": "F0031",
+      "category": "reference",
+      "quote": "isto"
+    },
+    {
+      "id": "R0003",
+      "unit": "F0032",
+      "category": "precision",
+      "quote": "importante"
+    },
+    {
+      "id": "R0004",
+      "unit": "F0052",
+      "category": "scope",
+      "quote": "sempre"
+    },
+    {
+      "id": "R0005",
+      "unit": "F0056",
+      "category": "precision",
+      "quote": "melhor"
+    },
+    {
+      "id": "R0006",
+      "unit": "F0058",
+      "category": "precision",
+      "quote": "Melhor"
+    },
+    {
+      "id": "R0007",
+      "unit": "F0060",
+      "category": "precision",
+      "quote": "melhor"
+    },
+    {
+      "id": "R0008",
+      "unit": "F0061",
+      "category": "scope",
+      "quote": "todos"
+    },
+    {
+      "id": "R0009",
+      "unit": "F0064",
+      "category": "scope",
+      "quote": "garante"
+    },
+    {
+      "id": "R0010",
+      "unit": "F0065",
+      "category": "scope",
+      "quote": "garante"
+    },
+    {
+      "id": "R0011",
+      "unit": "F0065",
+      "category": "scope",
+      "quote": "todos"
+    },
+    {
+      "id": "R0012",
+      "unit": "F0083",
+      "category": "scope",
+      "quote": "sempre"
+    },
+    {
+      "id": "R0013",
+      "unit": "F0086",
+      "category": "scope",
+      "quote": "todos"
+    }
+  ],
+  "automatic_failures": []
+}

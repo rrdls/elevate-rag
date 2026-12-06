@@ -1,0 +1,37 @@
+{
+  "name": "eniac-html-slides",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": { "node": ">=22.12" },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 4312 --strictPort",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4312 --strictPort",
+    "test": "node --test tests/*.test.mjs",
+    "import:source": "node scripts/import-source.mjs",
+    "content": "node scripts/compile-deck.mjs",
+    "content:compact": "node scripts/compile-compact.mjs",
+    "check": "node scripts/check-browser.mjs",
+    "check:compact": "node scripts/check-browser.mjs --compact",
+    "check:print": "node scripts/check-print-layout.mjs",
+    "export": "node scripts/export-pdf.mjs",
+    "export:compact": "npm run content:compact && node scripts/export-pdf.mjs --compact"
+  },
+  "dependencies": {
+    "@fontsource-variable/jetbrains-mono": "5.3.0",
+    "lucide-react": "1.59.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.3.3",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "pdf-lib": "1.17.1",
+    "playwright": "1.64.1",
+    "tailwindcss": "4.3.3",
+    "typescript": "7.0.2",
+    "vite": "8.3.4"
+  }
+}

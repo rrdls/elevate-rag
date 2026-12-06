@@ -1,0 +1,863 @@
+{
+  "schema_version": 1,
+  "document_sha256": "354c634868875b192525b02dc4cce832ada469973a5ca2bef98c3681959ed68b",
+  "catalog_sha256": "516a705a154bd207268f16d67149109cdd23bd9a7a0ff23c1243662d70f6f856",
+  "protocol_sha256": "26a83c678d635c12abca9bac4990f548a402cdf8bd2b9154807946a781159827",
+  "manifest_sha256": "94e1e99e29caf0edce2efd3b63c6378f34b6784642efd24fa0cd6a006b16550d",
+  "contract": {
+    "operation": "draft",
+    "scope": "fragment",
+    "language": "pt-BR",
+    "audience": "Cientistas da Computação no ENIAC, sem pressupor Engenharia Civil",
+    "discipline": "Ciência da Computação aplicada à construção civil",
+    "purpose": "Acrescentar à agenda ENIAC28 a proposta de avaliar outros LLMs, comparando qualidade da vinculação e consumo sob condições comparáveis. Fragmento novo e equivalência com rótulo do slide, notasN e frase oral; conferir fronteiras, sem aprovar o restante do roteiro ou declarar novos experimentos.",
+    "position": "embedded",
+    "before_is_boundary": false,
+    "after_is_boundary": false,
+    "citation_policy": {
+      "external_sentence_citation": true,
+      "consulted_support_required": true,
+      "verified_reference_required": true,
+      "common_knowledge_exemption": false
+    },
+    "reader_context": {
+      "assumed_knowledge": [
+        "Fundamentos de Ciência da Computação"
+      ],
+      "not_assumed": [
+        "Engenharia Civil",
+        "Orçamentação de obras",
+        "SINAPI e seus catálogos e cadernos técnicos"
+      ],
+      "explanation_policy": "Definir os conceitos da construção civil antes de depender deles; explicar objeto, função, relações e consequência para a pesquisa. Não tratar familiaridade com Computação como domínio automático de toda técnica especializada."
+    },
+    "permitted_sources": [
+      "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/compacta/deck.json",
+      "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/compacta/ROTEIRO-ORAL-SEM-LIMITE.md"
+    ],
+    "excluded_sources": [
+      "Dissertação anterior e seus rascunhos",
+      "Outras seções e fontes como escopo de nova aprovação"
+    ]
+  },
+  "reviewer": {
+    "id": "root-futuros-modelos-2026-10-18",
+    "kind": "agent",
+    "independent": false
+  },
+  "sources": [
+    {
+      "id": "DECK",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/compacta/deck.json",
+      "sha256": "78bc0c94ecc09663ccd3e5d3632faa86adbdcbd97ff5ad413233228186ae46a9",
+      "role": "context_before"
+    },
+    {
+      "id": "ORAL",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/compacta/ROTEIRO-ORAL-SEM-LIMITE.md",
+      "sha256": "de08af5112fd786abdb3fe77076bc62ad3fd241386e60802114e55dd1f34ebad",
+      "role": "context_after"
+    }
+  ],
+  "witnesses": {
+    "W": {
+      "unit": "F0001",
+      "quote": "Também queremos avaliar outros LLMs, comparando a qualidade da vinculação e o consumo de modelo nas mesmas condições experimentais."
+    },
+    "B": {
+      "source": "ORAL",
+      "quote": "Os próximos passos são ampliar classes, aperfeiçoar normalização e mapeamentos, avaliar descrições narrativas mais longas e investigar pós-validação simbólica."
+    },
+    "A": {
+      "source": "ORAL",
+      "quote": "Essas são direções de pesquisa, não capacidades cuja eficácia já tenha sido demonstrada nesta avaliação."
+    },
+    "L": {
+      "source": "DECK",
+      "quote": "Grande modelo de linguagem (LLM)"
+    },
+    "Q": {
+      "source": "DECK",
+      "quote": "Hit@3"
+    },
+    "C": {
+      "source": "DECK",
+      "quote": "Consumo: chamadas e tokens"
+    }
+  },
+  "coverage": {
+    "status": "PASS",
+    "reason": "Uma frase nova/131 caracteres, com função propositiva única; P/F/G/D cobrem todo o acréscimo. Rótulo resumido no slide e frase literalmente igual nas notasN/oral conferidos; definições e duas fronteiras no roteiro consultadas. Nenhum trecho herdado recebe nova aprovação integral.",
+    "anchors": [
+      {
+        "ref": "W"
+      },
+      {
+        "ref": "B"
+      },
+      {
+        "ref": "A"
+      }
+    ]
+  },
+  "checks": [
+    {
+      "unit": "P0001",
+      "criterion": "P01",
+      "status": "PASS",
+      "reason": "Função única: propor uma avaliação adicional entre LLMs; qualidade e consumo são dimensões dessa mesma agenda.",
+      "anchors": [
+        {
+          "ref": "W"
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P02",
+      "status": "PASS",
+      "reason": "A frase anuncia uma investigação, não deduz que outros modelos terão melhor resultado; nenhum resultado novo é premissa ou conclusão.",
+      "anchors": [
+        {
+          "ref": "W"
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P03",
+      "status": "PASS",
+      "reason": "LLM, condições de avaliação, Hit@3 e consumo aparecem nas telas05/19–20/27 antes da agenda28.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "L"
+        },
+        {
+          "ref": "Q"
+        },
+        {
+          "ref": "C"
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P04",
+      "status": "PASS",
+      "reason": "A variação de LLM é direção nova; não repete ampliar classes, normalização, textos longos ou pós-validação.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "B"
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P05",
+      "status": "PASS",
+      "reason": "Querer avaliar outros modelos cumpre a função de trabalhos futuros após resultados/consumo e antes do agradecimento.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "B"
+        },
+        {
+          "ref": "A"
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P06",
+      "status": "PASS",
+      "reason": "A modalidade queremos avaliar e a ressalva seguinte mantêm explícita a natureza prospectiva; não há citação ou exemplo emprestado.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "A"
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P07",
+      "status": "PASS",
+      "reason": "A comparação muda o fator LLM e pretende manter condições comparáveis; não troca consumo por preço nem relata novo universo já avaliado.",
+      "anchors": [
+        {
+          "ref": "W"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F01",
+      "status": "PASS",
+      "reason": "Inventário completo: intenção de avaliar LLMs adicionais e de comparar qualidade da vinculação/consumo nas mesmas condições; tudo classificado own_proposal.",
+      "anchors": [
+        {
+          "ref": "W"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F02",
+      "status": "PASS",
+      "reason": "Agente nós/autores, ação avaliar/comparar, objetos outros LLMs, qualidade e consumo; nenhuma oração sem referente.",
+      "anchors": [
+        {
+          "ref": "W"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F03",
+      "status": "PASS",
+      "reason": "Qualidade da vinculação remete às métricas apresentadas em20/21–25; consumo de modelo remete a chamadas/tokens27, sem afirmar preço.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "Q"
+        },
+        {
+          "ref": "C"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F04",
+      "status": "PASS",
+      "reason": "Também coordena com as quatro propostas anteriores; outros refere-se a LLMs adicionais aos avaliados, não a serviços SINAPI.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "B"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F05",
+      "status": "PASS",
+      "reason": "Mesmas condições exprime intenção de comparação controlada futura, não garantia universal; não promete avaliar todos os modelos.",
+      "anchors": [
+        {
+          "ref": "W"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F06",
+      "status": "PASS",
+      "reason": "Origem é proposta própria autorizada pelo pedido atual do autor; a redação não atribui desempenho a um modelo sem dados.",
+      "anchors": [
+        {
+          "ref": "W"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F07",
+      "status": "NA",
+      "reason": "Nenhuma proposição externa ou citação: a frase declara uma intenção própria de pesquisa.",
+      "anchors": [
+        {
+          "ref": "W"
+        }
+      ],
+      "na_condition": "Não há citação, atribuição externa ou afirmação que dependa de fonte externa."
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F08",
+      "status": "NA",
+      "reason": "A proposta não atribui causa nem promete que trocar o modelo melhorará resultados.",
+      "anchors": [
+        {
+          "ref": "W"
+        }
+      ],
+      "na_condition": "O trecho não atribui causa, efeito, mecanismo causal nem ausência causal."
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F09",
+      "status": "NA",
+      "reason": "Não apresenta quantidades, frequências, valores ou estimativas; condições comparáveis não são dados.",
+      "anchors": [
+        {
+          "ref": "W"
+        }
+      ],
+      "na_condition": "Não há quantidade, proporção, frequência, medida ou valor estatístico."
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F10",
+      "status": "PASS",
+      "reason": "Comparação prospectiva entre LLMs adicionais, por qualidade da vinculação e consumo, mantendo condições; não declara ranking ou superioridade.",
+      "anchors": [
+        {
+          "ref": "W"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F11",
+      "status": "NA",
+      "reason": "Não há estimativa, teste estatístico, certeza sobre observações ou eficácia afirmada.",
+      "anchors": [
+        {
+          "ref": "W"
+        }
+      ],
+      "na_condition": "Não há inferência estatística, estimativa ou alegação de certeza sobre observações."
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "LLM foi explicitado como grande modelo de linguagem na tela05; vinculação foi apresentada no mesmo contexto, antes de28.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "L"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F13",
+      "status": "PASS",
+      "reason": "A ação futura depende de conceitos de avaliação computacional já expostos, não de uma regra nova da construção civil.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "L"
+        },
+        {
+          "ref": "Q"
+        },
+        {
+          "ref": "C"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F14",
+      "status": "PASS",
+      "reason": "Verbo principal explicita intenção; gerúndio especifica a comparação e o complemento final restringe suas condições, sem inciso concorrente.",
+      "anchors": [
+        {
+          "ref": "W"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F15",
+      "status": "NA",
+      "reason": "Não copia, traduz nem parafraseia material de terceiros: proposta sugerida pelo autor nesta conversa.",
+      "anchors": [
+        {
+          "ref": "W"
+        }
+      ],
+      "na_condition": "Não há citação literal, paráfrase identificável, tradução de fonte nem material atribuído."
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Procedimento proposto: variar o LLM e comparar os indicadores já explicados sob as condições do protocolo19; nenhum interno do modelo ou execução nova é alegado. Exemplo trabalhado adicional não é necessário em uma linha de agenda; protocolo e métricas foram apresentados antes.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "Q"
+        },
+        {
+          "ref": "C"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F17",
+      "status": "PASS",
+      "reason": "Queremos avaliar é modalidade futura intencional, coerente com o título e a ressalva posterior; não vira capacidade demonstrada.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "A"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F18",
+      "status": "PASS",
+      "reason": "Acentos em também, vinculação e condições corretos; LLMs plural, gerúndio e coordenação qualidade/consumo paralelos.",
+      "anchors": [
+        {
+          "ref": "W"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F19",
+      "status": "PASS",
+      "reason": "Qualidade da vinculação e consumo são dimensões dos indicadores definidos nas telas20–27; o acréscimo não redefine medidas nem anuncia valor.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "Q"
+        },
+        {
+          "ref": "C"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F20",
+      "status": "NA",
+      "reason": "Não afirma ausência, equivalência, inexistência, nulidade ou exaustividade de busca.",
+      "anchors": [
+        {
+          "ref": "W"
+        }
+      ],
+      "na_condition": "Não há alegação de ausência, nulidade, equivalência, inexistência ou abrangência da busca."
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F21",
+      "status": "PASS",
+      "reason": "C-FUT-LLM inventaria a intenção e suas dimensões/condições como proposta própria, sem esconder conceito externo como achado.",
+      "anchors": [
+        {
+          "ref": "W"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F22",
+      "status": "NA",
+      "reason": "Inventário de autoria contém somente proposta própria; não há passagem ou afirmação atribuída a terceiros.",
+      "anchors": [
+        {
+          "ref": "W"
+        }
+      ],
+      "na_condition": "Não existe proposição ou material de terceiros na unidade, como demonstrado no inventário de autoria."
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D01",
+      "status": "NA",
+      "reason": "Aprovação limitada à frase acrescentada, não ao título, resumo ou conclusão externos.",
+      "anchors": [
+        {
+          "ref": "W"
+        }
+      ],
+      "na_condition": "O escopo é um fragmento e título, resumo ou conclusão externos não estão sendo certificados."
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D02",
+      "status": "PASS",
+      "reason": "LLM/vinculação/consumo têm os mesmos referentes usados antes; outros modelos não apaga que dois já foram avaliados.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "L"
+        },
+        {
+          "ref": "C"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D03",
+      "status": "PASS",
+      "reason": "Objetivo futuro explícito: comparar modelos adicionais sob protocolo comparável; não é reivindicado como contribuição executada ou resposta nova à pergunta.",
+      "anchors": [
+        {
+          "ref": "W"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D04",
+      "status": "NA",
+      "reason": "Esta intenção não contém nova declaração de financiamento, autoria de terceiro, ética, licença ou confidencialidade.",
+      "anchors": [
+        {
+          "ref": "W"
+        }
+      ],
+      "na_condition": "Nenhum requisito de autoria, ética, confidencialidade, licença ou declaração é material ao escopo."
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D05",
+      "status": "NA",
+      "reason": "Não relata avaliação, busca, resultado original ou síntese de evidências; anuncia uma avaliação futura.",
+      "anchors": [
+        {
+          "ref": "W"
+        }
+      ],
+      "na_condition": "Não há relato de avaliação, busca, contribuição original ou síntese de evidências."
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D06",
+      "status": "NA",
+      "reason": "Nenhum método executado, artefato implementado ou reprodução é alegado nesta frase prospectiva.",
+      "anchors": [
+        {
+          "ref": "W"
+        }
+      ],
+      "na_condition": "Não há método executado, análise, artefato nem alegação de reprodução."
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D07",
+      "status": "NA",
+      "reason": "A frase não contém referência ou fonte externa; trata de proposta autoral solicitada.",
+      "anchors": [
+        {
+          "ref": "W"
+        }
+      ],
+      "na_condition": "Não há fonte externa ou referência bibliográfica no escopo."
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D08",
+      "status": "PASS",
+      "reason": "Consulta restrita ao deck/roteiro ENIAC e ao pedido; acréscimo só na compacta, sem mudar dissertação, artigo ou completa.",
+      "anchors": [
+        {
+          "ref": "W"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D09",
+      "status": "PASS",
+      "reason": "Público de Computação já recebeu LLM, Entity Linking, protocolo, métricas e consumo; variar o modelo e comparar essas dimensões é reconstruível sem novo exemplo.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "L"
+        },
+        {
+          "ref": "Q"
+        },
+        {
+          "ref": "C"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D10",
+      "status": "PASS",
+      "reason": "P/F/G/D inventariam a frase inteira; cotejados rótulo resumido e cópias literais oral/N, além do antes/depois. Não certifica o restante do roteiro.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "B"
+        },
+        {
+          "ref": "A"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D11",
+      "status": "NA",
+      "reason": "Não há citação ou bibliografia na frase, como registrado no inventário de origem own_proposal.",
+      "anchors": [
+        {
+          "ref": "W"
+        }
+      ],
+      "na_condition": "Não há fonte externa nem entrada bibliográfica no escopo; inventário de atribuição comprova essa ausência."
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D12",
+      "status": "PASS",
+      "reason": "Contrato, inventário e origem examinados; fila vazia justificada por ausência de afirmação externa. Os seis checkpoints serão registrados após seu exame; gate atual necessário antes da entrega.",
+      "anchors": [
+        {
+          "ref": "W"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D13",
+      "status": "NA",
+      "reason": "Não sustenta generalização ou consenso a partir de uma família externa de evidências; somente propõe pesquisar modelos adicionais.",
+      "anchors": [
+        {
+          "ref": "W"
+        }
+      ],
+      "na_condition": "Não há proposição externa, revisão de literatura nem alegação que dependa de uma família externa de evidências, conforme o inventário de autoria."
+    },
+    {
+      "unit": "G0001",
+      "criterion": "G01",
+      "status": "PASS",
+      "reason": "Avaliar modelos adicionais e comparar qualidade/consumo formam uma única direção de continuidade, sem promessa de vantagem.",
+      "anchors": [
+        {
+          "ref": "W"
+        }
+      ]
+    },
+    {
+      "unit": "G0001",
+      "criterion": "G02",
+      "status": "PASS",
+      "reason": "Acréscimo autorizado; preserva as quatro propostas anteriores e a ressalva de futuro, sem alterar resultados ou método executado.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "B"
+        },
+        {
+          "ref": "A"
+        }
+      ]
+    },
+    {
+      "unit": "G0001",
+      "criterion": "G03",
+      "status": "PASS",
+      "reason": "Antes há quatro direções de pesquisa; também acrescenta uma quinta. Depois a ressalva de não demonstração abrange todas, seguida do encerramento.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "B"
+        },
+        {
+          "ref": "A"
+        }
+      ]
+    }
+  ],
+  "risk_reviews": [],
+  "profile_overrides": {
+    "audience": "Cientistas da Computação no ENIAC, sem pressupor Engenharia Civil",
+    "reader_context": {
+      "assumed_knowledge": [
+        "Fundamentos de Ciência da Computação"
+      ],
+      "not_assumed": [
+        "Engenharia Civil",
+        "Orçamentação de obras",
+        "SINAPI e seus catálogos e cadernos técnicos"
+      ],
+      "explanation_policy": "Definir os conceitos da construção civil antes de depender deles; explicar objeto, função, relações e consequência para a pesquisa. Não tratar familiaridade com Computação como domínio automático de toda técnica especializada."
+    }
+  },
+  "references": [],
+  "source_requests": [],
+  "workflow": {
+    "steps": [
+      {
+        "id": "contract",
+        "status": "DONE",
+        "reason": "Público ENIAC e fontes locais delimitados; frase inserida entre agenda e ressalva, sem ampliação à completa.",
+        "anchors": [
+          {
+            "ref": "W"
+          },
+          {
+            "ref": "B"
+          },
+          {
+            "ref": "A"
+          }
+        ],
+        "basis_sha256": "b66c3beddac400cd14090f6f618ba0d4c851125be373db0452799f92f32fe252",
+        "recorded_at": "2026-10-19T02:05:49.049602+00:00",
+        "reviewer": "root-futuros-modelos-2026-10-18"
+      },
+      {
+        "id": "draft",
+        "status": "DONE",
+        "reason": "Frase atual inventariada em quatro unidades, íntegra e sem alertas; rótulo resumido e notasN/oral cotejados.",
+        "anchors": [
+          {
+            "ref": "W"
+          },
+          {
+            "ref": "B"
+          },
+          {
+            "ref": "A"
+          }
+        ],
+        "basis_sha256": "b66c3beddac400cd14090f6f618ba0d4c851125be373db0452799f92f32fe252",
+        "recorded_at": "2026-10-19T02:05:49.092016+00:00",
+        "reviewer": "root-futuros-modelos-2026-10-18"
+      },
+      {
+        "id": "initial_review",
+        "status": "DONE",
+        "reason": "45 critérios examinados, uma proposta inventariada; definidos comparadores futuros, dimensões e fronteiras sem alegar execução.",
+        "anchors": [
+          {
+            "ref": "W"
+          },
+          {
+            "ref": "B"
+          },
+          {
+            "ref": "A"
+          }
+        ],
+        "basis_sha256": "029ff17c7010e6c3189b3521f8a6a8e0ead7129eb92246adfe28c6671a1448e6",
+        "recorded_at": "2026-10-19T02:05:49.133268+00:00",
+        "reviewer": "root-futuros-modelos-2026-10-18"
+      },
+      {
+        "id": "source_search",
+        "status": "DONE",
+        "reason": "Origem integral própria: intenção solicitada pelo autor; nenhuma afirmação externa ou fonte a localizar no acréscimo.",
+        "anchors": [
+          {
+            "ref": "W"
+          },
+          {
+            "ref": "B"
+          },
+          {
+            "ref": "A"
+          }
+        ],
+        "basis_sha256": "f402ff462fa2f5aeb3fc3698b7a3a252f32075b8595bc963d8642c16c3d052fe",
+        "recorded_at": "2026-10-19T02:05:49.175302+00:00",
+        "reviewer": "root-futuros-modelos-2026-10-18"
+      },
+      {
+        "id": "source_validation",
+        "status": "DONE",
+        "reason": "Deck e roteiro consultados: LLM, qualidade, consumo e contexto anterior/posterior conferidos; nenhuma solicitação de fonte pendente.",
+        "anchors": [
+          {
+            "ref": "W"
+          },
+          {
+            "ref": "B"
+          },
+          {
+            "ref": "A"
+          }
+        ],
+        "basis_sha256": "f402ff462fa2f5aeb3fc3698b7a3a252f32075b8595bc963d8642c16c3d052fe",
+        "recorded_at": "2026-10-19T02:05:49.215262+00:00",
+        "reviewer": "root-futuros-modelos-2026-10-18"
+      },
+      {
+        "id": "final_review",
+        "status": "DONE",
+        "reason": "Redação final e conexões reexaminadas: preserva quatro propostas, acrescenta comparar outros LLMs e mantém ressalva prospectiva.",
+        "anchors": [
+          {
+            "ref": "W"
+          },
+          {
+            "ref": "B"
+          },
+          {
+            "ref": "A"
+          }
+        ],
+        "basis_sha256": "431511d4bd2e51532078ee105f2f68e447a013cef972526d1bc36bebbd69807f",
+        "recorded_at": "2026-10-19T02:05:49.254864+00:00",
+        "reviewer": "root-futuros-modelos-2026-10-18"
+      }
+    ],
+    "history": [],
+    "reconciliation": null
+  },
+  "attribution_reviews": [
+    {
+      "unit": "F0001",
+      "unit_sha256": "142db6d26a8fa711e7587ae7f1e351387337aa2eef794760fe590b36b6d47bfb",
+      "status": "PASS",
+      "reason": "Frase inteira é proposta própria autorizada; comparação futura e condições não são resultados observados ou conteúdo de terceiro.",
+      "claims": [
+        {
+          "id": "C-FUT-LLM",
+          "start": 0,
+          "end": 131,
+          "quote": "Também queremos avaliar outros LLMs, comparando a qualidade da vinculação e o consumo de modelo nas mesmas condições experimentais.",
+          "origin": "own_proposal",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Propor comparação adicional de LLMs por qualidade/consumo, mantendo condições, responde ao pedido do autor; eficácia não foi afirmada.",
+          "support": [],
+          "citations": []
+        }
+      ]
+    }
+  ]
+}

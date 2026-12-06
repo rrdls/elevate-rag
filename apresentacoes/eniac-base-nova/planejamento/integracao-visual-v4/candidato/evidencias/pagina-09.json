@@ -1,0 +1,5693 @@
+{
+  "capture": {
+    "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-visual-v4/candidato/evidencias/measurement.json",
+    "sha256": "71373f952090a1c60f8ca58bcbb6b3e4ce2476f318452b9ba0adc757b5f9d250",
+    "locator": "/slides/8"
+  },
+  "fact": {
+    "id": 9,
+    "title": "Grafos e modelos de linguagem: para qual tarefa?",
+    "images": {
+      "image": {
+        "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-09.png",
+        "sha256": "829ed6fd68da3fcaee6c2faf0b8aaa7440785535bb57e6188ef6c648f832592a",
+        "baseline_sha256": "829ed6fd68da3fcaee6c2faf0b8aaa7440785535bb57e6188ef6c648f832592a",
+        "same_bytes_as_base": true,
+        "same_bytes_as_v5": true
+      },
+      "pdf_image": {
+        "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-09.png",
+        "sha256": "a1f614f79d44f3af572904b7d4b8b48dd1c731fe2889741cb71cf3c87a24e344",
+        "baseline_sha256": "a1f614f79d44f3af572904b7d4b8b48dd1c731fe2889741cb71cf3c87a24e344",
+        "same_bytes_as_base": true,
+        "same_bytes_as_v5": true
+      }
+    },
+    "media_box": {
+      "x": 0,
+      "y": 0,
+      "width": 960,
+      "height": 540
+    },
+    "geometry_verified": true,
+    "role_proof": {
+      "screen": [
+        {
+          "text": "ENIAC ",
+          "path": "div:nth-of-type(1) > span:nth-of-type(1)",
+          "role": "sans",
+          "actual_families": [
+            "Inter Variable"
+          ]
+        },
+        {
+          "text": "· Vinculação de serviços SINAPI",
+          "path": "div:nth-of-type(1) > span:nth-of-type(1) > b:nth-of-type(1)",
+          "role": "sans",
+          "actual_families": [
+            "Inter Variable"
+          ]
+        },
+        {
+          "text": "TRABALHOS RELACIONADOS",
+          "path": "div:nth-of-type(1) > span:nth-of-type(2)",
+          "role": "sans",
+          "actual_families": [
+            "Inter Variable"
+          ]
+        },
+        {
+          "text": "Grafos e modelos de linguagem: para ",
+          "path": "h1:nth-of-type(1)",
+          "role": "sans",
+          "actual_families": [
+            "Inter Variable"
+          ]
+        },
+        {
+          "text": "qual tarefa?",
+          "path": "h1:nth-of-type(1) > em:nth-of-type(1)",
+          "role": "sans",
+          "actual_families": [
+            "Inter Variable"
+          ]
+        },
+        {
+          "text": "Gestão de informações de ativos construídos: proposta com grafos e modelos de linguagem [Boscariol et al., 2024].",
+          "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+          "role": "sans",
+          "actual_families": [
+            "Inter Variable"
+          ]
+        },
+        {
+          "text": "Consulta a propriedades e relações de modelos de edificações [Iranmanesh et al., 2025].",
+          "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1)",
+          "role": "sans",
+          "actual_families": [
+            "Inter Variable"
+          ]
+        },
+        {
+          "text": "Nosso recorte: opções do catálogo nas decisões e na recuperação de serviços.",
+          "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+          "role": "sans",
+          "actual_families": [
+            "Inter Variable"
+          ]
+        },
+        {
+          "text": "Comparação de tarefas, não de desempenho entre estudos.",
+          "path": "div:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(1)",
+          "role": "sans",
+          "actual_families": [
+            "Inter Variable"
+          ]
+        },
+        {
+          "text": "09",
+          "path": "footer:nth-of-type(1) > span:nth-of-type(1)",
+          "role": "sans",
+          "actual_families": [
+            "Inter Variable"
+          ]
+        },
+        {
+          "text": " / ",
+          "path": "footer:nth-of-type(1) > span:nth-of-type(1)",
+          "role": "sans",
+          "actual_families": [
+            "Inter Variable"
+          ]
+        },
+        {
+          "text": "45",
+          "path": "footer:nth-of-type(1) > span:nth-of-type(1)",
+          "role": "sans",
+          "actual_families": [
+            "Inter Variable"
+          ]
+        }
+      ],
+      "print": [
+        {
+          "text": "ENIAC ",
+          "path": "div:nth-of-type(1) > span:nth-of-type(1)",
+          "role": "sans",
+          "actual_families": [
+            "Scientific Sans Print Text",
+            "Scientific Sans Print Text"
+          ]
+        },
+        {
+          "text": "· Vinculação de serviços SINAPI",
+          "path": "div:nth-of-type(1) > span:nth-of-type(1) > b:nth-of-type(1)",
+          "role": "sans",
+          "actual_families": [
+            "Scientific Sans Print Text"
+          ]
+        },
+        {
+          "text": "TRABALHOS RELACIONADOS",
+          "path": "div:nth-of-type(1) > span:nth-of-type(2)",
+          "role": "sans",
+          "actual_families": [
+            "Scientific Sans Print Text"
+          ]
+        },
+        {
+          "text": "Grafos e modelos de linguagem: para ",
+          "path": "h1:nth-of-type(1)",
+          "role": "sans",
+          "actual_families": [
+            "Scientific Sans Print Display"
+          ]
+        },
+        {
+          "text": "qual tarefa?",
+          "path": "h1:nth-of-type(1) > em:nth-of-type(1)",
+          "role": "sans",
+          "actual_families": [
+            "Scientific Sans Print Display"
+          ]
+        },
+        {
+          "text": "Gestão de informações de ativos construídos: proposta com grafos e modelos de linguagem [Boscariol et al., 2024].",
+          "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+          "role": "sans",
+          "actual_families": [
+            "Scientific Sans Print Text"
+          ]
+        },
+        {
+          "text": "Consulta a propriedades e relações de modelos de edificações [Iranmanesh et al., 2025].",
+          "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1)",
+          "role": "sans",
+          "actual_families": [
+            "Scientific Sans Print Text"
+          ]
+        },
+        {
+          "text": "Nosso recorte: opções do catálogo nas decisões e na recuperação de serviços.",
+          "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+          "role": "sans",
+          "actual_families": [
+            "Scientific Sans Print Text"
+          ]
+        },
+        {
+          "text": "Comparação de tarefas, não de desempenho entre estudos.",
+          "path": "div:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(1)",
+          "role": "sans",
+          "actual_families": [
+            "Scientific Sans Print Text"
+          ]
+        },
+        {
+          "text": "09",
+          "path": "footer:nth-of-type(1) > span:nth-of-type(1)",
+          "role": "sans",
+          "actual_families": [
+            "Scientific Sans Print Text"
+          ]
+        },
+        {
+          "text": " / ",
+          "path": "footer:nth-of-type(1) > span:nth-of-type(1)",
+          "role": "sans",
+          "actual_families": [
+            "Scientific Sans Print Text"
+          ]
+        },
+        {
+          "text": "45",
+          "path": "footer:nth-of-type(1) > span:nth-of-type(1)",
+          "role": "sans",
+          "actual_families": [
+            "Scientific Sans Print Text"
+          ]
+        }
+      ]
+    },
+    "font_assets_equal_to_base": true,
+    "typography_equal_to_base": true,
+    "literal_roles_equal_to_base": true,
+    "visible_lines_equal_to_base": true,
+    "speech_equal_to_base": true,
+    "speech_sha256": "cd756a8cf51e182d64fcd0929ccc86cead36878e86898d72f7aeaf2cd1e67acb",
+    "current_speech": "Boscariol e colaboradoras propõem combinar modelos de linguagem e grafos para organizar informações e apoiar consultas na gestão de ativos construídos [Boscariol et al., 2024]. Iranmanesh e colaboradoras recuperam propriedades e relações de modelos digitais de edificações por perguntas em linguagem natural [Iranmanesh et al., 2025]. Nosso recorte é outro: usar a estrutura de um catálogo de custos para fornecer opções às decisões intermediárias e recuperar serviços candidatos. Não compararemos os números desses estudos com os nossos.",
+    "current_no_overflow": true,
+    "current_no_independent_overlap": true,
+    "current_contrast_verified": true,
+    "hatch_endpoints": null
+  },
+  "current_measurement": {
+    "id": 9,
+    "title": "Grafos e modelos de linguagem: para qual tarefa?",
+    "image": {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-09.png",
+      "sha256": "829ed6fd68da3fcaee6c2faf0b8aaa7440785535bb57e6188ef6c648f832592a"
+    },
+    "pdf_image": {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-09.png",
+      "sha256": "a1f614f79d44f3af572904b7d4b8b48dd1c731fe2889741cb71cf3c87a24e344"
+    },
+    "notes": "Boscariol e colaboradoras propõem combinar modelos de linguagem e grafos para organizar informações e apoiar consultas na gestão de ativos construídos [Boscariol et al., 2024]. Iranmanesh e colaboradoras recuperam propriedades e relações de modelos digitais de edificações por perguntas em linguagem natural [Iranmanesh et al., 2025]. Nosso recorte é outro: usar a estrutura de um catálogo de custos para fornecer opções às decisões intermediárias e recuperar serviços candidatos. Não compararemos os números desses estudos com os nossos.",
+    "browser_receipt": {
+      "id": 9,
+      "title": "Grafos e modelos de linguagem: para qual tarefa?",
+      "width": 1600,
+      "height": 900,
+      "pendingLayout": false,
+      "text": "ENIAC · Vinculação de serviços SINAPI\nTRABALHOS RELACIONADOS\nGrafos e modelos de linguagem: para qual tarefa?\n\nGestão de informações de ativos construídos: proposta com grafos e modelos de linguagem [Boscariol et al., 2024].\n\nConsulta a propriedades e relações de modelos de edificações [Iranmanesh et al., 2025].\n\nNosso recorte: opções do catálogo nas decisões e na recuperação de serviços.\n\nComparação de tarefas, não de desempenho entre estudos.\n\n09 / 45",
+      "overflow": [],
+      "fonts": [
+        {
+          "text": "Grafos e modelos de linguagem: para qual tarefa?",
+          "px": 66,
+          "effective_canvas_px": 66,
+          "family": "Inter, Arial, sans-serif"
+        },
+        {
+          "text": "Gestão de informações de ativos construídos: proposta com grafos e modelos de li",
+          "px": 26,
+          "effective_canvas_px": 26,
+          "family": "Inter, Arial, sans-serif"
+        },
+        {
+          "text": "Consulta a propriedades e relações de modelos de edificações [Iranmanesh et al.,",
+          "px": 26,
+          "effective_canvas_px": 26,
+          "family": "Inter, Arial, sans-serif"
+        },
+        {
+          "text": "Comparação de tarefas, não de desempenho entre estudos.",
+          "px": 18,
+          "effective_canvas_px": 18,
+          "family": "Inter, Arial, sans-serif"
+        }
+      ],
+      "images": [],
+      "interLoaded": true,
+      "monoLoaded": true,
+      "overlaps": [],
+      "same_block_line_intersections": [],
+      "overlap_coordinate_unit": "logical_canvas_px",
+      "text_runs": [
+        {
+          "text": "ENIAC",
+          "kind": "html_line_box",
+          "block_id": "B0001",
+          "block_path": "div:nth-of-type(1) > span:nth-of-type(1)",
+          "node_path": "div:nth-of-type(1) > span:nth-of-type(1)",
+          "box": {
+            "left": 109,
+            "right": 168.859375,
+            "top": 26.8125,
+            "bottom": 47.8125,
+            "width": 59.859375,
+            "height": 21
+          }
+        },
+        {
+          "text": "· Vinculação de serviços SINAPI",
+          "kind": "html_line_box",
+          "block_id": "B0001",
+          "block_path": "div:nth-of-type(1) > span:nth-of-type(1)",
+          "node_path": "div:nth-of-type(1) > span:nth-of-type(1) > b:nth-of-type(1)",
+          "box": {
+            "left": 168.859375,
+            "right": 443.6875,
+            "top": 26.8125,
+            "bottom": 47.8125,
+            "width": 274.828125,
+            "height": 21
+          }
+        },
+        {
+          "text": "TRABALHOS RELACIONADOS",
+          "kind": "html_line_box",
+          "block_id": "B0002",
+          "block_path": "div:nth-of-type(1) > span:nth-of-type(2)",
+          "node_path": "div:nth-of-type(1) > span:nth-of-type(2)",
+          "box": {
+            "left": 1295.21875,
+            "right": 1544,
+            "top": 27.75,
+            "bottom": 46.75,
+            "width": 248.78125,
+            "height": 19
+          }
+        },
+        {
+          "text": "Grafos e modelos de linguagem: para",
+          "kind": "html_line_box",
+          "block_id": "B0003",
+          "block_path": "h1:nth-of-type(1)",
+          "node_path": "h1:nth-of-type(1)",
+          "box": {
+            "left": 56,
+            "right": 1117.4375,
+            "top": 83,
+            "bottom": 163,
+            "width": 1061.4375,
+            "height": 80
+          }
+        },
+        {
+          "text": "qual tarefa?",
+          "kind": "html_line_box",
+          "block_id": "B0003",
+          "block_path": "h1:nth-of-type(1)",
+          "node_path": "h1:nth-of-type(1) > em:nth-of-type(1)",
+          "box": {
+            "left": 1117.4375,
+            "right": 1457.921875,
+            "top": 83,
+            "bottom": 163,
+            "width": 340.484375,
+            "height": 80
+          }
+        },
+        {
+          "text": "Gestão de informações de ativos construídos: proposta com grafos e modelos de linguagem [Boscariol et al., 2024].",
+          "kind": "html_line_box",
+          "block_id": "B0004",
+          "block_path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+          "node_path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+          "box": {
+            "left": 83,
+            "right": 646.875,
+            "top": 210.953125,
+            "bottom": 241.953125,
+            "width": 563.875,
+            "height": 31
+          }
+        },
+        {
+          "text": "Gestão de informações de ativos construídos: proposta com grafos e modelos de linguagem [Boscariol et al., 2024].",
+          "kind": "html_line_box",
+          "block_id": "B0004",
+          "block_path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+          "node_path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+          "box": {
+            "left": 83,
+            "right": 646.984375,
+            "top": 247.34375,
+            "bottom": 278.34375,
+            "width": 563.984375,
+            "height": 31
+          }
+        },
+        {
+          "text": "Gestão de informações de ativos construídos: proposta com grafos e modelos de linguagem [Boscariol et al., 2024].",
+          "kind": "html_line_box",
+          "block_id": "B0004",
+          "block_path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+          "node_path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+          "box": {
+            "left": 83,
+            "right": 369.703125,
+            "top": 283.734375,
+            "bottom": 314.734375,
+            "width": 286.703125,
+            "height": 31
+          }
+        },
+        {
+          "text": "Consulta a propriedades e relações de modelos de edificações [Iranmanesh et al., 2025].",
+          "kind": "html_line_box",
+          "block_id": "B0005",
+          "block_path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1)",
+          "node_path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1)",
+          "box": {
+            "left": 841,
+            "right": 1466.453125,
+            "top": 210.953125,
+            "bottom": 241.953125,
+            "width": 625.453125,
+            "height": 31
+          }
+        },
+        {
+          "text": "Consulta a propriedades e relações de modelos de edificações [Iranmanesh et al., 2025].",
+          "kind": "html_line_box",
+          "block_id": "B0005",
+          "block_path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1)",
+          "node_path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1)",
+          "box": {
+            "left": 841,
+            "right": 1305.84375,
+            "top": 247.34375,
+            "bottom": 278.34375,
+            "width": 464.84375,
+            "height": 31
+          }
+        },
+        {
+          "text": "Nosso recorte: opções do catálogo nas decisões e na recuperação de serviços.",
+          "kind": "html_line_box",
+          "block_id": "B0006",
+          "block_path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+          "node_path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+          "box": {
+            "left": 87,
+            "right": 1143.328125,
+            "top": 722.90625,
+            "bottom": 756.90625,
+            "width": 1056.328125,
+            "height": 34
+          }
+        },
+        {
+          "text": "Comparação de tarefas, não de desempenho entre estudos.",
+          "kind": "html_line_box",
+          "block_id": "B0007",
+          "block_path": "div:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(1)",
+          "node_path": "div:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(1)",
+          "box": {
+            "left": 56,
+            "right": 567.375,
+            "top": 800.703125,
+            "bottom": 821.703125,
+            "width": 511.375,
+            "height": 21
+          }
+        },
+        {
+          "text": "09",
+          "kind": "html_line_box",
+          "block_id": "B0008",
+          "block_path": "footer:nth-of-type(1) > span:nth-of-type(1)",
+          "node_path": "footer:nth-of-type(1) > span:nth-of-type(1)",
+          "box": {
+            "left": 1484.640625,
+            "right": 1506.6875,
+            "top": 855.75,
+            "bottom": 875.75,
+            "width": 22.046875,
+            "height": 20
+          }
+        },
+        {
+          "text": "/",
+          "kind": "html_line_box",
+          "block_id": "B0008",
+          "block_path": "footer:nth-of-type(1) > span:nth-of-type(1)",
+          "node_path": "footer:nth-of-type(1) > span:nth-of-type(1)",
+          "box": {
+            "left": 1506.6875,
+            "right": 1521.953125,
+            "top": 855.75,
+            "bottom": 875.75,
+            "width": 15.265625,
+            "height": 20
+          }
+        },
+        {
+          "text": "45",
+          "kind": "html_line_box",
+          "block_id": "B0008",
+          "block_path": "footer:nth-of-type(1) > span:nth-of-type(1)",
+          "node_path": "footer:nth-of-type(1) > span:nth-of-type(1)",
+          "box": {
+            "left": 1521.953125,
+            "right": 1544,
+            "top": 855.75,
+            "bottom": 875.75,
+            "width": 22.046875,
+            "height": 20
+          }
+        }
+      ],
+      "image": {
+        "path": "render/slide-09.png",
+        "sha256": "829ed6fd68da3fcaee6c2faf0b8aaa7440785535bb57e6188ef6c648f832592a"
+      },
+      "speaker_notes": {
+        "verified": true,
+        "canonical_sha256": "cd756a8cf51e182d64fcd0929ccc86cead36878e86898d72f7aeaf2cd1e67acb",
+        "actual_sha256": "cd756a8cf51e182d64fcd0929ccc86cead36878e86898d72f7aeaf2cd1e67acb",
+        "paragraphs": 1
+      }
+    },
+    "pdf_page": {
+      "page": 9,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 15,
+      "vector_path_operators": 1426,
+      "id": 9,
+      "title": "Grafos e modelos de linguagem: para qual tarefa?",
+      "characters": 653,
+      "title_found": true,
+      "text_sha256": "6995cefbc2f45f686e3b0cc962a320fe9d47587bd4910cdce9708946a1685883"
+    },
+    "media": {
+      "screen": {
+        "layout": {
+          "slide": 9,
+          "scale": 1,
+          "logical_canvas": {
+            "width": 1600,
+            "height": 900
+          },
+          "nodes": [
+            {
+              "id": "N000341",
+              "parent_id": "N000340",
+              "block_id": "N000340",
+              "path": "div:nth-of-type(1) > span:nth-of-type(1)",
+              "child_text_index": 1,
+              "text": "ENIAC ",
+              "visible": true,
+              "kind": "html",
+              "box": {
+                "x": 109,
+                "y": 26.8125,
+                "width": 59.859375,
+                "height": 21
+              },
+              "fragments": [
+                {
+                  "start": 0,
+                  "end": 6,
+                  "text": "ENIAC ",
+                  "box": {
+                    "x": 109,
+                    "y": 26.8125,
+                    "width": 59.859375,
+                    "height": 21
+                  }
+                }
+              ],
+              "css": {
+                "family": "Inter, Arial, sans-serif",
+                "size": 18,
+                "weight": "650",
+                "style": "normal",
+                "line_height": "23.4px",
+                "optical_sizing": "none",
+                "variation_settings": "\"opsz\" 14"
+              }
+            },
+            {
+              "id": "N000344",
+              "parent_id": "N000345",
+              "block_id": "N000340",
+              "path": "div:nth-of-type(1) > span:nth-of-type(1) > b:nth-of-type(1)",
+              "child_text_index": 0,
+              "text": "· Vinculação de serviços SINAPI",
+              "visible": true,
+              "kind": "html",
+              "box": {
+                "x": 168.859375,
+                "y": 26.8125,
+                "width": 274.828125,
+                "height": 21
+              },
+              "fragments": [
+                {
+                  "start": 0,
+                  "end": 31,
+                  "text": "· Vinculação de serviços SINAPI",
+                  "box": {
+                    "x": 168.859375,
+                    "y": 26.8125,
+                    "width": 274.828125,
+                    "height": 21
+                  }
+                }
+              ],
+              "css": {
+                "family": "Inter, Arial, sans-serif",
+                "size": 18,
+                "weight": "500",
+                "style": "normal",
+                "line_height": "23.4px",
+                "optical_sizing": "none",
+                "variation_settings": "\"opsz\" 14"
+              }
+            },
+            {
+              "id": "N000347",
+              "parent_id": "N000346",
+              "block_id": "N000346",
+              "path": "div:nth-of-type(1) > span:nth-of-type(2)",
+              "child_text_index": 0,
+              "text": "TRABALHOS RELACIONADOS",
+              "visible": true,
+              "kind": "html",
+              "box": {
+                "x": 1295.21875,
+                "y": 27.75,
+                "width": 248.78125,
+                "height": 19
+              },
+              "fragments": [
+                {
+                  "start": 0,
+                  "end": 22,
+                  "text": "TRABALHOS RELACIONADOS",
+                  "box": {
+                    "x": 1295.21875,
+                    "y": 27.75,
+                    "width": 248.78125,
+                    "height": 19
+                  }
+                }
+              ],
+              "css": {
+                "family": "Inter, Arial, sans-serif",
+                "size": 15,
+                "weight": "650",
+                "style": "normal",
+                "line_height": "19.5px",
+                "optical_sizing": "none",
+                "variation_settings": "\"opsz\" 14"
+              }
+            },
+            {
+              "id": "N000349",
+              "parent_id": "N000348",
+              "block_id": "N000348",
+              "path": "h1:nth-of-type(1)",
+              "child_text_index": 0,
+              "text": "Grafos e modelos de linguagem: para ",
+              "visible": true,
+              "kind": "html",
+              "box": {
+                "x": 56,
+                "y": 83,
+                "width": 1061.4375,
+                "height": 80
+              },
+              "fragments": [
+                {
+                  "start": 0,
+                  "end": 36,
+                  "text": "Grafos e modelos de linguagem: para ",
+                  "box": {
+                    "x": 56,
+                    "y": 83,
+                    "width": 1061.4375,
+                    "height": 80
+                  }
+                }
+              ],
+              "css": {
+                "family": "Inter, Arial, sans-serif",
+                "size": 66,
+                "weight": "750",
+                "style": "normal",
+                "line_height": "69.96px",
+                "optical_sizing": "none",
+                "variation_settings": "\"opsz\" 32"
+              }
+            },
+            {
+              "id": "N000350",
+              "parent_id": "N000351",
+              "block_id": "N000348",
+              "path": "h1:nth-of-type(1) > em:nth-of-type(1)",
+              "child_text_index": 0,
+              "text": "qual tarefa?",
+              "visible": true,
+              "kind": "html",
+              "box": {
+                "x": 1117.4375,
+                "y": 83,
+                "width": 340.484375,
+                "height": 80
+              },
+              "fragments": [
+                {
+                  "start": 0,
+                  "end": 12,
+                  "text": "qual tarefa?",
+                  "box": {
+                    "x": 1117.4375,
+                    "y": 83,
+                    "width": 340.484375,
+                    "height": 80
+                  }
+                }
+              ],
+              "css": {
+                "family": "Inter, Arial, sans-serif",
+                "size": 66,
+                "weight": "750",
+                "style": "normal",
+                "line_height": "69.96px",
+                "optical_sizing": "none",
+                "variation_settings": "\"opsz\" 32"
+              }
+            },
+            {
+              "id": "N000353",
+              "parent_id": "N000352",
+              "block_id": "N000352",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+              "child_text_index": 0,
+              "text": "Gestão de informações de ativos construídos: proposta com grafos e modelos de linguagem [Boscariol et al., 2024].",
+              "visible": true,
+              "kind": "html",
+              "box": {
+                "x": 83,
+                "y": 210.953125,
+                "width": 563.984375,
+                "height": 103.78125
+              },
+              "fragments": [
+                {
+                  "start": 0,
+                  "end": 44,
+                  "text": "Gestão de informações de ativos construídos:",
+                  "box": {
+                    "x": 83,
+                    "y": 210.953125,
+                    "width": 563.875,
+                    "height": 31
+                  }
+                },
+                {
+                  "start": 45,
+                  "end": 87,
+                  "text": "proposta com grafos e modelos de linguagem",
+                  "box": {
+                    "x": 83,
+                    "y": 247.34375,
+                    "width": 563.984375,
+                    "height": 31
+                  }
+                },
+                {
+                  "start": 88,
+                  "end": 113,
+                  "text": "[Boscariol et al., 2024].",
+                  "box": {
+                    "x": 83,
+                    "y": 283.734375,
+                    "width": 286.703125,
+                    "height": 31
+                  }
+                }
+              ],
+              "css": {
+                "family": "Inter, Arial, sans-serif",
+                "size": 26,
+                "weight": "400",
+                "style": "normal",
+                "line_height": "36.4px",
+                "optical_sizing": "none",
+                "variation_settings": "\"opsz\" 14"
+              }
+            },
+            {
+              "id": "N000359",
+              "parent_id": "N000358",
+              "block_id": "N000358",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1)",
+              "child_text_index": 0,
+              "text": "Consulta a propriedades e relações de modelos de edificações [Iranmanesh et al., 2025].",
+              "visible": true,
+              "kind": "html",
+              "box": {
+                "x": 841,
+                "y": 210.953125,
+                "width": 625.453125,
+                "height": 67.390625
+              },
+              "fragments": [
+                {
+                  "start": 0,
+                  "end": 48,
+                  "text": "Consulta a propriedades e relações de modelos de",
+                  "box": {
+                    "x": 841,
+                    "y": 210.953125,
+                    "width": 625.453125,
+                    "height": 31
+                  }
+                },
+                {
+                  "start": 49,
+                  "end": 87,
+                  "text": "edificações [Iranmanesh et al., 2025].",
+                  "box": {
+                    "x": 841,
+                    "y": 247.34375,
+                    "width": 464.84375,
+                    "height": 31
+                  }
+                }
+              ],
+              "css": {
+                "family": "Inter, Arial, sans-serif",
+                "size": 26,
+                "weight": "400",
+                "style": "normal",
+                "line_height": "36.4px",
+                "optical_sizing": "none",
+                "variation_settings": "\"opsz\" 14"
+              }
+            },
+            {
+              "id": "N000362",
+              "parent_id": "N000361",
+              "block_id": "N000361",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+              "child_text_index": 0,
+              "text": "Nosso recorte: opções do catálogo nas decisões e na recuperação de serviços.",
+              "visible": true,
+              "kind": "html",
+              "box": {
+                "x": 87,
+                "y": 722.90625,
+                "width": 1056.328125,
+                "height": 34
+              },
+              "fragments": [
+                {
+                  "start": 0,
+                  "end": 76,
+                  "text": "Nosso recorte: opções do catálogo nas decisões e na recuperação de serviços.",
+                  "box": {
+                    "x": 87,
+                    "y": 722.90625,
+                    "width": 1056.328125,
+                    "height": 34
+                  }
+                }
+              ],
+              "css": {
+                "family": "Inter, Arial, sans-serif",
+                "size": 28,
+                "weight": "400",
+                "style": "normal",
+                "line_height": "37.8px",
+                "optical_sizing": "none",
+                "variation_settings": "\"opsz\" 14"
+              }
+            },
+            {
+              "id": "N000364",
+              "parent_id": "N000363",
+              "block_id": "N000363",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(1)",
+              "child_text_index": 0,
+              "text": "Comparação de tarefas, não de desempenho entre estudos.",
+              "visible": true,
+              "kind": "html",
+              "box": {
+                "x": 56,
+                "y": 800.703125,
+                "width": 511.375,
+                "height": 21
+              },
+              "fragments": [
+                {
+                  "start": 0,
+                  "end": 55,
+                  "text": "Comparação de tarefas, não de desempenho entre estudos.",
+                  "box": {
+                    "x": 56,
+                    "y": 800.703125,
+                    "width": 511.375,
+                    "height": 21
+                  }
+                }
+              ],
+              "css": {
+                "family": "Inter, Arial, sans-serif",
+                "size": 18,
+                "weight": "400",
+                "style": "normal",
+                "line_height": "24.3px",
+                "optical_sizing": "none",
+                "variation_settings": "\"opsz\" 14"
+              }
+            },
+            {
+              "id": "N000366",
+              "parent_id": "N000365",
+              "block_id": "N000365",
+              "path": "footer:nth-of-type(1) > span:nth-of-type(1)",
+              "child_text_index": 0,
+              "text": "09",
+              "visible": true,
+              "kind": "html",
+              "box": {
+                "x": 1484.640625,
+                "y": 855.75,
+                "width": 22.046875,
+                "height": 20
+              },
+              "fragments": [
+                {
+                  "start": 0,
+                  "end": 2,
+                  "text": "09",
+                  "box": {
+                    "x": 1484.640625,
+                    "y": 855.75,
+                    "width": 22.046875,
+                    "height": 20
+                  }
+                }
+              ],
+              "css": {
+                "family": "Inter, Arial, sans-serif",
+                "size": 17,
+                "weight": "400",
+                "style": "normal",
+                "line_height": "21.25px",
+                "optical_sizing": "none",
+                "variation_settings": "\"opsz\" 14"
+              }
+            },
+            {
+              "id": "N000368",
+              "parent_id": "N000365",
+              "block_id": "N000365",
+              "path": "footer:nth-of-type(1) > span:nth-of-type(1)",
+              "child_text_index": 1,
+              "text": " / ",
+              "visible": true,
+              "kind": "html",
+              "box": {
+                "x": 1506.6875,
+                "y": 855.75,
+                "width": 15.265625,
+                "height": 20
+              },
+              "fragments": [
+                {
+                  "start": 0,
+                  "end": 3,
+                  "text": " / ",
+                  "box": {
+                    "x": 1506.6875,
+                    "y": 855.75,
+                    "width": 15.265625,
+                    "height": 20
+                  }
+                }
+              ],
+              "css": {
+                "family": "Inter, Arial, sans-serif",
+                "size": 17,
+                "weight": "400",
+                "style": "normal",
+                "line_height": "21.25px",
+                "optical_sizing": "none",
+                "variation_settings": "\"opsz\" 14"
+              }
+            },
+            {
+              "id": "N000369",
+              "parent_id": "N000365",
+              "block_id": "N000365",
+              "path": "footer:nth-of-type(1) > span:nth-of-type(1)",
+              "child_text_index": 2,
+              "text": "45",
+              "visible": true,
+              "kind": "html",
+              "box": {
+                "x": 1521.953125,
+                "y": 855.75,
+                "width": 22.046875,
+                "height": 20
+              },
+              "fragments": [
+                {
+                  "start": 0,
+                  "end": 2,
+                  "text": "45",
+                  "box": {
+                    "x": 1521.953125,
+                    "y": 855.75,
+                    "width": 22.046875,
+                    "height": 20
+                  }
+                }
+              ],
+              "css": {
+                "family": "Inter, Arial, sans-serif",
+                "size": 17,
+                "weight": "400",
+                "style": "normal",
+                "line_height": "21.25px",
+                "optical_sizing": "none",
+                "variation_settings": "\"opsz\" 14"
+              }
+            }
+          ],
+          "blocks": [
+            {
+              "id": "N000340",
+              "path": "div:nth-of-type(1) > span:nth-of-type(1)",
+              "kind": "html_css_layout_box",
+              "box": {
+                "x": 56,
+                "y": 25.8125,
+                "width": 387.6875,
+                "height": 23.390625
+              },
+              "text_ids": [
+                "N000341",
+                "N000344"
+              ]
+            },
+            {
+              "id": "N000346",
+              "path": "div:nth-of-type(1) > span:nth-of-type(2)",
+              "kind": "html_css_layout_box",
+              "box": {
+                "x": 1295.21875,
+                "y": 27.75,
+                "width": 248.78125,
+                "height": 19.5
+              },
+              "text_ids": [
+                "N000347"
+              ]
+            },
+            {
+              "id": "N000348",
+              "path": "h1:nth-of-type(1)",
+              "kind": "html_css_layout_box",
+              "box": {
+                "x": 56,
+                "y": 89,
+                "width": 1488,
+                "height": 69.953125
+              },
+              "text_ids": [
+                "N000349",
+                "N000350"
+              ]
+            },
+            {
+              "id": "N000352",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+              "kind": "html_css_layout_box",
+              "box": {
+                "x": 83,
+                "y": 208.953125,
+                "width": 676,
+                "height": 109.171875
+              },
+              "text_ids": [
+                "N000353"
+              ]
+            },
+            {
+              "id": "N000358",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1)",
+              "kind": "html_css_layout_box",
+              "box": {
+                "x": 841,
+                "y": 208.953125,
+                "width": 676,
+                "height": 72.78125
+              },
+              "text_ids": [
+                "N000359"
+              ]
+            },
+            {
+              "id": "N000361",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+              "kind": "html_css_layout_box",
+              "box": {
+                "x": 56,
+                "y": 703.90625,
+                "width": 1488,
+                "height": 73.796875
+              },
+              "text_ids": [
+                "N000362"
+              ]
+            },
+            {
+              "id": "N000363",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(1)",
+              "kind": "html_css_layout_box",
+              "box": {
+                "x": 56,
+                "y": 799.703125,
+                "width": 1488,
+                "height": 24.296875
+              },
+              "text_ids": [
+                "N000364"
+              ]
+            },
+            {
+              "id": "N000365",
+              "path": "footer:nth-of-type(1) > span:nth-of-type(1)",
+              "kind": "html_css_layout_box",
+              "box": {
+                "x": 1484.640625,
+                "y": 855.75,
+                "width": 59.359375,
+                "height": 21.25
+              },
+              "text_ids": [
+                "N000366",
+                "N000368",
+                "N000369"
+              ]
+            }
+          ],
+          "positioning": [
+            {
+              "id": "N000340",
+              "path": "div:nth-of-type(1) > span:nth-of-type(1)",
+              "css": {
+                "display": "block",
+                "position": "static",
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "transform": "none",
+                "translate": "none",
+                "rotate": "none",
+                "scale": "none",
+                "vertical-align": "baseline",
+                "text-align": "start",
+                "direction": "ltr",
+                "writing-mode": "horizontal-tb",
+                "text-orientation": "mixed",
+                "text-indent": "0px",
+                "justify-content": "normal",
+                "align-items": "normal",
+                "align-content": "normal",
+                "align-self": "auto",
+                "order": "0",
+                "gap": "normal",
+                "column-gap": "normal",
+                "row-gap": "normal",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px",
+                "padding-top": "0px",
+                "padding-right": "0px",
+                "padding-bottom": "0px",
+                "padding-left": "0px",
+                "letter-spacing": "normal",
+                "word-spacing": "0px",
+                "x": "0px",
+                "y": "0px",
+                "text-anchor": "start",
+                "dominant-baseline": "auto",
+                "alignment-baseline": "auto"
+              },
+              "typed_instruction_properties": [
+                "top",
+                "right",
+                "bottom",
+                "left",
+                "margin-top",
+                "margin-right",
+                "margin-bottom",
+                "margin-left"
+              ],
+              "used_css": {
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px"
+              },
+              "svg_attributes": null
+            },
+            {
+              "id": "N000342",
+              "path": "div:nth-of-type(1)",
+              "css": {
+                "display": "flex",
+                "position": "static",
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "transform": "none",
+                "translate": "none",
+                "rotate": "none",
+                "scale": "none",
+                "vertical-align": "baseline",
+                "text-align": "start",
+                "direction": "ltr",
+                "writing-mode": "horizontal-tb",
+                "text-orientation": "mixed",
+                "text-indent": "0px",
+                "justify-content": "space-between",
+                "align-items": "center",
+                "align-content": "normal",
+                "align-self": "auto",
+                "order": "0",
+                "gap": "normal",
+                "column-gap": "normal",
+                "row-gap": "normal",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px",
+                "padding-top": "0px",
+                "padding-right": "0px",
+                "padding-bottom": "16px",
+                "padding-left": "0px",
+                "letter-spacing": "normal",
+                "word-spacing": "0px",
+                "x": "0px",
+                "y": "0px",
+                "text-anchor": "start",
+                "dominant-baseline": "auto",
+                "alignment-baseline": "auto"
+              },
+              "typed_instruction_properties": [
+                "top",
+                "right",
+                "bottom",
+                "left",
+                "margin-top",
+                "margin-right",
+                "margin-bottom",
+                "margin-left"
+              ],
+              "used_css": {
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px"
+              },
+              "svg_attributes": null
+            },
+            {
+              "id": "N000343",
+              "path": "",
+              "css": {
+                "display": "flex",
+                "position": "relative",
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "transform": "none",
+                "translate": "none",
+                "rotate": "none",
+                "scale": "none",
+                "vertical-align": "baseline",
+                "text-align": "start",
+                "direction": "ltr",
+                "writing-mode": "horizontal-tb",
+                "text-orientation": "mixed",
+                "text-indent": "0px",
+                "justify-content": "normal",
+                "align-items": "normal",
+                "align-content": "normal",
+                "align-self": "auto",
+                "order": "0",
+                "gap": "normal",
+                "column-gap": "normal",
+                "row-gap": "normal",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px",
+                "padding-top": "28px",
+                "padding-right": "56px",
+                "padding-bottom": "76px",
+                "padding-left": "56px",
+                "letter-spacing": "normal",
+                "word-spacing": "0px",
+                "x": "0px",
+                "y": "0px",
+                "text-anchor": "start",
+                "dominant-baseline": "auto",
+                "alignment-baseline": "auto"
+              },
+              "typed_instruction_properties": [
+                "top",
+                "right",
+                "bottom",
+                "left",
+                "margin-top",
+                "margin-right",
+                "margin-bottom",
+                "margin-left"
+              ],
+              "used_css": {
+                "top": "0px",
+                "right": "0px",
+                "bottom": "0px",
+                "left": "0px",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px"
+              },
+              "svg_attributes": null
+            },
+            {
+              "id": "N000345",
+              "path": "div:nth-of-type(1) > span:nth-of-type(1) > b:nth-of-type(1)",
+              "css": {
+                "display": "inline",
+                "position": "static",
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "transform": "none",
+                "translate": "none",
+                "rotate": "none",
+                "scale": "none",
+                "vertical-align": "baseline",
+                "text-align": "start",
+                "direction": "ltr",
+                "writing-mode": "horizontal-tb",
+                "text-orientation": "mixed",
+                "text-indent": "0px",
+                "justify-content": "normal",
+                "align-items": "normal",
+                "align-content": "normal",
+                "align-self": "auto",
+                "order": "0",
+                "gap": "normal",
+                "column-gap": "normal",
+                "row-gap": "normal",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px",
+                "padding-top": "0px",
+                "padding-right": "0px",
+                "padding-bottom": "0px",
+                "padding-left": "0px",
+                "letter-spacing": "normal",
+                "word-spacing": "0px",
+                "x": "0px",
+                "y": "0px",
+                "text-anchor": "start",
+                "dominant-baseline": "auto",
+                "alignment-baseline": "auto"
+              },
+              "typed_instruction_properties": [
+                "top",
+                "right",
+                "bottom",
+                "left",
+                "margin-top",
+                "margin-right",
+                "margin-bottom",
+                "margin-left"
+              ],
+              "used_css": {
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px"
+              },
+              "svg_attributes": null
+            },
+            {
+              "id": "N000346",
+              "path": "div:nth-of-type(1) > span:nth-of-type(2)",
+              "css": {
+                "display": "block",
+                "position": "static",
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "transform": "none",
+                "translate": "none",
+                "rotate": "none",
+                "scale": "none",
+                "vertical-align": "baseline",
+                "text-align": "start",
+                "direction": "ltr",
+                "writing-mode": "horizontal-tb",
+                "text-orientation": "mixed",
+                "text-indent": "0px",
+                "justify-content": "normal",
+                "align-items": "normal",
+                "align-content": "normal",
+                "align-self": "auto",
+                "order": "0",
+                "gap": "normal",
+                "column-gap": "normal",
+                "row-gap": "normal",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px",
+                "padding-top": "0px",
+                "padding-right": "0px",
+                "padding-bottom": "0px",
+                "padding-left": "0px",
+                "letter-spacing": "1.5px",
+                "word-spacing": "0px",
+                "x": "0px",
+                "y": "0px",
+                "text-anchor": "start",
+                "dominant-baseline": "auto",
+                "alignment-baseline": "auto"
+              },
+              "typed_instruction_properties": [
+                "top",
+                "right",
+                "bottom",
+                "left",
+                "margin-top",
+                "margin-right",
+                "margin-bottom",
+                "margin-left"
+              ],
+              "used_css": {
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px"
+              },
+              "svg_attributes": null
+            },
+            {
+              "id": "N000348",
+              "path": "h1:nth-of-type(1)",
+              "css": {
+                "display": "block",
+                "position": "static",
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "transform": "none",
+                "translate": "none",
+                "rotate": "none",
+                "scale": "none",
+                "vertical-align": "baseline",
+                "text-align": "start",
+                "direction": "ltr",
+                "writing-mode": "horizontal-tb",
+                "text-orientation": "mixed",
+                "text-indent": "0px",
+                "justify-content": "normal",
+                "align-items": "normal",
+                "align-content": "normal",
+                "align-self": "auto",
+                "order": "0",
+                "gap": "normal",
+                "column-gap": "normal",
+                "row-gap": "normal",
+                "margin-top": "25px",
+                "margin-right": "0px",
+                "margin-bottom": "23px",
+                "margin-left": "0px",
+                "padding-top": "0px",
+                "padding-right": "0px",
+                "padding-bottom": "0px",
+                "padding-left": "0px",
+                "letter-spacing": "-2.5px",
+                "word-spacing": "0px",
+                "x": "0px",
+                "y": "0px",
+                "text-anchor": "start",
+                "dominant-baseline": "auto",
+                "alignment-baseline": "auto"
+              },
+              "typed_instruction_properties": [
+                "top",
+                "right",
+                "bottom",
+                "left",
+                "margin-top",
+                "margin-right",
+                "margin-bottom",
+                "margin-left"
+              ],
+              "used_css": {
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "margin-top": "25px",
+                "margin-right": "0px",
+                "margin-bottom": "23px",
+                "margin-left": "0px"
+              },
+              "svg_attributes": null
+            },
+            {
+              "id": "N000351",
+              "path": "h1:nth-of-type(1) > em:nth-of-type(1)",
+              "css": {
+                "display": "inline",
+                "position": "static",
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "transform": "none",
+                "translate": "none",
+                "rotate": "none",
+                "scale": "none",
+                "vertical-align": "baseline",
+                "text-align": "start",
+                "direction": "ltr",
+                "writing-mode": "horizontal-tb",
+                "text-orientation": "mixed",
+                "text-indent": "0px",
+                "justify-content": "normal",
+                "align-items": "normal",
+                "align-content": "normal",
+                "align-self": "auto",
+                "order": "0",
+                "gap": "normal",
+                "column-gap": "normal",
+                "row-gap": "normal",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px",
+                "padding-top": "0px",
+                "padding-right": "0px",
+                "padding-bottom": "0px",
+                "padding-left": "0px",
+                "letter-spacing": "-2.5px",
+                "word-spacing": "0px",
+                "x": "0px",
+                "y": "0px",
+                "text-anchor": "start",
+                "dominant-baseline": "auto",
+                "alignment-baseline": "auto"
+              },
+              "typed_instruction_properties": [
+                "top",
+                "right",
+                "bottom",
+                "left",
+                "margin-top",
+                "margin-right",
+                "margin-bottom",
+                "margin-left"
+              ],
+              "used_css": {
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px"
+              },
+              "svg_attributes": null
+            },
+            {
+              "id": "N000352",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+              "css": {
+                "display": "block",
+                "position": "static",
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "transform": "none",
+                "translate": "none",
+                "rotate": "none",
+                "scale": "none",
+                "vertical-align": "baseline",
+                "text-align": "start",
+                "direction": "ltr",
+                "writing-mode": "horizontal-tb",
+                "text-orientation": "mixed",
+                "text-indent": "0px",
+                "justify-content": "normal",
+                "align-items": "normal",
+                "align-content": "normal",
+                "align-self": "auto",
+                "order": "0",
+                "gap": "normal",
+                "column-gap": "normal",
+                "row-gap": "normal",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px",
+                "padding-top": "0px",
+                "padding-right": "0px",
+                "padding-bottom": "0px",
+                "padding-left": "0px",
+                "letter-spacing": "normal",
+                "word-spacing": "0px",
+                "x": "0px",
+                "y": "0px",
+                "text-anchor": "start",
+                "dominant-baseline": "auto",
+                "alignment-baseline": "auto"
+              },
+              "typed_instruction_properties": [
+                "top",
+                "right",
+                "bottom",
+                "left",
+                "margin-top",
+                "margin-right",
+                "margin-bottom",
+                "margin-left"
+              ],
+              "used_css": {
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px"
+              },
+              "svg_attributes": null
+            },
+            {
+              "id": "N000354",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1)",
+              "css": {
+                "display": "flex",
+                "position": "static",
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "transform": "none",
+                "translate": "none",
+                "rotate": "none",
+                "scale": "none",
+                "vertical-align": "baseline",
+                "text-align": "start",
+                "direction": "ltr",
+                "writing-mode": "horizontal-tb",
+                "text-orientation": "mixed",
+                "text-indent": "0px",
+                "justify-content": "normal",
+                "align-items": "normal",
+                "align-content": "normal",
+                "align-self": "auto",
+                "order": "0",
+                "gap": "normal",
+                "column-gap": "normal",
+                "row-gap": "normal",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px",
+                "padding-top": "26px",
+                "padding-right": "26px",
+                "padding-bottom": "26px",
+                "padding-left": "26px",
+                "letter-spacing": "normal",
+                "word-spacing": "0px",
+                "x": "0px",
+                "y": "0px",
+                "text-anchor": "start",
+                "dominant-baseline": "auto",
+                "alignment-baseline": "auto"
+              },
+              "typed_instruction_properties": [
+                "top",
+                "right",
+                "bottom",
+                "left",
+                "margin-top",
+                "margin-right",
+                "margin-bottom",
+                "margin-left"
+              ],
+              "used_css": {
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px"
+              },
+              "svg_attributes": null
+            },
+            {
+              "id": "N000355",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+              "css": {
+                "display": "grid",
+                "position": "static",
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "transform": "none",
+                "translate": "none",
+                "rotate": "none",
+                "scale": "none",
+                "vertical-align": "baseline",
+                "text-align": "start",
+                "direction": "ltr",
+                "writing-mode": "horizontal-tb",
+                "text-orientation": "mixed",
+                "text-indent": "0px",
+                "justify-content": "normal",
+                "align-items": "normal",
+                "align-content": "normal",
+                "align-self": "auto",
+                "order": "0",
+                "gap": "28px",
+                "column-gap": "28px",
+                "row-gap": "28px",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px",
+                "padding-top": "0px",
+                "padding-right": "0px",
+                "padding-bottom": "0px",
+                "padding-left": "0px",
+                "letter-spacing": "normal",
+                "word-spacing": "0px",
+                "x": "0px",
+                "y": "0px",
+                "text-anchor": "start",
+                "dominant-baseline": "auto",
+                "alignment-baseline": "auto"
+              },
+              "typed_instruction_properties": [
+                "top",
+                "right",
+                "bottom",
+                "left",
+                "margin-top",
+                "margin-right",
+                "margin-bottom",
+                "margin-left"
+              ],
+              "used_css": {
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px"
+              },
+              "svg_attributes": null
+            },
+            {
+              "id": "N000356",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1)",
+              "css": {
+                "display": "flex",
+                "position": "static",
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "transform": "none",
+                "translate": "none",
+                "rotate": "none",
+                "scale": "none",
+                "vertical-align": "baseline",
+                "text-align": "start",
+                "direction": "ltr",
+                "writing-mode": "horizontal-tb",
+                "text-orientation": "mixed",
+                "text-indent": "0px",
+                "justify-content": "normal",
+                "align-items": "normal",
+                "align-content": "normal",
+                "align-self": "auto",
+                "order": "0",
+                "gap": "22px",
+                "column-gap": "22px",
+                "row-gap": "22px",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px",
+                "padding-top": "0px",
+                "padding-right": "0px",
+                "padding-bottom": "0px",
+                "padding-left": "0px",
+                "letter-spacing": "normal",
+                "word-spacing": "0px",
+                "x": "0px",
+                "y": "0px",
+                "text-anchor": "start",
+                "dominant-baseline": "auto",
+                "alignment-baseline": "auto"
+              },
+              "typed_instruction_properties": [
+                "top",
+                "right",
+                "bottom",
+                "left",
+                "margin-top",
+                "margin-right",
+                "margin-bottom",
+                "margin-left"
+              ],
+              "used_css": {
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px"
+              },
+              "svg_attributes": null
+            },
+            {
+              "id": "N000357",
+              "path": "div:nth-of-type(2)",
+              "css": {
+                "display": "block",
+                "position": "static",
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "transform": "none",
+                "translate": "none",
+                "rotate": "none",
+                "scale": "none",
+                "vertical-align": "baseline",
+                "text-align": "start",
+                "direction": "ltr",
+                "writing-mode": "horizontal-tb",
+                "text-orientation": "mixed",
+                "text-indent": "0px",
+                "justify-content": "normal",
+                "align-items": "normal",
+                "align-content": "normal",
+                "align-self": "auto",
+                "order": "0",
+                "gap": "normal",
+                "column-gap": "normal",
+                "row-gap": "normal",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px",
+                "padding-top": "0px",
+                "padding-right": "0px",
+                "padding-bottom": "0px",
+                "padding-left": "0px",
+                "letter-spacing": "normal",
+                "word-spacing": "0px",
+                "x": "0px",
+                "y": "0px",
+                "text-anchor": "start",
+                "dominant-baseline": "auto",
+                "alignment-baseline": "auto"
+              },
+              "typed_instruction_properties": [
+                "top",
+                "right",
+                "bottom",
+                "left",
+                "margin-top",
+                "margin-right",
+                "margin-bottom",
+                "margin-left"
+              ],
+              "used_css": {
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px"
+              },
+              "svg_attributes": null
+            },
+            {
+              "id": "N000358",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1)",
+              "css": {
+                "display": "block",
+                "position": "static",
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "transform": "none",
+                "translate": "none",
+                "rotate": "none",
+                "scale": "none",
+                "vertical-align": "baseline",
+                "text-align": "start",
+                "direction": "ltr",
+                "writing-mode": "horizontal-tb",
+                "text-orientation": "mixed",
+                "text-indent": "0px",
+                "justify-content": "normal",
+                "align-items": "normal",
+                "align-content": "normal",
+                "align-self": "auto",
+                "order": "0",
+                "gap": "normal",
+                "column-gap": "normal",
+                "row-gap": "normal",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px",
+                "padding-top": "0px",
+                "padding-right": "0px",
+                "padding-bottom": "0px",
+                "padding-left": "0px",
+                "letter-spacing": "normal",
+                "word-spacing": "0px",
+                "x": "0px",
+                "y": "0px",
+                "text-anchor": "start",
+                "dominant-baseline": "auto",
+                "alignment-baseline": "auto"
+              },
+              "typed_instruction_properties": [
+                "top",
+                "right",
+                "bottom",
+                "left",
+                "margin-top",
+                "margin-right",
+                "margin-bottom",
+                "margin-left"
+              ],
+              "used_css": {
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px"
+              },
+              "svg_attributes": null
+            },
+            {
+              "id": "N000360",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2)",
+              "css": {
+                "display": "flex",
+                "position": "static",
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "transform": "none",
+                "translate": "none",
+                "rotate": "none",
+                "scale": "none",
+                "vertical-align": "baseline",
+                "text-align": "start",
+                "direction": "ltr",
+                "writing-mode": "horizontal-tb",
+                "text-orientation": "mixed",
+                "text-indent": "0px",
+                "justify-content": "normal",
+                "align-items": "normal",
+                "align-content": "normal",
+                "align-self": "auto",
+                "order": "0",
+                "gap": "normal",
+                "column-gap": "normal",
+                "row-gap": "normal",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px",
+                "padding-top": "26px",
+                "padding-right": "26px",
+                "padding-bottom": "26px",
+                "padding-left": "26px",
+                "letter-spacing": "normal",
+                "word-spacing": "0px",
+                "x": "0px",
+                "y": "0px",
+                "text-anchor": "start",
+                "dominant-baseline": "auto",
+                "alignment-baseline": "auto"
+              },
+              "typed_instruction_properties": [
+                "top",
+                "right",
+                "bottom",
+                "left",
+                "margin-top",
+                "margin-right",
+                "margin-bottom",
+                "margin-left"
+              ],
+              "used_css": {
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px"
+              },
+              "svg_attributes": null
+            },
+            {
+              "id": "N000361",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+              "css": {
+                "display": "block",
+                "position": "static",
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "transform": "none",
+                "translate": "none",
+                "rotate": "none",
+                "scale": "none",
+                "vertical-align": "baseline",
+                "text-align": "start",
+                "direction": "ltr",
+                "writing-mode": "horizontal-tb",
+                "text-orientation": "mixed",
+                "text-indent": "0px",
+                "justify-content": "normal",
+                "align-items": "normal",
+                "align-content": "normal",
+                "align-self": "auto",
+                "order": "0",
+                "gap": "normal",
+                "column-gap": "normal",
+                "row-gap": "normal",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px",
+                "padding-top": "18px",
+                "padding-right": "25px",
+                "padding-bottom": "18px",
+                "padding-left": "25px",
+                "letter-spacing": "normal",
+                "word-spacing": "0px",
+                "x": "0px",
+                "y": "0px",
+                "text-anchor": "start",
+                "dominant-baseline": "auto",
+                "alignment-baseline": "auto"
+              },
+              "typed_instruction_properties": [
+                "top",
+                "right",
+                "bottom",
+                "left",
+                "margin-top",
+                "margin-right",
+                "margin-bottom",
+                "margin-left"
+              ],
+              "used_css": {
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px"
+              },
+              "svg_attributes": null
+            },
+            {
+              "id": "N000363",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(1)",
+              "css": {
+                "display": "block",
+                "position": "static",
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "transform": "none",
+                "translate": "none",
+                "rotate": "none",
+                "scale": "none",
+                "vertical-align": "baseline",
+                "text-align": "start",
+                "direction": "ltr",
+                "writing-mode": "horizontal-tb",
+                "text-orientation": "mixed",
+                "text-indent": "0px",
+                "justify-content": "normal",
+                "align-items": "normal",
+                "align-content": "normal",
+                "align-self": "auto",
+                "order": "0",
+                "gap": "normal",
+                "column-gap": "normal",
+                "row-gap": "normal",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px",
+                "padding-top": "0px",
+                "padding-right": "0px",
+                "padding-bottom": "0px",
+                "padding-left": "0px",
+                "letter-spacing": "normal",
+                "word-spacing": "0px",
+                "x": "0px",
+                "y": "0px",
+                "text-anchor": "start",
+                "dominant-baseline": "auto",
+                "alignment-baseline": "auto"
+              },
+              "typed_instruction_properties": [
+                "top",
+                "right",
+                "bottom",
+                "left",
+                "margin-top",
+                "margin-right",
+                "margin-bottom",
+                "margin-left"
+              ],
+              "used_css": {
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px"
+              },
+              "svg_attributes": null
+            },
+            {
+              "id": "N000365",
+              "path": "footer:nth-of-type(1) > span:nth-of-type(1)",
+              "css": {
+                "display": "block",
+                "position": "static",
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "transform": "none",
+                "translate": "none",
+                "rotate": "none",
+                "scale": "none",
+                "vertical-align": "baseline",
+                "text-align": "start",
+                "direction": "ltr",
+                "writing-mode": "horizontal-tb",
+                "text-orientation": "mixed",
+                "text-indent": "0px",
+                "justify-content": "normal",
+                "align-items": "normal",
+                "align-content": "normal",
+                "align-self": "auto",
+                "order": "0",
+                "gap": "normal",
+                "column-gap": "normal",
+                "row-gap": "normal",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px",
+                "padding-top": "0px",
+                "padding-right": "0px",
+                "padding-bottom": "0px",
+                "padding-left": "0px",
+                "letter-spacing": "normal",
+                "word-spacing": "0px",
+                "x": "0px",
+                "y": "0px",
+                "text-anchor": "start",
+                "dominant-baseline": "auto",
+                "alignment-baseline": "auto"
+              },
+              "typed_instruction_properties": [
+                "top",
+                "right",
+                "bottom",
+                "left",
+                "margin-top",
+                "margin-right",
+                "margin-bottom",
+                "margin-left"
+              ],
+              "used_css": {
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px"
+              },
+              "svg_attributes": null
+            },
+            {
+              "id": "N000367",
+              "path": "footer:nth-of-type(1)",
+              "css": {
+                "display": "flex",
+                "position": "absolute",
+                "top": "auto",
+                "right": "56px",
+                "bottom": "23px",
+                "left": "56px",
+                "transform": "none",
+                "translate": "none",
+                "rotate": "none",
+                "scale": "none",
+                "vertical-align": "baseline",
+                "text-align": "start",
+                "direction": "ltr",
+                "writing-mode": "horizontal-tb",
+                "text-orientation": "mixed",
+                "text-indent": "0px",
+                "justify-content": "normal",
+                "align-items": "flex-start",
+                "align-content": "normal",
+                "align-self": "auto",
+                "order": "0",
+                "gap": "30px",
+                "column-gap": "30px",
+                "row-gap": "30px",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px",
+                "padding-top": "11px",
+                "padding-right": "0px",
+                "padding-bottom": "0px",
+                "padding-left": "0px",
+                "letter-spacing": "normal",
+                "word-spacing": "0px",
+                "x": "0px",
+                "y": "0px",
+                "text-anchor": "start",
+                "dominant-baseline": "auto",
+                "alignment-baseline": "auto"
+              },
+              "typed_instruction_properties": [
+                "top",
+                "right",
+                "bottom",
+                "left",
+                "margin-top",
+                "margin-right",
+                "margin-bottom",
+                "margin-left"
+              ],
+              "used_css": {
+                "top": "843.75px",
+                "right": "56px",
+                "bottom": "23px",
+                "left": "56px",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px"
+              },
+              "svg_attributes": null
+            }
+          ],
+          "font_elements": [
+            {
+              "id": "N000340",
+              "path": "div:nth-of-type(1) > span:nth-of-type(1)"
+            },
+            {
+              "id": "N000345",
+              "path": "div:nth-of-type(1) > span:nth-of-type(1) > b:nth-of-type(1)"
+            },
+            {
+              "id": "N000346",
+              "path": "div:nth-of-type(1) > span:nth-of-type(2)"
+            },
+            {
+              "id": "N000348",
+              "path": "h1:nth-of-type(1)"
+            },
+            {
+              "id": "N000351",
+              "path": "h1:nth-of-type(1) > em:nth-of-type(1)"
+            },
+            {
+              "id": "N000352",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)"
+            },
+            {
+              "id": "N000358",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1)"
+            },
+            {
+              "id": "N000361",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)"
+            },
+            {
+              "id": "N000363",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(1)"
+            },
+            {
+              "id": "N000365",
+              "path": "footer:nth-of-type(1) > span:nth-of-type(1)"
+            }
+          ]
+        },
+        "fonts": [
+          {
+            "id": "N000340",
+            "path": "div:nth-of-type(1) > span:nth-of-type(1)",
+            "fonts": [
+              {
+                "familyName": "Inter Variable",
+                "postScriptName": "InterVariable",
+                "isCustomFont": true,
+                "glyphCount": 37
+              }
+            ]
+          },
+          {
+            "id": "N000345",
+            "path": "div:nth-of-type(1) > span:nth-of-type(1) > b:nth-of-type(1)",
+            "fonts": [
+              {
+                "familyName": "Inter Variable",
+                "postScriptName": "InterVariable",
+                "isCustomFont": true,
+                "glyphCount": 31
+              }
+            ]
+          },
+          {
+            "id": "N000346",
+            "path": "div:nth-of-type(1) > span:nth-of-type(2)",
+            "fonts": [
+              {
+                "familyName": "Inter Variable",
+                "postScriptName": "InterVariable",
+                "isCustomFont": true,
+                "glyphCount": 22
+              }
+            ]
+          },
+          {
+            "id": "N000348",
+            "path": "h1:nth-of-type(1)",
+            "fonts": [
+              {
+                "familyName": "Inter Variable",
+                "postScriptName": "InterVariable",
+                "isCustomFont": true,
+                "glyphCount": 48
+              }
+            ]
+          },
+          {
+            "id": "N000351",
+            "path": "h1:nth-of-type(1) > em:nth-of-type(1)",
+            "fonts": [
+              {
+                "familyName": "Inter Variable",
+                "postScriptName": "InterVariable",
+                "isCustomFont": true,
+                "glyphCount": 12
+              }
+            ]
+          },
+          {
+            "id": "N000352",
+            "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+            "fonts": [
+              {
+                "familyName": "Inter Variable",
+                "postScriptName": "InterVariable",
+                "isCustomFont": true,
+                "glyphCount": 111
+              }
+            ]
+          },
+          {
+            "id": "N000358",
+            "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1)",
+            "fonts": [
+              {
+                "familyName": "Inter Variable",
+                "postScriptName": "InterVariable",
+                "isCustomFont": true,
+                "glyphCount": 86
+              }
+            ]
+          },
+          {
+            "id": "N000361",
+            "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "fonts": [
+              {
+                "familyName": "Inter Variable",
+                "postScriptName": "InterVariable",
+                "isCustomFont": true,
+                "glyphCount": 76
+              }
+            ]
+          },
+          {
+            "id": "N000363",
+            "path": "div:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(1)",
+            "fonts": [
+              {
+                "familyName": "Inter Variable",
+                "postScriptName": "InterVariable",
+                "isCustomFont": true,
+                "glyphCount": 55
+              }
+            ]
+          },
+          {
+            "id": "N000365",
+            "path": "footer:nth-of-type(1) > span:nth-of-type(1)",
+            "fonts": [
+              {
+                "familyName": "Inter Variable",
+                "postScriptName": "InterVariable",
+                "isCustomFont": true,
+                "glyphCount": 7
+              }
+            ]
+          }
+        ],
+        "font_issues": [],
+        "colors": {
+          "canvas": {
+            "width": 1600,
+            "height": 900,
+            "scale": 1
+          },
+          "nodes": [
+            {
+              "text": "ENIAC ",
+              "path": "div:nth-of-type(1) > span:nth-of-type(1)",
+              "svg": false,
+              "font_family": "Inter, Arial, sans-serif",
+              "font_px": 18,
+              "font_effective_px": 18,
+              "weight": "650",
+              "pairs": [
+                {
+                  "foreground": "rgb(15, 23, 42)",
+                  "opacity": 1,
+                  "background": {
+                    "rgb": [
+                      255,
+                      255,
+                      255
+                    ],
+                    "css": "rgb(255, 255, 255)",
+                    "opacity": 1,
+                    "path": ""
+                  },
+                  "effective_rgb": [
+                    15,
+                    23,
+                    42
+                  ],
+                  "contrast": 17.85253496299567
+                }
+              ],
+              "fragments": [
+                {
+                  "x": 109,
+                  "y": 26.8125,
+                  "width": 59.859375,
+                  "height": 21
+                }
+              ]
+            },
+            {
+              "text": "· Vinculação de serviços SINAPI",
+              "path": "div:nth-of-type(1) > span:nth-of-type(1) > b:nth-of-type(1)",
+              "svg": false,
+              "font_family": "Inter, Arial, sans-serif",
+              "font_px": 18,
+              "font_effective_px": 18,
+              "weight": "500",
+              "pairs": [
+                {
+                  "foreground": "rgb(71, 85, 105)",
+                  "opacity": 1,
+                  "background": {
+                    "rgb": [
+                      255,
+                      255,
+                      255
+                    ],
+                    "css": "rgb(255, 255, 255)",
+                    "opacity": 1,
+                    "path": ""
+                  },
+                  "effective_rgb": [
+                    71,
+                    85,
+                    105
+                  ],
+                  "contrast": 7.577663953533317
+                }
+              ],
+              "fragments": [
+                {
+                  "x": 168.859375,
+                  "y": 26.8125,
+                  "width": 274.828125,
+                  "height": 21
+                }
+              ]
+            },
+            {
+              "text": "TRABALHOS RELACIONADOS",
+              "path": "div:nth-of-type(1) > span:nth-of-type(2)",
+              "svg": false,
+              "font_family": "Inter, Arial, sans-serif",
+              "font_px": 15,
+              "font_effective_px": 15,
+              "weight": "650",
+              "pairs": [
+                {
+                  "foreground": "rgb(15, 118, 110)",
+                  "opacity": 1,
+                  "background": {
+                    "rgb": [
+                      255,
+                      255,
+                      255
+                    ],
+                    "css": "rgb(255, 255, 255)",
+                    "opacity": 1,
+                    "path": ""
+                  },
+                  "effective_rgb": [
+                    15,
+                    118,
+                    110
+                  ],
+                  "contrast": 5.473250081210842
+                }
+              ],
+              "fragments": [
+                {
+                  "x": 1295.21875,
+                  "y": 27.75,
+                  "width": 248.78125,
+                  "height": 19
+                }
+              ]
+            },
+            {
+              "text": "Grafos e modelos de linguagem: para ",
+              "path": "h1:nth-of-type(1)",
+              "svg": false,
+              "font_family": "Inter, Arial, sans-serif",
+              "font_px": 66,
+              "font_effective_px": 66,
+              "weight": "750",
+              "pairs": [
+                {
+                  "foreground": "rgb(15, 23, 42)",
+                  "opacity": 1,
+                  "background": {
+                    "rgb": [
+                      255,
+                      255,
+                      255
+                    ],
+                    "css": "rgb(255, 255, 255)",
+                    "opacity": 1,
+                    "path": ""
+                  },
+                  "effective_rgb": [
+                    15,
+                    23,
+                    42
+                  ],
+                  "contrast": 17.85253496299567
+                }
+              ],
+              "fragments": [
+                {
+                  "x": 56,
+                  "y": 83,
+                  "width": 1061.4375,
+                  "height": 80
+                }
+              ]
+            },
+            {
+              "text": "qual tarefa?",
+              "path": "h1:nth-of-type(1) > em:nth-of-type(1)",
+              "svg": false,
+              "font_family": "Inter, Arial, sans-serif",
+              "font_px": 66,
+              "font_effective_px": 66,
+              "weight": "750",
+              "pairs": [
+                {
+                  "foreground": "rgb(15, 118, 110)",
+                  "opacity": 1,
+                  "background": {
+                    "rgb": [
+                      255,
+                      255,
+                      255
+                    ],
+                    "css": "rgb(255, 255, 255)",
+                    "opacity": 1,
+                    "path": ""
+                  },
+                  "effective_rgb": [
+                    15,
+                    118,
+                    110
+                  ],
+                  "contrast": 5.473250081210842
+                }
+              ],
+              "fragments": [
+                {
+                  "x": 1117.4375,
+                  "y": 83,
+                  "width": 340.484375,
+                  "height": 80
+                }
+              ]
+            },
+            {
+              "text": "Gestão de informações de ativos construídos: proposta com grafos e modelos de linguagem [Boscariol et al., 2024].",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+              "svg": false,
+              "font_family": "Inter, Arial, sans-serif",
+              "font_px": 26,
+              "font_effective_px": 26,
+              "weight": "400",
+              "pairs": [
+                {
+                  "foreground": "rgb(15, 23, 42)",
+                  "opacity": 1,
+                  "background": {
+                    "rgb": [
+                      248,
+                      250,
+                      252
+                    ],
+                    "css": "rgb(248, 250, 252)",
+                    "opacity": 1,
+                    "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1)"
+                  },
+                  "effective_rgb": [
+                    15,
+                    23,
+                    42
+                  ],
+                  "contrast": 17.062933971317335
+                }
+              ],
+              "fragments": [
+                {
+                  "x": 83,
+                  "y": 210.953125,
+                  "width": 563.875,
+                  "height": 31
+                },
+                {
+                  "x": 83,
+                  "y": 247.34375,
+                  "width": 563.984375,
+                  "height": 31
+                },
+                {
+                  "x": 83,
+                  "y": 283.734375,
+                  "width": 286.703125,
+                  "height": 31
+                }
+              ]
+            },
+            {
+              "text": "Consulta a propriedades e relações de modelos de edificações [Iranmanesh et al., 2025].",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1)",
+              "svg": false,
+              "font_family": "Inter, Arial, sans-serif",
+              "font_px": 26,
+              "font_effective_px": 26,
+              "weight": "400",
+              "pairs": [
+                {
+                  "foreground": "rgb(15, 23, 42)",
+                  "opacity": 1,
+                  "background": {
+                    "rgb": [
+                      248,
+                      250,
+                      252
+                    ],
+                    "css": "rgb(248, 250, 252)",
+                    "opacity": 1,
+                    "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2)"
+                  },
+                  "effective_rgb": [
+                    15,
+                    23,
+                    42
+                  ],
+                  "contrast": 17.062933971317335
+                }
+              ],
+              "fragments": [
+                {
+                  "x": 841,
+                  "y": 210.953125,
+                  "width": 625.453125,
+                  "height": 31
+                },
+                {
+                  "x": 841,
+                  "y": 247.34375,
+                  "width": 464.84375,
+                  "height": 31
+                }
+              ]
+            },
+            {
+              "text": "Nosso recorte: opções do catálogo nas decisões e na recuperação de serviços.",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+              "svg": false,
+              "font_family": "Inter, Arial, sans-serif",
+              "font_px": 28,
+              "font_effective_px": 28,
+              "weight": "400",
+              "pairs": [
+                {
+                  "foreground": "rgb(15, 23, 42)",
+                  "opacity": 1,
+                  "background": {
+                    "rgb": [
+                      231,
+                      241,
+                      241
+                    ],
+                    "css": "rgb(231, 241, 241)",
+                    "opacity": 1,
+                    "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)"
+                  },
+                  "effective_rgb": [
+                    15,
+                    23,
+                    42
+                  ],
+                  "contrast": 15.514769609006185
+                }
+              ],
+              "fragments": [
+                {
+                  "x": 87,
+                  "y": 722.90625,
+                  "width": 1056.328125,
+                  "height": 34
+                }
+              ]
+            },
+            {
+              "text": "Comparação de tarefas, não de desempenho entre estudos.",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(1)",
+              "svg": false,
+              "font_family": "Inter, Arial, sans-serif",
+              "font_px": 18,
+              "font_effective_px": 18,
+              "weight": "400",
+              "pairs": [
+                {
+                  "foreground": "rgb(71, 85, 105)",
+                  "opacity": 1,
+                  "background": {
+                    "rgb": [
+                      255,
+                      255,
+                      255
+                    ],
+                    "css": "rgb(255, 255, 255)",
+                    "opacity": 1,
+                    "path": ""
+                  },
+                  "effective_rgb": [
+                    71,
+                    85,
+                    105
+                  ],
+                  "contrast": 7.577663953533317
+                }
+              ],
+              "fragments": [
+                {
+                  "x": 56,
+                  "y": 800.703125,
+                  "width": 511.375,
+                  "height": 21
+                }
+              ]
+            },
+            {
+              "text": "09",
+              "path": "footer:nth-of-type(1) > span:nth-of-type(1)",
+              "svg": false,
+              "font_family": "Inter, Arial, sans-serif",
+              "font_px": 17,
+              "font_effective_px": 17,
+              "weight": "400",
+              "pairs": [
+                {
+                  "foreground": "rgb(71, 85, 105)",
+                  "opacity": 1,
+                  "background": {
+                    "rgb": [
+                      255,
+                      255,
+                      255
+                    ],
+                    "css": "rgb(255, 255, 255)",
+                    "opacity": 1,
+                    "path": ""
+                  },
+                  "effective_rgb": [
+                    71,
+                    85,
+                    105
+                  ],
+                  "contrast": 7.577663953533317
+                }
+              ],
+              "fragments": [
+                {
+                  "x": 1484.640625,
+                  "y": 855.75,
+                  "width": 22.046875,
+                  "height": 20
+                }
+              ]
+            },
+            {
+              "text": " / ",
+              "path": "footer:nth-of-type(1) > span:nth-of-type(1)",
+              "svg": false,
+              "font_family": "Inter, Arial, sans-serif",
+              "font_px": 17,
+              "font_effective_px": 17,
+              "weight": "400",
+              "pairs": [
+                {
+                  "foreground": "rgb(71, 85, 105)",
+                  "opacity": 1,
+                  "background": {
+                    "rgb": [
+                      255,
+                      255,
+                      255
+                    ],
+                    "css": "rgb(255, 255, 255)",
+                    "opacity": 1,
+                    "path": ""
+                  },
+                  "effective_rgb": [
+                    71,
+                    85,
+                    105
+                  ],
+                  "contrast": 7.577663953533317
+                }
+              ],
+              "fragments": [
+                {
+                  "x": 1506.6875,
+                  "y": 855.75,
+                  "width": 15.265625,
+                  "height": 20
+                }
+              ]
+            },
+            {
+              "text": "45",
+              "path": "footer:nth-of-type(1) > span:nth-of-type(1)",
+              "svg": false,
+              "font_family": "Inter, Arial, sans-serif",
+              "font_px": 17,
+              "font_effective_px": 17,
+              "weight": "400",
+              "pairs": [
+                {
+                  "foreground": "rgb(71, 85, 105)",
+                  "opacity": 1,
+                  "background": {
+                    "rgb": [
+                      255,
+                      255,
+                      255
+                    ],
+                    "css": "rgb(255, 255, 255)",
+                    "opacity": 1,
+                    "path": ""
+                  },
+                  "effective_rgb": [
+                    71,
+                    85,
+                    105
+                  ],
+                  "contrast": 7.577663953533317
+                }
+              ],
+              "fragments": [
+                {
+                  "x": 1521.953125,
+                  "y": 855.75,
+                  "width": 22.046875,
+                  "height": 20
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "print": {
+        "layout": {
+          "slide": 9,
+          "scale": 0.8,
+          "logical_canvas": {
+            "width": 1600,
+            "height": 900
+          },
+          "nodes": [
+            {
+              "id": "N000341",
+              "parent_id": "N000340",
+              "block_id": "N000340",
+              "path": "div:nth-of-type(1) > span:nth-of-type(1)",
+              "child_text_index": 1,
+              "text": "ENIAC ",
+              "visible": true,
+              "kind": "html",
+              "box": {
+                "x": 108.984375,
+                "y": 25.6640625,
+                "width": 59.82421875,
+                "height": 21.25
+              },
+              "fragments": [
+                {
+                  "start": 0,
+                  "end": 6,
+                  "text": "ENIAC ",
+                  "box": {
+                    "x": 108.984375,
+                    "y": 25.6640625,
+                    "width": 59.82421875,
+                    "height": 21.25
+                  }
+                }
+              ],
+              "css": {
+                "family": "\"Scientific Sans Print Text\", sans-serif",
+                "size": 18,
+                "weight": "650",
+                "style": "normal",
+                "line_height": "23.4px",
+                "optical_sizing": "none",
+                "variation_settings": "\"opsz\" 14"
+              }
+            },
+            {
+              "id": "N000344",
+              "parent_id": "N000345",
+              "block_id": "N000340",
+              "path": "div:nth-of-type(1) > span:nth-of-type(1) > b:nth-of-type(1)",
+              "child_text_index": 0,
+              "text": "· Vinculação de serviços SINAPI",
+              "visible": true,
+              "kind": "html",
+              "box": {
+                "x": 168.80859375,
+                "y": 25.6640625,
+                "width": 274.6484375,
+                "height": 21.25
+              },
+              "fragments": [
+                {
+                  "start": 0,
+                  "end": 31,
+                  "text": "· Vinculação de serviços SINAPI",
+                  "box": {
+                    "x": 168.80859375,
+                    "y": 25.6640625,
+                    "width": 274.6484375,
+                    "height": 21.25
+                  }
+                }
+              ],
+              "css": {
+                "family": "\"Scientific Sans Print Text\", sans-serif",
+                "size": 18,
+                "weight": "500",
+                "style": "normal",
+                "line_height": "23.4px",
+                "optical_sizing": "none",
+                "variation_settings": "\"opsz\" 14"
+              }
+            },
+            {
+              "id": "N000347",
+              "parent_id": "N000346",
+              "block_id": "N000346",
+              "path": "div:nth-of-type(1) > span:nth-of-type(2)",
+              "child_text_index": 0,
+              "text": "TRABALHOS RELACIONADOS",
+              "visible": true,
+              "kind": "html",
+              "box": {
+                "x": 1295.234375,
+                "y": 27.6171875,
+                "width": 248.76953125,
+                "height": 18.75
+              },
+              "fragments": [
+                {
+                  "start": 0,
+                  "end": 22,
+                  "text": "TRABALHOS RELACIONADOS",
+                  "box": {
+                    "x": 1295.234375,
+                    "y": 27.6171875,
+                    "width": 248.76953125,
+                    "height": 18.75
+                  }
+                }
+              ],
+              "css": {
+                "family": "\"Scientific Sans Print Text\", sans-serif",
+                "size": 15,
+                "weight": "650",
+                "style": "normal",
+                "line_height": "19.5px",
+                "optical_sizing": "none",
+                "variation_settings": "\"opsz\" 14"
+              }
+            },
+            {
+              "id": "N000349",
+              "parent_id": "N000348",
+              "block_id": "N000348",
+              "path": "h1:nth-of-type(1)",
+              "child_text_index": 0,
+              "text": "Grafos e modelos de linguagem: para ",
+              "visible": true,
+              "kind": "html",
+              "box": {
+                "x": 55.99609375,
+                "y": 82.734375,
+                "width": 1061.40625,
+                "height": 80
+              },
+              "fragments": [
+                {
+                  "start": 0,
+                  "end": 36,
+                  "text": "Grafos e modelos de linguagem: para ",
+                  "box": {
+                    "x": 55.99609375,
+                    "y": 82.734375,
+                    "width": 1061.40625,
+                    "height": 80
+                  }
+                }
+              ],
+              "css": {
+                "family": "\"Scientific Sans Print Display\", sans-serif",
+                "size": 66,
+                "weight": "750",
+                "style": "normal",
+                "line_height": "69.96px",
+                "optical_sizing": "none",
+                "variation_settings": "\"opsz\" 32"
+              }
+            },
+            {
+              "id": "N000350",
+              "parent_id": "N000351",
+              "block_id": "N000348",
+              "path": "h1:nth-of-type(1) > em:nth-of-type(1)",
+              "child_text_index": 0,
+              "text": "qual tarefa?",
+              "visible": true,
+              "kind": "html",
+              "box": {
+                "x": 1117.40234375,
+                "y": 82.734375,
+                "width": 340.46875,
+                "height": 80
+              },
+              "fragments": [
+                {
+                  "start": 0,
+                  "end": 12,
+                  "text": "qual tarefa?",
+                  "box": {
+                    "x": 1117.40234375,
+                    "y": 82.734375,
+                    "width": 340.46875,
+                    "height": 80
+                  }
+                }
+              ],
+              "css": {
+                "family": "\"Scientific Sans Print Display\", sans-serif",
+                "size": 66,
+                "weight": "750",
+                "style": "normal",
+                "line_height": "69.96px",
+                "optical_sizing": "none",
+                "variation_settings": "\"opsz\" 32"
+              }
+            },
+            {
+              "id": "N000353",
+              "parent_id": "N000352",
+              "block_id": "N000352",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+              "child_text_index": 0,
+              "text": "Gestão de informações de ativos construídos: proposta com grafos e modelos de linguagem [Boscariol et al., 2024].",
+              "visible": true,
+              "kind": "html",
+              "box": {
+                "x": 83.2421875,
+                "y": 211.66015625,
+                "width": 563.90625,
+                "height": 104.0234375
+              },
+              "fragments": [
+                {
+                  "start": 0,
+                  "end": 44,
+                  "text": "Gestão de informações de ativos construídos:",
+                  "box": {
+                    "x": 83.2421875,
+                    "y": 211.66015625,
+                    "width": 563.7890625,
+                    "height": 31.25
+                  }
+                },
+                {
+                  "start": 45,
+                  "end": 87,
+                  "text": "proposta com grafos e modelos de linguagem",
+                  "box": {
+                    "x": 83.2421875,
+                    "y": 248.046875,
+                    "width": 563.90625,
+                    "height": 31.25
+                  }
+                },
+                {
+                  "start": 88,
+                  "end": 113,
+                  "text": "[Boscariol et al., 2024].",
+                  "box": {
+                    "x": 83.2421875,
+                    "y": 284.43359375,
+                    "width": 286.66015625,
+                    "height": 31.25
+                  }
+                }
+              ],
+              "css": {
+                "family": "\"Scientific Sans Print Text\", sans-serif",
+                "size": 26,
+                "weight": "400",
+                "style": "normal",
+                "line_height": "36.4px",
+                "optical_sizing": "none",
+                "variation_settings": "\"opsz\" 14"
+              }
+            },
+            {
+              "id": "N000359",
+              "parent_id": "N000358",
+              "block_id": "N000358",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1)",
+              "child_text_index": 0,
+              "text": "Consulta a propriedades e relações de modelos de edificações [Iranmanesh et al., 2025].",
+              "visible": true,
+              "kind": "html",
+              "box": {
+                "x": 841.23046875,
+                "y": 211.66015625,
+                "width": 625.37109375,
+                "height": 67.63671875
+              },
+              "fragments": [
+                {
+                  "start": 0,
+                  "end": 48,
+                  "text": "Consulta a propriedades e relações de modelos de",
+                  "box": {
+                    "x": 841.23046875,
+                    "y": 211.66015625,
+                    "width": 625.37109375,
+                    "height": 31.25
+                  }
+                },
+                {
+                  "start": 49,
+                  "end": 87,
+                  "text": "edificações [Iranmanesh et al., 2025].",
+                  "box": {
+                    "x": 841.23046875,
+                    "y": 248.046875,
+                    "width": 464.78515625,
+                    "height": 31.25
+                  }
+                }
+              ],
+              "css": {
+                "family": "\"Scientific Sans Print Text\", sans-serif",
+                "size": 26,
+                "weight": "400",
+                "style": "normal",
+                "line_height": "36.4px",
+                "optical_sizing": "none",
+                "variation_settings": "\"opsz\" 14"
+              }
+            },
+            {
+              "id": "N000362",
+              "parent_id": "N000361",
+              "block_id": "N000361",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+              "child_text_index": 0,
+              "text": "Nosso recorte: opções do catálogo nas decisões e na recuperação de serviços.",
+              "visible": true,
+              "kind": "html",
+              "box": {
+                "x": 85.99609375,
+                "y": 723.18359375,
+                "width": 1055.87890625,
+                "height": 33.75
+              },
+              "fragments": [
+                {
+                  "start": 0,
+                  "end": 76,
+                  "text": "Nosso recorte: opções do catálogo nas decisões e na recuperação de serviços.",
+                  "box": {
+                    "x": 85.99609375,
+                    "y": 723.18359375,
+                    "width": 1055.87890625,
+                    "height": 33.75
+                  }
+                }
+              ],
+              "css": {
+                "family": "\"Scientific Sans Print Text\", sans-serif",
+                "size": 28,
+                "weight": "400",
+                "style": "normal",
+                "line_height": "37.8px",
+                "optical_sizing": "none",
+                "variation_settings": "\"opsz\" 14"
+              }
+            },
+            {
+              "id": "N000364",
+              "parent_id": "N000363",
+              "block_id": "N000363",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(1)",
+              "child_text_index": 0,
+              "text": "Comparação de tarefas, não de desempenho entre estudos.",
+              "visible": true,
+              "kind": "html",
+              "box": {
+                "x": 55.99609375,
+                "y": 800.95703125,
+                "width": 511.0546875,
+                "height": 21.25
+              },
+              "fragments": [
+                {
+                  "start": 0,
+                  "end": 55,
+                  "text": "Comparação de tarefas, não de desempenho entre estudos.",
+                  "box": {
+                    "x": 55.99609375,
+                    "y": 800.95703125,
+                    "width": 511.0546875,
+                    "height": 21.25
+                  }
+                }
+              ],
+              "css": {
+                "family": "\"Scientific Sans Print Text\", sans-serif",
+                "size": 18,
+                "weight": "400",
+                "style": "normal",
+                "line_height": "24.3px",
+                "optical_sizing": "none",
+                "variation_settings": "\"opsz\" 14"
+              }
+            },
+            {
+              "id": "N000366",
+              "parent_id": "N000365",
+              "block_id": "N000365",
+              "path": "footer:nth-of-type(1) > span:nth-of-type(1)",
+              "child_text_index": 0,
+              "text": "09",
+              "visible": true,
+              "kind": "html",
+              "box": {
+                "x": 1484.6484375,
+                "y": 855.78125,
+                "width": 22.05078125,
+                "height": 20
+              },
+              "fragments": [
+                {
+                  "start": 0,
+                  "end": 2,
+                  "text": "09",
+                  "box": {
+                    "x": 1484.6484375,
+                    "y": 855.78125,
+                    "width": 22.05078125,
+                    "height": 20
+                  }
+                }
+              ],
+              "css": {
+                "family": "\"Scientific Sans Print Text\", sans-serif",
+                "size": 17,
+                "weight": "400",
+                "style": "normal",
+                "line_height": "21.25px",
+                "optical_sizing": "none",
+                "variation_settings": "\"opsz\" 14"
+              }
+            },
+            {
+              "id": "N000368",
+              "parent_id": "N000365",
+              "block_id": "N000365",
+              "path": "footer:nth-of-type(1) > span:nth-of-type(1)",
+              "child_text_index": 1,
+              "text": " / ",
+              "visible": true,
+              "kind": "html",
+              "box": {
+                "x": 1506.69921875,
+                "y": 855.78125,
+                "width": 15.25390625,
+                "height": 20
+              },
+              "fragments": [
+                {
+                  "start": 0,
+                  "end": 3,
+                  "text": " / ",
+                  "box": {
+                    "x": 1506.69921875,
+                    "y": 855.78125,
+                    "width": 15.25390625,
+                    "height": 20
+                  }
+                }
+              ],
+              "css": {
+                "family": "\"Scientific Sans Print Text\", sans-serif",
+                "size": 17,
+                "weight": "400",
+                "style": "normal",
+                "line_height": "21.25px",
+                "optical_sizing": "none",
+                "variation_settings": "\"opsz\" 14"
+              }
+            },
+            {
+              "id": "N000369",
+              "parent_id": "N000365",
+              "block_id": "N000365",
+              "path": "footer:nth-of-type(1) > span:nth-of-type(1)",
+              "child_text_index": 2,
+              "text": "45",
+              "visible": true,
+              "kind": "html",
+              "box": {
+                "x": 1521.953125,
+                "y": 855.78125,
+                "width": 22.05078125,
+                "height": 20
+              },
+              "fragments": [
+                {
+                  "start": 0,
+                  "end": 2,
+                  "text": "45",
+                  "box": {
+                    "x": 1521.953125,
+                    "y": 855.78125,
+                    "width": 22.05078125,
+                    "height": 20
+                  }
+                }
+              ],
+              "css": {
+                "family": "\"Scientific Sans Print Text\", sans-serif",
+                "size": 17,
+                "weight": "400",
+                "style": "normal",
+                "line_height": "21.25px",
+                "optical_sizing": "none",
+                "variation_settings": "\"opsz\" 14"
+              }
+            }
+          ],
+          "blocks": [
+            {
+              "id": "N000340",
+              "path": "div:nth-of-type(1) > span:nth-of-type(1)",
+              "kind": "html_css_layout_box",
+              "box": {
+                "x": 55.99609375,
+                "y": 25.6640625,
+                "width": 387.4609375,
+                "height": 23.3984375
+              },
+              "text_ids": [
+                "N000341",
+                "N000344"
+              ]
+            },
+            {
+              "id": "N000346",
+              "path": "div:nth-of-type(1) > span:nth-of-type(2)",
+              "kind": "html_css_layout_box",
+              "box": {
+                "x": 1295.234375,
+                "y": 27.6171875,
+                "width": 248.76953125,
+                "height": 19.4921875
+              },
+              "text_ids": [
+                "N000347"
+              ]
+            },
+            {
+              "id": "N000348",
+              "path": "h1:nth-of-type(1)",
+              "kind": "html_css_layout_box",
+              "box": {
+                "x": 55.99609375,
+                "y": 88.984375,
+                "width": 1488.0078125,
+                "height": 69.94140625
+              },
+              "text_ids": [
+                "N000349",
+                "N000350"
+              ]
+            },
+            {
+              "id": "N000352",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+              "kind": "html_css_layout_box",
+              "box": {
+                "x": 83.2421875,
+                "y": 209.16015625,
+                "width": 675.5078125,
+                "height": 109.16015625
+              },
+              "text_ids": [
+                "N000353"
+              ]
+            },
+            {
+              "id": "N000358",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1)",
+              "kind": "html_css_layout_box",
+              "box": {
+                "x": 841.23046875,
+                "y": 209.16015625,
+                "width": 675.52734375,
+                "height": 72.7734375
+              },
+              "text_ids": [
+                "N000359"
+              ]
+            },
+            {
+              "id": "N000361",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+              "kind": "html_css_layout_box",
+              "box": {
+                "x": 55.99609375,
+                "y": 703.9453125,
+                "width": 1488.0078125,
+                "height": 73.76953125
+              },
+              "text_ids": [
+                "N000362"
+              ]
+            },
+            {
+              "id": "N000363",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(1)",
+              "kind": "html_css_layout_box",
+              "box": {
+                "x": 55.99609375,
+                "y": 799.70703125,
+                "width": 1488.0078125,
+                "height": 24.296875
+              },
+              "text_ids": [
+                "N000364"
+              ]
+            },
+            {
+              "id": "N000365",
+              "path": "footer:nth-of-type(1) > span:nth-of-type(1)",
+              "kind": "html_css_layout_box",
+              "box": {
+                "x": 1484.6484375,
+                "y": 855.78125,
+                "width": 59.35546875,
+                "height": 21.23046875
+              },
+              "text_ids": [
+                "N000366",
+                "N000368",
+                "N000369"
+              ]
+            }
+          ],
+          "positioning": [
+            {
+              "id": "N000340",
+              "path": "div:nth-of-type(1) > span:nth-of-type(1)",
+              "css": {
+                "display": "block",
+                "position": "static",
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "transform": "none",
+                "translate": "none",
+                "rotate": "none",
+                "scale": "none",
+                "vertical-align": "baseline",
+                "text-align": "start",
+                "direction": "ltr",
+                "writing-mode": "horizontal-tb",
+                "text-orientation": "mixed",
+                "text-indent": "0px",
+                "justify-content": "normal",
+                "align-items": "normal",
+                "align-content": "normal",
+                "align-self": "auto",
+                "order": "0",
+                "gap": "normal",
+                "column-gap": "normal",
+                "row-gap": "normal",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px",
+                "padding-top": "0px",
+                "padding-right": "0px",
+                "padding-bottom": "0px",
+                "padding-left": "0px",
+                "letter-spacing": "normal",
+                "word-spacing": "0px",
+                "x": "0px",
+                "y": "0px",
+                "text-anchor": "start",
+                "dominant-baseline": "auto",
+                "alignment-baseline": "auto"
+              },
+              "typed_instruction_properties": [
+                "top",
+                "right",
+                "bottom",
+                "left",
+                "margin-top",
+                "margin-right",
+                "margin-bottom",
+                "margin-left"
+              ],
+              "used_css": {
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px"
+              },
+              "svg_attributes": null
+            },
+            {
+              "id": "N000342",
+              "path": "div:nth-of-type(1)",
+              "css": {
+                "display": "flex",
+                "position": "static",
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "transform": "none",
+                "translate": "none",
+                "rotate": "none",
+                "scale": "none",
+                "vertical-align": "baseline",
+                "text-align": "start",
+                "direction": "ltr",
+                "writing-mode": "horizontal-tb",
+                "text-orientation": "mixed",
+                "text-indent": "0px",
+                "justify-content": "space-between",
+                "align-items": "center",
+                "align-content": "normal",
+                "align-self": "auto",
+                "order": "0",
+                "gap": "normal",
+                "column-gap": "normal",
+                "row-gap": "normal",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px",
+                "padding-top": "0px",
+                "padding-right": "0px",
+                "padding-bottom": "16px",
+                "padding-left": "0px",
+                "letter-spacing": "normal",
+                "word-spacing": "0px",
+                "x": "0px",
+                "y": "0px",
+                "text-anchor": "start",
+                "dominant-baseline": "auto",
+                "alignment-baseline": "auto"
+              },
+              "typed_instruction_properties": [
+                "top",
+                "right",
+                "bottom",
+                "left",
+                "margin-top",
+                "margin-right",
+                "margin-bottom",
+                "margin-left"
+              ],
+              "used_css": {
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px"
+              },
+              "svg_attributes": null
+            },
+            {
+              "id": "N000343",
+              "path": "",
+              "css": {
+                "display": "flex",
+                "position": "relative",
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "transform": "none",
+                "translate": "none",
+                "rotate": "none",
+                "scale": "none",
+                "vertical-align": "baseline",
+                "text-align": "start",
+                "direction": "ltr",
+                "writing-mode": "horizontal-tb",
+                "text-orientation": "mixed",
+                "text-indent": "0px",
+                "justify-content": "normal",
+                "align-items": "normal",
+                "align-content": "normal",
+                "align-self": "auto",
+                "order": "0",
+                "gap": "normal",
+                "column-gap": "normal",
+                "row-gap": "normal",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px",
+                "padding-top": "28px",
+                "padding-right": "56px",
+                "padding-bottom": "76px",
+                "padding-left": "56px",
+                "letter-spacing": "normal",
+                "word-spacing": "0px",
+                "x": "0px",
+                "y": "0px",
+                "text-anchor": "start",
+                "dominant-baseline": "auto",
+                "alignment-baseline": "auto"
+              },
+              "typed_instruction_properties": [
+                "top",
+                "right",
+                "bottom",
+                "left",
+                "margin-top",
+                "margin-right",
+                "margin-bottom",
+                "margin-left"
+              ],
+              "used_css": {
+                "top": "0px",
+                "right": "0px",
+                "bottom": "0px",
+                "left": "0px",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px"
+              },
+              "svg_attributes": null
+            },
+            {
+              "id": "N000345",
+              "path": "div:nth-of-type(1) > span:nth-of-type(1) > b:nth-of-type(1)",
+              "css": {
+                "display": "inline",
+                "position": "static",
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "transform": "none",
+                "translate": "none",
+                "rotate": "none",
+                "scale": "none",
+                "vertical-align": "baseline",
+                "text-align": "start",
+                "direction": "ltr",
+                "writing-mode": "horizontal-tb",
+                "text-orientation": "mixed",
+                "text-indent": "0px",
+                "justify-content": "normal",
+                "align-items": "normal",
+                "align-content": "normal",
+                "align-self": "auto",
+                "order": "0",
+                "gap": "normal",
+                "column-gap": "normal",
+                "row-gap": "normal",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px",
+                "padding-top": "0px",
+                "padding-right": "0px",
+                "padding-bottom": "0px",
+                "padding-left": "0px",
+                "letter-spacing": "normal",
+                "word-spacing": "0px",
+                "x": "0px",
+                "y": "0px",
+                "text-anchor": "start",
+                "dominant-baseline": "auto",
+                "alignment-baseline": "auto"
+              },
+              "typed_instruction_properties": [
+                "top",
+                "right",
+                "bottom",
+                "left",
+                "margin-top",
+                "margin-right",
+                "margin-bottom",
+                "margin-left"
+              ],
+              "used_css": {
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px"
+              },
+              "svg_attributes": null
+            },
+            {
+              "id": "N000346",
+              "path": "div:nth-of-type(1) > span:nth-of-type(2)",
+              "css": {
+                "display": "block",
+                "position": "static",
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "transform": "none",
+                "translate": "none",
+                "rotate": "none",
+                "scale": "none",
+                "vertical-align": "baseline",
+                "text-align": "start",
+                "direction": "ltr",
+                "writing-mode": "horizontal-tb",
+                "text-orientation": "mixed",
+                "text-indent": "0px",
+                "justify-content": "normal",
+                "align-items": "normal",
+                "align-content": "normal",
+                "align-self": "auto",
+                "order": "0",
+                "gap": "normal",
+                "column-gap": "normal",
+                "row-gap": "normal",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px",
+                "padding-top": "0px",
+                "padding-right": "0px",
+                "padding-bottom": "0px",
+                "padding-left": "0px",
+                "letter-spacing": "1.5px",
+                "word-spacing": "0px",
+                "x": "0px",
+                "y": "0px",
+                "text-anchor": "start",
+                "dominant-baseline": "auto",
+                "alignment-baseline": "auto"
+              },
+              "typed_instruction_properties": [
+                "top",
+                "right",
+                "bottom",
+                "left",
+                "margin-top",
+                "margin-right",
+                "margin-bottom",
+                "margin-left"
+              ],
+              "used_css": {
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px"
+              },
+              "svg_attributes": null
+            },
+            {
+              "id": "N000348",
+              "path": "h1:nth-of-type(1)",
+              "css": {
+                "display": "block",
+                "position": "static",
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "transform": "none",
+                "translate": "none",
+                "rotate": "none",
+                "scale": "none",
+                "vertical-align": "baseline",
+                "text-align": "start",
+                "direction": "ltr",
+                "writing-mode": "horizontal-tb",
+                "text-orientation": "mixed",
+                "text-indent": "0px",
+                "justify-content": "normal",
+                "align-items": "normal",
+                "align-content": "normal",
+                "align-self": "auto",
+                "order": "0",
+                "gap": "normal",
+                "column-gap": "normal",
+                "row-gap": "normal",
+                "margin-top": "25px",
+                "margin-right": "0px",
+                "margin-bottom": "23px",
+                "margin-left": "0px",
+                "padding-top": "0px",
+                "padding-right": "0px",
+                "padding-bottom": "0px",
+                "padding-left": "0px",
+                "letter-spacing": "-2.5px",
+                "word-spacing": "0px",
+                "x": "0px",
+                "y": "0px",
+                "text-anchor": "start",
+                "dominant-baseline": "auto",
+                "alignment-baseline": "auto"
+              },
+              "typed_instruction_properties": [
+                "top",
+                "right",
+                "bottom",
+                "left",
+                "margin-top",
+                "margin-right",
+                "margin-bottom",
+                "margin-left"
+              ],
+              "used_css": {
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "margin-top": "25px",
+                "margin-right": "0px",
+                "margin-bottom": "23px",
+                "margin-left": "0px"
+              },
+              "svg_attributes": null
+            },
+            {
+              "id": "N000351",
+              "path": "h1:nth-of-type(1) > em:nth-of-type(1)",
+              "css": {
+                "display": "inline",
+                "position": "static",
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "transform": "none",
+                "translate": "none",
+                "rotate": "none",
+                "scale": "none",
+                "vertical-align": "baseline",
+                "text-align": "start",
+                "direction": "ltr",
+                "writing-mode": "horizontal-tb",
+                "text-orientation": "mixed",
+                "text-indent": "0px",
+                "justify-content": "normal",
+                "align-items": "normal",
+                "align-content": "normal",
+                "align-self": "auto",
+                "order": "0",
+                "gap": "normal",
+                "column-gap": "normal",
+                "row-gap": "normal",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px",
+                "padding-top": "0px",
+                "padding-right": "0px",
+                "padding-bottom": "0px",
+                "padding-left": "0px",
+                "letter-spacing": "-2.5px",
+                "word-spacing": "0px",
+                "x": "0px",
+                "y": "0px",
+                "text-anchor": "start",
+                "dominant-baseline": "auto",
+                "alignment-baseline": "auto"
+              },
+              "typed_instruction_properties": [
+                "top",
+                "right",
+                "bottom",
+                "left",
+                "margin-top",
+                "margin-right",
+                "margin-bottom",
+                "margin-left"
+              ],
+              "used_css": {
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px"
+              },
+              "svg_attributes": null
+            },
+            {
+              "id": "N000352",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+              "css": {
+                "display": "block",
+                "position": "static",
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "transform": "none",
+                "translate": "none",
+                "rotate": "none",
+                "scale": "none",
+                "vertical-align": "baseline",
+                "text-align": "start",
+                "direction": "ltr",
+                "writing-mode": "horizontal-tb",
+                "text-orientation": "mixed",
+                "text-indent": "0px",
+                "justify-content": "normal",
+                "align-items": "normal",
+                "align-content": "normal",
+                "align-self": "auto",
+                "order": "0",
+                "gap": "normal",
+                "column-gap": "normal",
+                "row-gap": "normal",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px",
+                "padding-top": "0px",
+                "padding-right": "0px",
+                "padding-bottom": "0px",
+                "padding-left": "0px",
+                "letter-spacing": "normal",
+                "word-spacing": "0px",
+                "x": "0px",
+                "y": "0px",
+                "text-anchor": "start",
+                "dominant-baseline": "auto",
+                "alignment-baseline": "auto"
+              },
+              "typed_instruction_properties": [
+                "top",
+                "right",
+                "bottom",
+                "left",
+                "margin-top",
+                "margin-right",
+                "margin-bottom",
+                "margin-left"
+              ],
+              "used_css": {
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px"
+              },
+              "svg_attributes": null
+            },
+            {
+              "id": "N000354",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1)",
+              "css": {
+                "display": "flex",
+                "position": "static",
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "transform": "none",
+                "translate": "none",
+                "rotate": "none",
+                "scale": "none",
+                "vertical-align": "baseline",
+                "text-align": "start",
+                "direction": "ltr",
+                "writing-mode": "horizontal-tb",
+                "text-orientation": "mixed",
+                "text-indent": "0px",
+                "justify-content": "normal",
+                "align-items": "normal",
+                "align-content": "normal",
+                "align-self": "auto",
+                "order": "0",
+                "gap": "normal",
+                "column-gap": "normal",
+                "row-gap": "normal",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px",
+                "padding-top": "26px",
+                "padding-right": "26px",
+                "padding-bottom": "26px",
+                "padding-left": "26px",
+                "letter-spacing": "normal",
+                "word-spacing": "0px",
+                "x": "0px",
+                "y": "0px",
+                "text-anchor": "start",
+                "dominant-baseline": "auto",
+                "alignment-baseline": "auto"
+              },
+              "typed_instruction_properties": [
+                "top",
+                "right",
+                "bottom",
+                "left",
+                "margin-top",
+                "margin-right",
+                "margin-bottom",
+                "margin-left"
+              ],
+              "used_css": {
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px"
+              },
+              "svg_attributes": null
+            },
+            {
+              "id": "N000355",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+              "css": {
+                "display": "grid",
+                "position": "static",
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "transform": "none",
+                "translate": "none",
+                "rotate": "none",
+                "scale": "none",
+                "vertical-align": "baseline",
+                "text-align": "start",
+                "direction": "ltr",
+                "writing-mode": "horizontal-tb",
+                "text-orientation": "mixed",
+                "text-indent": "0px",
+                "justify-content": "normal",
+                "align-items": "normal",
+                "align-content": "normal",
+                "align-self": "auto",
+                "order": "0",
+                "gap": "28px",
+                "column-gap": "28px",
+                "row-gap": "28px",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px",
+                "padding-top": "0px",
+                "padding-right": "0px",
+                "padding-bottom": "0px",
+                "padding-left": "0px",
+                "letter-spacing": "normal",
+                "word-spacing": "0px",
+                "x": "0px",
+                "y": "0px",
+                "text-anchor": "start",
+                "dominant-baseline": "auto",
+                "alignment-baseline": "auto"
+              },
+              "typed_instruction_properties": [
+                "top",
+                "right",
+                "bottom",
+                "left",
+                "margin-top",
+                "margin-right",
+                "margin-bottom",
+                "margin-left"
+              ],
+              "used_css": {
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px"
+              },
+              "svg_attributes": null
+            },
+            {
+              "id": "N000356",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1)",
+              "css": {
+                "display": "flex",
+                "position": "static",
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "transform": "none",
+                "translate": "none",
+                "rotate": "none",
+                "scale": "none",
+                "vertical-align": "baseline",
+                "text-align": "start",
+                "direction": "ltr",
+                "writing-mode": "horizontal-tb",
+                "text-orientation": "mixed",
+                "text-indent": "0px",
+                "justify-content": "normal",
+                "align-items": "normal",
+                "align-content": "normal",
+                "align-self": "auto",
+                "order": "0",
+                "gap": "22px",
+                "column-gap": "22px",
+                "row-gap": "22px",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px",
+                "padding-top": "0px",
+                "padding-right": "0px",
+                "padding-bottom": "0px",
+                "padding-left": "0px",
+                "letter-spacing": "normal",
+                "word-spacing": "0px",
+                "x": "0px",
+                "y": "0px",
+                "text-anchor": "start",
+                "dominant-baseline": "auto",
+                "alignment-baseline": "auto"
+              },
+              "typed_instruction_properties": [
+                "top",
+                "right",
+                "bottom",
+                "left",
+                "margin-top",
+                "margin-right",
+                "margin-bottom",
+                "margin-left"
+              ],
+              "used_css": {
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px"
+              },
+              "svg_attributes": null
+            },
+            {
+              "id": "N000357",
+              "path": "div:nth-of-type(2)",
+              "css": {
+                "display": "block",
+                "position": "static",
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "transform": "none",
+                "translate": "none",
+                "rotate": "none",
+                "scale": "none",
+                "vertical-align": "baseline",
+                "text-align": "start",
+                "direction": "ltr",
+                "writing-mode": "horizontal-tb",
+                "text-orientation": "mixed",
+                "text-indent": "0px",
+                "justify-content": "normal",
+                "align-items": "normal",
+                "align-content": "normal",
+                "align-self": "auto",
+                "order": "0",
+                "gap": "normal",
+                "column-gap": "normal",
+                "row-gap": "normal",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px",
+                "padding-top": "0px",
+                "padding-right": "0px",
+                "padding-bottom": "0px",
+                "padding-left": "0px",
+                "letter-spacing": "normal",
+                "word-spacing": "0px",
+                "x": "0px",
+                "y": "0px",
+                "text-anchor": "start",
+                "dominant-baseline": "auto",
+                "alignment-baseline": "auto"
+              },
+              "typed_instruction_properties": [
+                "top",
+                "right",
+                "bottom",
+                "left",
+                "margin-top",
+                "margin-right",
+                "margin-bottom",
+                "margin-left"
+              ],
+              "used_css": {
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px"
+              },
+              "svg_attributes": null
+            },
+            {
+              "id": "N000358",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1)",
+              "css": {
+                "display": "block",
+                "position": "static",
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "transform": "none",
+                "translate": "none",
+                "rotate": "none",
+                "scale": "none",
+                "vertical-align": "baseline",
+                "text-align": "start",
+                "direction": "ltr",
+                "writing-mode": "horizontal-tb",
+                "text-orientation": "mixed",
+                "text-indent": "0px",
+                "justify-content": "normal",
+                "align-items": "normal",
+                "align-content": "normal",
+                "align-self": "auto",
+                "order": "0",
+                "gap": "normal",
+                "column-gap": "normal",
+                "row-gap": "normal",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px",
+                "padding-top": "0px",
+                "padding-right": "0px",
+                "padding-bottom": "0px",
+                "padding-left": "0px",
+                "letter-spacing": "normal",
+                "word-spacing": "0px",
+                "x": "0px",
+                "y": "0px",
+                "text-anchor": "start",
+                "dominant-baseline": "auto",
+                "alignment-baseline": "auto"
+              },
+              "typed_instruction_properties": [
+                "top",
+                "right",
+                "bottom",
+                "left",
+                "margin-top",
+                "margin-right",
+                "margin-bottom",
+                "margin-left"
+              ],
+              "used_css": {
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px"
+              },
+              "svg_attributes": null
+            },
+            {
+              "id": "N000360",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2)",
+              "css": {
+                "display": "flex",
+                "position": "static",
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "transform": "none",
+                "translate": "none",
+                "rotate": "none",
+                "scale": "none",
+                "vertical-align": "baseline",
+                "text-align": "start",
+                "direction": "ltr",
+                "writing-mode": "horizontal-tb",
+                "text-orientation": "mixed",
+                "text-indent": "0px",
+                "justify-content": "normal",
+                "align-items": "normal",
+                "align-content": "normal",
+                "align-self": "auto",
+                "order": "0",
+                "gap": "normal",
+                "column-gap": "normal",
+                "row-gap": "normal",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px",
+                "padding-top": "26px",
+                "padding-right": "26px",
+                "padding-bottom": "26px",
+                "padding-left": "26px",
+                "letter-spacing": "normal",
+                "word-spacing": "0px",
+                "x": "0px",
+                "y": "0px",
+                "text-anchor": "start",
+                "dominant-baseline": "auto",
+                "alignment-baseline": "auto"
+              },
+              "typed_instruction_properties": [
+                "top",
+                "right",
+                "bottom",
+                "left",
+                "margin-top",
+                "margin-right",
+                "margin-bottom",
+                "margin-left"
+              ],
+              "used_css": {
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px"
+              },
+              "svg_attributes": null
+            },
+            {
+              "id": "N000361",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+              "css": {
+                "display": "block",
+                "position": "static",
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "transform": "none",
+                "translate": "none",
+                "rotate": "none",
+                "scale": "none",
+                "vertical-align": "baseline",
+                "text-align": "start",
+                "direction": "ltr",
+                "writing-mode": "horizontal-tb",
+                "text-orientation": "mixed",
+                "text-indent": "0px",
+                "justify-content": "normal",
+                "align-items": "normal",
+                "align-content": "normal",
+                "align-self": "auto",
+                "order": "0",
+                "gap": "normal",
+                "column-gap": "normal",
+                "row-gap": "normal",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px",
+                "padding-top": "18px",
+                "padding-right": "25px",
+                "padding-bottom": "18px",
+                "padding-left": "25px",
+                "letter-spacing": "normal",
+                "word-spacing": "0px",
+                "x": "0px",
+                "y": "0px",
+                "text-anchor": "start",
+                "dominant-baseline": "auto",
+                "alignment-baseline": "auto"
+              },
+              "typed_instruction_properties": [
+                "top",
+                "right",
+                "bottom",
+                "left",
+                "margin-top",
+                "margin-right",
+                "margin-bottom",
+                "margin-left"
+              ],
+              "used_css": {
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px"
+              },
+              "svg_attributes": null
+            },
+            {
+              "id": "N000363",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(1)",
+              "css": {
+                "display": "block",
+                "position": "static",
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "transform": "none",
+                "translate": "none",
+                "rotate": "none",
+                "scale": "none",
+                "vertical-align": "baseline",
+                "text-align": "start",
+                "direction": "ltr",
+                "writing-mode": "horizontal-tb",
+                "text-orientation": "mixed",
+                "text-indent": "0px",
+                "justify-content": "normal",
+                "align-items": "normal",
+                "align-content": "normal",
+                "align-self": "auto",
+                "order": "0",
+                "gap": "normal",
+                "column-gap": "normal",
+                "row-gap": "normal",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px",
+                "padding-top": "0px",
+                "padding-right": "0px",
+                "padding-bottom": "0px",
+                "padding-left": "0px",
+                "letter-spacing": "normal",
+                "word-spacing": "0px",
+                "x": "0px",
+                "y": "0px",
+                "text-anchor": "start",
+                "dominant-baseline": "auto",
+                "alignment-baseline": "auto"
+              },
+              "typed_instruction_properties": [
+                "top",
+                "right",
+                "bottom",
+                "left",
+                "margin-top",
+                "margin-right",
+                "margin-bottom",
+                "margin-left"
+              ],
+              "used_css": {
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px"
+              },
+              "svg_attributes": null
+            },
+            {
+              "id": "N000365",
+              "path": "footer:nth-of-type(1) > span:nth-of-type(1)",
+              "css": {
+                "display": "block",
+                "position": "static",
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "transform": "none",
+                "translate": "none",
+                "rotate": "none",
+                "scale": "none",
+                "vertical-align": "baseline",
+                "text-align": "start",
+                "direction": "ltr",
+                "writing-mode": "horizontal-tb",
+                "text-orientation": "mixed",
+                "text-indent": "0px",
+                "justify-content": "normal",
+                "align-items": "normal",
+                "align-content": "normal",
+                "align-self": "auto",
+                "order": "0",
+                "gap": "normal",
+                "column-gap": "normal",
+                "row-gap": "normal",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px",
+                "padding-top": "0px",
+                "padding-right": "0px",
+                "padding-bottom": "0px",
+                "padding-left": "0px",
+                "letter-spacing": "normal",
+                "word-spacing": "0px",
+                "x": "0px",
+                "y": "0px",
+                "text-anchor": "start",
+                "dominant-baseline": "auto",
+                "alignment-baseline": "auto"
+              },
+              "typed_instruction_properties": [
+                "top",
+                "right",
+                "bottom",
+                "left",
+                "margin-top",
+                "margin-right",
+                "margin-bottom",
+                "margin-left"
+              ],
+              "used_css": {
+                "top": "auto",
+                "right": "auto",
+                "bottom": "auto",
+                "left": "auto",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px"
+              },
+              "svg_attributes": null
+            },
+            {
+              "id": "N000367",
+              "path": "footer:nth-of-type(1)",
+              "css": {
+                "display": "flex",
+                "position": "absolute",
+                "top": "auto",
+                "right": "56px",
+                "bottom": "23px",
+                "left": "56px",
+                "transform": "none",
+                "translate": "none",
+                "rotate": "none",
+                "scale": "none",
+                "vertical-align": "baseline",
+                "text-align": "start",
+                "direction": "ltr",
+                "writing-mode": "horizontal-tb",
+                "text-orientation": "mixed",
+                "text-indent": "0px",
+                "justify-content": "normal",
+                "align-items": "flex-start",
+                "align-content": "normal",
+                "align-self": "auto",
+                "order": "0",
+                "gap": "30px",
+                "column-gap": "30px",
+                "row-gap": "30px",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px",
+                "padding-top": "11px",
+                "padding-right": "0px",
+                "padding-bottom": "0px",
+                "padding-left": "0px",
+                "letter-spacing": "normal",
+                "word-spacing": "0px",
+                "x": "0px",
+                "y": "0px",
+                "text-anchor": "start",
+                "dominant-baseline": "auto",
+                "alignment-baseline": "auto"
+              },
+              "typed_instruction_properties": [
+                "top",
+                "right",
+                "bottom",
+                "left",
+                "margin-top",
+                "margin-right",
+                "margin-bottom",
+                "margin-left"
+              ],
+              "used_css": {
+                "top": "843.535px",
+                "right": "56px",
+                "bottom": "23px",
+                "left": "56px",
+                "margin-top": "0px",
+                "margin-right": "0px",
+                "margin-bottom": "0px",
+                "margin-left": "0px"
+              },
+              "svg_attributes": null
+            }
+          ],
+          "font_elements": [
+            {
+              "id": "N000340",
+              "path": "div:nth-of-type(1) > span:nth-of-type(1)"
+            },
+            {
+              "id": "N000345",
+              "path": "div:nth-of-type(1) > span:nth-of-type(1) > b:nth-of-type(1)"
+            },
+            {
+              "id": "N000346",
+              "path": "div:nth-of-type(1) > span:nth-of-type(2)"
+            },
+            {
+              "id": "N000348",
+              "path": "h1:nth-of-type(1)"
+            },
+            {
+              "id": "N000351",
+              "path": "h1:nth-of-type(1) > em:nth-of-type(1)"
+            },
+            {
+              "id": "N000352",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)"
+            },
+            {
+              "id": "N000358",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1)"
+            },
+            {
+              "id": "N000361",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)"
+            },
+            {
+              "id": "N000363",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(1)"
+            },
+            {
+              "id": "N000365",
+              "path": "footer:nth-of-type(1) > span:nth-of-type(1)"
+            }
+          ]
+        },
+        "fonts": [
+          {
+            "id": "N000340",
+            "path": "div:nth-of-type(1) > span:nth-of-type(1)",
+            "fonts": [
+              {
+                "familyName": "Scientific Sans Print Text",
+                "postScriptName": "ScientificSansPrintText-500",
+                "isCustomFont": true,
+                "glyphCount": 31
+              },
+              {
+                "familyName": "Scientific Sans Print Text",
+                "postScriptName": "ScientificSansPrintText-650",
+                "isCustomFont": true,
+                "glyphCount": 6
+              }
+            ]
+          },
+          {
+            "id": "N000345",
+            "path": "div:nth-of-type(1) > span:nth-of-type(1) > b:nth-of-type(1)",
+            "fonts": [
+              {
+                "familyName": "Scientific Sans Print Text",
+                "postScriptName": "ScientificSansPrintText-500",
+                "isCustomFont": true,
+                "glyphCount": 31
+              }
+            ]
+          },
+          {
+            "id": "N000346",
+            "path": "div:nth-of-type(1) > span:nth-of-type(2)",
+            "fonts": [
+              {
+                "familyName": "Scientific Sans Print Text",
+                "postScriptName": "ScientificSansPrintText-650",
+                "isCustomFont": true,
+                "glyphCount": 22
+              }
+            ]
+          },
+          {
+            "id": "N000348",
+            "path": "h1:nth-of-type(1)",
+            "fonts": [
+              {
+                "familyName": "Scientific Sans Print Display",
+                "postScriptName": "ScientificSansPrintDisplay-750",
+                "isCustomFont": true,
+                "glyphCount": 48
+              }
+            ]
+          },
+          {
+            "id": "N000351",
+            "path": "h1:nth-of-type(1) > em:nth-of-type(1)",
+            "fonts": [
+              {
+                "familyName": "Scientific Sans Print Display",
+                "postScriptName": "ScientificSansPrintDisplay-750",
+                "isCustomFont": true,
+                "glyphCount": 12
+              }
+            ]
+          },
+          {
+            "id": "N000352",
+            "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+            "fonts": [
+              {
+                "familyName": "Scientific Sans Print Text",
+                "postScriptName": "ScientificSansPrintText-400",
+                "isCustomFont": true,
+                "glyphCount": 111
+              }
+            ]
+          },
+          {
+            "id": "N000358",
+            "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1)",
+            "fonts": [
+              {
+                "familyName": "Scientific Sans Print Text",
+                "postScriptName": "ScientificSansPrintText-400",
+                "isCustomFont": true,
+                "glyphCount": 86
+              }
+            ]
+          },
+          {
+            "id": "N000361",
+            "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "fonts": [
+              {
+                "familyName": "Scientific Sans Print Text",
+                "postScriptName": "ScientificSansPrintText-400",
+                "isCustomFont": true,
+                "glyphCount": 76
+              }
+            ]
+          },
+          {
+            "id": "N000363",
+            "path": "div:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(1)",
+            "fonts": [
+              {
+                "familyName": "Scientific Sans Print Text",
+                "postScriptName": "ScientificSansPrintText-400",
+                "isCustomFont": true,
+                "glyphCount": 55
+              }
+            ]
+          },
+          {
+            "id": "N000365",
+            "path": "footer:nth-of-type(1) > span:nth-of-type(1)",
+            "fonts": [
+              {
+                "familyName": "Scientific Sans Print Text",
+                "postScriptName": "ScientificSansPrintText-400",
+                "isCustomFont": true,
+                "glyphCount": 7
+              }
+            ]
+          }
+        ],
+        "font_issues": [],
+        "colors": {
+          "canvas": {
+            "width": 1600,
+            "height": 900,
+            "scale": 0.8
+          },
+          "nodes": [
+            {
+              "text": "ENIAC ",
+              "path": "div:nth-of-type(1) > span:nth-of-type(1)",
+              "svg": false,
+              "font_family": "\"Scientific Sans Print Text\", sans-serif",
+              "font_px": 18,
+              "font_effective_px": 18,
+              "weight": "650",
+              "pairs": [
+                {
+                  "foreground": "rgb(15, 23, 42)",
+                  "opacity": 1,
+                  "background": {
+                    "rgb": [
+                      255,
+                      255,
+                      255
+                    ],
+                    "css": "rgb(255, 255, 255)",
+                    "opacity": 1,
+                    "path": ""
+                  },
+                  "effective_rgb": [
+                    15,
+                    23,
+                    42
+                  ],
+                  "contrast": 17.85253496299567
+                }
+              ],
+              "fragments": [
+                {
+                  "x": 108.984375,
+                  "y": 25.6640625,
+                  "width": 59.82421875,
+                  "height": 21.25
+                }
+              ]
+            },
+            {
+              "text": "· Vinculação de serviços SINAPI",
+              "path": "div:nth-of-type(1) > span:nth-of-type(1) > b:nth-of-type(1)",
+              "svg": false,
+              "font_family": "\"Scientific Sans Print Text\", sans-serif",
+              "font_px": 18,
+              "font_effective_px": 18,
+              "weight": "500",
+              "pairs": [
+                {
+                  "foreground": "rgb(71, 85, 105)",
+                  "opacity": 1,
+                  "background": {
+                    "rgb": [
+                      255,
+                      255,
+                      255
+                    ],
+                    "css": "rgb(255, 255, 255)",
+                    "opacity": 1,
+                    "path": ""
+                  },
+                  "effective_rgb": [
+                    71,
+                    85,
+                    105
+                  ],
+                  "contrast": 7.577663953533317
+                }
+              ],
+              "fragments": [
+                {
+                  "x": 168.80859375,
+                  "y": 25.6640625,
+                  "width": 274.6484375,
+                  "height": 21.25
+                }
+              ]
+            },
+            {
+              "text": "TRABALHOS RELACIONADOS",
+              "path": "div:nth-of-type(1) > span:nth-of-type(2)",
+              "svg": false,
+              "font_family": "\"Scientific Sans Print Text\", sans-serif",
+              "font_px": 15,
+              "font_effective_px": 15,
+              "weight": "650",
+              "pairs": [
+                {
+                  "foreground": "rgb(15, 118, 110)",
+                  "opacity": 1,
+                  "background": {
+                    "rgb": [
+                      255,
+                      255,
+                      255
+                    ],
+                    "css": "rgb(255, 255, 255)",
+                    "opacity": 1,
+                    "path": ""
+                  },
+                  "effective_rgb": [
+                    15,
+                    118,
+                    110
+                  ],
+                  "contrast": 5.473250081210842
+                }
+              ],
+              "fragments": [
+                {
+                  "x": 1295.234375,
+                  "y": 27.6171875,
+                  "width": 248.76953125,
+                  "height": 18.75
+                }
+              ]
+            },
+            {
+              "text": "Grafos e modelos de linguagem: para ",
+              "path": "h1:nth-of-type(1)",
+              "svg": false,
+              "font_family": "\"Scientific Sans Print Display\", sans-serif",
+              "font_px": 66,
+              "font_effective_px": 66,
+              "weight": "750",
+              "pairs": [
+                {
+                  "foreground": "rgb(15, 23, 42)",
+                  "opacity": 1,
+                  "background": {
+                    "rgb": [
+                      255,
+                      255,
+                      255
+                    ],
+                    "css": "rgb(255, 255, 255)",
+                    "opacity": 1,
+                    "path": ""
+                  },
+                  "effective_rgb": [
+                    15,
+                    23,
+                    42
+                  ],
+                  "contrast": 17.85253496299567
+                }
+              ],
+              "fragments": [
+                {
+                  "x": 55.99609375,
+                  "y": 82.734375,
+                  "width": 1061.40625,
+                  "height": 80
+                }
+              ]
+            },
+            {
+              "text": "qual tarefa?",
+              "path": "h1:nth-of-type(1) > em:nth-of-type(1)",
+              "svg": false,
+              "font_family": "\"Scientific Sans Print Display\", sans-serif",
+              "font_px": 66,
+              "font_effective_px": 66,
+              "weight": "750",
+              "pairs": [
+                {
+                  "foreground": "rgb(15, 118, 110)",
+                  "opacity": 1,
+                  "background": {
+                    "rgb": [
+                      255,
+                      255,
+                      255
+                    ],
+                    "css": "rgb(255, 255, 255)",
+                    "opacity": 1,
+                    "path": ""
+                  },
+                  "effective_rgb": [
+                    15,
+                    118,
+                    110
+                  ],
+                  "contrast": 5.473250081210842
+                }
+              ],
+              "fragments": [
+                {
+                  "x": 1117.40234375,
+                  "y": 82.734375,
+                  "width": 340.46875,
+                  "height": 80
+                }
+              ]
+            },
+            {
+              "text": "Gestão de informações de ativos construídos: proposta com grafos e modelos de linguagem [Boscariol et al., 2024].",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+              "svg": false,
+              "font_family": "\"Scientific Sans Print Text\", sans-serif",
+              "font_px": 26,
+              "font_effective_px": 26,
+              "weight": "400",
+              "pairs": [
+                {
+                  "foreground": "rgb(15, 23, 42)",
+                  "opacity": 1,
+                  "background": {
+                    "rgb": [
+                      248,
+                      250,
+                      252
+                    ],
+                    "css": "rgb(248, 250, 252)",
+                    "opacity": 1,
+                    "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1)"
+                  },
+                  "effective_rgb": [
+                    15,
+                    23,
+                    42
+                  ],
+                  "contrast": 17.062933971317335
+                }
+              ],
+              "fragments": [
+                {
+                  "x": 83.2421875,
+                  "y": 211.66015625,
+                  "width": 563.7890625,
+                  "height": 31.25
+                },
+                {
+                  "x": 83.2421875,
+                  "y": 248.046875,
+                  "width": 563.90625,
+                  "height": 31.25
+                },
+                {
+                  "x": 83.2421875,
+                  "y": 284.43359375,
+                  "width": 286.66015625,
+                  "height": 31.25
+                }
+              ]
+            },
+            {
+              "text": "Consulta a propriedades e relações de modelos de edificações [Iranmanesh et al., 2025].",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1)",
+              "svg": false,
+              "font_family": "\"Scientific Sans Print Text\", sans-serif",
+              "font_px": 26,
+              "font_effective_px": 26,
+              "weight": "400",
+              "pairs": [
+                {
+                  "foreground": "rgb(15, 23, 42)",
+                  "opacity": 1,
+                  "background": {
+                    "rgb": [
+                      248,
+                      250,
+                      252
+                    ],
+                    "css": "rgb(248, 250, 252)",
+                    "opacity": 1,
+                    "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2)"
+                  },
+                  "effective_rgb": [
+                    15,
+                    23,
+                    42
+                  ],
+                  "contrast": 17.062933971317335
+                }
+              ],
+              "fragments": [
+                {
+                  "x": 841.23046875,
+                  "y": 211.66015625,
+                  "width": 625.37109375,
+                  "height": 31.25
+                },
+                {
+                  "x": 841.23046875,
+                  "y": 248.046875,
+                  "width": 464.78515625,
+                  "height": 31.25
+                }
+              ]
+            },
+            {
+              "text": "Nosso recorte: opções do catálogo nas decisões e na recuperação de serviços.",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+              "svg": false,
+              "font_family": "\"Scientific Sans Print Text\", sans-serif",
+              "font_px": 28,
+              "font_effective_px": 28,
+              "weight": "400",
+              "pairs": [
+                {
+                  "foreground": "rgb(15, 23, 42)",
+                  "opacity": 1,
+                  "background": {
+                    "rgb": [
+                      231,
+                      241,
+                      241
+                    ],
+                    "css": "rgb(231, 241, 241)",
+                    "opacity": 1,
+                    "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)"
+                  },
+                  "effective_rgb": [
+                    15,
+                    23,
+                    42
+                  ],
+                  "contrast": 15.514769609006185
+                }
+              ],
+              "fragments": [
+                {
+                  "x": 85.99609375,
+                  "y": 723.18359375,
+                  "width": 1055.87890625,
+                  "height": 33.75
+                }
+              ]
+            },
+            {
+              "text": "Comparação de tarefas, não de desempenho entre estudos.",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(1)",
+              "svg": false,
+              "font_family": "\"Scientific Sans Print Text\", sans-serif",
+              "font_px": 18,
+              "font_effective_px": 18,
+              "weight": "400",
+              "pairs": [
+                {
+                  "foreground": "rgb(71, 85, 105)",
+                  "opacity": 1,
+                  "background": {
+                    "rgb": [
+                      255,
+                      255,
+                      255
+                    ],
+                    "css": "rgb(255, 255, 255)",
+                    "opacity": 1,
+                    "path": ""
+                  },
+                  "effective_rgb": [
+                    71,
+                    85,
+                    105
+                  ],
+                  "contrast": 7.577663953533317
+                }
+              ],
+              "fragments": [
+                {
+                  "x": 55.99609375,
+                  "y": 800.95703125,
+                  "width": 511.0546875,
+                  "height": 21.25
+                }
+              ]
+            },
+            {
+              "text": "09",
+              "path": "footer:nth-of-type(1) > span:nth-of-type(1)",
+              "svg": false,
+              "font_family": "\"Scientific Sans Print Text\", sans-serif",
+              "font_px": 17,
+              "font_effective_px": 17,
+              "weight": "400",
+              "pairs": [
+                {
+                  "foreground": "rgb(71, 85, 105)",
+                  "opacity": 1,
+                  "background": {
+                    "rgb": [
+                      255,
+                      255,
+                      255
+                    ],
+                    "css": "rgb(255, 255, 255)",
+                    "opacity": 1,
+                    "path": ""
+                  },
+                  "effective_rgb": [
+                    71,
+                    85,
+                    105
+                  ],
+                  "contrast": 7.577663953533317
+                }
+              ],
+              "fragments": [
+                {
+                  "x": 1484.6484375,
+                  "y": 855.78125,
+                  "width": 22.05078125,
+                  "height": 20
+                }
+              ]
+            },
+            {
+              "text": " / ",
+              "path": "footer:nth-of-type(1) > span:nth-of-type(1)",
+              "svg": false,
+              "font_family": "\"Scientific Sans Print Text\", sans-serif",
+              "font_px": 17,
+              "font_effective_px": 17,
+              "weight": "400",
+              "pairs": [
+                {
+                  "foreground": "rgb(71, 85, 105)",
+                  "opacity": 1,
+                  "background": {
+                    "rgb": [
+                      255,
+                      255,
+                      255
+                    ],
+                    "css": "rgb(255, 255, 255)",
+                    "opacity": 1,
+                    "path": ""
+                  },
+                  "effective_rgb": [
+                    71,
+                    85,
+                    105
+                  ],
+                  "contrast": 7.577663953533317
+                }
+              ],
+              "fragments": [
+                {
+                  "x": 1506.69921875,
+                  "y": 855.78125,
+                  "width": 15.25390625,
+                  "height": 20
+                }
+              ]
+            },
+            {
+              "text": "45",
+              "path": "footer:nth-of-type(1) > span:nth-of-type(1)",
+              "svg": false,
+              "font_family": "\"Scientific Sans Print Text\", sans-serif",
+              "font_px": 17,
+              "font_effective_px": 17,
+              "weight": "400",
+              "pairs": [
+                {
+                  "foreground": "rgb(71, 85, 105)",
+                  "opacity": 1,
+                  "background": {
+                    "rgb": [
+                      255,
+                      255,
+                      255
+                    ],
+                    "css": "rgb(255, 255, 255)",
+                    "opacity": 1,
+                    "path": ""
+                  },
+                  "effective_rgb": [
+                    71,
+                    85,
+                    105
+                  ],
+                  "contrast": 7.577663953533317
+                }
+              ],
+              "fragments": [
+                {
+                  "x": 1521.953125,
+                  "y": 855.78125,
+                  "width": 22.05078125,
+                  "height": 20
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "media_box": {
+      "x": 0,
+      "y": 0,
+      "width": 960,
+      "height": 540
+    },
+    "comparison": {
+      "equal_within_tolerance": true,
+      "strict_geometry_matches": false,
+      "tolerance_canvas_px": 0.75,
+      "geometry_policy": {
+        "strict_diagnostic_tolerance_canvas_px": 0.75,
+        "screen_scale": 1,
+        "print_scale": 0.8,
+        "rounding_step_physical_css_px_per_media": 1,
+        "derived_zoom_budget_canvas_px": 2.25,
+        "blocking_geometry_budget_canvas_px": 2.25,
+        "derivation": "1 / screen_scale + 1 / print_scale; 1 + 1 / .8 = 2.25 logical canvas px at the production scales.",
+        "limitation": "A comparison budget, not proof that each difference was caused by rounding. Accumulated drift may exceed it and still blocks; smaller drift remains in diagnostics and requires PDF inspection."
+      },
+      "diagnostics": [
+        {
+          "kind": "NORMALIZED_GEOMETRY_DRIFT",
+          "collection": "nodes",
+          "id": "N000341",
+          "path": "div:nth-of-type(1) > span:nth-of-type(1)",
+          "observable": "dom_range_font_metric_fragment_not_glyph_ink",
+          "fragment": 0,
+          "screen": {
+            "x": 109,
+            "y": 26.8125,
+            "width": 59.859375,
+            "height": 21
+          },
+          "print": {
+            "x": 108.984375,
+            "y": 25.6640625,
+            "width": 59.82421875,
+            "height": 21.25
+          },
+          "delta": {
+            "x": -0.015625,
+            "y": -1.1484375,
+            "width": -0.03515625,
+            "height": 0.25
+          },
+          "strict_diagnostic_limit_canvas_px": 0.75,
+          "blocking_budget_canvas_px": 2.25,
+          "exceeds_zoom_budget": false
+        },
+        {
+          "kind": "NORMALIZED_GEOMETRY_DRIFT",
+          "collection": "nodes",
+          "id": "N000341",
+          "path": "div:nth-of-type(1) > span:nth-of-type(1)",
+          "observable": "dom_range_font_metric_union_not_glyph_ink",
+          "screen": {
+            "x": 109,
+            "y": 26.8125,
+            "width": 59.859375,
+            "height": 21
+          },
+          "print": {
+            "x": 108.984375,
+            "y": 25.6640625,
+            "width": 59.82421875,
+            "height": 21.25
+          },
+          "delta": {
+            "x": -0.015625,
+            "y": -1.1484375,
+            "width": -0.03515625,
+            "height": 0.25
+          },
+          "strict_diagnostic_limit_canvas_px": 0.75,
+          "blocking_budget_canvas_px": 2.25,
+          "exceeds_zoom_budget": false
+        },
+        {
+          "kind": "NORMALIZED_GEOMETRY_DRIFT",
+          "collection": "nodes",
+          "id": "N000344",
+          "path": "div:nth-of-type(1) > span:nth-of-type(1) > b:nth-of-type(1)",
+          "observable": "dom_range_font_metric_fragment_not_glyph_ink",
+          "fragment": 0,
+          "screen": {
+            "x": 168.859375,
+            "y": 26.8125,
+            "width": 274.828125,
+            "height": 21
+          },
+          "print": {
+            "x": 168.80859375,
+            "y": 25.6640625,
+            "width": 274.6484375,
+            "height": 21.25
+          },
+          "delta": {
+            "x": -0.05078125,
+            "y": -1.1484375,
+            "width": -0.1796875,
+            "height": 0.25
+          },
+          "strict_diagnostic_limit_canvas_px": 0.75,
+          "blocking_budget_canvas_px": 2.25,
+          "exceeds_zoom_budget": false
+        },
+        {
+          "kind": "NORMALIZED_GEOMETRY_DRIFT",
+          "collection": "nodes",
+          "id": "N000344",
+          "path": "div:nth-of-type(1) > span:nth-of-type(1) > b:nth-of-type(1)",
+          "observable": "dom_range_font_metric_union_not_glyph_ink",
+          "screen": {
+            "x": 168.859375,
+            "y": 26.8125,
+            "width": 274.828125,
+            "height": 21
+          },
+          "print": {
+            "x": 168.80859375,
+            "y": 25.6640625,
+            "width": 274.6484375,
+            "height": 21.25
+          },
+          "delta": {
+            "x": -0.05078125,
+            "y": -1.1484375,
+            "width": -0.1796875,
+            "height": 0.25
+          },
+          "strict_diagnostic_limit_canvas_px": 0.75,
+          "blocking_budget_canvas_px": 2.25,
+          "exceeds_zoom_budget": false
+        },
+        {
+          "kind": "NORMALIZED_GEOMETRY_DRIFT",
+          "collection": "nodes",
+          "id": "N000362",
+          "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+          "observable": "dom_range_font_metric_fragment_not_glyph_ink",
+          "fragment": 0,
+          "screen": {
+            "x": 87,
+            "y": 722.90625,
+            "width": 1056.328125,
+            "height": 34
+          },
+          "print": {
+            "x": 85.99609375,
+            "y": 723.18359375,
+            "width": 1055.87890625,
+            "height": 33.75
+          },
+          "delta": {
+            "x": -1.00390625,
+            "y": 0.27734375,
+            "width": -0.44921875,
+            "height": -0.25
+          },
+          "strict_diagnostic_limit_canvas_px": 0.75,
+          "blocking_budget_canvas_px": 2.25,
+          "exceeds_zoom_budget": false
+        },
+        {
+          "kind": "NORMALIZED_GEOMETRY_DRIFT",
+          "collection": "nodes",
+          "id": "N000362",
+          "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+          "observable": "dom_range_font_metric_union_not_glyph_ink",
+          "screen": {
+            "x": 87,
+            "y": 722.90625,
+            "width": 1056.328125,
+            "height": 34
+          },
+          "print": {
+            "x": 85.99609375,
+            "y": 723.18359375,
+            "width": 1055.87890625,
+            "height": 33.75
+          },
+          "delta": {
+            "x": -1.00390625,
+            "y": 0.27734375,
+            "width": -0.44921875,
+            "height": -0.25
+          },
+          "strict_diagnostic_limit_canvas_px": 0.75,
+          "blocking_budget_canvas_px": 2.25,
+          "exceeds_zoom_budget": false
+        }
+      ],
+      "issues": []
+    }
+  }
+}

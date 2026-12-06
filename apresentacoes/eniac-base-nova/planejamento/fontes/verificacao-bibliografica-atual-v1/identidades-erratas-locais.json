@@ -1,0 +1,45 @@
+{
+  "kind": "Literal extraction from authorized, already-preserved primary HTML",
+  "created_at": "2026-10-18T03:16:05.859Z",
+  "scientific_support": "NOT_ASSESSED",
+  "extracts": [
+    {
+      "id": "MANNING_IDENTITY",
+      "original_path": "dissertacao-nova-versao-template-ufsc/validacao/avaliacao-experimental-mecanismos/fontes/manning-v6/identidade.html",
+      "original_sha256": "2500db3d6129db8199f5a218b4baee1e40d5983fd5677b792a992110f42b2134",
+      "current_response_sha256": "2500db3d6129db8199f5a218b4baee1e40d5983fd5677b792a992110f42b2134",
+      "binding": "BYTE_IDENTICAL_TO_CURRENT_HTTP_RESPONSE",
+      "fragments": [
+        "<p>\n<a href=\"http://nlp.stanford.edu/%7Emanning/\">Christopher D. Manning</a>,\n<a href=\"https://research.google/people/prabhakarraghavan/\">Prabhakar Raghavan</a>\nand \n<a href=\"http://www.cis.uni-muenchen.de/personen/professoren/schuetze/\">Hinrich\nSch&uuml;tze</a>,\n<i>Introduction to Information Retrieval</i>, Cambridge\nUniversity Press. 2008.\n</p>",
+        "<a\nhref=\"http://nlp.stanford.edu/IR-book/html/htmledition/irbook.html\">HTML\nedition</a> (2009.04.07)",
+        "<a\n  href=\"http://nlp.stanford.edu/IR-book/html/errata.html\">errata</a> (2009.03.31)"
+      ]
+    },
+    {
+      "id": "MANNING_ERRATA",
+      "original_path": "dissertacao-nova-versao-template-ufsc/validacao/avaliacao-experimental-mecanismos/fontes/manning-v6/errata.html",
+      "original_sha256": "1def5f72b79c9e2f08df77a5407f5bf37262ec66e04e40192f8e20663260dd71",
+      "current_response_sha256": "1def5f72b79c9e2f08df77a5407f5bf37262ec66e04e40192f8e20663260dd71",
+      "binding": "BYTE_IDENTICAL_TO_CURRENT_HTTP_RESPONSE",
+      "fragments": [
+        "<h1>Introduction to Information Retrieval: Errata</h1>",
+        "<h2>CORRECTIONS MADE IN THE 2ND PRINTING OF IIR</h2>",
+        "<h2>CORRECTIONS MADE IN THE 3RD PRINTING OF IIR</h2>"
+      ]
+    },
+    {
+      "id": "RDF_ERRATA",
+      "original_path": "dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/rdf-errata.html",
+      "original_sha256": "aea23b6800cda21820f1ed9e9efd5478d49864d62ad60ae74b2bcec087d05e61",
+      "current_response_sha256": "090d3e19fb9389065642e423b1091433dc5cf0739d9f1ebeae9cfdb7ce94b503",
+      "binding": "SAME_SELF_IDENTIFIED_WIKI_REVISION_5375_AND_LAST_EDIT_DATE_NOT_BYTE_IDENTICAL",
+      "binding_limits": "Current HTTP receipt preserves oldid5375 and last-edited11June2026. Different HTML body hashes remain explicit; page chrome/cache timestamps can differ. Literal rows also checked visually in the web rendition during this task.",
+      "fragments": [
+        "<tr id=\"erratum&#95;13\">\n<td>13</td>\n<td>Missing references to RDF 1.0 <a rel=\"nofollow\" class=\"external autonumber\" href=\"http://lists.w3.org/Archives/Public/public-rdf-comments/2014Nov/0001.html\">[8]</a></td>\n<td>Jonathan Rees</td>\n<td>Primer, Concepts, Semantics, What's New in RDF 1.1</td>\n<td>editorial</td>\n<td>Add links to RDF 1.0 documents to keep history (e.g. RDF 1.0 Concepts <a rel=\"nofollow\" class=\"external autonumber\" href=\"https://www.w3.org/TR/2004/REC-rdf-concepts-20040210/\">[9]</a>)\n</td>\n<td>Fixed in RDF 1.2</td>\n</tr>",
+        "<tr id=\"erratum&#95;27\">\n<td>27</td>\n<td>Error in the Dataset isomorphism definition\n<a rel=\"nofollow\" class=\"external autonumber\" href=\"https://lists.w3.org/Archives/Public/public-rdf-comments/2019Aug/0000.html\">[21]</a></td>\n<td>Rachel Arnold, Ivan Herman</td>\n<td>Concepts</td>\n<td>technical</td>\n<td><a rel=\"nofollow\" class=\"external text\" href=\"https://lists.w3.org/Archives/Public/public-rdf-comments/2019Aug/0000.html\">See email</a></td>\n<td>Fixed in RDF 1.2</td>\n</tr>",
+        "<tr id=\"erratum&#95;29\">\n<td>29</td>\n<td>Terminology about IRIs\n<a rel=\"nofollow\" class=\"external autonumber\" href=\"https://www.w3.org/mid/b7c022fa-6acf-e11e-6ba8-f584ef3ae4cd@w3.org\">[23]</a></td>\n<td>Pierre-Antoine Champin</td>\n<td>Concepts, Turtle, TriG, RDF/XML</td>\n<td>editorial</td>\n<td><a rel=\"nofollow\" class=\"external text\" href=\"https://www.w3.org/mid/b7c022fa-6acf-e11e-6ba8-f584ef3ae4cd@w3.org\">See email</a></td>\n<td>Fixed in RDF 1.2</td>\n</tr>"
+      ]
+    }
+  ]
+}
+

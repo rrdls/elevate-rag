@@ -1,0 +1,8 @@
+.pdf-visibility-status { display: inline-flex; align-items: center; gap: 7px; white-space: nowrap; color: var(--muted); font-size: 17px; line-height: 1.25; }
+.pdf-visibility-status svg { flex-shrink: 0; }
+.overview-grid .pdf-visibility-overview { display: inline-flex; align-items: center; gap: 6px; margin: 12px 0 0; color: var(--muted); font-size: 13px; }
+.print-view .slide-slot[data-hidden-in-pdf="true"] { display: none !important; }
+@media print {
+  .slide-slot[data-hidden-in-pdf="true"] { display: none !important; }
+  .slide-slot[data-last-pdf-slide="true"] { break-after: auto !important; }
+}

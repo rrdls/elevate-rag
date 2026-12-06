@@ -1,0 +1,145 @@
+\chapter{Introdução}\label{cap:introducao}
+
+\section{Contexto da identificação de itens de custo na construção}\label{sec:intro-contexto}
+
+A elaboração de um orçamento de obra envolve discriminar os serviços previstos no projeto, quantificá-los e estabelecer seus custos unitários \cite{tcu2014planilhas}.
+A planilha orçamentária reúne descrições, unidades, quantidades e valores dos serviços, relacionando a especificação técnica da obra à sua representação econômica \cite{tcu2014planilhas}.
+Nesse processo, o uso inadequado de referências de custos é uma das fontes de imprecisão apontadas pelo Tribunal de Contas da União (TCU) \cite{tcu2014planilhas}.
+
+Uma dessas referências é o Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil (SINAPI), que disponibiliza informações sobre preços de insumos e custos de serviços e tem sua produção compartilhada entre a Caixa Econômica Federal (CAIXA) e o Instituto Brasileiro de Geografia e Estatística (IBGE) \cite{tcu2014planilhas}.
+Uma composição de custo unitário discrimina os materiais, a mão de obra, os equipamentos e os serviços auxiliares necessários à execução de uma unidade de serviço, com coeficientes que relacionam esses recursos à unidade de serviço \cite{tcu2014planilhas}.
+Assim, selecionar uma referência de custo exige considerar o serviço representado pela composição, e não somente o valor que lhe está associado \cite{tcu2014planilhas}.
+
+Neste trabalho, a identificação de itens de custo corresponde à associação de uma descrição de projeto a um ou mais serviços do recorte SINAPI representado no estudo.
+A entrada é o texto descritivo encontrado em uma linha de planilha, enquanto a saída solicitada é formada por códigos de serviços e pelas descrições correspondentes no catálogo.
+A correspondência é investigada no recorte de instalações hidrossanitárias e elétricas representado no catálogo utilizado.
+Na representação adotada, esse recorte abrange serviços de água fria, esgoto sanitário, eletrificação e iluminação externa, detalhados no Capítulo~\ref{cap:grafo-sinapi}.
+
+\section{Problema de pesquisa}\label{sec:intro-problema}
+
+As descrições consideradas na pesquisa são extraídas de planilhas de projetos e combinam campos como seção, subseção, item e descrição, sem utilizar quantidade ou unidade de medição como evidência para a vinculação.
+Nessas entradas, a informação disponível pode não explicitar todas as distinções que separam os serviços do recorte de referência, como material, dimensão nominal, condição de instalação e itens incluídos.
+O problema é estabelecer uma correspondência tecnicamente compatível entre essa informação e os itens de referência, sob uma política que admite múltiplos códigos aceitáveis quando a descrição não permite distinguir todas as condições técnicas.
+
+A sigla PVC designa o policloreto de vinila, denominação utilizada na documentação SINAPI \cite{caixa2024eletricas}.
+Considere, como ilustração sintética, a descrição \textit{tubo de PVC para esgoto, dimensão nominal de 100 mm}.
+Ela informa o material, a finalidade e uma dimensão, mas não informa o trecho da rede em que o tubo será instalado.
+Na documentação SINAPI, os ramais são tubulações horizontais que recebem esgoto dos pontos de coleta, enquanto as prumadas correspondem aos encaminhamentos verticais da tubulação \cite{caixa2023esgoto}.
+Os subcoletores aéreos recebem o esgoto proveniente dos trechos verticais e o conduzem até as tubulações enterradas \cite{caixa2023esgoto}.
+O caderno de esgoto inclui composições de tubos de PVC com dimensão nominal de 100 mm para instalação em ramal, prumada e subcoletor aéreo \cite{caixa2023esgoto}.
+Pela política de anotação desta pesquisa, essas posições podem permanecer como alternativas aceitáveis quando a entrada não especifica essa condição e não apresenta outra contradição técnica.
+Em contrapartida, um candidato que indique dimensão nominal de 50 mm contradiz a dimensão de 100 mm explicitada nessa ilustração.
+
+Para esta pesquisa, \textit{compatibilidade} significa que os atributos e o escopo do serviço candidato não contradizem a informação técnica disponível na descrição.
+Uma informação ausente não equivale à indicação de um valor específico: ela pode deixar mais de uma alternativa admissível.
+Essa definição orienta a adoção de conjuntos de códigos aceitáveis, em vez de exigir uma única resposta quando a entrada não sustenta essa distinção.
+Um \textit{candidato} é um serviço do catálogo disponibilizado ao procedimento de decisão, e um \textit{código aceitável} é aquele que pertence ao conjunto de referência estabelecido para a descrição avaliada.
+
+A distinção entre semelhança textual e compatibilidade técnica é central à formulação: duas descrições podem compartilhar termos e ainda assim diferir em um atributo que determina a aceitação do serviço.
+A tarefa também não se encerra na identificação de uma categoria ampla, pois o resultado requerido é a associação a serviços específicos, identificados por códigos.
+O recorte não inclui a elaboração de um orçamento completo: a vinculação é uma etapa de identificação, distinta da quantificação dos serviços e da formação do preço final da obra.
+
+\section{Lacuna e motivação científica}\label{sec:intro-motivacao}
+
+A associação de uma menção textual a uma entidade identificada em uma base de conhecimento é estudada como \textit{vinculação de entidades}, ou \textit{entity linking} \cite{sevgili2022neuralel}.
+Na revisão de Sevgili e colaboradores, uma arquitetura genérica de sistemas neurais distingue a geração de candidatos da ordenação ou desambiguação das entidades possíveis, sem que essa divisão esgote as arquiteturas examinadas \cite{sevgili2022neuralel}.
+Na presente pesquisa, a descrição do serviço desempenha o papel da menção de entrada, e os serviços SINAPI representados no catálogo constituem as entidades de destino.
+Esse enquadramento torna explícito que o problema requer decidir entre referências identificáveis, e não apenas atribuir um rótulo de classe ao texto.
+
+Modelos de linguagem de grande porte, denominados LLMs a partir de \textit{Large Language Models}, processam linguagem a partir de representações aprendidas em grandes coleções de texto e podem receber instruções e contexto para executar tarefas \cite{pan2024roadmap}.
+Grafos de conhecimento representam entidades e relações de maneira explícita, permitindo utilizar conhecimento estruturado como informação externa aos modelos \cite{pan2024roadmap}.
+A síntese de Pan e colaboradores distingue formas de enriquecer modelos com grafos, utilizar modelos em tarefas de grafos e integrar ambos em mecanismos complementares \cite{pan2024roadmap}.
+
+No domínio da construção, Gatto, Mirarchi e Pavan propõem uma abordagem com modelos de linguagem para classificar descrições de custos em uma taxonomia de três níveis e extrair informações de documentos de contratação \cite{gatto2025cost}.
+Sousa e colaboradores organizam descrições de tarefas extraídas de planilhas de quantidades de contratos públicos portugueses e empregam modelos de linguagem na ampliação sintética de um conjunto para classificação \cite{sousa2025boq}.
+Esses trabalhos oferecem pontos de comparação para a interpretação e a organização de textos de construção \cite{gatto2025cost,sousa2025boq}.
+
+Há também antecedentes que associam características de elementos construtivos a itens de custos por regras: quando as condições especificadas são satisfeitas, a regra produz a associação ao código indicado em sua conclusão \cite{liu2016costontology}.
+Outro antecedente parte de informações de um modelo digital de edificação, recupera registros de um banco de custos, exclui candidatos tecnicamente incompatíveis e limita a decisão posterior aos registros retidos \cite{alderham2026multimodal}.
+
+A tarefa aqui definida fixa como resultado requerido códigos do recorte SINAPI cujas especificações sejam compatíveis com o texto disponível.
+O Capítulo~\ref{cap:trabalhos-relacionados} confronta essas tarefas, mecanismos e condições de avaliação; o posicionamento da pesquisa não pressupõe inexistência de outras soluções nem exclusividade da combinação genérica de recuperação, atributos e modelo de linguagem.
+
+Nesta dissertação, a combinação de LLMs com um grafo de conhecimento é investigada por meio de um procedimento em etapas no qual o modelo interpreta a descrição entre opções fornecidas pelo grafo, e as operações sobre o grafo restringem as rotas e recuperam candidatos.
+O grafo organiza classes, grupos funcionais, documentação técnica, componentes, atributos e valores, até alcançar os serviços que podem ser oferecidos à decisão final.
+O significado dessas entidades e seus papéis na navegação são explicitados no modelo conceitual da Seção~\ref{sec:grafo-modelo}.
+As consultas recuperam serviços vinculados à documentação técnica e aos componentes selecionados e os ordenam pelo número de correspondências com os atributos extraídos; essa ordenação não equivale a exigir coincidência de todos os atributos.
+As instruções de desambiguação exigem que o modelo copie códigos e descrições da lista de candidatos; essa instrução não constitui, por si só, uma validação executada da pertinência de cada resposta à lista.
+As operações de recuperação e os controles das respostas são especificados, respectivamente, nas Seções~\ref{sec:grafo-operacoes} e~\ref{sec:metodo-validacao}.
+O interesse científico está em avaliar como esse encadeamento se comporta diante das descrições disponíveis e em localizar, nos registros das etapas, onde alternativas aceitáveis deixam de ser preservadas.
+
+\section{Questão de pesquisa e objetivo geral}\label{sec:intro-questao}
+
+A recuperação híbrida adotada como comparação combina proximidade semântica obtida por representações vetoriais com correspondência lexical de termos; seus candidatos são submetidos à desambiguação por modelo de linguagem, com regras centrais de instrução e limite final compartilhados com a proposta.
+Os fundamentos dessas representações e o mecanismo de fusão das listas recuperadas são apresentados, respectivamente, nas Seções~\ref{sec:fund-recuperacao} e~\ref{sec:avaliacao-fusao}.
+
+A questão central que orienta a dissertação é: \textit{em que medida um método em etapas, combinando modelos de linguagem e um grafo de conhecimento, melhora a vinculação de descrições de serviços a itens SINAPI, em comparação com recuperação híbrida seguida de desambiguação por modelo de linguagem?}
+
+O objetivo geral é desenvolver e avaliar esse método no recorte de instalações representado pelo grafo.
+O desenvolvimento abrange a representação do conhecimento técnico e o procedimento que associa descrições aos serviços, enquanto a avaliação compara estratégias de geração de candidatos e suas decisões finais.
+Essa comparação mantém comuns as descrições de entrada, o recorte de serviços, os limites das listas e as regras centrais de instrução; ela confronta duas implementações completas, incluindo suas diferenças de geração de candidatos, contexto e tratamento das respostas.
+Na análise operacional, as chamadas contabilizam os eventos de resposta capturados pelo coletor, e os tokens preservam as contagens informadas pelos provedores ou normalizadas pelo coletor, conforme as regras e os limites da Seção~\ref{sec:avaliacao-operacionais}.
+A representação da entrada e da saída dos modelos em tokens é fundamentada na Seção~\ref{sec:fund-modelos}.
+O reaproveitamento de etapas entre configurações exige distinguir esses indicadores do total físico de requisições de uma execução conjunta.
+
+Quatro perguntas auxiliares organizam a análise da questão central.
+\textbf{QP1 -- Qualidade final:} como varia a presença de pelo menos um código aceitável na saída final entre as estratégias e as configurações avaliadas?
+\textbf{QP2 -- Disponibilidade de candidatos:} como variam a presença de pelo menos um código aceitável nas listas de candidatos e sua relação com o resultado final?
+\textbf{QP3 -- Diagnóstico das etapas:} qual é o primeiro ponto em que nenhuma alternativa de referência permanece alcançável nos caminhos reconstruídos com o grafo local e os registros, e que decisões registradas permitem caracterizar essas perdas?
+\textbf{QP4 -- Consumo operacional:} que consumo de chamadas aos modelos e de tokens acompanha os resultados das estratégias?
+Essas perguntas são dimensões de uma mesma investigação comparativa, não estudos independentes nem hipóteses de superioridade estatística estabelecidas antecipadamente.
+
+\section{Objetivos específicos}\label{sec:intro-objetivos}
+
+O objetivo geral é desdobrado nos seguintes objetivos específicos, associados a produtos ou análises verificáveis.
+
+\textbf{OE1 -- Representar o domínio:} construir a representação do recorte técnico SINAPI, explicitando os conceitos, as relações e os atributos necessários à identificação dos serviços.
+
+\textbf{OE2 -- Especificar o método:} descrever o procedimento de vinculação em etapas, incluindo suas entradas, opções admissíveis, operações, saídas e validações.
+
+\textbf{OE3 -- Organizar a avaliação:} documentar a seleção das descrições e a construção dos conjuntos de referências aceitáveis, contemplando os casos em que a informação disponível admite múltiplas respostas.
+
+\textbf{OE4 -- Comparar as estratégias:} avaliar a disponibilidade de pelo menos um código aceitável entre os candidatos e a qualidade da vinculação final em condições comuns para o método em etapas e a recuperação híbrida seguida de desambiguação.
+
+\textbf{OE5 -- Analisar falhas e consumo:} relacionar os erros aos registros intermediários e examinar chamadas aos modelos e tokens utilizados nas configurações avaliadas.
+
+Os objetivos conectam a representação e a especificação do artefato às evidências produzidas na comparação, de modo que sua discussão não dependa apenas da descrição de ferramentas utilizadas.
+
+\section{Contribuições e delimitação}\label{sec:intro-contribuicoes}
+
+Esta dissertação articula a representação do domínio, o procedimento de vinculação e a avaliação comparativa para investigar a associação entre descrições de serviços e referências padronizadas de custo.
+As contribuições são organizadas em três frentes: um grafo que explicita as relações e distinções do recorte SINAPI; um método de vinculação que combina interpretação textual e restrições desse grafo; e uma avaliação comparativa que relaciona resultados finais, disponibilidade de candidatos e decisões intermediárias.
+Na primeira frente, a representação torna disponíveis ao procedimento os caminhos e os atributos utilizados para recuperar serviços.
+Na segunda, a especificação explicita como as decisões sobre a descrição se transformam em condições de busca e em opções para a seleção final.
+Na terceira, a análise permite confrontar a qualidade da saída com a preservação das referências ao longo das etapas, sem atribuir ao grafo isoladamente um efeito medido para o método completo.
+
+O recorte empírico avaliado reúne 354 descrições com referência não vazia, selecionadas de um conjunto de 683 descrições de planilhas de três projetos públicos: Unidade Básica de Saúde (UBS) Porte I, Creche Pré-Escola Tipo 1 e CEU da Cultura -- Núcleo Básico.
+A referência foi anotada pelo autor, engenheiro civil, que conferiu sugestões automáticas com as descrições e os atributos do grafo e com os documentos SINAPI; não há protocolo independente de concordância documentado.
+As 329 entradas com referência vazia ficaram fora da avaliação comparativa, de modo que os resultados não medem a rejeição correta de entradas sem serviço compatível.
+O recorte de instalações hidrossanitárias e elétricas utilizado na avaliação reúne 3.174 serviços da representação, incluindo as famílias de água fria, esgoto sanitário, eletrificação e iluminação externa consideradas no estudo.
+As 354 descrições avaliadas e os 3.174 serviços distinguem as unidades de entrada do universo que pode fornecer os candidatos; essas contagens não correspondem ao total de descrições de uma obra nem à cobertura integral do SINAPI.
+
+Na avaliação delimitada nesta pesquisa, o limite final é configurado em três serviços, e o sucesso é a presença de pelo menos um código do conjunto aceitável para a descrição, critério denominado Hit@3.
+O indicador corresponde à proporção de descrições que satisfazem essa condição entre os registros avaliáveis com referência.
+Entre esses registros, saídas vazias, ausências de desambiguação e seleções sem código aceitável recebem acerto zero; registros com erro de execução são contabilizados separadamente e não entram na agregação dessa medida.
+Essa medida não afirma que todos os itens retornados estão corretos e não elimina a necessidade de interpretar as diferenças entre alternativas admissíveis.
+A possibilidade de múltiplas referências decorre da política de anotação para entradas insuficientemente especificadas, e não de autorização para completar a especificação com informações que o texto não fornece.
+
+Para esta dissertação, a rastreabilidade das decisões refere-se à possibilidade de inspecionar as hipóteses, os atributos, os candidatos e a saída registrados pelo procedimento.
+Sua abrangência e seus limites, incluindo a cobertura das consultas preservadas, são especificados na Seção~\ref{sec:metodo-rastreabilidade}.
+Ela não pressupõe uma auditoria institucional realizada nem demonstra conformidade de um orçamento completo.
+O alcance da avaliação permanece na vinculação de descrições ao recorte representado: não se investigam nesta comparação redução financeira da obra, automatização integral da orçamentação ou substituição da revisão profissional.
+Os beneficiários potenciais são pesquisadores dessa tarefa e profissionais interessados em examinar associações entre descrições e referências, sem que esse potencial constitua resultado de uma avaliação de implantação.
+
+\section{Organização da dissertação}\label{sec:intro-organizacao}
+
+Os capítulos desenvolvidos distribuem o argumento entre a preparação conceitual, a construção da representação, o método e as evidências de avaliação.
+Após esta introdução, o Capítulo~\ref{cap:referencial-teorico} apresenta os fundamentos do domínio e da abordagem computacional, preparando a compreensão dos objetos SINAPI, da compatibilidade, da vinculação de entidades e dos mecanismos de representação e recuperação.
+
+O Capítulo~\ref{cap:grafo-sinapi} detalha a construção do grafo, tornando explícita a transformação da documentação técnica em conceitos, relações e operações disponíveis ao método.
+O Capítulo~\ref{cap:metodo-vinculacao} especifica o procedimento de vinculação e a circulação da informação entre suas etapas, incluindo condições de resposta e falhas.
+O Capítulo~\ref{cap:avaliacao-experimental} estabelece a metodologia de avaliação, a formação dos dados e referências, as estratégias comparadas e as medidas utilizadas.
+
+O Capítulo~\ref{cap:resultados-discussao} apresenta os resultados e a discussão, articulando qualidade final, candidatos, diagnóstico das etapas, consumo e limitações para responder às perguntas de pesquisa.
+O Capítulo~\ref{cap:conclusoes} sintetiza as contribuições demonstradas e as perspectivas de continuidade dentro do alcance das evidências obtidas.
+Essa sequência conecta a preparação conceitual à especificação dos procedimentos, à apresentação das evidências e à delimitação das conclusões.

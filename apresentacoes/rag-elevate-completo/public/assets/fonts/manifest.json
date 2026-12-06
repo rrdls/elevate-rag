@@ -1,0 +1,333 @@
+{
+  "schema_version": 1,
+  "tool": "fontTools",
+  "tool_version": "4.61.1",
+  "command": "uv run --no-project --with 'fonttools[woff]==4.61.1' python scripts/prepare-print-fonts.py",
+  "purpose": "Instâncias estáticas das fontes existentes, somente para impressão; contornar Type3/bounding boxes do Chromium com fontes variáveis.",
+  "source_families": [
+    "Inter",
+    "JetBrains Mono"
+  ],
+  "source_provenance": {
+    "Inter": "validacao/assets.json",
+    "JetBrains Mono": "@fontsource-variable/jetbrains-mono@5.3.0 (package-lock.json)"
+  },
+  "note": "Formas e pesos vêm dos mesmos arquivos; opsz é fixado em14 para texto e32 para títulos. A impressão requer nova inspeção visual, não equivalência de pixels presumida.",
+  "diagnostic_reference": "https://issues.chromium.org/issues/513143921",
+  "fonts": [
+    {
+      "file": "public/assets/fonts/sans-text-400.ttf",
+      "sha256": "89a2a8f4c01be4008fcabe637687f1e20362b7bc743bcd00242a8f8c0b90996d",
+      "bytes": 342092,
+      "family": "Scientific Sans Print Text",
+      "axes_pinned": {
+        "opsz": 14,
+        "wght": 400
+      },
+      "variable_axes_remaining": [],
+      "source": "public/assets/InterVariable.woff2",
+      "source_sha256": "693b77d4f32ee9b8bfc995589b5fad5e99adf2832738661f5402f9978429a8e3"
+    },
+    {
+      "file": "public/assets/fonts/sans-text-500.ttf",
+      "sha256": "1ec1047703cadf6ce52edd9113ea3f9a71e42888c9b67a062e4eeccd70117732",
+      "bytes": 342644,
+      "family": "Scientific Sans Print Text",
+      "axes_pinned": {
+        "opsz": 14,
+        "wght": 500
+      },
+      "variable_axes_remaining": [],
+      "source": "public/assets/InterVariable.woff2",
+      "source_sha256": "693b77d4f32ee9b8bfc995589b5fad5e99adf2832738661f5402f9978429a8e3"
+    },
+    {
+      "file": "public/assets/fonts/sans-text-600.ttf",
+      "sha256": "9b17fb889d0cfbc06aa29dc1ea5ed5cb30ad2cb267f907b1628123c07333a199",
+      "bytes": 343308,
+      "family": "Scientific Sans Print Text",
+      "axes_pinned": {
+        "opsz": 14,
+        "wght": 600
+      },
+      "variable_axes_remaining": [],
+      "source": "public/assets/InterVariable.woff2",
+      "source_sha256": "693b77d4f32ee9b8bfc995589b5fad5e99adf2832738661f5402f9978429a8e3"
+    },
+    {
+      "file": "public/assets/fonts/sans-text-650.ttf",
+      "sha256": "c297e8c9594409d05b76cf7171aa8aac4e4f9757fc8f249cf13dfe589df9f8c0",
+      "bytes": 343360,
+      "family": "Scientific Sans Print Text",
+      "axes_pinned": {
+        "opsz": 14,
+        "wght": 650
+      },
+      "variable_axes_remaining": [],
+      "source": "public/assets/InterVariable.woff2",
+      "source_sha256": "693b77d4f32ee9b8bfc995589b5fad5e99adf2832738661f5402f9978429a8e3"
+    },
+    {
+      "file": "public/assets/fonts/sans-text-700.ttf",
+      "sha256": "e67e23362dc6f66cd0d19c88576230418d58b2cd4b8d8d36f6aa958b7dcb9cc2",
+      "bytes": 343772,
+      "family": "Scientific Sans Print Text",
+      "axes_pinned": {
+        "opsz": 14,
+        "wght": 700
+      },
+      "variable_axes_remaining": [],
+      "source": "public/assets/InterVariable.woff2",
+      "source_sha256": "693b77d4f32ee9b8bfc995589b5fad5e99adf2832738661f5402f9978429a8e3"
+    },
+    {
+      "file": "public/assets/fonts/sans-text-750.ttf",
+      "sha256": "e7e9715bdd5f6faa6eacfb4b60d363bd2fd1c95cc07a9271ef75049de59d78fe",
+      "bytes": 343972,
+      "family": "Scientific Sans Print Text",
+      "axes_pinned": {
+        "opsz": 14,
+        "wght": 750
+      },
+      "variable_axes_remaining": [],
+      "source": "public/assets/InterVariable.woff2",
+      "source_sha256": "693b77d4f32ee9b8bfc995589b5fad5e99adf2832738661f5402f9978429a8e3"
+    },
+    {
+      "file": "public/assets/fonts/sans-display-400.ttf",
+      "sha256": "4a07027ed9564b4afad9ab6dfe3a181d7c3b0e3dfc7db067249ad101e34ccb10",
+      "bytes": 340844,
+      "family": "Scientific Sans Print Display",
+      "axes_pinned": {
+        "opsz": 32,
+        "wght": 400
+      },
+      "variable_axes_remaining": [],
+      "source": "public/assets/InterVariable.woff2",
+      "source_sha256": "693b77d4f32ee9b8bfc995589b5fad5e99adf2832738661f5402f9978429a8e3"
+    },
+    {
+      "file": "public/assets/fonts/sans-display-500.ttf",
+      "sha256": "1da564d3c95b4eae836bc19069a975566b039b6c44712fa8578c2c3704cf10e8",
+      "bytes": 341656,
+      "family": "Scientific Sans Print Display",
+      "axes_pinned": {
+        "opsz": 32,
+        "wght": 500
+      },
+      "variable_axes_remaining": [],
+      "source": "public/assets/InterVariable.woff2",
+      "source_sha256": "693b77d4f32ee9b8bfc995589b5fad5e99adf2832738661f5402f9978429a8e3"
+    },
+    {
+      "file": "public/assets/fonts/sans-display-600.ttf",
+      "sha256": "b857292d94fc588f85ed69c937e7f5aa96fbfe23e97587e1f064b1da121d087a",
+      "bytes": 341872,
+      "family": "Scientific Sans Print Display",
+      "axes_pinned": {
+        "opsz": 32,
+        "wght": 600
+      },
+      "variable_axes_remaining": [],
+      "source": "public/assets/InterVariable.woff2",
+      "source_sha256": "693b77d4f32ee9b8bfc995589b5fad5e99adf2832738661f5402f9978429a8e3"
+    },
+    {
+      "file": "public/assets/fonts/sans-display-650.ttf",
+      "sha256": "634bc148e296fa9ddb159ae3f218f314a88ae1341d7c0a9df6a6e89fa324f70d",
+      "bytes": 342396,
+      "family": "Scientific Sans Print Display",
+      "axes_pinned": {
+        "opsz": 32,
+        "wght": 650
+      },
+      "variable_axes_remaining": [],
+      "source": "public/assets/InterVariable.woff2",
+      "source_sha256": "693b77d4f32ee9b8bfc995589b5fad5e99adf2832738661f5402f9978429a8e3"
+    },
+    {
+      "file": "public/assets/fonts/sans-display-700.ttf",
+      "sha256": "a022785b358d8aced8071140668467f933b1ab0e9538b1bb8b1c665b1227bfa8",
+      "bytes": 342616,
+      "family": "Scientific Sans Print Display",
+      "axes_pinned": {
+        "opsz": 32,
+        "wght": 700
+      },
+      "variable_axes_remaining": [],
+      "source": "public/assets/InterVariable.woff2",
+      "source_sha256": "693b77d4f32ee9b8bfc995589b5fad5e99adf2832738661f5402f9978429a8e3"
+    },
+    {
+      "file": "public/assets/fonts/sans-display-750.ttf",
+      "sha256": "731974784c6b5ecf7fe32ec104d889a03c4bce9369a6cabd9add524b2532ff75",
+      "bytes": 342916,
+      "family": "Scientific Sans Print Display",
+      "axes_pinned": {
+        "opsz": 32,
+        "wght": 750
+      },
+      "variable_axes_remaining": [],
+      "source": "public/assets/InterVariable.woff2",
+      "source_sha256": "693b77d4f32ee9b8bfc995589b5fad5e99adf2832738661f5402f9978429a8e3"
+    },
+    {
+      "file": "public/assets/fonts/mono-400.ttf",
+      "sha256": "97dad9bd1d6bd16ea4903ed5b82bb3a9ac60a7b7981584a8458d215149730ef3",
+      "bytes": 57488,
+      "family": "Scientific Mono Print",
+      "axes_pinned": {
+        "wght": 400
+      },
+      "variable_axes_remaining": [],
+      "source": "node_modules/@fontsource-variable/jetbrains-mono/files/jetbrains-mono-latin-wght-normal.woff2",
+      "source_sha256": "18be452724bfdc236c074ca94a249a7f41a86752c7d04ab258ce9ed5651f6a7e"
+    },
+    {
+      "file": "public/assets/fonts/mono-500.ttf",
+      "sha256": "24922333ac2b02ee7158cc5f7ec0b9a79b726631269b310d062b2a4b6449e6c5",
+      "bytes": 57452,
+      "family": "Scientific Mono Print",
+      "axes_pinned": {
+        "wght": 500
+      },
+      "variable_axes_remaining": [],
+      "source": "node_modules/@fontsource-variable/jetbrains-mono/files/jetbrains-mono-latin-wght-normal.woff2",
+      "source_sha256": "18be452724bfdc236c074ca94a249a7f41a86752c7d04ab258ce9ed5651f6a7e"
+    },
+    {
+      "file": "public/assets/fonts/mono-600.ttf",
+      "sha256": "84df7a31b89b6873cc5c42977dfbfc2c96b6c387e30470c9932db64654f9818b",
+      "bytes": 57392,
+      "family": "Scientific Mono Print",
+      "axes_pinned": {
+        "wght": 600
+      },
+      "variable_axes_remaining": [],
+      "source": "node_modules/@fontsource-variable/jetbrains-mono/files/jetbrains-mono-latin-wght-normal.woff2",
+      "source_sha256": "18be452724bfdc236c074ca94a249a7f41a86752c7d04ab258ce9ed5651f6a7e"
+    },
+    {
+      "file": "public/assets/fonts/mono-650.ttf",
+      "sha256": "6d0dd0a737c5e574723231a3aa7b181d24634df74220c4b31f2f50c3be6e45f8",
+      "bytes": 57396,
+      "family": "Scientific Mono Print",
+      "axes_pinned": {
+        "wght": 650
+      },
+      "variable_axes_remaining": [],
+      "source": "node_modules/@fontsource-variable/jetbrains-mono/files/jetbrains-mono-latin-wght-normal.woff2",
+      "source_sha256": "18be452724bfdc236c074ca94a249a7f41a86752c7d04ab258ce9ed5651f6a7e"
+    },
+    {
+      "file": "public/assets/fonts/mono-700.ttf",
+      "sha256": "eee215e8e5e096741eb4a36c51d906bea8864702fa81bb20dfcc71ab4cd66e0b",
+      "bytes": 57420,
+      "family": "Scientific Mono Print",
+      "axes_pinned": {
+        "wght": 700
+      },
+      "variable_axes_remaining": [],
+      "source": "node_modules/@fontsource-variable/jetbrains-mono/files/jetbrains-mono-latin-wght-normal.woff2",
+      "source_sha256": "18be452724bfdc236c074ca94a249a7f41a86752c7d04ab258ce9ed5651f6a7e"
+    },
+    {
+      "file": "public/assets/fonts/mono-750.ttf",
+      "sha256": "22c7f84cf301473f3ba31c41f23e4020d6f6451a8904a679e3fd101d241012d3",
+      "bytes": 57364,
+      "family": "Scientific Mono Print",
+      "axes_pinned": {
+        "wght": 750
+      },
+      "variable_axes_remaining": [],
+      "source": "node_modules/@fontsource-variable/jetbrains-mono/files/jetbrains-mono-latin-wght-normal.woff2",
+      "source_sha256": "18be452724bfdc236c074ca94a249a7f41a86752c7d04ab258ce9ed5651f6a7e"
+    },
+    {
+      "file": "public/assets/fonts/mono-greek-400.ttf",
+      "sha256": "6a7bceb4bb9dab71acc570624b54f23d54a8da020f5c00ccf1dbee2379fe51f3",
+      "bytes": 9148,
+      "family": "Scientific Mono Print Greek",
+      "axes_pinned": {
+        "wght": 400
+      },
+      "variable_axes_remaining": [],
+      "source": "node_modules/@fontsource-variable/jetbrains-mono/files/jetbrains-mono-greek-wght-normal.woff2",
+      "source_sha256": "ee863198077f3093ffa81c072581cc4bd608a04e60a8a9c0b846396ce4f14109"
+    },
+    {
+      "file": "public/assets/fonts/mono-greek-500.ttf",
+      "sha256": "ebd57dbc3c6d438c22450503bffd1c69537ee38f6bba9712ce4c7a2428796534",
+      "bytes": 9124,
+      "family": "Scientific Mono Print Greek",
+      "axes_pinned": {
+        "wght": 500
+      },
+      "variable_axes_remaining": [],
+      "source": "node_modules/@fontsource-variable/jetbrains-mono/files/jetbrains-mono-greek-wght-normal.woff2",
+      "source_sha256": "ee863198077f3093ffa81c072581cc4bd608a04e60a8a9c0b846396ce4f14109"
+    },
+    {
+      "file": "public/assets/fonts/mono-greek-600.ttf",
+      "sha256": "dc061001b2b932990877e4cafd4ce6c5c20f767dd690d73aa377730253e78fe2",
+      "bytes": 9076,
+      "family": "Scientific Mono Print Greek",
+      "axes_pinned": {
+        "wght": 600
+      },
+      "variable_axes_remaining": [],
+      "source": "node_modules/@fontsource-variable/jetbrains-mono/files/jetbrains-mono-greek-wght-normal.woff2",
+      "source_sha256": "ee863198077f3093ffa81c072581cc4bd608a04e60a8a9c0b846396ce4f14109"
+    },
+    {
+      "file": "public/assets/fonts/mono-greek-650.ttf",
+      "sha256": "d99a58bedcba5887fbfea38e0b2bad349e1f53978489a777f89873a2c78153fc",
+      "bytes": 9072,
+      "family": "Scientific Mono Print Greek",
+      "axes_pinned": {
+        "wght": 650
+      },
+      "variable_axes_remaining": [],
+      "source": "node_modules/@fontsource-variable/jetbrains-mono/files/jetbrains-mono-greek-wght-normal.woff2",
+      "source_sha256": "ee863198077f3093ffa81c072581cc4bd608a04e60a8a9c0b846396ce4f14109"
+    },
+    {
+      "file": "public/assets/fonts/mono-greek-700.ttf",
+      "sha256": "52b7ec0c3f1d56a307574bd342b4317a918e601f477784950cb0fd2cd9406a43",
+      "bytes": 9108,
+      "family": "Scientific Mono Print Greek",
+      "axes_pinned": {
+        "wght": 700
+      },
+      "variable_axes_remaining": [],
+      "source": "node_modules/@fontsource-variable/jetbrains-mono/files/jetbrains-mono-greek-wght-normal.woff2",
+      "source_sha256": "ee863198077f3093ffa81c072581cc4bd608a04e60a8a9c0b846396ce4f14109"
+    },
+    {
+      "file": "public/assets/fonts/mono-greek-750.ttf",
+      "sha256": "0413d1f22ca5e2328e5a9e368143197cff88d03eb1365a1d9f0ba99a7529dd5d",
+      "bytes": 9060,
+      "family": "Scientific Mono Print Greek",
+      "axes_pinned": {
+        "wght": 750
+      },
+      "variable_axes_remaining": [],
+      "source": "node_modules/@fontsource-variable/jetbrains-mono/files/jetbrains-mono-greek-wght-normal.woff2",
+      "source_sha256": "ee863198077f3093ffa81c072581cc4bd608a04e60a8a9c0b846396ce4f14109"
+    }
+  ],
+  "licenses": [
+    {
+      "file": "public/assets/fonts/Inter-OFL.txt",
+      "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+      "source": "public/assets/Inter-LICENSE.txt",
+      "source_sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a"
+    },
+    {
+      "file": "public/assets/fonts/JetBrains-Mono-OFL.txt",
+      "sha256": "403581b69dac5cff4079205e01c6b467e56af449ecbd7247693ddb1baafa005b",
+      "source": "node_modules/@fontsource-variable/jetbrains-mono/LICENSE",
+      "source_sha256": "403581b69dac5cff4079205e01c6b467e56af449ecbd7247693ddb1baafa005b"
+    }
+  ]
+}

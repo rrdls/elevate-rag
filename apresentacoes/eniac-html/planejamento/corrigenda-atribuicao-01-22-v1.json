@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "kind": "COORDINATOR_ANCHOR_CORRIGENDUM_NOT_SCIENTIFIC_APPROVAL",
+  "reviewer": "/root",
+  "report": {
+    "path": "apresentacoes/eniac-html/planejamento/atribuicao-slides-01-22-v1.json",
+    "sha256": "676ea360456a19a45c723e1406e7786e3ebea4d11a0add9b8a7d683e9bcafcf0"
+  },
+  "witness": "TBOX_ABOX",
+  "source": {
+    "path": "dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/herman-excerto.txt",
+    "sha256": "6261cc3104593bffcd41b2afdb37eabbadb18110e200f522ae6b25c5225f7f8e"
+  },
+  "original_quote": "Terminological axioms",
+  "literal_replacement_quote": "“Terminological box”, “TBox”; and “Assertions”, “Assertion box”, “ABox”",
+  "locator": "Página 49 do tutorial, último parágrafo: distinção entre dados de esquema e uso dos tipos em dados de uma figura específica.",
+  "reason": "A expressão original está interrompida por quebra de linha e espaços no snapshot. O conceito é sustentado pelo parágrafo consultado, mas a quote antiga não é substring literal. A substituição conserva a passagem primária sem alterar o original, a explicação dos slides ou o parecer estável.",
+  "limits": [
+    "Corrige somente a recuperabilidade literal de uma âncora; não cria aprovação bibliográfica, científica ou global.",
+    "Qualquer integração futura deve usar esta corrigenda explicitamente, não fingir que a quote antiga passou no teste literal.",
+    "O parecer v1 e o snapshot primário permanecem intactos."
+  ]
+}

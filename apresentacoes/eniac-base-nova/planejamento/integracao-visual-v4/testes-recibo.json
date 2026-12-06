@@ -1,0 +1,31 @@
+{
+  "state": "EXECUTED_CHECKS_NOT_SEMANTIC_APPROVAL",
+  "tests": [
+    {
+      "command": "node --test apresentacoes/eniac-html/planejamento/integracao-visual-v4/test-helper.mjs",
+      "tests": 6,
+      "passed": 6,
+      "failed": 0,
+      "exit_code": 0,
+      "reported_duration_ms": 730.43105,
+      "test_file_sha256": "a7f9d9765e56c425e764e6c6808e16e6a7529823935151b4e1016d5e35336dc0"
+    },
+    {
+      "command": "python3 -m unittest discover -s .agents/skills/create-html-slides/tests -v",
+      "tests": 20,
+      "passed": 20,
+      "exit_code": 0,
+      "reported_duration_seconds": 0.291
+    }
+  ],
+  "additional_actual_integrity_check": {
+    "source_snapshot_files_rehashed": 283,
+    "all_active_candidate_evidence_rehashed": true,
+    "candidate_judgments": 545,
+    "statuses": {"PASS": 360, "UNKNOWN": 185},
+    "canonical_before_and_after_sha256": "7bdfe45d489f3154cdbd9e92c2a8464fab9ab430625820cc91d2e59a5350a7ee",
+    "candidate_sha256": "e2d81d54b2f1578217f325c8eef374d54b8709536600ffccfb6bd5b24893bb43"
+  },
+  "production_or_canonical_application": false,
+  "limits": "Testes de transporte/integridade não provam beleza ou correção científica. O gate permanece rejeitado por 185 pares C*/G* não aprovados."
+}

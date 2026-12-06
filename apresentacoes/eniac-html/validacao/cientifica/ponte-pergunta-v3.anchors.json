@@ -1,0 +1,30 @@
+[
+  {
+    "unit": "F0003",
+    "quote": "Um grande modelo de linguagem, ou LLM, interpreta o texto, mas essa interpretação não comprova a compatibilidade técnica com o catálogo."
+  },
+  {
+    "unit": "F0008",
+    "quote": "em que medida um método em etapas, combinando modelos de linguagem e um grafo de conhecimento, melhora a vinculação de descrições de serviços a itens SINAPI, em comparação com recuperação híbrida seguida de desambiguação por modelo de linguagem?"
+  },
+  {
+    "source": "PIPE",
+    "quote": "kg_store.get_component_attribute_combinations(caderno, componente)",
+    "locator": "resolve_product_attributes"
+  },
+  {
+    "source": "STORE",
+    "quote": "score = len(matched)",
+    "locator": "search_services"
+  },
+  {
+    "source": "CAIXA",
+    "quote": "d.\n\nTORNEIRA CROMADA DE MESA COM ALAVANCA, PARA\n106778 LAVATÓRIO DE SANITÁRIO PCD - FORNECIMENTO E INSTALAÇÃO. UN\nAF_02/2026\nMacroclasse.classe.grupo\n\nVigência\n\nAtualização\n\nSituação\n\n02.INHI.ASLM.093/01\n\n02/2026\n\n02/03/2026\n\nSE",
+    "locator": "Caderno AF_02/2026, p.256; serviço 106778"
+  },
+  {
+    "source": "SEV",
+    "quote": "This is why Entity Linking (EL) – the process of        their deep layered architectures. This reduces the bur-\nmatching a mention, e.g. “Michael Jordan”, in a tex-        den of manual feature engineering and enables signifi-\ntual context to a KG record (e.g. “basketball player” or    cant improvements in EL and other tasks.\n“mathematician”) fitting the context – is the key tech-        In this survey, we systemize recently proposed neu-\n                                                            ral models, distilling one generic architecture used by\nnology enabling various semantic applications. Thus,\n                                                            the majority of neural EL models (illustrated in Fig-\nEL is the task of identifying an entity mention in the\n                                                            ures 2 and 5). We describe the models used in each\n(unstructured) text and establishing a link to an entry\n                                                            component of this architecture, e.g. candidate genera-\nin a (structured) knowledge graph.\n                                                            tion, mention-context encoding, entity ranking. Promi-",
+    "locator": "Introdução; definição de EL, p.2 do PDF"
+  }
+]

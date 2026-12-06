@@ -1,0 +1,23 @@
+{
+  "note": "Literal tool execution results from real initial Crossref probes. The probe did not write metadata files on HTTP 429. Exact retrieved_at was not exposed in these failed results; later successful retries have timestamped receipts. This is an execution log, not primary metadata or proof of absence.",
+  "task_date_utc": "2026-10-18",
+  "results": [
+    {
+      "id": "sevgili",
+      "chunk_id": "eae639",
+      "wall_time_seconds": 0.472189025,
+      "exit_code": 1,
+      "original_token_count": 46,
+      "output": "{\"state\": \"LOOKUP_UNAVAILABLE\", \"http_status\": 429, \"warning\": \"N\\u00e3o encontrado neste registro n\\u00e3o significa obra inexistente. Consulta pendente, sem aprova\\u00e7\\u00e3o.\"}\n"
+    },
+    {
+      "id": "rrf",
+      "chunk_id": "c56a45",
+      "wall_time_seconds": 0.474838515,
+      "exit_code": 1,
+      "original_token_count": 46,
+      "output": "{\"state\": \"LOOKUP_UNAVAILABLE\", \"http_status\": 429, \"warning\": \"N\\u00e3o encontrado neste registro n\\u00e3o significa obra inexistente. Consulta pendente, sem aprova\\u00e7\\u00e3o.\"}\n"
+    }
+  ]
+}
+

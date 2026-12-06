@@ -1,0 +1,1017 @@
+      ENIAC · Encontro Nacional de Inteligência Artificial e Computacional   ARTIGO · ENIAC 2026
+
+
+
+
+Knowledge Graph-Guided
+Entity Linking with LLMs
+for the Identification of
+Construction Cost Items
+Renato Ramos · Renato Fileto
+Universidade Federal de Santa Catarina
+
+Diego Calvetti
+Pontificia Universidad Católica de Chile
+
+
+
+
+UFSC
+
+
+Renato Ramos · Renato Fileto — UFSC | Diego Calvetti — UC Chile
+      ENIAC · Vinculação de serviços SINAPI        QUEM SOU EU
+
+
+
+
+    APRESENTAÇÃO
+
+
+
+
+    Renato
+    Ramos
+          Mestrando no
+          PPGCC/UFSC
+
+          Pesquisador de Engenharia e Tecnologia
+          Fundação CERTI
+
+         linkedin.com/in/rrdls
+
+
+
+    Bolsista
+
+
+
+
+PPGCC · Universidade Federal de Santa Catarina          02 / 39
+      ENIAC · Vinculação de serviços SINAPI                                                                         CONTEXTO E PROBLEMA
+
+
+
+
+Do projeto ao orçamento
+ 01                                           02                                          03                 04
+
+
+
+
+             Projeto                                  Serviços e                               Catálogo de           Planilha
+                                                     quantidades                                serviços          orçamentária
+                                                                                                 (SINAPI)
+
+
+Projeto → serviços e quantidades → custos de referência → planilha orçamentária [TCU, 2014].
+SINAPI — Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil [IBGE, 2017].
+
+
+
+   Nosso recorte: descrição → serviço de referência.
+   Não calculamos o orçamento completo.
+
+
+                                                                                                                                 03 / 39
+      ENIAC · Vinculação de serviços SINAPI                                                                                CONTEXTO E PROBLEMA
+
+
+
+
+Uma torneira, serviços diferentes
+        DESCRIÇÃO       Torneira cromada, de mesa, para lavatório, com sensor de presença.
+
+
+  Sensor de presença                                        Botão de pressão                              Alavanca
+                                  Cromada                                                  Botão de
+                                                                                           pressão
+
+                                                                                                                              Alavanca
+                                  Sensor de
+                                  presença
+
+
+
+
+                                  De mesa
+
+
+  100854 · serviço SINAPI                                   106779 · serviço SINAPI                       106778 · serviço SINAPI
+
+Serviços e acionamentos: [CAIXA, 2026]. Ilustrações por IA, sem escala; lavatório apenas como contexto.
+
+
+
+                                                                                                                                         04 / 39
+    ENIAC · Vinculação de serviços SINAPI                                                                 MOTIVAÇÃO DA ABORDAGEM
+
+
+
+
+Da linguagem ao conhecimento técnico
+Vinculação de entidades (Entity Linking): descrição → serviço do catálogo [Sevgili et al., 2022].
+
+  01 · POTENCIAL                                  02 · LIMITE                             03 · PROPOSTA
+
+
+
+
+  Grandes modelos de                              Limites nesta tarefa                    Grafo de conhecimento
+  linguagem (LLMs)                                                                        SINAPI
+                                                                                    por
+  Interpretar descrições e extrair          mas   Podem gerar informação           isso   Serviços, componentes,
+  informações [Gatto et al.,                      incorreta: alucinações [Pan et          atributos e valores
+  2025].                                          al., 2024].                             relacionados.
+
+                                                                                          Catálogo   Relações    Consultas
+                                                            Texto plausível
+      Descrição
+                                                                  ≠                       Opções explícitas do catálogo
+  Potencial para a tarefa
+                                                          Serviço compatível              para orientar escolhas e consultas.
+
+
+
+     Investigar a vinculação com interpretação orientada pelo catálogo.
+
+                                                                                                                          05 / 39
+       ENIAC · Vinculação de serviços SINAPI                                                    CONTEXTO E PROBLEMA
+
+
+
+
+Pergunta e contribuições
+   em que medida um método em etapas, combinando modelos de linguagem
+   e um grafo de conhecimento, melhora a vinculação de descrições de
+   serviços a itens do catálogo SINAPI, em comparação com recuperação
+   híbrida (busca semântica e por termos) seguida de desambiguação por
+   modelo de linguagem?
+
+Principais contribuições
+
+                                               02                               03
+  01
+
+
+
+
+                                               Método: interpretação em         Evidência: comparação e
+  Representação: grafo SINAPI.
+                                               etapas e recuperação no grafo.   diagnóstico de erros.
+
+
+                                                                                                             06 / 39
+  ENIAC · Vinculação de serviços SINAPI                                                    TRABALHOS RELACIONADOS
+
+
+
+
+Trabalhos relacionados
+    Descrições de serviços de construção                    Grafos e LLMs na construção
+
+Classificação de descrições de serviços e               Gestão de ativos e consulta a dados de
+extração de informações [Gatto et al., 2025].           edificações [Boscariol et al., 2024; Iranmanesh et
+                                                        al., 2025].
+
+Dados em português para classificação                   Seleção de produtos com requisitos de
+multirrótulo [Sousa et al., 2025].                      sustentabilidade [Stellmacher et al., 2025].
+
+
+
+
+Lacuna abordada no recorte do artigo
+
+Vinculação de entidades a códigos de serviços SINAPI, para além da extração de campos ou
+classificação, usando restrições do catálogo nas decisões e na recuperação.
+
+Resposta proposta: grafo SINAPI como camada de restrições da vinculação em etapas.
+
+                                                                                                           07 / 39
+      ENIAC · Vinculação de serviços SINAPI                                                                                          PROPOSTA · VISÃO GERAL
+
+
+
+
+Do grafo à vinculação: o fluxo completo
+01 · Construção do grafo
+
+           Documentação                                             Extração e                                  Grafo SINAPI (RDF)
+           SINAPI                                                   integração                                  GraphDB
+
+
+02 · Vinculação de serviços
+                                                                           Opções e contexto do grafo
+
+
+                       01                  02                  03                   04            05            06              07
+
+
+                    Classe               Grupo             Caderno                                          Recuperar     Selecionar           Serviços
+Descrição                                                                    Componente        Atributos
+                    SINAPI             funcional           técnico                                          candidatos     serviços             SINAPI
+                     LLM                  LLM                LLM                    LLM          LLM          GRAFO          LLM
+
+
+     LLM: interpretação e seleção.                                                  Grafo: expansão e recuperação via SPARQL.
+
+
+Redesenho da visão geral do artigo ENIAC · detalhes e limites nas próximas telas.
+
+                                                                                                                                                     08 / 39
+    ENIAC · Vinculação de serviços SINAPI                                                               PROPOSTA · 01 CONSTRUÇÃO DO GRAF O
+
+
+
+
+A ontologia organiza o que será consultado
+Esquema: tipos de entidade e propriedades.
+
+
+                                                                    Componente     normalizadoComo           Família
+                                                                      original                             normalizada
+                                               COMPONENTE
+
+                                                pertenceAoCaderno
+                Serviço SINAPI                                            Caderno técnico
+
+
+                                            predicado do atributo
+                                                                      Valor de atributo
+
+
+Classe · grupo funcional · caderno · componente original · família normalizada · atributo · valor · serviço.
+
+
+  TBox: terminologia; ABox: asserções sobre instâncias [Herman, 2005].
+
+Entrega: documentação técnica convertida em relações consultáveis para identificar serviços da construção civil.
+
+                                                                                                                                    09 / 39
+     ENIAC · Vinculação de serviços SINAPI                                                                              PROPOSTA · 01 CONSTRUÇÃO DO GRAF O
+
+
+
+
+TBox e ABox no exemplo da torneira
+O esquema declara o vocabulário; as instâncias registram serviços e suas relações.
+
+  TBox · esquema                                               ABox · instâncias
+  Tipos de entidades e propriedades.                           Subgrafo do serviço 100854.
+
+   ServicoSinapi                         owl:Class
+                                                                                                                                TORNEIRA
+                                                                                                          COMPONENTE
+   Componente                            owl:Class                                                                           tipo: Componente
+
+   ValorAtributo                         owl:Class                 Serviço 100854
+                                                                 tipo: ServicoSinapi
+  COMPONENTE                 owl:ObjectProperty
+  ACIONAMENTO                         rdf:Property                                                                        SENSOR DE PRESENÇA
+                                                                                                          ACIONAMENTO
+                                                                                                                           tipo: ValorAtributo
+
+
+  Sem acrescentar domínio ou alcance.                          Setas = relações armazenadas, não etapas do pipeline.
+
+  INHI é uma categoria SINAPI: instância de ClasseSinapi, não uma classe OWL do serviço. Aqui, TORNEIRA também é uma
+  instância.
+Distinção TBox/ABox: [Herman, 2005]. Subgrafo e representação autoral; dados do serviço: [CAIXA, 2026].
+
+
+                                                                                                                                                    10 / 39
+      ENIAC · Vinculação de serviços SINAPI                                                                                          PROPOSTA · 01 CONSTRUÇÃO DO GRAF O
+
+
+
+
+O recorte do grafo avaliado
+Caracterização do recorte do estudo · não de todo o SINAPI
+
+                                                                               2                                                  12
+                                                                               classes SINAPI                                     grupos funcionais
+
+
+                                                                               35                                                 3.174
+                                                                               cadernos técnicos                                  serviços
+
+
+                                                                               500                                                307
+         Instalações                                                           componentes originais                              grupos normalizados
+                                           Instalações elétricas
+       hidrossanitárias
+               INHI
+                                                      INEL
+                                                                               133                                                1.227
+                                                                               tipos de atributos                                 valores de atributos
+
+Classes, grupos funcionais e componentes originais: artefato do estudo. Demais contagens: artigo. Ilustrações didáticas por IA.
+
+
+  307 / 133 / 1.227 são contagens publicadas, não uma recontagem do RDF atual.
+
+                                                                                                                                                                 11 / 39
+      ENIAC · Vinculação de serviços SINAPI                                                                      PROPOSTA · EXEMPLO OPCIONAL
+
+
+
+
+Fluxo de vinculação no exemplo da torneira
+  Dados reais do grafo; escolhas do LLM ilustradas.
+
+        Descrição de entrada · [CAIXA, 2026]
+        Torneira cromada, de mesa, para lavatório, com sensor de presença.
+
+LLM · passos 1–5 · opções e contexto consultados no grafo
+
+  1 Classe SINAPI                       2 Grupo funcional                           3 Caderno técnico             4 Família normalizada
+ INHI                                  Aparelhos sanitários, metais,               Louças e metais               TORNEIRA
+ Instalações                           válvulas e registros
+ hidrossanitárias
+
+
+
+  5    Atributos do texto                                   6   Recuperação no grafo                    7   Seleção final
+ Acabamento CROMADA                                             12 candidatos · amostra de 3            Saída ilustrada
+                   MESA                                     Serviço                  Coincidências
+                                                                                                        100854
+ Instalação
+ Tipo              LAVATÓRIO                                100854                              4
+                                                            106779                              3
+ Acionamento SENSOR DE PRESENÇA
+                                                            106778                              3       Escolha didática do LLM.
+
+                                                                                                                                      12 / 39
+    ENIAC · Vinculação de serviços SINAPI                                                         PROPOSTA · 02 ENTIT Y LINKING
+
+
+
+
+Filtrar o ramo; pontuar coincidências
+Mesmo ramo: Louças e metais · componente original TORNEIRA · grupo funcional informado.
+Pedido ilustrativo: CROMADA · MESA · LAVATORIO · SENSOR DE PRESENÇA.
+
+ Serviço         Acabamento                 Instalação   Tipo            Acionamento                              Pontos
+
+
+ 100854              CROMADA                  MESA         LAVATORIO        SENSOR DE PRESENÇA                    4
+
+ 106779              CROMADA                  MESA         LAVATORIO        FECHAMENTO AUTOMÁTICO                 3
+
+ 106778              CROMADA                  MESA         LAVATORIO        COM ALAVANCA                          3
+
+Um predicado com valor coincidente soma um ponto; zero também é permitido.
+
+  Pontuar não é exigir todos os pares nem certificar compatibilidade técnica.
+
+Corte estrito em k. Desempate global: coincidências, ordem do ramo, código textual e descrição.
+106778: PCD (pessoa com deficiência) [CAIXA, 2026]. Cálculo didático, não ranking integral.
+
+                                                                                                                        16 / 39
+     ENIAC · Vinculação de serviços SINAPI                                                                                             ABORDAGEM DE COMPARAÇÃO
+
+
+
+
+Baseline: da busca híbrida à seleção
+01 · Indexação offline
+
+          Serviços do grafo                                   Representações                                       Índice Qdrant
+          Descrição e metadados                               Densa + esparsa                                      Vetores e metadados
+
+
+02 · Consulta da descrição                                                     Dados do índice
+
+
+
+                                Busca densa
+                                Vetores do texto
+                                qwen3-embedding:0.6b
+                                                                         Fusão RRF             Candidatos             Seleção LLM           Conferir códigos
+ Descrição                                                                Posições             Deduplicar
+                                Busca lexical                             nas listas              até k                 Até K = 3            Serviços SINAPI
+                                Termos e pesos
+                                Qdrant/bm25 · FastEmbed
+
+                                                                       Pertencimento à lista não certifica compatibilidade técnica.
+
+Esquema da implementação do comparador · RRF (Reciprocal Rank Fusion): [Cormack et al., 2009]. [Qwen3-Embedding] · [FastEmbed 0.8.0]
+
+                                                                                                                                                         17 / 39
+    ENIAC · Vinculação de serviços SINAPI                                                                AVALIAÇÃO EXPERIMENTAL
+
+
+
+
+Dados de projetos públicos
+3 projetos públicos de referência · 7 fontes de planilhas
+Origens                                        Conjunto agregado dos 3 projetos
+
+
+
+                 UBS Porte I
+                                                 813            descrições extraídas
+
+                                                               Duplicatas exatas consolidadas
+
+
+                 Creche Pré-Escola
+                 Tipo 1
+                                                 683            descrições únicas
+
+                                                               Recorte avaliado
+
+
+
+                                                 354
+                                                                descrições avaliadas
+                 CEU da Cultura ·
+                                                                332 códigos-alvo distintos.
+                 Núcleo Básico
+
+
+Duplicatas exatas consolidadas; as 354 descrições avaliadas possuem ao menos um código aceitável na referência.
+
+                                                                                                                         18 / 39
+      ENIAC · Vinculação de serviços SINAPI                                                                                           AVALIAÇÃO · DADOS DE ENTRADA
+
+
+
+
+Exemplos reais das planilhas
+UBS Porte I · recortes reais das listas de materiais
+      Instalações hidrossanitárias                                                                                                 PVC Acessórios · PVC Esgoto
+ Nº           Descrição + item                                                                                                      Quantidade     Unidade
+ 17           Tubo PVC ponta-bolsa c/ virola — 100 mm - 4"                                                                               99,36     m
+ 18           Tubo PVC ponta-bolsa c/ virola — 50 mm - 2"                                                                                38,88     m
+ 19           Tubo PVC ponta-bolsa c/ virola — 75 mm - 3"                                                                                25,59     m
+ hidrossanitario.xlsx · folha “Lista de Materiais” · linhas 54, 55, 56
+
+
+      Instalações elétricas                                                                                                   Elétrica · Acessórios p/ eletrodutos
+ Nº           Descrição + item                                                                                                      Quantidade     Unidade
+ 3            Caixa PVC — 4x2"                                                                                                             290     pç
+ 4            Caixa PVC octogonal — 3x3"                                                                                                     86    pç
+ 7            Curva 90º PVC longa rosca — 1.1/4"                                                                                              1    pç
+ eletrico.xlsx · folha “Lista de Materiais” · linhas 9, 10, 13
+
+
+  Seção + subseção + descrição + item                               Texto de entrada                          Quantidade e unidade ficam nos metadados.
+
+Vista preparada das linhas reais: descrição e item concatenados. Origens preservadas; não são códigos SINAPI já vinculados.
+
+
+                                                                                                                                                             19 / 39
+    ENIAC · Vinculação de serviços SINAPI                                                            AVALIAÇÃO EXPERIMENTAL
+
+
+
+
+A referência é um conjunto de códigos aceitáveis
+ 354 descrições avaliadas com códigos conferidos pelo autor, engenheiro civil.
+
+
+
+
+                                                                                       Conjunto aceitável
+                                            Conferência técnica
+  Sugestões automáticas                                                                { 89714, 89800, 89848 }
+                                            Autor · engenheiro civil
+  Auxílio de consulta                                                                  Alternativas do exemplo; não
+                                            Grafo + documentos SINAPI
+                                                                                       regra para toda entrada.
+
+
+
+  Referência anotada ≠ catálogo de custos ≠ resposta do modelo avaliado.
+
+Uma descrição pode admitir vários caminhos e códigos compatíveis.
+Sem segundo anotador independente documentado. Códigos SINAPI: CAIXA (2023). Aceitabilidade: anotação do estudo.
+
+                                                                                                                      20 / 39
+      ENIAC · Vinculação de serviços SINAPI                                                                                             AVALIAÇÃO · GOLD STANDARD
+
+
+
+
+Exemplo do padrão de referência
+  DESCRIÇÃO 0523 · REGISTRO REAL ANOTADO
+  PVC ACESSÓRIOS - PVC ESGOTO - TUBO PVC PONTA-BOLSA C/ VIROLA - 100 MM - 4"
+
+  Classificação gold_classification                                         Atributos gold_extraction
+  Classe SINAPI                                                             DIMENSAO_NOMINAL 100 MM
+  INHI
+  Grupo funcional
+  Esgoto, águas pluviais, caixas enterradas e                               Códigos aceitáveis gold_disambiguation
+  tratamento local                                                          89714        Ramal de descarga ou de esgoto sanitário
+  Caderno técnico                                                           89800        Prumada de esgoto sanitário ou ventilação
+  Instalações prediais de esgoto: tubos e
+                                                                            89848        Subcoletor aéreo de esgoto sanitário
+  conexões
+                                                                            Aplicações dos serviços: [CAIXA, 2023].
+  Componente normalizado
+  TUBO
+
+       Uma descrição · um item de referência · três códigos alternativos.
+       O texto não especifica a posição de instalação; a anotação preserva as alternativas.
+Registro do estudo, não resposta do modelo. Grupo/caderno em nomes legíveis; aplicações resumidas, não descrições oficiais integrais.
+
+
+                                                                                                                                                           21 / 39
+      ENIAC · Vinculação de serviços SINAPI                                                                                                    AVALIAÇÃO EXPERIMENTAL
+
+
+
+
+Modelos e configuração experimental
+LLMs orientados a custo, de provedores distintos.
+
+  Função                                 Identificação utilizada                                       Configuração documentada
+
+                                         GPT-5.4 nano                                                  Temperatura 0 · raciocínio low.
+  Interpretação e seleção
+                                         openai/gpt-5.4-nano                                           Saída estruturada, quando suportada.
+
+                                         Gemini 3.1 Flash Lite                                         Temperatura 0 · raciocínio low.
+  Interpretação e seleção
+                                         google/gemini-3.1-flash-lite                                  Saída estruturada, quando suportada.
+
+                                         Qwen3-Embedding                                               Registros: Ollama, dimensão configurada 1.024.
+  Busca densa
+                                         qwen3-embedding:0.6b                                          Coleção: cosseno.
+
+                                         Qdrant/bm25
+  Busca lexical                                                                                        Evidência lexical para o comparador híbrido.
+                                         via FastEmbed
+
+
+  Janela de contexto e limite de saída em tokens não são informados no artigo.
+
+Modelos, temperatura, saída estruturada e motivo da escolha dos LLMs: artigo. Raciocínio, execução densa e similaridade: registros/código preservados. Não se atribui uma
+versão histórica ao FastEmbed a partir da documentação consultada.
+
+
+                                                                                                                                                                    22 / 39
+    ENIAC · Vinculação de serviços SINAPI                                                                      AVALIAÇÃO EXPERIMENTAL
+
+
+
+
+Configuração da avaliação experimental
+Entity Linking: descrição → códigos SINAPI; recuperação, seleção final e decisões intermediárias.
+
+
+DUAS ESTRATÉGIAS                                                          DA RECUPERAÇÃO À SELEÇÃO
+
+ Grafo + LLM                                Híbrido + LLM
+                                                                                    k                               K
+                                                                                Candidatos                    Saídas finais
+DOIS MODELOS
+                                                                                5 · 10 · 15                       até 3
+ GPT-5.4 nano                               Gemini 3.1 Flash Lite         Varia o tamanho da lista; mantém-se o limite final.
+
+
+
+
+    Mesmas entradas e catálogo · temperatura 0
+
+Etapas anteriores à recuperação são reutilizadas entre valores de k. Mesmas entradas, universo e limite final; núcleo de instruções
+comum, com pós-controles diferentes.
+
+                                                                                                                                23 / 39
+    ENIAC · Vinculação de serviços SINAPI                                                                  AVALIAÇÃO EXPERIMENTAL
+
+
+
+
+Métricas da avaliação
+Referência do exemplo: {A} · só na avaliação                                                               EXEMPLO DIDÁTICO
+
+  Candidate Recall@k                                   RECUPERAÇÃO   Hit@3                                    SELEÇÃO FINAL
+
+  ao menos um código aceitável entre até k                           ao menos um código aceitável entre até três serviços
+  candidatos.                                                        finais.
+
+   A      B      C                                          Acerto     B                                           Erro final
+
+
+  Hit de roteamento                                       PROPOSTA   F1 · classes e pares de atributos             PROPOSTA
+
+  grupo, caderno e componente: ao menos um rótulo                    média harmônica de precisão e revocação.
+  compatível em cada etapa.                                          [Manning et al., 2008]
+
+
+
+
+ Saídas vazias                              Chamadas                 Tokens                        Razão
+ descrições sem código                      média por descrição.     média por descrição, em       tokens da proposta ÷
+ final.                                                              milhares.                     tokens do híbrido.
+
+                                                                                                                           24 / 39
+      ENIAC · Vinculação de serviços SINAPI                                                                                            RESULTADOS E DIAGNÓSTICOS
+
+
+
+
+Hit@3 maior nos seis pares observados
+N = 354 descrições por condição                                                                                   Proposta com grafo       Comparador híbrido
+
+
+     GPT-5.4 nano
+                                                                                         86,72%                            GEMINI · k = 15
+     k=5
+                                                                      61,86%
+
+     k = 10
+                                                                            71,47%
+                                                                                          87,85%
+                                                                                                                           96,61%
+                                                                                       87,85%                              342 / 354 · proposta
+     k = 15
+                                                                                 77,12%
+     Gemini 3.1 Flash Lite
+                                                                                               95,20%                      82,49%
+     k=5
+                                                                      62,43%                                               292 / 354 · híbrido
+                                                                                                96,33%
+     k = 10
+                                                                             72,60%
+                                                                                                 96,61%
+                                                                                                                           +14,12
+     k = 15
+                                                                                      82,49%                               pontos percentuais
+
+                 0               20              40              60              80             100
+
+Hit@3 (%) · escala de 0 a 100. Comparação descritiva de sistemas completos; não isola o efeito causal da ontologia.
+
+                                                                                                                                                          25 / 39
+     ENIAC · Vinculação de serviços SINAPI                                                                                    RESULTADOS E DIAGNÓSTICOS
+
+
+
+
+Recuperação: Candidate Recall@k
+N = 354 descrições por condição                                                                          Proposta com grafo       Comparador híbrido
+
+
+     GPT-5.4 nano
+                                                                                      87,01%                      GEMINI · k = 15
+     k=5
+
+                                                                                                                  97,46%
+                                                                   62,71%
+                                                                                       88,42%
+     k = 10
+                                                                            74,01%
+                                                                                      88,42%                      345 / 354 · proposta
+     k = 15
+                                                                                   82,77%
+     Gemini 3.1 Flash Lite
+                                                                                                                  83,05%
+                                                                                             96,05%
+     k=5                                                                                                          294 / 354 · híbrido
+                                                                   62,99%
+                                                                                              96,89%
+     k = 10
+                                                                            73,73%                                Δ=3
+                                                                                              97,46%
+     k = 15                                                                                                       diferença entre contagens, não
+                                                                                   83,05%
+                                                                                                                  identificação de três erros
+                 0              20             40             60              80             100
+
+Candidate Recall@k (%) · escala de 0 a 100. Presença de ao menos um alvo nos candidatos, não de todos.
+
+                                                                                                                                                 26 / 39
+    ENIAC · Vinculação de serviços SINAPI                                                        RESULTADOS E DIAGNÓSTICOS
+
+
+
+
+Resultados por etapa
+n = 354 descrições por modelo · k = 5, 10 e 15.
+
+  Etapa                                                    Métrica              GPT-5.4 nano       Gemini 3.1 Flash Lite
+
+
+
+  Classe SINAPI                                                F1                   98,87%                    99,72%
+
+
+  Grupo funcional                                              Hit                  93,79%                    98,87%
+
+
+  Documentação                                                 Hit                  90,68%                    97,74%
+
+
+  Componente normalizado                                       Hit                  92,09%                    98,31%
+
+
+Os quatro indicadores são iguais nos três valores de k de cada modelo.
+Hit: ao menos uma alternativa compatível. F1 de classes: lista de rótulos, não primeira opção.
+
+                                                                                                                    27 / 39
+    ENIAC · Vinculação de serviços SINAPI                                                              RESULTADOS E DIAGNÓSTICOS
+
+
+
+
+Extração de atributos: F1
+Geral: atributos na referência · Condicional: primeira opção de componente correta.
+
+ Modelo                                      k        F1 geral             n                   F1 condicional               n
+
+
+                                            5       78,50%              348                        84,90%                277
+
+ GPT-5.4 nano                               10      79,07%              348                        84,90%                277
+
+                                            15      78,78%              348                        84,90%                277
+
+                                            5       91,61%              348                        93,53%                325
+
+ Gemini 3.1 Flash Lite                      10      91,32%              348                        93,22%                325
+
+                                            15      91,32%              348                        93,22%                325
+
+F1 médio por descrição. Os subconjuntos condicionais diferem entre modelos; não demonstram efeito causal.
+
+                                                                                                                          28 / 39
+      ENIAC · Vinculação de serviços SINAPI                                                                                                RESULTADOS E DIAGNÓSTICOS
+
+
+
+
+Saídas finais vazias
+Descrições sem código final · N = 354 por condição
+
+  Método / modelo                                                                                              k=5                    k = 10                   k = 15
+
+
+  Proposta · GPT-5.4 nano                                                                                        27                       23                       24
+
+  Proposta · Gemini 3.1 Flash Lite                                                                                 7                        5                           6
+
+  Híbrido · GPT-5.4 nano                                                                                         53                       40                       40
+
+  Híbrido · Gemini 3.1 Flash Lite                                                                                67                       40                       25
+
+
+   Todos os 354 casos têm referência não vazia.
+
+Valores centrais do híbrido: detalhe dos registros preservados. Menos saídas vazias não demonstra rejeição correta de casos incompatíveis nem o motivo interno de uma
+decisão.
+
+
+
+                                                                                                                                                                   29 / 39
+    ENIAC · Vinculação de serviços SINAPI                                                            RESULTADOS E DIAGNÓSTICOS
+
+
+
+
+Diagnóstico: dificuldades e local da perda
+O registro intermediário ajuda a localizar onde a alternativa aceitável deixa de estar disponível.
+
+ Dificuldades relatadas no artigo
+     Descrições pouco específicas              Atributos ausentes ou               Confusões de contexto e serviços
+                                               divergentes                         semelhantes
+
+Como investigar o local da perda
+
+ Sinal ao confrontar o registro com a referência                           Etapa a examinar
+
+ Nenhum ramo preserva alternativa aceitável.                               Classe, grupo, caderno ou componente
+
+ Há ramo compatível, mas nenhum código aceitável chega à lista.            Atributos, consulta, ordenação e corte
+
+ Há código aceitável nos candidatos, mas nenhum na resposta.               Seleção final pelo LLM
+
+
+
+
+  Local da perda não é causa comprovada. Esta síntese não apresenta frequências por motivo.
+
+                                                                                                                        30 / 39
+    ENIAC · Vinculação de serviços SINAPI                                                              RESULTADOS E DIAGNÓSTICOS
+
+
+
+
+Consumo: chamadas e tokens
+Chamadas por descrição                                              1 híbrido   6,31 proposta/GPT     6,35 proposta/Gemini
+                                                              Híbrido             Proposta
+ Modelo                                      k                                                     Razão              Δ Hit@3
+                                                         (mil tokens)           (mil tokens)
+
+ GPT-5.4 nano                               5                    2,9                  14,6         4,99×            24,86 pp
+
+ GPT-5.4 nano                               10                   5,0                  16,2         3,25×            16,38 pp
+
+ GPT-5.4 nano                               15                   7,0                  17,4         2,49×            10,73 pp
+
+ Gemini 3.1 Flash Lite                      5                    2,8                  16,1         5,66×            32,77 pp
+
+ Gemini 3.1 Flash Lite                      10                   5,1                  17,8         3,50×            23,73 pp
+
+ Gemini 3.1 Flash Lite                      15                   7,4                  19,4         2,64×            14,12 pp
+
+Tokens médios por descrição em milhares, como no artigo; razões calculadas dos totais não arredondados. Contadores atribuídos
+ao caminho completo, com etapas compartilhadas entre valores de k.
+
+
+
+
+                                                                                                                          31 / 39
+  ENIAC · Vinculação de serviços SINAPI                                                                  CONCLUSÕES
+
+
+
+
+Conclusões do trabalho
+ RESULTADO DA VINCULAÇÃO                                 Contribuição do trabalho
+ Maior Hit@3 nos seis pares avaliados                    Entity Linking a serviços SINAPI com interpretação
+ Dois modelos × três limites de candidatos, no recorte   por LLM, opções do grafo e registro das decisões
+ INHI/INEL.                                              intermediárias.
+                                                         O registro permite localizar perdas nas etapas do
+
+ 96,61%                                                  método.
+
+
+ Hit@3 · proposta com grafo
+                                                         Qualidade e consumo
+ 82,49% comparador híbrido                   +14,12 pp   Maior Hit@3 com mais chamadas e tokens.
+                                                                          tokens da proposta em relação ao
+                                                         2,49–5,66× híbrido, nos seis pares.
+ Gemini 3.1 Flash Lite · k = 15                          Comparação de sistemas completos: não isola a
+ 354 descrições · até 3 serviços finais                  contribuição causal da ontologia.
+
+
+                                                                                                              32 / 39
+ ENIAC · Vinculação de serviços SINAPI                                                               TRABALHOS FUTUROS
+
+
+
+
+Próximas investigações
+
+
+                                         01   Ampliar classes SINAPI representadas.
+
+
+                                         02   Avaliar descrições narrativas mais longas.
+
+
+ AGENDA DE PESQUISA                      03   Avaliar outros LLMs, comparando qualidade e consumo.
+
+
+
+
+                                                                                                                33 / 39
+   ENIAC · Vinculação de serviços SINAPI                              AGRADECIMENTO
+
+
+
+
+                                           Obrigado!
+                                              Perguntas?
+
+
+
+
+                                                           Código e dados
+Renato Ramos · Renato Fileto — UFSC
+                                                           github.com/rrdls/
+Diego Calvetti — UC Chile
+                                                           sinapi-kg-entity-linking
+
+
+
+                                                                              34 / 39
+      ENIAC · Encontro Nacional de Inteligência Artificial e Computacional   ARTIGO · ENIAC 2026
+
+
+
+
+Knowledge Graph-Guided
+Entity Linking with LLMs
+for the Identification of
+Construction Cost Items
+Renato Ramos · Renato Fileto
+Universidade Federal de Santa Catarina
+
+Diego Calvetti
+Pontificia Universidad Católica de Chile
+
+
+
+
+UFSC
+
+
+Renato Ramos · Renato Fileto — UFSC | Diego Calvetti — UC Chile
+      ENIAC · Vinculação de serviços SINAPI                                                                            REFERÊNCIAS
+
+
+
+
+Referências: domínio e vinculação
+01   TRIBUNAL DE CONTAS DA UNIÃO. Orientações para              02   IBGE. Sistema nacional de pesquisa de custos e índices da
+     elaboração de planilhas orçamentárias de obras públicas.        construção civil: métodos de cálculo. Rio de Janeiro: IBGE,
+     Brasília: TCU, 2014.                                            2017. Relatórios metodológicos, v. 43. ISBN 978-85-240-
+                                                                     4408-3.
+
+03   CAIXA ECONÔMICA FEDERAL. SINAPI: caderno técnico de        04   SEVGILI, Özge; SHELMANOV, Artem; ARKHIPOV, Mikhail;
+     composições — instalações prediais de esgoto: tubos e           PANCHENKO, Alexander; BIEMANN, Chris. Neural Entity
+     conexões. Última atualização: ago. 2023; aferição: ago.         Linking: A Survey of Models Based on Deep Learning.
+     2022. Versão documental preservada localmente.                  Semantic Web, v. 13, n. 3, p. 527–570, 2022. DOI:
+                                                                     10.3233/SW-222986. Conteúdo consultado:
+                                                                     arXiv:2006.00575v4, 7 abr. 2022.
+
+05   MANNING, Christopher D.; RAGHAVAN, Prabhakar;              06   CAIXA ECONÔMICA FEDERAL. SINAPI: caderno técnico de
+     SCHÜTZE, Hinrich. Introduction to Information Retrieval.        composições — louças e metais. AF_02/2026; atualização
+     Cambridge University Press, 2008. Edição HTML dos               das composições consultadas: 2 mar. 2026. Versão local
+     autores; seções Dot products e Evaluation of unranked           consultada: p.176, 230 e 256; árvore da composição
+     retrieval sets.                                                 100854.
+
+
+
+
+                                                                                                                            36 / 39
+      ENIAC · Vinculação de serviços SINAPI                                                                           REFERÊNCIAS
+
+
+
+
+Referências: trabalhos relacionados
+01   GATTO, Chiara; MIRARCHI, Claudio; PAVAN, Alberto.           02   SOUSA, Luís Jacques de; MARTINS, João Poças;
+     Towards Automation in Cost Estimation: LLM-based                 SANHUDO, Luís; SILVA, João Miguel. Portuguese
+     Methodology for Classifying and Extracting Cost Data from        Construction Dataset for AI: BOQ Text Extraction and
+     Tender Documents. European Conference on Computing in            Synthetic Data Augmentation Using LLMs. European
+     Construction, 2025. DOI: 10.35490/EC3.2025.370.                  Conference on Computing in Construction, 2025. DOI:
+                                                                      10.35490/EC3.2025.454.
+
+03   BOSCARIOL, Marta; MESCHINI, Silvia; TAGLIABUE, Lavinia      04   IRANMANESH, Sima; SAADANY, Hadeel; VAKAJ, Edlira.
+     Chiara. A Methodological Approach to Asset Information           LLM-assisted Graph-RAG Information Extraction from IFC
+     Management via Knowledge Graphs and Large Language               Data. European Conference on Computing in Construction,
+     Models. European Conference on Computing in                      2025. DOI: 10.35490/EC3.2025.366.
+     Construction, 2024. DOI: 10.35490/EC3.2024.286.
+
+05   STELLMACHER, Dominik; GROSSE LÖGTEN, Karina;
+     THEISSEN, Sebastian; KELM, Agnes; MEINS-BECKER, Anica.
+     Digital Decision Support in Construction: Analysis of
+     Information Requirements and Data Provision for AI-based
+     Selection of Sustainable Building Products. European
+     Conference on Computing in Construction, 2025. DOI:
+     10.35490/EC3.2025.236.
+                                                                                                                             37 / 39
+      ENIAC · Vinculação de serviços SINAPI                                                                          REFERÊNCIAS
+
+
+
+
+Referências: representação
+01   HERMAN, Ivan. Tutorial on Semantic Web Technologies.         02   W3C. RDF 1.1 Concepts and Abstract Syntax. Editores:
+     W3C, Trento, 14 dez. 2005. Página 49 do PDF: distinção            Richard Cyganiak, David Wood e Markus Lanthaler. W3C
+     TBox/ABox.                                                        Recommendation, 25 fev. 2014.
+
+03   SUÁREZ-FIGUEROA, Mari Carmen; GÓMEZ-PÉREZ,                   04   PAN, S.; LUO, L.; WANG, Y.; CHEN, C.; WANG, J.; WU, X.
+     Asunción; FERNÁNDEZ-LÓPEZ, Mariano. The NeOn                      Unifying Large Language Models and Knowledge Graphs: A
+     Methodology framework: A scenario-based methodology for           Roadmap. 2024. Versão consultada: arXiv:2306.08302v3.
+     ontology development. Applied Ontology, v. 10, n. 2, 2015.        https://arxiv.org/abs/2306.08302v3.
+     DOI: 10.3233/AO-150145.
+
+
+
+
+                                                                                                                          38 / 39
+      ENIAC · Vinculação de serviços SINAPI                                                                            REFERÊNCIAS
+
+
+
+
+Referências: recuperação e código
+01   ZHANG, Yanzhao; LI, Mingxin; LONG, Dingkun; ZHANG, Xin;      02   QDRANT. fastembed/sparse/bm25.py. FastEmbed, tag
+     LIN, Huan; YANG, Baosong; XIE, Pengjun; YANG, An; LIU,            v0.8.0, 2026; release de 23 mar. 2026. Código-fonte
+     Dayiheng; LIN, Junyang; HUANG, Fei; ZHOU, Jingren.                versionado; não é prova do ambiente histórico completo.
+     Qwen3 Embedding: Advancing Text Embedding and
+     Reranking Through Foundation Models. arXiv:2506.05176v1,
+     2025. Versão v1 consultada; o registro informa versão
+     posterior.
+
+03   CORMACK, Gordon V.; CLARKE, Charles L. A.; BÜTTCHER,         04   RAMOS, Renato; FILETO, Renato; CALVETTI, Diego.
+     Stefan. Reciprocal Rank Fusion outperforms Condorcet and          Knowledge Graph-Guided Entity Linking with LLMs for the
+     individual Rank Learning Methods. SIGIR, 2009, p. 758–759.        Identification of Construction Cost Items. Artigo
+     DOI: 10.1145/1571941.1572114.                                     apresentado no ENIAC; fonte autoral local preservada.
+
+05   AUTORES DO ESTUDO. Implementação da vinculação               06   GOOGLE. Understand and count tokens. Gemini API —
+     guiada pelo grafo, comparador híbrido e avaliador. Código-        Google AI for Developers, s.d. Acesso em: 18 out. 2026.
+     fonte autoral preservado no projeto; arquivos consultados         Fonte conceitual; não comprova o tokenizador histórico do
+     identificados por hashes no inventário. Repositório               experimento.
+     declarado no artigo.
+
+
+
+                                                                                                                            39 / 39
+

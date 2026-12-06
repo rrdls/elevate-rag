@@ -1,0 +1,21 @@
+{
+  "scope": "Integração mecânica; nenhum teste cria juízo visual ou científico novo.",
+  "commands": [
+    {
+      "command": "python3 -m unittest discover -s apresentacoes/eniac-html/planejamento/integracao-visual-v3 -p 'test_helper.py' -v",
+      "exit_code": 0,
+      "tests_run": 7,
+      "elapsed_seconds_reported": 31.262,
+      "result": "OK"
+    },
+    {
+      "command": "python3 -m unittest discover -s .agents/skills/create-html-slides/tests -v",
+      "exit_code": 0,
+      "tests_run": 20,
+      "elapsed_seconds_reported": 0.304,
+      "result": "OK"
+    }
+  ],
+  "actual_application": false,
+  "integral_test": "Usou cópia temporária do canônico; gate REJECTED_RECORD com 357 PASS, 2 FAIL, 186 UNKNOWN e 558 erros bloqueantes esperados. Candidato adulterado foi recusado. Canônico real permaneceu byte a byte intacto."
+}

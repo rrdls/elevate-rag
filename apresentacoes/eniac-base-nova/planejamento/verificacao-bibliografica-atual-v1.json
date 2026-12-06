@@ -1,0 +1,2346 @@
+{
+  "schema_version": 1,
+  "state": "COMPLETED_BIBLIOGRAPHIC_DIAGNOSTIC_WITH_PENDENCIES_NOT_SCIENTIFIC_APPROVAL",
+  "reviewer": "/root/html_article_coverage",
+  "assembled_at": "2026-10-18T03:20:51.889Z",
+  "input": {
+    "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/bibliografia-conferida.json",
+    "sha256": "2d4f8cbc36c0409299df7fcb3d392e159173f5c454eea20e7b1e99c4a1b2a02d",
+    "current_sha256_when_assembled": "2d4f8cbc36c0409299df7fcb3d392e159173f5c454eea20e7b1e99c4a1b2a02d",
+    "unchanged": true
+  },
+  "scope": {
+    "operation": "Existência, identidade, versão e avisos das 15 referências externas listadas no inventário de entrada.",
+    "permitted_sources": [
+      "Páginas de editoras/instituições, DOI/Crossref, arXiv e repositório/documentação oficial",
+      "Originais e snapshots locais autorizados para identificação e comparação"
+    ],
+    "excluded_operations": [
+      "Nova busca bibliográfica ou alegação de exaustividade",
+      "Envio de manuscritos privados a serviços externos",
+      "Inferir suporte científico de metadados/abstract",
+      "Editar bibliografia, slides, roteiro, notas, resultados ou revisão canônica",
+      "Commit/push"
+    ],
+    "future_integration": "Evidência parcial para D07/D11, não substitui confronto semântico, fontes de conteúdo e citações renderizadas."
+  },
+  "skill_contract": {
+    "skill": ".agents/skills/write-scientific-text/SKILL.md",
+    "mandatory_resources_read": [
+      "references/criteria.json",
+      "references/review-protocol.md",
+      "references/draft-source-workflow.md",
+      "references/evidence-and-reporting.md",
+      "references/attribution-and-references.md",
+      "perfil-escrita.json"
+    ],
+    "applied_controls": [
+      "Metadados separados de conteúdo científico",
+      "Identidade/versão efetivamente consultadas em fontes primárias",
+      "Erros e limites preservados como UNKNOWN",
+      "Sem garantia universal de ausência de retratação/plágio",
+      "Cotejo da entrada, autoria e datas/versões",
+      "Recibos e hashes reais; sem ano/DOI inventados"
+    ],
+    "formal_scientific_gate": "NOT_RUN_FOR_THE_PRESENTATION__OUTSIDE_DELEGATED_SCOPE",
+    "whole_D07": "NOT_APPROVED_BY_THIS_REPORT",
+    "whole_D11": "NOT_APPROVED_BY_THIS_REPORT"
+  },
+  "summary": {
+    "external_references": 15,
+    "work_identity": {
+      "PASS": 15,
+      "FAIL": 0,
+      "UNKNOWN": 0
+    },
+    "publication_status_check": {
+      "PASS_bounded": 12,
+      "UNKNOWN": 3,
+      "unknown_references": [
+        "IBGE2017",
+        "CAIXA2023_ESGOTO",
+        "RRF2009"
+      ],
+      "note": "PASS significa exame localizado documentado, não ausência universal de avisos nem validade científica."
+    },
+    "state_breakdown": {
+      "checked_no_notice_bounded": 10,
+      "corrected_or_errata_listed": 2,
+      "unknown": 3
+    },
+    "entry_reconciliation": {
+      "PASS": 14,
+      "UNKNOWN": 1,
+      "unknown_references": [
+        "FASTEMBED080"
+      ]
+    },
+    "findings": [
+      "Manning tem errata explícita.",
+      "RDF 1.1 tem errata envolvendo Concepts; correções apontadas em RDF 1.2 não reescrevem os bytes de 2014.",
+      "NeOn: editora/Crossref 107–145 resolvem o conflito com UPM 105–145.",
+      "FastEmbed v0.8.0 tem release de 23/03/2026 e commit identificado; reavaliar s.d. sem certificar ambiente histórico.",
+      "Herman: metatag 14 nov. 2005 conflita com identificação visível de 14 dez. 2005; capa/página visível orienta a citação.",
+      "Qwen continua v1 consultada, com v3 posterior identificada; Sevgili continua preprint v4, distinto da versão definitiva."
+    ]
+  },
+  "references": [
+    {
+      "id": "TCU2014",
+      "citation_label": "TCU, 2014",
+      "entry_as_received": "TRIBUNAL DE CONTAS DA UNIÃO. Orientações para elaboração de planilhas orçamentárias de obras públicas. Brasília: TCU, 2014.",
+      "expected_identity": {
+        "title": "Orientações para elaboração de planilhas orçamentárias de obras públicas",
+        "author": "Tribunal de Contas da União",
+        "year": 2014,
+        "version": "Brasília, TCU, 2014; manual conceitual preservado",
+        "identifier": "https://portal.tcu.gov.br/publicacoes-institucionais/cartilha-manual-ou-tutorial/orientacoes-para-elaboracao-de-planilhas-orcamentarias-de-obras-publicas"
+      },
+      "identity_check": {
+        "status": "PASS",
+        "scope": "Existência e identidade bibliográfica da obra/versão identificada, não suporte científico",
+        "reason": "Título institucional atual corresponde à capa e à ficha catalográfica do PDF local reaberto; TCU, Brasília, 2014. Nenhum DOI foi inventado."
+      },
+      "scientific_support_review": "NOT_IN_SCOPE_NOT_RECERTIFIED",
+      "observed_identity": {
+        "title": "Orientações para elaboração de planilhas orçamentárias de obras públicas",
+        "author": "Tribunal de Contas da União",
+        "year": 2014,
+        "version": "Brasília, TCU, 2014; manual conceitual preservado",
+        "identifier": "https://portal.tcu.gov.br/publicacoes-institucionais/cartilha-manual-ou-tutorial/orientacoes-para-elaboracao-de-planilhas-orcamentarias-de-obras-publicas",
+        "publisher": "TCU",
+        "place": "Brasília",
+        "document_type": "Manual",
+        "institutional_page_date": "2014-11-03",
+        "page_count_from_cataloguing": 145
+      },
+      "sources": [
+        "tcu-pagina-consulta.json",
+        "identidades-pdfs-locais.json"
+      ],
+      "publication_status": {
+        "status": "PASS",
+        "state": "checked_no_notice",
+        "scope": "Página institucional do manual consultada no navegador e recebida por HTTP 200; identificação/páginas 3–4 do original local. Não foi localizada ligação visível a correção/retratação na página examinada.",
+        "limits": [
+          "Ausência de aviso visível apenas nos registros/páginas descritos nesta consulta; não é garantia universal, histórica, futura ou prova de validade científica.",
+          "Manual de 2014 identificado; não se certificam legislação vigente, recomendações atuais nem outras edições."
+        ]
+      },
+      "entry_reconciliation": {
+        "status": "PASS",
+        "reason": "Instituição, título, local e ano correspondem ao original."
+      },
+      "web_observations": [
+        {
+          "url": "https://portal.tcu.gov.br/publicacoes-institucionais/cartilha-manual-ou-tutorial/orientacoes-para-elaboracao-de-planilhas-orcamentarias-de-obras-publicas",
+          "tool_ref": "turn188view0",
+          "locator": "título; tipoManual; data03/11/2014",
+          "observed_date_utc": "2026-10-18",
+          "exact_http_timestamp": "Ver recibo nativo; o navegador não expôs timestamp de recuperação."
+        }
+      ]
+    },
+    {
+      "id": "IBGE2017",
+      "citation_label": "IBGE, 2017",
+      "entry_as_received": "IBGE. Sistema nacional de pesquisa de custos e índices da construção civil: métodos de cálculo. Rio de Janeiro: IBGE, 2017. Relatórios metodológicos, v. 43. ISBN 978-85-240-4408-3.",
+      "expected_identity": {
+        "title": "Sistema nacional de pesquisa de custos e índices da construção civil: métodos de cálculo",
+        "author": "Instituto Brasileiro de Geografia e Estatística — IBGE, Coordenação de Índices de Preços",
+        "year": 2017,
+        "version": "Relatórios metodológicos, v.43; Rio de Janeiro,2017; ISBN978-85-240-4408-3",
+        "identifier": "978-85-240-4408-3"
+      },
+      "identity_check": {
+        "status": "PASS",
+        "scope": "Existência e identidade bibliográfica da obra/versão identificada, não suporte científico",
+        "reason": "Folha de rosto/ficha do snapshot local foram reabertas. O corpo PDF recebido agora do domínio IBGE possui SHA 723073f7… igual ao raw_sha256 do recibo original que identifica esse snapshot; a biblioteca bloqueou o catálogo, não a aquisição HTTP nativa do PDF."
+      },
+      "scientific_support_review": "NOT_IN_SCOPE_NOT_RECERTIFIED",
+      "observed_identity": {
+        "title": "Sistema nacional de pesquisa de custos e índices da construção civil: métodos de cálculo",
+        "author": "Instituto Brasileiro de Geografia e Estatística — IBGE, Coordenação de Índices de Preços",
+        "year": 2017,
+        "version": "Relatórios metodológicos, v.43; Rio de Janeiro,2017; ISBN978-85-240-4408-3",
+        "identifier": "978-85-240-4408-3",
+        "series": "Relatórios metodológicos",
+        "volume": "43",
+        "publisher": "IBGE",
+        "place": "Rio de Janeiro",
+        "isbn": "978-85-240-4408-3"
+      },
+      "sources": [
+        "ibge-pdf-consulta.json",
+        "ibge-catalogo-consulta.json"
+      ],
+      "publication_status": {
+        "status": "UNKNOWN",
+        "state": "unknown",
+        "scope": "Identidade e bytes da versão de 2017 confirmados; índice/catálogo corrente de avisos não pôde ser inspecionado.",
+        "limits": [
+          "Catálogo 403 e navegadorPDF 403; aquisiçãoHTTP 200 do PDF não certifica ausência de aviso editorial externo.",
+          "Não tratar versão de 2017 como documentação mais recente ou legislação atual."
+        ]
+      },
+      "entry_reconciliation": {
+        "status": "PASS",
+        "reason": "Título, Coordenação de Índices de Preços, série43, Rio2017 e ISBN coincidem."
+      },
+      "byte_binding": {
+        "current_response_sha256": "723073f7ad5e6155721cb2a4c2ad1be37ce5116733835dd080eb8d75db460625",
+        "prior_receipt": "dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/ibge2017sinapi-recibo.json",
+        "prior_raw_sha256_equal": true,
+        "limits": "Não se chamou a aquisição do corpo de leitura integral atual do PDF."
+      }
+    },
+    {
+      "id": "CAIXA2023_ESGOTO",
+      "citation_label": "CAIXA, 2023",
+      "entry_as_received": "CAIXA ECONÔMICA FEDERAL. SINAPI: caderno técnico de composições — instalações prediais de esgoto: tubos e conexões. Última atualização: ago. 2023; aferição: ago. 2022. Versão documental preservada localmente.",
+      "expected_identity": {
+        "title": "CADERNO TÉCNICO DE COMPOSIÇÕES INSTALAÇÕES PREDIAIS DE ESGOTO - TUBOS E CONEXÕES",
+        "author": "CAIXA Econômica Federal",
+        "year": 2023,
+        "version": "Última atualização 08/2023; aferido em 08/2022; não confundir atualização com AF_08/2022",
+        "identifier": "SINAPI-CT-INSTALACOES-PREDIAIS-DE-ESGOTO-TUBOS-E-CONEXOES"
+      },
+      "identity_check": {
+        "status": "PASS",
+        "scope": "Existência e identidade bibliográfica da obra/versão identificada, não suporte científico",
+        "reason": "Original primário local reaberto nas páginas 1–2 e na identificação institucional da introdução, p. 12; capa distingue aferição 08/2022 e atualização 08/2023."
+      },
+      "scientific_support_review": "NOT_IN_SCOPE_NOT_RECERTIFIED",
+      "observed_identity": {
+        "title": "CADERNO TÉCNICO DE COMPOSIÇÕES INSTALAÇÕES PREDIAIS DE ESGOTO - TUBOS E CONEXÕES",
+        "author": "CAIXA Econômica Federal",
+        "year": 2023,
+        "version": "Última atualização 08/2023; aferido em 08/2022; não confundir atualização com AF_08/2022",
+        "identifier": "SINAPI-CT-INSTALACOES-PREDIAIS-DE-ESGOTO-TUBOS-E-CONEXOES",
+        "institution_line": "A CAIXA apresenta o Grupo Instalações Prediais de Esgoto - Tubos e Conexões.",
+        "document_edition": "Última Atualização 08/2023",
+        "afericao": "08/2022"
+      },
+      "sources": [
+        "caixa-portal-consulta.json",
+        "caixa-direct-pdf-consulta.json",
+        "identidades-pdfs-locais.json"
+      ],
+      "publication_status": {
+        "status": "UNKNOWN",
+        "state": "unknown",
+        "scope": "Estado remoto atual desconhecido: portal/página legada apresentaram loop/bloqueio no navegador; HTTP nativo expirou; tentativa de URL direta do PDF também expirou.",
+        "historical_local_revisions": [
+          {
+            "date": "08/2022",
+            "change": "Atualização dos coeficientes aferidos no Ciclo 1."
+          },
+          {
+            "date": "10/2022",
+            "change": "Descontinuação dos códigos 89862, 89863, 104331–104340, 104342 e 104349."
+          },
+          {
+            "date": "11/2022",
+            "change": "Descontinuação do código 89859."
+          },
+          {
+            "date": "08/2023",
+            "change": "Revisão do texto de introdução do grupo de composições."
+          }
+        ],
+        "limits": [
+          "Histórico no arquivo é evidência dessa versão, não um recertificado remoto nem confirmação de versão mais recente.",
+          "URL direta tentada é hipótese de localização não confirmada: não citá-la como download efetuado.",
+          "Não confundirAF_08/2022 com ano da última atualização documental."
+        ]
+      },
+      "entry_reconciliation": {
+        "status": "PASS",
+        "reason": "A entrada declara corretamente a versão documental histórica e preservação local; não afirma ser a mais recente."
+      },
+      "local_source_sha256": "3f537d5dc4073d4cebce0f15e845dc995ca3241da281fb06ba8fa019a445e994"
+    },
+    {
+      "id": "SEVGILI2022",
+      "citation_label": "Sevgili et al., 2022",
+      "entry_as_received": "SEVGILI, Özge; SHELMANOV, Artem; ARKHIPOV, Mikhail; PANCHENKO, Alexander; BIEMANN, Chris. Neural Entity Linking: A Survey of Models Based on Deep Learning. Semantic Web, v. 13, n. 3, p. 527–570, 2022. DOI: 10.3233/SW-222986. Conteúdo consultado: arXiv:2006.00575v4, 7 abr. 2022.",
+      "expected_identity": {
+        "title": "Neural Entity Linking: A Survey of Models Based on Deep Learning",
+        "author": "Özge Sevgili; Artem Shelmanov; Mikhail Arkhipov; Alexander Panchenko; Chris Biemann",
+        "year": 2022,
+        "version": "arXiv:2006.00575v4, 7 April 2022; manuscrito que identifica publicação definitiva em Semantic Web",
+        "identifier": "arXiv:2006.00575v4; DOI de publicação 10.3233/SW-222986"
+      },
+      "identity_check": {
+        "status": "PASS",
+        "scope": "Existência e identidade bibliográfica da obra/versão identificada, não suporte científico",
+        "reason": "Os cinco autores, título e associação ao DOI coincidem no arXiv, no Crossref e registro editorial aberto. Registro final da cadeia de revisão 2986-4200 está em Accept; versões anteriores Major Revision/Minor Revision não são o status final."
+      },
+      "scientific_support_review": "NOT_IN_SCOPE_NOT_RECERTIFIED",
+      "observed_identity": {
+        "title": "Neural Entity Linking: A Survey of Models Based on Deep Learning",
+        "author": "Özge Sevgili; Artem Shelmanov; Mikhail Arkhipov; Alexander Panchenko; Chris Biemann",
+        "year": 2022,
+        "version": "arXiv:2006.00575v4, 7 April 2022; manuscrito que identifica publicação definitiva em Semantic Web",
+        "identifier": "arXiv:2006.00575v4; DOI de publicação 10.3233/SW-222986",
+        "journal": "Semantic Web",
+        "volume": "13",
+        "issue": "3",
+        "pages": "527–570",
+        "doi": "10.3233/SW-222986",
+        "journal_date_crossref": "2022-04-06",
+        "consulted_preprint_version": "2006.00575v4",
+        "consulted_preprint_date": "2022-04-07"
+      },
+      "sources": [
+        "sevgili-tentativa2-crossref.json",
+        "sevgili-tentativa2-crossref-recibo.json",
+        "sevgili-arxiv-consulta.json",
+        "sevgili-journal-accepted-consulta.json",
+        "sevgili-decisao-web.txt",
+        "sevgili-editora-consulta.json"
+      ],
+      "publication_status": {
+        "status": "PASS",
+        "state": "checked_no_notice",
+        "scope": "Registro arXiv v4 e seu histórico, registro editorial aberto da versão aceita e campos de atualização/relação do Crossref. Nenhum aviso visível nesses registros.",
+        "limits": [
+          "Ausência de aviso visível apenas nos registros/páginas descritos nesta consulta; não é garantia universal, histórica, futura ou prova de validade científica.",
+          "A página SAGE da versão definitiva retornou403; não se certificam todos os avisos que poderiam existir apenas nessa interface.",
+          "A versão de conteúdo declarada continua preprint v4; nenhuma leitura/cotejo integral da versão definitiva foi efetuada nesta tarefa."
+        ]
+      },
+      "entry_reconciliation": {
+        "status": "PASS",
+        "reason": "Publicação2022 com DOI/páginas e declaração explícita do preprint v4 efetivamente consultado; não confunde primeira submissão de 2020 com publicação de 2022."
+      },
+      "version_history": {
+        "v1": "2020-05-31",
+        "v4": "2022-04-07",
+        "journal_review_chain": [
+          {
+            "tracking": "2699-3913",
+            "status": "Major Revision"
+          },
+          {
+            "tracking": "2875-4089",
+            "status": "Minor Revision"
+          },
+          {
+            "tracking": "2986-4200",
+            "status": "Accept"
+          }
+        ]
+      }
+    },
+    {
+      "id": "MANNING2008",
+      "citation_label": "Manning et al., 2008",
+      "entry_as_received": "MANNING, Christopher D.; RAGHAVAN, Prabhakar; SCHÜTZE, Hinrich. Introduction to Information Retrieval. Cambridge University Press, 2008. Edição HTML dos autores, seção Evaluation of unranked retrieval sets.",
+      "expected_identity": {
+        "title": "Introduction to Information Retrieval",
+        "author": "Christopher D. Manning; Prabhakar Raghavan; Hinrich Schütze",
+        "year": 2008,
+        "version": "Cambridge University Press; edição HTML identificada no site dos autores como 2009.04.07",
+        "identifier": "ISBN0521865719; https://nlp.stanford.edu/IR-book/"
+      },
+      "identity_check": {
+        "status": "PASS",
+        "scope": "Existência e identidade bibliográfica da obra/versão identificada, não suporte científico",
+        "reason": "Três autores, livro CUP 2008/ISBN e data da edição HTML conferidos na página dos próprios autores. HTML atual e errata são byte a byte idênticos aos HTML locais preservados, agora reabertos."
+      },
+      "scientific_support_review": "NOT_IN_SCOPE_NOT_RECERTIFIED",
+      "observed_identity": {
+        "title": "Introduction to Information Retrieval",
+        "author": "Christopher D. Manning; Prabhakar Raghavan; Hinrich Schütze",
+        "year": 2008,
+        "version": "Cambridge University Press; edição HTML identificada no site dos autores como 2009.04.07",
+        "identifier": "ISBN0521865719; https://nlp.stanford.edu/IR-book/",
+        "publisher": "Cambridge University Press",
+        "isbn_10": "0521865719",
+        "html_updated": "2009.04.07"
+      },
+      "sources": [
+        "manning-autores-consulta.json",
+        "manning-errata-consulta.json",
+        "identidades-erratas-locais.json"
+      ],
+      "publication_status": {
+        "status": "PASS",
+        "state": "corrected",
+        "scope": "Errata oficial dos autores inspecionada: cabeçalhos de correções da 2ª e 3ª impressões; link da página principal datado de 2009.03.31.",
+        "limits": [
+          "Estado corrected registra a existência de errata/impressões corrigidas, não aprovação das afirmações atuais nem comprovação de que todo trecho usado é imune às erratas.",
+          "O impacto de cada erratum nas proposições dos slides não foi auditado nesta tarefa de identidade."
+        ]
+      },
+      "entry_reconciliation": {
+        "status": "PASS",
+        "reason": "Ano 2008 do livro mantido distinto da atualização HTML 2009; não há troca de obra."
+      },
+      "byte_binding": [
+        {
+          "asset": "identidade.html",
+          "sha256": "2500db3d6129db8199f5a218b4baee1e40d5983fd5677b792a992110f42b2134"
+        },
+        {
+          "asset": "errata.html",
+          "sha256": "1def5f72b79c9e2f08df77a5407f5bf37262ec66e04e40192f8e20663260dd71"
+        }
+      ]
+    },
+    {
+      "id": "GATTO2025",
+      "citation_label": "Gatto et al., 2025",
+      "entry_as_received": "GATTO, Chiara; MIRARCHI, Claudio; PAVAN, Alberto. Towards Automation in Cost Estimation: LLM-based Methodology for Classifying and Extracting Cost Data from Tender Documents. European Conference on Computing in Construction, 2025. DOI: 10.35490/EC3.2025.370.",
+      "expected_identity": {
+        "title": "Towards Automation in Cost Estimation: LLM-based Methodology for Classifying and Extracting Cost Data from Tender Documents",
+        "author": "Chiara Gatto; Claudio Mirarchi; Alberto Pavan",
+        "year": 2025,
+        "version": "EC3/CIB W78, Porto, July14–17,2025; DOI10.35490/EC3.2025.370",
+        "identifier": "10.35490/EC3.2025.370"
+      },
+      "identity_check": {
+        "status": "PASS",
+        "scope": "Existência e identidade bibliográfica da obra/versão identificada, não suporte científico",
+        "reason": "Título completo, três autores, DOI e edição de 2025 coincidem na página oficial EC3 e no registro DOI."
+      },
+      "scientific_support_review": "NOT_IN_SCOPE_NOT_RECERTIFIED",
+      "observed_identity": {
+        "title": "Towards Automation in Cost Estimation: LLM-based Methodology for Classifying and Extracting Cost Data from Tender Documents",
+        "author": "Chiara Gatto; Claudio Mirarchi; Alberto Pavan",
+        "year": 2025,
+        "version": "EC3/CIB W78, Porto, July14–17,2025; DOI10.35490/EC3.2025.370",
+        "identifier": "10.35490/EC3.2025.370",
+        "venue": "2025 European Conference on Computing in Construction and CIB W78 Conference",
+        "volume": "6",
+        "publisher": "European Council for Computing in Construction",
+        "publication_date_crossref": "2025-07-14"
+      },
+      "sources": [
+        "gatto-crossref.json",
+        "gatto-crossref-recibo.json",
+        "gatto-editora-consulta.json"
+      ],
+      "publication_status": {
+        "status": "PASS",
+        "state": "checked_no_notice",
+        "scope": "Página oficial da obra EC3 e campos update_to/updated_by/relation do registro Crossref consultados; nenhum aviso visível/depositado nesses locais.",
+        "limits": [
+          "Ausência de aviso visível apenas nos registros/páginas descritos nesta consulta; não é garantia universal, histórica, futura ou prova de validade científica."
+        ]
+      },
+      "entry_reconciliation": {
+        "status": "PASS",
+        "reason": "Entrada correspondente à obra; nomes reconciliados pela lista da editora."
+      },
+      "metadata_caveat": "O depósito Crossref repete o nome completo em given e family. Não concatenar duplicando os autores; a lista oficial EC3 resolve a normalização."
+    },
+    {
+      "id": "SOUSA2025",
+      "citation_label": "Sousa et al., 2025",
+      "entry_as_received": "SOUSA, Luís Jacques de; MARTINS, João Poças; SANHUDO, Luís; SILVA, João Miguel. Portuguese Construction Dataset for AI: BOQ Text Extraction and Synthetic Data Augmentation Using LLMs. European Conference on Computing in Construction, 2025. DOI: 10.35490/EC3.2025.454.",
+      "expected_identity": {
+        "title": "Portuguese Construction Dataset for AI: BOQ Text Extraction and Synthetic Data Augmentation Using LLMs",
+        "author": "Luís Jacques de Sousa; João Poças Martins; Luís Sanhudo; João Miguel Silva",
+        "year": 2025,
+        "version": "EC3/CIB W78, Porto, July14–17,2025; DOI10.35490/EC3.2025.454",
+        "identifier": "10.35490/EC3.2025.454"
+      },
+      "identity_check": {
+        "status": "PASS",
+        "scope": "Existência e identidade bibliográfica da obra/versão identificada, não suporte científico",
+        "reason": "Os quatro autores, DOI e título lexical coincidem; o título oficial/depósito não traz o dois-pontos depois de AI presente na entrada utilizada."
+      },
+      "scientific_support_review": "NOT_IN_SCOPE_NOT_RECERTIFIED",
+      "observed_identity": {
+        "title": "Portuguese Construction Dataset for AI: BOQ Text Extraction and Synthetic Data Augmentation Using LLMs",
+        "author": "Luís Jacques de Sousa; João Poças Martins; Luís Sanhudo; João Miguel Silva",
+        "year": 2025,
+        "version": "EC3/CIB W78, Porto, July14–17,2025; DOI10.35490/EC3.2025.454",
+        "identifier": "10.35490/EC3.2025.454",
+        "publisher_title": "Portuguese Construction Dataset for AI BOQ Text Extraction and Synthetic Data Augmentation Using LLMs",
+        "venue": "2025 European Conference on Computing in Construction and CIB W78 Conference",
+        "volume": "6",
+        "publisher": "European Council for Computing in Construction",
+        "publication_date_crossref": "2025-07-14"
+      },
+      "sources": [
+        "sousa-crossref.json",
+        "sousa-crossref-recibo.json",
+        "sousa-editora-consulta.json"
+      ],
+      "publication_status": {
+        "status": "PASS",
+        "state": "checked_no_notice",
+        "scope": "Página oficial EC3 e campos de atualização/relação do Crossref; nenhum aviso visível/depositado nos locais examinados.",
+        "limits": [
+          "Ausência de aviso visível apenas nos registros/páginas descritos nesta consulta; não é garantia universal, histórica, futura ou prova de validade científica."
+        ]
+      },
+      "entry_reconciliation": {
+        "status": "PASS",
+        "reason": "Diferença de pontuação explicitada, sem mudança de obra, conteúdo ou autoria; pode alinhar a pontuação à editora no registro final."
+      },
+      "metadata_caveat": "Depósito Crossref duplica nomes em given/family; quatro nomes confirmados na lista primária EC3."
+    },
+    {
+      "id": "BOSCARIOL2024",
+      "citation_label": "Boscariol et al., 2024",
+      "entry_as_received": "BOSCARIOL, Marta; MESCHINI, Silvia; TAGLIABUE, Lavinia Chiara. A Methodological Approach to Asset Information Management via Knowledge Graphs and Large Language Models. European Conference on Computing in Construction, 2024. DOI: 10.35490/EC3.2024.286.",
+      "expected_identity": {
+        "title": "A Methodological Approach to Asset Information Management via Knowledge Graphs and Large Language Models",
+        "author": "Marta Boscariol; Silvia Meschini; Lavinia Chiara Tagliabue",
+        "year": 2024,
+        "version": "EC3 2024; DOI10.35490/EC3.2024.286",
+        "identifier": "10.35490/EC3.2024.286"
+      },
+      "identity_check": {
+        "status": "PASS",
+        "scope": "Existência e identidade bibliográfica da obra/versão identificada, não suporte científico",
+        "reason": "Título, três autoras, DOI e edição de 2024 coincidem na publicação primária EC3 e no Crossref."
+      },
+      "scientific_support_review": "NOT_IN_SCOPE_NOT_RECERTIFIED",
+      "observed_identity": {
+        "title": "A Methodological Approach to Asset Information Management via Knowledge Graphs and Large Language Models",
+        "author": "Marta Boscariol; Silvia Meschini; Lavinia Chiara Tagliabue",
+        "year": 2024,
+        "version": "EC3 2024; DOI10.35490/EC3.2024.286",
+        "identifier": "10.35490/EC3.2024.286",
+        "venue": "2024 European Conference on Computing in Construction",
+        "volume": "5",
+        "publisher": "European Council for Computing in Construction",
+        "publication_date_crossref": "2024-07-14"
+      },
+      "sources": [
+        "boscariol-crossref.json",
+        "boscariol-crossref-recibo.json",
+        "boscariol-editora-consulta.json"
+      ],
+      "publication_status": {
+        "status": "PASS",
+        "state": "checked_no_notice",
+        "scope": "Página oficial EC3 e campos de atualização/relação do Crossref; nenhum aviso visível/depositado nesses locais.",
+        "limits": [
+          "Ausência de aviso visível apenas nos registros/páginas descritos nesta consulta; não é garantia universal, histórica, futura ou prova de validade científica."
+        ]
+      },
+      "entry_reconciliation": {
+        "status": "PASS",
+        "reason": "Autoria/ano/título/DOI compatíveis; metadados não foram usados para certificar método ou resultados."
+      }
+    },
+    {
+      "id": "IRANMANESH2025",
+      "citation_label": "Iranmanesh et al., 2025",
+      "entry_as_received": "IRANMANESH, Sima; SAADANY, Hadeel; VAKAJ, Edlira. LLM-assisted Graph-RAG Information Extraction from IFC Data. European Conference on Computing in Construction, 2025. DOI: 10.35490/EC3.2025.366.",
+      "expected_identity": {
+        "title": "LLM-assisted Graph-RAG Information Extraction from IFC Data",
+        "author": "Sima Iranmanesh; Hadeel Saadany; Edlira Vakaj",
+        "year": 2025,
+        "version": "EC3 2025; DOI10.35490/EC3.2025.366",
+        "identifier": "10.35490/EC3.2025.366"
+      },
+      "identity_check": {
+        "status": "PASS",
+        "scope": "Existência e identidade bibliográfica da obra/versão identificada, não suporte científico",
+        "reason": "Título, três autoras, DOI e edição de 2025 coincidem na página EC3 e no Crossref."
+      },
+      "scientific_support_review": "NOT_IN_SCOPE_NOT_RECERTIFIED",
+      "observed_identity": {
+        "title": "LLM-assisted Graph-RAG Information Extraction from IFC Data",
+        "author": "Sima Iranmanesh; Hadeel Saadany; Edlira Vakaj",
+        "year": 2025,
+        "version": "EC3 2025; DOI10.35490/EC3.2025.366",
+        "identifier": "10.35490/EC3.2025.366",
+        "venue": "2025 European Conference on Computing in Construction and CIB W78 Conference",
+        "volume": "6",
+        "publisher": "European Council for Computing in Construction",
+        "publication_date_crossref": "2025-07-14"
+      },
+      "sources": [
+        "iranmanesh-crossref.json",
+        "iranmanesh-crossref-recibo.json",
+        "iranmanesh-editora-consulta.json"
+      ],
+      "publication_status": {
+        "status": "PASS",
+        "state": "checked_no_notice",
+        "scope": "Página oficial EC3 e campos de atualização/relação do Crossref; nenhum aviso visível/depositado nesses locais.",
+        "limits": [
+          "Ausência de aviso visível apenas nos registros/páginas descritos nesta consulta; não é garantia universal, histórica, futura ou prova de validade científica."
+        ]
+      },
+      "entry_reconciliation": {
+        "status": "PASS",
+        "reason": "Autoria/ano/título/DOI compatíveis."
+      },
+      "metadata_caveat": "Depósito Crossref duplica nomes em given/family; nomes confirmados pela editora, não por concatenação automática."
+    },
+    {
+      "id": "HERMAN2005",
+      "citation_label": "Herman, 2005",
+      "entry_as_received": "HERMAN, Ivan. Tutorial on Semantic Web Technologies. W3C, Trento, 14 dez. 2005. Página 49 do PDF: distinção TBox/ABox.",
+      "expected_identity": {
+        "title": "Tutorial on Semantic Web Technologies",
+        "author": "Ivan Herman, W3C",
+        "year": 2005,
+        "version": "Trento, 14 December 2005; slide/página 49 do PDF",
+        "identifier": "https://www.w3.org/2005/Talks/1214-Trento-IH/Overview.pdf"
+      },
+      "identity_check": {
+        "status": "PASS",
+        "scope": "Existência e identidade bibliográfica da obra/versão identificada, não suporte científico",
+        "reason": "Autor/título/ano confirmados no HTML institucional e capa do tutorial. A data visível 14 dez. 2005 prevalece para a apresentação de Trento; metatag dc.date 14 nov. 2005 está em conflito e é preservada como tal."
+      },
+      "scientific_support_review": "NOT_IN_SCOPE_NOT_RECERTIFIED",
+      "observed_identity": {
+        "title": "Tutorial on Semantic Web Technologies",
+        "author": "Ivan Herman, W3C",
+        "year": 2005,
+        "version": "Trento, 14 December 2005; slide/página 49 do PDF",
+        "identifier": "https://www.w3.org/2005/Talks/1214-Trento-IH/Overview.pdf",
+        "visible_title_page_date": "Trento, Italy, on the 14th December, 2005",
+        "current_html_dc_date": "14 Nov 2005",
+        "current_html_dc_author": "Ivan Herman, W3C"
+      },
+      "sources": [
+        "herman-html-consulta.json",
+        "herman-pdf-consulta.json"
+      ],
+      "publication_status": {
+        "status": "PASS",
+        "state": "checked_no_notice",
+        "scope": "Página institucional e identificação do PDF arquivado consultadas; nenhum aviso editorial visível específico do tutorial nos locais examinados.",
+        "limits": [
+          "Ausência de aviso visível apenas nos registros/páginas descritos nesta consulta; não é garantia universal, histórica, futura ou prova de validade científica.",
+          "Arquivo de 2005, não especificação normativa mais recente.",
+          "A ocorrência de superseded na página se refere a uma recomendação RDF anterior discutida no conteúdo, não a aviso de retratação desse tutorial."
+        ]
+      },
+      "entry_reconciliation": {
+        "status": "PASS",
+        "reason": "Autor, título, W3C e ano correspondem; mês/dezembro explicitamente privilegiado conforme capa/página visível, não metatag divergente."
+      },
+      "date_conflict": {
+        "status": "RECONCILED_FOR_CITATION_VISIBLE_COVER",
+        "not_silently_removed": true
+      },
+      "byte_binding": {
+        "current_pdf_sha256": "e4230cf9dcc340bb346b44a41e5edc8a3534d841e1e231c75bc0fbad45c18427",
+        "equals_prior_receipt": true
+      }
+    },
+    {
+      "id": "RDF2014",
+      "citation_label": "W3C, 2014",
+      "entry_as_received": "W3C. RDF 1.1 Concepts and Abstract Syntax. Editores: Richard Cyganiak, David Wood e Markus Lanthaler. W3C Recommendation, 25 fev. 2014.",
+      "expected_identity": {
+        "title": "RDF 1.1 Concepts and Abstract Syntax",
+        "author": "Richard Cyganiak; David Wood; Markus Lanthaler (editores), W3C",
+        "year": 2014,
+        "version": "W3C Recommendation, 25 February 2014",
+        "identifier": "https://www.w3.org/TR/2014/REC-rdf11-concepts-20140225/"
+      },
+      "identity_check": {
+        "status": "PASS",
+        "scope": "Existência e identidade bibliográfica da obra/versão identificada, não suporte científico",
+        "reason": "Título, três editores e data da recomendação fixa conferidos. Corpo atual da recomendação tem o mesmo SHA do HTML local autorizado; errata oficial remete à mesma revisão 5375/última edição 11 jun. 2026 observada no snapshot local."
+      },
+      "scientific_support_review": "NOT_IN_SCOPE_NOT_RECERTIFIED",
+      "observed_identity": {
+        "title": "RDF 1.1 Concepts and Abstract Syntax",
+        "author": "Richard Cyganiak; David Wood; Markus Lanthaler (editores), W3C",
+        "year": 2014,
+        "version": "W3C Recommendation, 25 February 2014",
+        "identifier": "https://www.w3.org/TR/2014/REC-rdf11-concepts-20140225/",
+        "edition": "W3C Recommendation 2014-02-25",
+        "editors": [
+          "Richard Cyganiak",
+          "David Wood",
+          "Markus Lanthaler"
+        ],
+        "fixed_url": "https://www.w3.org/TR/2014/REC-rdf11-concepts-20140225/"
+      },
+      "sources": [
+        "rdf-recomendacao-consulta.json",
+        "rdf-errata-consulta.json",
+        "rdf-errata-web.txt",
+        "identidades-erratas-locais.json"
+      ],
+      "publication_status": {
+        "status": "PASS",
+        "state": "corrected",
+        "scope": "Página fixa 2014 e errata oficial RDF 1.1 inspecionadas; entradas 13, 27 e 29 incluem Concepts e constamFixed in RDF 1.2.",
+        "errata": [
+          {
+            "id": 13,
+            "topic": "Referências ausentes aRDF 1.0",
+            "type": "editorial",
+            "listed_status": "Fixed in RDF 1.2"
+          },
+          {
+            "id": 27,
+            "topic": "Definição de isomorfismo de datasets",
+            "type": "technical",
+            "listed_status": "Fixed in RDF 1.2"
+          },
+          {
+            "id": 29,
+            "topic": "Terminologia sobreIRIs",
+            "type": "editorial",
+            "listed_status": "Fixed in RDF 1.2"
+          }
+        ],
+        "limits": [
+          "Estado corrected significa errata registrada e correções apontadas em outra versão; não afirma que os bytes da recomendação 2014 tenham sido reescritos.",
+          "A página ressalva que mudanças normativas exigem aprovação de W3C Working Group e Advisory Committee.",
+          "Identificar2014 não certifica a versão normativa mais recente da família nem aprova automaticamente a aplicação nos slides."
+        ]
+      },
+      "entry_reconciliation": {
+        "status": "PASS",
+        "reason": "Entrada fixa 2014 permanece identificável; a futura integração deve carregar a ressalva sobre errata/versão, não apagar o aviso."
+      },
+      "version_binding": {
+        "recommendation_raw_sha256": "3838c992097f72ee8784b6c96194d9879f86f2e08f53ced5a05aa4031750c5ac",
+        "errata_current_raw_sha256": "090d3e19fb9389065642e423b1091433dc5cf0739d9f1ebeae9cfdb7ce94b503",
+        "errata_local_html_sha256": "aea23b6800cda21820f1ed9e9efd5478d49864d62ad60ae74b2bcec087d05e61",
+        "errata_byte_identical": false,
+        "errata_self_identified_revision": 5375,
+        "last_edited": "2026-06-11T15:27:00",
+        "timezone_last_edit": "not asserted from page display"
+      }
+    },
+    {
+      "id": "NEON2015",
+      "citation_label": "Suárez-Figueroa et al., 2015",
+      "entry_as_received": "SUÁREZ-FIGUEROA, Mari Carmen; GÓMEZ-PÉREZ, Asunción; FERNÁNDEZ-LÓPEZ, Mariano. The NeOn Methodology framework: A scenario-based methodology for ontology development. Applied Ontology, v. 10, n. 2, 2015. DOI: 10.3233/AO-150145.",
+      "expected_identity": {
+        "title": "The NeOn Methodology framework: a scenario-based methodology for ontology development",
+        "author": "Mari Carmen Suárez-Figueroa; Asunción Gómez-Pérez; Mariano Fernández-López",
+        "year": 2015,
+        "version": "Applied Ontology 10(2), 2015; Crossref local informa107–145 e UPM105–145; paginação omitida da entrada exibida até reconciliação integral",
+        "identifier": "10.3233/AO-150145"
+      },
+      "identity_check": {
+        "status": "PASS",
+        "scope": "Existência e identidade bibliográfica da obra/versão identificada, não suporte científico",
+        "reason": "Três autores, título, revista 10(2), 2015 e DOI confirmados no registro DOI e página SAGE vista no navegador. SAGE e Crossref indicam 107–145, resolvendo o conflito com 105–145 do repositório UPM."
+      },
+      "scientific_support_review": "NOT_IN_SCOPE_NOT_RECERTIFIED",
+      "observed_identity": {
+        "title": "The NeOn Methodology framework: a scenario-based methodology for ontology development",
+        "author": "Mari Carmen Suárez-Figueroa; Asunción Gómez-Pérez; Mariano Fernández-López",
+        "year": 2015,
+        "version": "Applied Ontology 10(2), 2015, p. 107–145; online 2015-09-01, issue 2015-09-15",
+        "identifier": "10.3233/AO-150145",
+        "journal": "Applied Ontology",
+        "volume": "10",
+        "issue": "2",
+        "pages": "107–145",
+        "doi": "10.3233/AO-150145",
+        "online_date_publisher": "2015-09-01",
+        "issue_date_publisher_and_crossref": "2015-09-15"
+      },
+      "sources": [
+        "neon-crossref.json",
+        "neon-crossref-recibo.json",
+        "neon-editora-consulta.json",
+        "neon-editora-complemento-extrato.json"
+      ],
+      "publication_status": {
+        "status": "PASS",
+        "state": "checked_no_notice",
+        "scope": "Página atual da editora aberta no navegador(turn190view0), campos editoriais examinados, busca local nessa renderização por Correction/retract sem ocorrência; campos update_to/updated_by/relation no Crossref sem aviso depositado.",
+        "limits": [
+          "Ausência de aviso visível apenas nos registros/páginas descritos nesta consulta; não é garantia universal, histórica, futura ou prova de validade científica.",
+          "HTTP nativoSAGE 403 e nova tentativa de captura/abertura indisponíveis; não há hash do corpo SAGE bem-sucedido preservado. A observação web não é fingida como reciboHTTP 200 nativo.",
+          "Acesso indicado Restricted access: metadados/abstract visíveis não são leitura integral da versão definitiva.",
+          "Resolver paginação não certifica protocolo NeOn integral ou sua execução histórica."
+        ]
+      },
+      "entry_reconciliation": {
+        "status": "PASS",
+        "reason": "A entrada omite páginas em vez de afirmar a paginação conflitante; pode receber 107–145, agora reconciliado com a editora."
+      },
+      "web_observations": [
+        {
+          "url": "https://journals.sagepub.com/doi/10.3233/AO-150145",
+          "tool_ref": "turn190view0",
+          "locator": "PublishedIn;Volume 10, Issue 2; Pages 107–145; online Sep. 1/issue Sep. 15, 2015",
+          "observed_date_utc": "2026-10-18",
+          "http_status_not_exposed_by_web": true,
+          "response_body_sha256": null,
+          "reason": "Consulta real pelo navegador, separada dos recibos nativos 403/timeout."
+        }
+      ]
+    },
+    {
+      "id": "QWEN2025",
+      "citation_label": "Qwen3-Embedding",
+      "entry_as_received": "ZHANG, Yanzhao; LI, Mingxin; LONG, Dingkun; ZHANG, Xin; LIN, Huan; YANG, Baosong; XIE, Pengjun; YANG, An; LIU, Dayiheng; LIN, Junyang; HUANG, Fei; ZHOU, Jingren. Qwen3 Embedding: Advancing Text Embedding and Reranking Through Foundation Models. arXiv:2506.05176v1, 2025. Versão v1 consultada; o registro informa versão posterior.",
+      "expected_identity": {
+        "title": "Qwen3 Embedding: Advancing Text Embedding and Reranking Through Foundation Models",
+        "author": "Yanzhao Zhang; Mingxin Li; Dingkun Long; Xin Zhang; Huan Lin; Baosong Yang; Pengjun Xie; An Yang; Dayiheng Liu; Junyang Lin; Fei Huang; Jingren Zhou",
+        "year": 2025,
+        "version": "arXiv:2506.05176v1, 5 June 2025; registro preservado informa v3 posterior",
+        "identifier": "arXiv:2506.05176v1"
+      },
+      "identity_check": {
+        "status": "PASS",
+        "scope": "Existência e identidade bibliográfica da obra/versão identificada, não suporte científico",
+        "reason": "Título, doze autores, arXiv e versão/data v1 conferidos. O cabeçalho mantém explícito que existe v3 posterior."
+      },
+      "scientific_support_review": "NOT_IN_SCOPE_NOT_RECERTIFIED",
+      "observed_identity": {
+        "title": "Qwen3 Embedding: Advancing Text Embedding and Reranking Through Foundation Models",
+        "author": "Yanzhao Zhang; Mingxin Li; Dingkun Long; Xin Zhang; Huan Lin; Baosong Yang; Pengjun Xie; An Yang; Dayiheng Liu; Junyang Lin; Fei Huang; Jingren Zhou",
+        "year": 2025,
+        "version": "arXiv:2506.05176v1, 5 June 2025; registro preservado informa v3 posterior",
+        "identifier": "arXiv:2506.05176v1",
+        "fixed_version": "arXiv:2506.05176v1",
+        "fixed_version_date": "2025-06-05"
+      },
+      "sources": [
+        "qwen-arxiv-consulta.json"
+      ],
+      "publication_status": {
+        "status": "PASS",
+        "state": "checked_no_notice",
+        "scope": "Registro primário arXiv da v1 com histórico de versões; nenhum aviso visível de retirada/retratação nessa consulta.",
+        "version_history": [
+          {
+            "version": 1,
+            "date": "2025-06-05"
+          },
+          {
+            "version": 2,
+            "date": "2025-06-10"
+          },
+          {
+            "version": 3,
+            "date": "2025-06-11"
+          }
+        ],
+        "latest_listed_version": 3,
+        "limits": [
+          "Ausência de aviso visível apenas nos registros/páginas descritos nesta consulta; não é garantia universal, histórica, futura ou prova de validade científica.",
+          "v1 é a versão declarada como consultada; não se atribui leitura da v3.",
+          "Preprint não é apresentado como artigo de periódico confirmado nem prova de configuração/servidor do experimento próprio."
+        ]
+      },
+      "entry_reconciliation": {
+        "status": "PASS",
+        "reason": "Versão v1 de 2025 e nota sobre versão posterior estão corretas; não substituir silenciosamente a obra por v3."
+      }
+    },
+    {
+      "id": "FASTEMBED080",
+      "citation_label": "FastEmbed 0.8.0",
+      "entry_as_received": "QDRANT. fastembed/sparse/bm25.py. FastEmbed, tag v0.8.0, s.d. Código-fonte versionado; não é prova do ambiente histórico completo.",
+      "expected_identity": {
+        "title": "fastembed/sparse/bm25.py",
+        "author": "Qdrant, projeto FastEmbed",
+        "year": "s.d.",
+        "version": "Tag v0.8.0",
+        "identifier": "https://github.com/qdrant/fastembed/blob/v0.8.0/fastembed/sparse/bm25.py"
+      },
+      "identity_check": {
+        "status": "PASS",
+        "scope": "Existência e identidade bibliográfica da obra/versão identificada, não suporte científico",
+        "reason": "Repositório oficial Qdrant, arquivo/tag v0.8.0 e encadeamento ref → tag anotada → commit conferidos. A release oficial tem data 2026-03-23; não é documentalmente sem data."
+      },
+      "scientific_support_review": "NOT_IN_SCOPE_NOT_RECERTIFIED",
+      "observed_identity": {
+        "title": "fastembed/sparse/bm25.py",
+        "author": "Qdrant, projeto FastEmbed",
+        "year": 2026,
+        "version": "Tag v0.8.0",
+        "identifier": "https://github.com/qdrant/fastembed/blob/v0.8.0/fastembed/sparse/bm25.py",
+        "release_year": 2026,
+        "release_published_at": "2026-03-23T17:14:03Z",
+        "tag_object_sha": "96919604dcd851a86814d83236919aa272fe7f52",
+        "resolved_commit": "6fa442b9603cd197c4b8cf19f072b3b9bbaac9b0",
+        "file": "fastembed/sparse/bm25.py",
+        "tag_signature_status": "unsigned",
+        "year_basis": "Official dated release, not an asserted source-file authorship date"
+      },
+      "sources": [
+        "fastembed-tag-consulta.json",
+        "fastembed-annotated-tag-consulta.json",
+        "fastembed-release-consulta.json"
+      ],
+      "publication_status": {
+        "status": "PASS",
+        "state": "checked_no_notice",
+        "scope": "API oficial de tag/release consultada: release publicada, não draft, não prerelease; registro não exibe retirada dessa release. Changelog contém correções técnicas, não aviso de retratação científica.",
+        "limits": [
+          "Ausência de aviso visível apenas nos registros/páginas descritos nesta consulta; não é garantia universal, histórica, futura ou prova de validade científica.",
+          "Não foi feita auditoria de segurança/vulnerabilidades de todas as versões.",
+          "Tag/release fixa não é prova de dependências instaladas, container, versão Qdrant ou ambiente do experimento histórico."
+        ]
+      },
+      "entry_reconciliation": {
+        "status": "UNKNOWN",
+        "reason": "A obra/tag existe e é a mesma, mas a entrada s.d. precisa de decisão bibliográfica: a versão tem release oficial datada de 23 mar. 2026. Usar essa data de versão sem inventar data de autoria isolada do arquivo.",
+        "recommended_release_citation_year": 2026
+      },
+      "version_boundaries": {
+        "dated_release_not_file_authorship_date": true,
+        "historical_execution_environment_not_certified": true,
+        "commit_pinned": true
+      }
+    },
+    {
+      "id": "RRF2009",
+      "citation_label": "Cormack et al., 2009",
+      "entry_as_received": "CORMACK, Gordon V.; CLARKE, Charles L. A.; BÜTTCHER, Stefan. Reciprocal Rank Fusion outperforms Condorcet and individual Rank Learning Methods. SIGIR, 2009, p. 758–759. DOI: 10.1145/1571941.1572114.",
+      "expected_identity": {
+        "title": "Reciprocal Rank Fusion outperforms Condorcet and individual Rank Learning Methods",
+        "author": "Gordon V. Cormack; Charles L. A. Clarke; Stefan Büttcher",
+        "year": 2009,
+        "version": "SIGIR 2009, pp.758–759",
+        "identifier": "10.1145/1571941.1572114"
+      },
+      "identity_check": {
+        "status": "PASS",
+        "scope": "Existência e identidade bibliográfica da obra/versão identificada, não suporte científico",
+        "reason": "Três autores, título, DOI, SIGIR 2009 e páginas conferidos no Crossref e capa/copyright da cópia primária pública do autor. A cópia recebida agora é byte a byte idêntica ao PDF local preservado."
+      },
+      "scientific_support_review": "NOT_IN_SCOPE_NOT_RECERTIFIED",
+      "observed_identity": {
+        "title": "Reciprocal Rank Fusion outperforms Condorcet and individual Rank Learning Methods",
+        "author": "Gordon V. Cormack; Charles L. A. Clarke; Stefan Büttcher",
+        "year": 2009,
+        "version": "SIGIR 2009, pp.758–759",
+        "identifier": "10.1145/1571941.1572114",
+        "venue": "Proceedings of the 32nd International ACM SIGIR Conference on Research and Development in Information Retrieval",
+        "pages": "758–759",
+        "doi": "10.1145/1571941.1572114",
+        "publisher": "ACM",
+        "conference_dates": "2009-07-19/2009-07-23",
+        "conference_place": "Boston, Massachusetts, USA"
+      },
+      "sources": [
+        "rrf-tentativa2-crossref.json",
+        "rrf-tentativa2-crossref-recibo.json",
+        "rrf-editora-consulta.json",
+        "rrf-author-pdf-consulta.json",
+        "rrf-identidade-web.txt"
+      ],
+      "publication_status": {
+        "status": "UNKNOWN",
+        "state": "unknown",
+        "scope": "PáginaACM da publicação não pôde ser examinada por 403/falha; Crossref não depositou update_to/updated_by/relation, mas isso não confirma todos os avisos da editora.",
+        "limits": [
+          "A cópia autoral preservada prova identidade, não ausência atual de avisos ACM.",
+          "Não confundir nenhum update no Crossref com garantia de ausência de correção/retratação."
+        ]
+      },
+      "entry_reconciliation": {
+        "status": "PASS",
+        "reason": "Obra/páginas/ano/DOI compatíveis;Buettcher no registro DOI é transliteração de Büttcher, não novo autor."
+      },
+      "byte_binding": {
+        "current_author_copy_sha256": "5c1f9f1fe0d80f67d82041bbe151ea17437bc7a7d9a920564cf122d1b09eafb5",
+        "equals_preserved_primary_pdf": true
+      }
+    }
+  ],
+  "own_materials": [
+    {
+      "id": "OWN_ARTICLE",
+      "entry": "RAMOS, Renato; FILETO, Renato; CALVETTI, Diego. Knowledge Graph-Guided Entity Linking with LLMs for the Identification of Construction Cost Items. Artigo apresentado no ENIAC; fonte autoral local preservada.",
+      "year_note": "O cabeçalho LaTeX não declara ano/DOI/volume/páginas; esses campos não foram inventados nesta entrada.",
+      "source": {
+        "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+        "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+      },
+      "verification_scope": "Material autoral local classificado separadamente. Não se enviou o manuscrito a serviços externos nem se inventaram DOI, ano, volume ou páginas.",
+      "publication_status": {
+        "status": "UNKNOWN",
+        "state": "not_externally_verified_in_this_metadata_task"
+      },
+      "scientific_support_review": "NOT_IN_SCOPE"
+    },
+    {
+      "id": "OWN_IMPLEMENTATION",
+      "entry": "AUTORES DO ESTUDO. Implementação da vinculação guiada pelo grafo, comparador híbrido e avaliador. Código-fonte autoral preservado no projeto; versão identificada por hashes no inventário.",
+      "base_commit_observed": "295344c6cfe6b9cfa9afa1428c068452c663dbe8",
+      "external_authorship_boundary": "As implementações próprias usam dependências e conceitos de terceiros. O crédito de Qwen, FastEmbed, Manning e Cormack permanece nas referências correspondentes; código próprio não converte tais conceitos em criação autoral.",
+      "verification_scope": "Material autoral local classificado separadamente. Não se enviou o manuscrito a serviços externos nem se inventaram DOI, ano, volume ou páginas.",
+      "publication_status": {
+        "status": "UNKNOWN",
+        "state": "not_externally_verified_in_this_metadata_task"
+      },
+      "scientific_support_review": "NOT_IN_SCOPE"
+    }
+  ],
+  "sources": [
+    {
+      "id": "boscariol-crossref-recibo.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/boscariol-crossref-recibo.json",
+      "sha256": "cf8460993646705aee33a8698ecb4fb10b3250ea91e834097a43fcd1b2224b66",
+      "bytes": 1486,
+      "role": "receipt",
+      "url": "https://api.crossref.org/works/10.35490%2FEC3.2024.286",
+      "resolved_url": null,
+      "retrieved_at": "2026-10-18T02:59:34.583957+00:00",
+      "consulted_at": null,
+      "http_status": null,
+      "outcome": "METADATA_RETRIEVED_NOT_APPROVED",
+      "response_sha256": "cf13c71b0a45a03bdcdc60b9ab43b1bc5371e7e49709d65e0256108e5232fd57",
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": "registry"
+    },
+    {
+      "id": "boscariol-crossref.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/boscariol-crossref.json",
+      "sha256": "cf13c71b0a45a03bdcdc60b9ab43b1bc5371e7e49709d65e0256108e5232fd57",
+      "bytes": 1920,
+      "role": "metadata",
+      "url": "https://api.crossref.org/works/10.35490%2FEC3.2024.286",
+      "resolved_url": null,
+      "retrieved_at": "2026-10-18T02:59:34.583957+00:00",
+      "consulted_at": null,
+      "http_status": null,
+      "outcome": null,
+      "response_sha256": null,
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": "registry",
+      "raw_response_sha256": "cf13c71b0a45a03bdcdc60b9ab43b1bc5371e7e49709d65e0256108e5232fd57",
+      "companion_receipt": "boscariol-crossref-recibo.json"
+    },
+    {
+      "id": "boscariol-editora-consulta.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/boscariol-editora-consulta.json",
+      "sha256": "a4fceb828a4c8cc5342f30cfb4545f67ec117c93e9ce42ac708f7596b4d093df",
+      "bytes": 1815,
+      "role": "metadata",
+      "url": "https://ec-3.org/publication/ec32024_286/",
+      "resolved_url": "https://ec-3.org/publication/ec32024_286/",
+      "retrieved_at": "2026-10-18T03:04:06.191Z",
+      "consulted_at": null,
+      "http_status": 200,
+      "outcome": null,
+      "response_sha256": "e82c2382a58f8cc093ebc5aaad57e875c17baff194895f0bd86181c619ffbd07",
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": "publisher"
+    },
+    {
+      "id": "caixa-direct-pdf-consulta.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/caixa-direct-pdf-consulta.json",
+      "sha256": "54da9ea6595681ede011e5b2c392c29533dc54bb0db0144a3459944ec169fd5d",
+      "bytes": 355,
+      "role": "metadata",
+      "url": "https://www.caixa.gov.br/Downloads/sinapi-a-partir-jul-2009-composicoes/SINAPI-CT-INSTALACOES-PREDIAIS-DE-ESGOTO-TUBOS-E-CONEXOES.pdf",
+      "resolved_url": null,
+      "retrieved_at": "2026-10-18T03:09:28.567Z",
+      "consulted_at": null,
+      "http_status": null,
+      "outcome": "UNAVAILABLE",
+      "response_sha256": null,
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": "institution"
+    },
+    {
+      "id": "caixa-portal-consulta.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/caixa-portal-consulta.json",
+      "sha256": "24ce704297ee905b70ac4b95e731cdaee785b7c0ccc649324cd0dc2b51eba41b",
+      "bytes": 253,
+      "role": "metadata",
+      "url": "https://www.caixa.gov.br/sinapi",
+      "resolved_url": null,
+      "retrieved_at": "2026-10-18T03:04:08.039Z",
+      "consulted_at": null,
+      "http_status": null,
+      "outcome": "UNAVAILABLE",
+      "response_sha256": null,
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": "institution"
+    },
+    {
+      "id": "capturar-identidade-status.mjs",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/capturar-identidade-status.mjs",
+      "sha256": "03ae263976d603d43165c5fe461da930d170b148ed31bc0224d7be0ff3d7fd86",
+      "bytes": 3605,
+      "role": "acquisition_script",
+      "url": null,
+      "resolved_url": null,
+      "retrieved_at": null,
+      "consulted_at": null,
+      "http_status": null,
+      "outcome": null,
+      "response_sha256": null,
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": null
+    },
+    {
+      "id": "consultar-metadados.mjs",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/consultar-metadados.mjs",
+      "sha256": "d756584dbb87032a650993706b500013e407cba11c5086a0c74beee2d83bc821",
+      "bytes": 3393,
+      "role": "acquisition_script",
+      "url": null,
+      "resolved_url": null,
+      "retrieved_at": null,
+      "consulted_at": null,
+      "http_status": null,
+      "outcome": null,
+      "response_sha256": null,
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": null
+    },
+    {
+      "id": "crossref-tentativas-429.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/crossref-tentativas-429.json",
+      "sha256": "70151d82d9d830c36dd2ca4867f8a512d7a8bd7f90d9e8cf652b6af3a9f381b9",
+      "bytes": 1115,
+      "role": "attempt_log",
+      "url": null,
+      "resolved_url": null,
+      "retrieved_at": null,
+      "consulted_at": null,
+      "http_status": null,
+      "outcome": null,
+      "response_sha256": null,
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": null
+    },
+    {
+      "id": "fastembed-annotated-tag-consulta.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/fastembed-annotated-tag-consulta.json",
+      "sha256": "e5a7fb2ecfbc8c77f009a6b519c13b14a7aff270ecab579a28023a66956d19ed",
+      "bytes": 2962,
+      "role": "metadata",
+      "url": "https://api.github.com/repos/qdrant/fastembed/git/tags/96919604dcd851a86814d83236919aa272fe7f52",
+      "resolved_url": "https://api.github.com/repos/qdrant/fastembed/git/tags/96919604dcd851a86814d83236919aa272fe7f52",
+      "retrieved_at": "2026-10-18T03:09:24.057Z",
+      "consulted_at": null,
+      "http_status": 200,
+      "outcome": null,
+      "response_sha256": "a65f5133161f17b85bdbd08cf6c6afd628fa7e09bbdb8f43f7d9a9a9b1a21066",
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": "official_documentation"
+    },
+    {
+      "id": "fastembed-release-consulta.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/fastembed-release-consulta.json",
+      "sha256": "c323d8aa281b0e5cf3f5bf366974cda5239987a3b98b313852b67429a8223842",
+      "bytes": 4620,
+      "role": "metadata",
+      "url": "https://api.github.com/repos/qdrant/fastembed/releases/tags/v0.8.0",
+      "resolved_url": "https://api.github.com/repos/qdrant/fastembed/releases/tags/v0.8.0",
+      "retrieved_at": "2026-10-18T03:04:05.016Z",
+      "consulted_at": null,
+      "http_status": 200,
+      "outcome": null,
+      "response_sha256": "895f234cb0f517116a9c6c6a68c216dfa43dcdcb55e8971631cb756e84e30698",
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": "official_documentation"
+    },
+    {
+      "id": "fastembed-tag-consulta.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/fastembed-tag-consulta.json",
+      "sha256": "d57a39eac657f990ac7144ae05e408fec72dc4cde93025c073fff69a471efc8e",
+      "bytes": 2464,
+      "role": "metadata",
+      "url": "https://api.github.com/repos/qdrant/fastembed/git/ref/tags/v0.8.0",
+      "resolved_url": "https://api.github.com/repos/qdrant/fastembed/git/ref/tags/v0.8.0",
+      "retrieved_at": "2026-10-18T03:04:05.010Z",
+      "consulted_at": null,
+      "http_status": 200,
+      "outcome": null,
+      "response_sha256": "137b476d7276be7d11485db5eeff27de50535049218c294a9e148a33e41a0b7a",
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": "official_documentation"
+    },
+    {
+      "id": "gatto-crossref-recibo.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/gatto-crossref-recibo.json",
+      "sha256": "0b2b8db184c2ed994c98bcbe0663057b3fad97c1270f7cdfa488e8836ab8ee30",
+      "bytes": 1536,
+      "role": "receipt",
+      "url": "https://api.crossref.org/works/10.35490%2FEC3.2025.370",
+      "resolved_url": null,
+      "retrieved_at": "2026-10-18T02:59:34.472809+00:00",
+      "consulted_at": null,
+      "http_status": null,
+      "outcome": "METADATA_RETRIEVED_NOT_APPROVED",
+      "response_sha256": "c05881f2f4ab7cecdc752fada6f0febf5d4022869c05572f9cd56eb72b1b5289",
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": "registry"
+    },
+    {
+      "id": "gatto-crossref.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/gatto-crossref.json",
+      "sha256": "c05881f2f4ab7cecdc752fada6f0febf5d4022869c05572f9cd56eb72b1b5289",
+      "bytes": 1973,
+      "role": "metadata",
+      "url": "https://api.crossref.org/works/10.35490%2FEC3.2025.370",
+      "resolved_url": null,
+      "retrieved_at": "2026-10-18T02:59:34.472809+00:00",
+      "consulted_at": null,
+      "http_status": null,
+      "outcome": null,
+      "response_sha256": null,
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": "registry",
+      "raw_response_sha256": "c05881f2f4ab7cecdc752fada6f0febf5d4022869c05572f9cd56eb72b1b5289",
+      "companion_receipt": "gatto-crossref-recibo.json"
+    },
+    {
+      "id": "gatto-editora-consulta.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/gatto-editora-consulta.json",
+      "sha256": "171eeef673ef59e316ef1f025de51dc8eeed22d46e8e79921be5c2443330bca2",
+      "bytes": 1855,
+      "role": "metadata",
+      "url": "https://ec-3.org/publication/ec32025_370/",
+      "resolved_url": "https://ec-3.org/publication/ec32025_370/",
+      "retrieved_at": "2026-10-18T03:04:06.288Z",
+      "consulted_at": null,
+      "http_status": 200,
+      "outcome": null,
+      "response_sha256": "8ed27a857ec2faaf6b96b3724793c7d84094368d679922cf92dd915c110633eb",
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": "publisher"
+    },
+    {
+      "id": "herman-html-consulta.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/herman-html-consulta.json",
+      "sha256": "b40e74cb24eed07cfcbce0efaee6cfe3023bfa5f56bca24347e9a107084d3810",
+      "bytes": 2421,
+      "role": "metadata",
+      "url": "https://www.w3.org/2005/Talks/1214-Trento-IH/",
+      "resolved_url": "https://www.w3.org/2005/Talks/1214-Trento-IH/",
+      "retrieved_at": "2026-10-18T03:09:23.926Z",
+      "consulted_at": null,
+      "http_status": 200,
+      "outcome": null,
+      "response_sha256": "4f7a3ff1383008732ac30a6847184e9a7bb4e5f780b299e51d826151dadc48c1",
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [
+        "set-cookie"
+      ],
+      "authority": "official_documentation"
+    },
+    {
+      "id": "herman-identidade-extrato.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/herman-identidade-extrato.json",
+      "sha256": "4f873f4d67820a61e94dfaaea41e139184f596f6f138abd001679bcd7c13d184",
+      "bytes": 289,
+      "role": "metadata_attempt",
+      "url": "https://www.w3.org/2005/Talks/1214-Trento-IH/",
+      "resolved_url": null,
+      "retrieved_at": "2026-10-18T03:13:07.615Z",
+      "consulted_at": null,
+      "http_status": null,
+      "outcome": "UNAVAILABLE",
+      "response_sha256": null,
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": "official_documentation"
+    },
+    {
+      "id": "herman-pdf-consulta.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/herman-pdf-consulta.json",
+      "sha256": "a3846b064844cc299288a24ac809544113b9c6cc2d6d196aaf58eb35ea0105c0",
+      "bytes": 1631,
+      "role": "metadata",
+      "url": "https://www.w3.org/2005/Talks/1214-Trento-IH/Overview.pdf",
+      "resolved_url": "https://www.w3.org/2005/Talks/1214-Trento-IH/Overview.pdf",
+      "retrieved_at": "2026-10-18T03:04:05.276Z",
+      "consulted_at": null,
+      "http_status": 200,
+      "outcome": null,
+      "response_sha256": "e4230cf9dcc340bb346b44a41e5edc8a3534d841e1e231c75bc0fbad45c18427",
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [
+        "set-cookie"
+      ],
+      "authority": "official_documentation"
+    },
+    {
+      "id": "ibge-catalogo-consulta.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/ibge-catalogo-consulta.json",
+      "sha256": "ce665ec65e6cb8a46cfdd57b1b197da9dd9fa994cbbb71f3252a6da8dbf919aa",
+      "bytes": 2856,
+      "role": "metadata",
+      "url": "https://biblioteca.ibge.gov.br/index.php/biblioteca-catalogo?view=detalhes&id=299992",
+      "resolved_url": "https://biblioteca.ibge.gov.br/index.php/biblioteca-catalogo?view=detalhes&id=299992",
+      "retrieved_at": "2026-10-18T03:04:04.707Z",
+      "consulted_at": null,
+      "http_status": 403,
+      "outcome": null,
+      "response_sha256": "fe33d3b689fab2b3f7cd6b40d8e321f22150ed7c1cbd12feb891588413a8e967",
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": "institution"
+    },
+    {
+      "id": "ibge-pdf-consulta.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/ibge-pdf-consulta.json",
+      "sha256": "4fad53539e9155ded2cb0630c96a8578c9a1849cc7cc1b80869171ba6f26e639",
+      "bytes": 1242,
+      "role": "metadata",
+      "url": "https://biblioteca.ibge.gov.br/visualizacao/livros/liv99992.pdf",
+      "resolved_url": "https://biblioteca.ibge.gov.br/visualizacao/livros/liv99992.pdf",
+      "retrieved_at": "2026-10-18T03:04:04.930Z",
+      "consulted_at": null,
+      "http_status": 200,
+      "outcome": null,
+      "response_sha256": "723073f7ad5e6155721cb2a4c2ad1be37ce5116733835dd080eb8d75db460625",
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": "institution"
+    },
+    {
+      "id": "identidades-erratas-locais.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/identidades-erratas-locais.json",
+      "sha256": "a7baec8e5a59d3ee85a5ca300cf7ffbb137d6a4b98d674daa2d833b725586850",
+      "bytes": 4205,
+      "role": "literal_local_metadata_excerpt",
+      "url": null,
+      "resolved_url": null,
+      "retrieved_at": null,
+      "consulted_at": "2026-10-18T03:16:05.859Z",
+      "http_status": null,
+      "outcome": null,
+      "response_sha256": null,
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": null
+    },
+    {
+      "id": "identidades-pdfs-locais.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/identidades-pdfs-locais.json",
+      "sha256": "3695f471c85b44593864d4adb29914d1cfe348c6b42d6083f70d3bc4509a9408",
+      "bytes": 3011,
+      "role": "literal_local_metadata_excerpt",
+      "url": null,
+      "resolved_url": null,
+      "retrieved_at": null,
+      "consulted_at": "2026-10-18T03:16:31.681Z",
+      "http_status": null,
+      "outcome": null,
+      "response_sha256": null,
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": null
+    },
+    {
+      "id": "iranmanesh-crossref-recibo.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/iranmanesh-crossref-recibo.json",
+      "sha256": "25a8a95e27a2661f96f4be47adf3f909a4e24c7a42e18d676cd7b15f9f996505",
+      "bytes": 1472,
+      "role": "receipt",
+      "url": "https://api.crossref.org/works/10.35490%2FEC3.2025.366",
+      "resolved_url": null,
+      "retrieved_at": "2026-10-18T02:59:34.494897+00:00",
+      "consulted_at": null,
+      "http_status": null,
+      "outcome": "METADATA_RETRIEVED_NOT_APPROVED",
+      "response_sha256": "910d5e25153774190db60ebb9f59734f85a91f7d2a0c37431ece2150db868af0",
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": "registry"
+    },
+    {
+      "id": "iranmanesh-crossref.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/iranmanesh-crossref.json",
+      "sha256": "910d5e25153774190db60ebb9f59734f85a91f7d2a0c37431ece2150db868af0",
+      "bytes": 1909,
+      "role": "metadata",
+      "url": "https://api.crossref.org/works/10.35490%2FEC3.2025.366",
+      "resolved_url": null,
+      "retrieved_at": "2026-10-18T02:59:34.494897+00:00",
+      "consulted_at": null,
+      "http_status": null,
+      "outcome": null,
+      "response_sha256": null,
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": "registry",
+      "raw_response_sha256": "910d5e25153774190db60ebb9f59734f85a91f7d2a0c37431ece2150db868af0",
+      "companion_receipt": "iranmanesh-crossref-recibo.json"
+    },
+    {
+      "id": "iranmanesh-editora-consulta.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/iranmanesh-editora-consulta.json",
+      "sha256": "78522ddb5cd71698e8172eed3c39ff95c442f096dbb6012f389463800930d4b4",
+      "bytes": 1727,
+      "role": "metadata",
+      "url": "https://ec-3.org/publication/ec32025_366/",
+      "resolved_url": "https://ec-3.org/publication/ec32025_366/",
+      "retrieved_at": "2026-10-18T03:04:06.415Z",
+      "consulted_at": null,
+      "http_status": 200,
+      "outcome": null,
+      "response_sha256": "1e3c5e304987ad68610310693a735de34624cfbe74c67f047f9df2d5810e0d34",
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": "publisher"
+    },
+    {
+      "id": "manning-autores-consulta.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/manning-autores-consulta.json",
+      "sha256": "8d789a78578d4ec82de7c397643f08fdfb221d63d5143ebabef408ebbcd438bd",
+      "bytes": 1361,
+      "role": "metadata",
+      "url": "https://nlp.stanford.edu/IR-book/",
+      "resolved_url": "https://nlp.stanford.edu/IR-book/",
+      "retrieved_at": "2026-10-18T03:04:05.704Z",
+      "consulted_at": null,
+      "http_status": 200,
+      "outcome": null,
+      "response_sha256": "2500db3d6129db8199f5a218b4baee1e40d5983fd5677b792a992110f42b2134",
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": "institution"
+    },
+    {
+      "id": "manning-errata-consulta.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/manning-errata-consulta.json",
+      "sha256": "56ef90a6766c9c8f49694f8f292b339041743cd3373bfdc2f3d942a544eec129",
+      "bytes": 1396,
+      "role": "metadata",
+      "url": "https://nlp.stanford.edu/IR-book/html/errata.html",
+      "resolved_url": "https://nlp.stanford.edu/IR-book/html/errata.html",
+      "retrieved_at": "2026-10-18T03:04:05.516Z",
+      "consulted_at": null,
+      "http_status": 200,
+      "outcome": null,
+      "response_sha256": "1def5f72b79c9e2f08df77a5407f5bf37262ec66e04e40192f8e20663260dd71",
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": "institution"
+    },
+    {
+      "id": "manning-errata-detalhe-extrato.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/manning-errata-detalhe-extrato.json",
+      "sha256": "516ee52989986d5be78b1e730edaca093394b34623e72cb66a76a041453afb96",
+      "bytes": 293,
+      "role": "metadata_attempt",
+      "url": "https://nlp.stanford.edu/IR-book/html/errata.html",
+      "resolved_url": null,
+      "retrieved_at": "2026-10-18T03:13:08.106Z",
+      "consulted_at": null,
+      "http_status": null,
+      "outcome": "UNAVAILABLE",
+      "response_sha256": null,
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": "institution"
+    },
+    {
+      "id": "manning-identidade-extrato.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/manning-identidade-extrato.json",
+      "sha256": "c884a15d033c0b00a806d80233c73bfbb1d390763465c2f494184785e601efa9",
+      "bytes": 277,
+      "role": "metadata_attempt",
+      "url": "https://nlp.stanford.edu/IR-book/",
+      "resolved_url": null,
+      "retrieved_at": "2026-10-18T03:13:07.619Z",
+      "consulted_at": null,
+      "http_status": null,
+      "outcome": "UNAVAILABLE",
+      "response_sha256": null,
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": "institution"
+    },
+    {
+      "id": "neon-crossref-recibo.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/neon-crossref-recibo.json",
+      "sha256": "9798d1aee8dc40e124cab83ce46edbb9a10bf87e52dc302f4c4079b21df3cf74",
+      "bytes": 2088,
+      "role": "receipt",
+      "url": "https://api.crossref.org/works/10.3233%2FAO-150145",
+      "resolved_url": null,
+      "retrieved_at": "2026-10-18T02:59:34.650911+00:00",
+      "consulted_at": null,
+      "http_status": null,
+      "outcome": "METADATA_RETRIEVED_NOT_APPROVED",
+      "response_sha256": "a8fdc7a821294b5b48b569595c54758b9205e028b9d1e3399bf35376e03e0a9e",
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": "registry"
+    },
+    {
+      "id": "neon-crossref.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/neon-crossref.json",
+      "sha256": "a8fdc7a821294b5b48b569595c54758b9205e028b9d1e3399bf35376e03e0a9e",
+      "bytes": 18134,
+      "role": "metadata",
+      "url": "https://api.crossref.org/works/10.3233%2FAO-150145",
+      "resolved_url": null,
+      "retrieved_at": "2026-10-18T02:59:34.650911+00:00",
+      "consulted_at": null,
+      "http_status": null,
+      "outcome": null,
+      "response_sha256": null,
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": "registry",
+      "raw_response_sha256": "a8fdc7a821294b5b48b569595c54758b9205e028b9d1e3399bf35376e03e0a9e",
+      "companion_receipt": "neon-crossref-recibo.json"
+    },
+    {
+      "id": "neon-editora-complemento-extrato.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/neon-editora-complemento-extrato.json",
+      "sha256": "c64fd634f0bc33668d065d175f7ae95dce244762bd19c948cf0f6e01e723749d",
+      "bytes": 299,
+      "role": "metadata_attempt",
+      "url": "https://journals.sagepub.com/doi/full/10.3233/AO-150145",
+      "resolved_url": null,
+      "retrieved_at": "2026-10-18T03:13:08.104Z",
+      "consulted_at": null,
+      "http_status": null,
+      "outcome": "UNAVAILABLE",
+      "response_sha256": null,
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": "publisher"
+    },
+    {
+      "id": "neon-editora-consulta.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/neon-editora-consulta.json",
+      "sha256": "51fc29d5c04bba89489b8e13e994f6dcf45944cf6615824b118e28b93a9922fe",
+      "bytes": 2911,
+      "role": "metadata",
+      "url": "https://journals.sagepub.com/doi/10.3233/AO-150145",
+      "resolved_url": "https://journals.sagepub.com/doi/10.3233/AO-150145",
+      "retrieved_at": "2026-10-18T03:04:04.722Z",
+      "consulted_at": null,
+      "http_status": 403,
+      "outcome": null,
+      "response_sha256": "33d7c6f8a1640f1f07b63b365853eaad21d8dac08b9aca68fba82dd917bbdf66",
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": "publisher"
+    },
+    {
+      "id": "qwen-arxiv-consulta.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/qwen-arxiv-consulta.json",
+      "sha256": "1a690fb7aa2de5a3faf63f8edda9da3333279e9ccf70aeb76f8266a257924ee0",
+      "bytes": 3369,
+      "role": "metadata",
+      "url": "https://arxiv.org/abs/2506.05176v1",
+      "resolved_url": "https://arxiv.org/abs/2506.05176v1",
+      "retrieved_at": "2026-10-18T03:04:05.224Z",
+      "consulted_at": null,
+      "http_status": 200,
+      "outcome": null,
+      "response_sha256": "fa91a7346004aaaf5a2a20f2906d42fb4ec14937ee48129f8b4ed5e4967cf677",
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": "registry"
+    },
+    {
+      "id": "rdf-errata-consulta.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/rdf-errata-consulta.json",
+      "sha256": "e445ccd4af7239c834d8088ccf4741698f4c3ed432ebce38ccb82f80aa01ff12",
+      "bytes": 3320,
+      "role": "metadata",
+      "url": "https://www.w3.org/2014/rdf1.1-errata",
+      "resolved_url": "https://www.w3.org/2001/sw/wiki/RDF1.1_Errata",
+      "retrieved_at": "2026-10-18T03:09:24.419Z",
+      "consulted_at": null,
+      "http_status": 200,
+      "outcome": null,
+      "response_sha256": "090d3e19fb9389065642e423b1091433dc5cf0739d9f1ebeae9cfdb7ce94b503",
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [
+        "set-cookie"
+      ],
+      "authority": "official_documentation"
+    },
+    {
+      "id": "rdf-errata-detalhe-extrato.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/rdf-errata-detalhe-extrato.json",
+      "sha256": "966b2f1e69cb4dd60993067fdd8effaf9fb7fa66eb9b1fb81c17dd7eacb2341f",
+      "bytes": 281,
+      "role": "metadata_attempt",
+      "url": "https://www.w3.org/2014/rdf1.1-errata",
+      "resolved_url": null,
+      "retrieved_at": "2026-10-18T03:13:08.105Z",
+      "consulted_at": null,
+      "http_status": null,
+      "outcome": "UNAVAILABLE",
+      "response_sha256": null,
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": "official_documentation"
+    },
+    {
+      "id": "rdf-errata-web.txt",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/rdf-errata-web.txt",
+      "sha256": "4f75c43ae124230a9950b65ceebf0a968e268f128454883602deb9a6db1ce6d9",
+      "bytes": 2095,
+      "role": "literal_web_metadata_excerpt",
+      "url": null,
+      "resolved_url": null,
+      "retrieved_at": null,
+      "consulted_at": null,
+      "http_status": null,
+      "outcome": null,
+      "response_sha256": null,
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": null
+    },
+    {
+      "id": "rdf-recomendacao-consulta.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/rdf-recomendacao-consulta.json",
+      "sha256": "c85def9a96a9e5210891a9bc557dd1491dd1b730f020e001f52aeffc5bbc5845",
+      "bytes": 3226,
+      "role": "metadata",
+      "url": "https://www.w3.org/TR/2014/REC-rdf11-concepts-20140225/",
+      "resolved_url": "https://www.w3.org/TR/2014/REC-rdf11-concepts-20140225/",
+      "retrieved_at": "2026-10-18T03:04:04.851Z",
+      "consulted_at": null,
+      "http_status": 200,
+      "outcome": null,
+      "response_sha256": "3838c992097f72ee8784b6c96194d9879f86f2e08f53ced5a05aa4031750c5ac",
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [
+        "set-cookie"
+      ],
+      "authority": "official_documentation"
+    },
+    {
+      "id": "rrf-author-pdf-consulta.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/rrf-author-pdf-consulta.json",
+      "sha256": "524afd34dcb5fa6c68835e9678515be3df35bccecb6dbb3843d73bfc98fd4948",
+      "bytes": 978,
+      "role": "metadata",
+      "url": "https://plg.uwaterloo.ca/~gvcormac/cormacksigir09-rrf.pdf",
+      "resolved_url": "https://cormack.uwaterloo.ca/cormacksigir09-rrf.pdf",
+      "retrieved_at": "2026-10-18T03:09:26.557Z",
+      "consulted_at": null,
+      "http_status": 200,
+      "outcome": null,
+      "response_sha256": "5c1f9f1fe0d80f67d82041bbe151ea17437bc7a7d9a920564cf122d1b09eafb5",
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": "institution"
+    },
+    {
+      "id": "rrf-editora-consulta.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/rrf-editora-consulta.json",
+      "sha256": "6a6052854f9544b5fe691d8a5c54f47f0486cbcb5a575e73a116cbcbdbc1e0b3",
+      "bytes": 2902,
+      "role": "metadata",
+      "url": "https://dl.acm.org/doi/10.1145/1571941.1572114",
+      "resolved_url": "https://dl.acm.org/doi/10.1145/1571941.1572114",
+      "retrieved_at": "2026-10-18T03:04:04.715Z",
+      "consulted_at": null,
+      "http_status": 403,
+      "outcome": null,
+      "response_sha256": "5eeff9f595119634c440131b928c9c7ec18d5c6b5b399fbcf80a9419169e245a",
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": "publisher"
+    },
+    {
+      "id": "rrf-identidade-web.txt",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/rrf-identidade-web.txt",
+      "sha256": "fbe940f3b0b8474cd00f92c6834f8d0e7cb2cf245f0aa487b14de4b1e807a71e",
+      "bytes": 1182,
+      "role": "literal_web_metadata_excerpt",
+      "url": null,
+      "resolved_url": null,
+      "retrieved_at": null,
+      "consulted_at": null,
+      "http_status": null,
+      "outcome": null,
+      "response_sha256": null,
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": null
+    },
+    {
+      "id": "rrf-tentativa2-crossref-recibo.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/rrf-tentativa2-crossref-recibo.json",
+      "sha256": "2f8010b701d4756e318c7bdabdba3a78e2f6300aa94dd5e0b77041430f4b577c",
+      "bytes": 1726,
+      "role": "receipt",
+      "url": "https://api.crossref.org/works/10.1145%2F1571941.1572114",
+      "resolved_url": null,
+      "retrieved_at": "2026-10-18T03:04:40.994982+00:00",
+      "consulted_at": null,
+      "http_status": null,
+      "outcome": "METADATA_RETRIEVED_NOT_APPROVED",
+      "response_sha256": "d080cfad91003ad1cd51af3859570adbfffc9335106e6096b649389a71661260",
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": "registry"
+    },
+    {
+      "id": "rrf-tentativa2-crossref.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/rrf-tentativa2-crossref.json",
+      "sha256": "d080cfad91003ad1cd51af3859570adbfffc9335106e6096b649389a71661260",
+      "bytes": 4159,
+      "role": "metadata",
+      "url": "https://api.crossref.org/works/10.1145%2F1571941.1572114",
+      "resolved_url": null,
+      "retrieved_at": "2026-10-18T03:04:40.994982+00:00",
+      "consulted_at": null,
+      "http_status": null,
+      "outcome": null,
+      "response_sha256": null,
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": "registry",
+      "raw_response_sha256": "d080cfad91003ad1cd51af3859570adbfffc9335106e6096b649389a71661260",
+      "companion_receipt": "rrf-tentativa2-crossref-recibo.json"
+    },
+    {
+      "id": "sevgili-arxiv-consulta.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/sevgili-arxiv-consulta.json",
+      "sha256": "edfc987f9fff34cd782ecd022dc8674789ed946eebbecb07eb8ae5f01beb0e7e",
+      "bytes": 2948,
+      "role": "metadata",
+      "url": "https://arxiv.org/abs/2006.00575v4",
+      "resolved_url": "https://arxiv.org/abs/2006.00575v4",
+      "retrieved_at": "2026-10-18T03:04:04.881Z",
+      "consulted_at": null,
+      "http_status": 200,
+      "outcome": null,
+      "response_sha256": "e61fadc1355e8c14e9ef83e8dab4d520bf706b7d5fdf6543e24553e4c64a49eb",
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": "registry"
+    },
+    {
+      "id": "sevgili-decisao-extrato.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/sevgili-decisao-extrato.json",
+      "sha256": "406d12d37d99a3d63e6fa93847c814d08b4f13f965073265bd09bbe7edacba2d",
+      "bytes": 346,
+      "role": "metadata_attempt",
+      "url": "https://www.semantic-web-journal.net/content/neural-entity-linking-survey-models-based-deep-learning-1",
+      "resolved_url": null,
+      "retrieved_at": "2026-10-18T03:13:08.105Z",
+      "consulted_at": null,
+      "http_status": null,
+      "outcome": "UNAVAILABLE",
+      "response_sha256": null,
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": "publisher"
+    },
+    {
+      "id": "sevgili-decisao-web.txt",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/sevgili-decisao-web.txt",
+      "sha256": "995f56bfac74aed59a23399242b93ddc1289144f8877a3f40c25b9b7090afb06",
+      "bytes": 1374,
+      "role": "literal_web_metadata_excerpt",
+      "url": null,
+      "resolved_url": null,
+      "retrieved_at": null,
+      "consulted_at": null,
+      "http_status": null,
+      "outcome": null,
+      "response_sha256": null,
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": null
+    },
+    {
+      "id": "sevgili-editora-consulta.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/sevgili-editora-consulta.json",
+      "sha256": "1fa8c4cd94482ba4a1b4e2931026c330b9de7fca9d283cfe4a62313567daf229",
+      "bytes": 2911,
+      "role": "metadata",
+      "url": "https://journals.sagepub.com/doi/10.3233/SW-222986",
+      "resolved_url": "https://journals.sagepub.com/doi/10.3233/SW-222986",
+      "retrieved_at": "2026-10-18T03:04:04.727Z",
+      "consulted_at": null,
+      "http_status": 403,
+      "outcome": null,
+      "response_sha256": "87574800a78889120a25c1fe5616324710ef6a895cf1bdd3ac8c1b9880389f78",
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": "publisher"
+    },
+    {
+      "id": "sevgili-journal-accepted-consulta.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/sevgili-journal-accepted-consulta.json",
+      "sha256": "e967f8fc5e933bfb9b904c9107126f90b491373a4fb6dee5cd33bf3465d01fbf",
+      "bytes": 1886,
+      "role": "metadata",
+      "url": "https://www.semantic-web-journal.net/content/neural-entity-linking-survey-models-based-deep-learning-1",
+      "resolved_url": "https://www.semantic-web-journal.net/content/neural-entity-linking-survey-models-based-deep-learning-1",
+      "retrieved_at": "2026-10-18T03:09:25.166Z",
+      "consulted_at": null,
+      "http_status": 200,
+      "outcome": null,
+      "response_sha256": "c642cb36bf751fae91eed5917de7da6429d2ddd1dbf5f2377416e0c2d79320d0",
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": "publisher"
+    },
+    {
+      "id": "sevgili-tentativa2-crossref-recibo.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/sevgili-tentativa2-crossref-recibo.json",
+      "sha256": "1d83764406305974069ad7a64f0e538139addd1d18bd5efab819a3ce9ebe120d",
+      "bytes": 3036,
+      "role": "receipt",
+      "url": "https://api.crossref.org/works/10.3233%2FSW-222986",
+      "resolved_url": null,
+      "retrieved_at": "2026-10-18T03:04:41.298816+00:00",
+      "consulted_at": null,
+      "http_status": null,
+      "outcome": "METADATA_RETRIEVED_NOT_APPROVED",
+      "response_sha256": "a402973d37b0c54782d10574485a139ef8ce0c80d0d7dcc65258da5ca83066ea",
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": "registry"
+    },
+    {
+      "id": "sevgili-tentativa2-crossref.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/sevgili-tentativa2-crossref.json",
+      "sha256": "a402973d37b0c54782d10574485a139ef8ce0c80d0d7dcc65258da5ca83066ea",
+      "bytes": 52405,
+      "role": "metadata",
+      "url": "https://api.crossref.org/works/10.3233%2FSW-222986",
+      "resolved_url": null,
+      "retrieved_at": "2026-10-18T03:04:41.298816+00:00",
+      "consulted_at": null,
+      "http_status": null,
+      "outcome": null,
+      "response_sha256": null,
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": "registry",
+      "raw_response_sha256": "a402973d37b0c54782d10574485a139ef8ce0c80d0d7dcc65258da5ca83066ea",
+      "companion_receipt": "sevgili-tentativa2-crossref-recibo.json"
+    },
+    {
+      "id": "sousa-crossref-recibo.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/sousa-crossref-recibo.json",
+      "sha256": "3cc39b362d086b1e8b55d7e9e9ef503b93359f0b8658e77237745af3257c13ad",
+      "bytes": 1794,
+      "role": "receipt",
+      "url": "https://api.crossref.org/works/10.35490%2FEC3.2025.454",
+      "resolved_url": null,
+      "retrieved_at": "2026-10-18T02:59:34.520425+00:00",
+      "consulted_at": null,
+      "http_status": null,
+      "outcome": "METADATA_RETRIEVED_NOT_APPROVED",
+      "response_sha256": "82860446dff34742f5ec08baa6172885cdc7d424cf4f392a7b15ddb79a44c8d0",
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": "registry"
+    },
+    {
+      "id": "sousa-crossref.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/sousa-crossref.json",
+      "sha256": "82860446dff34742f5ec08baa6172885cdc7d424cf4f392a7b15ddb79a44c8d0",
+      "bytes": 2172,
+      "role": "metadata",
+      "url": "https://api.crossref.org/works/10.35490%2FEC3.2025.454",
+      "resolved_url": null,
+      "retrieved_at": "2026-10-18T02:59:34.520425+00:00",
+      "consulted_at": null,
+      "http_status": null,
+      "outcome": null,
+      "response_sha256": null,
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": "registry",
+      "raw_response_sha256": "82860446dff34742f5ec08baa6172885cdc7d424cf4f392a7b15ddb79a44c8d0",
+      "companion_receipt": "sousa-crossref-recibo.json"
+    },
+    {
+      "id": "sousa-editora-consulta.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/sousa-editora-consulta.json",
+      "sha256": "99b70d5e5ac8d17304666932663f98417f52a91da145263069b51ccb3f67161e",
+      "bytes": 1811,
+      "role": "metadata",
+      "url": "https://ec-3.org/publication/ec32025_454/",
+      "resolved_url": "https://ec-3.org/publication/ec32025_454/",
+      "retrieved_at": "2026-10-18T03:04:06.221Z",
+      "consulted_at": null,
+      "http_status": 200,
+      "outcome": null,
+      "response_sha256": "a053d65ddc2e81e17fa4dce8a389434f710fac3f417d7aa190f0da41cfa9c295",
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": "publisher"
+    },
+    {
+      "id": "tcu-identidade-extrato.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/tcu-identidade-extrato.json",
+      "sha256": "6b04e391cbf9d5130cc91cd1341a8ab63d4c7f3c38842e7d348ba9b35c2df022",
+      "bytes": 397,
+      "role": "metadata_attempt",
+      "url": "https://portal.tcu.gov.br/publicacoes-institucionais/cartilha-manual-ou-tutorial/orientacoes-para-elaboracao-de-planilhas-orcamentarias-de-obras-publicas",
+      "resolved_url": null,
+      "retrieved_at": "2026-10-18T03:13:08.105Z",
+      "consulted_at": null,
+      "http_status": null,
+      "outcome": "UNAVAILABLE",
+      "response_sha256": null,
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [],
+      "authority": "institution"
+    },
+    {
+      "id": "tcu-pagina-consulta.json",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/tcu-pagina-consulta.json",
+      "sha256": "b15a98e551e4096d2128fe258adbdc03dfe758c5a3a4451af330a8c0d1eff3e7",
+      "bytes": 2538,
+      "role": "metadata",
+      "url": "https://portal.tcu.gov.br/publicacoes-institucionais/cartilha-manual-ou-tutorial/orientacoes-para-elaboracao-de-planilhas-orcamentarias-de-obras-publicas",
+      "resolved_url": "https://portal.tcu.gov.br/publicacoes-institucionais/cartilha-manual-ou-tutorial/orientacoes-para-elaboracao-de-planilhas-orcamentarias-de-obras-publicas",
+      "retrieved_at": "2026-10-18T03:04:04.777Z",
+      "consulted_at": null,
+      "http_status": 200,
+      "outcome": null,
+      "response_sha256": "587b6ea429f93a28376a77dcf318393dd509fc52bca28576ddc738ab5e2ac6f6",
+      "scientific_support": "NOT_ASSESSED",
+      "omitted_response_headers": [
+        "set-cookie"
+      ],
+      "authority": "institution"
+    }
+  ],
+  "prior_authorized_assets_integrity": [
+    {
+      "reference": "TCU2014",
+      "role": "primary_pdf",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/introducao/fontes/originais/tcu-2014.pdf",
+      "sha256": "00d9662d42678d6a42842d1cda62598e58d9ccb5a1b03542a5c5500ca013bd12",
+      "exists": true,
+      "current_sha256": "00d9662d42678d6a42842d1cda62598e58d9ccb5a1b03542a5c5500ca013bd12",
+      "hash_match": true,
+      "operation": "Conferência de hash; leitura bibliográfica apenas quando descrita na referência correspondente, não reaprovação de conteúdo científico."
+    },
+    {
+      "reference": "TCU2014",
+      "role": "metadata",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/introducao/fontes/tcu-metadata.txt",
+      "sha256": "dd38a5682f9e6c89633e7fbf8e96c8bb5463ed23d70f6cf972f70e66ce44dbfd",
+      "exists": true,
+      "current_sha256": "dd38a5682f9e6c89633e7fbf8e96c8bb5463ed23d70f6cf972f70e66ce44dbfd",
+      "hash_match": true,
+      "operation": "Conferência de hash; leitura bibliográfica apenas quando descrita na referência correspondente, não reaprovação de conteúdo científico."
+    },
+    {
+      "reference": "IBGE2017",
+      "role": "content_and_primary_identity",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/ibge2017sinapi.txt",
+      "sha256": "1eef82baba8b0fe4c4fc44317d2b0bff26f89b2477e5bbbaff28bdc4952e8d89",
+      "exists": true,
+      "current_sha256": "1eef82baba8b0fe4c4fc44317d2b0bff26f89b2477e5bbbaff28bdc4952e8d89",
+      "hash_match": true,
+      "operation": "Conferência de hash; leitura bibliográfica apenas quando descrita na referência correspondente, não reaprovação de conteúdo científico."
+    },
+    {
+      "reference": "IBGE2017",
+      "role": "prior_receipt",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/ibge2017sinapi-recibo.json",
+      "sha256": "e429877728dc31be50276da75eae3b5ff705bee5f0eef0ae0d312bf5d9ca5263",
+      "exists": true,
+      "current_sha256": "e429877728dc31be50276da75eae3b5ff705bee5f0eef0ae0d312bf5d9ca5263",
+      "hash_match": true,
+      "operation": "Conferência de hash; leitura bibliográfica apenas quando descrita na referência correspondente, não reaprovação de conteúdo científico."
+    },
+    {
+      "reference": "CAIXA2023_ESGOTO",
+      "role": "primary_pdf",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/sinapi_extract_taxonomy_deprecated/cadernos_tecnicos/pdfs/SINAPI-CT-INSTALACOES-PREDIAIS-DE-ESGOTO-TUBOS-E-CONEXOES.pdf",
+      "sha256": "3f537d5dc4073d4cebce0f15e845dc995ca3241da281fb06ba8fa019a445e994",
+      "exists": true,
+      "current_sha256": "3f537d5dc4073d4cebce0f15e845dc995ca3241da281fb06ba8fa019a445e994",
+      "hash_match": true,
+      "operation": "Conferência de hash; leitura bibliográfica apenas quando descrita na referência correspondente, não reaprovação de conteúdo científico."
+    },
+    {
+      "reference": "CAIXA2023_ESGOTO",
+      "role": "identity",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/esgoto-identidade.txt",
+      "sha256": "9360f53b6946388d4110fd242b8944143d91d6c4f86133332102fcbc06f3e8f0",
+      "exists": true,
+      "current_sha256": "9360f53b6946388d4110fd242b8944143d91d6c4f86133332102fcbc06f3e8f0",
+      "hash_match": true,
+      "operation": "Conferência de hash; leitura bibliográfica apenas quando descrita na referência correspondente, não reaprovação de conteúdo científico."
+    },
+    {
+      "reference": "SEVGILI2022",
+      "role": "primary_pdf",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/introducao/fontes/originais/sevgili-2022.pdf",
+      "sha256": "88cc8ed7952c1806a3061f19557441d7c81aa83dfe48b0996d868da1ea468b4a",
+      "exists": true,
+      "current_sha256": "88cc8ed7952c1806a3061f19557441d7c81aa83dfe48b0996d868da1ea468b4a",
+      "hash_match": true,
+      "operation": "Conferência de hash; leitura bibliográfica apenas quando descrita na referência correspondente, não reaprovação de conteúdo científico."
+    },
+    {
+      "reference": "SEVGILI2022",
+      "role": "prior_receipt",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/introducao/fontes/sevgili-receipt.json",
+      "sha256": "0636a662622e72480cf69450fa8fd553af0a244f16414e5f77fad7e3f47831ba",
+      "exists": true,
+      "current_sha256": "0636a662622e72480cf69450fa8fd553af0a244f16414e5f77fad7e3f47831ba",
+      "hash_match": true,
+      "operation": "Conferência de hash; leitura bibliográfica apenas quando descrita na referência correspondente, não reaprovação de conteúdo científico."
+    },
+    {
+      "reference": "SEVGILI2022",
+      "role": "metadata_primary_registry",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/sevgili-crossref-v9.json",
+      "sha256": "a402973d37b0c54782d10574485a139ef8ce0c80d0d7dcc65258da5ca83066ea",
+      "exists": true,
+      "current_sha256": "a402973d37b0c54782d10574485a139ef8ce0c80d0d7dcc65258da5ca83066ea",
+      "hash_match": true,
+      "operation": "Conferência de hash; leitura bibliográfica apenas quando descrita na referência correspondente, não reaprovação de conteúdo científico."
+    },
+    {
+      "reference": "MANNING2008",
+      "role": "primary_html",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/avaliacao-experimental-mecanismos/fontes/manning-v6/metricas.html",
+      "sha256": "87f89e227470202e8d1b71f9618c442c574cb8169800b115129c952b980b3a2e",
+      "exists": true,
+      "current_sha256": "87f89e227470202e8d1b71f9618c442c574cb8169800b115129c952b980b3a2e",
+      "hash_match": true,
+      "operation": "Conferência de hash; leitura bibliográfica apenas quando descrita na referência correspondente, não reaprovação de conteúdo científico."
+    },
+    {
+      "reference": "MANNING2008",
+      "role": "identity",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/avaliacao-experimental-mecanismos/fontes/manning-v6/identidade.txt",
+      "sha256": "c00bd469a4f22e815f0dd019a2990bca28ab0ce18a4907ccb8e0984478f93bc6",
+      "exists": true,
+      "current_sha256": "c00bd469a4f22e815f0dd019a2990bca28ab0ce18a4907ccb8e0984478f93bc6",
+      "hash_match": true,
+      "operation": "Conferência de hash; leitura bibliográfica apenas quando descrita na referência correspondente, não reaprovação de conteúdo científico."
+    },
+    {
+      "reference": "MANNING2008",
+      "role": "prior_receipt",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/avaliacao-experimental-mecanismos/fontes/manning-v6/recibo-consulta.json",
+      "sha256": "d5d0f48f79831ce20303c1758686c9487b4ca651dd2239c6ecc93f16d9d2f93d",
+      "exists": true,
+      "current_sha256": "d5d0f48f79831ce20303c1758686c9487b4ca651dd2239c6ecc93f16d9d2f93d",
+      "hash_match": true,
+      "operation": "Conferência de hash; leitura bibliográfica apenas quando descrita na referência correspondente, não reaprovação de conteúdo científico."
+    },
+    {
+      "reference": "GATTO2025",
+      "role": "primary_pdf",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/introducao/fontes/originais/ec3-2025-370.pdf",
+      "sha256": "5f8dd0bc7e6fb057b20dfc8e287020ac2734ba7b212a34e29a1a957e841fc2e2",
+      "exists": true,
+      "current_sha256": "5f8dd0bc7e6fb057b20dfc8e287020ac2734ba7b212a34e29a1a957e841fc2e2",
+      "hash_match": true,
+      "operation": "Conferência de hash; leitura bibliográfica apenas quando descrita na referência correspondente, não reaprovação de conteúdo científico."
+    },
+    {
+      "reference": "GATTO2025",
+      "role": "metadata",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/introducao/fontes/originais/gatto-crossref.json",
+      "sha256": "c05881f2f4ab7cecdc752fada6f0febf5d4022869c05572f9cd56eb72b1b5289",
+      "exists": true,
+      "current_sha256": "c05881f2f4ab7cecdc752fada6f0febf5d4022869c05572f9cd56eb72b1b5289",
+      "hash_match": true,
+      "operation": "Conferência de hash; leitura bibliográfica apenas quando descrita na referência correspondente, não reaprovação de conteúdo científico."
+    },
+    {
+      "reference": "GATTO2025",
+      "role": "prior_receipt",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/introducao/fontes/gatto-receipt.json",
+      "sha256": "b2ff9034d01538bb5e7a215cb681ca13cea826cee1cc79e867b37e500550a7e6",
+      "exists": true,
+      "current_sha256": "b2ff9034d01538bb5e7a215cb681ca13cea826cee1cc79e867b37e500550a7e6",
+      "hash_match": true,
+      "operation": "Conferência de hash; leitura bibliográfica apenas quando descrita na referência correspondente, não reaprovação de conteúdo científico."
+    },
+    {
+      "reference": "SOUSA2025",
+      "role": "primary_pdf",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/introducao/fontes/originais/ec3-2025-454.pdf",
+      "sha256": "e2507ff73a73ab44aba2c16e2adb8b0c474389f1a006e1f16d5efcaf764eb5a3",
+      "exists": true,
+      "current_sha256": "e2507ff73a73ab44aba2c16e2adb8b0c474389f1a006e1f16d5efcaf764eb5a3",
+      "hash_match": true,
+      "operation": "Conferência de hash; leitura bibliográfica apenas quando descrita na referência correspondente, não reaprovação de conteúdo científico."
+    },
+    {
+      "reference": "SOUSA2025",
+      "role": "metadata",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/introducao/fontes/originais/sousa-crossref.json",
+      "sha256": "82860446dff34742f5ec08baa6172885cdc7d424cf4f392a7b15ddb79a44c8d0",
+      "exists": true,
+      "current_sha256": "82860446dff34742f5ec08baa6172885cdc7d424cf4f392a7b15ddb79a44c8d0",
+      "hash_match": true,
+      "operation": "Conferência de hash; leitura bibliográfica apenas quando descrita na referência correspondente, não reaprovação de conteúdo científico."
+    },
+    {
+      "reference": "SOUSA2025",
+      "role": "prior_receipt",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/introducao/fontes/sousa-receipt.json",
+      "sha256": "7b003722efb1e658ce110aca49c4096870eec0675153de56c4c0b171bf864ea4",
+      "exists": true,
+      "current_sha256": "7b003722efb1e658ce110aca49c4096870eec0675153de56c4c0b171bf864ea4",
+      "hash_match": true,
+      "operation": "Conferência de hash; leitura bibliográfica apenas quando descrita na referência correspondente, não reaprovação de conteúdo científico."
+    },
+    {
+      "reference": "BOSCARIOL2024",
+      "role": "primary_html",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/fonte-ec32024_286.html",
+      "sha256": "91ea9824a4e474fd4e091370ce76076d404a5904f8e1f05a426cda300aef0182",
+      "exists": true,
+      "current_sha256": "91ea9824a4e474fd4e091370ce76076d404a5904f8e1f05a426cda300aef0182",
+      "hash_match": true,
+      "operation": "Conferência de hash; leitura bibliográfica apenas quando descrita na referência correspondente, não reaprovação de conteúdo científico."
+    },
+    {
+      "reference": "IRANMANESH2025",
+      "role": "primary_html",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/fonte-ec32025_366.html",
+      "sha256": "8d2d65c8c79d5c07fda176122abf9c56ea5154b50b8b6200715acaec482dd0d9",
+      "exists": true,
+      "current_sha256": "8d2d65c8c79d5c07fda176122abf9c56ea5154b50b8b6200715acaec482dd0d9",
+      "hash_match": true,
+      "operation": "Conferência de hash; leitura bibliográfica apenas quando descrita na referência correspondente, não reaprovação de conteúdo científico."
+    },
+    {
+      "reference": "HERMAN2005",
+      "role": "prior_receipt",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/herman-receipt.json",
+      "sha256": "52547e7b8519740c5a671b1b0aaf1756e841bf0df5f258fb56422ac4723618b4",
+      "exists": true,
+      "current_sha256": "52547e7b8519740c5a671b1b0aaf1756e841bf0df5f258fb56422ac4723618b4",
+      "hash_match": true,
+      "operation": "Conferência de hash; leitura bibliográfica apenas quando descrita na referência correspondente, não reaprovação de conteúdo científico."
+    },
+    {
+      "reference": "HERMAN2005",
+      "role": "prior_identity_note",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/replanejamento/fontes-herman-metadados.txt",
+      "sha256": "d73ad92473d689690fe57da2c375c5679806e6d71ad395e64e7a222296739f56",
+      "exists": true,
+      "current_sha256": "d73ad92473d689690fe57da2c375c5679806e6d71ad395e64e7a222296739f56",
+      "hash_match": true,
+      "operation": "Conferência de hash; leitura bibliográfica apenas quando descrita na referência correspondente, não reaprovação de conteúdo científico."
+    },
+    {
+      "reference": "RDF2014",
+      "role": "primary_html",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/rdf.html",
+      "sha256": "3838c992097f72ee8784b6c96194d9879f86f2e08f53ced5a05aa4031750c5ac",
+      "exists": true,
+      "current_sha256": "3838c992097f72ee8784b6c96194d9879f86f2e08f53ced5a05aa4031750c5ac",
+      "hash_match": true,
+      "operation": "Conferência de hash; leitura bibliográfica apenas quando descrita na referência correspondente, não reaprovação de conteúdo científico."
+    },
+    {
+      "reference": "RDF2014",
+      "role": "prior_receipt",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/rdf-receipt.json",
+      "sha256": "ef6bf5d0d67df865b44c8f29f89b03d8be7621aad87dba31bfe789ac4410d43e",
+      "exists": true,
+      "current_sha256": "ef6bf5d0d67df865b44c8f29f89b03d8be7621aad87dba31bfe789ac4410d43e",
+      "hash_match": true,
+      "operation": "Conferência de hash; leitura bibliográfica apenas quando descrita na referência correspondente, não reaprovação de conteúdo científico."
+    },
+    {
+      "reference": "NEON2015",
+      "role": "primary_html",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/neon-primario.html",
+      "sha256": "9ee6041757fa98b1fa65b494c1cd45d204b52ba6717b0c6f9f023d09e3acb9e6",
+      "exists": true,
+      "current_sha256": "9ee6041757fa98b1fa65b494c1cd45d204b52ba6717b0c6f9f023d09e3acb9e6",
+      "hash_match": true,
+      "operation": "Conferência de hash; leitura bibliográfica apenas quando descrita na referência correspondente, não reaprovação de conteúdo científico."
+    },
+    {
+      "reference": "NEON2015",
+      "role": "prior_receipt",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/neon-pdf-receipt.json",
+      "sha256": "3e5bf6fec29eabe90e93b6e4e9f75b2bd90888b03e32f573a468e1ddd032afe0",
+      "exists": true,
+      "current_sha256": "3e5bf6fec29eabe90e93b6e4e9f75b2bd90888b03e32f573a468e1ddd032afe0",
+      "hash_match": true,
+      "operation": "Conferência de hash; leitura bibliográfica apenas quando descrita na referência correspondente, não reaprovação de conteúdo científico."
+    },
+    {
+      "reference": "NEON2015",
+      "role": "metadata_primary_registry",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/neon-metadata.json",
+      "sha256": "a8fdc7a821294b5b48b569595c54758b9205e028b9d1e3399bf35376e03e0a9e",
+      "exists": true,
+      "current_sha256": "a8fdc7a821294b5b48b569595c54758b9205e028b9d1e3399bf35376e03e0a9e",
+      "hash_match": true,
+      "operation": "Conferência de hash; leitura bibliográfica apenas quando descrita na referência correspondente, não reaprovação de conteúdo científico."
+    },
+    {
+      "reference": "QWEN2025",
+      "role": "metadata",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/qwen-metadata.txt",
+      "sha256": "920d3107e948caed6e094cd5e7b138ac5bf6bcc6741a8aeac131b3b639440edb",
+      "exists": true,
+      "current_sha256": "920d3107e948caed6e094cd5e7b138ac5bf6bcc6741a8aeac131b3b639440edb",
+      "hash_match": true,
+      "operation": "Conferência de hash; leitura bibliográfica apenas quando descrita na referência correspondente, não reaprovação de conteúdo científico."
+    },
+    {
+      "reference": "FASTEMBED080",
+      "role": "metadata",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/fastembed-metadata.txt",
+      "sha256": "61bee485cd765eb8578ba9926aec446c45bb53b141b635ec0f759d3b30b8c7e2",
+      "exists": true,
+      "current_sha256": "61bee485cd765eb8578ba9926aec446c45bb53b141b635ec0f759d3b30b8c7e2",
+      "hash_match": true,
+      "operation": "Conferência de hash; leitura bibliográfica apenas quando descrita na referência correspondente, não reaprovação de conteúdo científico."
+    },
+    {
+      "reference": "RRF2009",
+      "role": "primary_pdf",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/referencial/fontes/rrf.pdf",
+      "sha256": "5c1f9f1fe0d80f67d82041bbe151ea17437bc7a7d9a920564cf122d1b09eafb5",
+      "exists": true,
+      "current_sha256": "5c1f9f1fe0d80f67d82041bbe151ea17437bc7a7d9a920564cf122d1b09eafb5",
+      "hash_match": true,
+      "operation": "Conferência de hash; leitura bibliográfica apenas quando descrita na referência correspondente, não reaprovação de conteúdo científico."
+    },
+    {
+      "reference": "RRF2009",
+      "role": "prior_receipt",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/referencial/fontes/rrf-receipt.json",
+      "sha256": "eb88520ba2f1daab8a2760c084ca5f1bb0570f8acd3f19c15062afb9d1eb545b",
+      "exists": true,
+      "current_sha256": "eb88520ba2f1daab8a2760c084ca5f1bb0570f8acd3f19c15062afb9d1eb545b",
+      "hash_match": true,
+      "operation": "Conferência de hash; leitura bibliográfica apenas quando descrita na referência correspondente, não reaprovação de conteúdo científico."
+    },
+    {
+      "reference": "RRF2009",
+      "role": "metadata",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/rrf-crossref-v10.json",
+      "sha256": "a3e7f4c8c26cf84d3739a2222068312f129bdfa4283a42907d640049a15b5d5c",
+      "exists": true,
+      "current_sha256": "a3e7f4c8c26cf84d3739a2222068312f129bdfa4283a42907d640049a15b5d5c",
+      "hash_match": true,
+      "operation": "Conferência de hash; leitura bibliográfica apenas quando descrita na referência correspondente, não reaprovação de conteúdo científico."
+    }
+  ],
+  "additional_local_assets": [
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/avaliacao-experimental-mecanismos/fontes/manning-v6/identidade.html",
+      "sha256": "2500db3d6129db8199f5a218b4baee1e40d5983fd5677b792a992110f42b2134",
+      "operation": "Identity/notice extraction only, not scientific-support review"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/avaliacao-experimental-mecanismos/fontes/manning-v6/errata.html",
+      "sha256": "1def5f72b79c9e2f08df77a5407f5bf37262ec66e04e40192f8e20663260dd71",
+      "operation": "Identity/notice extraction only, not scientific-support review"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/rdf-errata.html",
+      "sha256": "aea23b6800cda21820f1ed9e9efd5478d49864d62ad60ae74b2bcec087d05e61",
+      "operation": "Identity/notice extraction only, not scientific-support review"
+    }
+  ],
+  "consultation_notes": {
+    "NEON2015": "Página SAGE consultada com sucesso pelo navegador (turn190view0); apenas observação e localizadores do revisor foram preservados dessa abertura, sem hash do corpo. Não fingir HTTP200 nativo: o recibo nativo é403 e a nova tentativa expirou. Crossref fornece o registro primário bruto preservado da identidade.",
+    "IBGE2017": "Corpo PDF corrente recebido e comparado por SHA, mas não copiado nem chamado de leitura integral. Identidade reaberta no snapshot local vinculado ao recibo original com mesmo SHA bruto.",
+    "RDF2014": "Recomendação2014 byte a byte idêntica ao HTML local. Errata atual e HTML de13/10 têm hashes diferentes; o vínculo é a revisão wiki5375/mesma data de edição, não igualdade binária.",
+    "CAIXA2023_ESGOTO": "Identidade local não certifica estado remoto. A URL direta de PDF tentada não foi confirmada como origem disponível.",
+    "FASTEMBED080": "Encadeamento ref → tag → commit realmente consultado na API. A tag anotada é sem assinatura; não é certificação de segurança/autoria do arquivo/ambiente histórico.",
+    "RRF2009": "Página ACM bloqueada; cópia primária pública do autor e Crossref confirmam identidade, sem substituir o exame de avisos da editora."
+  },
+  "method_limits": [
+    "Datas HTTP referem-se à aquisição nativa específica. O navegador não expôs timestamp exato por abertura; observações web usam data UTC da sessão, sem fingir hora, headers ou hash ausentes.",
+    "HTML integral não foi republicado; conservaram-se tags literais, janelas de status e recortes bibliográficos breves. Respostas Crossref/API GitHub preservadas são metadados reais.",
+    "HTTP200 e arrays vazios não promovem aprovação por si. A interpretação localizada e seus limites estão em cada referência.",
+    "Resultados do navegador e HTTP nativo podem divergir por cache,403 ou timeout. Sucesso anterior real e falha posterior permanecem separados.",
+    "Cookies e headers de autenticação desnecessários foram omitidos. O hash original do corpo permanece inalterado.",
+    "Sem auditoria científica integral, revisão sistemática, cotejo integral de versões finais, verificação universal de retratação, autorização de toda figura ou recertificação do ambiente experimental."
+  ],
+  "pending_actions": [
+    {
+      "id": "B01",
+      "reference": "IBGE2017",
+      "status": "UNKNOWN",
+      "action": "Examinar catálogo/página institucional corrente de avisos quando disponível; o PDF recebido não basta para afirmar ausência de aviso."
+    },
+    {
+      "id": "B02",
+      "reference": "CAIXA2023_ESGOTO",
+      "status": "UNKNOWN",
+      "action": "Preservar edição histórica identificada; recertificar avisos/versão remotos quando o portal responder. O original já disponível não precisa ser solicitado ao usuário."
+    },
+    {
+      "id": "B03",
+      "reference": "RRF2009",
+      "status": "UNKNOWN",
+      "action": "Conferir página/avisos ACM quando acessíveis; registro Crossref vazio e cópia autoral não garantem ausência de aviso."
+    },
+    {
+      "id": "B04",
+      "reference": "FASTEMBED080",
+      "status": "UNKNOWN",
+      "action": "Decidir entrada com data comprovada da release23mar2026 e tag/commit; não transferir essa data à autoria isolada do arquivo ou ao ambiente histórico."
+    },
+    {
+      "id": "B05",
+      "reference": "MANNING2008; RDF2014",
+      "status": "NOT_ASSESSED",
+      "action": "Revisão semântica deve confrontar usos concretos com erratas relevantes, sem condenar automaticamente toda proposição nem ignorar avisos."
+    },
+    {
+      "id": "B06",
+      "reference": "NEON2015",
+      "status": "READY_FOR_LOCAL_DECISION_NOT_AUTOMATIC_EDIT",
+      "action": "Pode acrescentar107–145; não declarar leitura integral da versão definitiva com base em metadados/abstract."
+    }
+  ],
+  "local_validation": {
+    "reference_ids": "15 IDs distintos preservados do inventário",
+    "input_unchanged": true,
+    "all_selected_prior_hashes_match": true,
+    "inappropriate_headers_retained": 0,
+    "receipt_authentication_claim": false,
+    "note": "São recibos de consultas reais com hashes verificáveis, não autenticação criptográfica da editora. Integridade final é conferida após salvar.",
+    "final_integrity_check": {
+      "references": 15,
+      "distinct_ids": 15,
+      "sources": 54,
+      "missing": [],
+      "hashFailures": [],
+      "notices": {
+        "PASS": 12,
+        "UNKNOWN": 3
+      },
+      "input_matches": true,
+      "checked_source_artifacts": 54,
+      "checked_prior_local_assets": 32,
+      "checked_additional_local_assets": 3,
+      "conclusion": "PASS_LOCAL_INTEGRITY_ONLY_NOT_SCIENTIFIC_APPROVAL"
+    }
+  },
+  "non_approval_statement": "Este parecer não aprova texto científico, apresentação, D07/D11 completos, originalidade ou ausência de plágio. Fecha somente o diagnóstico bibliográfico descrito, com pendências expressas.",
+  "freeze": {
+    "state": "STABLE_V1__FUTURE_CHANGES_REQUIRE_V2",
+    "frozen_at": "2026-10-18T03:24:50.643Z"
+  }
+}

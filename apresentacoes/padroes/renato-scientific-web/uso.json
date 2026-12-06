@@ -1,0 +1,34 @@
+{
+  "nome": "Renato · Scientific Web — Navy & Teal",
+  "projectTemplateId": "20261015213759865-renato-scientific-web-navy-teal-4qhqa",
+  "aprovacao": "Design visual aprovado pelo usuário no piloto ENIAC; não aprovação científica do conteúdo.",
+  "preferencia": "Reutilizar este padrão nas próximas apresentações solicitadas neste trabalho, salvo nova orientação do usuário.",
+  "configuracao_reutilizavel": {
+    "projectTemplateId": "20261015213759865-renato-scientific-web-navy-teal-4qhqa",
+    "aspect": "16:9",
+    "resolution": "2K",
+    "language": "auto",
+    "style": "Modern scientific presentation with a precise web landing-page visual system. Light backgrounds, navy ink, teal primary and blue accents, generous whitespace, large readable Inter sans-serif typography, subtle cards and consistent line icons. One unmistakable message per slide. Diagrams have simple left-to-right arrows, explicit labels and no crossed lines. Use plots and examples where useful. The NEW brief determines slide count, cover, topic, language and content. Reference images guide visual style only: do not copy their claims, figures, page numbers, dimensional annotations or validation symbols."
+  },
+  "como_reutilizar": [
+    "No Codex Slides, abrir a biblioteca Templates e selecionar Renato · Scientific Web — Navy & Teal.",
+    "Em criação automatizada, listar os templates e passar projectTemplateId, não confundi-lo com o template de catálogo acad-lab-poster.",
+    "Usar a configuração reutilizável acima como override de estilo. O snapshot nativo mantém literalmente a configuração do piloto, incluindo três slides e ausência de capa; esses detalhes não são regras do padrão visual.",
+    "Ao fornecer designSystem explicitamente, usar design-system.json como base e aplicar o estilo reutilizável em style.keywords, adaptando brand.name e outros campos específicos ao novo contexto.",
+    "Definir pages conforme o novo pedido e a duração da fala. Não herdar a quantidade de slides do piloto.",
+    "Conferir novamente o conteúdo, o diagrama, as escalas, as unidades e a legibilidade de cada apresentação; referências visuais não são fontes científicas.",
+    "Preservar o uso de GPT-6.1-Sol com esforço high conforme solicitado pelo usuário; a instalação atual configura isso fora do repositório, sem guardar credenciais neste pacote."
+  ],
+  "conteudo_do_backup": {
+    "nativo/template.json": "Snapshot original exportado pelo próprio aplicativo.",
+    "nativo/references": "Três imagens do piloto como referências de aparência; contêm texto visível do piloto, mas não devem fornecer conteúdo a novos trabalhos.",
+    "design-system.json": "Cópia exata das regras normalizadas do template salvo.",
+    "manifesto.json": "Inventário e hashes dos arquivos preservados.",
+    "gerenciar_padrao.py": "Verificação do backup e restauração idempotente na biblioteca local do aplicativo, sem sobrescrever alterações."
+  },
+  "limites": [
+    "Nenhum arquivo LaTeX do artigo, conjunto de dados, credencial, dependência ou instalação do aplicativo faz parte deste pacote.",
+    "As imagens preservam o resultado exato aprovado visualmente; geração futura por IA não promete identidade pixel a pixel.",
+    "O pacote não muda globalmente o Codex nem altera a skill de escrita científica."
+  ]
+}

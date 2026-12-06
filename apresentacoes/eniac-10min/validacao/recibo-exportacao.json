@@ -1,0 +1,102 @@
+{
+  "at": "2026-10-15T22:14:57.528Z",
+  "projectId": "20261015215843-eniac-artigo-10-minutos-sk6s",
+  "status": "ready",
+  "workflow": "deck",
+  "content_sha256": "a29fc8f239bd9f270832f513a486e746d021bd1999e4c3df3800a3c163887514",
+  "files": [
+    {
+      "format": "pdf",
+      "file": "eniac-chain-kg-10min.pdf",
+      "bytes": 2347277,
+      "sha256": "2564231c1de70b4b564a3d5c8dedb67ca639e5ab737ea15182a4bf478f740e67",
+      "url": "http://127.0.0.1:4311/api/projects/20261015215843-eniac-artigo-10-minutos-sk6s/export?format=pdf",
+      "contentType": "application/pdf"
+    },
+    {
+      "format": "pptx",
+      "file": "eniac-chain-kg-10min.pptx",
+      "bytes": 3254781,
+      "sha256": "dd25bb4448ae9b0a68e2463b4cc69825a860576c4ef26c589af6d59b2098da91",
+      "url": "http://127.0.0.1:4311/api/projects/20261015215843-eniac-artigo-10-minutos-sk6s/export?format=pptx",
+      "contentType": "application/vnd.openxmlformats-officedocument.presentationml.presentation"
+    }
+  ],
+  "images": [
+    {
+      "slide": 1,
+      "sha256": "d2ced8d0e7fe1d7bfd419b6269bc8130bbeca4d208e5ea5d4f0d50bc613590b3",
+      "matchesLocal": true
+    },
+    {
+      "slide": 2,
+      "sha256": "081e25f62fd86f389044e618a3b65c0c30169d71d3c3e752332ecf00bac50a37",
+      "matchesLocal": true
+    },
+    {
+      "slide": 3,
+      "sha256": "5de0f9e87808740b2ce6e12d863bf2cd726f9428d0b4c0164fe60049066a0e49",
+      "matchesLocal": true
+    },
+    {
+      "slide": 4,
+      "sha256": "0fb07f2ce97716ab61c5b999815953b02bcb9fc6873b9c51c3b5237de5f2ffcc",
+      "matchesLocal": true
+    },
+    {
+      "slide": 5,
+      "sha256": "08f7dfa894a097fc63d1c103d556e7140a98c326b990e55ea4af2b92a157fda4",
+      "matchesLocal": true
+    },
+    {
+      "slide": 6,
+      "sha256": "607d84bd0e82a5d79ffcca920f42ac519019a1517f6f5d320eb50aef1c85f068",
+      "matchesLocal": true
+    },
+    {
+      "slide": 7,
+      "sha256": "a117463b0e7ef2d64b9019dc7630a7515957c9fa3e9e133806a35a81fea4e3bd",
+      "matchesLocal": true
+    },
+    {
+      "slide": 8,
+      "sha256": "c38770b678b7dcd43b4e143d146247eab4a017de543d05005425fb9a5ddc32b5",
+      "matchesLocal": true
+    },
+    {
+      "slide": 9,
+      "sha256": "a9bd535399b20c5d9b18a1bfa512e37f4cec6f1f1512698e6983b803ea1c4cc9",
+      "matchesLocal": true
+    },
+    {
+      "slide": 10,
+      "sha256": "fd873dbeac29787f8307845fc7af159c551081aab69712244beca751d2a56679",
+      "matchesLocal": true
+    },
+    {
+      "slide": 11,
+      "sha256": "a722a00a6ca7b679ded030e69eda80a0cde6e0f4da6e28b3b840545a0533369b",
+      "matchesLocal": true
+    },
+    {
+      "slide": 12,
+      "sha256": "4fea57ef1b14c9909564cb584fc51eea4585820057a4d18e63e7f46bf9bf4ef3",
+      "matchesLocal": true
+    }
+  ],
+  "version": {
+    "id": "719588e0-a2aa-4da7-9cfe-cab167908f92",
+    "version": 28,
+    "label": "Generated deck",
+    "createdAt": 1792102450190,
+    "source": "ai",
+    "prompt": "Apresentação em português do artigo Knowledge Graph-Guided Entity Linking with LLMs for the Identification of Construction Cost Items. 10 slides principais para 9 minutos estimados + 1 minuto de margem até10; 2 slidesde apoio somente para perguntas(5min adicionais). Ramos/Fileto UFSC, Calvetti Pontificia Universidad Católica de Chile. Usar exatamente conteúdo auditado fornecido separadamente. Os PNGs serão compostos deterministicamente e importados pelo recurso nativo de upload de slides para preservar texto, geometria e escalas; não executar geração autônoma. Não herdar três slides/semcapa/rascunho do piloto. Visual Scientific Web Navy&Teal aprovado. Não tratar ganho descritivo como causal ou significância.",
+    "current": true,
+    "title": "ENIAC — artigo · 10 minutos",
+    "aspect": "16:9",
+    "slideCount": 12,
+    "renderedCount": 12,
+    "promptSource": "project",
+    "coverImage": "01.png"
+  }
+}

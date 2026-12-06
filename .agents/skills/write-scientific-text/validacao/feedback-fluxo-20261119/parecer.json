@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "review_type": "delegated_ai",
+  "delegated_by_user": true,
+  "human_review_performed": false,
+  "reviewer": {
+    "agent": "/root/validar_skill_fluxo",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high"
+  },
+  "reviewed_at": "2026-11-19T16:38:04.231929+00:00",
+  "scope": "Somente diff das três linhas adicionais e dois parágrafos de method-reporting-consistency.md e extensão de verify em F09; sem auditoria do capítulo ou dos dados do mapeamento.",
+  "sources": [
+    {
+      "path": ".agents/skills/write-scientific-text/references/method-reporting-consistency.md",
+      "sha256": "a62f20320d71c79582600031a4e45cdf6fc789e61bf8e2a0b1fdf7af4a8e33f5"
+    },
+    {
+      "path": ".agents/skills/write-scientific-text/references/criteria.json",
+      "sha256": "708f797d786587a56437233364aa7377af029e0afb7a423caf05b4d57e518496"
+    }
+  ],
+  "decision": "approved",
+  "mandatory_corrections": [],
+  "localized_decisions": [
+    {
+      "id": "L1",
+      "anchor": "Reconciliação entre etapas",
+      "decision": "accept",
+      "reason": "Adiciona conferência de identidade e definição dos grupos à soma aritmética já coberta por F09. A condição de fluxo subdividido delimita aplicação; não cria nova etapa de pesquisa nem autoriza alterar registros."
+    },
+    {
+      "id": "L2",
+      "anchor": "Se os grupos mudarem de significado, explicar a transição com os registros que a demonstram.",
+      "decision": "accept",
+      "reason": "Permite uma mudança documental legítima de bucket sem presumir erro de corpus; exige suporte para explicar a mudança, em vez de ajustar números."
+    },
+    {
+      "id": "L3",
+      "anchor": "Cobertura das conferências",
+      "decision": "accept",
+      "reason": "Torna localizável o alcance de uma conferência e distingue avaliação, conferência e adjudicação. Complementa F06/F17/D06 sem presumir que todas as fases devam ser universais ou humanas."
+    },
+    {
+      "id": "L4",
+      "anchor": "Agentes distintos implicam erros independentes",
+      "decision": "accept_rejection_rule",
+      "reason": "A regra rejeita a inferência indevida, preservando a possibilidade de conferência adicional automatizada. Não converte identidade técnica nem configuração em evidência científica de confiabilidade."
+    },
+    {
+      "id": "L5",
+      "anchor": "Justificativa e efeito da decisão",
+      "decision": "accept",
+      "reason": "Distingue finalidade documentada, efeito observado e inferência sobre cobertura. É reutilizável em decisões metodológicas e não exige que todas as escolhas tenham uma justificativa retroativamente recuperável; ausência não autoriza inventá-la."
+    },
+    {
+      "id": "L6",
+      "anchor": "Organizar detalhes pelo que permitem avaliar",
+      "decision": "accept",
+      "reason": "Estabelece função de corpo e registro, condicionada à relevância argumentativa, sem impor retirada universal de sintaxe ou detalhes. A preservação e a localização das evidências continuam obrigatórias."
+    },
+    {
+      "id": "L7",
+      "anchor": "Para motivos de exclusão com precedência",
+      "decision": "accept",
+      "reason": "Condição explícita evita impor precedência a todo estudo. Quando existente, separa motivo atribuído de todas as incompatibilidades possíveis, preservando o significado das frequências."
+    },
+    {
+      "id": "L8",
+      "anchor": "Confrontar a legenda e os rótulos de um fluxo",
+      "decision": "accept",
+      "reason": "Exige conferir a representação realmente renderizada e permite corrigir apenas legenda/contexto quando imagem já é adequada. Complementa O02/O05/O06 sem criar produção visual automática."
+    },
+    {
+      "id": "L9",
+      "anchor": "F09.verify: Em fluxos por etapas, reconciliar também subtotais",
+      "decision": "accept",
+      "reason": "Reutiliza critério numérico existente em vez de acrescentar novo ID ou automatizar aprovação semântica. Especificação de pertencimento resolve defeito que soma global isolada não detecta."
+    }
+  ],
+  "forward_tests": [
+    {
+      "case": "Soma275 fecha mas192/83 difere191/84",
+      "expected": "Não aprovar continuidade de categorias apenas pela soma; rastrear as definições e a unidade divergente.",
+      "observed": "A linha Reconciliação e F09 exigem essa conferência e rejeitam ajuste artificial.",
+      "result": "PASS"
+    },
+    {
+      "case": "Histórico da triagem significa decisão anterior, histórico na recuperação significa decisão integral reaproveitada",
+      "expected": "Permitir categorias distintas, desde que significado e transição estejam comprovados e relatados.",
+      "observed": "O requisito de definição por etapa e a aceitação de mudança de significado sustentada distinguem correção de reclassificação legítima.",
+      "result": "PASS"
+    },
+    {
+      "case": "Dois agentes distintos validam independência de erros",
+      "expected": "Rejeitar a garantia; descrever o alcance automatizado real.",
+      "observed": "Rejeição explícita na linha Cobertura e exigência de executor/material/universo tornam a inferência indevida visível.",
+      "result": "PASS"
+    },
+    {
+      "case": "Dez concordantes validam todas2746 exclusões",
+      "expected": "Rejeitar extrapolação e relatar regra e alcance da amostra.",
+      "observed": "Amostra de concordantes não pode validar todas as exclusões segundo o teste; não impõe nova amostragem ou reexecução.",
+      "result": "PASS"
+    },
+    {
+      "case": "Inventar limitação da plataforma como motivo plausível de divisão de consulta",
+      "expected": "Rejeitar justificativa sem registro; preservar limite documental.",
+      "observed": "Justificativa e efeito proíbe razão plausível inventada, distinguindo a decisão registrada do efeito observado.",
+      "result": "PASS"
+    },
+    {
+      "case": "Legenda diz ocorrências por fonte mas figura mostra só total4040",
+      "expected": "Corrigir promessa da legenda ou contexto, preservando desenho se adequado.",
+      "observed": "Parágrafo final exige cotejo com render e distingue total consolidado de discriminação; não exige redesenho.",
+      "result": "PASS"
+    }
+  ],
+  "limits": [
+    "São testes comportamentais de leitura da instrução em casos sintéticos, não execução de nova triagem nem certificação dos dados do capítulo.",
+    "A disponibilidade de identificadores permanece condição factual dos registros; falta de microdados não pode ser suprida por invenção ou tratada como pertencimento verificado."
+  ],
+  "validation": "A alteração é estreita, está em referência já roteada pela skill e se conecta aos critérios existentes; sem novos scripts, IDs de critérios ou checklist paralelo."
+}

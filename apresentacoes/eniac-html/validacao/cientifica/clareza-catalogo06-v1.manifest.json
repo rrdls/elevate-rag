@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "document_sha256": "07c22d810b15489083ce23fbab84ff644a319aed64ae2445a1c89af348d0bfe9",
+  "catalog_sha256": "516a705a154bd207268f16d67149109cdd23bd9a7a0ff23c1243662d70f6f856",
+  "protocol_sha256": "e879ffe4ec49d2503fd61e0a9b03a5637a3fabbd799a1018853f428eaf3c63c6",
+  "format": "markdown",
+  "scope": "fragment",
+  "profile": {
+    "path": "/home/rrdls/eqm-code-renato-ramos/perfil-escrita.json",
+    "sha256": "115e7ff7e58d6cd0eed4578bdc927176d3d340bfca70e80b40c7f1ead89e700d",
+    "data": {
+      "schema_version": 1,
+      "language": "pt-BR",
+      "audience": "Banca de mestrado e pesquisadores de Ciência da Computação",
+      "discipline": "Ciência da Computação aplicada à construção civil",
+      "reader_context": {
+        "assumed_knowledge": [
+          "Fundamentos de Ciência da Computação"
+        ],
+        "not_assumed": [
+          "Engenharia Civil",
+          "Orçamentação de obras",
+          "SINAPI e seus catálogos e cadernos técnicos"
+        ],
+        "explanation_policy": "Definir os conceitos da construção civil antes de depender deles; explicar objeto, função, relações e consequência para a pesquisa. Não tratar familiaridade com Computação como domínio automático de toda técnica especializada."
+      },
+      "citation_policy": {
+        "external_sentence_citation": true,
+        "consulted_support_required": true,
+        "verified_reference_required": true,
+        "common_knowledge_exemption": false
+      }
+    },
+    "selection": "explicit"
+  },
+  "units": [
+    {
+      "id": "P0001",
+      "kind": "paragraph",
+      "start": 0,
+      "end": 288,
+      "line": 1,
+      "text": "em que medida um método em etapas, combinando modelos de linguagem e um grafo de conhecimento, melhora a vinculação de descrições de serviços a itens do catálogo SINAPI, em comparação com recuperação híbrida (busca semântica e por termos) seguida de desambiguação por modelo de linguagem?"
+    },
+    {
+      "id": "F0001",
+      "kind": "sentence",
+      "start": 0,
+      "end": 288,
+      "line": 1,
+      "text": "em que medida um método em etapas, combinando modelos de linguagem e um grafo de conhecimento, melhora a vinculação de descrições de serviços a itens do catálogo SINAPI, em comparação com recuperação híbrida (busca semântica e por termos) seguida de desambiguação por modelo de linguagem?",
+      "parent": "P0001"
+    },
+    {
+      "id": "P0002",
+      "kind": "paragraph",
+      "start": 290,
+      "end": 501,
+      "line": 3,
+      "text": "Comparamos duas estratégias completas: decisões intermediárias guiadas pelo grafo e recuperação híbrida, que combina similaridade semântica e correspondência de termos; ambas são seguidas de seleção pelo modelo."
+    },
+    {
+      "id": "F0002",
+      "kind": "sentence",
+      "start": 290,
+      "end": 501,
+      "line": 3,
+      "text": "Comparamos duas estratégias completas: decisões intermediárias guiadas pelo grafo e recuperação híbrida, que combina similaridade semântica e correspondência de termos; ambas são seguidas de seleção pelo modelo.",
+      "parent": "P0002"
+    },
+    {
+      "id": "P0003",
+      "kind": "paragraph",
+      "start": 503,
+      "end": 666,
+      "line": 5,
+      "text": "Grandes modelos de linguagem, ou LLMs, já foram aplicados à classificação de descrições de serviços de construção e à extração de informações [Gatto et al., 2025]."
+    },
+    {
+      "id": "F0003",
+      "kind": "sentence",
+      "start": 503,
+      "end": 666,
+      "line": 5,
+      "text": "Grandes modelos de linguagem, ou LLMs, já foram aplicados à classificação de descrições de serviços de construção e à extração de informações [Gatto et al., 2025].",
+      "parent": "P0003"
+    },
+    {
+      "id": "T0001",
+      "kind": "transition",
+      "start": 0,
+      "end": 501,
+      "line": 1,
+      "text": "em que medida um método em etapas, combinando modelos de linguagem e um grafo de conhecimento, melhora a vinculação de descrições de serviços a itens do catálogo SINAPI, em comparação com recuperação híbrida (busca semântica e por termos) seguida de desambiguação por modelo de linguagem?\n\nComparamos duas estratégias completas: decisões intermediárias guiadas pelo grafo e recuperação híbrida, que combina similaridade semântica e correspondência de termos; ambas são seguidas de seleção pelo modelo.",
+      "source": "P0001",
+      "target": "P0002",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0002",
+      "kind": "transition",
+      "start": 290,
+      "end": 666,
+      "line": 3,
+      "text": "Comparamos duas estratégias completas: decisões intermediárias guiadas pelo grafo e recuperação híbrida, que combina similaridade semântica e correspondência de termos; ambas são seguidas de seleção pelo modelo.\n\nGrandes modelos de linguagem, ou LLMs, já foram aplicados à classificação de descrições de serviços de construção e à extração de informações [Gatto et al., 2025].",
+      "source": "P0002",
+      "target": "P0003",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "D0001",
+      "kind": "document",
+      "start": 0,
+      "end": 666,
+      "line": 1,
+      "text": "em que medida um método em etapas, combinando modelos de linguagem e um grafo de conhecimento, melhora a vinculação de descrições de serviços a itens do catálogo SINAPI, em comparação com recuperação híbrida (busca semântica e por termos) seguida de desambiguação por modelo de linguagem?\n\nComparamos duas estratégias completas: decisões intermediárias guiadas pelo grafo e recuperação híbrida, que combina similaridade semântica e correspondência de termos; ambas são seguidas de seleção pelo modelo.\n\nGrandes modelos de linguagem, ou LLMs, já foram aplicados à classificação de descrições de serviços de construção e à extração de informações [Gatto et al., 2025].",
+      "scope": "fragment"
+    },
+    {
+      "id": "G0001",
+      "kind": "fragment",
+      "start": 0,
+      "end": 666,
+      "line": 1,
+      "text": "em que medida um método em etapas, combinando modelos de linguagem e um grafo de conhecimento, melhora a vinculação de descrições de serviços a itens do catálogo SINAPI, em comparação com recuperação híbrida (busca semântica e por termos) seguida de desambiguação por modelo de linguagem?\n\nComparamos duas estratégias completas: decisões intermediárias guiadas pelo grafo e recuperação híbrida, que combina similaridade semântica e correspondência de termos; ambas são seguidas de seleção pelo modelo.\n\nGrandes modelos de linguagem, ou LLMs, já foram aplicados à classificação de descrições de serviços de construção e à extração de informações [Gatto et al., 2025]."
+    }
+  ],
+  "exclusions": [],
+  "risks": [],
+  "automatic_failures": []
+}

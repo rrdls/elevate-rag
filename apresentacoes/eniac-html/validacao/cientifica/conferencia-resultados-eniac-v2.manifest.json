@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "document_sha256": "a97fde4fcc444fc1b1b465f54589f52d130932679e89eef49f257c1bb87e7ea2",
+  "catalog_sha256": "516a705a154bd207268f16d67149109cdd23bd9a7a0ff23c1243662d70f6f856",
+  "protocol_sha256": "e879ffe4ec49d2503fd61e0a9b03a5637a3fabbd799a1018853f428eaf3c63c6",
+  "format": "markdown",
+  "scope": "fragment",
+  "profile": {
+    "path": "/home/rrdls/eqm-code-renato-ramos/perfil-escrita.json",
+    "sha256": "115e7ff7e58d6cd0eed4578bdc927176d3d340bfca70e80b40c7f1ead89e700d",
+    "data": {
+      "schema_version": 1,
+      "language": "pt-BR",
+      "audience": "Banca de mestrado e pesquisadores de Ciência da Computação",
+      "discipline": "Ciência da Computação aplicada à construção civil",
+      "reader_context": {
+        "assumed_knowledge": [
+          "Fundamentos de Ciência da Computação"
+        ],
+        "not_assumed": [
+          "Engenharia Civil",
+          "Orçamentação de obras",
+          "SINAPI e seus catálogos e cadernos técnicos"
+        ],
+        "explanation_policy": "Definir os conceitos da construção civil antes de depender deles; explicar objeto, função, relações e consequência para a pesquisa. Não tratar familiaridade com Computação como domínio automático de toda técnica especializada."
+      },
+      "citation_policy": {
+        "external_sentence_citation": true,
+        "consulted_support_required": true,
+        "verified_reference_required": true,
+        "common_knowledge_exemption": false
+      }
+    },
+    "selection": "explicit"
+  },
+  "units": [
+    {
+      "id": "P0001",
+      "kind": "paragraph",
+      "start": 0,
+      "end": 564,
+      "line": 1,
+      "text": "Os seis pares de Hit@3 e Candidate Recall@k exibidos nas telas 21/22 correspondem à tabela 1 do artigo ENIAC, sem troca de modelo, limite de candidatos ou coluna.\nNas telas 23/24, os valores por etapa e os denominadores 354, 348 e 325 correspondem à tabela 2; as médias de chamadas 1 / 6,31 / 6,35 e os 24 campos de tokens, razão e diferença de Hit da tela 27 correspondem à seção 5.3 e à tabela 3.\nAs contagens 342/292 e 345/294 dos destaques 21/22 são derivações compatíveis com os percentuais publicados e 354 descrições, não contagens explicitadas na tabela 1."
+    },
+    {
+      "id": "F0001",
+      "kind": "sentence",
+      "start": 0,
+      "end": 162,
+      "line": 1,
+      "text": "Os seis pares de Hit@3 e Candidate Recall@k exibidos nas telas 21/22 correspondem à tabela 1 do artigo ENIAC, sem troca de modelo, limite de candidatos ou coluna.",
+      "parent": "P0001"
+    },
+    {
+      "id": "F0002",
+      "kind": "sentence",
+      "start": 163,
+      "end": 398,
+      "line": 2,
+      "text": "Nas telas 23/24, os valores por etapa e os denominadores 354, 348 e 325 correspondem à tabela 2; as médias de chamadas 1 / 6,31 / 6,35 e os 24 campos de tokens, razão e diferença de Hit da tela 27 correspondem à seção 5.3 e à tabela 3.",
+      "parent": "P0001"
+    },
+    {
+      "id": "F0003",
+      "kind": "sentence",
+      "start": 399,
+      "end": 564,
+      "line": 3,
+      "text": "As contagens 342/292 e 345/294 dos destaques 21/22 são derivações compatíveis com os percentuais publicados e 354 descrições, não contagens explicitadas na tabela 1.",
+      "parent": "P0001"
+    },
+    {
+      "id": "T0001",
+      "kind": "transition",
+      "start": 0,
+      "end": 398,
+      "line": 1,
+      "text": "Os seis pares de Hit@3 e Candidate Recall@k exibidos nas telas 21/22 correspondem à tabela 1 do artigo ENIAC, sem troca de modelo, limite de candidatos ou coluna.\nNas telas 23/24, os valores por etapa e os denominadores 354, 348 e 325 correspondem à tabela 2; as médias de chamadas 1 / 6,31 / 6,35 e os 24 campos de tokens, razão e diferença de Hit da tela 27 correspondem à seção 5.3 e à tabela 3.",
+      "source": "F0001",
+      "target": "F0002",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0002",
+      "kind": "transition",
+      "start": 163,
+      "end": 564,
+      "line": 2,
+      "text": "Nas telas 23/24, os valores por etapa e os denominadores 354, 348 e 325 correspondem à tabela 2; as médias de chamadas 1 / 6,31 / 6,35 e os 24 campos de tokens, razão e diferença de Hit da tela 27 correspondem à seção 5.3 e à tabela 3.\nAs contagens 342/292 e 345/294 dos destaques 21/22 são derivações compatíveis com os percentuais publicados e 354 descrições, não contagens explicitadas na tabela 1.",
+      "source": "F0002",
+      "target": "F0003",
+      "boundary": "sentence"
+    },
+    {
+      "id": "P0002",
+      "kind": "paragraph",
+      "start": 566,
+      "end": 1085,
+      "line": 5,
+      "text": "Na tela 22, o painel mostra 345 versus 294 e depois “Δ = 3”, mas 345−294=51 e 345−342=3; o 342 não aparece nesse painel, deixando o referente do delta ambíguo.\nNa tela 25, as dez contagens explicitadas no artigo coincidem, enquanto os dois valores 40 da baseline em k=10 são complementos confirmados nos relatórios preservados, não transcrições literais da publicação.\nNa tela 24, a especificação de média de F1 por descrição e componente top-1 correto é detalhamento do avaliador, não formulação explícita da tabela 2."
+    },
+    {
+      "id": "F0004",
+      "kind": "sentence",
+      "start": 566,
+      "end": 725,
+      "line": 5,
+      "text": "Na tela 22, o painel mostra 345 versus 294 e depois “Δ = 3”, mas 345−294=51 e 345−342=3; o 342 não aparece nesse painel, deixando o referente do delta ambíguo.",
+      "parent": "P0002"
+    },
+    {
+      "id": "F0005",
+      "kind": "sentence",
+      "start": 726,
+      "end": 934,
+      "line": 6,
+      "text": "Na tela 25, as dez contagens explicitadas no artigo coincidem, enquanto os dois valores 40 da baseline em k=10 são complementos confirmados nos relatórios preservados, não transcrições literais da publicação.",
+      "parent": "P0002"
+    },
+    {
+      "id": "F0006",
+      "kind": "sentence",
+      "start": 935,
+      "end": 1085,
+      "line": 7,
+      "text": "Na tela 24, a especificação de média de F1 por descrição e componente top-1 correto é detalhamento do avaliador, não formulação explícita da tabela 2.",
+      "parent": "P0002"
+    },
+    {
+      "id": "T0003",
+      "kind": "transition",
+      "start": 566,
+      "end": 934,
+      "line": 5,
+      "text": "Na tela 22, o painel mostra 345 versus 294 e depois “Δ = 3”, mas 345−294=51 e 345−342=3; o 342 não aparece nesse painel, deixando o referente do delta ambíguo.\nNa tela 25, as dez contagens explicitadas no artigo coincidem, enquanto os dois valores 40 da baseline em k=10 são complementos confirmados nos relatórios preservados, não transcrições literais da publicação.",
+      "source": "F0004",
+      "target": "F0005",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0004",
+      "kind": "transition",
+      "start": 726,
+      "end": 1085,
+      "line": 6,
+      "text": "Na tela 25, as dez contagens explicitadas no artigo coincidem, enquanto os dois valores 40 da baseline em k=10 são complementos confirmados nos relatórios preservados, não transcrições literais da publicação.\nNa tela 24, a especificação de média de F1 por descrição e componente top-1 correto é detalhamento do avaliador, não formulação explícita da tabela 2.",
+      "source": "F0005",
+      "target": "F0006",
+      "boundary": "sentence"
+    },
+    {
+      "id": "P0003",
+      "kind": "paragraph",
+      "start": 1087,
+      "end": 1440,
+      "line": 9,
+      "text": "A tela 19 contém os valores corretos de k=5,10,15 e K=3, mas agrupa limite variável e limite fixo com apresentação equivalente no mesmo painel, exigindo desambiguação pela fala.\nA tela 20 apresenta Candidate Recall@k e Hit@3, mas não prepara F1, Hit de roteamento e os indicadores de saídas vazias, chamadas, tokens e razão apresentados nas telas 23–27."
+    },
+    {
+      "id": "F0007",
+      "kind": "sentence",
+      "start": 1087,
+      "end": 1264,
+      "line": 9,
+      "text": "A tela 19 contém os valores corretos de k=5,10,15 e K=3, mas agrupa limite variável e limite fixo com apresentação equivalente no mesmo painel, exigindo desambiguação pela fala.",
+      "parent": "P0003"
+    },
+    {
+      "id": "F0008",
+      "kind": "sentence",
+      "start": 1265,
+      "end": 1440,
+      "line": 10,
+      "text": "A tela 20 apresenta Candidate Recall@k e Hit@3, mas não prepara F1, Hit de roteamento e os indicadores de saídas vazias, chamadas, tokens e razão apresentados nas telas 23–27.",
+      "parent": "P0003"
+    },
+    {
+      "id": "T0005",
+      "kind": "transition",
+      "start": 1087,
+      "end": 1440,
+      "line": 9,
+      "text": "A tela 19 contém os valores corretos de k=5,10,15 e K=3, mas agrupa limite variável e limite fixo com apresentação equivalente no mesmo painel, exigindo desambiguação pela fala.\nA tela 20 apresenta Candidate Recall@k e Hit@3, mas não prepara F1, Hit de roteamento e os indicadores de saídas vazias, chamadas, tokens e razão apresentados nas telas 23–27.",
+      "source": "F0007",
+      "target": "F0008",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0006",
+      "kind": "transition",
+      "start": 0,
+      "end": 1085,
+      "line": 1,
+      "text": "Os seis pares de Hit@3 e Candidate Recall@k exibidos nas telas 21/22 correspondem à tabela 1 do artigo ENIAC, sem troca de modelo, limite de candidatos ou coluna.\nNas telas 23/24, os valores por etapa e os denominadores 354, 348 e 325 correspondem à tabela 2; as médias de chamadas 1 / 6,31 / 6,35 e os 24 campos de tokens, razão e diferença de Hit da tela 27 correspondem à seção 5.3 e à tabela 3.\nAs contagens 342/292 e 345/294 dos destaques 21/22 são derivações compatíveis com os percentuais publicados e 354 descrições, não contagens explicitadas na tabela 1.\n\nNa tela 22, o painel mostra 345 versus 294 e depois “Δ = 3”, mas 345−294=51 e 345−342=3; o 342 não aparece nesse painel, deixando o referente do delta ambíguo.\nNa tela 25, as dez contagens explicitadas no artigo coincidem, enquanto os dois valores 40 da baseline em k=10 são complementos confirmados nos relatórios preservados, não transcrições literais da publicação.\nNa tela 24, a especificação de média de F1 por descrição e componente top-1 correto é detalhamento do avaliador, não formulação explícita da tabela 2.",
+      "source": "P0001",
+      "target": "P0002",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0007",
+      "kind": "transition",
+      "start": 566,
+      "end": 1440,
+      "line": 5,
+      "text": "Na tela 22, o painel mostra 345 versus 294 e depois “Δ = 3”, mas 345−294=51 e 345−342=3; o 342 não aparece nesse painel, deixando o referente do delta ambíguo.\nNa tela 25, as dez contagens explicitadas no artigo coincidem, enquanto os dois valores 40 da baseline em k=10 são complementos confirmados nos relatórios preservados, não transcrições literais da publicação.\nNa tela 24, a especificação de média de F1 por descrição e componente top-1 correto é detalhamento do avaliador, não formulação explícita da tabela 2.\n\nA tela 19 contém os valores corretos de k=5,10,15 e K=3, mas agrupa limite variável e limite fixo com apresentação equivalente no mesmo painel, exigindo desambiguação pela fala.\nA tela 20 apresenta Candidate Recall@k e Hit@3, mas não prepara F1, Hit de roteamento e os indicadores de saídas vazias, chamadas, tokens e razão apresentados nas telas 23–27.",
+      "source": "P0002",
+      "target": "P0003",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "D0001",
+      "kind": "document",
+      "start": 0,
+      "end": 1440,
+      "line": 1,
+      "text": "Os seis pares de Hit@3 e Candidate Recall@k exibidos nas telas 21/22 correspondem à tabela 1 do artigo ENIAC, sem troca de modelo, limite de candidatos ou coluna.\nNas telas 23/24, os valores por etapa e os denominadores 354, 348 e 325 correspondem à tabela 2; as médias de chamadas 1 / 6,31 / 6,35 e os 24 campos de tokens, razão e diferença de Hit da tela 27 correspondem à seção 5.3 e à tabela 3.\nAs contagens 342/292 e 345/294 dos destaques 21/22 são derivações compatíveis com os percentuais publicados e 354 descrições, não contagens explicitadas na tabela 1.\n\nNa tela 22, o painel mostra 345 versus 294 e depois “Δ = 3”, mas 345−294=51 e 345−342=3; o 342 não aparece nesse painel, deixando o referente do delta ambíguo.\nNa tela 25, as dez contagens explicitadas no artigo coincidem, enquanto os dois valores 40 da baseline em k=10 são complementos confirmados nos relatórios preservados, não transcrições literais da publicação.\nNa tela 24, a especificação de média de F1 por descrição e componente top-1 correto é detalhamento do avaliador, não formulação explícita da tabela 2.\n\nA tela 19 contém os valores corretos de k=5,10,15 e K=3, mas agrupa limite variável e limite fixo com apresentação equivalente no mesmo painel, exigindo desambiguação pela fala.\nA tela 20 apresenta Candidate Recall@k e Hit@3, mas não prepara F1, Hit de roteamento e os indicadores de saídas vazias, chamadas, tokens e razão apresentados nas telas 23–27.",
+      "scope": "fragment"
+    },
+    {
+      "id": "G0001",
+      "kind": "fragment",
+      "start": 0,
+      "end": 1440,
+      "line": 1,
+      "text": "Os seis pares de Hit@3 e Candidate Recall@k exibidos nas telas 21/22 correspondem à tabela 1 do artigo ENIAC, sem troca de modelo, limite de candidatos ou coluna.\nNas telas 23/24, os valores por etapa e os denominadores 354, 348 e 325 correspondem à tabela 2; as médias de chamadas 1 / 6,31 / 6,35 e os 24 campos de tokens, razão e diferença de Hit da tela 27 correspondem à seção 5.3 e à tabela 3.\nAs contagens 342/292 e 345/294 dos destaques 21/22 são derivações compatíveis com os percentuais publicados e 354 descrições, não contagens explicitadas na tabela 1.\n\nNa tela 22, o painel mostra 345 versus 294 e depois “Δ = 3”, mas 345−294=51 e 345−342=3; o 342 não aparece nesse painel, deixando o referente do delta ambíguo.\nNa tela 25, as dez contagens explicitadas no artigo coincidem, enquanto os dois valores 40 da baseline em k=10 são complementos confirmados nos relatórios preservados, não transcrições literais da publicação.\nNa tela 24, a especificação de média de F1 por descrição e componente top-1 correto é detalhamento do avaliador, não formulação explícita da tabela 2.\n\nA tela 19 contém os valores corretos de k=5,10,15 e K=3, mas agrupa limite variável e limite fixo com apresentação equivalente no mesmo painel, exigindo desambiguação pela fala.\nA tela 20 apresenta Candidate Recall@k e Hit@3, mas não prepara F1, Hit de roteamento e os indicadores de saídas vazias, chamadas, tokens e razão apresentados nas telas 23–27."
+    }
+  ],
+  "exclusions": [],
+  "risks": [],
+  "automatic_failures": []
+}

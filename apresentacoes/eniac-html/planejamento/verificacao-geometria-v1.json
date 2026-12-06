@@ -1,0 +1,2723 @@
+{
+  "state": "T01_ACTUAL_PDF_AND_CURRENT_RECEIPTS_CHECKED_NOT_DECK_APPROVAL",
+  "recorded_at": "2026-10-18T11:12:35.297Z",
+  "reviewer": "/root",
+  "selected_inputs": {
+    "version": "v6",
+    "expected_slides": 46,
+    "review_before_sha256": "22a4f4f64cb1e718a73cf9a1bf789031492785daa0612a83a083f12e76b18201"
+  },
+  "pdf": {
+    "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-draft.pdf",
+    "sha256": "7b65c43f5c63797b355c031a538c65adf0be1376e398fc5800a0c90bfca024d7"
+  },
+  "sources": {
+    "inventory": {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v6.json",
+      "sha256": "b357593297563d83cec6da99da03a477cdf1a5f9966c437479bb42db10d91cc8"
+    },
+    "browser": {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/navegador.json",
+      "sha256": "6a54dae7187e7a4f31a1f81d2d070e5520d9ad03021ad9d9cf88f2e3dab1ac74"
+    },
+    "export": {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-pdf.json",
+      "sha256": "ce64a36286df3f69e064274690967d8a5b3cf50395dff9e28697b2c950ec01ff"
+    },
+    "comparison": {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/comparacao-screen-print.json",
+      "sha256": "7f29119882f61fff9385ed82414e9842008328c44cab5cf2914c4415fd14ef0f"
+    },
+    "implementation": {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ferramentas/verificar-geometria-slides-v1.mjs",
+      "sha256": "374d7ef3c9c641e23248d70f6bd3c66f0e5f1ff2e5b3956b6cb56192e942854a"
+    }
+  },
+  "pages": [
+    {
+      "id": 1,
+      "title": "Knowledge Graph-Guided Entity Linking with LLMs for the Identification of Construction Cost Items",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 16,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-01.png",
+          "sha256": "0176f9ed838bb46e2241410f2f006a069c10baa44ed55857a11ff6a07916aa32"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-01.png",
+          "sha256": "6b039198a9282772b3a8ab0aec823054e523eb338301582a3bfb0c81f695db49"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "title": "Renato Ramos",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 12,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-02.png",
+          "sha256": "b3dcbf0499cd485f50b9a99618c3324b1b3c56140219477c76fea261670962a7"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-02.png",
+          "sha256": "8f402645e41b277b65877ca218c52f3ade152a9714a8733c108dc0ca1e065df2"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "title": "Do projeto ao orçamento",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 19,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-03.png",
+          "sha256": "d188e20c5872753b43320c8bee5498c4ceb794172b757ac6471df575157fbdda"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-03.png",
+          "sha256": "c52aa41380bdebd7106a5e90f7fba1631d4c7d971c2f7d4f34d3cb94c7082f26"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "title": "O alvo é um serviço, não apenas um material",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 13,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-04.png",
+          "sha256": "6ca326670581e546b4ff5ba6e3ace935f60dfd1b02b4dcc75a9205a75e3670eb"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-04.png",
+          "sha256": "b3273ecad42f02e7c6df4d15c2ad1ae1e3e8e24f8d75ea2b4a6d1b1af8739dea"
+        }
+      }
+    },
+    {
+      "id": 5,
+      "title": "O mesmo tubo, condições diferentes",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 20,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-05.png",
+          "sha256": "8f8cb334222c3f33a83c22d9fdc374d0b73744751842fbe610eaf91689333f11"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-05.png",
+          "sha256": "1ca65af3b85e224e75aa56a6f334106b0cd225b7e140d7c719e3f65a85053424"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "title": "Da descrição a entidades de um catálogo",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 14,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-06.png",
+          "sha256": "dff118493ead87d44332e6a324326dcbb7bd846dc6b59bf52cc456663d421ec6"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-06.png",
+          "sha256": "ec93aa34e8eec79a1667b59819bb56cf19113d4f97ec050913d668c4261312c6"
+        }
+      }
+    },
+    {
+      "id": 7,
+      "title": "Pergunta e contribuições",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 24,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-07.png",
+          "sha256": "9e57c8eaa8632e087ee12a503a91ba7d7ca58c3b7a32db835c201ddc45ecfefc"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-07.png",
+          "sha256": "14a69131a8c775eddc6a111f1157b7f2823a5d12d263f302b4461cb232d59489"
+        }
+      }
+    },
+    {
+      "id": 8,
+      "title": "Trabalhos com textos de custos",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 12,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-08.png",
+          "sha256": "f965e6f7f5744d89ea776ed2f441868a884b478f016c2c3369bc3426b5719829"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-08.png",
+          "sha256": "6d51362c7ded6fbcc77dbe0111522831cd1f788b60d1180821a450ee20674e49"
+        }
+      }
+    },
+    {
+      "id": 9,
+      "title": "Grafos e modelos de linguagem: para qual tarefa?",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 8,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-09.png",
+          "sha256": "ec25047acb0e966f8d60e166b108c875953e29a64d54b1139fcc84b1dfc4df03"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-09.png",
+          "sha256": "c65db7d48befe56ed491caf71a3558a1bf31c6c7a6bfd3afc34420b945d6d657"
+        }
+      }
+    },
+    {
+      "id": 10,
+      "title": "Duas camadas conectadas",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 8,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-10.png",
+          "sha256": "c579bd535cbca9d54b5dc7e2eb80c0bfc9247d0a81097d1990970ed68d8ff9ce"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-10.png",
+          "sha256": "0d5eb56e086b482098b7964f2b52ca97e2047184c4e90131609343aa1c3e6af5"
+        }
+      }
+    },
+    {
+      "id": 11,
+      "title": "A ontologia organiza o que será consultado",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 24,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-11.png",
+          "sha256": "f0643f8bf6d7d7031017c9fc7f2baefa28a48f7f9ea208d557217c0eb40b25b0"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-11.png",
+          "sha256": "768fc722d17309dc4c0c8279c06be4ea6b3dc654e7ceb43c584f0a0243088a9d"
+        }
+      }
+    },
+    {
+      "id": 12,
+      "title": "Um serviço concreto no grafo",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 24,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-12.png",
+          "sha256": "fd1781f270cb7a1cfa7040faecfc8f37903e68e56f5b0b619ba66e4724f71f66"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-12.png",
+          "sha256": "0d4549cae8ef857d0bd05a9c3bd9158c87260e3c3caa11bc053a95180788d31c"
+        }
+      }
+    },
+    {
+      "id": 13,
+      "title": "Ler o caminho ativo na documentação",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 12,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-13.png",
+          "sha256": "3850ede05158b13e611484c982cd3d00a6f613ee53a5fc35fb3234f192a61beb"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-13.png",
+          "sha256": "679bdc593d0f359c3cce395a3136b188255ee666482dd36669d75f780d98651a"
+        }
+      }
+    },
+    {
+      "id": 14,
+      "title": "Do caminho extraído às entidades e relações",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 78,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-14.png",
+          "sha256": "8ac914fe6032e56209134fd55476a5e10fd3dbacc11120ed67ec9881ff1746b7"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-14.png",
+          "sha256": "8d3f6110772fd622f86c40f4250f1360b31ba15d963aff8c674b0cb0834302e5"
+        }
+      }
+    },
+    {
+      "id": 15,
+      "title": "O recorte do grafo avaliado",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 26,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-15.png",
+          "sha256": "2ad2f3365879d7cea776d2d2b90f6cbcfdfede7b5fad8095b11868c06f69ca8b"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-15.png",
+          "sha256": "37670a022c3f7d7a695d76c2566434d7b9e8975546db5f61b8e7f4701e1708a2"
+        }
+      }
+    },
+    {
+      "id": 16,
+      "title": "Da linha da planilha à descrição de entrada",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 30,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-16.png",
+          "sha256": "fbf70c02c2de1664aaf86ec92ab33068d40c07bf46d1ef1e346497f3605830ee"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-16.png",
+          "sha256": "3d4a343cee2e04dc413116aa4d55af6557b9b22905b750f7d9d60615cdcdccd7"
+        }
+      }
+    },
+    {
+      "id": 17,
+      "title": "O grafo oferece opções em cada decisão",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 28,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-17.png",
+          "sha256": "d27d6ec5f8047424103e0bbd0bdad4f4dfd5ecb40468b681e9727018260aa43f"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-17.png",
+          "sha256": "73faea0dbde72344f920dcafd79ece7a02632f286b2204b0296ae9b2003eed3f"
+        }
+      }
+    },
+    {
+      "id": 18,
+      "title": "Uma família preserva componentes originais distintos",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 10,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-18.png",
+          "sha256": "26cb4cad1eea957bc950e9e95720326e75f0663a995bbd6da36ab3826bd14681"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-18.png",
+          "sha256": "b0033d96d062642f7386a0390bdf19bafd8e70798776219cbec0a47a8e0834ed"
+        }
+      }
+    },
+    {
+      "id": 19,
+      "title": "Atributos: contexto do ramo e saída do modelo",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 31,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-19.png",
+          "sha256": "ce65e6b7d8f62d9b2e17873d47a0c3bad6e4c8542e7e7f2a620e369b244531cf"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-19.png",
+          "sha256": "2833fd77fe65cc2039659eeac40044e05dfa154032d8e467f8c4a8ab3bcc420c"
+        }
+      }
+    },
+    {
+      "id": 20,
+      "title": "Filtros estruturais e coincidências não são a mesma coisa",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 45,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-20.png",
+          "sha256": "4a080918ee349a6e028823cca0482e8a079edd5e88ee55287fd32adbd4788e7b"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-20.png",
+          "sha256": "1689df0004c70bd317ca3c768dbf62bb57aa9f8e1af7329dea8beb7404443f25"
+        }
+      }
+    },
+    {
+      "id": 21,
+      "title": "Selecionar da lista: instrução e verificação",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 14,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-21.png",
+          "sha256": "956f5a1c3940d3418ac65bcb5de2d3b16fa6cace9bcfeb5119772e42c493be08"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-21.png",
+          "sha256": "d4a1e954f18b0efb52c0791634ce2f70f4403fabdb37623ff10c26d78a4f2dc1"
+        }
+      }
+    },
+    {
+      "id": 22,
+      "title": "O percurso completo do exemplo",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 52,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-22.png",
+          "sha256": "48064787c9c43930d124051576acdefc64212d0c0a22a83bb0d51c0ba658bb6f"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-22.png",
+          "sha256": "96dd11d2be9f9d1557f2501daaf4595d063bae9f16d4747cb417aee2cae06ab6"
+        }
+      }
+    },
+    {
+      "id": 23,
+      "title": "O comparador indexa descrições e metadados",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 16,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-23.png",
+          "sha256": "244988ded15428614ae12e92aa7a9e2c6f8515e06e9bbe66a7d5df8da18b7e7b"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-23.png",
+          "sha256": "fc94a03e34a6d1846778351138610bdbc6820526a197438c15f38d1f9a1b7d3a"
+        }
+      }
+    },
+    {
+      "id": 24,
+      "title": "Texto, embeddings e similaridade",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 37,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-24.png",
+          "sha256": "17fa9282e0588e5b71148d595945eabedd3e4230ada7605884128951101160d9"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-24.png",
+          "sha256": "70a0ae97e518080263d41d7337d695a75af931df9f6c202477d26cbd4007445d"
+        }
+      }
+    },
+    {
+      "id": 25,
+      "title": "Busca lexical: dos termos aos pesos",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 39,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-25.png",
+          "sha256": "8699930f6ce1372464dc731e49010c8a28a2062eb4ad31b5e763aa6f31d6afd9"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-25.png",
+          "sha256": "88992ab5ab4006fd5d9182c18c801b0967e121db541cbfc64e3b557e9019b2fc"
+        }
+      }
+    },
+    {
+      "id": 26,
+      "title": "Combinar posições, depois desambiguar",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 36,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-26.png",
+          "sha256": "67989b55ff0abd9b511e316a9561ee2593a595adb85f803b5d889528d5e22d6b"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-26.png",
+          "sha256": "1547082657bc3f1b3aa950ca2878e36a26e175fc8325aab9f024a089b74bc78c"
+        }
+      }
+    },
+    {
+      "id": 27,
+      "title": "Das planilhas ao benchmark",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 21,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-27.png",
+          "sha256": "42a31215af8e9b9233bc2f763cdbf242e0741fd621af5829158ad462ebbe6762"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-27.png",
+          "sha256": "35c0f64fe22670165636a504a562027513a75046ef900cc3af1d1e343c8516b7"
+        }
+      }
+    },
+    {
+      "id": 28,
+      "title": "A referência é um conjunto de códigos aceitáveis",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 20,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-28.png",
+          "sha256": "dccf4209d97f70f18eb7f79f71547151123d6d946b7599c0957424e3174c4c54"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-28.png",
+          "sha256": "e61a0e86217c858246f6c10f57aa5a28e8283cb212e6aee13e77b6a32874efb6"
+        }
+      }
+    },
+    {
+      "id": 29,
+      "title": "O protocolo distingue k de K",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 21,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-29.png",
+          "sha256": "27915f676c564f74bd7f9229796517f11a0444e30f675e1361d7704752319601"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-29.png",
+          "sha256": "9ce92934a1110c64c0ae079b7c9acf677d52bd27f53420cb4f3894cc8cacb408"
+        }
+      }
+    },
+    {
+      "id": 30,
+      "title": "Recuperar um alvo não é o mesmo que selecioná-lo",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 14,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-30.png",
+          "sha256": "57e13ababe5d819aed2d17bb6e94d5923bb4556cf2e0710073a84668d2a25d64"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-30.png",
+          "sha256": "b79d6544e7e9bd9212d7cec8a4329fbfcaa82512c9b2e3d48cbe1eaa965f495c"
+        }
+      }
+    },
+    {
+      "id": 31,
+      "title": "Como avaliamos os conjuntos de decisões",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 16,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-31.png",
+          "sha256": "e4ae3c12f315ed7ff409c0873d101e590352b413d3b45b5e27a8dc34f5a070a7"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-31.png",
+          "sha256": "9905b86bfa975b85b3cc32183c61ef72a2356e14efcb23522b59915c497a0ba0"
+        }
+      }
+    },
+    {
+      "id": 32,
+      "title": "Hit@3 maior nos seis pares observados",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 22,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-32.png",
+          "sha256": "6f4dbcf0f1350f6bf79f62b214d755748c277e196faa8cb99e5d2ec9d2708f4e"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-32.png",
+          "sha256": "88ab51fe235264cedf5e0a5ab5be086fcf7fe33c1f660d831cf308c9d8004c1e"
+        }
+      }
+    },
+    {
+      "id": 33,
+      "title": "Alvos disponíveis na lista candidata",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 22,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-33.png",
+          "sha256": "96a71c53b73184bd311406c5ef7154e28af7aa0354c123ee310af0419d42bdf0"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-33.png",
+          "sha256": "4f70865b82451ca04989fb3ad01a1831aad557039abee97b327f1c522c117a91"
+        }
+      }
+    },
+    {
+      "id": 34,
+      "title": "Diagnóstico das decisões de roteamento",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 18,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-34.png",
+          "sha256": "661cff052be356f05153371a7ac67378a9e6b53ef5300d9a10a89869b6b72c02"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-34.png",
+          "sha256": "efd2ceecd6ef132bcc1b4ed4d59c04a2896e82cb4d5c367cdc1a0d6d3a3c983d"
+        }
+      }
+    },
+    {
+      "id": 35,
+      "title": "Atributos: medida e subconjuntos diferentes",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 22,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-35.png",
+          "sha256": "14be89cda8372eb4d440677702d6d10417b90978a26983ea95a4abcda4b9bdfe"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-35.png",
+          "sha256": "05cb3670d791bd1c93dab2dfb42e437991e0be461c419dcf6c5e1907abd888ca"
+        }
+      }
+    },
+    {
+      "id": 36,
+      "title": "Mais chamadas e tokens no caminho completo",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 135,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-36.png",
+          "sha256": "2a19a8d3a9e78b19581f9e07be404bf7b3160dfe2ed06cd7f75a404c4772ed39"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-36.png",
+          "sha256": "fc65b53bc50abdc3494d7e4bd4da98f94d3a5975e0390ced92b05940dcdead1b"
+        }
+      }
+    },
+    {
+      "id": 37,
+      "title": "Menos saídas vazias não significa rejeição correta",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 31,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-37.png",
+          "sha256": "1c3a6d7306c14ac5c517ecd183ae808d2eb2feba8a262903f6e5cceb39da75f9"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-37.png",
+          "sha256": "6a52562772364f15d757c94cff897e81b7b3a612e6cc95bd07381cac2ae83808"
+        }
+      }
+    },
+    {
+      "id": 38,
+      "title": "O trace ajuda a localizar onde o alvo se perde",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 37,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-38.png",
+          "sha256": "fc5f834d7ce16a2ab829ff7cab60082d7673823cd36ec87cd13c411758ada543"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-38.png",
+          "sha256": "a88ea0196737214ddf0cb9bb651c974ab6cee497d46ddb747b96b43792c5389a"
+        }
+      }
+    },
+    {
+      "id": 39,
+      "title": "O que esta avaliação não demonstra",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 26,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-39.png",
+          "sha256": "69ccdcf31f75030183180f52d8a684c704ffba6d7f7f0a99571a35119b96e5f1"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-39.png",
+          "sha256": "415e98e59faca592a423b5b13a26d94f5f95d2e17e1ee6c2c995cbc0eb5925ef"
+        }
+      }
+    },
+    {
+      "id": 40,
+      "title": "Próximas investigações",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 26,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-40.png",
+          "sha256": "3a47f1cf2560d74bc0e4ca20636f800b6026d0481e464f4cce4b7cca9c2dbfdb"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-40.png",
+          "sha256": "d219fad87e830705520c021727904bfe75e7ff5ea91bccbf6a2308c5c57fc113"
+        }
+      }
+    },
+    {
+      "id": 41,
+      "title": "Representação explícita, uso operacional, evidência",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 10,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-41.png",
+          "sha256": "b35a0473a17294eaad09af993d9e318b54662dcca0505307ed5131863ba80243"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-41.png",
+          "sha256": "733b358f85420ae42a54a1728bd57fd81b34716bebfc3d2cb4440a5bab983509"
+        }
+      }
+    },
+    {
+      "id": 42,
+      "title": "Knowledge Graph-Guided Entity Linking with LLMs for the Identification of Construction Cost Items",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 16,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-42.png",
+          "sha256": "0176f9ed838bb46e2241410f2f006a069c10baa44ed55857a11ff6a07916aa32"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-42.png",
+          "sha256": "6b039198a9282772b3a8ab0aec823054e523eb338301582a3bfb0c81f695db49"
+        }
+      }
+    },
+    {
+      "id": 43,
+      "title": "Referências: domínio e vinculação",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 68,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-43.png",
+          "sha256": "fd6ad87a1d1b6c7b65a849088839b77cbbb4ea3bcdf4cca203e8677750e39c37"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-43.png",
+          "sha256": "db20540edca0250be7bbaf9f5fed0b6132bf53632ddb89574ba9e133dec95684"
+        }
+      }
+    },
+    {
+      "id": 44,
+      "title": "Referências: trabalhos relacionados",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 50,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-44.png",
+          "sha256": "2c27b6575394f67d9188bc25ce6bb153c0c4e4195ce980cd247b32147fb9c511"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-44.png",
+          "sha256": "e98f98f7e72b611c1fe9da8d6d5c82ed163956bf5b77dd7a84b92e4fc8e24141"
+        }
+      }
+    },
+    {
+      "id": 45,
+      "title": "Referências: representação",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 35,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-45.png",
+          "sha256": "cafab9b01094e998101e35702bc617e597fff4531d688eab3c803cd364d62bc3"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-45.png",
+          "sha256": "366b05725d092c4bd46dbbcca7508c8d7bf30b1332e114fe2e9019ed55ddfe8c"
+        }
+      }
+    },
+    {
+      "id": 46,
+      "title": "Referências: recuperação e código",
+      "logical_canvas": {
+        "width": 1600,
+        "height": 900
+      },
+      "print_box": {
+        "width": 1280,
+        "height": 720
+      },
+      "actual_pdf": {
+        "media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "rotation": 0
+      },
+      "raster": {
+        "width": 1600,
+        "height": 900
+      },
+      "layout_topology_matches": true,
+      "blocking_geometry_budget_canvas_px": 2.25,
+      "strict_geometry_matches": false,
+      "smaller_diagnostics": 65,
+      "images": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-46.png",
+          "sha256": "4b5220865f1053b6aac8665f7e9e88bf6f0ff92cce5a4bc5eac7f5be423cdbc6"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-46.png",
+          "sha256": "46b227012dc4323fe065afe15d03dd8f530b0accb78efd87a37136e2f50d760e"
+        }
+      }
+    }
+  ],
+  "frozen_inputs": [
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v6.json",
+      "sha256": "b357593297563d83cec6da99da03a477cdf1a5f9966c437479bb42db10d91cc8"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/navegador.json",
+      "sha256": "6a54dae7187e7a4f31a1f81d2d070e5520d9ad03021ad9d9cf88f2e3dab1ac74"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-pdf.json",
+      "sha256": "ce64a36286df3f69e064274690967d8a5b3cf50395dff9e28697b2c950ec01ff"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/comparacao-screen-print.json",
+      "sha256": "7f29119882f61fff9385ed82414e9842008328c44cab5cf2914c4415fd14ef0f"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ferramentas/verificar-geometria-slides-v1.mjs",
+      "sha256": "374d7ef3c9c641e23248d70f6bd3c66f0e5f1ff2e5b3956b6cb56192e942854a"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/.agents/skills/create-html-slides/SKILL.md",
+      "sha256": "79524df2ee2e469f903fcfd19dd1f070ffe1c5ac01e5d84c01f40d76f2c788c3"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/.agents/skills/create-html-slides/references/review-criteria.json",
+      "sha256": "7bd23eed9972cd2f6ea601a49b005474aee532562fafef6e222c04194a3bafac"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/.agents/skills/create-html-slides/references/review-protocol.md",
+      "sha256": "9674de49a59e9725560855e431f0cf21becf1b8b6dc860f78b3746633d20a2af"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/.agents/skills/create-html-slides/scripts/review_slides.py",
+      "sha256": "c18b435014e7ac616f50d109c8f10697963b05d0dd9ebc220e4a4fd9b8f31413"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/.agents/skills/create-html-slides/tests/test_review_slides.py",
+      "sha256": "19de3aed7e69291a773ee1e28eaca9d6371970274b3b74b1ba87e0fb49e96880"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/dist/assets/Inter-LICENSE.txt",
+      "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/dist/assets/InterVariable.woff2",
+      "sha256": "693b77d4f32ee9b8bfc995589b5fad5e99adf2832738661f5402f9978429a8e3"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/dist/assets/bracis-2026.png",
+      "sha256": "d8eaaf0dca7b63fcf1e0515835462f3479b6a455e60972499eaa85719348609b"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/dist/assets/fapesc.png",
+      "sha256": "dbc076a756b51bc901f293b0fedb1bfc4ebda8bcab80f362c463ffedafdceda2"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/dist/assets/fonts/Inter-OFL.txt",
+      "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/dist/assets/fonts/JetBrains-Mono-OFL.txt",
+      "sha256": "403581b69dac5cff4079205e01c6b467e56af449ecbd7247693ddb1baafa005b"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/dist/assets/fonts/manifest.json",
+      "sha256": "c66fba7e8aaeea53e8184e22794439d6f9686ba92a80b510c45beeac42a83683"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/dist/assets/fonts/mono-400.ttf",
+      "sha256": "97dad9bd1d6bd16ea4903ed5b82bb3a9ac60a7b7981584a8458d215149730ef3"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/dist/assets/fonts/mono-500.ttf",
+      "sha256": "24922333ac2b02ee7158cc5f7ec0b9a79b726631269b310d062b2a4b6449e6c5"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/dist/assets/fonts/mono-600.ttf",
+      "sha256": "84df7a31b89b6873cc5c42977dfbfc2c96b6c387e30470c9932db64654f9818b"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/dist/assets/fonts/mono-650.ttf",
+      "sha256": "6d0dd0a737c5e574723231a3aa7b181d24634df74220c4b31f2f50c3be6e45f8"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/dist/assets/fonts/mono-700.ttf",
+      "sha256": "eee215e8e5e096741eb4a36c51d906bea8864702fa81bb20dfcc71ab4cd66e0b"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/dist/assets/fonts/mono-750.ttf",
+      "sha256": "22c7f84cf301473f3ba31c41f23e4020d6f6451a8904a679e3fd101d241012d3"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/dist/assets/fonts/mono-greek-400.ttf",
+      "sha256": "6a7bceb4bb9dab71acc570624b54f23d54a8da020f5c00ccf1dbee2379fe51f3"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/dist/assets/fonts/mono-greek-500.ttf",
+      "sha256": "ebd57dbc3c6d438c22450503bffd1c69537ee38f6bba9712ce4c7a2428796534"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/dist/assets/fonts/mono-greek-600.ttf",
+      "sha256": "dc061001b2b932990877e4cafd4ce6c5c20f767dd690d73aa377730253e78fe2"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/dist/assets/fonts/mono-greek-650.ttf",
+      "sha256": "d99a58bedcba5887fbfea38e0b2bad349e1f53978489a777f89873a2c78153fc"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/dist/assets/fonts/mono-greek-700.ttf",
+      "sha256": "52b7ec0c3f1d56a307574bd342b4317a918e601f477784950cb0fd2cd9406a43"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/dist/assets/fonts/mono-greek-750.ttf",
+      "sha256": "0413d1f22ca5e2328e5a9e368143197cff88d03eb1365a1d9f0ba99a7529dd5d"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/dist/assets/fonts/sans-display-400.ttf",
+      "sha256": "4a07027ed9564b4afad9ab6dfe3a181d7c3b0e3dfc7db067249ad101e34ccb10"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/dist/assets/fonts/sans-display-500.ttf",
+      "sha256": "1da564d3c95b4eae836bc19069a975566b039b6c44712fa8578c2c3704cf10e8"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/dist/assets/fonts/sans-display-600.ttf",
+      "sha256": "b857292d94fc588f85ed69c937e7f5aa96fbfe23e97587e1f064b1da121d087a"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/dist/assets/fonts/sans-display-650.ttf",
+      "sha256": "634bc148e296fa9ddb159ae3f218f314a88ae1341d7c0a9df6a6e89fa324f70d"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/dist/assets/fonts/sans-display-700.ttf",
+      "sha256": "a022785b358d8aced8071140668467f933b1ab0e9538b1bb8b1c665b1227bfa8"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/dist/assets/fonts/sans-display-750.ttf",
+      "sha256": "731974784c6b5ecf7fe32ec104d889a03c4bce9369a6cabd9add524b2532ff75"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/dist/assets/fonts/sans-text-400.ttf",
+      "sha256": "89a2a8f4c01be4008fcabe637687f1e20362b7bc743bcd00242a8f8c0b90996d"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/dist/assets/fonts/sans-text-500.ttf",
+      "sha256": "1ec1047703cadf6ce52edd9113ea3f9a71e42888c9b67a062e4eeccd70117732"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/dist/assets/fonts/sans-text-600.ttf",
+      "sha256": "9b17fb889d0cfbc06aa29dc1ea5ed5cb30ad2cb267f907b1628123c07333a199"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/dist/assets/fonts/sans-text-650.ttf",
+      "sha256": "c297e8c9594409d05b76cf7171aa8aac4e4f9757fc8f249cf13dfe589df9f8c0"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/dist/assets/fonts/sans-text-700.ttf",
+      "sha256": "e67e23362dc6f66cd0d19c88576230418d58b2cd4b8d8d36f6aa958b7dcb9cc2"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/dist/assets/fonts/sans-text-750.ttf",
+      "sha256": "e7e9715bdd5f6faa6eacfb4b60d363bd2fd1c95cc07a9271ef75049de59d78fe"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/dist/assets/index-CrpLZiwc.js",
+      "sha256": "3aaeccef03bb319875dcd328f688b44e8c445a1a4c6acb6ab37806db97c7aacf"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/dist/assets/index-DpTh96o9.css",
+      "sha256": "810736790a8916bdbba6150302f8d96cf74cb95993d88479aff3c535b5d108fd"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/dist/assets/ine.png",
+      "sha256": "5fa439a4caea45d30875e6fef26151d0334727b950cdcfe0f760a2d173643856"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/dist/assets/jetbrains-mono-cyrillic-wght-normal-D73BlboJ.woff2",
+      "sha256": "d274604c40757f98f07df623a8b8fb5194508a6fa4f5413a7a107f09e3b7452a"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/dist/assets/jetbrains-mono-greek-wght-normal-Bw9x6K1M.woff2",
+      "sha256": "ee863198077f3093ffa81c072581cc4bd608a04e60a8a9c0b846396ce4f14109"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/dist/assets/jetbrains-mono-latin-ext-wght-normal-DBQx-q_a.woff2",
+      "sha256": "79bfdab9ba467e26eea4122e6f2567e188dd8a09a8c730d501fc487c4ab99c6e"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/dist/assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2",
+      "sha256": "18be452724bfdc236c074ca94a249a7f41a86752c7d04ab258ce9ed5651f6a7e"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/dist/assets/jetbrains-mono-vietnamese-wght-normal-Bt-aOZkq.woff2",
+      "sha256": "2288795da89dd97e648954b96e22b4501bd85dfc453264460b252f888b582ca2"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/dist/assets/renato-ramos.jpg",
+      "sha256": "c045c4c222674c2ca841bea84d2506076439dc1f4e27dde96e390824b6a0a9fa"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/dist/assets/repositorio-qr.svg",
+      "sha256": "58a13e8add519855495aef6651b1449fe5d891fe78b91f8053268547ac22ab03"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/dist/assets/uc-chile.jpg",
+      "sha256": "27fe612e9d721866bad3d4c29e9a8af8ebd3888c56bcb93794f707c08211c730"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/dist/assets/ufsc.svg",
+      "sha256": "b3837bb755c056633ce510064c652d275733b729e15d063c866f32fb776d248f"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/dist/index.html",
+      "sha256": "db2ee003a8a759fdd0aa67dbe11e56c310b386d9dbd00151728ca97309cf7e9a"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/index.html",
+      "sha256": "0159c9ddcbc0082adfa6826d060db4e495583a2035d3a6bc51d6511127111038"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/package-lock.json",
+      "sha256": "324c12919c302844cf3f35ec0abb198b4742e759a623969608a00de789b2cc63"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/package.json",
+      "sha256": "40e38bc2462f8daa6e4bb830287992db92f45faf7316aeb66cb1a1b2c3fc9cca"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+      "sha256": "667c3271c673042e8caefb926485ed45e4053098f7f0ff04f2a9ccf150f66203"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ferramentas/iniciar-revisao-slides-v1.py",
+      "sha256": "45c5ac816e1a6793605fc0ab52490a4884acd514a8101609362b24cd2b0a6904"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/public/assets/Inter-LICENSE.txt",
+      "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/public/assets/InterVariable.woff2",
+      "sha256": "693b77d4f32ee9b8bfc995589b5fad5e99adf2832738661f5402f9978429a8e3"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/public/assets/bracis-2026.png",
+      "sha256": "d8eaaf0dca7b63fcf1e0515835462f3479b6a455e60972499eaa85719348609b"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/public/assets/fapesc.png",
+      "sha256": "dbc076a756b51bc901f293b0fedb1bfc4ebda8bcab80f362c463ffedafdceda2"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/public/assets/fonts/Inter-OFL.txt",
+      "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/public/assets/fonts/JetBrains-Mono-OFL.txt",
+      "sha256": "403581b69dac5cff4079205e01c6b467e56af449ecbd7247693ddb1baafa005b"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/public/assets/fonts/manifest.json",
+      "sha256": "c66fba7e8aaeea53e8184e22794439d6f9686ba92a80b510c45beeac42a83683"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/public/assets/fonts/mono-400.ttf",
+      "sha256": "97dad9bd1d6bd16ea4903ed5b82bb3a9ac60a7b7981584a8458d215149730ef3"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/public/assets/fonts/mono-500.ttf",
+      "sha256": "24922333ac2b02ee7158cc5f7ec0b9a79b726631269b310d062b2a4b6449e6c5"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/public/assets/fonts/mono-600.ttf",
+      "sha256": "84df7a31b89b6873cc5c42977dfbfc2c96b6c387e30470c9932db64654f9818b"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/public/assets/fonts/mono-650.ttf",
+      "sha256": "6d0dd0a737c5e574723231a3aa7b181d24634df74220c4b31f2f50c3be6e45f8"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/public/assets/fonts/mono-700.ttf",
+      "sha256": "eee215e8e5e096741eb4a36c51d906bea8864702fa81bb20dfcc71ab4cd66e0b"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/public/assets/fonts/mono-750.ttf",
+      "sha256": "22c7f84cf301473f3ba31c41f23e4020d6f6451a8904a679e3fd101d241012d3"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/public/assets/fonts/mono-greek-400.ttf",
+      "sha256": "6a7bceb4bb9dab71acc570624b54f23d54a8da020f5c00ccf1dbee2379fe51f3"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/public/assets/fonts/mono-greek-500.ttf",
+      "sha256": "ebd57dbc3c6d438c22450503bffd1c69537ee38f6bba9712ce4c7a2428796534"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/public/assets/fonts/mono-greek-600.ttf",
+      "sha256": "dc061001b2b932990877e4cafd4ce6c5c20f767dd690d73aa377730253e78fe2"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/public/assets/fonts/mono-greek-650.ttf",
+      "sha256": "d99a58bedcba5887fbfea38e0b2bad349e1f53978489a777f89873a2c78153fc"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/public/assets/fonts/mono-greek-700.ttf",
+      "sha256": "52b7ec0c3f1d56a307574bd342b4317a918e601f477784950cb0fd2cd9406a43"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/public/assets/fonts/mono-greek-750.ttf",
+      "sha256": "0413d1f22ca5e2328e5a9e368143197cff88d03eb1365a1d9f0ba99a7529dd5d"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/public/assets/fonts/sans-display-400.ttf",
+      "sha256": "4a07027ed9564b4afad9ab6dfe3a181d7c3b0e3dfc7db067249ad101e34ccb10"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/public/assets/fonts/sans-display-500.ttf",
+      "sha256": "1da564d3c95b4eae836bc19069a975566b039b6c44712fa8578c2c3704cf10e8"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/public/assets/fonts/sans-display-600.ttf",
+      "sha256": "b857292d94fc588f85ed69c937e7f5aa96fbfe23e97587e1f064b1da121d087a"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/public/assets/fonts/sans-display-650.ttf",
+      "sha256": "634bc148e296fa9ddb159ae3f218f314a88ae1341d7c0a9df6a6e89fa324f70d"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/public/assets/fonts/sans-display-700.ttf",
+      "sha256": "a022785b358d8aced8071140668467f933b1ab0e9538b1bb8b1c665b1227bfa8"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/public/assets/fonts/sans-display-750.ttf",
+      "sha256": "731974784c6b5ecf7fe32ec104d889a03c4bce9369a6cabd9add524b2532ff75"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/public/assets/fonts/sans-text-400.ttf",
+      "sha256": "89a2a8f4c01be4008fcabe637687f1e20362b7bc743bcd00242a8f8c0b90996d"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/public/assets/fonts/sans-text-500.ttf",
+      "sha256": "1ec1047703cadf6ce52edd9113ea3f9a71e42888c9b67a062e4eeccd70117732"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/public/assets/fonts/sans-text-600.ttf",
+      "sha256": "9b17fb889d0cfbc06aa29dc1ea5ed5cb30ad2cb267f907b1628123c07333a199"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/public/assets/fonts/sans-text-650.ttf",
+      "sha256": "c297e8c9594409d05b76cf7171aa8aac4e4f9757fc8f249cf13dfe589df9f8c0"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/public/assets/fonts/sans-text-700.ttf",
+      "sha256": "e67e23362dc6f66cd0d19c88576230418d58b2cd4b8d8d36f6aa958b7dcb9cc2"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/public/assets/fonts/sans-text-750.ttf",
+      "sha256": "e7e9715bdd5f6faa6eacfb4b60d363bd2fd1c95cc07a9271ef75049de59d78fe"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/public/assets/ine.png",
+      "sha256": "5fa439a4caea45d30875e6fef26151d0334727b950cdcfe0f760a2d173643856"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/public/assets/renato-ramos.jpg",
+      "sha256": "c045c4c222674c2ca841bea84d2506076439dc1f4e27dde96e390824b6a0a9fa"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/public/assets/repositorio-qr.svg",
+      "sha256": "58a13e8add519855495aef6651b1449fe5d891fe78b91f8053268547ac22ab03"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/public/assets/uc-chile.jpg",
+      "sha256": "27fe612e9d721866bad3d4c29e9a8af8ebd3888c56bcb93794f707c08211c730"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/public/assets/ufsc.svg",
+      "sha256": "b3837bb755c056633ce510064c652d275733b729e15d063c866f32fb776d248f"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/scripts/acquire-assets.mjs",
+      "sha256": "3cbaee7643322cf9c5c81f7c522c8e05cd0a87b574ef0213a35d27c76bfb4110"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/scripts/browser.mjs",
+      "sha256": "2649d729af51d31ebabe63c74d37c1b2f697a6e627fe1e1c9d3999ae8597ec99"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/scripts/check-browser.mjs",
+      "sha256": "89bc5ad8a9aeee64ca5b6c3c36e6cd16c92dc21e87a1559dbff020bf44c76dee"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/scripts/check-print-layout.mjs",
+      "sha256": "bdd24d83c7a1c994fff0e40b0c60acd74e8f9702a5708f0537fee75af96e9fb8"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/scripts/compile-deck.mjs",
+      "sha256": "c143f1ba1f8e90280c9120b42f0ba93b541f0ceb8aefa2c733029eb645ca88e2"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/scripts/configure-scientific-review.mjs",
+      "sha256": "39b18244c366a1fd0ccffecc5dc1f03d37126c7e6f20dc8368498782b5752403"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/scripts/export-pdf.mjs",
+      "sha256": "7f8bda898ff021da9903440681df5c96f666c9a5807ff6629ed41c4198f2420e"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/scripts/import-source.mjs",
+      "sha256": "77f3d783c14f1b01004c7311f530a9f159dac3f833aca4d69b96e467a7332796"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/scripts/layout-checks.mjs",
+      "sha256": "a627a48a2e9ae3c9a1c2df4d05994ab8fbda08a8c471bde299275c77049afe8a"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/scripts/prepare-audit-input.mjs",
+      "sha256": "63ccb35b37702943cec70806c560517674d2e819a669a6b86699bc1b747388f2"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/scripts/prepare-print-fonts.py",
+      "sha256": "e05cbdc10d5e51f4d9a88afccc40a2e8bbddd68593222647abf348bb6d0ad3ae"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/scripts/server.mjs",
+      "sha256": "91d8ec0155154829208ec2c52df792f0967472df4dbbe65c9d85a1b1f2845f88"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/App.tsx",
+      "sha256": "5a2af2823c6c959c22c3ee0cd121238461cf3fda8ea0b9e56ac131415fe322b3"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/RetrievalRepresentations.tsx",
+      "sha256": "fcadf2f25fd175bab67c32ab6e3dbfa8bc52be5c3dee10854bcb89b11909214d"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/SlideBody.tsx",
+      "sha256": "ef28db01f88bc8d491fed35fb3097fe38d77c1b8f67bc7d9196bc4451a88ee6d"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/SlideBodyMore.tsx",
+      "sha256": "4696cc376f58643970d0322723eb8c9d0293ad40ae4425ba05b82de0fd30dded"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/SlideView.tsx",
+      "sha256": "2fce0e2bb035f29b99e50f813b155e72b6e99566b9af070859078d29bc7ab836"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+      "sha256": "c0f4fd467fbdc39ae8a988fb5bed1b6eb651d35642aac0f35980c77badea697d"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/presentation-links.json",
+      "sha256": "ee4d171cf495d8768b1de1b0b8cec73b28c8f4fda1d81348c88141c4f014c902"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/results.json",
+      "sha256": "341df51c713987c1687b6c8395429782971451af9668d652413962b9b70cdd76"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/slides.json",
+      "sha256": "f73c0bf0bb96ddb6c8224b837f8f455b250a6befa9023e464d9956db18563c0e"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/diagrams.tsx",
+      "sha256": "e9e5322c2347fc800e724be531d5e08ad0cadbb175e615bce2c2d57426e30e08"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/illustrations.tsx",
+      "sha256": "f073d0ab463d914aa797d868a618aa9dadaba254e490e4b2951bc4bf35281cca"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/main.tsx",
+      "sha256": "1b63fb31e86dc3561348f30decbb09a14e1dd8710cd4753449c1641e2d488c02"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/navigation.d.mts",
+      "sha256": "3da2555bafeec7275cf7046e695f8b3368cad4b0b1ccefdf4833403416540f5e"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/navigation.mjs",
+      "sha256": "c5d7f1a047e97f5e1bf063b468c5fe16b1640b4cedec1733e22b9fcff77646bb"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/styles.css",
+      "sha256": "340805e004cfd051885075e4c9fe58b6b72d37ffe20d5ea0ea385e08352d2d1b"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/tsconfig.json",
+      "sha256": "9fc0df99d4c3dcd74e5de048097bdd43afef723fd243d3bbe0e8c0ade6eb919f"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/cientifica/extracao-material-v9.json",
+      "sha256": "2b1b674b9d57156fd94c91a504d6198a2ad1b2316d4dd29bcd2a7b19cf10838b"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/cientifica/material-composto-v9.md",
+      "sha256": "5308630392d79f380dbecf3c68ecdc102303f9d517b687237d267487cdb681bc"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/compilacao-conteudo.json",
+      "sha256": "fb25cecc44b6bb2bd26ac74d053e9d6ffa532f16d7b117a4fbcaf7ca530e3468"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-01.png",
+      "sha256": "6b039198a9282772b3a8ab0aec823054e523eb338301582a3bfb0c81f695db49"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-02.png",
+      "sha256": "8f402645e41b277b65877ca218c52f3ade152a9714a8733c108dc0ca1e065df2"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-03.png",
+      "sha256": "c52aa41380bdebd7106a5e90f7fba1631d4c7d971c2f7d4f34d3cb94c7082f26"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-04.png",
+      "sha256": "b3273ecad42f02e7c6df4d15c2ad1ae1e3e8e24f8d75ea2b4a6d1b1af8739dea"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-05.png",
+      "sha256": "1ca65af3b85e224e75aa56a6f334106b0cd225b7e140d7c719e3f65a85053424"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-06.png",
+      "sha256": "ec93aa34e8eec79a1667b59819bb56cf19113d4f97ec050913d668c4261312c6"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-07.png",
+      "sha256": "14a69131a8c775eddc6a111f1157b7f2823a5d12d263f302b4461cb232d59489"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-08.png",
+      "sha256": "6d51362c7ded6fbcc77dbe0111522831cd1f788b60d1180821a450ee20674e49"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-09.png",
+      "sha256": "c65db7d48befe56ed491caf71a3558a1bf31c6c7a6bfd3afc34420b945d6d657"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-10.png",
+      "sha256": "0d5eb56e086b482098b7964f2b52ca97e2047184c4e90131609343aa1c3e6af5"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-11.png",
+      "sha256": "768fc722d17309dc4c0c8279c06be4ea6b3dc654e7ceb43c584f0a0243088a9d"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-12.png",
+      "sha256": "0d4549cae8ef857d0bd05a9c3bd9158c87260e3c3caa11bc053a95180788d31c"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-13.png",
+      "sha256": "679bdc593d0f359c3cce395a3136b188255ee666482dd36669d75f780d98651a"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-14.png",
+      "sha256": "8d3f6110772fd622f86c40f4250f1360b31ba15d963aff8c674b0cb0834302e5"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-15.png",
+      "sha256": "37670a022c3f7d7a695d76c2566434d7b9e8975546db5f61b8e7f4701e1708a2"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-16.png",
+      "sha256": "3d4a343cee2e04dc413116aa4d55af6557b9b22905b750f7d9d60615cdcdccd7"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-17.png",
+      "sha256": "73faea0dbde72344f920dcafd79ece7a02632f286b2204b0296ae9b2003eed3f"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-18.png",
+      "sha256": "b0033d96d062642f7386a0390bdf19bafd8e70798776219cbec0a47a8e0834ed"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-19.png",
+      "sha256": "2833fd77fe65cc2039659eeac40044e05dfa154032d8e467f8c4a8ab3bcc420c"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-20.png",
+      "sha256": "1689df0004c70bd317ca3c768dbf62bb57aa9f8e1af7329dea8beb7404443f25"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-21.png",
+      "sha256": "d4a1e954f18b0efb52c0791634ce2f70f4403fabdb37623ff10c26d78a4f2dc1"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-22.png",
+      "sha256": "96dd11d2be9f9d1557f2501daaf4595d063bae9f16d4747cb417aee2cae06ab6"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-23.png",
+      "sha256": "fc94a03e34a6d1846778351138610bdbc6820526a197438c15f38d1f9a1b7d3a"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-24.png",
+      "sha256": "70a0ae97e518080263d41d7337d695a75af931df9f6c202477d26cbd4007445d"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-25.png",
+      "sha256": "88992ab5ab4006fd5d9182c18c801b0967e121db541cbfc64e3b557e9019b2fc"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-26.png",
+      "sha256": "1547082657bc3f1b3aa950ca2878e36a26e175fc8325aab9f024a089b74bc78c"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-27.png",
+      "sha256": "35c0f64fe22670165636a504a562027513a75046ef900cc3af1d1e343c8516b7"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-28.png",
+      "sha256": "e61a0e86217c858246f6c10f57aa5a28e8283cb212e6aee13e77b6a32874efb6"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-29.png",
+      "sha256": "9ce92934a1110c64c0ae079b7c9acf677d52bd27f53420cb4f3894cc8cacb408"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-30.png",
+      "sha256": "b79d6544e7e9bd9212d7cec8a4329fbfcaa82512c9b2e3d48cbe1eaa965f495c"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-31.png",
+      "sha256": "9905b86bfa975b85b3cc32183c61ef72a2356e14efcb23522b59915c497a0ba0"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-32.png",
+      "sha256": "88ab51fe235264cedf5e0a5ab5be086fcf7fe33c1f660d831cf308c9d8004c1e"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-33.png",
+      "sha256": "4f70865b82451ca04989fb3ad01a1831aad557039abee97b327f1c522c117a91"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-34.png",
+      "sha256": "efd2ceecd6ef132bcc1b4ed4d59c04a2896e82cb4d5c367cdc1a0d6d3a3c983d"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-35.png",
+      "sha256": "05cb3670d791bd1c93dab2dfb42e437991e0be461c419dcf6c5e1907abd888ca"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-36.png",
+      "sha256": "fc65b53bc50abdc3494d7e4bd4da98f94d3a5975e0390ced92b05940dcdead1b"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-37.png",
+      "sha256": "6a52562772364f15d757c94cff897e81b7b3a612e6cc95bd07381cac2ae83808"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-38.png",
+      "sha256": "a88ea0196737214ddf0cb9bb651c974ab6cee497d46ddb747b96b43792c5389a"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-39.png",
+      "sha256": "415e98e59faca592a423b5b13a26d94f5f95d2e17e1ee6c2c995cbc0eb5925ef"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-40.png",
+      "sha256": "d219fad87e830705520c021727904bfe75e7ff5ea91bccbf6a2308c5c57fc113"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-41.png",
+      "sha256": "733b358f85420ae42a54a1728bd57fd81b34716bebfc3d2cb4440a5bab983509"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-42.png",
+      "sha256": "6b039198a9282772b3a8ab0aec823054e523eb338301582a3bfb0c81f695db49"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-43.png",
+      "sha256": "db20540edca0250be7bbaf9f5fed0b6132bf53632ddb89574ba9e133dec95684"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-44.png",
+      "sha256": "e98f98f7e72b611c1fe9da8d6d5c82ed163956bf5b77dd7a84b92e4fc8e24141"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-45.png",
+      "sha256": "366b05725d092c4bd46dbbcca7508c8d7bf30b1332e114fe2e9019ed55ddfe8c"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-46.png",
+      "sha256": "46b227012dc4323fe065afe15d03dd8f530b0accb78efd87a37136e2f50d760e"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-01.png",
+      "sha256": "0176f9ed838bb46e2241410f2f006a069c10baa44ed55857a11ff6a07916aa32"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-02.png",
+      "sha256": "b3dcbf0499cd485f50b9a99618c3324b1b3c56140219477c76fea261670962a7"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-03.png",
+      "sha256": "d188e20c5872753b43320c8bee5498c4ceb794172b757ac6471df575157fbdda"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-04.png",
+      "sha256": "6ca326670581e546b4ff5ba6e3ace935f60dfd1b02b4dcc75a9205a75e3670eb"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-05.png",
+      "sha256": "8f8cb334222c3f33a83c22d9fdc374d0b73744751842fbe610eaf91689333f11"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-06.png",
+      "sha256": "dff118493ead87d44332e6a324326dcbb7bd846dc6b59bf52cc456663d421ec6"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-07.png",
+      "sha256": "9e57c8eaa8632e087ee12a503a91ba7d7ca58c3b7a32db835c201ddc45ecfefc"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-08.png",
+      "sha256": "f965e6f7f5744d89ea776ed2f441868a884b478f016c2c3369bc3426b5719829"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-09.png",
+      "sha256": "ec25047acb0e966f8d60e166b108c875953e29a64d54b1139fcc84b1dfc4df03"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-10.png",
+      "sha256": "c579bd535cbca9d54b5dc7e2eb80c0bfc9247d0a81097d1990970ed68d8ff9ce"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-11.png",
+      "sha256": "f0643f8bf6d7d7031017c9fc7f2baefa28a48f7f9ea208d557217c0eb40b25b0"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-12.png",
+      "sha256": "fd1781f270cb7a1cfa7040faecfc8f37903e68e56f5b0b619ba66e4724f71f66"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-13.png",
+      "sha256": "3850ede05158b13e611484c982cd3d00a6f613ee53a5fc35fb3234f192a61beb"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-14.png",
+      "sha256": "8ac914fe6032e56209134fd55476a5e10fd3dbacc11120ed67ec9881ff1746b7"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-15.png",
+      "sha256": "2ad2f3365879d7cea776d2d2b90f6cbcfdfede7b5fad8095b11868c06f69ca8b"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-16.png",
+      "sha256": "fbf70c02c2de1664aaf86ec92ab33068d40c07bf46d1ef1e346497f3605830ee"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-17.png",
+      "sha256": "d27d6ec5f8047424103e0bbd0bdad4f4dfd5ecb40468b681e9727018260aa43f"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-18.png",
+      "sha256": "26cb4cad1eea957bc950e9e95720326e75f0663a995bbd6da36ab3826bd14681"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-19.png",
+      "sha256": "ce65e6b7d8f62d9b2e17873d47a0c3bad6e4c8542e7e7f2a620e369b244531cf"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-20.png",
+      "sha256": "4a080918ee349a6e028823cca0482e8a079edd5e88ee55287fd32adbd4788e7b"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-21.png",
+      "sha256": "956f5a1c3940d3418ac65bcb5de2d3b16fa6cace9bcfeb5119772e42c493be08"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-22.png",
+      "sha256": "48064787c9c43930d124051576acdefc64212d0c0a22a83bb0d51c0ba658bb6f"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-23.png",
+      "sha256": "244988ded15428614ae12e92aa7a9e2c6f8515e06e9bbe66a7d5df8da18b7e7b"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-24.png",
+      "sha256": "17fa9282e0588e5b71148d595945eabedd3e4230ada7605884128951101160d9"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-25.png",
+      "sha256": "8699930f6ce1372464dc731e49010c8a28a2062eb4ad31b5e763aa6f31d6afd9"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-26.png",
+      "sha256": "67989b55ff0abd9b511e316a9561ee2593a595adb85f803b5d889528d5e22d6b"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-27.png",
+      "sha256": "42a31215af8e9b9233bc2f763cdbf242e0741fd621af5829158ad462ebbe6762"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-28.png",
+      "sha256": "dccf4209d97f70f18eb7f79f71547151123d6d946b7599c0957424e3174c4c54"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-29.png",
+      "sha256": "27915f676c564f74bd7f9229796517f11a0444e30f675e1361d7704752319601"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-30.png",
+      "sha256": "57e13ababe5d819aed2d17bb6e94d5923bb4556cf2e0710073a84668d2a25d64"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-31.png",
+      "sha256": "e4ae3c12f315ed7ff409c0873d101e590352b413d3b45b5e27a8dc34f5a070a7"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-32.png",
+      "sha256": "6f4dbcf0f1350f6bf79f62b214d755748c277e196faa8cb99e5d2ec9d2708f4e"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-33.png",
+      "sha256": "96a71c53b73184bd311406c5ef7154e28af7aa0354c123ee310af0419d42bdf0"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-34.png",
+      "sha256": "661cff052be356f05153371a7ac67378a9e6b53ef5300d9a10a89869b6b72c02"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-35.png",
+      "sha256": "14be89cda8372eb4d440677702d6d10417b90978a26983ea95a4abcda4b9bdfe"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-36.png",
+      "sha256": "2a19a8d3a9e78b19581f9e07be404bf7b3160dfe2ed06cd7f75a404c4772ed39"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-37.png",
+      "sha256": "1c3a6d7306c14ac5c517ecd183ae808d2eb2feba8a262903f6e5cceb39da75f9"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-38.png",
+      "sha256": "fc5f834d7ce16a2ab829ff7cab60082d7673823cd36ec87cd13c411758ada543"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-39.png",
+      "sha256": "69ccdcf31f75030183180f52d8a684c704ffba6d7f7f0a99571a35119b96e5f1"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-40.png",
+      "sha256": "3a47f1cf2560d74bc0e4ca20636f800b6026d0481e464f4cce4b7cca9c2dbfdb"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-41.png",
+      "sha256": "b35a0473a17294eaad09af993d9e318b54662dcca0505307ed5131863ba80243"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-42.png",
+      "sha256": "0176f9ed838bb46e2241410f2f006a069c10baa44ed55857a11ff6a07916aa32"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-43.png",
+      "sha256": "fd6ad87a1d1b6c7b65a849088839b77cbbb4ea3bcdf4cca203e8677750e39c37"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-44.png",
+      "sha256": "2c27b6575394f67d9188bc25ce6bb153c0c4e4195ce980cd247b32147fb9c511"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-45.png",
+      "sha256": "cafab9b01094e998101e35702bc617e597fff4531d688eab3c803cd364d62bc3"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-46.png",
+      "sha256": "4b5220865f1053b6aac8665f7e9e88bf6f0ff92cce5a4bc5eac7f5be423cdbc6"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/vite.config.ts",
+      "sha256": "2f79d849106114b0ad9e1661b6d9fcb812736bb3607d976f84b536e7cf0207fe"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+      "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-draft.pdf",
+      "sha256": "7b65c43f5c63797b355c031a538c65adf0be1376e398fc5800a0c90bfca024d7"
+    }
+  ],
+  "limits": [
+    "Geometria real do PDF e IHDR dos PNGs relidos; metadados não substituem o arquivo.",
+    "Correspondência de topologia/layout está limitada ao orçamento declarado de 2,25 px; diagnósticos menores são preservados. Não é igualdade de pixels ou de pintura.",
+    "Não aprova cortes/colisões, legibilidade, estética ou ciência; esses critérios permanecem separados."
+  ]
+}

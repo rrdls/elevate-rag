@@ -1,0 +1,32 @@
+{
+  "status": "USER_SUPPLIED_MARK_PRESERVED_LOCAL_QR_VERIFIED",
+  "acquired_on": "2026-10-18",
+  "logo": {
+    "path": "public/assets/bracis-2026.png",
+    "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt2oRF_ujS2EjbDa3-l5kXB5VcOiSDfwfCzaWH_ESE9g&s=10",
+    "source_role": "URL fornecida pelo autor; conteúdo PNG conferido visualmente como BRACIS 2026, sem alegar aquisição direta do servidor oficial do evento.",
+    "sha256": "d8eaaf0dca7b63fcf1e0515835462f3479b6a455e60972499eaa85719348609b",
+    "intrinsic_width": 738,
+    "intrinsic_height": 345,
+    "preservation": "Bytes originais, cores e proporção preservados; largura de exibição 270 px e altura automática."
+  },
+  "qr": {
+    "path": "public/assets/repositorio-qr.svg",
+    "sha256": "58a13e8add519855495aef6651b1449fe5d891fe78b91f8053268547ac22ab03",
+    "target": "https://github.com/rrdls/sinapi-kg-entity-linking",
+    "target_source": "artefatos-artigo/template-latex/sbc-template.tex, linha 146",
+    "generator": "planejamento/ferramentas/gerar-qr-repositorio.py",
+    "generator_package": "qrcode 8.2",
+    "independent_decoder": "zxing-cpp 2.3.0",
+    "original_qr_decoded": true,
+    "rendered_qr_receipt": "validacao/evento-contatos-v2.json",
+    "quiet_zone_modules": 4,
+    "version": 4,
+    "error_correction": "M"
+  },
+  "limits": [
+    "Marca do evento utilizada no material autorizado pelo autor, sem promessa de licença universal de redistribuição.",
+    "QR e endereço legível apontam ao repositório público declarado no artigo, não ao remoto privado deste workspace.",
+    "Consulta da URL e decodificação não certificam o conteúdo nem a disponibilidade futura do repositório."
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "recorded_at": "2026-10-17T21:12:56.922Z",
+  "projectId": "20261015231124-eniac-sinapi-vers-o-replanejada-h53x",
+  "url": "http://127.0.0.1:4311/project/20261015231124-eniac-sinapi-vers-o-replanejada-h53x",
+  "newSlidesUrl": "http://127.0.0.1:4311/project/20261015231124-eniac-sinapi-vers-o-replanejada-h53x?slide=2",
+  "playUrl": "http://127.0.0.1:4311/project/20261015231124-eniac-sinapi-vers-o-replanejada-h53x?slide=1&mode=play",
+  "currentNativeVersion": "0557356a-881d-406f-aeb0-a0e1babee00b",
+  "reviewedExportVersion": "0557356a-881d-406f-aeb0-a0e1babee00b",
+  "currentVisualsAndNotesMatchReviewedVersion": true,
+  "nativeStatus": "ready",
+  "mainSlides": 14,
+  "newSlides": [
+    2
+  ],
+  "originalSlidesPreserved": 13,
+  "originalsByteIdentical": true,
+  "plannedSeconds": null,
+  "marginSeconds": null,
+  "totalSlotSeconds": null,
+  "timingStatus": "NOT_REBALANCED_AT_USER_REQUEST",
+  "timingNote": "Inserção de contexto sem cortes; não se afirma adequação a 10 ou 12 minutos. Os tempos nas notas antigas são históricos.",
+  "acceptanceScope": "Somente a nova abertura, sua fala, objeto renderizado e conexões. Não é recertificação científica das 13 páginas preservadas.",
+  "newTextGate": {
+    "state": "ACCEPTED",
+    "sha256": "bfb47e7ee0e3220e92b312abeca150c33860e7bf5c6cb6d7adbbadc82ff9d8b5",
+    "units": 38,
+    "checks": 461,
+    "path": "abertura-contextualizacao/gate-texto.json"
+  },
+  "newObjectsGate": {
+    "state": "ACCEPTED",
+    "sha256": "beb6f5ac658f39dcc84cd0679908976343fb07f5894751387434abdfcdaad851",
+    "units": 5,
+    "checks": 53,
+    "path": "abertura-contextualizacao/gate-objeto.json"
+  },
+  "files": {
+    "pdf": "abertura-contextualizacao/entrega/eniac-sinapi-com-contextualizacao.pdf",
+    "pptx": "abertura-contextualizacao/entrega/eniac-sinapi-com-contextualizacao.pptx",
+    "spokenText": "abertura-contextualizacao/ROTEIRO-FALA-COM-CONTEXTO.md",
+    "storyboard": "abertura-contextualizacao/PLANEJAMENTO.md",
+    "progress": "abertura-contextualizacao/ANDAMENTO.md",
+    "roadmap": "ROADMAP.md",
+    "newReferences": "abertura-contextualizacao/BIBLIOGRAFIA.md",
+    "unchangedReferences": "entrega/FONTES-ROTEIRO.md",
+    "relatedWorkReferences": "expansao-12min/BIBLIOGRAFIA-TEXTO.md",
+    "designSystem": "../padroes/renato-scientific-web/"
+  },
+  "exports": [
+    {
+      "format": "pdf",
+      "path": "entrega/eniac-sinapi-com-contextualizacao.pdf",
+      "sha256": "b6ad69d1f31c4e8e444805549c7b2bdb844747690b9a30eab73468c5813bb37d",
+      "bytes": 19848092,
+      "url": "http://127.0.0.1:4311/api/projects/20261015231124-eniac-sinapi-vers-o-replanejada-h53x/versions/0557356a-881d-406f-aeb0-a0e1babee00b/export?format=pdf"
+    },
+    {
+      "format": "pptx",
+      "path": "entrega/eniac-sinapi-com-contextualizacao.pptx",
+      "sha256": "b7d79f2d7060301a3226f0931bf8f9cfa4669023fe1711b3721549b640617b73",
+      "bytes": 21121155,
+      "url": "http://127.0.0.1:4311/api/projects/20261015231124-eniac-sinapi-vers-o-replanejada-h53x/versions/0557356a-881d-406f-aeb0-a0e1babee00b/export?format=pptx"
+    }
+  ],
+  "previousDelivery": "abertura-contextualizacao/VERSAO-ANTERIOR-13-TELAS.json",
+  "verification": {
+    "pdfPages": 14,
+    "pptxSlides": 14,
+    "pptxNotes": 14,
+    "exactExportedImages": 14,
+    "oldImagesNotesContent": 13,
+    "newWorkspaceSlidesVisible": [
+      2
+    ],
+    "playSequence": [
+      1,
+      2,
+      3
+    ],
+    "inEditorBrowserAvailable": false
+  },
+  "limitations": [
+    "Duração não reequilibrada nesta rodada por pedido do usuário.",
+    "Contadores impressos e tempos nas notas antigas continuam históricos.",
+    "PPTX usa imagens para o conteúdo visual e texto nativo nas notas.",
+    "Browser interno indisponível; superfície real inspecionada em Chromium independente.",
+    "A nova abertura é contexto conceitual; não acrescenta resultados ao artigo."
+  ],
+  "nextTask": "Análise separada, somente leitura dos slides/roteiro e relatório Markdown por slide, sem mudanças automáticas."
+}

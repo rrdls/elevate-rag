@@ -1,0 +1,20 @@
+{
+  "command": [
+    "/home/rrdls/.local/bin/python3",
+    "/home/rrdls/eqm-code-renato-ramos/.agents/skills/create-html-slides/scripts/review_slides.py",
+    "gate",
+    "--inventory",
+    "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v2.json",
+    "--review",
+    "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-visual-v3/candidato/proposta-review.json",
+    "--catalog",
+    "/home/rrdls/eqm-code-renato-ramos/.agents/skills/create-html-slides/references/review-criteria.json",
+    "--report",
+    "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-visual-v3/candidato/gate-diagnostico.json"
+  ],
+  "returncode": 1,
+  "stderr": "",
+  "receipt_sha256": "072eff3b335b437238abac6bf9ec0e01f9db043fc70205798ce19d70a1b820fc",
+  "canonical_before_sha256": "580e25f66c4a4b0b148505a047986f7ef413361e57e08c2eb2fe4f997f633f9f",
+  "canonical_after_sha256": "580e25f66c4a4b0b148505a047986f7ef413361e57e08c2eb2fe4f997f633f9f"
+}

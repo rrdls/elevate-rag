@@ -1,0 +1,11 @@
+import fs from 'node:fs';
+import path from 'node:path';
+const base=path.dirname(new URL(import.meta.url).pathname),id='20261015231124-eniac-sinapi-vers-o-replanejada-h53x';
+const endpoint=`http://127.0.0.1:4311/api/projects/${id}`,before=await(await fetch(endpoint)).json();
+if(before.id!==id||before.activeRun)throw new Error('Não limpar fila com run ativo.');
+const obsolete=new Set(['b1d6cbba-4e99-4580-8562-b8047150eaf9','c4791f85-92ad-4f84-9e2d-4f8999c98268','1fca87a0-12a0-482b-a72c-45f1d6517b21']);
+const queue=before.workflow?.queuedRequests??[];if(queue.some(q=>!obsolete.has(q.id)))throw new Error('Há novo pedido; não removê-lo.');
+const response=await fetch(endpoint,{method:'PATCH',headers:{'content-type':'application/json'},body:JSON.stringify({workflow:{stage:'deck',queuedRequests:[],updatedAt:Date.now()}})});if(!response.ok)throw new Error(`Fila:${response.status}`);
+const after=await(await fetch(endpoint)).json();if(after.workflow?.queuedRequests?.length||after.activeRun)throw new Error('Fila não vazia/novo run.');
+fs.writeFileSync(path.join(base,'fila-obsoleta-recibo.json'),JSON.stringify({recorded_at:new Date().toISOString(),projectId:id,obsoleteRequests:queue,reason:'Correções originais substituídas por edições diretas verificáveis; não reexecutar pedidos que reabriram outline.',afterQueue:after.workflow.queuedRequests},null,2)+'\n');
+console.log(JSON.stringify({removedObsoleteRequests:queue.length,afterQueue:after.workflow.queuedRequests.length,workflow:after.workflow.stage}));

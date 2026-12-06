@@ -1,0 +1,2043 @@
+{
+  "schema_version": 1,
+  "document_sha256": "07c22d810b15489083ce23fbab84ff644a319aed64ae2445a1c89af348d0bfe9",
+  "catalog_sha256": "516a705a154bd207268f16d67149109cdd23bd9a7a0ff23c1243662d70f6f856",
+  "protocol_sha256": "e879ffe4ec49d2503fd61e0a9b03a5637a3fabbd799a1018853f428eaf3c63c6",
+  "manifest_sha256": "a0abd76dc38bbf3af0523bc6b9b1ae397bcf377b23b24b36b99810ad1aeba5ed",
+  "contract": {
+    "operation": "revise",
+    "scope": "fragment",
+    "language": "pt-BR",
+    "audience": "Pesquisadores de Ciência da Computação no ENIAC, sem domínio pressuposto de Engenharia Civil",
+    "discipline": "Ciência da Computação aplicada à construção civil",
+    "purpose": "Clareza localizada ENIAC05–07: explicitar catálogo SINAPI e combinação semântica/termos no comparador; especificar descrições de serviços em Gatto. Representação de três proposições compostas únicas, equivalentes às variantes de tela/curta/N/oral; não é fala contínua nem nova revisão de toda a apresentação.",
+    "position": "embedded",
+    "before_is_boundary": false,
+    "after_is_boundary": false,
+    "citation_policy": {
+      "external_sentence_citation": true,
+      "consulted_support_required": true,
+      "verified_reference_required": true,
+      "common_knowledge_exemption": false
+    },
+    "reader_context": {
+      "assumed_knowledge": [
+        "Fundamentos de Ciência da Computação"
+      ],
+      "not_assumed": [
+        "Engenharia Civil",
+        "Orçamentação de obras",
+        "SINAPI e seus catálogos e cadernos técnicos"
+      ],
+      "explanation_policy": "Definir os conceitos da construção civil antes de depender deles; explicar objeto, função, relações e consequência para a pesquisa. Não tratar familiaridade com Computação como domínio automático de toda técnica especializada."
+    },
+    "permitted_sources": [
+      "Artigo ENIAC e código da baseline/Qdrant; Gatto publicado e metadados primários locais preservados",
+      "Slides e roteiros ENIAC05–08/16, compilador e componentes"
+    ],
+    "excluded_sources": [
+      "Dissertação original e outras frentes; alterações de dados, resultados, versão completa e diagramas"
+    ]
+  },
+  "reviewer": {
+    "id": "Codex/root",
+    "kind": "agent",
+    "independent": false
+  },
+  "sources": [
+    {
+      "id": "ARTICLE",
+      "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+      "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d",
+      "role": "original"
+    },
+    {
+      "id": "BASE",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/semantic_baseline/pipeline.py",
+      "sha256": "515ccccd36c7e57d5134da788c3ab36e4b91377c145d76f29c3201948c91c2cb",
+      "role": "evidence"
+    },
+    {
+      "id": "SEARCH",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/sinapi/qdrant_simple.py",
+      "sha256": "afa356c478b29f55a2f7219288f5dee0ca97623c999cb55145185b98af5859cc",
+      "role": "evidence"
+    },
+    {
+      "id": "DATA",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/compacta/deck.json",
+      "sha256": "7e9c6f9b048826e811889ae8f86aa0cee6034ebb1c9704405d4c470cdc1210ed",
+      "role": "evidence"
+    },
+    {
+      "id": "ORAL",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/compacta/ROTEIRO-ORAL-SEM-LIMITE.md",
+      "sha256": "9c0b9260a82d220865cac71c29e0f2b04a69143efb474ebedf9e0c1a02ac4710",
+      "role": "evidence"
+    },
+    {
+      "id": "BEFORE",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/compacta/motivacao.json",
+      "sha256": "badc64a41d54044bf43093c2c14b1702b9783772c7afa86a46400a7c874cbcf1",
+      "role": "context_before"
+    },
+    {
+      "id": "AFTER",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/compacta/ROTEIRO-ORAL-SEM-LIMITE.md",
+      "sha256": "9c0b9260a82d220865cac71c29e0f2b04a69143efb474ebedf9e0c1a02ac4710",
+      "role": "context_after"
+    },
+    {
+      "id": "DELTA_BIB",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+      "sha256": "b2ffeb8fcbdcd13ad6b4ba84fc0686ca5be50173a8342673fb36ed1378cf43b7",
+      "role": "bibliography"
+    },
+    {
+      "id": "DELTA_GATTO_META",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/gatto-crossref.json",
+      "sha256": "c05881f2f4ab7cecdc752fada6f0febf5d4022869c05572f9cd56eb72b1b5289",
+      "role": "metadata",
+      "authority": "registry",
+      "url": "https://api.crossref.org/works/10.35490%2FEC3.2025.370",
+      "retrieved_at": "2026-10-18T02:59:34.472809+00:00"
+    },
+    {
+      "id": "DELTA_GATTO_PAGE",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/fonte-ec32025_370.txt",
+      "sha256": "8281eb89b6102510511aadd4ad103d846daa02361930cb3bc27b26dea1eac3c3",
+      "role": "metadata",
+      "authority": "publisher",
+      "original_path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/fonte-ec32025_370.html",
+      "original_sha256": "f8011bb0c1c7675ff9b47129eab2856c30181c0ba4fd788897823d143a917b9b",
+      "consulted_at": "2026-10-18T16:51:14Z"
+    },
+    {
+      "id": "DELTA_GATTO",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/gatto-p1-work-items-excerto.txt",
+      "sha256": "637e952737f253dcec9a31d0f2c5596e38d368be2a7b6f21406a580ff3a2e557",
+      "role": "evidence",
+      "reference": "DELTA_GATTO2025",
+      "original_path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/introducao/fontes/originais/ec3-2025-370.pdf",
+      "original_sha256": "5f8dd0bc7e6fb057b20dfc8e287020ac2734ba7b212a34e29a1a957e841fc2e2",
+      "consulted_at": "2026-10-19T15:08:15.534Z",
+      "version": "EC3/CIB W78 2025, artigo publicado; original local preservado",
+      "extent": "excerpt",
+      "identity_check": {
+        "status": "PASS",
+        "reason": "Título, três autores e ano conferidos na imagem da página1 do PDF original local; introdução, coluna direita, lida visualmente para work item descriptions, classificação hierárquica e extração; APIs GPT mencionadas no mesmo parágrafo.",
+        "quote": "TOWARDS AUTOMATION IN COST ESTIMATION: LLM-BASED METHODOLOGY\nFOR CLASSIFYING AND EXTRACTING COST DATA FROM TENDER DOCUMENTS\nChiara Gatto, Claudio Mirarchi, and Alberto Pavan\nPolitecnico di Milano, Milano, IT"
+      }
+    }
+  ],
+  "witnesses": {
+    "F0001": {
+      "unit": "F0001",
+      "quote": "em que medida um método em etapas, combinando modelos de linguagem e um grafo de conhecimento, melhora a vinculação de descrições de serviços a itens do catálogo SINAPI, em comparação com recuperação híbrida (busca semântica e por termos) seguida de desambiguação por modelo de linguagem?"
+    },
+    "F0002": {
+      "unit": "F0002",
+      "quote": "Comparamos duas estratégias completas: decisões intermediárias guiadas pelo grafo e recuperação híbrida, que combina similaridade semântica e correspondência de termos; ambas são seguidas de seleção pelo modelo."
+    },
+    "F0003": {
+      "unit": "F0003",
+      "quote": "Grandes modelos de linguagem, ou LLMs, já foram aplicados à classificação de descrições de serviços de construção e à extração de informações [Gatto et al., 2025]."
+    }
+  },
+  "coverage": {
+    "status": "PASS",
+    "reason": "Três unidades únicas representam: pergunta06 com dois esclarecimentos autorizados; comparação/combinação híbrida06; classificação e extração de descrições de serviços05/07.10 unidades/113 critérios. Título da coluna07 é rótulo organizacional do mesmo objeto; variante curta omite LLM, oral mantém hierarquia já publicada, sem novas capacidades. Fronteiras05→06→07→08 lidas; detalhes de resultados e pendências19/20/22 não são aprovados.",
+    "anchors": [
+      {
+        "ref": "F0001"
+      },
+      {
+        "ref": "F0002"
+      },
+      {
+        "ref": "F0003"
+      },
+      {
+        "source": "DATA",
+        "quote": "Classificação de descrições de serviços e extração de informações"
+      },
+      {
+        "source": "ORAL",
+        "quote": "classificação hierárquica e extração de informações dessas descrições"
+      }
+    ]
+  },
+  "checks": [
+    {
+      "unit": "P0001",
+      "criterion": "P01",
+      "status": "PASS",
+      "reason": "Pergunta de vinculação é função única.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P02",
+      "status": "PASS",
+      "reason": "Método e comparador colocados como investigação, sem concluir ganho.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P03",
+      "status": "PASS",
+      "reason": "Catálogo já apresentado03; LLM/grafo05; híbrida elucidada no primeiro uso06.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P04",
+      "status": "PASS",
+      "reason": "Parêntese acrescenta significado de híbrida, não repete o título.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P05",
+      "status": "PASS",
+      "reason": "Pergunta06 permanece contextualização da pesquisa.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P06",
+      "status": "PASS",
+      "reason": "Não há citação externa na pergunta própria; parêntese tem alcance local.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P07",
+      "status": "PASS",
+      "reason": "Mesmas descrições e catálogo da tarefa; sem mudança de população.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F01",
+      "status": "PASS",
+      "reason": "Pergunta sobre efeito comparativo, método em etapas, alvo catálogo e comparador híbrido com seleção identificados.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F02",
+      "status": "PASS",
+      "reason": "Método em etapas é sujeito; vinculação de descrições a itens do catálogo é objeto; comparador explícito.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F03",
+      "status": "PASS",
+      "reason": "Melhora é pergunta aberta de qualidade da vinculação, não superioridade declarada; termos e catálogo delimitam tarefa.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F04",
+      "status": "PASS",
+      "reason": "Catálogo SINAPI explicita referente de itens; método em etapas não se confunde com comparador.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F05",
+      "status": "PASS",
+      "reason": "Em que medida mantém pergunta, sem universal ou promessa de ganho em toda situação.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F06",
+      "status": "PASS",
+      "reason": "Pergunta autorizada pelo autor; objeto catálogo presente no artigo, introdução e seção4.2.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F07",
+      "status": "NA",
+      "reason": "pergunta própria, sem atribuição de conceito externo a autor.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F08",
+      "status": "NA",
+      "reason": "interrogação de pesquisa não afirma causa estabelecida.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F09",
+      "status": "NA",
+      "reason": "pergunta não apresenta valor ou estatística.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F10",
+      "status": "PASS",
+      "reason": "Comparador é recuperação híbrida seguida de seleção; tarefa e catálogo comuns. Qualidade é investigada, não afirmada.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F11",
+      "status": "NA",
+      "reason": "pergunta não apresenta inferência estatística ou certeza de resultado.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "SINAPI preparado03; LLM/grafo preparados05; híbrida recebe esclarecimento imediato por semântica/termos.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F13",
+      "status": "PASS",
+      "reason": "Catálogo explicitado e serviços ilustrados04 pela torneira; não se pressupõe leitura do artigo.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F14",
+      "status": "PASS",
+      "reason": "Parêntese modifica recuperação híbrida; seguida mantém seleção posterior à busca, sem novo fluxo.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F15",
+      "status": "NA",
+      "reason": "pergunta própria com esclarecimentos editoriais, sem tradução de fonte alheia.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Pergunta situa entrada, catálogo e alternativas; parêntese descompacta híbrida. Não pretende substituir método08/16.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F17",
+      "status": "PASS",
+      "reason": "Presente interrogativo é pergunta de investigação, não novo experimento.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F18",
+      "status": "PASS",
+      "reason": "Regência vinculação de descrições a itens do catálogo; parênteses equilibrados e interrogação final preservados.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F19",
+      "status": "PASS",
+      "reason": "Qualidade da vinculação operacionalizada posteriormente em Hit@3; a pergunta não inventa métrica ou ganho já observado.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F20",
+      "status": "NA",
+      "reason": "não há alegação de inexistência ou equivalência.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F21",
+      "status": "PASS",
+      "reason": "Origem própria: pergunta e acréscimos editoriais autorizados; sem necessidade de referência externa inventada.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F22",
+      "status": "NA",
+      "reason": "pergunta própria sem material atribuído a terceiros.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "P0002",
+      "criterion": "P01",
+      "status": "PASS",
+      "reason": "Explicar estratégias e comparador é função única.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "P0002",
+      "criterion": "P02",
+      "status": "PASS",
+      "reason": "Duas alternativas e seleção comum explicitam desenho, não conclusão.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "P0002",
+      "criterion": "P03",
+      "status": "PASS",
+      "reason": "Descrição sucede pergunta no estudo e explicita termos usados nela.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "P0002",
+      "criterion": "P04",
+      "status": "PASS",
+      "reason": "Repetição de híbrida na fala reforça definição que precisa ser pronunciada.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "P0002",
+      "criterion": "P05",
+      "status": "PASS",
+      "reason": "Notas06 preparam comparador sem antecipar o algoritmo16.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "P0002",
+      "criterion": "P06",
+      "status": "PASS",
+      "reason": "Relato de método próprio sem referência externa decorativa.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "P0002",
+      "criterion": "P07",
+      "status": "PASS",
+      "reason": "As duas estratégias resolvem a mesma vinculação a serviços.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F01",
+      "status": "PASS",
+      "reason": "Duas estratégias, combinação semântica/termos na segunda e seleção por modelo em ambas examinadas separadamente.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "It retrieves semantically and lexically similar SINAPI services and exposes service metadata during LLM Disambiguation, without enforcing graph-based compatibility constraints before retrieval.",
+          "locator": "Seção4.2 Compared Methods, parágrafo da hybrid retrieval baseline"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F02",
+      "status": "PASS",
+      "reason": "Nós comparamos; duas estratégias são objetos e ambas retoma exatamente a dupla.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "It retrieves semantically and lexically similar SINAPI services and exposes service metadata during LLM Disambiguation, without enforcing graph-based compatibility constraints before retrieval.",
+          "locator": "Seção4.2 Compared Methods, parágrafo da hybrid retrieval baseline"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F03",
+      "status": "PASS",
+      "reason": "Semântica e termos identificam sinais do comparador, não compatibilidade técnica nem execução do grafo.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "It retrieves semantically and lexically similar SINAPI services and exposes service metadata during LLM Disambiguation, without enforcing graph-based compatibility constraints before retrieval.",
+          "locator": "Seção4.2 Compared Methods, parágrafo da hybrid retrieval baseline"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F04",
+      "status": "PASS",
+      "reason": "Ambas refere-se às duas estratégias nomeadas antes do ponto e vírgula.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "It retrieves semantically and lexically similar SINAPI services and exposes service metadata during LLM Disambiguation, without enforcing graph-based compatibility constraints before retrieval.",
+          "locator": "Seção4.2 Compared Methods, parágrafo da hybrid retrieval baseline"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F05",
+      "status": "PASS",
+      "reason": "Comparação restrita às duas estratégias deste trabalho; não descreve todo método híbrido.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "It retrieves semantically and lexically similar SINAPI services and exposes service metadata during LLM Disambiguation, without enforcing graph-based compatibility constraints before retrieval.",
+          "locator": "Seção4.2 Compared Methods, parágrafo da hybrid retrieval baseline"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F06",
+      "status": "PASS",
+      "reason": "Método executado conferido em Compared Methods e retrieve_candidates; dense/sparse no código Qdrant.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "It retrieves semantically and lexically similar SINAPI services and exposes service metadata during LLM Disambiguation, without enforcing graph-based compatibility constraints before retrieval.",
+          "locator": "Seção4.2 Compared Methods, parágrafo da hybrid retrieval baseline"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F07",
+      "status": "NA",
+      "reason": "relato do comparador implementado, não atribuição de método de terceiros como invenção própria.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F08",
+      "status": "NA",
+      "reason": "combinação e sequência do artefato, sem alegação causal de desempenho.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F09",
+      "status": "PASS",
+      "reason": "Duas estratégias corresponde a proposta e baseline no artigo; não é tamanho de amostra.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "It retrieves semantically and lexically similar SINAPI services and exposes service metadata during LLM Disambiguation, without enforcing graph-based compatibility constraints before retrieval.",
+          "locator": "Seção4.2 Compared Methods, parágrafo da hybrid retrieval baseline"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F10",
+      "status": "PASS",
+      "reason": "Contraste concerne geração guiada por grafo versus busca direta; seleção por LLM em ambos preservada.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "It retrieves semantically and lexically similar SINAPI services and exposes service metadata during LLM Disambiguation, without enforcing graph-based compatibility constraints before retrieval.",
+          "locator": "Seção4.2 Compared Methods, parágrafo da hybrid retrieval baseline"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F11",
+      "status": "NA",
+      "reason": "descrição arquitetural, sem estimativa estatística.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Recuperação híbrida explicada na própria oração; seleção pelo modelo é sequência, detalhada no diagrama16.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "It retrieves semantically and lexically similar SINAPI services and exposes service metadata during LLM Disambiguation, without enforcing graph-based compatibility constraints before retrieval.",
+          "locator": "Seção4.2 Compared Methods, parágrafo da hybrid retrieval baseline"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F13",
+      "status": "PASS",
+      "reason": "Candidatos são serviços do catálogo já apresentado03/04, não valores monetários.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "It retrieves semantically and lexically similar SINAPI services and exposes service metadata during LLM Disambiguation, without enforcing graph-based compatibility constraints before retrieval.",
+          "locator": "Seção4.2 Compared Methods, parágrafo da hybrid retrieval baseline"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F14",
+      "status": "PASS",
+      "reason": "Ponto e vírgula separa definição local da operação comum às duas estratégias.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "It retrieves semantically and lexically similar SINAPI services and exposes service metadata during LLM Disambiguation, without enforcing graph-based compatibility constraints before retrieval.",
+          "locator": "Seção4.2 Compared Methods, parágrafo da hybrid retrieval baseline"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F15",
+      "status": "NA",
+      "reason": "síntese do próprio artefato; não copia prosa externa.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Entrada é descrição; busca usa similaridade semântica e termos, recupera serviços e segue seleção. Diagrama16 já explica dois ramos/RRF; não requer exemplo adicional aqui.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "It retrieves semantically and lexically similar SINAPI services and exposes service metadata during LLM Disambiguation, without enforcing graph-based compatibility constraints before retrieval.",
+          "locator": "Seção4.2 Compared Methods, parágrafo da hybrid retrieval baseline"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F17",
+      "status": "PASS",
+      "reason": "Comparamos relata protocolo publicado, sem dizer que reexecutamos avaliação nesta rodada.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "It retrieves semantically and lexically similar SINAPI services and exposes service metadata during LLM Disambiguation, without enforcing graph-based compatibility constraints before retrieval.",
+          "locator": "Seção4.2 Compared Methods, parágrafo da hybrid retrieval baseline"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F18",
+      "status": "PASS",
+      "reason": "Ambas concorda com estratégias; combina rege dois objetos coordenados.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "It retrieves semantically and lexically similar SINAPI services and exposes service metadata during LLM Disambiguation, without enforcing graph-based compatibility constraints before retrieval.",
+          "locator": "Seção4.2 Compared Methods, parágrafo da hybrid retrieval baseline"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F19",
+      "status": "NA",
+      "reason": "descrição de arquitetura sem medida ou critério de sucesso nomeado.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F20",
+      "status": "NA",
+      "reason": "duas estratégias e operação comum não afirmam equivalência de desempenho.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F21",
+      "status": "PASS",
+      "reason": "Relato próprio apoiado pelo artigo e código; sem tomar BM25/RRF como invenção nossa.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "It retrieves semantically and lexically similar SINAPI services and exposes service metadata during LLM Disambiguation, without enforcing graph-based compatibility constraints before retrieval.",
+          "locator": "Seção4.2 Compared Methods, parágrafo da hybrid retrieval baseline"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F22",
+      "status": "NA",
+      "reason": "operação do comparador próprio; não oferece definição externa universal.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "P0003",
+      "criterion": "P01",
+      "status": "PASS",
+      "reason": "Situar aplicação de LLMs às duas tarefas é função única.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "P0003",
+      "criterion": "P02",
+      "status": "PASS",
+      "reason": "Um estudo suporta aplicação existencial; nenhuma generalização de desempenho.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "P0003",
+      "criterion": "P03",
+      "status": "PASS",
+      "reason": "LLM expandido na própria frase; serviços já ilustrados04 antes da fala05.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "P0003",
+      "criterion": "P04",
+      "status": "PASS",
+      "reason": "Serviços de construção resolve ambiguidade de custos, sem nova redundância.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "P0003",
+      "criterion": "P05",
+      "status": "PASS",
+      "reason": "Falas05/07 contextualizam e situam antecedentes; não viram resultado nosso.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "P0003",
+      "criterion": "P06",
+      "status": "PASS",
+      "reason": "Gatto na mesma frase sustenta classificação e extração; não herda Pan da frase anterior.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "P0003",
+      "criterion": "P07",
+      "status": "PASS",
+      "reason": "Antecedente de Gatto não é apresentado como avaliação sobre nossos dados SINAPI.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F01",
+      "status": "PASS",
+      "reason": "Aplicação de LLMs, classificação de descrições de serviços e extração de informações confrontadas no parágrafo original.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        },
+        {
+          "source": "DELTA_GATTO",
+          "quote": "Specifically, it proposes a methodology to enhance the accuracy of classify work item descriptions according to a three-level knowledge hierarchical system. This approach allows the model to progressively adapt to specific contexts, facilitating a subsequent phase of relevant information extraction.",
+          "locator": "Página1, Introduction, coluna direita, penúltimo parágrafo"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F02",
+      "status": "PASS",
+      "reason": "LLMs são instrumentos aplicados às duas tarefas; serviços de construção são objeto das descrições.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        },
+        {
+          "source": "DELTA_GATTO",
+          "quote": "Specifically, it proposes a methodology to enhance the accuracy of classify work item descriptions according to a three-level knowledge hierarchical system. This approach allows the model to progressively adapt to specific contexts, facilitating a subsequent phase of relevant information extraction.",
+          "locator": "Página1, Introduction, coluna direita, penúltimo parágrafo"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F03",
+      "status": "PASS",
+      "reason": "Classificação organiza descrições; extração recolhe informações. Não se classificam preços numéricos.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        },
+        {
+          "source": "DELTA_GATTO",
+          "quote": "Specifically, it proposes a methodology to enhance the accuracy of classify work item descriptions according to a three-level knowledge hierarchical system. This approach allows the model to progressively adapt to specific contexts, facilitating a subsequent phase of relevant information extraction.",
+          "locator": "Página1, Introduction, coluna direita, penúltimo parágrafo"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F04",
+      "status": "PASS",
+      "reason": "Ou LLMs expande a sigla; não há pronome sem antecedente.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        },
+        {
+          "source": "DELTA_GATTO",
+          "quote": "Specifically, it proposes a methodology to enhance the accuracy of classify work item descriptions according to a three-level knowledge hierarchical system. This approach allows the model to progressively adapt to specific contexts, facilitating a subsequent phase of relevant information extraction.",
+          "locator": "Página1, Introduction, coluna direita, penúltimo parágrafo"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F05",
+      "status": "PASS",
+      "reason": "Já foram aplicados é afirmação existencial apoiada por um estudo, não consenso ou eficácia universal.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        },
+        {
+          "source": "DELTA_GATTO",
+          "quote": "Specifically, it proposes a methodology to enhance the accuracy of classify work item descriptions according to a three-level knowledge hierarchical system. This approach allows the model to progressively adapt to specific contexts, facilitating a subsequent phase of relevant information extraction.",
+          "locator": "Página1, Introduction, coluna direita, penúltimo parágrafo"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F06",
+      "status": "PASS",
+      "reason": "Introdução p.1 especifica work item descriptions, hierarquia, extração e pipeline GPT.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        },
+        {
+          "source": "DELTA_GATTO",
+          "quote": "Specifically, it proposes a methodology to enhance the accuracy of classify work item descriptions according to a three-level knowledge hierarchical system. This approach allows the model to progressively adapt to specific contexts, facilitating a subsequent phase of relevant information extraction.",
+          "locator": "Página1, Introduction, coluna direita, penúltimo parágrafo"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F07",
+      "status": "PASS",
+      "reason": "Parágrafo original sustenta as duas tarefas e o objeto; Gatto citado na própria frase.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        },
+        {
+          "source": "DELTA_GATTO",
+          "quote": "Specifically, it proposes a methodology to enhance the accuracy of classify work item descriptions according to a three-level knowledge hierarchical system. This approach allows the model to progressively adapt to specific contexts, facilitating a subsequent phase of relevant information extraction.",
+          "locator": "Página1, Introduction, coluna direita, penúltimo parágrafo"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F08",
+      "status": "NA",
+      "reason": "aplicação publicada a tarefas não implica ganho causal.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F09",
+      "status": "NA",
+      "reason": "sem resultado numérico ou frequência.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F10",
+      "status": "NA",
+      "reason": "não compara desempenho de Gatto ao nosso nem ranqueia estudos.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F11",
+      "status": "NA",
+      "reason": "não reproduz F1, estimativas ou inferência do estudo.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Grandes modelos de linguagem expandem LLMs; classificação/extração têm sentido acessível ao público de Computação.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        },
+        {
+          "source": "DELTA_GATTO",
+          "quote": "Specifically, it proposes a methodology to enhance the accuracy of classify work item descriptions according to a three-level knowledge hierarchical system. This approach allows the model to progressively adapt to specific contexts, facilitating a subsequent phase of relevant information extraction.",
+          "locator": "Página1, Introduction, coluna direita, penúltimo parágrafo"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F13",
+      "status": "PASS",
+      "reason": "Serviços de construção esclarece que se classificam descrições de trabalho, não quantias de custos.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        },
+        {
+          "source": "DELTA_GATTO",
+          "quote": "Specifically, it proposes a methodology to enhance the accuracy of classify work item descriptions according to a three-level knowledge hierarchical system. This approach allows the model to progressively adapt to specific contexts, facilitating a subsequent phase of relevant information extraction.",
+          "locator": "Página1, Introduction, coluna direita, penúltimo parágrafo"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F14",
+      "status": "PASS",
+      "reason": "Coordenação preserva duas tarefas distintas: classificação de descrições e extração de informações.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        },
+        {
+          "source": "DELTA_GATTO",
+          "quote": "Specifically, it proposes a methodology to enhance the accuracy of classify work item descriptions according to a three-level knowledge hierarchical system. This approach allows the model to progressively adapt to specific contexts, facilitating a subsequent phase of relevant information extraction.",
+          "locator": "Página1, Introduction, coluna direita, penúltimo parágrafo"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F15",
+      "status": "PASS",
+      "reason": "Paráfrase em português do objeto work item descriptions e das duas tarefas, com crédito explícito.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        },
+        {
+          "source": "DELTA_GATTO",
+          "quote": "Specifically, it proposes a methodology to enhance the accuracy of classify work item descriptions according to a three-level knowledge hierarchical system. This approach allows the model to progressively adapt to specific contexts, facilitating a subsequent phase of relevant information extraction.",
+          "locator": "Página1, Introduction, coluna direita, penúltimo parágrafo"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Relato breve de antecedente não alega reproduzir ferramenta; hierarquia e extração são detalhadas no original p.1, sem marca substituindo tarefa.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        },
+        {
+          "source": "DELTA_GATTO",
+          "quote": "Specifically, it proposes a methodology to enhance the accuracy of classify work item descriptions according to a three-level knowledge hierarchical system. This approach allows the model to progressively adapt to specific contexts, facilitating a subsequent phase of relevant information extraction.",
+          "locator": "Página1, Introduction, coluna direita, penúltimo parágrafo"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F17",
+      "status": "PASS",
+      "reason": "Já foram aplicados é passado relativo ao estudo2025, não capacidade validada aqui.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        },
+        {
+          "source": "DELTA_GATTO",
+          "quote": "Specifically, it proposes a methodology to enhance the accuracy of classify work item descriptions according to a three-level knowledge hierarchical system. This approach allows the model to progressively adapt to specific contexts, facilitating a subsequent phase of relevant information extraction.",
+          "locator": "Página1, Introduction, coluna direita, penúltimo parágrafo"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F18",
+      "status": "PASS",
+      "reason": "Descrições de serviços de construção é complemento inequívoco; classificação e extração mantêm paralelismo.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        },
+        {
+          "source": "DELTA_GATTO",
+          "quote": "Specifically, it proposes a methodology to enhance the accuracy of classify work item descriptions according to a three-level knowledge hierarchical system. This approach allows the model to progressively adapt to specific contexts, facilitating a subsequent phase of relevant information extraction.",
+          "locator": "Página1, Introduction, coluna direita, penúltimo parágrafo"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F19",
+      "status": "NA",
+      "reason": "duas tarefas citadas sem definir medida de desempenho.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F20",
+      "status": "NA",
+      "reason": "aplicação existencial não declara ausência em outros trabalhos.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F21",
+      "status": "PASS",
+      "reason": "Aplicação externa integralmente atribuída a Gatto2025, na própria frase.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        },
+        {
+          "source": "DELTA_GATTO",
+          "quote": "Specifically, it proposes a methodology to enhance the accuracy of classify work item descriptions according to a three-level knowledge hierarchical system. This approach allows the model to progressively adapt to specific contexts, facilitating a subsequent phase of relevant information extraction.",
+          "locator": "Página1, Introduction, coluna direita, penúltimo parágrafo"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F22",
+      "status": "PASS",
+      "reason": "PDF original p.1 examinado visualmente, inclusive cabeçalho e introdução; DOI/editora/metadados correspondem à mesma obra.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        },
+        {
+          "source": "DELTA_GATTO",
+          "quote": "Specifically, it proposes a methodology to enhance the accuracy of classify work item descriptions according to a three-level knowledge hierarchical system. This approach allows the model to progressively adapt to specific contexts, facilitating a subsequent phase of relevant information extraction.",
+          "locator": "Página1, Introduction, coluna direita, penúltimo parágrafo"
+        }
+      ]
+    },
+    {
+      "unit": "T0001",
+      "criterion": "T01",
+      "status": "PASS",
+      "reason": "Especificação: pergunta→explicação oral das estratégias na tela06.",
+      "anchors": [
+        {
+          "unit": "P0001",
+          "quote": "em que medida um método em etapas, combinando modelos de linguagem e um grafo de conhecimento, melhora a vinculação de descrições de serviços a itens do catálogo SINAPI, em comparação com recuperação híbrida (busca semântica e por termos) seguida de desambiguação por modelo de linguagem?"
+        },
+        {
+          "unit": "P0002",
+          "quote": "Comparamos duas estratégias completas: decisões intermediárias guiadas pelo grafo e recuperação híbrida, que combina similaridade semântica e correspondência de termos; ambas são seguidas de seleção pelo modelo."
+        }
+      ]
+    },
+    {
+      "unit": "T0001",
+      "criterion": "T02",
+      "status": "PASS",
+      "reason": "Não há portanto ou conectivo causal inventado; segue explicitação do comparador.",
+      "anchors": [
+        {
+          "unit": "P0001",
+          "quote": "em que medida um método em etapas, combinando modelos de linguagem e um grafo de conhecimento, melhora a vinculação de descrições de serviços a itens do catálogo SINAPI, em comparação com recuperação híbrida (busca semântica e por termos) seguida de desambiguação por modelo de linguagem?"
+        },
+        {
+          "unit": "P0002",
+          "quote": "Comparamos duas estratégias completas: decisões intermediárias guiadas pelo grafo e recuperação híbrida, que combina similaridade semântica e correspondência de termos; ambas são seguidas de seleção pelo modelo."
+        }
+      ]
+    },
+    {
+      "unit": "T0001",
+      "criterion": "T03",
+      "status": "PASS",
+      "reason": "Recuperação híbrida e modelo mantêm referentes na pergunta e fala.",
+      "anchors": [
+        {
+          "unit": "P0001",
+          "quote": "em que medida um método em etapas, combinando modelos de linguagem e um grafo de conhecimento, melhora a vinculação de descrições de serviços a itens do catálogo SINAPI, em comparação com recuperação híbrida (busca semântica e por termos) seguida de desambiguação por modelo de linguagem?"
+        },
+        {
+          "unit": "P0002",
+          "quote": "Comparamos duas estratégias completas: decisões intermediárias guiadas pelo grafo e recuperação híbrida, que combina similaridade semântica e correspondência de termos; ambas são seguidas de seleção pelo modelo."
+        }
+      ]
+    },
+    {
+      "unit": "T0001",
+      "criterion": "T04",
+      "status": "PASS",
+      "reason": "Pergunta aberta permanece pergunta; descrição arquitetural não vira resultado.",
+      "anchors": [
+        {
+          "unit": "P0001",
+          "quote": "em que medida um método em etapas, combinando modelos de linguagem e um grafo de conhecimento, melhora a vinculação de descrições de serviços a itens do catálogo SINAPI, em comparação com recuperação híbrida (busca semântica e por termos) seguida de desambiguação por modelo de linguagem?"
+        },
+        {
+          "unit": "P0002",
+          "quote": "Comparamos duas estratégias completas: decisões intermediárias guiadas pelo grafo e recuperação híbrida, que combina similaridade semântica e correspondência de termos; ambas são seguidas de seleção pelo modelo."
+        }
+      ]
+    },
+    {
+      "unit": "T0001",
+      "criterion": "T05",
+      "status": "PASS",
+      "reason": "A fala esclarece a combinação e a seleção comum em vez de repetir literalmente a tela.",
+      "anchors": [
+        {
+          "unit": "P0001",
+          "quote": "em que medida um método em etapas, combinando modelos de linguagem e um grafo de conhecimento, melhora a vinculação de descrições de serviços a itens do catálogo SINAPI, em comparação com recuperação híbrida (busca semântica e por termos) seguida de desambiguação por modelo de linguagem?"
+        },
+        {
+          "unit": "P0002",
+          "quote": "Comparamos duas estratégias completas: decisões intermediárias guiadas pelo grafo e recuperação híbrida, que combina similaridade semântica e correspondência de termos; ambas são seguidas de seleção pelo modelo."
+        }
+      ]
+    },
+    {
+      "unit": "T0002",
+      "criterion": "T01",
+      "status": "PASS",
+      "reason": "Representação não contínua: F2 é06, F3 pertence05/07; examinadas fronteiras reais05→06→07 no roteiro, não se fabrica transição06→05.",
+      "anchors": [
+        {
+          "unit": "P0002",
+          "quote": "Comparamos duas estratégias completas: decisões intermediárias guiadas pelo grafo e recuperação híbrida, que combina similaridade semântica e correspondência de termos; ambas são seguidas de seleção pelo modelo."
+        },
+        {
+          "unit": "P0003",
+          "quote": "Grandes modelos de linguagem, ou LLMs, já foram aplicados à classificação de descrições de serviços de construção e à extração de informações [Gatto et al., 2025]."
+        }
+      ]
+    },
+    {
+      "unit": "T0002",
+      "criterion": "T02",
+      "status": "PASS",
+      "reason": "Sem conectivo causal entre unidades do inventário; posição original05/07 preservada.",
+      "anchors": [
+        {
+          "unit": "P0002",
+          "quote": "Comparamos duas estratégias completas: decisões intermediárias guiadas pelo grafo e recuperação híbrida, que combina similaridade semântica e correspondência de termos; ambas são seguidas de seleção pelo modelo."
+        },
+        {
+          "unit": "P0003",
+          "quote": "Grandes modelos de linguagem, ou LLMs, já foram aplicados à classificação de descrições de serviços de construção e à extração de informações [Gatto et al., 2025]."
+        }
+      ]
+    },
+    {
+      "unit": "T0002",
+      "criterion": "T03",
+      "status": "PASS",
+      "reason": "Serviços do catálogo do estudo e descrições de serviços do antecedente são distinguidos, sem atribuir SINAPI a Gatto.",
+      "anchors": [
+        {
+          "unit": "P0002",
+          "quote": "Comparamos duas estratégias completas: decisões intermediárias guiadas pelo grafo e recuperação híbrida, que combina similaridade semântica e correspondência de termos; ambas são seguidas de seleção pelo modelo."
+        },
+        {
+          "unit": "P0003",
+          "quote": "Grandes modelos de linguagem, ou LLMs, já foram aplicados à classificação de descrições de serviços de construção e à extração de informações [Gatto et al., 2025]."
+        }
+      ]
+    },
+    {
+      "unit": "T0002",
+      "criterion": "T04",
+      "status": "PASS",
+      "reason": "Comparador próprio não é avaliado pelos dados de Gatto; ausência de comparação numérica preservada.",
+      "anchors": [
+        {
+          "unit": "P0002",
+          "quote": "Comparamos duas estratégias completas: decisões intermediárias guiadas pelo grafo e recuperação híbrida, que combina similaridade semântica e correspondência de termos; ambas são seguidas de seleção pelo modelo."
+        },
+        {
+          "unit": "P0003",
+          "quote": "Grandes modelos de linguagem, ou LLMs, já foram aplicados à classificação de descrições de serviços de construção e à extração de informações [Gatto et al., 2025]."
+        }
+      ]
+    },
+    {
+      "unit": "T0002",
+      "criterion": "T05",
+      "status": "PASS",
+      "reason": "Na fala real,05 prepara LLMs antes da pergunta06 e07 retoma as tarefas para contextualizar antecedentes.",
+      "anchors": [
+        {
+          "unit": "P0002",
+          "quote": "Comparamos duas estratégias completas: decisões intermediárias guiadas pelo grafo e recuperação híbrida, que combina similaridade semântica e correspondência de termos; ambas são seguidas de seleção pelo modelo."
+        },
+        {
+          "unit": "P0003",
+          "quote": "Grandes modelos de linguagem, ou LLMs, já foram aplicados à classificação de descrições de serviços de construção e à extração de informações [Gatto et al., 2025]."
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D01",
+      "status": "NA",
+      "reason": "fragmento localizado, sem certificar título, resumo ou conclusão externos.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D02",
+      "status": "PASS",
+      "reason": "Descrições de serviços, catálogo SINAPI e recuperação híbrida coerentes entre dados, curta/N e oral; texto da dissertação e completa intactos.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D03",
+      "status": "PASS",
+      "reason": "Pergunta preserva tarefa e comparador da introdução/artigo; método guiado por grafo e baseline em Compared Methods. Não aprova novas conclusões.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D04",
+      "status": "PASS",
+      "reason": "Crédito Gatto mantido; excerto breve transcrito e identificado a partir do original autorizado. Não redistribui PDF de terceiros nem inventa ética/financiamento.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D05",
+      "status": "PASS",
+      "reason": "Nenhum resultado suprimido ou recalculado; esclarecimento não reformula hipótese após avaliação.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D06",
+      "status": "PASS",
+      "reason": "Verificados retrieve_candidates, modo hybrid e vetores dense/sparse; detalhes do algoritmo16 preservados, sem alegação nova de reprodução.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D07",
+      "status": "PASS",
+      "reason": "Uma obra externa citada, Gatto2025; suporte introdução e entrada bibliográfica do roteiro correspondem ao mesmo DOI.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D08",
+      "status": "PASS",
+      "reason": "Escopo limitado05–07 e falas dependentes; somente fontes autorizadas, sem alterar dissertação, completa, resultados ou diagramas.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D09",
+      "status": "PASS",
+      "reason": "Engenharia Civil não presumida: serviços exemplificados04, SINAPI03 e agora catálogo explícito; híbrida descompactada no primeiro uso06.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D10",
+      "status": "PASS",
+      "reason": "Três enunciados únicos representam variantes equivalentes; DOM06/07 e ambas as falas confrontados; dez unidades e113 julgamentos cobertos.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D11",
+      "status": "PASS",
+      "reason": "Título, três autores, ano2025 e DOI confrontados com cabeçalho PDF e metadados/editor primários preservados; citação e entrada existentes permanecem.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D12",
+      "status": "PASS",
+      "reason": "Contrato, texto, inspeção inicial, consulta local, confronto e finalização registrados por checkpoints reais; nenhuma fonte necessária pendente.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D13",
+      "status": "PASS",
+      "reason": "Gatto é fonte única porque a afirmação é aplicação existencial desse estudo; não se infere consenso, superioridade ou exclusividade. Código e artigo próprios sustentam apenas comparador.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "G0001",
+      "criterion": "G01",
+      "status": "PASS",
+      "reason": "Representação reúne correções de clareza, sem formar nova fala contínua: catálogo, sinais de recuperação e objeto de classificação.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "G0001",
+      "criterion": "G02",
+      "status": "PASS",
+      "reason": "Pergunta difere do original apenas em catálogo e parêntese autorizado; classificação/extracão e referência preservadas. Não muda métrica, resultado ou estratégia.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "G0001",
+      "criterion": "G03",
+      "status": "PASS",
+      "reason": "Fronteiras reais04/05/06/07/08 e explicação16 lidas; falas seguem preparação→pergunta→antecedentes→fluxo. Público não precisa adivinhar o objeto.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    }
+  ],
+  "risk_reviews": [],
+  "profile_overrides": {
+    "audience": "Pesquisadores de Ciência da Computação no ENIAC, sem domínio pressuposto de Engenharia Civil",
+    "reader_context": {
+      "assumed_knowledge": [
+        "Fundamentos de Ciência da Computação"
+      ],
+      "not_assumed": [
+        "Engenharia Civil",
+        "Orçamentação de obras",
+        "SINAPI e seus catálogos e cadernos técnicos"
+      ],
+      "explanation_policy": "Definir os conceitos da construção civil antes de depender deles; explicar objeto, função, relações e consequência para a pesquisa. Não tratar familiaridade com Computação como domínio automático de toda técnica especializada."
+    }
+  },
+  "references": [
+    {
+      "id": "DELTA_GATTO2025",
+      "citation_key": "Gatto et al., 2025",
+      "identity": {
+        "title": "Towards Automation in Cost Estimation: LLM-based Methodology for Classifying and Extracting Cost Data from Tender Documents",
+        "author": "Gatto",
+        "year": "2025",
+        "identifier": "10.35490/ec3.2025.370"
+      },
+      "entry": {
+        "source": "DELTA_BIB",
+        "quote": "GATTO, Chiara; MIRARCHI, Claudio; PAVAN, Alberto. Towards Automation in Cost Estimation: LLM-based Methodology for Classifying and Extracting Cost Data from Tender Documents. European Conference on Computing in Construction, 2025. [DOI: 10.35490/EC3.2025.370](https://doi.org/10.35490/EC3.2025.370)."
+      },
+      "verification": {
+        "status": "PASS",
+        "reason": "Título, DOI, ano2025 e três autores reconciliados nesta rodada entre cabeçalho PDF, páginaEC3 e Crossref locais íntegros; duplicação given/family do depósito não foi repetida na entrada.",
+        "anchor": {
+          "source": "DELTA_GATTO_META",
+          "quote": "Towards Automation in Cost Estimation: LLM-based Methodology for Classifying and Extracting Cost Data from Tender Documents"
+        }
+      },
+      "publication_status": {
+        "status": "PASS",
+        "state": "checked_no_notice",
+        "reason": "Reexaminadas as representações primárias preservadas da editora e Crossref consultadas em18/10/2026, sem aviso de atualização/retratação nessas fontes; não é nova consulta online nem garantia universal.",
+        "anchor": {
+          "source": "DELTA_GATTO_PAGE",
+          "quote": "DOI: 10.35490/EC3.2025.370"
+        }
+      },
+      "consulted_sources": [
+        "DELTA_GATTO"
+      ]
+    }
+  ],
+  "source_requests": [],
+  "workflow": {
+    "steps": [
+      {
+        "id": "contract",
+        "status": "DONE",
+        "reason": "Autor autorizou explicitar catálogo e híbrida e corrigir objeto das descrições; público ENIAC e fronteiras05–07 fixados, sem tocar dissertação/completa/diagramas.",
+        "anchors": [
+          {
+            "ref": "F0001"
+          },
+          {
+            "ref": "F0002"
+          },
+          {
+            "ref": "F0003"
+          },
+          {
+            "source": "ARTICLE",
+            "quote": "It retrieves semantically and lexically similar SINAPI services and exposes service metadata during LLM Disambiguation, without enforcing graph-based compatibility constraints before retrieval.",
+            "locator": "Seção4.2 Compared Methods, parágrafo da hybrid retrieval baseline"
+          },
+          {
+            "source": "DELTA_GATTO",
+            "quote": "Specifically, it proposes a methodology to enhance the accuracy of classify work item descriptions according to a three-level knowledge hierarchical system. This approach allows the model to progressively adapt to specific contexts, facilitating a subsequent phase of relevant information extraction.",
+            "locator": "Página1, Introduction, coluna direita, penúltimo parágrafo"
+          }
+        ],
+        "basis_sha256": "67a64ad81a8740e0a0e35aa64642dc0d8788df618f0709c3a25e5ec81287576a",
+        "recorded_at": "2026-10-19T15:08:39.986224+00:00",
+        "reviewer": "Codex/root"
+      },
+      {
+        "id": "draft",
+        "status": "DONE",
+        "reason": "Representação de três enunciados únicos conferida com pergunta06, notas06 e variantes Gatto05/07; scan dez unidades sem falha automática.",
+        "anchors": [
+          {
+            "ref": "F0001"
+          },
+          {
+            "ref": "F0002"
+          },
+          {
+            "ref": "F0003"
+          },
+          {
+            "source": "ARTICLE",
+            "quote": "It retrieves semantically and lexically similar SINAPI services and exposes service metadata during LLM Disambiguation, without enforcing graph-based compatibility constraints before retrieval.",
+            "locator": "Seção4.2 Compared Methods, parágrafo da hybrid retrieval baseline"
+          },
+          {
+            "source": "DELTA_GATTO",
+            "quote": "Specifically, it proposes a methodology to enhance the accuracy of classify work item descriptions according to a three-level knowledge hierarchical system. This approach allows the model to progressively adapt to specific contexts, facilitating a subsequent phase of relevant information extraction.",
+            "locator": "Página1, Introduction, coluna direita, penúltimo parágrafo"
+          }
+        ],
+        "basis_sha256": "67a64ad81a8740e0a0e35aa64642dc0d8788df618f0709c3a25e5ec81287576a",
+        "recorded_at": "2026-10-19T15:08:40.039886+00:00",
+        "reviewer": "Codex/root"
+      },
+      {
+        "id": "initial_review",
+        "status": "DONE",
+        "reason": "113 critérios e três enunciados compostos examinados, com fronteiras reais e classificação de origem. Catálogo e serviços eliminam referentes ambíguos; parêntese explica híbrida sem mudar mecanismo.",
+        "anchors": [
+          {
+            "ref": "F0001"
+          },
+          {
+            "ref": "F0002"
+          },
+          {
+            "ref": "F0003"
+          },
+          {
+            "source": "ARTICLE",
+            "quote": "It retrieves semantically and lexically similar SINAPI services and exposes service metadata during LLM Disambiguation, without enforcing graph-based compatibility constraints before retrieval.",
+            "locator": "Seção4.2 Compared Methods, parágrafo da hybrid retrieval baseline"
+          },
+          {
+            "source": "DELTA_GATTO",
+            "quote": "Specifically, it proposes a methodology to enhance the accuracy of classify work item descriptions according to a three-level knowledge hierarchical system. This approach allows the model to progressively adapt to specific contexts, facilitating a subsequent phase of relevant information extraction.",
+            "locator": "Página1, Introduction, coluna direita, penúltimo parágrafo"
+          }
+        ],
+        "basis_sha256": "95d44414494752ff26c192fb9feca2b89ec559223b6a4033b1f79a753378362a",
+        "recorded_at": "2026-10-19T15:09:03.846588+00:00",
+        "reviewer": "Codex/root"
+      },
+      {
+        "id": "source_search",
+        "status": "DONE",
+        "reason": "PDF Gatto e metadados primários locais acessíveis; artigo próprio e implementação consultados. Nenhuma necessidade de download pelo usuário.",
+        "anchors": [
+          {
+            "ref": "F0001"
+          },
+          {
+            "ref": "F0002"
+          },
+          {
+            "ref": "F0003"
+          },
+          {
+            "source": "ARTICLE",
+            "quote": "It retrieves semantically and lexically similar SINAPI services and exposes service metadata during LLM Disambiguation, without enforcing graph-based compatibility constraints before retrieval.",
+            "locator": "Seção4.2 Compared Methods, parágrafo da hybrid retrieval baseline"
+          },
+          {
+            "source": "DELTA_GATTO",
+            "quote": "Specifically, it proposes a methodology to enhance the accuracy of classify work item descriptions according to a three-level knowledge hierarchical system. This approach allows the model to progressively adapt to specific contexts, facilitating a subsequent phase of relevant information extraction.",
+            "locator": "Página1, Introduction, coluna direita, penúltimo parágrafo"
+          }
+        ],
+        "basis_sha256": "14160b3be7d572c0018a4446787276317522e413ab6e96ae0f36f4685e9efe0b",
+        "recorded_at": "2026-10-19T15:09:03.894201+00:00",
+        "reviewer": "Codex/root"
+      },
+      {
+        "id": "source_validation",
+        "status": "DONE",
+        "reason": "Gatto p.1 conferido visualmente: work item descriptions, classificação, extração e APIs GPT; código híbrido e seleção comum confrontados com Compared Methods. Crédito e bibliografia íntegros.",
+        "anchors": [
+          {
+            "ref": "F0001"
+          },
+          {
+            "ref": "F0002"
+          },
+          {
+            "ref": "F0003"
+          },
+          {
+            "source": "ARTICLE",
+            "quote": "It retrieves semantically and lexically similar SINAPI services and exposes service metadata during LLM Disambiguation, without enforcing graph-based compatibility constraints before retrieval.",
+            "locator": "Seção4.2 Compared Methods, parágrafo da hybrid retrieval baseline"
+          },
+          {
+            "source": "DELTA_GATTO",
+            "quote": "Specifically, it proposes a methodology to enhance the accuracy of classify work item descriptions according to a three-level knowledge hierarchical system. This approach allows the model to progressively adapt to specific contexts, facilitating a subsequent phase of relevant information extraction.",
+            "locator": "Página1, Introduction, coluna direita, penúltimo parágrafo"
+          }
+        ],
+        "basis_sha256": "14160b3be7d572c0018a4446787276317522e413ab6e96ae0f36f4685e9efe0b",
+        "recorded_at": "2026-10-19T15:09:03.942976+00:00",
+        "reviewer": "Codex/root"
+      },
+      {
+        "id": "final_review",
+        "status": "DONE",
+        "reason": "Inspeção final das páginas PDF06/07 realizada; pergunta, cartões, fontes e separadores preservados. Gate limitado a dez unidades e113 critérios, sem aprovar o restante ou pendências19/20/22.",
+        "anchors": [
+          {
+            "ref": "F0001"
+          },
+          {
+            "ref": "F0002"
+          },
+          {
+            "ref": "F0003"
+          },
+          {
+            "source": "ARTICLE",
+            "quote": "It retrieves semantically and lexically similar SINAPI services and exposes service metadata during LLM Disambiguation, without enforcing graph-based compatibility constraints before retrieval.",
+            "locator": "Seção4.2 Compared Methods, parágrafo da hybrid retrieval baseline"
+          },
+          {
+            "source": "DELTA_GATTO",
+            "quote": "Specifically, it proposes a methodology to enhance the accuracy of classify work item descriptions according to a three-level knowledge hierarchical system. This approach allows the model to progressively adapt to specific contexts, facilitating a subsequent phase of relevant information extraction.",
+            "locator": "Página1, Introduction, coluna direita, penúltimo parágrafo"
+          }
+        ],
+        "basis_sha256": "bc932523e1cd5e8823d2b072ec1b69f819eabedecd680cc37641d5082e994d9a",
+        "recorded_at": "2026-10-19T15:09:59.046654+00:00",
+        "reviewer": "Codex/root"
+      }
+    ],
+    "history": [],
+    "reconciliation": null
+  },
+  "attribution_reviews": [
+    {
+      "unit": "F0001",
+      "unit_sha256": "ebacd5ad13338a93be267dd048e3cfb5130dd077b0d913fe5f10f749ce09c261",
+      "status": "PASS",
+      "reason": "Pergunta própria, não conclusão: tarefa e comparador preservados; catálogo e parenteses apenas tornam explícitos referentes existentes.",
+      "claims": [
+        {
+          "id": "CLAREZA-QUESTION",
+          "start": 0,
+          "end": 288,
+          "quote": "em que medida um método em etapas, combinando modelos de linguagem e um grafo de conhecimento, melhora a vinculação de descrições de serviços a itens do catálogo SINAPI, em comparação com recuperação híbrida (busca semântica e por termos) seguida de desambiguação por modelo de linguagem?",
+          "origin": "own_proposal",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Pergunta própria, não conclusão: tarefa e comparador preservados; catálogo e parenteses apenas tornam explícitos referentes existentes.",
+          "support": [
+            {
+              "source": "ARTICLE",
+              "quote": "It retrieves semantically and lexically similar SINAPI services and exposes service metadata during LLM Disambiguation, without enforcing graph-based compatibility constraints before retrieval.",
+              "locator": "Seção4.2 Compared Methods, parágrafo da hybrid retrieval baseline"
+            }
+          ],
+          "citations": []
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "unit_sha256": "6a4e6de0180d4e9d2c368fd802cb799e7d926d5d5bee12f77d39e06a668543c3",
+      "status": "PASS",
+      "reason": "Artigo compara duas estratégias com seleção por LLM; código retrieve_candidates usa modo hybrid e Qdrant armazena embeddings densos e sparse BM25. Não se define genericamente todo método híbrido nem se promete igualdade literal dos prompts.",
+      "claims": [
+        {
+          "id": "CLAREZA-BASELINE",
+          "start": 0,
+          "end": 211,
+          "quote": "Comparamos duas estratégias completas: decisões intermediárias guiadas pelo grafo e recuperação híbrida, que combina similaridade semântica e correspondência de termos; ambas são seguidas de seleção pelo modelo.",
+          "origin": "own_method",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Artigo compara duas estratégias com seleção por LLM; código retrieve_candidates usa modo hybrid e Qdrant armazena embeddings densos e sparse BM25. Não se define genericamente todo método híbrido nem se promete igualdade literal dos prompts.",
+          "support": [
+            {
+              "source": "ARTICLE",
+              "quote": "It retrieves semantically and lexically similar SINAPI services and exposes service metadata during LLM Disambiguation, without enforcing graph-based compatibility constraints before retrieval.",
+              "locator": "Seção4.2 Compared Methods, parágrafo da hybrid retrieval baseline"
+            },
+            {
+              "source": "SEARCH",
+              "quote": "\"hybrid\": RetrievalMode.HYBRID",
+              "locator": "QdrantSinapi.similarity_search, mapa do modo de recuperação"
+            },
+            {
+              "source": "ARTICLE",
+              "quote": "The proposed method follows the staged LLM+KG pipeline described in Section~\\ref{sec:pipeline}.",
+              "locator": "Seção4.2 Compared Methods, primeiro parágrafo sobre a proposta"
+            }
+          ],
+          "citations": []
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "unit_sha256": "c90922ea8e7be8e802c6f01af9e6ba4d6a94dffa79cdaf1aba46f781ac2c26e1",
+      "status": "PASS",
+      "reason": "Work item descriptions na introdução confirma objeto técnico; classificação e posterior extração no mesmo parágrafo, com pipeline/API GPT. Não se afirma que o estudo vincula a códigos SINAPI.",
+      "claims": [
+        {
+          "id": "CLAREZA-GATTO",
+          "start": 0,
+          "end": 163,
+          "quote": "Grandes modelos de linguagem, ou LLMs, já foram aplicados à classificação de descrições de serviços de construção e à extração de informações [Gatto et al., 2025].",
+          "origin": "external",
+          "mode": "paraphrase",
+          "status": "PASS",
+          "reason": "Work item descriptions na introdução confirma objeto técnico; classificação e posterior extração no mesmo parágrafo, com pipeline/API GPT. Não se afirma que o estudo vincula a códigos SINAPI.",
+          "support": [
+            {
+              "source": "DELTA_GATTO",
+              "quote": "Specifically, it proposes a methodology to enhance the accuracy of classify work item descriptions according to a three-level knowledge hierarchical system. This approach allows the model to progressively adapt to specific contexts, facilitating a subsequent phase of relevant information extraction.",
+              "locator": "Página1, Introduction, coluna direita, penúltimo parágrafo"
+            }
+          ],
+          "citations": [
+            {
+              "reference": "DELTA_GATTO2025",
+              "quote": "[Gatto et al., 2025]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

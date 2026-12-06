@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "review_type": "delegated_ai",
+  "delegated_by_user": true,
+  "human_review_performed": false,
+  "delegation": {
+    "policy": ".agents/skills/AVAL-DELEGADO.md",
+    "assigned_by": "/root",
+    "authorization": "AGENTS.md: Aval técnico delegado; pedido de ajuste da skill relatado pelo coordenador"
+  },
+  "reviewer": {
+    "agent": "/root/aval_skill_identificadores",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "independent_from_editor": true
+  },
+  "reviewed_at": "2026-11-20T02:33:46.718379+00:00",
+  "scope": "Somente a alteração da linha Tarefa reconhecível em references/opening-organization.md: entidade de destino versus código/identificador e granularidade versus cardinalidade. Não inclui prosa, LaTeX, PDF, capítulo, corpus ou resultados. Feedback posterior sobre abstrações na segunda frase da prosa foi comunicado, mas está fora deste aval; não motivou ampliação genérica da skill.",
+  "operation": "Manutenção de orientação editorial da skill; não criação de prosa científica da dissertação.",
+  "sources": [
+    {
+      "path": ".agents/skills/AVAL-DELEGADO.md",
+      "sha256": "376ea8caa13b8be0c83903ec9248a3fb233db696554e30f9db798c76df8e3aaa"
+    },
+    {
+      "path": ".agents/skills/write-scientific-text/SKILL.md",
+      "sha256": "4a09c03cf56191043a9ccf2bd55c313039fd4b35dd81f71240b5d6940c65ab86"
+    },
+    {
+      "path": ".agents/skills/write-scientific-text/references/opening-organization.md",
+      "sha256": "f2af0266c07bc23ec1e062d7501464b511e3b15e69decd901b4057b3221a055a"
+    },
+    {
+      "path": ".agents/skills/write-scientific-text/references/criteria.json",
+      "sha256": "708f797d786587a56437233364aa7377af029e0afb7a423caf05b4d57e518496"
+    },
+    {
+      "path": ".agents/skills/write-scientific-text/references/method-reporting-consistency.md",
+      "sha256": "c4aa7df85193f4cef4f2f674569ee5567d80388f2cfdf1382493e45c315a939d"
+    }
+  ],
+  "reviewed_change": {
+    "path": ".agents/skills/write-scientific-text/references/opening-organization.md",
+    "anchor": "Tabela Testes de aceitação da progressão argumentativa, linha Tarefa reconhecível",
+    "git_head": "fffbe5919ff4335feb90ede5029f70a2b5efc064",
+    "head_file_sha256": "785f213f275eaa3324580fe365904906dc31351943e4db1720ea434c011d9a3c",
+    "diff_sha256": "8d093db888819272a0943d5db71fdfeb393818a001e6323f672101fa40cd3aa1",
+    "diff_added_lines": 1,
+    "diff_removed_lines": 1
+  },
+  "decision": "approved",
+  "recommendation": "Integrar o ajuste localizado da skill. Manter a aplicação condicionada à tarefa e à necessidade do leitor, conforme o próprio contexto da referência; este aval não aprova automaticamente qualquer texto que use a orientação.",
+  "mandatory_corrections": [],
+  "localized_decisions": [
+    {
+      "id": "V01",
+      "anchor": "entidade de destino, distinguindo-a do código ou identificador que a representa",
+      "decision": "approve",
+      "reason": "Acrescenta distinção operacional ausente na redação anterior, que exigia apenas destino/saída. Exigir que o leitor reconheça o objeto do domínio evita que um rótulo como código substitua a explicação do que está sendo associado. Não exige definir internamente todo sistema de codificação."
+    },
+    {
+      "id": "V02",
+      "anchor": "separar sua granularidade da quantidade de respostas retornadas: um registro individual não implica uma única resposta",
+      "decision": "approve",
+      "reason": "Resolve a leitura alternativa de individual como cardinalidade. A granularidade caracteriza cada entidade/registro; a cardinalidade caracteriza quantas respostas a operação retorna. A frase impede inferência indevida de K=1 e também não impõe K>1."
+    },
+    {
+      "id": "V03",
+      "anchor": "o leitor precisa supor a tarefa, o significado de um código ou se “individual” caracteriza o registro ou a cardinalidade da saída",
+      "decision": "approve",
+      "reason": "O lado de rejeição corresponde às novas evidências exigidas; não rejeita a palavra individual por si só, mas a ambiguidade que exige suposição. Reutiliza F03/F12, P03, S02 e D09 sem criar critério ou gate paralelo."
+    },
+    {
+      "id": "V04",
+      "anchor": "Aplicar os testes abaixo às aberturas e, quando pertinente, a outras passagens argumentativas; em tarefas de associação",
+      "decision": "approve",
+      "reason": "A referência delimita o gênero e a pertinência, e a própria linha condiciona entrada/relação/destino às tarefas de associação. A orientação não exige uma entidade catalogada ou uma saída de recuperação em todo gênero científico; admite definição anterior inspecionada. Não transporta SINAPI, K ou uma sequência retórica fixa à regra geral."
+    },
+    {
+      "id": "V05",
+      "anchor": "Comparação com Exemplos representativos e Dimensões e incerteza",
+      "decision": "approve",
+      "reason": "A busca na skill localizou orientações anteriores sobre destino/granularidade e natureza/granularidade/incerteza. Elas tratam da pertinência de exemplos ou de dimensões dos resultados, sem explicitar entidade versus identificador e granularidade versus cardinalidade. O ajuste acrescenta precisão local a Tarefa reconhecível, em vez de duplicar outra seção."
+    }
+  ],
+  "verification": [
+    {
+      "kind": "diff_inspection",
+      "result": "PASS",
+      "evidence": "git diff --numstat mostra uma linha adicionada e uma removida somente na referência delimitada; leitura integral da referência e comparação com critérios e orientação de resultados."
+    },
+    {
+      "kind": "existing_tests_output_inspected",
+      "path": "/tmp/testes-skill-identificadores.txt",
+      "sha256": "dc05214c1572b8aae15b4ed8485113eb8aec499d8bfdd900372159cf29b46118",
+      "result": "PASS",
+      "evidence": "Saída existente inspecionada: Ran 206 tests in 2.147s; OK. O revisor não executou essa suíte nem criou novos testes."
+    },
+    {
+      "kind": "quick_validate_attempt",
+      "command": "python /home/rrdls/.codex/skills/.system/skill-creator/scripts/quick_validate.py .agents/skills/write-scientific-text",
+      "result": "UNAVAILABLE",
+      "exit_code": 1,
+      "evidence": "ModuleNotFoundError: No module named yaml. A tentativa não examinou a skill; não foi relatada como sucesso."
+    },
+    {
+      "kind": "quick_validate_retry",
+      "command": "/home/rrdls/miniconda3/bin/python3 /home/rrdls/.codex/skills/.system/skill-creator/scripts/quick_validate.py .agents/skills/write-scientific-text",
+      "result": "PASS",
+      "exit_code": 0,
+      "evidence": "Skill is valid! Executado pelo revisor com interpretador indicado pelo coordenador."
+    }
+  ],
+  "limitations": [
+    "Aval técnico por IA distinto do autor; não é participação humana, revisão por pares ou aprovação institucional.",
+    "A primeira tentativa de quick_validate não concluiu por dependência ambiental ausente; a retomada com o interpretador indicado concluiu com código zero. O resultado mecânico não substitui os cinco julgamentos semânticos localizados.",
+    "Não foram criados testes, alterados outros arquivos da skill ou examinada a implementação da mudança na prosa."
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "status": "HISTORICAL_LEDGER_INTEGRITY_VERIFIED_NOT_SCIENTIFIC_APPROVAL",
+  "created_at": "2026-10-18T10:22:46.638014+00:00",
+  "reviewer": "/root",
+  "report_sha256": "b833348e90f69aaca76e17d58e5bd2389e95c819c6375fde6c2a55625956d955",
+  "manifest_sha256": "23b1ab175224c7e85afc39114acc24837201b82596325bd842fa002281f52356",
+  "script_sha256": "d1541038f9fee4bce570addecd5c975c3c88e565133b23f2e8b87c5c5b86cda0",
+  "historical_revision": "731f929aa4b5a2fd6de620ed48415c33842d5254",
+  "counts": {
+    "sources": 71,
+    "literal_witnesses": 48,
+    "units": 813,
+    "claims": 869,
+    "citations_local_to_unit": 41,
+    "connections": 23,
+    "statuses_preserved": {
+      "PASS": 799,
+      "UNKNOWN": 9,
+      "FAIL": 5
+    }
+  },
+  "source_resolution": [
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+      "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/pipeline.py",
+      "sha256": "0bae46d982ba579bdf60a548de5b9fd21dd7e6b890965095929f14f3fb0d16f8",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/graphdb_store.py",
+      "sha256": "439d645f6c7559005b26b7586d66953205227a97406669c180f09cff247ba0f1",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/qdrant_documents.py",
+      "sha256": "90ab4d0fadf6b1f908dd2ddf7899812d905b74c06ed38bd49542679472998891",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/semantic_baseline/pipeline.py",
+      "sha256": "515ccccd36c7e57d5134da788c3ab36e4b91377c145d76f29c3201948c91c2cb",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/sinapi/qdrant_simple.py",
+      "sha256": "afa356c478b29f55a2f7219288f5dee0ca97623c999cb55145185b98af5859cc",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/evaluation_kg/metrics.py",
+      "sha256": "3ad1e210598de0b12a97db003890326468e55e803e70ec36b3d75a21127db8ef",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/evaluation_kg/evaluator.py",
+      "sha256": "f3f70757b1292190bc03bb7ad42a3dedfd9f3102ba113cf10092f01c09135a59",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/avaliacao-experimental-mecanismos/fontes/relato-autor-referencia-v1.txt",
+      "sha256": "b7dd3f19be10e37c0d40ac25e4e5c9ab85b316cae7eb384811881d23124ad9b4",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/avaliacao-experimental-mecanismos/fontes/relato-autor-referencia-v2.txt",
+      "sha256": "2bf8aa7ec87f45b65cc2e4965736192b1d2321a47fa406bfbe84d4ad86ade922",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/esgoto-89714.txt",
+      "sha256": "c57c1f3fbd373d0eb630b5a918e6f4b153db833fafdf599c8f4f35e3c83c8b4a",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/esgoto-89800.txt",
+      "sha256": "9d241848dfb0636f7fa188f7ce12a5e4c4096ae23e16318b6c505be59f8871ca",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/esgoto-89848.txt",
+      "sha256": "1e317a39d4dce99bd6d94ac64be5d22d1ab7154899fe31fc1d2b187776dba42c",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/qwen.txt",
+      "sha256": "1b87f8b52b1eb33349530db35db476977f8a4474a85d4b9515fc574a148d91be",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/fastembed.txt",
+      "sha256": "2e1b06b64056b5af2156cae8f6d0f2dd5063642e7415d6f8ad9b4a2d2be350c0",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-cientifica-24-25-v1/fontes/token.txt",
+      "sha256": "13e349f329aa69afdf8bb927bb0c173876d328d49baaaef23d97f74a95b125f0",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-cientifica-24-25-v1/fontes/clean.txt",
+      "sha256": "1e5b733b6c33dc1ac5cd1f3ffe76b477549392f0c45f8a46f6945b9a71b16f6d",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-cientifica-24-25-v1/fontes/manning.txt",
+      "sha256": "c2ed032f1f686e0a954f8637b78e58cb6d4b34814bb83b2e92042e00139790aa",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/ir-idf.txt",
+      "sha256": "ffd2b5fe03a7ce9d46cd22f3c760476457ef65d35a7c2397fb01957d0ecba286",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/referencial/fontes/rrf.txt",
+      "sha256": "51f700e419a8787e7326847bbc674ddd37cfc4848862fe45f6bb94ec0ccc913e",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/langchain-qdrant.txt",
+      "sha256": "bc4aaff5e17ee9168854f9c2d0e70e9538052bfe6b6d07a83e03530e4b4c7cdc",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/avaliacao-experimental-mecanismos/fontes/manning-v6/metricas.txt",
+      "sha256": "15e21137ace82c77350c93b9300b0b3588c93b7d3d8ef0c1ed0e0af16a3070d5",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/data/ubs-porte-1/chunks/ubs-porte-1-all.jsonl",
+      "sha256": "767848ee0c57afc0616731a8a0a343ba04c2660ead635bb8f7ce1e931a944912",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/data/creche-tipo-1/chunks/creche-tipo-1-all.jsonl",
+      "sha256": "3d7835811ecb630d059203ce7524ef1113ec0bd65dba196be1b64cbc86a75f85",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/data/ceu-da-cultura/chunks/ceu-da-cultura-all.jsonl",
+      "sha256": "c1d325e3b6ffe9e84544279e3820c7bbbd873e322fc59e150791b754cb8dc6cf",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/data/consolidated/chunks/consolidated-all.jsonl",
+      "sha256": "dab96b7170bc4f2c1ad30808e7359c7612f32db64a4d1b533806ed200cc1bfec",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/data/consolidated/gold/dataset_gold.json",
+      "sha256": "acb6a34214d3e1fa6ef04b84f839fd30991219c3c0b68787e8be743465cb5c37",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/SlideBodyMore.tsx",
+      "sha256": "6f3d95a3139b3db6eacd7882f8e51f2fa8b06ffb5824c6c5ea7321a8f9063185",
+      "mode": "historical_git_checkpoint_not_current_runtime"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/RetrievalRepresentations.tsx",
+      "sha256": "fcadf2f25fd175bab67c32ab6e3dbfa8bc52be5c3dee10854bcb89b11909214d",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/resultados-discussao-mecanismos/recontar_quantitativo_v5.py",
+      "sha256": "1144a08022e9a3d8edf87bd16d4d4a12b6327022511524a279f8af9f04e21503",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/results.json",
+      "sha256": "341df51c713987c1687b6c8395429782971451af9668d652413962b9b70cdd76",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/avaliacao-experimental-mecanismos/fontes/manning-v6/identidade.txt",
+      "sha256": "c00bd469a4f22e815f0dd019a2990bca28ab0ce18a4907ccb8e0984478f93bc6",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/introducao/fontes/extracoes/tcu-2014.txt",
+      "sha256": "07410c6692960ea7da5bbaaa7997bb46ee9c6ce0d7dc3f8840e9050e9b597c7e",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/ibge2017sinapi.txt",
+      "sha256": "1eef82baba8b0fe4c4fc44317d2b0bff26f89b2477e5bbbaff28bdc4952e8d89",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/esgoto-identidade.txt",
+      "sha256": "9360f53b6946388d4110fd242b8944143d91d6c4f86133332102fcbc06f3e8f0",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/introducao/fontes/extracoes/sevgili-2022.txt",
+      "sha256": "19fa8789f0e5d2bb512deb9b85b299be5336c281b905d8b6c259bb6b2318ab31",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/sevgili-crossref-v9.json",
+      "sha256": "a402973d37b0c54782d10574485a139ef8ce0c80d0d7dcc65258da5ca83066ea",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/fonte-ec32025_370.txt",
+      "sha256": "8281eb89b6102510511aadd4ad103d846daa02361930cb3bc27b26dea1eac3c3",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/fonte-ec32025_454.txt",
+      "sha256": "292bd0a1da8a150a9d79a65431ba795fa3f2b0f1e7aedbe1b6d6794ed4be231b",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/fonte-ec32024_286.txt",
+      "sha256": "2c10e70ab8c25174d2abeb2d74955afb65c813b475b20ec25bf5b399c0b5056a",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/fonte-ec32025_366.txt",
+      "sha256": "5a5725607f587fbe212ed7e1afd9ab0cb05ecce243abef138e8196e3b4d1b9f4",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/herman-excerto.txt",
+      "sha256": "6261cc3104593bffcd41b2afdb37eabbadb18110e200f522ae6b25c5225f7f8e",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/rdf-texto.txt",
+      "sha256": "d8348ce24d797ddf9257906dfadbb3ad30c14eb10d98fd8d86d50bc1edeed546",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/neon-primario.txt",
+      "sha256": "1bcac16cfd9f4fe8e3561f62cd65209dc1aec06f1d15e2dd44ad9ce05bc73190",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/qwen-metadata.txt",
+      "sha256": "920d3107e948caed6e094cd5e7b138ac5bf6bcc6741a8aeac131b3b639440edb",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/fastembed-metadata.txt",
+      "sha256": "61bee485cd765eb8578ba9926aec446c45bb53b141b635ec0f759d3b30b8c7e2",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/verificacao-bibliografica-atual-v1/fastembed-release-consulta.json",
+      "sha256": "c323d8aa281b0e5cf3f5bf366974cda5239987a3b98b313852b67429a8223842",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/perfil-escrita.json",
+      "sha256": "115e7ff7e58d6cd0eed4578bdc927176d3d340bfca70e80b40c7f1ead89e700d",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/results/consolidated-gemini-3.1-flash-lite-chain-kg-graphdb-consolidated-spreadsheet-fgtop3-cadtop3-ctop3-distop3-reasoning-low-k10/report.json",
+      "sha256": "8d31973b90e13213357563d46f70d8cbc825efba858b4ba89e227438a960853d",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/results/consolidated-gemini-3.1-flash-lite-chain-kg-graphdb-consolidated-spreadsheet-fgtop3-cadtop3-ctop3-distop3-reasoning-low-k15/report.json",
+      "sha256": "d2febfb8ffb2a7e8ab7a0e001f7fcabe8cc91b81fce19f1989c1871b2f7b9ca1",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/results/consolidated-gemini-3.1-flash-lite-chain-kg-graphdb-consolidated-spreadsheet-fgtop3-cadtop3-ctop3-distop3-reasoning-low-k5/report.json",
+      "sha256": "2711072e3fc6804a5ba4e59b89487c64ba606d0ff7146a0326316b3cfb74203e",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/results/consolidated-gpt-5.4-nano-openai-chain-kg-graphdb-consolidated-spreadsheet-fgtop3-cadtop3-ctop3-distop3-reasoning-low-k10/report.json",
+      "sha256": "ba2119d7a765d8e1b78ee1bfb8446bf2d76790a0a8f8b1466c50b05aee1f084f",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/results/consolidated-gpt-5.4-nano-openai-chain-kg-graphdb-consolidated-spreadsheet-fgtop3-cadtop3-ctop3-distop3-reasoning-low-k15/report.json",
+      "sha256": "803727cb3e1306e2c3a56e56da0c596a0e4e92bb490dfb39a3e73bda256a3f2e",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/results/consolidated-gpt-5.4-nano-openai-chain-kg-graphdb-consolidated-spreadsheet-fgtop3-cadtop3-ctop3-distop3-reasoning-low-k5/report.json",
+      "sha256": "fb2bd6404cedde4b16e8b2854de4f5385ad87dbdc3dba518f6a2ef56f82ae5fa",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/semantic_baseline/results/consolidated-gemini-3.1-flash-lite-semantic-baseline-consolidated-spreadsheet-inhi-inel-distop3-reasoning-low-k10/report.json",
+      "sha256": "7024775a060aea3da02feb09ee90490ef61da8852bac620508969b4d1d76e817",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/semantic_baseline/results/consolidated-gemini-3.1-flash-lite-semantic-baseline-consolidated-spreadsheet-inhi-inel-distop3-reasoning-low-k15/report.json",
+      "sha256": "e43d1fdafb8c54c26d4345ab6449638935886d669ff9de878a1d4d21dcd97ee8",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/semantic_baseline/results/consolidated-gemini-3.1-flash-lite-semantic-baseline-consolidated-spreadsheet-inhi-inel-distop3-reasoning-low-k5/report.json",
+      "sha256": "caf87d0b7b6d61f93abc7f431a92b8fbdedd4f2d54adcdadb5ea6bbaead2bfb8",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/semantic_baseline/results/consolidated-gpt-5.4-nano-openai-semantic-baseline-consolidated-spreadsheet-inhi-inel-distop3-reasoning-low-k10/report.json",
+      "sha256": "10c8bd5a4df1653e86bf407596b778bfb4616bd01b6034b2223b93fbe6274da1",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/semantic_baseline/results/consolidated-gpt-5.4-nano-openai-semantic-baseline-consolidated-spreadsheet-inhi-inel-distop3-reasoning-low-k15/report.json",
+      "sha256": "6129c49b4037f67373ac27b95574ff37aa85b3f5e074e1815101a2600486f056",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/semantic_baseline/results/consolidated-gpt-5.4-nano-openai-semantic-baseline-consolidated-spreadsheet-inhi-inel-distop3-reasoning-low-k5/report.json",
+      "sha256": "2cae9ace28ebd8afef6844adfc7751996ee69d31081cfd15a97ebf24e50a86ca",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+      "sha256": "9cf1ca2965d9ef680d451ffe10e2f8ad6d8b47aca75fcb604df40b89217ff972",
+      "mode": "historical_git_checkpoint_not_current_runtime"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+      "sha256": "aa7a00998e8d35db8262704db0706257c047ecd3d071a947d8c06575f4ac092e",
+      "mode": "historical_git_checkpoint_not_current_runtime"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/cientifica/material-composto-v6.md",
+      "sha256": "e36182004d9705554465b77a5a561045c610952c2a01d1c1c7bf1e8663c35c31",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/cientifica/manifest-v6.json",
+      "sha256": "23b1ab175224c7e85afc39114acc24837201b82596325bd842fa002281f52356",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/cientifica/extracao-material-v6.json",
+      "sha256": "df3ed3b1c58d7a5fa1f9519ba7dbd4d4375b1224c4ba4f57829c4d530b22c9b1",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v4.json",
+      "sha256": "12e486092d04465250b6378bc10681d92827b2d0ff1a51e6f0c692aaac4089fc",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-draft.pdf",
+      "sha256": "bd95efaa3ba019b286b6354d3090a5448309a8f4e01607906e38b1ccea34ae88",
+      "mode": "historical_git_checkpoint_not_current_runtime"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/verificacao-bibliografica-atual-v1.json",
+      "sha256": "3e0433e28a832f434fed1736c7eb1d0931d7d727b0f29972327241a13e10d127",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/impacto-erratas-usadas-v1.json",
+      "sha256": "12f38eae6bb02e00b7eb9c1e0a0d57062dcd91b07ebb5039fdcd491e1a8f6b3e",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/preparacao-reparo-tokens-v1.json",
+      "sha256": "f8a7470c8dfab6a995f7b8aaa885de893d63c31a8b115b5d736f74d1b0830c88",
+      "mode": "current_file"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/avaliacao-experimental-mecanismos/fontes/manning-v6/errata.txt",
+      "sha256": "c51a8abb0ef658892cde3d1cc76739ffa3a50eada4bbf710c2f7fe34215f24c7",
+      "mode": "current_file"
+    }
+  ],
+  "unresolved": [
+    "Razões/Markdown mencionam c=10; a tela26 usa60. O parecer precisa de corrigenda explícita antes dessa integração.",
+    "Fronteiras formais fórmula+caption24/25/26 e avisos remotos continuam pendentes.",
+    "O estado PASS de origem/suporte não aprova outros critérios nem a implicação científica por comparação de strings.",
+    "Este parecer é histórico v6; as alterações7/14/28/31 e os IDs da v7 exigem reconciliação localizada."
+  ],
+  "canonical_files_changed": false
+}

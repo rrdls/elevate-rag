@@ -1,0 +1,137 @@
+{
+  "recorded_at": "2026-10-15T23:04:11.215Z",
+  "scope": "Texto integral de estudo/fala. Não certifica plano operacional completo, figuras, aplicativo ou exportações.",
+  "scientific_state": "ACCEPTED",
+  "input": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/replanejamento/ROTEIRO-FALA.md",
+  "sha256": "2a138b9fb0db2edc02e3414e6fbbc2f87f4e6fba79f56609451566edaca383ca",
+  "units": 270,
+  "semantic_checks": 3416,
+  "automatic_checks": 3,
+  "risks_examined": 10,
+  "statuses": {
+    "PASS": 2399,
+    "NA": 1017
+  },
+  "execution_steps": [
+    {
+      "step": "contract",
+      "status": "DONE",
+      "recorded_at": "2026-10-15T23:02:16.181289+00:00"
+    },
+    {
+      "step": "draft",
+      "status": "DONE",
+      "recorded_at": "2026-10-15T23:02:16.996398+00:00"
+    },
+    {
+      "step": "initial_review",
+      "status": "DONE",
+      "recorded_at": "2026-10-15T23:02:18.072183+00:00"
+    },
+    {
+      "step": "source_search",
+      "status": "DONE",
+      "recorded_at": "2026-10-15T23:02:58.920457+00:00"
+    },
+    {
+      "step": "source_validation",
+      "status": "DONE",
+      "recorded_at": "2026-10-15T23:02:59.794123+00:00"
+    },
+    {
+      "step": "final_review",
+      "status": "DONE",
+      "recorded_at": "2026-10-15T23:03:00.711936+00:00"
+    }
+  ],
+  "references": 7,
+  "open_source_requests": 0,
+  "words": 1041,
+  "planned_seconds": 540,
+  "margin_seconds": 60,
+  "slides": [
+    {
+      "slide": 1,
+      "heading": "Slide 01 — Título e autoria",
+      "seconds": 20,
+      "accumulated": "0:20",
+      "orthographic_words_excluding_citations": 44
+    },
+    {
+      "slide": 2,
+      "heading": "Slide 02 — Da descrição ao serviço de referência",
+      "seconds": 45,
+      "accumulated": "1:05",
+      "orthographic_words_excluding_citations": 91
+    },
+    {
+      "slide": 3,
+      "heading": "Slide 03 — O mesmo tubo, condições diferentes",
+      "seconds": 55,
+      "accumulated": "2:00",
+      "orthographic_words_excluding_citations": 111
+    },
+    {
+      "slide": 4,
+      "heading": "Slide 04 — A ontologia organiza o que será consultado",
+      "seconds": 55,
+      "accumulated": "2:55",
+      "orthographic_words_excluding_citations": 92
+    },
+    {
+      "slide": 5,
+      "heading": "Slide 05 — Da documentação ao grafo",
+      "seconds": 60,
+      "accumulated": "3:55",
+      "orthographic_words_excluding_citations": 119
+    },
+    {
+      "slide": 6,
+      "heading": "Slide 06 — Um serviço concreto no grafo",
+      "seconds": 45,
+      "accumulated": "4:40",
+      "orthographic_words_excluding_citations": 81
+    },
+    {
+      "slide": 7,
+      "heading": "Slide 07 — Como a descrição percorre o grafo",
+      "seconds": 70,
+      "accumulated": "5:50",
+      "orthographic_words_excluding_citations": 144
+    },
+    {
+      "slide": 8,
+      "heading": "Slide 08 — Duas rotas, uma regra de acerto",
+      "seconds": 60,
+      "accumulated": "6:50",
+      "orthographic_words_excluding_citations": 128
+    },
+    {
+      "slide": 9,
+      "heading": "Slide 09 — O resultado da comparação",
+      "seconds": 60,
+      "accumulated": "7:50",
+      "orthographic_words_excluding_citations": 98
+    },
+    {
+      "slide": 10,
+      "heading": "Slide 10 — Contrapartida e alcance",
+      "seconds": 40,
+      "accumulated": "8:30",
+      "orthographic_words_excluding_citations": 87
+    },
+    {
+      "slide": 11,
+      "heading": "Slide 11 — Contribuições e encerramento",
+      "seconds": 30,
+      "accumulated": "9:00",
+      "orthographic_words_excluding_citations": 46
+    }
+  ],
+  "limitations": [
+    "Contagem ortográfica não equivale à duração oral; falta ensaio humano cronometrado.",
+    "Texto aceito não aprova diagramas ainda inexistentes.",
+    "Slides novos não criados nesta fase; aplicativo e exportações anteriores não representam este roteiro.",
+    "Sem commit ou push neste pacote de replanejamento."
+  ]
+}

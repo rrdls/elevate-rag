@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "document_sha256": "1da9e6accfce486c4f087389cd1df51fb786b896bfe6731ee6ed886073a716c8",
+  "catalog_sha256": "516a705a154bd207268f16d67149109cdd23bd9a7a0ff23c1243662d70f6f856",
+  "protocol_sha256": "e879ffe4ec49d2503fd61e0a9b03a5637a3fabbd799a1018853f428eaf3c63c6",
+  "format": "markdown",
+  "scope": "fragment",
+  "profile": {
+    "path": "/home/rrdls/eqm-code-renato-ramos/perfil-escrita.json",
+    "sha256": "115e7ff7e58d6cd0eed4578bdc927176d3d340bfca70e80b40c7f1ead89e700d",
+    "data": {
+      "schema_version": 1,
+      "language": "pt-BR",
+      "audience": "Banca de mestrado e pesquisadores de Ciência da Computação",
+      "discipline": "Ciência da Computação aplicada à construção civil",
+      "reader_context": {
+        "assumed_knowledge": [
+          "Fundamentos de Ciência da Computação"
+        ],
+        "not_assumed": [
+          "Engenharia Civil",
+          "Orçamentação de obras",
+          "SINAPI e seus catálogos e cadernos técnicos"
+        ],
+        "explanation_policy": "Definir os conceitos da construção civil antes de depender deles; explicar objeto, função, relações e consequência para a pesquisa. Não tratar familiaridade com Computação como domínio automático de toda técnica especializada."
+      },
+      "citation_policy": {
+        "external_sentence_citation": true,
+        "consulted_support_required": true,
+        "verified_reference_required": true,
+        "common_knowledge_exemption": false
+      }
+    },
+    "selection": "explicit"
+  },
+  "units": [
+    {
+      "id": "P0001",
+      "kind": "paragraph",
+      "start": 0,
+      "end": 662,
+      "line": 1,
+      "text": "As duas tabelas transcrevem seis linhas reais das listas de materiais do grupo UBS do acervo, com descrição, item, quantidade e unidade, identificando arquivos, folha e linhas; as três linhas hidrossanitárias 54–56 mostram tubo PVC com 100, 50 e 75 mm e quantidades 99,36, 38,88 e 25,59 m, enquanto as elétricas 9, 10 e 13 mostram duas caixas PVC e uma curva, com 290, 86 e 1 peças; a preparação combina seção, subseção, descrição e item, elimina campos inteiros vazios ou repetidos, consolida espaços e converte o texto para maiúsculas; quantidade, unidade e origem permanecem nos metadados, e os códigos internos da planilha não são alvos SINAPI já vinculados."
+    },
+    {
+      "id": "F0001",
+      "kind": "sentence",
+      "start": 0,
+      "end": 662,
+      "line": 1,
+      "text": "As duas tabelas transcrevem seis linhas reais das listas de materiais do grupo UBS do acervo, com descrição, item, quantidade e unidade, identificando arquivos, folha e linhas; as três linhas hidrossanitárias 54–56 mostram tubo PVC com 100, 50 e 75 mm e quantidades 99,36, 38,88 e 25,59 m, enquanto as elétricas 9, 10 e 13 mostram duas caixas PVC e uma curva, com 290, 86 e 1 peças; a preparação combina seção, subseção, descrição e item, elimina campos inteiros vazios ou repetidos, consolida espaços e converte o texto para maiúsculas; quantidade, unidade e origem permanecem nos metadados, e os códigos internos da planilha não são alvos SINAPI já vinculados.",
+      "parent": "P0001"
+    },
+    {
+      "id": "P0002",
+      "kind": "paragraph",
+      "start": 664,
+      "end": 1428,
+      "line": 3,
+      "text": "O registro 0523 contém a descrição PVC ACESSÓRIOS - PVC ESGOTO - TUBO PVC PONTA-BOLSA C/ VIROLA - 100 MM - 4\", um item em gold_items, classificação INHI no grupo de esgoto e caderno de instalações prediais de esgoto, componente normalizado TUBO, atributo DIMENSAO_NOMINAL=100 MM e códigos 89714, 89800, 89848; os serviços distinguem instalação em ramal, prumada ou subcoletor aéreo [CAIXA, 2023]; a entrada não especifica essa posição e a anotação preserva três alternativas para um item, sem exigir seleção de todos; trata-se do registro anotado preservado, não resposta do modelo nem nova validação independente; o executor usa a descrição na inferência e associa o gold ao resultado depois da predição, e Hit@3 verifica presença de ao menos um código aceitável."
+    },
+    {
+      "id": "F0002",
+      "kind": "sentence",
+      "start": 664,
+      "end": 1428,
+      "line": 3,
+      "text": "O registro 0523 contém a descrição PVC ACESSÓRIOS - PVC ESGOTO - TUBO PVC PONTA-BOLSA C/ VIROLA - 100 MM - 4\", um item em gold_items, classificação INHI no grupo de esgoto e caderno de instalações prediais de esgoto, componente normalizado TUBO, atributo DIMENSAO_NOMINAL=100 MM e códigos 89714, 89800, 89848; os serviços distinguem instalação em ramal, prumada ou subcoletor aéreo [CAIXA, 2023]; a entrada não especifica essa posição e a anotação preserva três alternativas para um item, sem exigir seleção de todos; trata-se do registro anotado preservado, não resposta do modelo nem nova validação independente; o executor usa a descrição na inferência e associa o gold ao resultado depois da predição, e Hit@3 verifica presença de ao menos um código aceitável.",
+      "parent": "P0002"
+    },
+    {
+      "id": "P0003",
+      "kind": "paragraph",
+      "start": 1430,
+      "end": 2285,
+      "line": 5,
+      "text": "Token é uma unidade de texto processada pelo modelo e pode corresponder a parte de uma palavra [Google, Gemini API, s.d.]; no recorte INHI/INEL de 354 descrições, a proposta teve Hit@3 maior nos seis pares modelo×k avaliados, chegando a 96,61% contra 82,49% com Gemini 3.1 Flash Lite/k15, diferença de 14,12 pontos percentuais, com mais chamadas e razões de tokens proposta/híbrido entre 2,49 e 5,66; a contribuição combina Entity Linking a serviços SINAPI, interpretação por LLM, opções do grafo e registro das decisões intermediárias que permite localizar perdas, sem isolar causalmente o efeito da ontologia; retirar a tela de seleção conserva sua explicação na fala da recuperação e da baseline, e a agenda mantém apenas ampliar classes, avaliar textos narrativos e outros LLMs, como propostas autorais de continuidade, não resultados já demonstrados."
+    },
+    {
+      "id": "F0003",
+      "kind": "sentence",
+      "start": 1430,
+      "end": 2285,
+      "line": 5,
+      "text": "Token é uma unidade de texto processada pelo modelo e pode corresponder a parte de uma palavra [Google, Gemini API, s.d.]; no recorte INHI/INEL de 354 descrições, a proposta teve Hit@3 maior nos seis pares modelo×k avaliados, chegando a 96,61% contra 82,49% com Gemini 3.1 Flash Lite/k15, diferença de 14,12 pontos percentuais, com mais chamadas e razões de tokens proposta/híbrido entre 2,49 e 5,66; a contribuição combina Entity Linking a serviços SINAPI, interpretação por LLM, opções do grafo e registro das decisões intermediárias que permite localizar perdas, sem isolar causalmente o efeito da ontologia; retirar a tela de seleção conserva sua explicação na fala da recuperação e da baseline, e a agenda mantém apenas ampliar classes, avaliar textos narrativos e outros LLMs, como propostas autorais de continuidade, não resultados já demonstrados.",
+      "parent": "P0003"
+    },
+    {
+      "id": "T0001",
+      "kind": "transition",
+      "start": 0,
+      "end": 1428,
+      "line": 1,
+      "text": "As duas tabelas transcrevem seis linhas reais das listas de materiais do grupo UBS do acervo, com descrição, item, quantidade e unidade, identificando arquivos, folha e linhas; as três linhas hidrossanitárias 54–56 mostram tubo PVC com 100, 50 e 75 mm e quantidades 99,36, 38,88 e 25,59 m, enquanto as elétricas 9, 10 e 13 mostram duas caixas PVC e uma curva, com 290, 86 e 1 peças; a preparação combina seção, subseção, descrição e item, elimina campos inteiros vazios ou repetidos, consolida espaços e converte o texto para maiúsculas; quantidade, unidade e origem permanecem nos metadados, e os códigos internos da planilha não são alvos SINAPI já vinculados.\n\nO registro 0523 contém a descrição PVC ACESSÓRIOS - PVC ESGOTO - TUBO PVC PONTA-BOLSA C/ VIROLA - 100 MM - 4\", um item em gold_items, classificação INHI no grupo de esgoto e caderno de instalações prediais de esgoto, componente normalizado TUBO, atributo DIMENSAO_NOMINAL=100 MM e códigos 89714, 89800, 89848; os serviços distinguem instalação em ramal, prumada ou subcoletor aéreo [CAIXA, 2023]; a entrada não especifica essa posição e a anotação preserva três alternativas para um item, sem exigir seleção de todos; trata-se do registro anotado preservado, não resposta do modelo nem nova validação independente; o executor usa a descrição na inferência e associa o gold ao resultado depois da predição, e Hit@3 verifica presença de ao menos um código aceitável.",
+      "source": "P0001",
+      "target": "P0002",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0002",
+      "kind": "transition",
+      "start": 664,
+      "end": 2285,
+      "line": 3,
+      "text": "O registro 0523 contém a descrição PVC ACESSÓRIOS - PVC ESGOTO - TUBO PVC PONTA-BOLSA C/ VIROLA - 100 MM - 4\", um item em gold_items, classificação INHI no grupo de esgoto e caderno de instalações prediais de esgoto, componente normalizado TUBO, atributo DIMENSAO_NOMINAL=100 MM e códigos 89714, 89800, 89848; os serviços distinguem instalação em ramal, prumada ou subcoletor aéreo [CAIXA, 2023]; a entrada não especifica essa posição e a anotação preserva três alternativas para um item, sem exigir seleção de todos; trata-se do registro anotado preservado, não resposta do modelo nem nova validação independente; o executor usa a descrição na inferência e associa o gold ao resultado depois da predição, e Hit@3 verifica presença de ao menos um código aceitável.\n\nToken é uma unidade de texto processada pelo modelo e pode corresponder a parte de uma palavra [Google, Gemini API, s.d.]; no recorte INHI/INEL de 354 descrições, a proposta teve Hit@3 maior nos seis pares modelo×k avaliados, chegando a 96,61% contra 82,49% com Gemini 3.1 Flash Lite/k15, diferença de 14,12 pontos percentuais, com mais chamadas e razões de tokens proposta/híbrido entre 2,49 e 5,66; a contribuição combina Entity Linking a serviços SINAPI, interpretação por LLM, opções do grafo e registro das decisões intermediárias que permite localizar perdas, sem isolar causalmente o efeito da ontologia; retirar a tela de seleção conserva sua explicação na fala da recuperação e da baseline, e a agenda mantém apenas ampliar classes, avaliar textos narrativos e outros LLMs, como propostas autorais de continuidade, não resultados já demonstrados.",
+      "source": "P0002",
+      "target": "P0003",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "D0001",
+      "kind": "document",
+      "start": 0,
+      "end": 2285,
+      "line": 1,
+      "text": "As duas tabelas transcrevem seis linhas reais das listas de materiais do grupo UBS do acervo, com descrição, item, quantidade e unidade, identificando arquivos, folha e linhas; as três linhas hidrossanitárias 54–56 mostram tubo PVC com 100, 50 e 75 mm e quantidades 99,36, 38,88 e 25,59 m, enquanto as elétricas 9, 10 e 13 mostram duas caixas PVC e uma curva, com 290, 86 e 1 peças; a preparação combina seção, subseção, descrição e item, elimina campos inteiros vazios ou repetidos, consolida espaços e converte o texto para maiúsculas; quantidade, unidade e origem permanecem nos metadados, e os códigos internos da planilha não são alvos SINAPI já vinculados.\n\nO registro 0523 contém a descrição PVC ACESSÓRIOS - PVC ESGOTO - TUBO PVC PONTA-BOLSA C/ VIROLA - 100 MM - 4\", um item em gold_items, classificação INHI no grupo de esgoto e caderno de instalações prediais de esgoto, componente normalizado TUBO, atributo DIMENSAO_NOMINAL=100 MM e códigos 89714, 89800, 89848; os serviços distinguem instalação em ramal, prumada ou subcoletor aéreo [CAIXA, 2023]; a entrada não especifica essa posição e a anotação preserva três alternativas para um item, sem exigir seleção de todos; trata-se do registro anotado preservado, não resposta do modelo nem nova validação independente; o executor usa a descrição na inferência e associa o gold ao resultado depois da predição, e Hit@3 verifica presença de ao menos um código aceitável.\n\nToken é uma unidade de texto processada pelo modelo e pode corresponder a parte de uma palavra [Google, Gemini API, s.d.]; no recorte INHI/INEL de 354 descrições, a proposta teve Hit@3 maior nos seis pares modelo×k avaliados, chegando a 96,61% contra 82,49% com Gemini 3.1 Flash Lite/k15, diferença de 14,12 pontos percentuais, com mais chamadas e razões de tokens proposta/híbrido entre 2,49 e 5,66; a contribuição combina Entity Linking a serviços SINAPI, interpretação por LLM, opções do grafo e registro das decisões intermediárias que permite localizar perdas, sem isolar causalmente o efeito da ontologia; retirar a tela de seleção conserva sua explicação na fala da recuperação e da baseline, e a agenda mantém apenas ampliar classes, avaliar textos narrativos e outros LLMs, como propostas autorais de continuidade, não resultados já demonstrados.",
+      "scope": "fragment"
+    },
+    {
+      "id": "G0001",
+      "kind": "fragment",
+      "start": 0,
+      "end": 2285,
+      "line": 1,
+      "text": "As duas tabelas transcrevem seis linhas reais das listas de materiais do grupo UBS do acervo, com descrição, item, quantidade e unidade, identificando arquivos, folha e linhas; as três linhas hidrossanitárias 54–56 mostram tubo PVC com 100, 50 e 75 mm e quantidades 99,36, 38,88 e 25,59 m, enquanto as elétricas 9, 10 e 13 mostram duas caixas PVC e uma curva, com 290, 86 e 1 peças; a preparação combina seção, subseção, descrição e item, elimina campos inteiros vazios ou repetidos, consolida espaços e converte o texto para maiúsculas; quantidade, unidade e origem permanecem nos metadados, e os códigos internos da planilha não são alvos SINAPI já vinculados.\n\nO registro 0523 contém a descrição PVC ACESSÓRIOS - PVC ESGOTO - TUBO PVC PONTA-BOLSA C/ VIROLA - 100 MM - 4\", um item em gold_items, classificação INHI no grupo de esgoto e caderno de instalações prediais de esgoto, componente normalizado TUBO, atributo DIMENSAO_NOMINAL=100 MM e códigos 89714, 89800, 89848; os serviços distinguem instalação em ramal, prumada ou subcoletor aéreo [CAIXA, 2023]; a entrada não especifica essa posição e a anotação preserva três alternativas para um item, sem exigir seleção de todos; trata-se do registro anotado preservado, não resposta do modelo nem nova validação independente; o executor usa a descrição na inferência e associa o gold ao resultado depois da predição, e Hit@3 verifica presença de ao menos um código aceitável.\n\nToken é uma unidade de texto processada pelo modelo e pode corresponder a parte de uma palavra [Google, Gemini API, s.d.]; no recorte INHI/INEL de 354 descrições, a proposta teve Hit@3 maior nos seis pares modelo×k avaliados, chegando a 96,61% contra 82,49% com Gemini 3.1 Flash Lite/k15, diferença de 14,12 pontos percentuais, com mais chamadas e razões de tokens proposta/híbrido entre 2,49 e 5,66; a contribuição combina Entity Linking a serviços SINAPI, interpretação por LLM, opções do grafo e registro das decisões intermediárias que permite localizar perdas, sem isolar causalmente o efeito da ontologia; retirar a tela de seleção conserva sua explicação na fala da recuperação e da baseline, e a agenda mantém apenas ampliar classes, avaliar textos narrativos e outros LLMs, como propostas autorais de continuidade, não resultados já demonstrados."
+    }
+  ],
+  "exclusions": [],
+  "risks": [
+    {
+      "id": "R0001",
+      "unit": "F0002",
+      "category": "scope",
+      "quote": "todos"
+    },
+    {
+      "id": "R0002",
+      "unit": "F0003",
+      "category": "quantity",
+      "quote": "96,61%"
+    },
+    {
+      "id": "R0003",
+      "unit": "F0003",
+      "category": "quantity",
+      "quote": "82,49%"
+    }
+  ],
+  "automatic_failures": []
+}

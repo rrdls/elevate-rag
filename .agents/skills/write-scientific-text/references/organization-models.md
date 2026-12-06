@@ -1,0 +1,23 @@
+# Adaptar a organização integral de um modelo fornecido
+
+Aplicar quando o usuário fornecer ou indicar um trabalho como modelo de estrutura do texto completo. Complementa [organização de aberturas](opening-organization.md), sem substituir catálogo, revisão científica ou protocolo do estudo.
+
+## Do modelo à execução
+
+Ler todas as seções e subseções necessárias ao pedido, inclusive método, resultados, discussão, conclusão e apêndices. Inventariar hierarquia, ordem, função narrativa, justificativas, fundamentos e formas de apresentação: listas de critérios, passos de seleção, quadros de perguntas, formulários, tabelas e figuras. Distinguir títulos numerados de intertítulos; não inferir a estrutura a partir do resumo, da introdução ou do sumário isolados.
+
+Separar três coisas: estrutura observada, interpretação de sua função e adaptação proposta. Registrar localizadores e versão/hash do modelo. A leitura estrutural não verifica suas alegações nem transforma as referências citadas por ele em fontes consultadas. Para empregar uma fundamentação metodológica, confrontar o original permitido e atribuir apenas a orientação pertinente ao procedimento efetivamente executado. Uma narrativa como “este estudo, por meio de um mapeamento sistemático, objetiva...” pode apresentar tipo e propósito; acrescentar nomes de diretrizes não demonstra adesão integral.
+
+Quando houver pedido explícito para seguir a estrutura, adotar essa preferência no escopo autorizado. Justificar adaptações necessárias ao gênero, à evidência e ao conteúdo próprio; não neutralizar o pedido dizendo apenas que não existe molde universal. Tampouco converter a preferência em obrigação geral para outros textos. Preservar funções antes de fixar quantidade de capítulos ou níveis: uma seção de artigo pode corresponder a uma seção do capítulo da dissertação; bibliografia e glossário podem permanecer nos locais institucionais já existentes.
+
+Antes de editar, produzir uma matriz enxuta modelo → conteúdo próprio → destino → motivo/limite, junto de um inventário do conteúdo atual. Identificar conteúdo sem equivalente, repetição, ausência realmente material e itens que não serão reproduzidos. Para cada bloco existente, decidir preservação, deslocamento, condensação com proposições conservadas ou alteração substantiva autorizada. A organização melhora o acesso; não autoriza suprimir dados, ressalvas, resultados desfavoráveis, critérios, estados de falta, pendências ou limites de cobertura.
+
+Aplicar a matriz ao texto autorizado. Explicar o estudo e seu propósito antes de listar operações; preparar conceitos e definições antes de empregá-los; relacionar perguntas, campos e resultados. Listas e tabelas precisam permitir reconstruir as decisões: IDs e conteúdo dos critérios, ordem e saídas dos passos executados e significado dos campos do formulário. Apontar apenas um arquivo não entrega um instrumento que o relato prometeu mostrar.
+
+Depois, conferir cobertura do inventário, conexões após deslocamentos, numeração, referências cruzadas, consistência entre corpo e apêndices e correspondência com o documento renderizado. Mudanças organizacionais não dispensam reexame das frases afetadas e de suas fronteiras. Usar G02/G03, P03/P05/P07, T01–T05, S01–S05 e D01/D03/D06/D09 para esse exame, com os demais critérios quando aplicáveis. Não acrescentar um critério ao auditor nem copiar aprovações por igualdade de nomes de seções.
+
+## Preferência documentada deste projeto
+
+O usuário solicitou em 12/11/2026 adaptar o relato do mapeamento ao trabalho de Maria Luize Silva Pinheiro (2022), incluindo sua organização integral e suas formas de exposição. A análise e a matriz estão em `planejamento/mapeamento-sistematico/estrutura-integral-maria-20261112/ANÁLISE-E-PLANO.md`, com âncoras e inventário de preservação no mesmo pacote.
+
+A ordem observada é: introdução; método (objetivos, questões/PICOC, string e fontes, inclusão/exclusão, seleção em passos, formulário de extração, ameaças à validade); resultados por questão; discussão; conclusões; referências; apêndices (adaptações da consulta, inventário e glossário). Essa sequência é a preferência local autorizada para esta adaptação, com ajustes explícitos para o capítulo. Conservar a apreciação de completude do relato e o método de síntese existentes, mesmo sem equivalente próprio no modelo; não adotar a decisão da autora de dispensar avaliação de qualidade, seus filtros de idioma ou sua exclusão por inacessibilidade. Preservar as 20 subquestões e as contagens/limites vigentes do nosso estudo, sem confundi-las com os números ou a evidência da amostra.

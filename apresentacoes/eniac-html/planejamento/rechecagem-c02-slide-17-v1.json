@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "version": "v1",
+  "stable": true,
+  "reviewer": "/root/html_article_coverage",
+  "status": "COMPLETED_LOCAL_C02_RECHECK_NOT_GLOBAL_APPROVAL",
+  "scope": {
+    "unit": "S017",
+    "criterion": "C02",
+    "audience": "Pesquisadores de Ciência da Computação, sem Engenharia Civil/SINAPI pressupostos",
+    "operation": "Nova revisão de preparação conceitual, não edição do motivo anterior ou transferência de C03",
+    "excluded": [
+      "Atribuição ampliada",
+      "Contagens15",
+      "Alteração de produção/canônico/Git",
+      "C01/C03/C04/F21/gatecientífico/global"
+    ]
+  },
+  "snapshot": {
+    "composed_sha256": "e36182004d9705554465b77a5a561045c610952c2a01d1c1c7bf1e8663c35c31",
+    "image_sha256": "76287b1734e98d816802fa63fe50451f4a41b1fb7a2ba445b50569b43af21f83",
+    "inventory_sha256": "12e486092d04465250b6378bc10681d92827b2d0ff1a51e6f0c692aaac4089fc",
+    "master_sha256": "9cf1ca2965d9ef680d451ffe10e2f8ad6d8b47aca75fcb604df40b89217ff972",
+    "speech_paragraph": {
+      "id": "P0247",
+      "kind": "paragraph",
+      "start": 19784,
+      "end": 20499,
+      "line": 745,
+      "text": "O modelo recebe a descrição e opções recuperadas do grafo para cada decisão. Primeiro decide sobre as classes, depois sobre os grupos funcionais e os cadernos compatíveis com o caminho considerado. No exemplo, seguimos por instalações hidrossanitárias, contexto de esgoto e o caderno de tubos e conexões. O artigo descreve a seleção de classe como uma decisão de rótulo único. A implementação inspecionada admite múltiplas classes conhecidas, sem corte para a primeira; sua inspeção não certifica a configuração histórica da avaliação. Para grupos funcionais, cadernos e famílias de componentes, o artigo relata até três opções. Uma escolha inicial inadequada pode retirar o caminho necessário antes da recuperação."
+    },
+    "speech_paragraph_sha256": "3fe00973b4baffd7058fe0773033a0d9d773407e57466c8e1ac522a928e8fd58",
+    "speech_sentence_join": {
+      "convention": "F0302–F0308 unidas por LF único, sem LF final; UTF-8",
+      "text": "O modelo recebe a descrição e opções recuperadas do grafo para cada decisão.\nPrimeiro decide sobre as classes, depois sobre os grupos funcionais e os cadernos compatíveis com o caminho considerado.\nNo exemplo, seguimos por instalações hidrossanitárias, contexto de esgoto e o caderno de tubos e conexões.\nO artigo descreve a seleção de classe como uma decisão de rótulo único.\nA implementação inspecionada admite múltiplas classes conhecidas, sem corte para a primeira; sua inspeção não certifica a configuração histórica da avaliação.\nPara grupos funcionais, cadernos e famílias de componentes, o artigo relata até três opções.\nUma escolha inicial inadequada pode retirar o caminho necessário antes da recuperação.",
+      "sha256": "c11193085014f077fbf3ce198f0bec9bdbdc5e524fae0aa77b37301acd4593d0"
+    }
+  },
+  "judgments": [
+    {
+      "unit": "S017",
+      "criterion": "C02",
+      "status": "PASS",
+      "na_condition": null,
+      "reason": "Entrada descritiva preparada na16; classeINHI/INEL identificada/expandida na15 eF0304; grupo funcional é exemplificado por contexto de esgoto entre classe e caderno; o caderno concreto foi apresentado na13. Figura+F0302–F0304 permitem reconstruir descrição/opções→classes→grupos→documentação. F0305–F0307 separam claramente relato single-label do artigo, código atual multiclasse e limite do que sua inspeção certifica. O INHI único é caminho do exemplo, não garantia de cardinalidade uniforme. Motivo novo e independente da rechecagemC03, sem herdar sua aprovação.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-17.png",
+          "sha256": "76287b1734e98d816802fa63fe50451f4a41b1fb7a2ba445b50569b43af21f83",
+          "locator": "Tela completa, aberta individualmente nesta tarefa"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/cientifica/material-composto-v6.md",
+          "sha256": "e36182004d9705554465b77a5a561045c610952c2a01d1c1c7bf1e8663c35c31",
+          "locator": "F0247–F0250/F0264; F0276–F0284; F0188/F0202; F0285–F0308; F0187; F0314–F0324"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v4.json",
+          "sha256": "12e486092d04465250b6378bc10681d92827b2d0ff1a51e6f0c692aaac4089fc",
+          "locator": "Versão/contrato/critério correspondente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "9cf1ca2965d9ef680d451ffe10e2f8ad6d8b47aca75fcb604df40b89217ff972",
+          "locator": "Versão/contrato/critério correspondente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/pipeline.py",
+          "sha256": "0bae46d982ba579bdf60a548de5b9fd21dd7e6b890965095929f14f3fb0d16f8",
+          "locator": "l.1072–1092 e3098–3117"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/graphdb_store.py",
+          "sha256": "439d645f6c7559005b26b7586d66953205227a97406669c180f09cff247ba0f1",
+          "locator": "list_functional_groups,l.240–284;component_entries_by_functional_group,l.334–379"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d",
+          "locator": "§3.3,l.98,ClassSelectionissingle-label"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/.agents/skills/create-html-slides/references/review-criteria.json",
+          "sha256": "7bd23eed9972cd2f6ea601a49b005474aee532562fafef6e222c04194a3bafac",
+          "locator": "Versão/contrato/critério correspondente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/perfil-escrita.json",
+          "sha256": "115e7ff7e58d6cd0eed4578bdc927176d3d340bfca70e80b40c7f1ead89e700d",
+          "locator": "Versão/contrato/critério correspondente"
+        }
+      ]
+    }
+  ],
+  "concept_dependencies": [
+    {
+      "concept": "Entrada",
+      "anchors": [
+        "Tela16/F0276–F0284",
+        "Tela17/F0285/F0302"
+      ],
+      "observation": "Texto descritivo e opções entram em cada decisão; quantidade/unidade não são evidência de vinculação."
+    },
+    {
+      "concept": "Classe",
+      "anchors": [
+        "Tela15/F0247–F0250/F0264",
+        "Tela17/F0288–F0289/F0304"
+      ],
+      "observation": "INHI e INEL têm expansões do domínio; a fala retoma instalações hidrossanitárias."
+    },
+    {
+      "concept": "Grupo funcional",
+      "anchors": [
+        "Tela17/F0292–F0293/F0298–F0299/F0303–F0304"
+      ],
+      "observation": "Exemplo e localização hierárquica explicam operacionalmente o agrupamento temático no caminho; não se pressupõe classificação completa."
+    },
+    {
+      "concept": "Documentação/caderno",
+      "anchors": [
+        "Tela13/F0188/F0202",
+        "Tela17/F0296–F0299/F0303–F0304"
+      ],
+      "observation": "Composição/código/descrição/árvore em caderno real antes da unidadeTuboseConexões."
+    },
+    {
+      "concept": "Família",
+      "anchors": [
+        "Tela12/F0187",
+        "Tela18/F0314–F0315/F0320–F0324"
+      ],
+      "observation": "TUBO já ligado a original; referência de alternativas na17 não depende dos internos da expansão posterior."
+    },
+    {
+      "concept": "single-label/multiclasse",
+      "anchors": [
+        "Tela17/F0305–F0307",
+        "Artigo§3.3/l.98",
+        "PIPE1072–1092/3098–3117"
+      ],
+      "observation": "Uma decisão de rótulo único versus conservar várias classes distintas; estatutosartigo/códigoatual/históriconãocertificado explícitos."
+    }
+  ],
+  "skill_application": {
+    "skills": [
+      "create-html-slides",
+      "write-scientific-text"
+    ],
+    "mandatory_resources_read": "Recursos científicos obrigatórios lidos nesta cadeia; catálogo/protocoloHTML relidos nesta tarefa. Não houve nova prosa de produção.",
+    "formal_gate": "NOT_RUN__LOCAL_SINGLE_PAIR_NO_GLOBAL_APPROVAL"
+  },
+  "limits": [
+    "PASS exclusivamente deC02/S017na versão ligada aos hashes",
+    "Não certifica configuração histórica ou contagens",
+    "Sem reabertura de atribuiçãoF21",
+    "MotivoC02antigo e pareceres históricos preservados",
+    "Nenhum arquivo de produção/canônico/Git alterado"
+  ]
+}

@@ -1,0 +1,2798 @@
+{
+  "schema_version": 1,
+  "reviewer": "/root/html_method_evidence",
+  "status": "MEASURED_MATERIAL_SIZE_DEFECTS_NOT_DECK_APPROVAL",
+  "checked_at": "2026-10-18T02:17:15.608Z",
+  "contract": {
+    "operation": "Inventário consolidado de tamanho e função dos textos22–40",
+    "audience": "Cientistas da Computação sem domínio prévio de Engenharia Civil",
+    "scope": {
+      "first": 22,
+      "last": 40,
+      "slides": 19
+    },
+    "sources": "Fontes locais de composição e DOM atual; sem consulta científica nova",
+    "prohibitions": [
+      "Sem edição do app/roteiro/código/dados/registros canônicos",
+      "Sem Git",
+      "Sem aprovação de PDF ainda não reexportado"
+    ]
+  },
+  "method": {
+    "browser": "Chrome153, Playwright; servidor temporário do dist; viewport1664×1096; canvas1600×900; document.fonts.ready",
+    "measurement": "Percurso de todos os nós de texto visíveis, getComputedStyle.fontSize por pai e agrupamento por tag/classe/tamanho; não seleção somente por classe caption.",
+    "source_hashes_before": [
+      {
+        "path": "src/styles.css",
+        "sha256": "f62924330e98b59ee9a734ec3a5287383e99c0d0b843ac5b6f1b24e1da435791"
+      },
+      {
+        "path": "src/SlideBodyMore.tsx",
+        "sha256": "6f3d95a3139b3db6eacd7882f8e51f2fa8b06ffb5824c6c5ea7321a8f9063185"
+      },
+      {
+        "path": "src/RetrievalRepresentations.tsx",
+        "sha256": "fcadf2f25fd175bab67c32ab6e3dbfa8bc52be5c3dee10854bcb89b11909214d"
+      },
+      {
+        "path": "src/content/deck.json",
+        "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+      }
+    ],
+    "source_hashes_after": [
+      {
+        "path": "src/styles.css",
+        "sha256": "f62924330e98b59ee9a734ec3a5287383e99c0d0b843ac5b6f1b24e1da435791"
+      },
+      {
+        "path": "src/SlideBodyMore.tsx",
+        "sha256": "6f3d95a3139b3db6eacd7882f8e51f2fa8b06ffb5824c6c5ea7321a8f9063185"
+      },
+      {
+        "path": "src/RetrievalRepresentations.tsx",
+        "sha256": "fcadf2f25fd175bab67c32ab6e3dbfa8bc52be5c3dee10854bcb89b11909214d"
+      },
+      {
+        "path": "src/content/deck.json",
+        "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+      }
+    ],
+    "source_stable": true,
+    "svg_note": "Em32/33, o recibo navegador atual mede rótulos SVG25unidades→23,738839px efetivos, modelos29→27,537054 e k26→24,688393. Todos excedem22px de rótulo; tamanhoCSS bruto não foi usado como prova de escala SVG."
+  },
+  "issues": [
+    {
+      "id": "V02-M01",
+      "slide": 27,
+      "locator": "population",
+      "text": "Recorte de avaliação → 354 descrições com referência não vazia. Duplicatas exatas consolidadas; casos sem referência não vazia não integram a avaliação publicada.",
+      "measured_css_px": 18,
+      "effective_canvas_px": 18,
+      "criterion": "V02",
+      "status": "FAIL",
+      "function": "Condição de inclusão e universo do benchmark; '354 casos avaliados' sozinho não explicita o recorte positivo.",
+      "repair": "Tornar o recorte de referência não vazia conteúdo de24px, no aviso/corpo ou em caption específica ampliada. Consolidar duplicatas pode permanecer como detalhe metodológico, mas não ocultar a população."
+    },
+    {
+      "id": "V02-M02",
+      "slide": 28,
+      "locator": "annotation-limit",
+      "text": "Sem segundo anotador independente documentado.",
+      "measured_css_px": 18,
+      "effective_canvas_px": 18,
+      "criterion": "V02",
+      "status": "FAIL",
+      "function": "Limitação do procedimento de anotação mostrado; não é identificação bibliográfica. Embora reapareça em39, é a ressalva do próprio método aqui.",
+      "repair": "Exibir essa ressalva em24px; não é necessário repetir o parágrafo inteiro em outra tela."
+    },
+    {
+      "id": "V02-M03",
+      "slide": 29,
+      "locator": "protocol-roles",
+      "text": "ESTRATÉGIAS · MODELOS · CANDIDATOS · SAÍDAS FINAIS",
+      "measured_css_px": 13,
+      "effective_canvas_px": 13,
+      "criterion": "V02",
+      "status": "FAIL",
+      "function": "Rótulos de função dos quatro painéis; CANDIDATOS/SAÍDAS FINAIS fazem o vínculo central k/K que o título promete.",
+      "repair": "Ampliar os quatro rótulos para24px, ou mínimo22px como rótulos de diagrama; não reduzir os valores/listas."
+    },
+    {
+      "id": "V02-M04",
+      "slide": 29,
+      "locator": "comparison-controls",
+      "text": "Mesmas entradas, universo e limite final; núcleo de instruções comum, com pós-controles diferentes.",
+      "measured_css_px": 18,
+      "effective_canvas_px": 18,
+      "criterion": "V02",
+      "status": "FAIL",
+      "function": "Condições da comparação de implementações completas, não crédito. A remissão 'Ver fronteiras...21' pode ser acessória, mas a distinção substantiva precisa legível.",
+      "repair": "Corpo/qualificação em24px. A remissão pode permanecer18px se a condição material estiver legível."
+    },
+    {
+      "id": "V02-M05",
+      "slide": 31,
+      "locator": "f1-zero",
+      "text": "Convenção do avaliador: denominadores nulos produzem zero; quando precisão + revocação = 0, F1 = 0.",
+      "measured_css_px": 18,
+      "effective_canvas_px": 18,
+      "criterion": "V02",
+      "status": "FAIL",
+      "function": "Convenção operacional para os casos em que as frações/fórmula exibidas não estão definidas; não está no restante do corpo.",
+      "repair": "Expor a convenção em24px, com separação suficiente da fórmula e do rodapé."
+    },
+    {
+      "id": "V02-M06",
+      "slide": 32,
+      "locator": "highlight-condition",
+      "text": "GEMINI · k = 15",
+      "measured_css_px": 13,
+      "effective_canvas_px": 13,
+      "criterion": "V02",
+      "status": "FAIL",
+      "function": "Condição do cartão de destaque. A cor/sombreamento da última linha não substitui a etiqueta de modelo e k.",
+      "repair": "Tornar o rótulo do cartão24px (ou mínimo22px por função de rótulo quantitativo)."
+    },
+    {
+      "id": "V02-M07",
+      "slide": 33,
+      "locator": "highlight-condition",
+      "text": "GEMINI · k = 15",
+      "measured_css_px": 13,
+      "effective_canvas_px": 13,
+      "criterion": "V02",
+      "status": "FAIL",
+      "function": "Condição do cartão de destaque e dos três casos de diferença entre presença e seleção.",
+      "repair": "Tornar o rótulo do cartão24px (ou mínimo22px por função de rótulo quantitativo)."
+    },
+    {
+      "id": "V02-M08",
+      "slide": 34,
+      "locator": "stage-metric-scope",
+      "text": "F1 de classe avalia a lista de rótulos; não é acerto da primeira opção. Hit preserva ao menos uma alternativa compatível.",
+      "measured_css_px": 18,
+      "effective_canvas_px": 18,
+      "criterion": "V02",
+      "status": "FAIL",
+      "function": "Define como ler as métricas distintas da tabela; o aviso de que não é funil homogêneo não substitui essas definições.",
+      "repair": "Exibir em24px, preservando a distinção lista/F1 e presença/Hit."
+    },
+    {
+      "id": "V02-M09",
+      "slide": 35,
+      "locator": "attribute-eligibility",
+      "text": "COM ATRIBUTOS NA REFERÊNCIA · COMPONENTE TOP-1 CORRETO",
+      "measured_css_px": 13,
+      "effective_canvas_px": 13,
+      "criterion": "V02",
+      "status": "FAIL",
+      "function": "O primeiro rótulo é o único texto do cartão esquerdo que especifica a elegibilidade n348. O segundo é parcialmente repetido no corpo do cartão direito, mas deve manter hierarquia pareada.",
+      "repair": "Ampliar ambos para24px; preservar n348/n325 e a média por descrição em tamanho atual."
+    },
+    {
+      "id": "V02-M10",
+      "slide": 35,
+      "locator": "attribute-model",
+      "text": "Gemini 3.1 Flash Lite · k = 15.",
+      "measured_css_px": 18,
+      "effective_canvas_px": 18,
+      "criterion": "V02",
+      "status": "FAIL",
+      "function": "Modelo e limite dos dois subconjuntos; vir da configuração anterior não dispensa identificar a condição dos números nesta tela.",
+      "repair": "Mover/replicar a condição em texto24px. O restante da caption que repete denominadores distintos/não causalidade pode continuar acessório, pois n e aviso já são grandes."
+    },
+    {
+      "id": "V02-M11",
+      "slide": 36,
+      "locator": "tokens-unit-accounting",
+      "text": "Tokens médios por descrição em milhares, como no artigo; razões calculadas dos totais não arredondados. Contadores atribuídos ao caminho completo, com etapas compartilhadas entre valores de k.",
+      "measured_css_px": 18,
+      "effective_canvas_px": 18,
+      "criterion": "V02",
+      "status": "FAIL",
+      "function": "Unidade, estatística, origem da razão e atribuição dos contadores. O sufixo k nas células não informa sozinho que são médias por descrição nem o compartilhamento.",
+      "repair": "Levar unidade e atribuição operacional a24px; considerar título/lead curto e nota separada. Preservar a informação sobre totais não arredondados, em24px se indispensável à leitura da razão."
+    },
+    {
+      "id": "V02-M12",
+      "slide": 38,
+      "locator": "trace-example-status",
+      "text": "Círculos: alvos aceitáveis hipotéticos; cheio = mantido; contorno = ausente após recuperação e corte.",
+      "measured_css_px": 23,
+      "effective_canvas_px": 23,
+      "criterion": "V02",
+      "status": "FAIL",
+      "function": "A legenda ultrapassa mínimo22px de rótulo, mas inclui o estatuto material de exemplo hipotético; o design-system exige tamanho de conteúdo para esse estatuto.",
+      "repair": "Aumentar a legenda para24px; se separar, deixar o estatuto hipotético em24px e a legenda de formas≥22px."
+    },
+    {
+      "id": "V02-M13",
+      "slide": 38,
+      "locator": "trace-limit",
+      "text": "Diagnóstico das saídas, não acesso ao raciocínio interno do modelo. O registro de consulta da ramificação conserva a última consulta expandida.",
+      "measured_css_px": 18,
+      "effective_canvas_px": 18,
+      "criterion": "V02",
+      "status": "FAIL",
+      "function": "Delimitação do que o trace torna inspecionável e da incompletude real do registro. Não é simples crédito/proveniência.",
+      "repair": "Dar24px à delimitação e à condição de última consulta, eventualmente em duas telas se faltar área. A frase 'Diagrama conceitual' é redundante se o estatuto hipotético estiver24px."
+    }
+  ],
+  "slides": [
+    {
+      "id": 22,
+      "width": 1600,
+      "height": 900,
+      "groups": [
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 18,
+          "texts": [
+            "ENIAC"
+          ]
+        },
+        {
+          "tag": "B",
+          "class": null,
+          "px": 18,
+          "texts": [
+            "· Vinculação de serviços SINAPI"
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 15,
+          "texts": [
+            "VINCULAÇÃO GUIADA PELO GRAFO"
+          ]
+        },
+        {
+          "tag": "H1",
+          "class": "slide-title",
+          "px": 66,
+          "texts": [
+            "O percurso completo do"
+          ]
+        },
+        {
+          "tag": "EM",
+          "class": null,
+          "px": 66,
+          "texts": [
+            "exemplo"
+          ]
+        },
+        {
+          "tag": "P",
+          "class": null,
+          "px": 26,
+          "texts": [
+            "PVC para esgoto · 100 mm."
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": "eyebrow example-status",
+          "px": 24,
+          "texts": [
+            "ENTRADA ILUSTRATIVA"
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": "step-index",
+          "px": 20,
+          "texts": [
+            "0",
+            "1",
+            "0",
+            "2",
+            "0",
+            "3",
+            "0",
+            "4",
+            "0",
+            "5",
+            "0",
+            "6",
+            "0",
+            "7"
+          ]
+        },
+        {
+          "tag": "H3",
+          "class": null,
+          "px": 24,
+          "texts": [
+            "Classe",
+            "Grupo",
+            "Caderno",
+            "Família",
+            "Atributo",
+            "Recuperação",
+            "Seleção"
+          ]
+        },
+        {
+          "tag": "STRONG",
+          "class": null,
+          "px": 25,
+          "texts": [
+            "INHI",
+            "Esgoto",
+            "Tubos e conexões",
+            "TUBO",
+            "100 MM",
+            "Originais → serviços",
+            "até 3 códigos"
+          ]
+        },
+        {
+          "tag": "DIV",
+          "class": "notice",
+          "px": 28,
+          "texts": [
+            "Alternativas ilustradas: 89714 · 89800 · 89848 [CAIXA, 2023]."
+          ]
+        },
+        {
+          "tag": "P",
+          "class": "caption",
+          "px": 18,
+          "texts": [
+            "Exemplo didático do mecanismo; não uma nova execução experimental.",
+            "Rótulos de contexto abreviados."
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 17,
+          "texts": [
+            "22",
+            "/",
+            "45"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "width": 1600,
+      "height": 900,
+      "groups": [
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 18,
+          "texts": [
+            "ENIAC"
+          ]
+        },
+        {
+          "tag": "B",
+          "class": null,
+          "px": 18,
+          "texts": [
+            "· Vinculação de serviços SINAPI"
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 15,
+          "texts": [
+            "COMPARADOR HÍBRIDO"
+          ]
+        },
+        {
+          "tag": "H1",
+          "class": "slide-title",
+          "px": 66,
+          "texts": [
+            "O comparador indexa descrições e"
+          ]
+        },
+        {
+          "tag": "EM",
+          "class": null,
+          "px": 66,
+          "texts": [
+            "metadados"
+          ]
+        },
+        {
+          "tag": "P",
+          "class": "lead",
+          "px": 30,
+          "texts": [
+            "Um serviço SINAPI → um documento indexado."
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": "eyebrow",
+          "px": 13,
+          "texts": [
+            "TEXTO DE BUSCA",
+            "CONTEXTO PARA O MODELO"
+          ]
+        },
+        {
+          "tag": "H3",
+          "class": null,
+          "px": 30,
+          "texts": [
+            "Descrição oficial"
+          ]
+        },
+        {
+          "tag": "P",
+          "class": null,
+          "px": 26,
+          "texts": [
+            "Descrição oficial → representação textual para busca.",
+            "Classe, grupo, caderno, componente, atributos e composição → metadados para a seleção."
+          ]
+        },
+        {
+          "tag": "STRONG",
+          "class": null,
+          "px": 29,
+          "texts": [
+            "Índice híbrido"
+          ]
+        },
+        {
+          "tag": "DIV",
+          "class": "notice",
+          "px": 28,
+          "texts": [
+            "O grafo é origem dos registros offline; não há o mesmo roteamento simbólico antes da busca."
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 17,
+          "texts": [
+            "23",
+            "/",
+            "45"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "width": 1600,
+      "height": 900,
+      "groups": [
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 18,
+          "texts": [
+            "ENIAC"
+          ]
+        },
+        {
+          "tag": "B",
+          "class": null,
+          "px": 18,
+          "texts": [
+            "· Vinculação de serviços SINAPI"
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 15,
+          "texts": [
+            "COMPARADOR HÍBRIDO"
+          ]
+        },
+        {
+          "tag": "H1",
+          "class": "slide-title",
+          "px": 66,
+          "texts": [
+            "Texto, embeddings e"
+          ]
+        },
+        {
+          "tag": "EM",
+          "class": null,
+          "px": 66,
+          "texts": [
+            "similaridade"
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": "eyebrow",
+          "px": 13,
+          "texts": [
+            "REPRESENTAÇÃO DOS TEXTOS",
+            "COMPARAR VETORES NÃO NULOS"
+          ]
+        },
+        {
+          "tag": "P",
+          "class": null,
+          "px": 24,
+          "texts": [
+            "Embedding: representação numérica do texto produzida pelo codificador [Qwen3-Embedding].",
+            "Para vetores não nulos, usamos a norma ‖u‖ = √(Σᵢ uᵢ²), o comprimento euclidiano [Manning et al., 2008]."
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 26,
+          "texts": [
+            "Entrada textual",
+            "Descrição do serviço",
+            "Codificador"
+          ]
+        },
+        {
+          "tag": "CODE",
+          "class": null,
+          "px": 24,
+          "texts": [
+            "qwen3-embedding:0.6b"
+          ]
+        },
+        {
+          "tag": "STRONG",
+          "class": null,
+          "px": 29,
+          "texts": [
+            "Um vetor por texto"
+          ]
+        },
+        {
+          "tag": "CODE",
+          "class": null,
+          "px": 29,
+          "texts": [
+            "cos(u,v) = Σ",
+            "u",
+            "v",
+            "/ (||u|| ||v||)"
+          ]
+        },
+        {
+          "tag": "SUB",
+          "class": null,
+          "px": 22,
+          "texts": [
+            "i",
+            "i",
+            "i"
+          ]
+        },
+        {
+          "tag": "P",
+          "class": "caption",
+          "px": 18,
+          "texts": [
+            "Cosseno: produto interno normalizado [Manning et al., 2008].",
+            "Números estipulados para explicar a conta, não saída medida do codificador."
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": "eyebrow example-status",
+          "px": 24,
+          "texts": [
+            "EXEMPLO NUMÉRICO SINTÉTICO"
+          ]
+        },
+        {
+          "tag": "CODE",
+          "class": null,
+          "px": 26,
+          "texts": [
+            "u = (1; 0); v = (0,8; 0,6)",
+            "(1 × 0,8 + 0 × 0,6) / (1 × 1)"
+          ]
+        },
+        {
+          "tag": "STRONG",
+          "class": null,
+          "px": 48,
+          "texts": [
+            "0,8"
+          ]
+        },
+        {
+          "tag": "DIV",
+          "class": "notice",
+          "px": 28,
+          "texts": [
+            "Similaridade ordena aproximações; não certifica compatibilidade técnica."
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 17,
+          "texts": [
+            "24",
+            "/",
+            "45"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "width": 1600,
+      "height": 900,
+      "groups": [
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 18,
+          "texts": [
+            "ENIAC"
+          ]
+        },
+        {
+          "tag": "B",
+          "class": null,
+          "px": 18,
+          "texts": [
+            "· Vinculação de serviços SINAPI"
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 15,
+          "texts": [
+            "COMPARADOR HÍBRIDO"
+          ]
+        },
+        {
+          "tag": "H1",
+          "class": "slide-title",
+          "px": 66,
+          "texts": [
+            "Busca lexical: dos termos aos"
+          ]
+        },
+        {
+          "tag": "EM",
+          "class": null,
+          "px": 66,
+          "texts": [
+            "pesos"
+          ]
+        },
+        {
+          "tag": "P",
+          "class": "lead",
+          "px": 30,
+          "texts": [
+            "Termos preparados → índices e pesos de ocorrências [FastEmbed 0.8.0]."
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": "eyebrow example-status",
+          "px": 24,
+          "texts": [
+            "FORMA ESPARSA · EXEMPLO DIDÁTICO"
+          ]
+        },
+        {
+          "tag": "H3",
+          "class": null,
+          "px": 32,
+          "texts": [
+            "“tubo pvc 100”"
+          ]
+        },
+        {
+          "tag": "P",
+          "class": null,
+          "px": 26,
+          "texts": [
+            "Vocabulário: tubo · pvc · 100 · 75"
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 24,
+          "texts": [
+            "Frequências",
+            "Índices presentes",
+            "Valores",
+            "a = 1,2 · L = L₀ · exemplo sintético"
+          ]
+        },
+        {
+          "tag": "CODE",
+          "class": null,
+          "px": 24,
+          "texts": [
+            "(1, 1, 1, 0)",
+            "[0, 1, 2]",
+            "[1, 1, 1]"
+          ]
+        },
+        {
+          "tag": "P",
+          "class": "caption",
+          "px": 18,
+          "texts": [
+            "Índices pequenos e frequências são didáticos, não hashes reais nem pesos BM25.",
+            "[FastEmbed 0.8.0]",
+            "A repetição aumenta o peso menos que linearmente; a parcela L/L₀ ajusta o comprimento [FastEmbed 0.8.0]."
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": "eyebrow",
+          "px": 13,
+          "texts": [
+            "PESO DOCUMENTAL · DEPENDÊNCIA INSPECIONADA"
+          ]
+        },
+        {
+          "tag": "CODE",
+          "class": "weight-formula",
+          "px": 26,
+          "texts": [
+            "w = f(a+1) / [f+a(1−b+bL/L",
+            ")]"
+          ]
+        },
+        {
+          "tag": "SUB",
+          "class": null,
+          "px": 22,
+          "texts": [
+            "0"
+          ]
+        },
+        {
+          "tag": "P",
+          "class": null,
+          "px": 24,
+          "texts": [
+            "f: ocorrências; L: número de termos; a: saturação; b: ajuste pelo comprimento; L₀: comprimento de referência [FastEmbed 0.8.0]."
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 25,
+          "texts": [
+            "1 ocorrência",
+            "2 ocorrências"
+          ]
+        },
+        {
+          "tag": "STRONG",
+          "class": null,
+          "px": 25,
+          "texts": [
+            "1",
+            "1,375"
+          ]
+        },
+        {
+          "tag": "P",
+          "class": "lexical-query",
+          "px": 24,
+          "texts": [
+            "Consulta: índices únicos com peso 1; comparação por índices coincidentes [FastEmbed 0.8.0]."
+          ]
+        },
+        {
+          "tag": "DIV",
+          "class": "notice",
+          "px": 28,
+          "texts": [
+            "Parcela documental inspecionada ≠ configuração histórica completa do servidor."
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 17,
+          "texts": [
+            "25",
+            "/",
+            "45"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "width": 1600,
+      "height": 900,
+      "groups": [
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 18,
+          "texts": [
+            "ENIAC"
+          ]
+        },
+        {
+          "tag": "B",
+          "class": null,
+          "px": 18,
+          "texts": [
+            "· Vinculação de serviços SINAPI"
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 15,
+          "texts": [
+            "COMPARADOR HÍBRIDO"
+          ]
+        },
+        {
+          "tag": "H1",
+          "class": "slide-title",
+          "px": 66,
+          "texts": [
+            "Combinar posições, depois"
+          ]
+        },
+        {
+          "tag": "EM",
+          "class": null,
+          "px": 66,
+          "texts": [
+            "desambiguar"
+          ]
+        },
+        {
+          "tag": "H3",
+          "class": null,
+          "px": 30,
+          "texts": [
+            "Densa",
+            "Lexical",
+            "Lista fundida"
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 22,
+          "texts": [
+            "1",
+            "2",
+            "3",
+            "1",
+            "2",
+            "3",
+            "1",
+            "2",
+            "3"
+          ]
+        },
+        {
+          "tag": "STRONG",
+          "class": null,
+          "px": 36,
+          "texts": [
+            "A",
+            "B",
+            "C",
+            "B",
+            "C",
+            "A",
+            "B",
+            "A",
+            "C"
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": "eyebrow example-status",
+          "px": 24,
+          "texts": [
+            "RRF · EXEMPLO DIDÁTICO"
+          ]
+        },
+        {
+          "tag": "CODE",
+          "class": null,
+          "px": 28,
+          "texts": [
+            "Σ 1 / (c + posição)"
+          ]
+        },
+        {
+          "tag": "P",
+          "class": null,
+          "px": 24,
+          "texts": [
+            "c = 60 · posições desde 1"
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": "caption",
+          "px": 18,
+          "texts": [
+            "Constante ilustrativa, não configuração histórica declarada."
+          ]
+        },
+        {
+          "tag": "P",
+          "class": null,
+          "px": 28,
+          "texts": [
+            "RRF soma contribuições inversamente relacionadas à posição em cada lista [Cormack et al., 2009]."
+          ]
+        },
+        {
+          "tag": "DIV",
+          "class": "notice",
+          "px": 28,
+          "texts": [
+            "Deduplicação por código → até k candidatos → seleção pelo modelo."
+          ]
+        },
+        {
+          "tag": "P",
+          "class": "caption",
+          "px": 18,
+          "texts": [
+            "Não somamos diretamente cosseno e pontuação lexical.",
+            "Pontuações do exemplo: B ≈ 0,03252; A ≈ 0,03227; C ≈ 0,03200."
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 17,
+          "texts": [
+            "26",
+            "/",
+            "45"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "width": 1600,
+      "height": 900,
+      "groups": [
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 18,
+          "texts": [
+            "ENIAC"
+          ]
+        },
+        {
+          "tag": "B",
+          "class": null,
+          "px": 18,
+          "texts": [
+            "· Vinculação de serviços SINAPI"
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 15,
+          "texts": [
+            "AVALIAÇÃO EXPERIMENTAL"
+          ]
+        },
+        {
+          "tag": "H1",
+          "class": "slide-title",
+          "px": 66,
+          "texts": [
+            "Das planilhas ao"
+          ]
+        },
+        {
+          "tag": "EM",
+          "class": null,
+          "px": 66,
+          "texts": [
+            "benchmark"
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 27,
+          "texts": [
+            "UBS Porte I",
+            "Creche Pré-Escola Tipo 1",
+            "CEU da Cultura"
+          ]
+        },
+        {
+          "tag": "STRONG",
+          "class": null,
+          "px": 75,
+          "texts": [
+            "7",
+            "813",
+            "683",
+            "354"
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 25,
+          "texts": [
+            "fontes de planilhas",
+            "descrições extraídas",
+            "descrições únicas",
+            "casos avaliados"
+          ]
+        },
+        {
+          "tag": "DIV",
+          "class": "notice",
+          "px": 28,
+          "texts": [
+            "332 códigos-alvo distintos."
+          ]
+        },
+        {
+          "tag": "P",
+          "class": "caption",
+          "px": 18,
+          "texts": [
+            "Recorte de avaliação → 354 descrições com referência não vazia.",
+            "Duplicatas exatas consolidadas; casos sem referência não vazia não integram a avaliação publicada."
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 17,
+          "texts": [
+            "27",
+            "/",
+            "45"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "width": 1600,
+      "height": 900,
+      "groups": [
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 18,
+          "texts": [
+            "ENIAC"
+          ]
+        },
+        {
+          "tag": "B",
+          "class": null,
+          "px": 18,
+          "texts": [
+            "· Vinculação de serviços SINAPI"
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 15,
+          "texts": [
+            "AVALIAÇÃO EXPERIMENTAL"
+          ]
+        },
+        {
+          "tag": "H1",
+          "class": "slide-title",
+          "px": 66,
+          "texts": [
+            "A referência é um conjunto de"
+          ]
+        },
+        {
+          "tag": "EM",
+          "class": null,
+          "px": 66,
+          "texts": [
+            "códigos aceitáveis"
+          ]
+        },
+        {
+          "tag": "H3",
+          "class": null,
+          "px": 30,
+          "texts": [
+            "Sugestões automáticas",
+            "Conferência técnica",
+            "Conjunto aceitável"
+          ]
+        },
+        {
+          "tag": "P",
+          "class": null,
+          "px": 26,
+          "texts": [
+            "Auxílio de consulta",
+            "Autor · engenheiro civil",
+            "Grafo + documentos SINAPI"
+          ]
+        },
+        {
+          "tag": "DIV",
+          "class": "gold-set",
+          "px": 24,
+          "texts": [
+            "{ 89714, 89800, 89848 }"
+          ]
+        },
+        {
+          "tag": "P",
+          "class": "caption",
+          "px": 26,
+          "texts": [
+            "Alternativas do exemplo; não regra para toda entrada."
+          ]
+        },
+        {
+          "tag": "DIV",
+          "class": "notice",
+          "px": 28,
+          "texts": [
+            "Referência anotada ≠ catálogo de custos ≠ resposta do modelo avaliado."
+          ]
+        },
+        {
+          "tag": "P",
+          "class": null,
+          "px": 28,
+          "texts": [
+            "Uma descrição pode admitir vários caminhos e códigos compatíveis."
+          ]
+        },
+        {
+          "tag": "P",
+          "class": "caption",
+          "px": 18,
+          "texts": [
+            "Sem segundo anotador independente documentado."
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 17,
+          "texts": [
+            "28",
+            "/",
+            "45"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "width": 1600,
+      "height": 900,
+      "groups": [
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 18,
+          "texts": [
+            "ENIAC"
+          ]
+        },
+        {
+          "tag": "B",
+          "class": null,
+          "px": 18,
+          "texts": [
+            "· Vinculação de serviços SINAPI"
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 15,
+          "texts": [
+            "AVALIAÇÃO EXPERIMENTAL"
+          ]
+        },
+        {
+          "tag": "H1",
+          "class": "slide-title",
+          "px": 66,
+          "texts": [
+            "O protocolo distingue k de"
+          ]
+        },
+        {
+          "tag": "EM",
+          "class": null,
+          "px": 66,
+          "texts": [
+            "K"
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": "eyebrow",
+          "px": 13,
+          "texts": [
+            "ESTRATÉGIAS",
+            "MODELOS",
+            "CANDIDATOS",
+            "SAÍDAS FINAIS"
+          ]
+        },
+        {
+          "tag": "STRONG",
+          "class": null,
+          "px": 100,
+          "texts": [
+            "2",
+            "2",
+            "k",
+            "K"
+          ]
+        },
+        {
+          "tag": "P",
+          "class": null,
+          "px": 26,
+          "texts": [
+            "Grafo + modelo",
+            "Híbrido + modelo",
+            "GPT-5.4 nano",
+            "Gemini 3.1 Flash Lite",
+            "5 · 10 · 15",
+            "até 3"
+          ]
+        },
+        {
+          "tag": "DIV",
+          "class": "notice",
+          "px": 28,
+          "texts": [
+            "Temperatura 0; saídas não resolvidas contam como erro final."
+          ]
+        },
+        {
+          "tag": "P",
+          "class": null,
+          "px": 28,
+          "texts": [
+            "Etapas anteriores à recuperação são reutilizadas entre valores de k."
+          ]
+        },
+        {
+          "tag": "P",
+          "class": "caption",
+          "px": 18,
+          "texts": [
+            "Mesmas entradas, universo e limite final; núcleo de instruções comum, com pós-controles diferentes.",
+            "Ver fronteiras de recepção na tela 21."
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 17,
+          "texts": [
+            "29",
+            "/",
+            "45"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "width": 1600,
+      "height": 900,
+      "groups": [
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 18,
+          "texts": [
+            "ENIAC"
+          ]
+        },
+        {
+          "tag": "B",
+          "class": null,
+          "px": 18,
+          "texts": [
+            "· Vinculação de serviços SINAPI"
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 15,
+          "texts": [
+            "AVALIAÇÃO EXPERIMENTAL"
+          ]
+        },
+        {
+          "tag": "H1",
+          "class": "slide-title",
+          "px": 66,
+          "texts": [
+            "Recuperar um alvo não é o mesmo que"
+          ]
+        },
+        {
+          "tag": "EM",
+          "class": null,
+          "px": 66,
+          "texts": [
+            "selecioná-lo"
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 27,
+          "texts": [
+            "Referência anotada"
+          ]
+        },
+        {
+          "tag": "STRONG",
+          "class": null,
+          "px": 37,
+          "texts": [
+            "{ A }"
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": "eyebrow example-status",
+          "px": 24,
+          "texts": [
+            "EXEMPLO DIDÁTICO"
+          ]
+        },
+        {
+          "tag": "H3",
+          "class": null,
+          "px": 30,
+          "texts": [
+            "Lista candidata",
+            "Saída final"
+          ]
+        },
+        {
+          "tag": "STRONG",
+          "class": null,
+          "px": 30,
+          "texts": [
+            "A"
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 30,
+          "texts": [
+            "B",
+            "C",
+            "B"
+          ]
+        },
+        {
+          "tag": "P",
+          "class": null,
+          "px": 26,
+          "texts": [
+            "Candidate Recall: acerto",
+            "Hit@3: erro",
+            "Candidate Recall@k: ao menos um código aceitável entre os candidatos.",
+            "Hit@3: ao menos um código aceitável entre as até três saídas finais."
+          ]
+        },
+        {
+          "tag": "DIV",
+          "class": "notice",
+          "px": 28,
+          "texts": [
+            "Hit@3 não exige que todas as saídas sejam aceitáveis."
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 17,
+          "texts": [
+            "30",
+            "/",
+            "45"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "width": 1600,
+      "height": 900,
+      "groups": [
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 18,
+          "texts": [
+            "ENIAC"
+          ]
+        },
+        {
+          "tag": "B",
+          "class": null,
+          "px": 18,
+          "texts": [
+            "· Vinculação de serviços SINAPI"
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 15,
+          "texts": [
+            "AVALIAÇÃO EXPERIMENTAL"
+          ]
+        },
+        {
+          "tag": "H1",
+          "class": "slide-title",
+          "px": 66,
+          "texts": [
+            "Precisão, revocação e F1 medem"
+          ]
+        },
+        {
+          "tag": "EM",
+          "class": null,
+          "px": 66,
+          "texts": [
+            "conjuntos de decisões"
+          ]
+        },
+        {
+          "tag": "P",
+          "class": null,
+          "px": 26,
+          "texts": [
+            "Precisão = acertos previstos / total previsto; revocação = acertos previstos / total esperado [Manning et al., 2008].",
+            "Precisão · revocação · F1"
+          ]
+        },
+        {
+          "tag": "P",
+          "class": null,
+          "px": 30,
+          "texts": [
+            "F1 = 2 × precisão × revocação / (precisão + revocação) [Manning et al., 2008]."
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": "eyebrow example-status",
+          "px": 24,
+          "texts": [
+            "ESPERADO · EXEMPLO SINTÉTICO",
+            "PREVISTO · EXEMPLO SINTÉTICO"
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 25,
+          "texts": [
+            "material",
+            "dimensão",
+            "material",
+            "dimensão"
+          ]
+        },
+        {
+          "tag": "STRONG",
+          "class": null,
+          "px": 27,
+          "texts": [
+            "PVC",
+            "100 mm",
+            "PVC",
+            "75 mm"
+          ]
+        },
+        {
+          "tag": "STRONG",
+          "class": null,
+          "px": 90,
+          "texts": [
+            "50%"
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 22,
+          "texts": [
+            "1 acerto · 1 indevido · 1 ausente"
+          ]
+        },
+        {
+          "tag": "DIV",
+          "class": "notice",
+          "px": 28,
+          "texts": [
+            "Na avaliação de atributos: calcular por descrição, depois tirar a média dos casos elegíveis."
+          ]
+        },
+        {
+          "tag": "P",
+          "class": "caption",
+          "px": 18,
+          "texts": [
+            "Convenção do avaliador: denominadores nulos produzem zero; quando precisão + revocação = 0, F1 = 0."
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 17,
+          "texts": [
+            "31",
+            "/",
+            "45"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "width": 1600,
+      "height": 900,
+      "groups": [
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 18,
+          "texts": [
+            "ENIAC"
+          ]
+        },
+        {
+          "tag": "B",
+          "class": null,
+          "px": 18,
+          "texts": [
+            "· Vinculação de serviços SINAPI"
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 15,
+          "texts": [
+            "RESULTADOS E DIAGNÓSTICOS"
+          ]
+        },
+        {
+          "tag": "H1",
+          "class": "slide-title",
+          "px": 66,
+          "texts": [
+            "Hit@3 maior nos"
+          ]
+        },
+        {
+          "tag": "EM",
+          "class": null,
+          "px": 66,
+          "texts": [
+            "seis pares observados"
+          ]
+        },
+        {
+          "tag": "P",
+          "class": "lead",
+          "px": 30,
+          "texts": [
+            "N = 354 descrições por condição"
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 23,
+          "texts": [
+            "Proposta com grafo",
+            "Comparador híbrido",
+            "pontos percentuais"
+          ]
+        },
+        {
+          "tag": "text",
+          "class": null,
+          "px": 25,
+          "texts": [
+            "0",
+            "20",
+            "40",
+            "60",
+            "80",
+            "100",
+            "86,72",
+            "%",
+            "61,86",
+            "%",
+            "87,85",
+            "%",
+            "71,47",
+            "%",
+            "87,85",
+            "%",
+            "77,12",
+            "%",
+            "95,20",
+            "%",
+            "62,43",
+            "%",
+            "96,33",
+            "%",
+            "72,60",
+            "%",
+            "96,61",
+            "%",
+            "82,49",
+            "%"
+          ]
+        },
+        {
+          "tag": "text",
+          "class": null,
+          "px": 29,
+          "texts": [
+            "GPT-5.4 nano",
+            "Gemini 3.1 Flash Lite"
+          ]
+        },
+        {
+          "tag": "text",
+          "class": null,
+          "px": 26,
+          "texts": [
+            "k =",
+            "5",
+            "k =",
+            "10",
+            "k =",
+            "15",
+            "k =",
+            "5",
+            "k =",
+            "10",
+            "k =",
+            "15"
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": "eyebrow",
+          "px": 13,
+          "texts": [
+            "GEMINI · k = 15"
+          ]
+        },
+        {
+          "tag": "STRONG",
+          "class": null,
+          "px": 72,
+          "texts": [
+            "96,61%"
+          ]
+        },
+        {
+          "tag": "P",
+          "class": null,
+          "px": 22,
+          "texts": [
+            "342",
+            "/ 354 · proposta",
+            "292",
+            "/ 354 · híbrido"
+          ]
+        },
+        {
+          "tag": "B",
+          "class": null,
+          "px": 48,
+          "texts": [
+            "82,49%"
+          ]
+        },
+        {
+          "tag": "DIV",
+          "class": "result-difference",
+          "px": 45,
+          "texts": [
+            "+14,12"
+          ]
+        },
+        {
+          "tag": "P",
+          "class": "caption",
+          "px": 18,
+          "texts": [
+            "Hit@3 (%) · escala de 0 a 100. Comparação descritiva de sistemas completos; não isola o efeito causal da ontologia."
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 17,
+          "texts": [
+            "32",
+            "/",
+            "45"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "width": 1600,
+      "height": 900,
+      "groups": [
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 18,
+          "texts": [
+            "ENIAC"
+          ]
+        },
+        {
+          "tag": "B",
+          "class": null,
+          "px": 18,
+          "texts": [
+            "· Vinculação de serviços SINAPI"
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 15,
+          "texts": [
+            "RESULTADOS E DIAGNÓSTICOS"
+          ]
+        },
+        {
+          "tag": "H1",
+          "class": "slide-title",
+          "px": 66,
+          "texts": [
+            "Alvos disponíveis na"
+          ]
+        },
+        {
+          "tag": "EM",
+          "class": null,
+          "px": 66,
+          "texts": [
+            "lista candidata"
+          ]
+        },
+        {
+          "tag": "P",
+          "class": "lead",
+          "px": 30,
+          "texts": [
+            "N = 354 descrições por condição"
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 23,
+          "texts": [
+            "Proposta com grafo",
+            "Comparador híbrido",
+            "entre presença e seleção final na proposta"
+          ]
+        },
+        {
+          "tag": "text",
+          "class": null,
+          "px": 25,
+          "texts": [
+            "0",
+            "20",
+            "40",
+            "60",
+            "80",
+            "100",
+            "87,01",
+            "%",
+            "62,71",
+            "%",
+            "88,42",
+            "%",
+            "74,01",
+            "%",
+            "88,42",
+            "%",
+            "82,77",
+            "%",
+            "96,05",
+            "%",
+            "62,99",
+            "%",
+            "96,89",
+            "%",
+            "73,73",
+            "%",
+            "97,46",
+            "%",
+            "83,05",
+            "%"
+          ]
+        },
+        {
+          "tag": "text",
+          "class": null,
+          "px": 29,
+          "texts": [
+            "GPT-5.4 nano",
+            "Gemini 3.1 Flash Lite"
+          ]
+        },
+        {
+          "tag": "text",
+          "class": null,
+          "px": 26,
+          "texts": [
+            "k =",
+            "5",
+            "k =",
+            "10",
+            "k =",
+            "15",
+            "k =",
+            "5",
+            "k =",
+            "10",
+            "k =",
+            "15"
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": "eyebrow",
+          "px": 13,
+          "texts": [
+            "GEMINI · k = 15"
+          ]
+        },
+        {
+          "tag": "STRONG",
+          "class": null,
+          "px": 72,
+          "texts": [
+            "97,46%"
+          ]
+        },
+        {
+          "tag": "P",
+          "class": null,
+          "px": 22,
+          "texts": [
+            "345",
+            "/ 354 · proposta",
+            "294",
+            "/ 354 · híbrido"
+          ]
+        },
+        {
+          "tag": "B",
+          "class": null,
+          "px": 48,
+          "texts": [
+            "83,05%"
+          ]
+        },
+        {
+          "tag": "DIV",
+          "class": "result-difference",
+          "px": 45,
+          "texts": [
+            "3 casos"
+          ]
+        },
+        {
+          "tag": "P",
+          "class": "caption",
+          "px": 18,
+          "texts": [
+            "Candidate Recall@k (%) · escala de 0 a 100. Presença de ao menos um alvo nos candidatos, não de todos."
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 17,
+          "texts": [
+            "33",
+            "/",
+            "45"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "width": 1600,
+      "height": 900,
+      "groups": [
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 18,
+          "texts": [
+            "ENIAC"
+          ]
+        },
+        {
+          "tag": "B",
+          "class": null,
+          "px": 18,
+          "texts": [
+            "· Vinculação de serviços SINAPI"
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 15,
+          "texts": [
+            "RESULTADOS E DIAGNÓSTICOS"
+          ]
+        },
+        {
+          "tag": "H1",
+          "class": "slide-title",
+          "px": 66,
+          "texts": [
+            "Diagnóstico das decisões de"
+          ]
+        },
+        {
+          "tag": "EM",
+          "class": null,
+          "px": 66,
+          "texts": [
+            "roteamento"
+          ]
+        },
+        {
+          "tag": "P",
+          "class": "lead",
+          "px": 30,
+          "texts": [
+            "Gemini · k = 15 · n = 354."
+          ]
+        },
+        {
+          "tag": "TH",
+          "class": null,
+          "px": 22,
+          "texts": [
+            "Etapa",
+            "Métrica",
+            "n",
+            "Valor"
+          ]
+        },
+        {
+          "tag": "TD",
+          "class": null,
+          "px": 27,
+          "texts": [
+            "Classe SINAPI",
+            "F1",
+            "354",
+            "99,72%",
+            "Grupo funcional",
+            "Hit",
+            "354",
+            "98,87%",
+            "Documentação",
+            "Hit",
+            "354",
+            "97,74%",
+            "Componente",
+            "Hit",
+            "354",
+            "98,31%"
+          ]
+        },
+        {
+          "tag": "DIV",
+          "class": "notice",
+          "px": 28,
+          "texts": [
+            "Métricas de etapas, não um funil cumulativo homogêneo."
+          ]
+        },
+        {
+          "tag": "P",
+          "class": "caption",
+          "px": 18,
+          "texts": [
+            "F1 de classe avalia a lista de rótulos; não é acerto da primeira opção. Hit preserva ao menos uma alternativa compatível."
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 17,
+          "texts": [
+            "34",
+            "/",
+            "45"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "width": 1600,
+      "height": 900,
+      "groups": [
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 18,
+          "texts": [
+            "ENIAC"
+          ]
+        },
+        {
+          "tag": "B",
+          "class": null,
+          "px": 18,
+          "texts": [
+            "· Vinculação de serviços SINAPI"
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 15,
+          "texts": [
+            "RESULTADOS E DIAGNÓSTICOS"
+          ]
+        },
+        {
+          "tag": "H1",
+          "class": "slide-title",
+          "px": 66,
+          "texts": [
+            "Atributos: medida e"
+          ]
+        },
+        {
+          "tag": "EM",
+          "class": null,
+          "px": 66,
+          "texts": [
+            "subconjuntos diferentes"
+          ]
+        },
+        {
+          "tag": "P",
+          "class": "lead",
+          "px": 30,
+          "texts": [
+            "Top-1: primeira opção de componente produzida."
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": "eyebrow",
+          "px": 13,
+          "texts": [
+            "COM ATRIBUTOS NA REFERÊNCIA",
+            "COMPONENTE TOP-1 CORRETO"
+          ]
+        },
+        {
+          "tag": "STRONG",
+          "class": null,
+          "px": 110,
+          "texts": [
+            "91,32%",
+            "93,22%"
+          ]
+        },
+        {
+          "tag": "H3",
+          "class": null,
+          "px": 30,
+          "texts": [
+            "n = 348 descrições",
+            "n = 325 descrições"
+          ]
+        },
+        {
+          "tag": "P",
+          "class": null,
+          "px": 26,
+          "texts": [
+            "Média de F1 por descrição",
+            "Subconjunto com atributos gold e",
+            "componente top-1 correto"
+          ]
+        },
+        {
+          "tag": "DIV",
+          "class": "notice",
+          "px": 28,
+          "texts": [
+            "Subconjunto condicional, não efeito causal demonstrado."
+          ]
+        },
+        {
+          "tag": "P",
+          "class": "caption",
+          "px": 18,
+          "texts": [
+            "Gemini 3.1 Flash Lite · k = 15. Os conjuntos e denominadores são diferentes; não interpretar como uma correção causal controlada."
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 17,
+          "texts": [
+            "35",
+            "/",
+            "45"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "width": 1600,
+      "height": 900,
+      "groups": [
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 18,
+          "texts": [
+            "ENIAC"
+          ]
+        },
+        {
+          "tag": "B",
+          "class": null,
+          "px": 18,
+          "texts": [
+            "· Vinculação de serviços SINAPI"
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 15,
+          "texts": [
+            "RESULTADOS E DIAGNÓSTICOS"
+          ]
+        },
+        {
+          "tag": "H1",
+          "class": "slide-title",
+          "px": 66,
+          "texts": [
+            "Mais chamadas e tokens no"
+          ]
+        },
+        {
+          "tag": "EM",
+          "class": null,
+          "px": 66,
+          "texts": [
+            "caminho completo"
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 22,
+          "texts": [
+            "Chamadas por descrição"
+          ]
+        },
+        {
+          "tag": "STRONG",
+          "class": null,
+          "px": 35,
+          "texts": [
+            "1",
+            "6,31",
+            "6,35"
+          ]
+        },
+        {
+          "tag": "SMALL",
+          "class": null,
+          "px": 24,
+          "texts": [
+            "híbrido",
+            "proposta/GPT",
+            "proposta/Gemini"
+          ]
+        },
+        {
+          "tag": "TH",
+          "class": null,
+          "px": 22,
+          "texts": [
+            "Modelo",
+            "k",
+            "Híbrido",
+            "Proposta",
+            "Razão",
+            "Δ Hit@3"
+          ]
+        },
+        {
+          "tag": "TD",
+          "class": null,
+          "px": 24,
+          "texts": [
+            "GPT-5.4 nano",
+            "5",
+            "2,9k",
+            "14,6k",
+            "4,99",
+            "×",
+            "24,86",
+            "pp",
+            "GPT-5.4 nano",
+            "10",
+            "5,0k",
+            "16,2k",
+            "3,25",
+            "×",
+            "16,38",
+            "pp",
+            "GPT-5.4 nano",
+            "15",
+            "7,0k",
+            "17,4k",
+            "2,49",
+            "×",
+            "10,73",
+            "pp",
+            "Gemini 3.1 Flash Lite",
+            "5",
+            "2,8k",
+            "16,1k",
+            "5,66",
+            "×",
+            "32,77",
+            "pp",
+            "Gemini 3.1 Flash Lite",
+            "10",
+            "5,1k",
+            "17,8k",
+            "3,50",
+            "×",
+            "23,73",
+            "pp",
+            "Gemini 3.1 Flash Lite",
+            "15",
+            "7,4k",
+            "19,4k",
+            "2,64",
+            "×",
+            "14,12",
+            "pp"
+          ]
+        },
+        {
+          "tag": "DIV",
+          "class": "notice",
+          "px": 28,
+          "texts": [
+            "Tokens não são preço nem latência."
+          ]
+        },
+        {
+          "tag": "P",
+          "class": "caption",
+          "px": 18,
+          "texts": [
+            "Tokens médios por descrição em milhares, como no artigo; razões calculadas dos totais não arredondados. Contadores atribuídos ao caminho completo, com etapas compartilhadas entre valores de k."
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 17,
+          "texts": [
+            "36",
+            "/",
+            "45"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "width": 1600,
+      "height": 900,
+      "groups": [
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 18,
+          "texts": [
+            "ENIAC"
+          ]
+        },
+        {
+          "tag": "B",
+          "class": null,
+          "px": 18,
+          "texts": [
+            "· Vinculação de serviços SINAPI"
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 15,
+          "texts": [
+            "RESULTADOS E DIAGNÓSTICOS"
+          ]
+        },
+        {
+          "tag": "H1",
+          "class": "slide-title",
+          "px": 66,
+          "texts": [
+            "Menos saídas vazias não significa"
+          ]
+        },
+        {
+          "tag": "EM",
+          "class": null,
+          "px": 66,
+          "texts": [
+            "rejeição correta"
+          ]
+        },
+        {
+          "tag": "P",
+          "class": "lead",
+          "px": 30,
+          "texts": [
+            "Descrições sem código final · N = 354 por condição"
+          ]
+        },
+        {
+          "tag": "TH",
+          "class": null,
+          "px": 22,
+          "texts": [
+            "Método / modelo",
+            "k = 5",
+            "k = 10",
+            "k = 15"
+          ]
+        },
+        {
+          "tag": "TD",
+          "class": null,
+          "px": 27,
+          "texts": [
+            "Proposta · GPT-5.4 nano",
+            "27",
+            "23",
+            "24",
+            "Proposta · Gemini 3.1 Flash Lite",
+            "7",
+            "5",
+            "6",
+            "Híbrido · GPT-5.4 nano",
+            "53",
+            "40",
+            "40",
+            "Híbrido · Gemini 3.1 Flash Lite",
+            "67",
+            "40",
+            "25"
+          ]
+        },
+        {
+          "tag": "DIV",
+          "class": "notice",
+          "px": 28,
+          "texts": [
+            "Todos os 354 casos têm referência não vazia."
+          ]
+        },
+        {
+          "tag": "P",
+          "class": "caption",
+          "px": 18,
+          "texts": [
+            "Valores centrais do híbrido: detalhe dos registros preservados.",
+            "Menos saídas vazias não demonstra rejeição correta de casos incompatíveis nem o motivo interno de uma decisão."
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 17,
+          "texts": [
+            "37",
+            "/",
+            "45"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "width": 1600,
+      "height": 900,
+      "groups": [
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 18,
+          "texts": [
+            "ENIAC"
+          ]
+        },
+        {
+          "tag": "B",
+          "class": null,
+          "px": 18,
+          "texts": [
+            "· Vinculação de serviços SINAPI"
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 15,
+          "texts": [
+            "RESULTADOS E DIAGNÓSTICOS"
+          ]
+        },
+        {
+          "tag": "H1",
+          "class": "slide-title",
+          "px": 66,
+          "texts": [
+            "O trace ajuda a localizar onde o alvo"
+          ]
+        },
+        {
+          "tag": "EM",
+          "class": null,
+          "px": 66,
+          "texts": [
+            "se perde"
+          ]
+        },
+        {
+          "tag": "P",
+          "class": "lead",
+          "px": 30,
+          "texts": [
+            "Rótulos escolhidos · atributos · candidatos · seleção."
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": "step-index",
+          "px": 20,
+          "texts": [
+            "0",
+            "1",
+            "0",
+            "2",
+            "0",
+            "3",
+            "0",
+            "4",
+            "0",
+            "5"
+          ]
+        },
+        {
+          "tag": "H3",
+          "class": null,
+          "px": 26,
+          "texts": [
+            "Roteamento",
+            "Componente",
+            "Atributos",
+            "Recuperação e corte",
+            "Seleção"
+          ]
+        },
+        {
+          "tag": "P",
+          "class": "trace-legend",
+          "px": 23,
+          "texts": [
+            "Círculos: alvos aceitáveis hipotéticos; cheio = mantido; contorno = ausente após recuperação e corte."
+          ]
+        },
+        {
+          "tag": "DIV",
+          "class": "notice",
+          "px": 28,
+          "texts": [
+            "Procurar o primeiro descarte de todas as alternativas compatíveis."
+          ]
+        },
+        {
+          "tag": "P",
+          "class": null,
+          "px": 28,
+          "texts": [
+            "Erros: informação ausente, roteamento, componente, atributos, recuperação ou seleção."
+          ]
+        },
+        {
+          "tag": "P",
+          "class": "caption",
+          "px": 18,
+          "texts": [
+            "Diagrama conceitual, não erro observado específico.",
+            "Diagnóstico das saídas, não acesso ao raciocínio interno do modelo.",
+            "O registro de consulta da ramificação conserva a última consulta expandida."
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 17,
+          "texts": [
+            "38",
+            "/",
+            "45"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "width": 1600,
+      "height": 900,
+      "groups": [
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 18,
+          "texts": [
+            "ENIAC",
+            "ALCANCE DA EVIDÊNCIA"
+          ]
+        },
+        {
+          "tag": "B",
+          "class": null,
+          "px": 18,
+          "texts": [
+            "· Vinculação de serviços SINAPI"
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 15,
+          "texts": [
+            "SÍNTESE E ALCANCE"
+          ]
+        },
+        {
+          "tag": "H1",
+          "class": "slide-title",
+          "px": 66,
+          "texts": [
+            "O que esta avaliação"
+          ]
+        },
+        {
+          "tag": "EM",
+          "class": null,
+          "px": 66,
+          "texts": [
+            "não demonstra"
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": "step-index",
+          "px": 20,
+          "texts": [
+            "0",
+            "1",
+            "0",
+            "2",
+            "0",
+            "3",
+            "0",
+            "4"
+          ]
+        },
+        {
+          "tag": "P",
+          "class": null,
+          "px": 29,
+          "texts": [
+            "Duas classes de instalações e três projetos.",
+            "Referência assistida, sem segunda anotação independente documentada.",
+            "Descrições com referência não vazia; não mede rejeição fora do recorte.",
+            "Dependência da representação, dos metadados e das saídas dos modelos."
+          ]
+        },
+        {
+          "tag": "DIV",
+          "class": "notice",
+          "px": 28,
+          "texts": [
+            "Comparação de sistemas completos, não ablação causal da ontologia."
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 17,
+          "texts": [
+            "39",
+            "/",
+            "45"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "width": 1600,
+      "height": 900,
+      "groups": [
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 18,
+          "texts": [
+            "ENIAC",
+            "AGENDA DE PESQUISA"
+          ]
+        },
+        {
+          "tag": "B",
+          "class": null,
+          "px": 18,
+          "texts": [
+            "· Vinculação de serviços SINAPI"
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 15,
+          "texts": [
+            "SÍNTESE E ALCANCE"
+          ]
+        },
+        {
+          "tag": "H1",
+          "class": "slide-title",
+          "px": 66,
+          "texts": [
+            "Próximas"
+          ]
+        },
+        {
+          "tag": "EM",
+          "class": null,
+          "px": 66,
+          "texts": [
+            "investigações"
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": "step-index",
+          "px": 20,
+          "texts": [
+            "0",
+            "1",
+            "0",
+            "2",
+            "0",
+            "3",
+            "0",
+            "4"
+          ]
+        },
+        {
+          "tag": "P",
+          "class": null,
+          "px": 29,
+          "texts": [
+            "Ampliar classes SINAPI representadas.",
+            "Aperfeiçoar normalização e mapeamentos.",
+            "Avaliar descrições narrativas mais longas.",
+            "Investigar pós-validação simbólica dos serviços selecionados."
+          ]
+        },
+        {
+          "tag": "DIV",
+          "class": "notice",
+          "px": 28,
+          "texts": [
+            "Propostas de continuidade, não capacidades já demonstradas."
+          ]
+        },
+        {
+          "tag": "SPAN",
+          "class": null,
+          "px": 17,
+          "texts": [
+            "40",
+            "/",
+            "45"
+          ]
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Este inventário não é parecer visual do PDF novo; a reexportação está pendente.",
+    "FAIL localiza tamanho/função material, não acusa falsidade do conteúdo.",
+    "T01/T02/V04 e inspeção visual atual de todos os19pares continuam pendentes.",
+    "Nada autoriza aprovação científica, temporal ou do conjunto."
+  ]
+}

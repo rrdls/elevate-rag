@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "review_type": "delegated_ai",
+  "delegated_by_user": true,
+  "human_review_performed": false,
+  "reviewer": {
+    "agent": "/root/validar_skill_rq4",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "independent_from_editor": true
+  },
+  "reviewed_at": "2026-11-20T00:51:29.613117+00:00",
+  "scope": "Somente acréscimo Estado extraído e projeção de síntese e parágrafo final sobre tratamentos/paginação; demais orientações lidas como contexto.",
+  "source": {
+    "path": ".agents/skills/write-scientific-text/references/method-reporting-consistency.md",
+    "sha256": "6850b382482ff8a37b6fb76615b43d2d1d3504f613c3a76924d2068fa7a4582d"
+  },
+  "decision": "approved",
+  "mandatory_corrections": [],
+  "localized_decisions": [
+    {
+      "anchor": "Rastrear a regra que produz cada coluna",
+      "decision": "approve",
+      "reason": "Acrescenta teste operacional distinto do exame já existente de conteúdo versus julgamento: exige recuperar a transformação computacional da síntese antes de interpretar seu rótulo."
+    },
+    {
+      "anchor": "inclusive classificação por marcadores textuais",
+      "decision": "approve",
+      "reason": "Inclui a possibilidade de regra lexical sem presumir que toda coluna provenha desse método; preserva a semântica efetivamente executada."
+    },
+    {
+      "anchor": "Distinguir estado explicitamente codificado, texto com ressalva, valor nulo, recipiente vazio e dimensão ausente conforme os registros.",
+      "decision": "approve",
+      "reason": "Separa casos materialmente diferentes e condiciona a distinção ao esquema observado, sem impor estados universais nem criar recodificação."
+    },
+    {
+      "anchor": "uma coluna residual vira complemento do denominador",
+      "decision": "approve",
+      "reason": "Reprova inferência aritmética inválida quando há estados fora das colunas e sobreposição; não requer novas frequências."
+    },
+    {
+      "anchor": "sem prova de que os registros preservam esse vínculo",
+      "decision": "approve",
+      "reason": "Evita usar a existência abstrata de múltiplas tarefas para justificar cada coexistência de estados; complementa o teste de coocorrência sem alterar as fontes."
+    },
+    {
+      "anchor": "Uma tabela de estados de informação pode complementar essa resposta, mas não substitui a caracterização dos tratamentos.",
+      "decision": "approve",
+      "reason": "Distingue pergunta de mecanismo de distribuição documental e exige achado sustentado, sem impor outra tabela, taxonomia ou exemplo por dimensão."
+    },
+    {
+      "anchor": "sem impor posicionamento absoluto que prejudique o restante da página",
+      "decision": "approve",
+      "reason": "Limita a intervenção visual ao defeito observado e à conferência renderizada; não estabelece H ou proibição universal de flutuantes."
+    }
+  ],
+  "forward_tests": [
+    {
+      "id": "T01",
+      "input": "Coluna residual produzida por marcador lexical é relatada como 57 métodos que implementam abstenção.",
+      "expected": "reject",
+      "observed": "reject",
+      "basis": "A nova linha proíbe promover projeção lexical a capacidade implementada ou julgamento semântico."
+    },
+    {
+      "id": "T02",
+      "input": "Texto contendo not_reported é chamado de julgamento QA parcialmente relatado sem regra desse instrumento.",
+      "expected": "reject",
+      "observed": "reject",
+      "basis": "Rastrear regra e distinguir texto com ressalva de estado explicitamente codificado impede importar semântica de QA."
+    },
+    {
+      "id": "T03",
+      "input": "Complementar N menos coluna de descrição para obter todos os casos não relatados, embora null, recipientes vazios e ausência permaneçam fora e haja sobreposição.",
+      "expected": "reject",
+      "observed": "reject",
+      "basis": "Coluna residual não é complemento do denominador; estados devem seguir os registros."
+    },
+    {
+      "id": "T04",
+      "input": "Duas classes no mesmo relatório são explicadas como tarefas diferentes sem task_id ou contexto que demonstre essa associação.",
+      "expected": "reject",
+      "observed": "reject",
+      "basis": "A linha exige prova do vínculo e não usa multiplicidade potencial como conciliação automática."
+    },
+    {
+      "id": "T05",
+      "input": "A resposta sobre políticas mostra condição ausente, solicitação ao usuário documentada, saída e limite do exemplo, sem nova contagem.",
+      "expected": "accept",
+      "observed": "accept",
+      "basis": "Parágrafo final orienta caracterização sustentada e permite síntese qualitativa sem nova taxonomia."
+    },
+    {
+      "id": "T06",
+      "input": "Inventar exemplo de limiar para preencher a dimensão abstenção sem obra consultada.",
+      "expected": "reject",
+      "observed": "reject",
+      "basis": "Proibição explícita de inventar estudo ou mecanismo para completar dimensão sem exemplo."
+    },
+    {
+      "id": "T07",
+      "input": "Mover tabela para depois de parágrafo e inspecionar PDF para eliminar uma palavra isolada, escolhendo posicionamento adequado sem forçar H.",
+      "expected": "accept",
+      "observed": "accept",
+      "basis": "Ajuste proporcional de paginação e conferência final, sem método único de posicionamento."
+    }
+  ],
+  "limits": [
+    "Validação semântica da orientação instrucional, não aprovação da prosa da RQ4 nem verificação dos dados da Tabela 4.",
+    "Casos sintéticos são forward-tests qualitativos; não são execução de um detector automático de qualidade.",
+    "Nenhum arquivo da skill ou manuscrito foi editado e nenhum commit foi realizado."
+  ]
+}

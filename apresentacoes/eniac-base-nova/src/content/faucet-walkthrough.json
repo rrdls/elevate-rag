@@ -1,0 +1,43 @@
+{
+  "status": "DIDACTIC_LLM_CHOICES_WITH_VERIFIED_KG_VALUES_NOT_HISTORICAL_EXECUTION",
+  "source": "src/sinapi_graphdb/kg/sinapi_kg.ttl",
+  "source_sha256": "1b0da61a2bdf553784142da8dfc5cf77dc5fa52e5a2dd809c890f00ea2688db1",
+  "description": "Torneira cromada, de mesa, para lavatório, com sensor de presença.",
+  "class": "INHI",
+  "functional_group_id": "APARELHOS_SANITARIOS_METAIS_VALVULAS_E_REGISTROS",
+  "functional_group_label": "Aparelhos sanitários, metais, válvulas e registros",
+  "document": "SINAPI-CT-LOUCAS-E-METAIS",
+  "document_display": "Louças e metais",
+  "family": "TORNEIRA",
+  "original_components": ["TORNEIRA"],
+  "attributes": [
+    {"label": "Acabamento", "key": "ACABAMENTO", "value": "CROMADA"},
+    {"label": "Instalação", "key": "INSTALACAO", "value": "MESA"},
+    {"label": "Tipo", "key": "TIPO", "value": "LAVATORIO"},
+    {"label": "Acionamento", "key": "ACIONAMENTO", "value": "SENSOR DE PRESENÇA"}
+  ],
+  "verified_retrieval": {
+    "backend": "KGStore local RDF snapshot",
+    "operation": "search_services",
+    "functional_group_filter": true,
+    "candidate_count_before_cut": 12,
+    "limit": 100,
+    "highlighted_service": "100854",
+    "highlighted_score": 4,
+    "selected_sample_not_full_ranking": [
+      {"code": "100854", "score": 4},
+      {"code": "106779", "score": 3},
+      {"code": "106778", "score": 3}
+    ]
+  },
+  "illustrative_selection": ["100854"],
+  "rdf": {
+    "service": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_LOUCAS_E_METAIS/100854",
+    "component": "https://example.org/sinapi-kg/resource/componente/SINAPI_CT_LOUCAS_E_METAIS/TORNEIRA",
+    "normalized_component": "https://example.org/sinapi-kg/resource/normalized_component/INHI/SINAPI_CT_LOUCAS_E_METAIS/COMP_NORM_TORNEIRA",
+    "sensor_value": "https://example.org/sinapi-kg/resource/valor/ACIONAMENTO/SENSOR_DE_PRESENCA",
+    "component_predicate": "COMPONENTE",
+    "sensor_predicate": "ACIONAMENTO",
+    "sensor_predicate_type": "rdf:Property"
+  }
+}

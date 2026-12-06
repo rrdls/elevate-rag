@@ -1,0 +1,1051 @@
+{
+  "schema_version": 1,
+  "state": "READ_ONLY_VISUAL_SOURCE_INVENTORY_COMPLETE",
+  "inspector": "/root/auditar_fluxo_experimentos",
+  "repository_commit": "afcb583a6324692d58971c226b37c821efd7873a",
+  "scope": "Inventário técnico das fontes visuais efetivamente ligadas àapresentaçãoHTMLatual;sem ciência nova,sem geração/exportação/edição de imagens,sem alterar slides ouLaTeX.",
+  "sources": [
+    {
+      "path": ".agents/skills/create-html-slides/SKILL.md",
+      "sha256": "5c7bc1a29956dda2b7680e6ffca26c86c01fcae3caaaafa165968cf75e838161",
+      "bytes": 8281
+    },
+    {
+      "path": ".agents/skills/create-html-slides/references/design-system.md",
+      "sha256": "ed954b05de2c7955a84e3283ac087b08ad04f16e359f13adf53e5511b81fe58f",
+      "bytes": 4033
+    },
+    {
+      "path": "apresentacoes/padroes/renato-scientific-web/design-system.json",
+      "sha256": "b16ab3b2c198e0fb151ccf7b85df250216c1cb3807dec33c2585271225930241",
+      "bytes": 1810
+    },
+    {
+      "path": "apresentacoes/eniac-html/package.json",
+      "sha256": "360ee295e945e11fb33eaecb4ce459a4a41fafc9330b8295e54f6116b9989bfa",
+      "bytes": 1250
+    },
+    {
+      "path": "apresentacoes/eniac-html/src/main.tsx",
+      "sha256": "1b63fb31e86dc3561348f30decbb09a14e1dd8710cd4753449c1641e2d488c02",
+      "bytes": 272
+    },
+    {
+      "path": "apresentacoes/eniac-html/src/main-compact.tsx",
+      "sha256": "cac77d383dcdf8fdba8930cfd6a0b54388f0558a9e264948bc00c2f3f9c29f98",
+      "bytes": 338
+    },
+    {
+      "path": "apresentacoes/eniac-html/src/App.tsx",
+      "sha256": "93a681334487306319395f055dcec8e49f3be61e21053f0146ce42e89f8aec69",
+      "bytes": 6707
+    },
+    {
+      "path": "apresentacoes/eniac-html/src/SlideView.tsx",
+      "sha256": "b9efc9f208ec78eadfc0fc59f868d4ac2efac0c90b9b7fe0ed57fbf78974a68d",
+      "bytes": 4482
+    },
+    {
+      "path": "apresentacoes/eniac-html/src/SlideBody.tsx",
+      "sha256": "cd7feecce675673e048f9ec0e4352fc79370b73c1b68550337d64ab23a423ad8",
+      "bytes": 14531
+    },
+    {
+      "path": "apresentacoes/eniac-html/src/SlideBodyMore.tsx",
+      "sha256": "36b88372374d997bf3a3d75d504a727603d3b5ca2045d94c38c9879044c02466",
+      "bytes": 19944
+    },
+    {
+      "path": "apresentacoes/eniac-html/src/styles.css",
+      "sha256": "5ba82bd77c8694bd333c51176910afad16b233825b9cb967b7b992f9dd3c963f",
+      "bytes": 67845
+    },
+    {
+      "path": "apresentacoes/eniac-html/src/illustrations.tsx",
+      "sha256": "59213eb3b311f9a695a4b8295f8e74e4f47f950f54a7dd841a5d86b97dabe315",
+      "bytes": 7525
+    },
+    {
+      "path": "apresentacoes/eniac-html/src/diagrams.tsx",
+      "sha256": "76d3cc3331c1bf6b7345c6fe631a3ad0b0e597403611407144ca72def1893f8c",
+      "bytes": 16256
+    },
+    {
+      "path": "apresentacoes/eniac-html/src/FaucetExample.tsx",
+      "sha256": "d0f95f39fc553e8e079fddd0e772d82ad0953dd2d267a3685eda4444a7271069",
+      "bytes": 6855
+    },
+    {
+      "path": "apresentacoes/eniac-html/src/FaucetKnowledgeExamples.tsx",
+      "sha256": "b364ccfa62ed45b132d5f581d3519e3755636fc5e94362440f49e6895d4802d1",
+      "bytes": 8354
+    },
+    {
+      "path": "apresentacoes/eniac-html/src/faucet-knowledge-examples.css",
+      "sha256": "77b0c641b9ff29ecfca14d04b4d0e56644ccc946e274dd28a095266b6a5840fe",
+      "bytes": 7224
+    },
+    {
+      "path": "apresentacoes/eniac-html/src/StudyDetails.tsx",
+      "sha256": "7137b90b44c55d2bfdbb18164578b1e098d7157a40e594bf8adc72a96d530cf7",
+      "bytes": 4271
+    },
+    {
+      "path": "apresentacoes/eniac-html/src/study-details.css",
+      "sha256": "1880b8fae0d744bb1dd791172aba504a3fc0dfa0b22b8ff21787d50d4f4aca9d",
+      "bytes": 2945
+    },
+    {
+      "path": "apresentacoes/eniac-html/src/CompactExample.tsx",
+      "sha256": "a0c1e7f1e86a643d3decfbcf805a13dab723a8091a8bf73d4f369250e26cf403",
+      "bytes": 2754
+    },
+    {
+      "path": "apresentacoes/eniac-html/src/AttributeExample.tsx",
+      "sha256": "aaa1eacb722e93022a49806b94a5bff1ae0a9a2310b4816bca7d5f8a37a4487c",
+      "bytes": 3144
+    },
+    {
+      "path": "apresentacoes/eniac-html/src/MethodDetails.tsx",
+      "sha256": "5afa2efcb12205a5726c79bb31bbdea1b43c2de1067a2594cd60be8c5d605019",
+      "bytes": 4502
+    },
+    {
+      "path": "apresentacoes/eniac-html/src/RetrievalRepresentations.tsx",
+      "sha256": "40a3bc4d4614a60a5fb3927c32e53b48fbd828f0f5ea8b7a235f8990c08fc5c8",
+      "bytes": 3113
+    },
+    {
+      "path": "apresentacoes/eniac-html/src/content/deck.json",
+      "sha256": "b92e3f108a25cad1bb37c033d7ae2a5373560ab50039b31ab775e4b20e7a7fb3",
+      "bytes": 73541
+    },
+    {
+      "path": "apresentacoes/eniac-html/compacta/deck.json",
+      "sha256": "c60d9635704abdfb6de73f4898524817c93798efb5aa21f577e94a11215f2856",
+      "bytes": 47160
+    },
+    {
+      "path": "apresentacoes/eniac-html/src/content/faucet-walkthrough.json",
+      "sha256": "6d0c0bf0e1dd2538f3ae082fbeef386edac7de91a3e0ee010e2357234beb3f26",
+      "bytes": 2002
+    },
+    {
+      "path": "apresentacoes/eniac-html/src/content/attribute-example.json",
+      "sha256": "e47fe3f53105f4d994a578b1188f76a1bb81f1ad50e756748eb608728c8ca127",
+      "bytes": 1524
+    },
+    {
+      "path": "apresentacoes/eniac-html/src/content/baseline-models.json",
+      "sha256": "a9f2ad35e4b38784cd4bd28f46f7019dc9cc45e263e3e1b456d0d51ac8f0cca0",
+      "bytes": 372
+    },
+    {
+      "path": "apresentacoes/eniac-html/public/assets/INSTALLATION-ILLUSTRATIONS.md",
+      "sha256": "b6149205c8584fe05f83368f64c4fa7f04da87b99c01c14976bbdca8202a0ce5",
+      "bytes": 6398
+    },
+    {
+      "path": "apresentacoes/eniac-html/public/previas-exemplos-kg/prompt-torneira-v2.json",
+      "sha256": "dc861c4656a48da03f26ee8e07c450a7a3aca0a90f7a55c0b3939d4f49587f66",
+      "bytes": 2932
+    },
+    {
+      "path": "apresentacoes/eniac-html/public/previas-exemplos-kg/01-torneira-v3-PROMPT.md",
+      "sha256": "c7f14fd210ca9c29d13145f29ae1fc803dadd637abcdf5e4411fb196178ca066",
+      "bytes": 2254
+    },
+    {
+      "path": "apresentacoes/eniac-html/public/previas-exemplos-kg/prompts.json",
+      "sha256": "13bc798b14005fe07d3f9700c6db629f34702471e7b7edd03e1c88cabc449283",
+      "bytes": 7724
+    },
+    {
+      "path": "apresentacoes/eniac-html/public/previas-exemplos-kg/evidencias-kg.json",
+      "sha256": "489fa969c082d308e7347f460780d783ed7b81920a75b643e819fffebdf5e7de",
+      "bytes": 7699
+    },
+    {
+      "path": "apresentacoes/eniac-html/public/assets/fonts/manifest.json",
+      "sha256": "c66fba7e8aaeea53e8184e22794439d6f9686ba92a80b510c45beeac42a83683",
+      "bytes": 13266
+    },
+    {
+      "path": "apresentacoes/eniac-html/public/assets/Inter-LICENSE.txt",
+      "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+      "bytes": 4380
+    },
+    {
+      "path": "apresentacoes/eniac-html/public/assets/fonts/JetBrains-Mono-OFL.txt",
+      "sha256": "403581b69dac5cff4079205e01c6b467e56af449ecbd7247693ddb1baafa005b",
+      "bytes": 4524
+    },
+    {
+      "path": "apresentacoes/eniac-html/validacao/assets.json",
+      "sha256": "c095dd97d70937cd2a66a06c88804f9437f9605ba1ad6010b40ca6ebfbf72ac6",
+      "bytes": 2874
+    },
+    {
+      "path": "apresentacoes/eniac-html/node_modules/lucide-react/package.json",
+      "sha256": "addb327c2079cca7198c03f77838943c411ba3926107ba02adaebe9656c3f580",
+      "bytes": 2549
+    },
+    {
+      "path": "apresentacoes/eniac-html/node_modules/lucide-react/LICENSE",
+      "sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+      "bytes": 3208
+    }
+  ],
+  "authority_order": [
+    {
+      "priority": 1,
+      "paths": [
+        "apresentacoes/eniac-html/src/main.tsx",
+        "apresentacoes/eniac-html/src/main-compact.tsx",
+        "apresentacoes/eniac-html/src/App.tsx",
+        "apresentacoes/eniac-html/src/SlideBody.tsx"
+      ],
+      "role": "Entradasruntime,seleçãododeck ecomposição por kind;prova dereferência atualdecomponentes."
+    },
+    {
+      "priority": 2,
+      "paths": [
+        "apresentacoes/eniac-html/src/styles.css",
+        "apresentacoes/eniac-html/src/diagrams.tsx",
+        "apresentacoes/eniac-html/src/illustrations.tsx",
+        "apresentacoes/eniac-html/src/FaucetExample.tsx",
+        "apresentacoes/eniac-html/src/FaucetKnowledgeExamples.tsx"
+      ],
+      "role": "Aparência,geometrias erelaçõesdasfigurasemprodução."
+    },
+    {
+      "priority": 3,
+      "paths": [
+        ".agents/skills/create-html-slides/references/design-system.md"
+      ],
+      "role": "Intençãodeidentidade;confrontarcomcomponenteseativosatuais."
+    },
+    {
+      "priority": 4,
+      "paths": [
+        "apresentacoes/padroes/renato-scientific-web/design-system.json"
+      ],
+      "role": "Referênciapilotoantiga.Paletaprincipalpermanece,masnãoéautoridade paraexcluirPNGs/realismoatualnemrótulointernoemmaterialpúblico."
+    }
+  ],
+  "runtime": {
+    "complete_entry": "src/main.tsx→App→src/content/deck.json",
+    "compact_entry": "src/main-compact.tsx→App(deck,compact)→compacta/deck.json",
+    "complete_slide_count": 54,
+    "compact_slide_count": 39,
+    "compact_hidden_in_pdf": [
+      13,
+      14,
+      15
+    ],
+    "body_dispatch_evidence": [
+      {
+        "path": "apresentacoes/eniac-html/src/SlideBody.tsx",
+        "start_line": 20,
+        "end_line": 38,
+        "quote": "export function SlideBody({ slide: s, compact = false }: { slide: Slide; compact?: boolean }) {\n  const l = s.lines;\n  switch (s.kind) {\n    case 'model-configuration': return <ModelConfiguration slide={s}/>;\n    case 'faucet-worked-example': return <FaucetFlowExample slide={s}/>;\n    case 'faucet-tbox-abox': return <FaucetOntologyExample slide={s}/>;\n    case 'linking-motivation': return <LinkingMotivation slide={s}/>;\n    case 'linking-rationale': return <LinkingRationale slide={s}/>;\n    case 'faucet-context': return <FaucetContext slide={s}/>;\n    case 'related-overview': return <div className=\"body-stack related-compact\">\n      <div className=\"related-compact-columns\">\n        {[{title:'Descrições de serviços de construção',Icon:FileText,items:l.slice(0,2)},{title:'Grafos e LLMs na construção',Icon:Network,items:l.slice(2,4)}].map(({title,Icon,items})=><Panel key={title} className=\"related-compact-column\"><div className=\"related-compact-heading\"><Icon size={36} strokeWidth={1.5} aria-hidden=\"true\"/><h2>{title}</h2></div><div className=\"related-compact-works\">{items.map(text=><p key={text}>{text}</p>)}</div></Panel>)}\n      </div>\n      <div className=\"related-gap\"><span className=\"eyebrow\">{l[4]}</span><p>{l[5]}</p><strong>{l[6]}</strong></div>\n    </div>;\n    case 'pipeline-overview': return <div className=\"body-stack overview-body\"><PipelineOverview lines={l} /><p className=\"caption\">{l[17]}</p></div>;\n    case 'baseline-overview': return <div className=\"body-stack overview-body\">{!compact && <div className=\"baseline-models\">{baselineModels.models.map(m=><div key={m.label}><strong>{m.label}</strong><code>{m.model}</code><span>{m.credit}</span></div>)}</div>}<BaselineOverview lines={l} models={compact ? baselineModels.models : undefined} /><p className=\"caption\">{l[23]}{compact && <> {baselineModels.models.map(m=>m.credit).join(' · ')}</>}</p></div>;\n    case 'budget': return <div className=\"body-stack\"><div className=\"budget-flow\"><Step index=\"01\" title=\"Projeto\"><BuildingIllustration /></Step><Arrow /><Step index=\"02\" className={compact ? 'budget-catalogue' : ''} title=\"Serviços e quantidades\"><DocumentIllustration variant=\"table\" /></Step><Arrow /><Step index=\"03\" className=\"budget-catalogue\" title={<>Catálogo de serviços<span className=\"budget-sinapi\">(SINAPI)</span></>}><DocumentIllustration variant=\"book\" /></Step><Arrow /><Step index=\"04\" title=\"Planilha orçamentária\"><DocumentIllustration variant=\"table\" /></Step></div><div className=\"budget-captions\"><p className=\"caption\">{l[0]}</p><p className=\"caption\">{l[3]}</p></div><Notice><strong>{l[1]}</strong><p>{l[2]}</p></Notice></div>;\n    case 'pipe': return <div className=\"body-stack\"><p className=\"lead\">{l[1]}</p><div className=\"pipe-layout\"><div><PipeIllustration /><span className=\"mini-label\">MATERIAL</span></div><div className=\"pipe-link\"><span>Catálogo SINAPI</span><Arrow /></div><Panel className=\"service-panel\"><div className=\"eyebrow\">SERVIÇO DE REFERÊNCIA</div><h2>Fornecimento<br /><em>+ instalação</em></h2><div className=\"installation-motif\"><PipeIllustration /><Settings2 size={74} strokeWidth={1.3} /></div></Panel></div><Notice>{l[2]}</Notice><p className=\"caption\">{l[0]}</p></div>;",
+        "sha256": "cd7feecce675673e048f9ec0e4352fc79370b73c1b68550337d64ab23a423ad8"
+      },
+      {
+        "path": "apresentacoes/eniac-html/src/SlideBody.tsx",
+        "start_line": 47,
+        "end_line": 53,
+        "quote": "    case 'architecture': return <div className=\"body-stack\"><Panel className=\"architecture-top\"><span className=\"eyebrow\">CONSTRUÇÃO</span><DocumentIllustration /><Arrow /><div><Database size={90} strokeWidth={1.3} /><strong>Grafo SINAPI</strong></div><p>{l[0]}</p></Panel><div className=\"graph-feeds\"><div/><div><span>opções para as decisões</span><ArrowDown/></div><div><span>relações para recuperar</span><ArrowDown/></div><div/></div><div className=\"architecture-bottom\">{[{title:'Descrição',Icon:FileText},{title:'Decisões intermediárias',Icon:GitBranch},{title:'Candidatos',Icon:Search},{title:'Seleção final',Icon:ListChecks}].map(({title,Icon},i)=><div className=\"architecture-station\" key={title}><Panel className={i===1||i===2?'tinted':''}><Icon/><h3>{title}</h3></Panel>{i<3&&<Arrow/>}</div>)}</div><Notice>{l[2]}</Notice></div>;\n    case 'ontology': return <div className=\"body-stack\"><p className=\"lead\">{l[0]}</p><KnowledgeGraph /><p className=\"caption\">{l[1]}</p><Notice>{l[2]}</Notice><p className=\"caption\">{l[3]}</p></div>;\n    case 'instance': return <div className=\"body-stack\"><KnowledgeGraph instance /><Notice>Componente original → normalizadoComo → família TUBO.</Notice><p className=\"caption\">{l[4]} Subgrafo selecionado; identificadores e rótulos abreviados.</p></div>;\n    case 'document-tree': return <FaucetDocument slide={s}/>;\n    case 'construction': return <div className=\"body-stack construction-body\"><div className=\"construction-flow\">{[{name:'Imagem',Icon:ImageIcon},{name:'Caminho',Icon:GitBranch},{name:'Código e origem',Icon:FileCode2},{name:'Curadoria',Icon:SlidersHorizontal},{name:'RDF',Icon:Network}].map(({name,Icon},i)=><div className=\"construction-step\" key={name}><div className=\"construction-step-heading\"><span className=\"step-index\">0{i+1}</span><Icon className=\"construction-step-icon\" size={24} strokeWidth={1.6} aria-hidden=\"true\" focusable=\"false\" /></div><h3>{name}</h3><p>{l[i]}</p>{i<4&&<Arrow/>}</div>)}</div><Notice>Proveniência permite localizar a origem; não garante extração perfeita.</Notice><p className=\"caption\">Reúso de recursos não ontológicos em NeOn [Suárez-Figueroa et al., 2015].</p></div>;\n    case 'construction-example': return <div className=\"body-stack\"><p className=\"lead\">{l[0]}</p><div className=\"construction-example\"><Panel><span className=\"eyebrow\">COMPOSIÇÃO 100854</span><p>Torneira · lavatório<br/>cromada · mesa</p><ArrowDown size={28}/><strong>SENSOR DE PRESENÇA</strong><span className=\"caption\">Adaptado de CAIXA (2026).</span></Panel><Arrow/><div className=\"construction-triples\"><span className=\"eyebrow\">RELAÇÕES ARMAZENADAS NO GRAFO DO ESTUDO</span><div><span>Serviço 100854</span><ArrowRight size={28}/><code>COMPONENTE</code><ArrowRight size={28}/><span>Recurso TORNEIRA</span></div><div><span>Serviço 100854</span><ArrowRight size={28}/><code>ACIONAMENTO</code><ArrowRight size={28}/><span>Recurso SENSOR DE PRESENÇA</span></div><p className=\"caption\">Rótulos abreviados. Código associado à composição, não inferido da folha.</p></div></div><Notice>{l[4]}</Notice><p className=\"caption\">{l[5]}</p></div>;\n    case 'scope': return compact ? <GraphScope/> : <div className=\"body-stack scope-body\"><div className=\"scope-layout\"><div className=\"scope-classes\"><Panel><HydrosanitaryInstallationIllustration /><h3>Instalações<br />hidrossanitárias</h3><span className=\"mini-label\">INHI</span></Panel><Panel><ElectricalInstallationIllustration /><h3>Instalações<br />elétricas</h3><span className=\"mini-label\">INEL</span></Panel></div><div className=\"scope-numbers\">{[['3.174','serviços'],['35','unidades de documentação'],['307','grupos normalizados'],['133','tipos de atributos'],['1.227','valores de atributos']].map(([n,label]) => <div key={label}><strong>{n}</strong><span>{label}</span></div>)}</div></div><p className=\"caption\">Ilustrações didáticas por IA, sem escala.</p><Notice>{l[4]}</Notice></div>;",
+        "sha256": "cd7feecce675673e048f9ec0e4352fc79370b73c1b68550337d64ab23a423ad8"
+      }
+    ],
+    "limit": "Números de slide são osdados atuais;capturas antigas nãoprovam estado atualizado doruntime.Não foi iniciado servidor nem refeito build/export."
+  },
+  "actual_tokens": {
+    "canvas_px": [
+      1600,
+      900
+    ],
+    "background": "#FFFFFF",
+    "ink": "#0F172A",
+    "teal": "#0F766E",
+    "teal_tint": "#E7F1F1",
+    "blue": "#2563EB",
+    "blue_on_tint": "#1D4ED8",
+    "blue_tint": "#EFF6FF",
+    "neutral_surface": "#F8FAFC",
+    "muted": "#475569",
+    "line": "#CBD5E1",
+    "fonts": {
+      "screen": [
+        "Inter",
+        "JetBrains Mono Variable"
+      ],
+      "print": [
+        "Scientific Sans Print Text",
+        "Scientific Sans Print Display",
+        "Scientific Mono Print",
+        "Scientific Mono Print Greek"
+      ],
+      "print_origin": "Instânciasestáticas dasmesmasfamílias,opsz14texto/32títulos,registradasempublic/assets/fonts/manifest.json."
+    },
+    "geometric_rules": {
+      "panel_radius_px": 16,
+      "graph_node_radius_px": 25,
+      "faucet_graph_node_radius_px": 14,
+      "panel_border_px": "1–1.5",
+      "diagram_arrow_stroke_px": "2–3",
+      "lucide_stroke_px": "1.3–1.7 porfunção",
+      "illustrative_pipe_stroke_px": "1.4–2.4 comgradientesetextura leve"
+    },
+    "typography_in_source": {
+      "body_px": 28,
+      "slide_title_px": 66,
+      "cover_title_px": 88,
+      "graph_labels_px": "22–30",
+      "code_and_predicates": "Mono22–26 aproximado,porcomponente"
+    },
+    "evidence": [
+      {
+        "path": "apresentacoes/eniac-html/src/styles.css",
+        "start_line": 4,
+        "end_line": 13,
+        "quote": "@font-face { font-family: Inter; src: url('/assets/InterVariable.woff2') format('woff2'); font-weight: 100 900; font-display: block; }\n@theme {\n  --color-ink: #0F172A;\n  --color-teal: #0F766E;\n  --color-teal-tint: #E7F1F1;\n  --color-accent: #2563EB;\n  --font-sans: Inter, sans-serif;\n  --font-mono: 'JetBrains Mono Variable', monospace;\n}\n:root { font-family: Inter, Arial, sans-serif; color: #0F172A; font-synthesis: none; -webkit-font-smoothing: antialiased; --ink: #0F172A; --teal: #0F766E; --blue: #2563EB; --blue-on-tint: #1D4ED8; --tint: #E7F1F1; --line: #CBD5E1; --muted: #475569; }",
+        "sha256": "5ba82bd77c8694bd333c51176910afad16b233825b9cb967b7b992f9dd3c963f"
+      },
+      {
+        "path": "apresentacoes/eniac-html/src/styles.css",
+        "start_line": 33,
+        "end_line": 42,
+        "quote": ".slide-scale { width: 1600px; height: 900px; transform-origin: top left; }\n.slide { width: 1600px; height: 900px; position: relative; display: flex; flex-direction: column; padding: 28px 56px 76px; background: white; overflow: hidden; font-size: 28px; line-height: 1.3; font-optical-sizing: none; font-variation-settings: 'opsz' 14; }\n.slide h1, .slide h2 { font-variation-settings: 'opsz' 32; }\n.slide-header { display: flex; align-items: center; justify-content: space-between; height: 36px; padding-bottom: 16px; border-bottom: 1px solid var(--line); font-size: 18px; font-weight: 650; }\n.slide-header i { display: inline-block; width: 38px; height: 6px; border-radius: 2px; background: var(--teal); margin-right: 15px; vertical-align: middle; }\n.slide-header b { font-weight: 500; color: var(--muted); }\n.slide-header > span:last-child { color: var(--teal); font-size: 15px; letter-spacing: 1.5px; font-weight: 650; }\n.slide-title { margin: 25px 0 23px; font-size: 66px; line-height: 1.06; font-weight: 750; letter-spacing: -2.5px; }\n.slide-title em { font-style: normal; color: var(--teal); }\n.slide-footer { position: absolute; left: 56px; right: 56px; bottom: 23px; min-height: 23px; border-top: 1px solid var(--line); padding-top: 11px; display: flex; align-items: flex-start; gap: 30px; color: var(--muted); font-size: 17px; line-height: 1.25; }",
+        "sha256": "5ba82bd77c8694bd333c51176910afad16b233825b9cb967b7b992f9dd3c963f"
+      },
+      {
+        "path": "apresentacoes/eniac-html/src/styles.css",
+        "start_line": 100,
+        "end_line": 110,
+        "quote": ".notice { border-left: 6px solid var(--teal); background: var(--tint); padding: 18px 25px; border-radius: 4px 14px 14px 4px; font-size: 28px; line-height: 1.35; flex-shrink: 0; }\n.notice strong { color: var(--teal); font-weight: 700; }\n.notice p { font-size: 25px; margin-top: 4px; }\n.notice-blue { border-color: var(--blue); background: #eff6ff; }\n.panel { border: 1px solid #cbd5e1; border-radius: 16px; padding: 26px; background: #f8fafc; min-width: 0; }\n.panel h3 { font-size: 30px; font-weight: 650; line-height: 1.2; letter-spacing: -.6px; }\n.panel p { font-size: 26px; line-height: 1.4; }\n.panel > svg { color: var(--teal); }\n.tinted { background: var(--tint); border-color: #0f766e44; }\n.blue-panel { background: #eff6ff; border-color: #2563eb55; }\n.flow-arrow { color: var(--teal); flex-shrink: 0; align-self: center; }",
+        "sha256": "5ba82bd77c8694bd333c51176910afad16b233825b9cb967b7b992f9dd3c963f"
+      },
+      {
+        "path": "apresentacoes/eniac-html/src/styles.css",
+        "start_line": 745,
+        "end_line": 753,
+        "quote": "  .app { display: block !important; }\n  .stage { display: block !important; padding: 0 !important; margin: 0 !important; }\n  .slide-slot { display: block !important; width: 1280px !important; height: 720px !important; margin: 0 !important; padding: 0 !important; overflow: hidden; box-shadow: none !important; break-after: page; break-inside: avoid; }\n  .slide-slot:last-of-type { break-after: auto; }\n  .slide-scale { width: 1600px !important; height: 900px !important; transform: none !important; zoom: .8; }\n  .slide { width: 1600px !important; height: 900px !important; font-family: 'Scientific Sans Print Text', sans-serif; --font-mono: 'Scientific Mono Print', 'Scientific Mono Print Greek', monospace; }\n  .slide h1, .slide h2 { font-family: 'Scientific Sans Print Display', sans-serif; }\n  .slide .sans-symbol { font-family: 'Scientific Sans Print Text', sans-serif; }\n  .slide code, .slide kbd, .slide samp, .slide pre, .slide [font-family='JetBrains Mono Variable'] { font-family: 'Scientific Mono Print', 'Scientific Mono Print Greek', monospace !important; }",
+        "sha256": "5ba82bd77c8694bd333c51176910afad16b233825b9cb967b7b992f9dd3c963f"
+      },
+      {
+        "path": "apresentacoes/eniac-html/src/faucet-knowledge-examples.css",
+        "start_line": 62,
+        "end_line": 74,
+        "quote": ".fk-rdf-edge { fill: none; stroke: var(--teal); stroke-width: 2.8; }\n.fk-predicate-background { fill: white; }\n.fk-predicate { font-family: var(--font-mono); font-size: 24px; font-weight: 550; fill: var(--teal); }\n.fk-service-node > rect { fill: var(--teal); stroke: var(--teal); stroke-width: 1.5; }\n.fk-value-node > rect { fill: var(--tint); stroke: #0f766e66; stroke-width: 1.5; }\n.fk-node-title { font-size: 28px; font-weight: 650; fill: var(--ink); }\n.fk-sensor-title { font-size: 25px; }\n.fk-node-type { font-family: var(--font-mono); font-size: 22px; fill: var(--muted); }\n.fk-service-node > text { fill: white; }\n.fk-instance-note { margin: auto 0 0; font-size: 24px; line-height: 1.25; color: var(--muted); }\n.fk-ontology-caveat { display: block; margin: 0; padding: 11px 18px; border-left: 5px solid var(--teal); border-radius: 4px 12px 12px 4px; background: var(--tint); font-size: 24px; line-height: 1.3; }\n.fk-ontology-caveat strong { color: var(--teal); font-weight: 650; }\n.fk-ontology-caveat code { font-size: 23px; }",
+        "sha256": "77b0c641b9ff29ecfca14d04b4d0e56644ccc946e274dd28a095266b6a5840fe"
+      }
+    ]
+  },
+  "style_families": [
+    {
+      "family": "Informação e mecanismos",
+      "rendering": "SVG/HTMLeditáveis;bordas finas,painéisarredondados,nós/arestas comsemântica,íconesLucide,textos e fórmulas nativos.",
+      "reuse_requirement": "Reaproveitar fontegeométrica quandoconteúdo coincide;paranovafigura manter gramática dedireção,cores,labels eproporção,semautomatizar citação/conteúdo."
+    },
+    {
+      "family": "Objetos do domínio",
+      "rendering": "Mistura de tubo/edificação/documentos vetoriais edomínio físicoPNGssemi-realistas,acabamento cromado/cerâmico,cinzasfriosesombração delicada.",
+      "reuse_requirement": "Novasinstalaçõesnãodevem voltar aoíconevetorialplano rejeitado;usarPNGsatuaiseartetorneirav3como referência de acabamento,semgerarrótulos,setas ou números dentrodobitmap."
+    }
+  ],
+  "components": [
+    {
+      "id": "V01",
+      "public_label": "Fluxo completo de vinculação",
+      "source": "apresentacoes/eniac-html/src/diagrams.tsx",
+      "lines": [
+        36,
+        76
+      ],
+      "source_sha256": "76d3cc3331c1bf6b7345c6fe631a3ad0b0e597403611407144ca72def1893f8c",
+      "native_format": "SVG;viewBox1488×586",
+      "data_dependencies": [
+        "apresentacoes/eniac-html/src/content/deck.json",
+        "apresentacoes/eniac-html/compacta/deck.json"
+      ],
+      "current_slides": {
+        "complete": [
+          {
+            "id": 17,
+            "kind": "pipeline-overview",
+            "title": "Do grafo à vinculação: o fluxo completo"
+          }
+        ],
+        "compact": [
+          {
+            "id": 8,
+            "kind": "pipeline-overview",
+            "title": "Do grafo à vinculação: o fluxo completo",
+            "hidden_in_pdf": false
+          }
+        ]
+      },
+      "future_reuse": "Reutilizar PipelineOverview e rótulos do deck como fonte vetorial;preservar duasfaixas construção/uso,cores de papéis,marcadores e IDsúnicos.",
+      "semantic_limit": "Linha contínua é sequência;tracejado é contexto do grafo.Não tratar contexto como predicado RDF ou validação automática."
+    },
+    {
+      "id": "V02",
+      "public_label": "Fluxo da recuperação híbrida",
+      "source": "apresentacoes/eniac-html/src/diagrams.tsx",
+      "lines": [
+        4,
+        34
+      ],
+      "source_sha256": "76d3cc3331c1bf6b7345c6fe631a3ad0b0e597403611407144ca72def1893f8c",
+      "native_format": "SVG;viewBox1488×586",
+      "data_dependencies": [
+        "apresentacoes/eniac-html/src/content/baseline-models.json",
+        "apresentacoes/eniac-html/src/content/deck.json",
+        "apresentacoes/eniac-html/compacta/deck.json"
+      ],
+      "current_slides": {
+        "complete": [
+          {
+            "id": 26,
+            "kind": "baseline-overview",
+            "title": "Baseline: da busca híbrida à seleção"
+          }
+        ],
+        "compact": [
+          {
+            "id": 17,
+            "kind": "baseline-overview",
+            "title": "Baseline: da busca híbrida à seleção",
+            "hidden_in_pdf": false
+          }
+        ]
+      },
+      "future_reuse": "Reusar BaselineOverview,com blocos e setas paralelas;parametrizar somente rótulos cientificamente conferidos.",
+      "semantic_limit": "Indexação offline e consultas online são faixas diferentes;fusãoparaleladensa/lexicalnãoésemântica deextração por etapas da rota RDF."
+    },
+    {
+      "id": "V03",
+      "public_label": "Esquema e subgrafo dos serviços",
+      "source": "apresentacoes/eniac-html/src/diagrams.tsx",
+      "lines": [
+        79,
+        98
+      ],
+      "source_sha256": "76d3cc3331c1bf6b7345c6fe631a3ad0b0e597403611407144ca72def1893f8c",
+      "native_format": "SVG;viewBox1488×430",
+      "data_dependencies": [],
+      "current_slides": {
+        "complete": [
+          {
+            "id": 11,
+            "kind": "ontology",
+            "title": "A ontologia organiza o que será consultado"
+          },
+          {
+            "id": 12,
+            "kind": "instance",
+            "title": "Um serviço concreto no grafo"
+          }
+        ],
+        "compact": [
+          {
+            "id": 9,
+            "kind": "ontology",
+            "title": "A ontologia organiza o que será consultado",
+            "hidden_in_pdf": false
+          }
+        ]
+      },
+      "future_reuse": "GraphNode/KnowledgeGraph preservam geometria,paleta e rótulos;modo instance dá subgrafo selecionado.",
+      "semantic_limit": "Setas teal são relações armazenadas;curvaazul tracejada é navegação inversa,nãopropriedadeRDFinventada.Nó de valor não é literal de código."
+    },
+    {
+      "id": "V04",
+      "public_label": "TBox e ABox da torneira",
+      "source": "apresentacoes/eniac-html/src/FaucetKnowledgeExamples.tsx",
+      "lines": [
+        71,
+        124
+      ],
+      "source_sha256": "b364ccfa62ed45b132d5f581d3519e3755636fc5e94362440f49e6895d4802d1",
+      "native_format": "HTML/CSS+SVG interno;subgrafoSVG900×300",
+      "data_dependencies": [
+        "apresentacoes/eniac-html/src/content/faucet-walkthrough.json",
+        "apresentacoes/eniac-html/src/faucet-knowledge-examples.css"
+      ],
+      "current_slides": {
+        "complete": [],
+        "compact": [
+          {
+            "id": 10,
+            "kind": "faucet-tbox-abox",
+            "title": "TBox e ABox no exemplo da torneira",
+            "hidden_in_pdf": false
+          }
+        ]
+      },
+      "future_reuse": "Reutilizar FonteFaucetOntologyExample com painéis esquema/instâncias eFaucetInstanceGraph,sem reduzir a imagemdeumslideinteiro.",
+      "semantic_limit": "INHI éinstância deClasseSinapi,TORNEIRA éinstância deComponente;ACIONAMENTO aparece como rdf:Property.Não promover para owl:ObjectPropertyou inventar domain/range.Cardinalidadesnão estão demonstradas."
+    },
+    {
+      "id": "V05",
+      "public_label": "Exemplo trabalhado de vinculação da torneira",
+      "source": "apresentacoes/eniac-html/src/FaucetKnowledgeExamples.tsx",
+      "lines": [
+        12,
+        69
+      ],
+      "source_sha256": "b364ccfa62ed45b132d5f581d3519e3755636fc5e94362440f49e6895d4802d1",
+      "native_format": "HTML/CSS+Lucide+SVGdeconectores",
+      "data_dependencies": [
+        "apresentacoes/eniac-html/src/content/faucet-walkthrough.json",
+        "apresentacoes/eniac-html/src/faucet-knowledge-examples.css"
+      ],
+      "current_slides": {
+        "complete": [],
+        "compact": [
+          {
+            "id": 12,
+            "kind": "faucet-worked-example",
+            "title": "Fluxo de vinculação no exemplo da torneira",
+            "hidden_in_pdf": false
+          }
+        ]
+      },
+      "future_reuse": "Reusar composição7passos,desenho de torneira,tabela/amostra e indicadores deestatutodeforma equivalente emfigura do método.",
+      "semantic_limit": "O arquivo de dados declaraDIDACTIC_LLM_CHOICES_WITH_VERIFIED_KG_VALUES_NOT_HISTORICAL_EXECUTION.Preservar dados reais do grafo versus escolhas ilustradas;3linhas sãoamostra,nãorankingcompleto."
+    },
+    {
+      "id": "V06",
+      "public_label": "Tubo com ponta e bolsa",
+      "source": "apresentacoes/eniac-html/src/illustrations.tsx",
+      "lines": [
+        3,
+        25
+      ],
+      "source_sha256": "59213eb3b311f9a695a4b8295f8e74e4f47f950f54a7dd841a5d86b97dabe315",
+      "native_format": "SVG;viewBox820×320",
+      "data_dependencies": [],
+      "current_slides": {
+        "complete": [
+          {
+            "id": 4,
+            "kind": "pipe",
+            "title": "O alvo é um serviço, não apenas um material"
+          },
+          {
+            "id": 20,
+            "kind": "family",
+            "title": "Uma família preserva componentes originais distintos"
+          }
+        ],
+        "compact": []
+      },
+      "future_reuse": "Reutilizar PipeIllustration literalmente quando assunto permitir;gradientescontidos,boca/bolsa,espessura e sombra fazem parte da aparência.",
+      "semantic_limit": "Ilustração semescala;dimensãonominalnãoécomprimentodotubo.Nãoreduziroobjetotécnicoaumíconoplano genérico."
+    },
+    {
+      "id": "V07",
+      "public_label": "Corte de edificação e tubulação",
+      "source": "apresentacoes/eniac-html/src/diagrams.tsx",
+      "lines": [
+        100,
+        118
+      ],
+      "source_sha256": "76d3cc3331c1bf6b7345c6fe631a3ad0b0e597403611407144ca72def1893f8c",
+      "native_format": "SVG;viewBox760×600",
+      "data_dependencies": [],
+      "current_slides": {
+        "complete": [
+          {
+            "id": 5,
+            "kind": "building-section",
+            "title": "O mesmo tubo, condições diferentes"
+          }
+        ],
+        "compact": []
+      },
+      "future_reuse": "Reusar BuildingSection:estrutura neutra,tubos teal,sombras/luzes,cotascontextuais e setasdistintas dechamadas.",
+      "semantic_limit": "Ramal/prumada/subcoletoraéreo/continuaçãoenterrada são contextosespaciais;esquemadidático semescala,nãoprojetoexecutivo."
+    },
+    {
+      "id": "V08",
+      "public_label": "Maquete de edificação e documentos",
+      "source": "apresentacoes/eniac-html/src/illustrations.tsx",
+      "lines": [
+        27,
+        65
+      ],
+      "source_sha256": "59213eb3b311f9a695a4b8295f8e74e4f47f950f54a7dd841a5d86b97dabe315",
+      "native_format": "SVG;edificação700×580;documento280×310",
+      "data_dependencies": [],
+      "current_slides": {
+        "complete": [
+          {
+            "id": 3,
+            "kind": "budget",
+            "title": "Do projeto ao orçamento"
+          },
+          {
+            "id": 8,
+            "kind": "related-cost",
+            "title": "Trabalhos com textos de custos"
+          },
+          {
+            "id": 9,
+            "kind": "related-graph",
+            "title": "Grafos e modelos de linguagem: para qual tarefa?"
+          },
+          {
+            "id": 10,
+            "kind": "architecture",
+            "title": "Duas camadas conectadas"
+          }
+        ],
+        "compact": [
+          {
+            "id": 3,
+            "kind": "budget",
+            "title": "Do projeto ao orçamento",
+            "hidden_in_pdf": false
+          }
+        ]
+      },
+      "future_reuse": "Reusar BuildingIllustration e DocumentIllustration em variantes text/table/book;mesma perspectiva,cromatismo e bordas finas.",
+      "semantic_limit": "Planilhasnãoinventam preços ouquantitativos;edificação émaqueteilustrativa,nãoimagem de projeto avaliado."
+    },
+    {
+      "id": "V09",
+      "public_label": "Torneiras com chamadas nativas",
+      "source": "apresentacoes/eniac-html/src/FaucetExample.tsx",
+      "lines": [
+        5,
+        62
+      ],
+      "source_sha256": "d0f95f39fc553e8e079fddd0e772d82ad0953dd2d267a3685eda4444a7271069",
+      "native_format": "SVGcomimagemPNGrecortada e sobreposiçãoSVG",
+      "data_dependencies": [
+        "apresentacoes/eniac-html/public/previas-exemplos-kg/01-torneira-v3-sem-anotacoes.png",
+        "apresentacoes/eniac-html/public/previas-exemplos-kg/01-torneira-v2-setas.png"
+      ],
+      "current_slides": {
+        "complete": [],
+        "compact": [
+          {
+            "id": 4,
+            "kind": "faucet-context",
+            "title": "Uma torneira, serviços diferentes",
+            "hidden_in_pdf": false
+          }
+        ]
+      },
+      "future_reuse": "Para novos rótulos,reusar artev3semtexto e chamadascurvasdeContextFaucetArtwork;existeFaucetIllustrationcomrecortesv2que devemserpreservados quandose querigualdade histórica.",
+      "semantic_limit": "Arte v2temrótulos/códigosbaked;artev3élimpa.NãodizerqueoSVGexternotornatodorasteremvetor.Sematribuir bancadalavatório ainsumo do serviço."
+    },
+    {
+      "id": "V10",
+      "public_label": "Árvore documental da torneira",
+      "source": "apresentacoes/eniac-html/src/FaucetExample.tsx",
+      "lines": [
+        65,
+        95
+      ],
+      "source_sha256": "d0f95f39fc553e8e079fddd0e772d82ad0953dd2d267a3685eda4444a7271069",
+      "native_format": "SVG;viewBox900×520",
+      "data_dependencies": [
+        "apresentacoes/eniac-html/public/previas-exemplos-kg/01-torneira-v2-setas.png"
+      ],
+      "current_slides": {
+        "complete": [
+          {
+            "id": 13,
+            "kind": "document-tree",
+            "title": "Ler o caminho ativo na documentação"
+          }
+        ],
+        "compact": [
+          {
+            "id": 13,
+            "kind": "document-tree",
+            "title": "Ler o caminho ativo na documentação",
+            "hidden_in_pdf": true
+          }
+        ]
+      },
+      "future_reuse": "Reusar FaucetFactorTree com caminho ativo navy/teal ealternativas cinza tracejadas;preservar labelsnativos.",
+      "semantic_limit": "Éárvoredocumentaladaptada,nãoesquema declassesOWL;algumassubsequênciasestãoselecionadasparailustrar,nãotodasaspossibilidades."
+    },
+    {
+      "id": "V11",
+      "public_label": "Extração e pontuação de atributos",
+      "source": "apresentacoes/eniac-html/src/AttributeExample.tsx",
+      "lines": [
+        6,
+        49
+      ],
+      "source_sha256": "aaa1eacb722e93022a49806b94a5bff1ae0a9a2310b4816bca7d5f8a37a4487c",
+      "native_format": "HTML/CSS+Lucide;tabelastextuais",
+      "data_dependencies": [
+        "apresentacoes/eniac-html/src/content/attribute-example.json"
+      ],
+      "current_slides": {
+        "complete": [
+          {
+            "id": 21,
+            "kind": "attributes",
+            "title": "Da torneira aos quatro atributos"
+          },
+          {
+            "id": 22,
+            "kind": "retrieval",
+            "title": "Filtrar o ramo; pontuar coincidências"
+          }
+        ],
+        "compact": [
+          {
+            "id": 15,
+            "kind": "attributes",
+            "title": "Extração de atributos da descrição",
+            "hidden_in_pdf": true
+          },
+          {
+            "id": 16,
+            "kind": "retrieval",
+            "title": "Filtrar o ramo; pontuar coincidências",
+            "hidden_in_pdf": false
+          }
+        ]
+      },
+      "future_reuse": "Reusar mapeamento trecho→chave/opções/valor e tabelas de coincidência;cores/ícones destacam match e diferença semsubstituir texto.",
+      "semantic_limit": "Células calculam score pordata.attributes;figura representa amostra/cenário doexemplo.Nãoconfundir com novaexecução experimental."
+    },
+    {
+      "id": "V12",
+      "public_label": "União de candidatos e detalhes de representações",
+      "source": "apresentacoes/eniac-html/src/MethodDetails.tsx",
+      "lines": [
+        5,
+        40
+      ],
+      "source_sha256": "5afa2efcb12205a5726c79bb31bbdea1b43c2de1067a2594cd60be8c5d605019",
+      "native_format": "HTML/CSS+Lucide+fórmulastextuais",
+      "data_dependencies": [],
+      "current_slides": {
+        "complete": [
+          {
+            "id": 23,
+            "kind": "candidate-merge",
+            "title": "Das ramificações à lista candidata"
+          },
+          {
+            "id": 28,
+            "kind": "embedding-encoding",
+            "title": "Do texto ao embedding"
+          },
+          {
+            "id": 31,
+            "kind": "lexical-weight",
+            "title": "Repetição e comprimento no peso documental"
+          },
+          {
+            "id": 32,
+            "kind": "lexical-idf",
+            "title": "Da coincidência dos termos à pontuação"
+          }
+        ],
+        "compact": []
+      },
+      "future_reuse": "Reusar gramática dospainéis,rankings,cortes efórmulas comrótulosnativos;ótimafonte parafiguras de mecanismosfundamentais.",
+      "semantic_limit": "Exemplos A/B/C,valoresvetoriais,pesos/IDF eK2sãosintéticos/didáticos,conforme labels.Nãopromover aconclusõesmedidas."
+    },
+    {
+      "id": "V13",
+      "public_label": "Exemplo vetorial e representação esparsa",
+      "source": "apresentacoes/eniac-html/src/RetrievalRepresentations.tsx",
+      "lines": [
+        3,
+        54
+      ],
+      "source_sha256": "40a3bc4d4614a60a5fb3927c32e53b48fbd828f0f5ea8b7a235f8990c08fc5c8",
+      "native_format": "SVG+HTML/CSS;vetores440×300",
+      "data_dependencies": [],
+      "current_slides": {
+        "complete": [
+          {
+            "id": 29,
+            "kind": "representations",
+            "title": "Comparar vetores pela similaridade"
+          },
+          {
+            "id": 30,
+            "kind": "lexical-mechanism",
+            "title": "Busca lexical: representar os termos"
+          }
+        ],
+        "compact": []
+      },
+      "future_reuse": "Reusar direções teal/blue,eixosneutros,cálculolateral erótulodado sintético;dar mesma aparência àsnovas figuras de fundamentos.",
+      "semantic_limit": "u/vnão sãoembeddingsreais;índicespequenos efrequênciasnão são hashes oupesosreais.Bibliografia científica precisa ser retomada."
+    },
+    {
+      "id": "V14",
+      "public_label": "Ilustrações das instalações",
+      "source": "apresentacoes/eniac-html/src/illustrations.tsx",
+      "lines": [
+        47,
+        53
+      ],
+      "source_sha256": "59213eb3b311f9a695a4b8295f8e74e4f47f950f54a7dd841a5d86b97dabe315",
+      "native_format": "DoisIMGPNGcomcanalalpha",
+      "data_dependencies": [
+        "apresentacoes/eniac-html/public/assets/installation-hydrosanitary-v2.png",
+        "apresentacoes/eniac-html/public/assets/installation-electrical-v2.png"
+      ],
+      "current_slides": {
+        "complete": [
+          {
+            "id": 16,
+            "kind": "scope",
+            "title": "O recorte do grafo avaliado"
+          }
+        ],
+        "compact": [
+          {
+            "id": 11,
+            "kind": "scope",
+            "title": "O recorte do grafo avaliado",
+            "hidden_in_pdf": false
+          }
+        ]
+      },
+      "future_reuse": "Reusar PNGs1254×1254diretamentesemregenerar seamesmacomposição éadequada;novosobjetos devemusar artev3torneira eessesPNGs como referência estética.",
+      "semantic_limit": "Representaçõeseditoriaissemi-realistasdedomínio,não fotografias nem esquemas executivos.Tomada foi corrigida para trêsfuros."
+    },
+    {
+      "id": "V15",
+      "public_label": "Motivo de grafo decorativo",
+      "source": "apresentacoes/eniac-html/src/illustrations.tsx",
+      "lines": [
+        68,
+        70
+      ],
+      "source_sha256": "59213eb3b311f9a695a4b8295f8e74e4f47f950f54a7dd841a5d86b97dabe315",
+      "native_format": "SVG;viewBox360×200",
+      "data_dependencies": [],
+      "current_slides": {
+        "complete": [
+          {
+            "id": 9,
+            "kind": "related-graph",
+            "title": "Grafos e modelos de linguagem: para qual tarefa?"
+          }
+        ],
+        "compact": []
+      },
+      "future_reuse": "Reusar apenas comomotivo visual decorativo,oucomo inspiração de nós/arestas semconteúdo técnico.",
+      "semantic_limit": "GraphMotif é aria-hidden;suasarestassem rótulosnão comprovam esquema/RDFoucomportamentoexecutado."
+    },
+    {
+      "id": "V16",
+      "public_label": "Alternativas de montagem de luminária",
+      "source": "apresentacoes/eniac-html/src/CompactExample.tsx",
+      "lines": [
+        4,
+        40
+      ],
+      "source_sha256": "a0c1e7f1e86a643d3decfbcf805a13dab723a8091a8bf73d4f369250e26cf403",
+      "native_format": "SVG;viewBox620×238",
+      "data_dependencies": [],
+      "current_slides": {
+        "complete": [],
+        "compact": []
+      },
+      "future_reuse": "Primitivavectorial de contraposiçãoembutido/sobreporéfonte deestilo disponível.",
+      "semantic_limit": "Não aparece naslistasatuaisde54/39slidesinspecionadas;tratarcomorecursoexistente,nãocomofiguraexibidaatualmente."
+    }
+  ],
+  "raster_assets": [
+    {
+      "path": "apresentacoes/eniac-html/public/assets/installation-hydrosanitary-v2.png",
+      "sha256": "43dcc55be626f320d8ca33c57b706b9e697c61149441d84f57fc9bd7373a3d79",
+      "bytes": 1102741,
+      "width_px": 1254,
+      "height_px": 1254,
+      "bit_depth": 8,
+      "png_color_type": 6,
+      "declared_alpha_channel": true,
+      "current_component_references": [
+        "apresentacoes/eniac-html/src/illustrations.tsx"
+      ],
+      "visually_inspected": true,
+      "status": "CURRENT_CODE_REFERENCED"
+    },
+    {
+      "path": "apresentacoes/eniac-html/public/assets/installation-electrical-v2.png",
+      "sha256": "2da37e6ab91e8552ba0f1fd700d11cb832e7070fd0edf4aa1e21985fb5db03f0",
+      "bytes": 1755920,
+      "width_px": 1254,
+      "height_px": 1254,
+      "bit_depth": 8,
+      "png_color_type": 6,
+      "declared_alpha_channel": true,
+      "current_component_references": [
+        "apresentacoes/eniac-html/src/illustrations.tsx"
+      ],
+      "visually_inspected": true,
+      "status": "CURRENT_CODE_REFERENCED"
+    },
+    {
+      "path": "apresentacoes/eniac-html/public/previas-exemplos-kg/01-torneira-v3-sem-anotacoes.png",
+      "sha256": "7849635a0c764e50d6be2135dc5bb53826cbb1c4aea64570620ab49dd83ba8e6",
+      "bytes": 1287733,
+      "width_px": 1672,
+      "height_px": 941,
+      "bit_depth": 8,
+      "png_color_type": 2,
+      "declared_alpha_channel": false,
+      "current_component_references": [
+        "apresentacoes/eniac-html/src/FaucetExample.tsx"
+      ],
+      "visually_inspected": true,
+      "status": "CURRENT_CODE_REFERENCED"
+    },
+    {
+      "path": "apresentacoes/eniac-html/public/previas-exemplos-kg/01-torneira-v2-setas.png",
+      "sha256": "314956e4e07a8d7c4ea2644bbccfa9f2baf296e73535d94a77ea11ec62a380ae",
+      "bytes": 1676745,
+      "width_px": 1672,
+      "height_px": 941,
+      "bit_depth": 8,
+      "png_color_type": 2,
+      "declared_alpha_channel": false,
+      "current_component_references": [
+        "apresentacoes/eniac-html/src/FaucetExample.tsx"
+      ],
+      "visually_inspected": false,
+      "status": "CURRENT_CODE_REFERENCED"
+    },
+    {
+      "path": "apresentacoes/eniac-html/public/previas-exemplos-kg/01-torneira.png",
+      "sha256": "7764290ff15b1a7875b2d2a720ef3c9a3f8f97773d40c2d35d6e2a708cd9e448",
+      "bytes": 1424597,
+      "width_px": 1672,
+      "height_px": 941,
+      "bit_depth": 8,
+      "png_color_type": 2,
+      "declared_alpha_channel": false,
+      "current_component_references": [],
+      "visually_inspected": false,
+      "status": "REFERENCE_OR_PREVIEW_NOT_FOUND_IN_INSPECTED_PRODUCTION_COMPONENTS"
+    },
+    {
+      "path": "apresentacoes/eniac-html/public/previas-exemplos-kg/02-cuba-sifao.png",
+      "sha256": "eef19f289fc087ba64c741f69830fc495375b6e99b5947873ad7c7ddd21e871b",
+      "bytes": 1766270,
+      "width_px": 1672,
+      "height_px": 941,
+      "bit_depth": 8,
+      "png_color_type": 2,
+      "declared_alpha_channel": false,
+      "current_component_references": [],
+      "visually_inspected": false,
+      "status": "REFERENCE_OR_PREVIEW_NOT_FOUND_IN_INSPECTED_PRODUCTION_COMPONENTS"
+    },
+    {
+      "path": "apresentacoes/eniac-html/public/previas-exemplos-kg/03-caixa-eletrica.png",
+      "sha256": "e95ddb75ad5840ac60a8dde2a65d1c1753ddd7c7a9678646ad6d6583b743fb8b",
+      "bytes": 2032797,
+      "width_px": 1672,
+      "height_px": 941,
+      "bit_depth": 8,
+      "png_color_type": 2,
+      "declared_alpha_channel": false,
+      "current_component_references": [],
+      "visually_inspected": false,
+      "status": "REFERENCE_OR_PREVIEW_NOT_FOUND_IN_INSPECTED_PRODUCTION_COMPONENTS"
+    }
+  ],
+  "existing_views_inspected": [
+    {
+      "path": "apresentacoes/eniac-html/validacao/compacta/pdf-render/slide-10.png",
+      "sha256": "58dc61ca40675de56ae037893dcd278eefa1137f858b7c490f53e0887a2efc7d",
+      "visually_inspected": true,
+      "limit": "Capturaexistente daTBox/ABox,compatível comFonteFaucetKnowledgeExamples;apenasinspeçãovisual,nãorenderizaçãoatualcomhashdofonteprovado."
+    },
+    {
+      "path": "apresentacoes/eniac-html/validacao/compacta/pdf-render/slide-12.png",
+      "sha256": "67fd7d1ad6734124443a8606e4dadcf3091d54b1048e6b65d88dc39a95b1c823",
+      "visually_inspected": true,
+      "limit": "Capturaexistente dofluxo7passos,mostra labelsdeestatuto ehierarquia;entregaanterior,nãonovaexportação."
+    },
+    {
+      "path": "apresentacoes/eniac-html/validacao/render/slide-04.png",
+      "sha256": "36bc17e5933a50809b16cfa989d393a359e9bd39c387e343b31545c2cb98546c",
+      "visually_inspected": true,
+      "limit": "Capturaexistente dotuboSVGemcontexto serviço/material;mostra geometria egradientesdaPipeIllustration."
+    }
+  ],
+  "provenance": {
+    "installations": {
+      "record": "public/assets/INSTALLATION-ILLUSTRATIONS.md",
+      "documented_tool": "image_gen.imagegen integrado",
+      "documented_generation_date": "2026-10-18",
+      "style_reference": "public/previas-exemplos-kg/01-torneira-v3-sem-anotacoes.png",
+      "corrections_recorded": "Tentativa vetorial rejeitada;imagem elétrica editada paratomadadetrêsfuros;prompts integrais guardados.",
+      "evidence": {
+        "path": "apresentacoes/eniac-html/public/assets/INSTALLATION-ILLUSTRATIONS.md",
+        "start_line": 1,
+        "end_line": 9,
+        "quote": "# Instalações — arte final v2\n\nGeração integrada `image_gen.imagegen`, pela skill `imagegen`, em 18/10/2026. Sem CLI/API externa configurada pelo usuário.\n\nDestinos: `installation-hydrosanitary-v2.png` e `installation-electrical-v2.png`, nesta pasta. PNGs com transparência, usados na ENIAC12/completa16. Referência de estilo: `public/previas-exemplos-kg/01-torneira-v3-sem-anotacoes.png`, preservada. Não são fotografias, serviços específicos nem esquemas executivos. Texto e quantitativos ficam nativos no HTML/PDF, fora das imagens.\n\nA tentativa vetorial anterior foi rejeitada pelo usuário e substituída. O primeiro resultado elétrico teve a tomada corrigida em edição pontual, preservando o restante da composição. Nenhuma imagem de torneira já aprovada foi alterada.\n\n## Prompt — instalações hidrossanitárias",
+        "sha256": "b6149205c8584fe05f83368f64c4fa7f04da87b99c01c14976bbdca8202a0ce5"
+      }
+    },
+    "faucet": {
+      "v2_record": "public/previas-exemplos-kg/prompt-torneira-v2.json",
+      "v3_record": "public/previas-exemplos-kg/01-torneira-v3-PROMPT.md",
+      "reuse_priority": "v3limpaparanovasanotaçõesvetoriais;v2parareproduçãoidênticadoscortesquejáausam.",
+      "limit": "MarcadorPREVIEW_ONLYemregistrohistórico não descreveuso atual:aimportaçãonocódigoprovaque v2éconsumida.Títulos/códigosv2sãobitmap;v3limpatemfundobrancoRGB,semalpha."
+    },
+    "faucet_semantic_data": {
+      "path": "src/content/faucet-walkthrough.json",
+      "declared_status": "DIDACTIC_LLM_CHOICES_WITH_VERIFIED_KG_VALUES_NOT_HISTORICAL_EXECUTION",
+      "limit": "Inspeçãoestáticadodeck,nãonovavalidaçãodoRDF,docadernooudosdados. Uma futurafiguratêmsuafontecientíficareexaminada."
+    },
+    "icons": {
+      "package": "lucide-react",
+      "version": "1.59.0",
+      "package_declared_license": "ISC",
+      "license_file": "apresentacoes/eniac-html/node_modules/lucide-react/LICENSE",
+      "license_note": "LicençaISCcomseçãoderivadaFeatherMITconservada;preservaravisos quandocopiarprimitivasexternas."
+    },
+    "fonts": {
+      "Inter_license": "public/assets/Inter-LICENSE.txt",
+      "JetBrains_license": "public/assets/fonts/JetBrains-Mono-OFL.txt",
+      "print_manifest": "public/assets/fonts/manifest.json"
+    },
+    "logos_and_portrait": {
+      "record": "validacao/assets.json",
+      "limit": "Instituições/retrato/navegação não são primitivas de figura científica.Não recolorirlogosoucopiarcapa/rodapé/QRporrotinaparacapítulos."
+    }
+  },
+  "future_skill_guidance": [
+    "Ancorar padrão emcomponenteseativos deprodução,com hashes eversãodedorepo;usar piloto sócomoreferência histórica secundária.",
+    "Priorizar reuso literal dedesenhojáadequado semregeneração;seconteúdomuda,adaptar rótulos/dados comproveniência erevisãocientífica,semherdaraprovaçãodoslide.",
+    "Preservaroriginais efonteseditáveis;futuroprocessopodeproduzirSVG/PDFdefigura ePNGdedominio,depoiscolocarartefatosdefinitivos na pastaLaTeXcorreta.Nãoreaproveitarcapturadeumslideinteirocomofiguradequalidade.",
+    "Remover molduradeapresentação,contador,logosechrome dafigura;manterrenderização doobjetoelegenda/fontesfidedignas.",
+    "FIGURASdefluxo eontologia devemcontinuarnativas:relações,predicados,códigos,fórmulas e labels desenhados deforma determinística;geraçãoIAapenasparaobjetos visuais quandonecessária.",
+    "Adaptarcomposição àlargurarealdafigurana dissertação:fluxo1488pxdeve serreorganizadoemfaixas se reduzirgeratextosilegíveis;conferirfonteincorporada,contraste,cortes e linha fina noPDFreal.",
+    "Usarartev3limpa paratorneirasquandoanotaçõesprecisaremsernativas;PNGsdeinstalaçãotêm1254pxRGBA,torneira1672×941RGBfundobranco;canalalpha nãoéintercambiável.",
+    "Catalogarfuturoreusocomfontegeométrica,estiloreferência,fontesdedados,estatutodidático/observado,crédito,fontesvisuais ecompilaçãocorrespondente,semtransformarregistroinformal emexecuçãooficial.",
+    "Todaredaçãocientífica e semânticadedados/diagramasfuturos segue write-scientific-text;conformidadevisual nãoéaceitaçãocientífica.",
+    "Esta missãosóregistra padrão;nenhumaimagemnova,exportação,novafiguraouinserçãoLaTeXfoifeita."
+  ],
+  "limitations": [
+    "Leitura estática/capturas/ativos existentes;não foi provado que PDFs oucapturas reflitam todososbytes atuais dosfontes.",
+    "Proveniência deIA foi lida emregistrosdorepo;nenhumanova geraçãoparaaprovarapromptsfoirealizada.",
+    "NenhumreusoconcretoemLaTeXfoiexecutado;conteúdodefigurasnovas ainda exige fontes e aprovação pertinente.",
+    "Nomenclaturainternasomenteemcaminhosderepositórioouregistrodeproveniência;nãocomorótulopúblico."
+  ]
+}

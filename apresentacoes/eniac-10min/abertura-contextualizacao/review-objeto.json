@@ -1,0 +1,1907 @@
+{
+  "schema_version": 1,
+  "document_sha256": "beb6f5ac658f39dcc84cd0679908976343fb07f5894751387434abdfcdaad851",
+  "catalog_sha256": "516a705a154bd207268f16d67149109cdd23bd9a7a0ff23c1243662d70f6f856",
+  "protocol_sha256": "6e88e0ee0de1d16a3e99f31aaccd71e5efe6611a0cf0604cea2f3322cff09571",
+  "manifest_sha256": "12d564c8d281ddc5e5cfe0e999725f1e2fff6605f4c809653324a5d1f842549e",
+  "contract": {
+    "operation": "review",
+    "scope": "fragment",
+    "language": "pt-BR",
+    "audience": "Público de congresso de Ciência da Computação sem domínio presumido de Engenharia Civil nem leitura do artigo.",
+    "discipline": "Ciência da Computação aplicada à construção civil",
+    "purpose": "Auditar somente objeto da nova tela2, atribuição, fluxo simplificado e fronteiras capa→abertura→exemplo; sem revisar duração nem restante do deck.",
+    "position": "embedded",
+    "before_is_boundary": false,
+    "after_is_boundary": false,
+    "citation_policy": {
+      "external_sentence_citation": true,
+      "consulted_support_required": true,
+      "verified_reference_required": true,
+      "common_knowledge_exemption": false
+    },
+    "reader_context": {
+      "assumed_knowledge": [
+        "Fundamentos de Ciência da Computação"
+      ],
+      "not_assumed": [
+        "Engenharia Civil",
+        "Orçamentação de obras",
+        "SINAPI e seus catálogos e cadernos técnicos"
+      ],
+      "explanation_policy": "Definir os conceitos da construção civil antes de depender deles; explicar objeto, função, relações e consequência para a pesquisa. Não tratar familiaridade com Computação como domínio automático de toda técnica especializada."
+    },
+    "permitted_sources": [
+      "TCU2014 PDF/extração/ficha/portal institucional; artigo ENIAC; src/chain_kg/pipeline.py; objeto, nota e planejamento atuais; capa e antigo slide2 como contexto; PNG novo e capturas Play/workspace com recibos."
+    ],
+    "excluded_sources": [
+      "Dissertação antiga/qualificação; planos antigos; .env/credenciais; README como fonte de verdade; experimentos; modificações de app, slides, texto, dados ou Git; demais telas e certificação da duração."
+    ]
+  },
+  "reviewer": {
+    "id": "/root/conferir_numeros_eniac",
+    "kind": "agent",
+    "independent": true,
+    "limit": "Revisor distinto do autor, compartilhando inventário de fontes; não equivale a revisão por pares."
+  },
+  "sources": [
+    {
+      "id": "TCU",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/introducao/fontes/extracoes/tcu-2014.txt",
+      "sha256": "07410c6692960ea7da5bbaaa7997bb46ee9c6ce0d7dc3f8840e9050e9b597c7e",
+      "role": "evidence",
+      "reference": "R_TCU",
+      "original_path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/introducao/fontes/originais/tcu-2014.pdf",
+      "original_sha256": "00d9662d42678d6a42842d1cda62598e58d9ccb5a1b03542a5c5500ca013bd12",
+      "consulted_at": "2026-10-17T21:02:49.409766+00:00",
+      "version": "Edição Brasília 2014, páginas impressas 18, 20–21 e 37–38; conferidas no PDF físico 23, 25–26 e 42–43",
+      "extent": "excerpt",
+      "identity_check": {
+        "status": "PASS",
+        "reason": "Conferi capa, ficha catalográfica e passagens no PDF original de 2014. A extração corresponde ao mesmo manual e as páginas impressas foram reconciliadas com o PDF.",
+        "quote": "Brasil. Tribunal de Contas da União.\n     Orientações para elaboração de planilhas orçamentárias de obras\n   públicas / Tribunal de Contas da União, Coordenação-Geral de Controle\n   Externo da Área de Infraestrutura e da Região Sudeste. – Brasília : TCU,\n   2014."
+      }
+    },
+    {
+      "id": "M_PORTAL",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/abertura-contextualizacao/ancora-tcu-portal.txt",
+      "sha256": "e9cfe36d5220da4ea6b237900d1bc30151c6f4eaa6a79956daf5d36dc38f9423",
+      "role": "metadata",
+      "authority": "institution",
+      "url": "https://portal.tcu.gov.br/publicacoes-institucionais/cartilha-manual-ou-tutorial/orientacoes-para-elaboracao-de-planilhas-orcamentarias-de-obras-publicas",
+      "original_path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/introducao-mecanismos/fontes/coordenacao/tcu-portal-consulta-v4.txt",
+      "original_sha256": "e9cfe36d5220da4ea6b237900d1bc30151c6f4eaa6a79956daf5d36dc38f9423",
+      "consulted_at": "2026-10-17T21:10:06.564Z",
+      "consultation_note": "Snapshot autorizado da consulta de15/10/2026 reaberto hoje; identidade e avisos reconferidos também por abertura efetiva do portal hoje. Bytes antigos não são nova captura; não certifica vigência legal."
+    },
+    {
+      "id": "M_FRONT",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/introducao-mecanismos/fontes/coordenacao/tcu-identificacao-primaria-v4.txt",
+      "sha256": "8640a6ed75140d752c6b7a994f3fa39ce1692c1ab7a2a691308ed92fa32ea66b",
+      "role": "metadata",
+      "authority": "institution",
+      "original_path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/introducao/fontes/originais/tcu-2014.pdf",
+      "original_sha256": "00d9662d42678d6a42842d1cda62598e58d9ccb5a1b03542a5c5500ca013bd12",
+      "consulted_at": "2026-10-17T21:02:49.409766+00:00"
+    },
+    {
+      "id": "BIB",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/abertura-contextualizacao/ancora-bibliografia-tcu.txt",
+      "sha256": "3b0548aecedac3dc1d71cc7b5166a9a3695ace6d83287ecacf283a12970000f0",
+      "role": "bibliography"
+    },
+    {
+      "id": "PIPE",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/pipeline.py",
+      "sha256": "0bae46d982ba579bdf60a548de5b9fd21dd7e6b890965095929f14f3fb0d16f8",
+      "role": "evidence"
+    },
+    {
+      "id": "ART",
+      "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+      "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d",
+      "role": "evidence"
+    },
+    {
+      "id": "BEFORE",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/ROTEIRO-FALA-12MIN.md",
+      "sha256": "3d4d2aad53bbdaa3ee0187b9e9c820fa678e46a911c017dcd1598a174d2cee42",
+      "role": "context_before"
+    },
+    {
+      "id": "AFTER",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/ROTEIRO-FALA-12MIN.md",
+      "sha256": "3d4d2aad53bbdaa3ee0187b9e9c820fa678e46a911c017dcd1598a174d2cee42",
+      "role": "context_after"
+    },
+    {
+      "id": "PLAN",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/abertura-contextualizacao/PLANEJAMENTO.md",
+      "sha256": "8e30b2c4091a8455b212b0a8e24b0fe4c0562abd61d797dec68588c4a958a353",
+      "role": "original"
+    },
+    {
+      "id": "ORIGINAL",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/abertura-contextualizacao/NOVA-ABERTURA.md",
+      "sha256": "bfb47e7ee0e3220e92b312abeca150c33860e7bf5c6cb6d7adbbadc82ff9d8b5",
+      "role": "original"
+    },
+    {
+      "id": "VISUAL",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/abertura-contextualizacao/parecer-visual.json",
+      "sha256": "0bd0583b90deff8406ead503ec45b7d94208be6f809270f08b43af1b914930ca",
+      "role": "evidence",
+      "description": "Observações autorais de inspeção real e hashes; não fonte científica externa."
+    },
+    {
+      "id": "NATIVE",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/abertura-contextualizacao/ESTADO-NATIVO.json",
+      "sha256": "47d270350d7de23d2b98901cfbe30ac36f7cdcbde55b3a27e1544dd1fb01ecb5",
+      "role": "rendered"
+    },
+    {
+      "id": "BROWSER",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/abertura-contextualizacao/navegador-verificado.json",
+      "sha256": "2570fbdb4d9782c61a4310f3337054b65d9cd1e5126fdac8f952519f6c19dc01",
+      "role": "rendered"
+    }
+  ],
+  "witnesses": {
+    "H": {
+      "unit": "H0001",
+      "quote": "Objeto da abertura contextual"
+    },
+    "OBJ": {
+      "unit": "O0001",
+      "quote": "Nosso recorte: descrição → serviço de referência.\nNão calculamos o orçamento completo."
+    },
+    "FLOW": {
+      "unit": "O0001",
+      "quote": "Projeto → Serviços e quantidades → Custos de referência → Planilha orçamentária [TCU, 2014]."
+    },
+    "CREDIT": {
+      "unit": "O0001",
+      "quote": "Esquema simplificado; síntese visual autoral baseada em TCU [2014, páginas 18, 20–21 e 37–38]."
+    },
+    "PIX": {
+      "source": "VISUAL",
+      "quote": "As capturas play-tela-2.png e workspace-tela-2.png apresentam a mesma abertura."
+    },
+    "BEF": {
+      "source": "BEFORE",
+      "quote": "Investigamos a associação de descrições de projetos a serviços de referência, combinando modelos de linguagem e grafo de conhecimento."
+    },
+    "AFT": {
+      "source": "AFTER",
+      "quote": "Identificamos serviços, não calculamos um orçamento completo."
+    }
+  },
+  "coverage": {
+    "status": "PASS",
+    "reason": "Cerca text é representação de um objeto real, não código executável: 5unidades(H/O/S/D/G),53pares. Atribuição decompõe todas as linhas/proposições internas. Três imagens abertas com view_image, nenhuma exclusão/alerta; capa e antiga2 lidas como fronteiras. Não certifica demais telas.",
+    "anchors": [
+      {
+        "ref": "H"
+      },
+      {
+        "ref": "FLOW"
+      },
+      {
+        "ref": "CREDIT"
+      },
+      {
+        "ref": "OBJ"
+      },
+      {
+        "ref": "PIX"
+      }
+    ]
+  },
+  "checks": [
+    {
+      "unit": "H0001",
+      "criterion": "F01",
+      "status": "PASS",
+      "reason": "Título é apenas rótulo editorial da abertura, não resultado ou alegação sobre TCU.",
+      "anchors": [
+        {
+          "ref": "H"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F02",
+      "status": "PASS",
+      "reason": "Núcleo Objeto especificado por da abertura contextual identifica o material sem exigir verbo.",
+      "anchors": [
+        {
+          "ref": "H"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F03",
+      "status": "PASS",
+      "reason": "Abertura contextual refere-se à tela Do projeto ao orçamento, descrita abaixo; nenhum avaliativo sem dimensão.",
+      "anchors": [
+        {
+          "ref": "H"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F04",
+      "status": "PASS",
+      "reason": "Da abertura retoma o próprio objeto representado, sem pronome ou referente concorrente.",
+      "anchors": [
+        {
+          "ref": "H"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F05",
+      "status": "PASS",
+      "reason": "Singular delimita um objeto novo; não universaliza a revisão para a apresentação.",
+      "anchors": [
+        {
+          "ref": "H"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F06",
+      "status": "PASS",
+      "reason": "Função organizacional comprovada pelo objeto subsequente, sem fato científico externo.",
+      "anchors": [
+        {
+          "ref": "H"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F07",
+      "status": "NA",
+      "reason": "Título organizacional não atribui conteúdo externo; créditos científicos estão dentro de O0001.",
+      "anchors": [
+        {
+          "ref": "H"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F08",
+      "status": "NA",
+      "reason": "Rótulo nominal não atribui causa, efeito ou mecanismo causal.",
+      "anchors": [
+        {
+          "ref": "H"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F09",
+      "status": "NA",
+      "reason": "Título não contém valor, proporção, frequência ou medida.",
+      "anchors": [
+        {
+          "ref": "H"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F10",
+      "status": "NA",
+      "reason": "Título não estabelece comparação ou mudança de desempenho.",
+      "anchors": [
+        {
+          "ref": "H"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F11",
+      "status": "NA",
+      "reason": "Título não estima observação nem certeza estatística.",
+      "anchors": [
+        {
+          "ref": "H"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F12",
+      "status": "NA",
+      "reason": "Não há sigla, símbolo ou termo técnico dependente de definição no título editorial.",
+      "anchors": [
+        {
+          "ref": "H"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F13",
+      "status": "NA",
+      "reason": "Entendimento do título não pressupõe domínio da construção; dependências são examinadas no objeto.",
+      "anchors": [
+        {
+          "ref": "H"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F14",
+      "status": "PASS",
+      "reason": "Estrutura nominal anuncia uma unidade contextual sem coordenações ou condições ambíguas.",
+      "anchors": [
+        {
+          "ref": "H"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F15",
+      "status": "NA",
+      "reason": "Título não cita, traduz ou parafraseia material de terceiros.",
+      "anchors": [
+        {
+          "ref": "H"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F16",
+      "status": "NA",
+      "reason": "Título não descreve método ou transformação; exame material está em O06/S02.",
+      "anchors": [
+        {
+          "ref": "H"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F17",
+      "status": "PASS",
+      "reason": "Rótulo não promove planejamento a execução nem hipótese a resultado.",
+      "anchors": [
+        {
+          "ref": "H"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F18",
+      "status": "PASS",
+      "reason": "Ortografia e concordância de Objeto da abertura contextual preservam função de título.",
+      "anchors": [
+        {
+          "ref": "H"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F19",
+      "status": "NA",
+      "reason": "Título não introduz medida, desfecho ou critério de sucesso.",
+      "anchors": [
+        {
+          "ref": "H"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F20",
+      "status": "NA",
+      "reason": "Título não alega ausência, nulidade, equivalência ou busca exaustiva.",
+      "anchors": [
+        {
+          "ref": "H"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F21",
+      "status": "PASS",
+      "reason": "VH001 identifica única função organizacional, sem empréstimo factual ou citação necessária.",
+      "anchors": [
+        {
+          "ref": "H"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F22",
+      "status": "NA",
+      "reason": "Inventário de autoria do título não contém proposição de terceiros.",
+      "anchors": [
+        {
+          "ref": "H"
+        }
+      ]
+    },
+    {
+      "unit": "O0001",
+      "criterion": "O01",
+      "status": "PASS",
+      "reason": "Quatro zonas situam a associação de serviços dentro do orçamento antes de SINAPI; faixa inferior separa contexto amplo do alvo próprio.",
+      "anchors": [
+        {
+          "ref": "OBJ"
+        },
+        {
+          "ref": "FLOW"
+        },
+        {
+          "ref": "CREDIT"
+        }
+      ]
+    },
+    {
+      "unit": "O0001",
+      "criterion": "O02",
+      "status": "PASS",
+      "reason": "Setas para a direita e quatro rótulos nomeiam projeto, serviços/quantidades, custos e planilha. Legenda diz esquema simplificado; não há eixo numérico, escala ou unidade oculta. Fala define custo unitário e conteúdo da planilha.",
+      "anchors": [
+        {
+          "ref": "OBJ"
+        },
+        {
+          "ref": "FLOW"
+        },
+        {
+          "ref": "CREDIT"
+        }
+      ]
+    },
+    {
+      "unit": "O0001",
+      "criterion": "O03",
+      "status": "PASS",
+      "reason": "Cotejei percurso com TCU p37, planilha pp20–21 e custo unitário p18. Tabelas vazias não fingem amostra. Artigo e saídas candidates/disambiguation do pipeline apoiam recorte de identificação.",
+      "anchors": [
+        {
+          "ref": "OBJ"
+        },
+        {
+          "ref": "FLOW"
+        },
+        {
+          "ref": "CREDIT"
+        }
+      ]
+    },
+    {
+      "unit": "O0001",
+      "criterion": "O04",
+      "status": "NA",
+      "reason": "Não há transformação matemática, representação quantitativa nem conclusão de resultado baseada no objeto: quatro zonas conceituais sem valores ou magnitude codificada.",
+      "anchors": [
+        {
+          "ref": "OBJ"
+        },
+        {
+          "ref": "FLOW"
+        },
+        {
+          "ref": "CREDIT"
+        }
+      ]
+    },
+    {
+      "unit": "O0001",
+      "criterion": "O05",
+      "status": "PASS",
+      "reason": "PNG, Play e workspace abertos com view_image: título/frase/rótulos/faixa sem cortes ou sobreposição e navy/teal contrastantes. Crédito menor/páginas e TCU abaixo de Planilha legíveis. Contador2/14 pertence à UI, não ao slide.",
+      "anchors": [
+        {
+          "ref": "OBJ"
+        },
+        {
+          "ref": "FLOW"
+        },
+        {
+          "ref": "CREDIT"
+        },
+        {
+          "ref": "PIX"
+        }
+      ]
+    },
+    {
+      "unit": "O0001",
+      "criterion": "O06",
+      "status": "PASS",
+      "reason": "Projetos permitem levantar/quantificar serviços; referências subsidiam custos e planilha(TCU). O original inclui ajustes e BDI, não prometidos pelo esquema simplificado. Método próprio é descrição→serviço, conforme artigo/código, não execução automática das quatro zonas. Não há algoritmo de precificação alegado; exemplo numérico seria decorativo, e próxima tela dá exemplo de serviço.",
+      "anchors": [
+        {
+          "ref": "OBJ"
+        },
+        {
+          "ref": "FLOW"
+        },
+        {
+          "ref": "CREDIT"
+        }
+      ]
+    },
+    {
+      "unit": "O0001",
+      "criterion": "O07",
+      "status": "PASS",
+      "reason": "Frase, fluxo e legenda têm crédito TCU local. Figura18 do original p37 foi vista: três blocos com BDI, não estas quatro ilustrações novas. Representação diz síntese autoral, não reprodução; identidade2014 e condições de reprodução citada foram lidas na ficha.",
+      "anchors": [
+        {
+          "ref": "OBJ"
+        },
+        {
+          "ref": "FLOW"
+        },
+        {
+          "ref": "CREDIT"
+        }
+      ]
+    },
+    {
+      "unit": "S0001",
+      "criterion": "S01",
+      "status": "PASS",
+      "reason": "Título editorial corresponde à transcrição/observação somente da nova abertura, sem prometer auditar demais telas.",
+      "anchors": [
+        {
+          "ref": "OBJ"
+        },
+        {
+          "ref": "FLOW"
+        },
+        {
+          "ref": "CREDIT"
+        }
+      ]
+    },
+    {
+      "unit": "S0001",
+      "criterion": "S02",
+      "status": "PASS",
+      "reason": "Função contextual completa: projeto→serviços/quantidades→custos→planilha e faixa descrição→serviço. Fala define custo por unidade e planilha; não ensina cálculo integral nem precisa fórmula/preço fictício. Exemplo de instalação vem depois.",
+      "anchors": [
+        {
+          "ref": "OBJ"
+        },
+        {
+          "ref": "FLOW"
+        },
+        {
+          "ref": "CREDIT"
+        }
+      ]
+    },
+    {
+      "unit": "S0001",
+      "criterion": "S03",
+      "status": "PASS",
+      "reason": "Recebe tema de associação anunciado na capa e entrega contexto/recorte antes de SINAPI; TCU/páginas dão remissão primária verificável, não circular.",
+      "anchors": [
+        {
+          "ref": "OBJ"
+        },
+        {
+          "ref": "FLOW"
+        },
+        {
+          "ref": "CREDIT"
+        },
+        {
+          "ref": "BEF"
+        },
+        {
+          "ref": "AFT"
+        }
+      ]
+    },
+    {
+      "unit": "S0001",
+      "criterion": "S04",
+      "status": "NA",
+      "reason": "Contextualização conceitual sem resultados, inferência experimental ou discussão de desempenho.",
+      "anchors": [
+        {
+          "ref": "OBJ"
+        },
+        {
+          "ref": "FLOW"
+        },
+        {
+          "ref": "CREDIT"
+        }
+      ]
+    },
+    {
+      "unit": "S0001",
+      "criterion": "S05",
+      "status": "NA",
+      "reason": "Não revisa/compara literatura: manual institucional sustenta contexto localizado.",
+      "anchors": [
+        {
+          "ref": "OBJ"
+        },
+        {
+          "ref": "FLOW"
+        },
+        {
+          "ref": "CREDIT"
+        }
+      ]
+    },
+    {
+      "unit": "S0001",
+      "criterion": "S06",
+      "status": "PASS",
+      "reason": "Objeto efetivamente visto e interpretado: quatro zonas sem valores e limite explícito, coerentes com fala.",
+      "anchors": [
+        {
+          "ref": "OBJ"
+        },
+        {
+          "ref": "FLOW"
+        },
+        {
+          "ref": "CREDIT"
+        },
+        {
+          "ref": "PIX"
+        }
+      ]
+    },
+    {
+      "unit": "S0001",
+      "criterion": "S07",
+      "status": "NA",
+      "reason": "Abertura não exerce função de conclusão ou síntese final de resultados.",
+      "anchors": [
+        {
+          "ref": "OBJ"
+        },
+        {
+          "ref": "FLOW"
+        },
+        {
+          "ref": "CREDIT"
+        }
+      ]
+    },
+    {
+      "unit": "S0001",
+      "criterion": "S08",
+      "status": "PASS",
+      "reason": "Formato local pedido está visível: navy/teal, uma abertura, quatro zonas sem preços, crédito e ressalva. Não foi adotada norma de relato externa nem nova duração.",
+      "anchors": [
+        {
+          "ref": "OBJ"
+        },
+        {
+          "ref": "FLOW"
+        },
+        {
+          "ref": "CREDIT"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D01",
+      "status": "NA",
+      "reason": "Fragmento de uma tela: não certifica título científico, resumo ou conclusão externos.",
+      "anchors": [
+        {
+          "ref": "OBJ"
+        },
+        {
+          "ref": "FLOW"
+        },
+        {
+          "ref": "CREDIT"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D02",
+      "status": "PASS",
+      "reason": "Projeto/serviços/quantidades/custos/planilha mantêm referentes nos rótulos e observações. Ano2014 e páginas18,20–21,37–38 conferidos no original; não há número de resultado alterado.",
+      "anchors": [
+        {
+          "ref": "OBJ"
+        },
+        {
+          "ref": "FLOW"
+        },
+        {
+          "ref": "CREDIT"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D03",
+      "status": "PASS",
+      "reason": "Único objetivo declarado é descrição→serviço de referência; artigo explicita vinculação e pipeline retorna candidatos/desambiguação, não quantitativos ou orçamento integral.",
+      "anchors": [
+        {
+          "ref": "OBJ"
+        },
+        {
+          "ref": "FLOW"
+        },
+        {
+          "ref": "CREDIT"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D04",
+      "status": "PASS",
+      "reason": "TCU recebe crédito; ilustração nova declara síntese autoral. Ficha permite reprodução citada e sem fins comerciais, mas figura não foi copiada. Não se inventa registro ético, licença irrestrita ou garantia de originalidade.",
+      "anchors": [
+        {
+          "ref": "OBJ"
+        },
+        {
+          "ref": "FLOW"
+        },
+        {
+          "ref": "CREDIT"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D05",
+      "status": "PASS",
+      "reason": "Síntese conceitual não finge evidência experimental e mantém simplificação e Não calculamos o orçamento completo; não há benefício econômico ou automação integral inferidos.",
+      "anchors": [
+        {
+          "ref": "OBJ"
+        },
+        {
+          "ref": "FLOW"
+        },
+        {
+          "ref": "CREDIT"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D06",
+      "status": "PASS",
+      "reason": "Entrada descrição e saída candidatos/códigos conferidas em artigo e _build_class_component_result_item. Percurso superior é contexto não execução automática; não existe alegação de reprodução ou explicação do algoritmo integral nesta tela.",
+      "anchors": [
+        {
+          "ref": "OBJ"
+        },
+        {
+          "ref": "FLOW"
+        },
+        {
+          "ref": "CREDIT"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D07",
+      "status": "PASS",
+      "reason": "TCU2014 original/extração pp18,20–21,37–38, ficha e portal foram lidos; entrada corresponde e metadados não substituem conteúdo. Uso conceitual não afirma vigência legal.",
+      "anchors": [
+        {
+          "ref": "OBJ"
+        },
+        {
+          "ref": "FLOW"
+        },
+        {
+          "ref": "CREDIT"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D08",
+      "status": "PASS",
+      "reason": "Somente materiais permitidos: objeto/notas/contextos, TCU, artigo e funções reais do pipeline. Sem README como evidência, .env, qualificação ou novos experimentos; nenhuma edição científica/nativa.",
+      "anchors": [
+        {
+          "ref": "OBJ"
+        },
+        {
+          "ref": "FLOW"
+        },
+        {
+          "ref": "CREDIT"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D09",
+      "status": "PASS",
+      "reason": "Computação sem Civil consegue seguir quatro objetos e ler a distinção entre contexto e associação. Fala define custo unitário/planilha e tela seguinte introduz SINAPI com exemplo; nenhum jargão técnico algorítmico é exigido aqui.",
+      "anchors": [
+        {
+          "ref": "OBJ"
+        },
+        {
+          "ref": "FLOW"
+        },
+        {
+          "ref": "CREDIT"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D10",
+      "status": "PASS",
+      "reason": "Todos os rótulos, legenda, ilustrações e recorte do PNG atual foram confrontados com representação/hash/nativo e capturas. Cinco unidades incluem cerca inteira; não é amostragem. Duas fronteiras lidas, sem certificar outras telas.",
+      "anchors": [
+        {
+          "ref": "OBJ"
+        },
+        {
+          "ref": "FLOW"
+        },
+        {
+          "ref": "CREDIT"
+        },
+        {
+          "ref": "PIX"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D11",
+      "status": "PASS",
+      "reason": "Uma obra TCU: título, autoria institucional, ano2014 e URL confrontados com ficha/portal oficial reaberto. Créditos locais e BIB correspondem à mesma edição; chave2014 resolve duas formas visíveis.",
+      "anchors": [
+        {
+          "ref": "OBJ"
+        },
+        {
+          "ref": "FLOW"
+        },
+        {
+          "ref": "CREDIT"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D12",
+      "status": "PASS",
+      "reason": "Registro contém origens/offsets de cada linha e proposição, suportes consultados e nenhum pedido de fonte aberto. Checkpoints sequenciais assinam este material; gate atual é condição de entrega, não acabamento nem aprovação textual alheia.",
+      "anchors": [
+        {
+          "ref": "OBJ"
+        },
+        {
+          "ref": "FLOW"
+        },
+        {
+          "ref": "CREDIT"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D13",
+      "status": "PASS",
+      "reason": "Fonte única primária competente basta para descrição conceitual de orçamento/planilha do manual. Não há consenso, estatística setorial, benefício econômico ou vigência jurídica alegados. Artigo/código apoiam recorte próprio, não corroboração independente do TCU.",
+      "anchors": [
+        {
+          "ref": "OBJ"
+        },
+        {
+          "ref": "FLOW"
+        },
+        {
+          "ref": "CREDIT"
+        }
+      ]
+    },
+    {
+      "unit": "G0001",
+      "criterion": "G01",
+      "status": "PASS",
+      "reason": "Título, percurso de orçamento e faixa de vinculação mantêm contexto maior e limite próprio compatíveis.",
+      "anchors": [
+        {
+          "ref": "OBJ"
+        },
+        {
+          "ref": "FLOW"
+        },
+        {
+          "ref": "CREDIT"
+        }
+      ]
+    },
+    {
+      "unit": "G0001",
+      "criterion": "G02",
+      "status": "PASS",
+      "reason": "Transcrição preserva texto/ressalvas da nota e descrição nativa atuais. Quatro zonas observadas correspondem ao planejamento; não houve mudança de pesquisa para aprovação.",
+      "anchors": [
+        {
+          "ref": "OBJ"
+        },
+        {
+          "ref": "FLOW"
+        },
+        {
+          "ref": "CREDIT"
+        }
+      ]
+    },
+    {
+      "unit": "G0001",
+      "criterion": "G03",
+      "status": "PASS",
+      "reason": "Capa anuncia associação; abertura situa tarefa no orçamento; antiga2/atual3 define SINAPI e exemplifica fornecimento/instalação. Retomada de não calcular orçamento é limite funcional, não repetição vazia. Não certifica/recalibra duração.",
+      "anchors": [
+        {
+          "ref": "OBJ"
+        },
+        {
+          "ref": "FLOW"
+        },
+        {
+          "ref": "CREDIT"
+        },
+        {
+          "ref": "BEF"
+        },
+        {
+          "ref": "AFT"
+        }
+      ]
+    }
+  ],
+  "risk_reviews": [],
+  "profile_overrides": {
+    "audience": "Público de congresso de Ciência da Computação sem domínio presumido de Engenharia Civil nem leitura do artigo.",
+    "reader_context": {
+      "assumed_knowledge": [
+        "Fundamentos de Ciência da Computação"
+      ],
+      "not_assumed": [
+        "Engenharia Civil",
+        "Orçamentação de obras",
+        "SINAPI e seus catálogos e cadernos técnicos"
+      ],
+      "explanation_policy": "Definir os conceitos da construção civil antes de depender deles; explicar objeto, função, relações e consequência para a pesquisa. Não tratar familiaridade com Computação como domínio automático de toda técnica especializada."
+    }
+  },
+  "references": [
+    {
+      "id": "R_TCU",
+      "citation_key": "2014",
+      "identity": {
+        "title": "Orientações para elaboração de planilhas orçamentárias de obras públicas",
+        "author": "TCU",
+        "year": "2014",
+        "identifier": "https://portal.tcu.gov.br/publicacoes-institucionais/cartilha-manual-ou-tutorial/orientacoes-para-elaboracao-de-planilhas-orcamentarias-de-obras-publicas"
+      },
+      "entry": {
+        "source": "BIB",
+        "quote": "Brasil. Tribunal de Contas da União (TCU). Orientações para elaboração de planilhas orçamentárias de obras públicas. Brasília: TCU, 2014. Disponível em: https://portal.tcu.gov.br/publicacoes-institucionais/cartilha-manual-ou-tutorial/orientacoes-para-elaboracao-de-planilhas-orcamentarias-de-obras-publicas."
+      },
+      "verification": {
+        "status": "PASS",
+        "reason": "Conferi título completo, TCU e Brasília2014 no PDF original físicas3–4, na ficha e no portal oficial reaberto hoje. Entrada BIB e marcas locais [TCU,2014]/TCU[2014,páginas...] apontam à mesma edição, sem inventar DOI.",
+        "anchor": {
+          "source": "M_PORTAL",
+          "quote": "Orientações para Elaboração de Planilhas Orçamentárias de Obras Públicas | Portal TCU (https://portal.tcu.gov.br/publicacoes-institucionais/cartilha-manual-ou-tutorial/orientacoes-para-elaboracao-de-planilhas-orcamentarias-de-obras-publicas)\nciteturn117view0 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://portal.tcu.gov.br/publicacoes-institucionais/cartilha-manual-ou-tutorial/orientacoes-para-elaboracao-de-planilhas-orcamentarias-de-obras-publicas\",\"lineno\":null}); Total lines: 142\nL0: cite0†Pular para o conteúdo principal L1: \nL2:   * cite1†Acessibilidade L3:   * Contraste\nL4:   * Aumentar zoom A+\nL5:   * Diminuir zoom A-\nL6: \nL7: PT\nL8: \nL9:   * cite2†Português L10:   * cite3†English L11:   * cite4†Español L12: \nL13: Carregando usuário...\nL14: \nL15:   *   *   *   * * * *\nL16: \nL17:   * cite5†Transparência e prestação de contas L18:   * cite6†Denuncie†representacaov2.apps.tcu.gov.br L19:   * cite7†Acesso à Informação L20: \nL21: cite8†Pesquisa integrada†pesquisa.apps.tcu.gov.br L22: # Orientações para Elaboração de Planilhas Orçamentárias de Obras Públicas\nL23: \nL24: Tipo:\nL25:     cite9†Cartilha, Manual ou Tutorial L26: \nL27: Data:\nL28:     03/11/2014\nL29: \nL30: Temas:\nL31: \nL32: \nL33: cite10†Administração cite11†Contratações Públicas L34: \nL35: Palavras-chave:\nL36: \nL37: \nL38: cite12†Planilha orçamentária cite13†Obra pública cite14†Obras e serviços de engenharia cite15†Material didático cite16†Infraestrutura L39: Este documento apresenta as principais disposições legais e a jurisprudência do TCU sobre o orçamento de referência para licitação de obras públicas, expondo, de forma didática, cada passo a ser seguido pelos gestores públicos para calcular o preço final de uma obra. O processo de orçamentação é apresentado em detalhes nas suas três grandes etapas: levantamento e quantificação dos serviços; avaliação dos custos unitários; e definição da taxa de BDI e formação do preço de venda.\nL40: Também são disponibilizadas orientações sobre a correta utilização dos sistemas referenciais de custos da Administração Pública federal, em especial do Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil (Sinapi), estimativa de custos de serviços de engenharia consultiva e elaboração de planilhas para celebração de termos de aditamento contratual.\nL41: Por fim, este material apresenta as inovações e os impactos trazidos pelo Regime Diferenciado de Contratações Públicas (RDC) no processo de formação de preços de obras e serviços de engenharia.\n"
+        }
+      },
+      "publication_status": {
+        "status": "PASS",
+        "state": "checked_no_notice",
+        "reason": "Registro oficial reaberto hoje e edição local2014 inspecionados sem aviso de correção/retratação no material consultado. Snapshot preserva consulta de15/10, não nova captura. Uso conceitual, não certificação de legislação vigente.",
+        "anchor": {
+          "source": "M_PORTAL",
+          "quote": "Orientações para Elaboração de Planilhas Orçamentárias de Obras Públicas | Portal TCU (https://portal.tcu.gov.br/publicacoes-institucionais/cartilha-manual-ou-tutorial/orientacoes-para-elaboracao-de-planilhas-orcamentarias-de-obras-publicas)\nciteturn117view0 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://portal.tcu.gov.br/publicacoes-institucionais/cartilha-manual-ou-tutorial/orientacoes-para-elaboracao-de-planilhas-orcamentarias-de-obras-publicas\",\"lineno\":null}); Total lines: 142\nL0: cite0†Pular para o conteúdo principal L1: \nL2:   * cite1†Acessibilidade L3:   * Contraste\nL4:   * Aumentar zoom A+\nL5:   * Diminuir zoom A-\nL6: \nL7: PT\nL8: \nL9:   * cite2†Português L10:   * cite3†English L11:   * cite4†Español L12: \nL13: Carregando usuário...\nL14: \nL15:   *   *   *   * * * *\nL16: \nL17:   * cite5†Transparência e prestação de contas L18:   * cite6†Denuncie†representacaov2.apps.tcu.gov.br L19:   * cite7†Acesso à Informação L20: \nL21: cite8†Pesquisa integrada†pesquisa.apps.tcu.gov.br L22: # Orientações para Elaboração de Planilhas Orçamentárias de Obras Públicas\nL23: \nL24: Tipo:\nL25:     cite9†Cartilha, Manual ou Tutorial L26: \nL27: Data:\nL28:     03/11/2014\nL29: \nL30: Temas:\nL31: \nL32: \nL33: cite10†Administração cite11†Contratações Públicas L34: \nL35: Palavras-chave:\nL36: \nL37: \nL38: cite12†Planilha orçamentária cite13†Obra pública cite14†Obras e serviços de engenharia cite15†Material didático cite16†Infraestrutura L39: Este documento apresenta as principais disposições legais e a jurisprudência do TCU sobre o orçamento de referência para licitação de obras públicas, expondo, de forma didática, cada passo a ser seguido pelos gestores públicos para calcular o preço final de uma obra. O processo de orçamentação é apresentado em detalhes nas suas três grandes etapas: levantamento e quantificação dos serviços; avaliação dos custos unitários; e definição da taxa de BDI e formação do preço de venda.\nL40: Também são disponibilizadas orientações sobre a correta utilização dos sistemas referenciais de custos da Administração Pública federal, em especial do Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil (Sinapi), estimativa de custos de serviços de engenharia consultiva e elaboração de planilhas para celebração de termos de aditamento contratual.\nL41: Por fim, este material apresenta as inovações e os impactos trazidos pelo Regime Diferenciado de Contratações Públicas (RDC) no processo de formação de preços de obras e serviços de engenharia.\n"
+        }
+      },
+      "consulted_sources": [
+        "TCU"
+      ]
+    }
+  ],
+  "source_requests": [],
+  "workflow": {
+    "steps": [
+      {
+        "id": "contract",
+        "status": "DONE",
+        "reason": "Escopo de um objeto real e duas fronteiras, público de Computação sem Civil e fontes/exclusões conferidos; nenhuma certificação da duração.",
+        "anchors": [
+          {
+            "ref": "H"
+          },
+          {
+            "ref": "FLOW"
+          },
+          {
+            "ref": "CREDIT"
+          },
+          {
+            "ref": "OBJ"
+          },
+          {
+            "ref": "PIX"
+          },
+          {
+            "ref": "BEF"
+          },
+          {
+            "ref": "AFT"
+          }
+        ],
+        "basis_sha256": "b3a77d7cfec1451c2135d628212dcc8682ebef9648574a6c78fbb25a6b632810",
+        "recorded_at": "2026-10-17T21:11:27.292189+00:00",
+        "reviewer": "/root/conferir_numeros_eniac"
+      },
+      {
+        "id": "draft",
+        "status": "DONE",
+        "reason": "Representação recebida congelada: transcrição confrontada com PNG, Play e workspace; cinco unidades incluem um objeto e todas suas proposições, sem alterar notas ou pixels.",
+        "anchors": [
+          {
+            "ref": "H"
+          },
+          {
+            "ref": "FLOW"
+          },
+          {
+            "ref": "CREDIT"
+          },
+          {
+            "ref": "OBJ"
+          },
+          {
+            "ref": "PIX"
+          },
+          {
+            "ref": "BEF"
+          },
+          {
+            "ref": "AFT"
+          }
+        ],
+        "basis_sha256": "b3a77d7cfec1451c2135d628212dcc8682ebef9648574a6c78fbb25a6b632810",
+        "recorded_at": "2026-10-17T21:11:41.215909+00:00",
+        "reviewer": "/root/conferir_numeros_eniac"
+      },
+      {
+        "id": "initial_review",
+        "status": "DONE",
+        "reason": "Examinei 53 pares localizados e 35 proposições das duas unidades de atribuição; quatro zonas sem dados e contraste legível. Relações capa-abertura-exemplo lidas, sem defeito material ou alerta lexical.",
+        "anchors": [
+          {
+            "ref": "H"
+          },
+          {
+            "ref": "FLOW"
+          },
+          {
+            "ref": "CREDIT"
+          },
+          {
+            "ref": "OBJ"
+          },
+          {
+            "ref": "PIX"
+          },
+          {
+            "ref": "BEF"
+          },
+          {
+            "ref": "AFT"
+          }
+        ],
+        "basis_sha256": "3b332ee559b71616208a9135dddddb2adb2c3771131ab080ff9d6d0b7c227703",
+        "recorded_at": "2026-10-17T21:11:41.311654+00:00",
+        "reviewer": "/root/conferir_numeros_eniac"
+      },
+      {
+        "id": "source_search",
+        "status": "DONE",
+        "reason": "TCU original e fontes próprias estão acessíveis: consultei diretamente páginas18,20–21,37–38, ficha, registro institucional e funções reais do pipeline. Não há obra necessária sem acesso, pedido aberto ou download delegado ao usuário.",
+        "anchors": [
+          {
+            "ref": "H"
+          },
+          {
+            "ref": "FLOW"
+          },
+          {
+            "ref": "CREDIT"
+          },
+          {
+            "ref": "OBJ"
+          },
+          {
+            "ref": "PIX"
+          },
+          {
+            "ref": "BEF"
+          },
+          {
+            "ref": "AFT"
+          }
+        ],
+        "basis_sha256": "f7b75ee16d2ec26cf773174965ecbd17e3e0c14aea005b6af39a75dbaf9f0e71",
+        "recorded_at": "2026-10-17T21:11:41.398547+00:00",
+        "reviewer": "/root/conferir_numeros_eniac"
+      },
+      {
+        "id": "source_validation",
+        "status": "DONE",
+        "reason": "Confrontei domínio e fluxo com TCU, desenho novo com figura18 renderizada, referência com ficha e portal reaberto e recorte com artigo/pipeline. Bytes do portal preservam snapshot15/10, não nova captura. Créditos locais visíveis e apoios/locators conferidos por proposição.",
+        "anchors": [
+          {
+            "ref": "H"
+          },
+          {
+            "ref": "FLOW"
+          },
+          {
+            "ref": "CREDIT"
+          },
+          {
+            "ref": "OBJ"
+          },
+          {
+            "ref": "PIX"
+          },
+          {
+            "ref": "BEF"
+          },
+          {
+            "ref": "AFT"
+          }
+        ],
+        "basis_sha256": "f7b75ee16d2ec26cf773174965ecbd17e3e0c14aea005b6af39a75dbaf9f0e71",
+        "recorded_at": "2026-10-17T21:11:41.483967+00:00",
+        "reviewer": "/root/conferir_numeros_eniac"
+      },
+      {
+        "id": "final_review",
+        "status": "DONE",
+        "reason": "Regressão da única abertura real e fronteiras concluída, 53julgamentos explícitos,35proposições,sem pendência. Não se herda aprovação textual; gate final ainda necessário e não certificará duração nem restante do deck.",
+        "anchors": [
+          {
+            "ref": "H"
+          },
+          {
+            "ref": "FLOW"
+          },
+          {
+            "ref": "CREDIT"
+          },
+          {
+            "ref": "OBJ"
+          },
+          {
+            "ref": "PIX"
+          },
+          {
+            "ref": "BEF"
+          },
+          {
+            "ref": "AFT"
+          }
+        ],
+        "basis_sha256": "774003512a2533cc0d61efc872cf2514608ff0096565b476329118c30b416a95",
+        "recorded_at": "2026-10-17T21:11:41.572814+00:00",
+        "reviewer": "/root/conferir_numeros_eniac"
+      }
+    ],
+    "history": [],
+    "reconciliation": null
+  },
+  "attribution_reviews": [
+    {
+      "unit": "H0001",
+      "unit_sha256": "0f26bad81607c9a15a30d2f7a12b4488783c5828d61f8288a1ae0741bac75356",
+      "status": "PASS",
+      "reason": "Rótulo editorial do objeto, nenhuma afirmação externa.",
+      "claims": [
+        {
+          "id": "VH001",
+          "start": 0,
+          "end": 29,
+          "quote": "Objeto da abertura contextual",
+          "origin": "organizational",
+          "mode": "label",
+          "status": "PASS",
+          "reason": "Identifica o registro da nova abertura; não é título científico emprestado.",
+          "support": [],
+          "citations": []
+        }
+      ]
+    },
+    {
+      "unit": "O0001",
+      "unit_sha256": "bff7e55fdfb1993c7e11b1385c3f13b1fde6036d27a1a8d7d772e3c623735e37",
+      "status": "PASS",
+      "reason": "Todas as linhas e subproposições do único objeto foram cobertas: metadados, rótulos, contexto externo, síntese autoral, recorte próprio e observações efetivas. TCU sustenta só conteúdo de domínio; parecer autoral sustenta observações, artigo/código sustentam recorte. Nenhum juízo herdado do gate textual.",
+      "claims": [
+        {
+          "id": "VO001",
+          "start": 0,
+          "end": 7,
+          "quote": "```text",
+          "origin": "organizational",
+          "mode": "label",
+          "status": "PASS",
+          "reason": "Delimitador text representa o objeto científico para o parser, não código nem texto projetado.",
+          "support": [],
+          "citations": []
+        },
+        {
+          "id": "VO002",
+          "start": 8,
+          "end": 35,
+          "quote": "Imagem: slides/abertura.png",
+          "origin": "own_result",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Caminho da imagem realmente aberta, não fonte científica.",
+          "support": [
+            {
+              "source": "VISUAL",
+              "quote": "slides/abertura.png",
+              "locator": "images[0].path"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "VO003",
+          "start": 36,
+          "end": 108,
+          "quote": "SHA256: bc5bbe423759d88a88c2d961fa5947a3a30819f69bba75db720813afcdbc3901",
+          "origin": "own_result",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Hash do PNG foi recalculado dos bytes examinados.",
+          "support": [
+            {
+              "source": "VISUAL",
+              "quote": "bc5bbe423759d88a88c2d961fa5947a3a30819f69bba75db720813afcdbc3901",
+              "locator": "images[0].sha256"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "VO004",
+          "start": 109,
+          "end": 149,
+          "quote": "Texto visível confrontado com os pixels:",
+          "origin": "own_method",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Declara confronto que executei por view_image, não atribuição da nota ao TCU.",
+          "support": [
+            {
+              "source": "VISUAL",
+              "quote": "Abertura efetiva com view_image; não apenas descrição textual.",
+              "locator": "images[].inspected"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "VO005",
+          "start": 150,
+          "end": 155,
+          "quote": "ENIAC",
+          "origin": "organizational",
+          "mode": "label",
+          "status": "PASS",
+          "reason": "Cabeçalho/título organizam a abertura ENIAC/CONTEXTO; título nomeia a passagem contextual, sem afirmar execução do orçamento.",
+          "support": [],
+          "citations": []
+        },
+        {
+          "id": "VO006",
+          "start": 156,
+          "end": 164,
+          "quote": "CONTEXTO",
+          "origin": "organizational",
+          "mode": "label",
+          "status": "PASS",
+          "reason": "Cabeçalho/título organizam a abertura ENIAC/CONTEXTO; título nomeia a passagem contextual, sem afirmar execução do orçamento.",
+          "support": [],
+          "citations": []
+        },
+        {
+          "id": "VO007",
+          "start": 165,
+          "end": 188,
+          "quote": "Do projeto ao orçamento",
+          "origin": "organizational",
+          "mode": "label",
+          "status": "PASS",
+          "reason": "Cabeçalho/título organizam a abertura ENIAC/CONTEXTO; título nomeia a passagem contextual, sem afirmar execução do orçamento.",
+          "support": [],
+          "citations": []
+        },
+        {
+          "id": "VO008",
+          "start": 189,
+          "end": 219,
+          "quote": "Orçamentar envolve identificar",
+          "origin": "external",
+          "mode": "paraphrase",
+          "status": "PASS",
+          "reason": "Relacionar serviços necessários aos projetos corresponde à identificação no processo de orçamento; não afirma que o método realiza tudo.",
+          "support": [
+            {
+              "source": "TCU",
+              "quote": "O ciclo de orçamentação de uma obra começa com uma análise minuciosa dos projetos, em que se busca\nrelacionar e quantificar todos os serviços necessários.",
+              "locator": "p.37 impressa / PDF física42: primeiro parágrafo, O Processo de Orçamentação de Obras"
+            }
+          ],
+          "citations": [
+            {
+              "reference": "R_TCU",
+              "quote": "[TCU, 2014]"
+            }
+          ]
+        },
+        {
+          "id": "VO009",
+          "start": 219,
+          "end": 242,
+          "quote": " e quantificar serviços",
+          "origin": "external",
+          "mode": "paraphrase",
+          "status": "PASS",
+          "reason": "Quantificação de serviços é primeira etapa expressa na fonte primária, com alcance conceitual.",
+          "support": [
+            {
+              "source": "TCU",
+              "quote": "O ciclo de orçamentação de uma obra começa com uma análise minuciosa dos projetos, em que se busca\nrelacionar e quantificar todos os serviços necessários.",
+              "locator": "p.37 impressa / PDF física42: primeiro parágrafo, O Processo de Orçamentação de Obras"
+            }
+          ],
+          "citations": [
+            {
+              "reference": "R_TCU",
+              "quote": "[TCU, 2014]"
+            }
+          ]
+        },
+        {
+          "id": "VO010",
+          "start": 242,
+          "end": 287,
+          "quote": " e avaliar seus custos unitários [TCU, 2014].",
+          "origin": "external",
+          "mode": "paraphrase",
+          "status": "PASS",
+          "reason": "Avaliação de custos por serviço corresponde à segunda etapa do TCU; citação explícita fecha esta mesma frase.",
+          "support": [
+            {
+              "source": "TCU",
+              "quote": "Na segunda etapa do processo, são calculados os custos unitários de cada serviço. Sugere-se\ninicialmente apropriar os coeficientes de consumo dos materiais, equipamentos e mão de obra necessários\npara execução de cada serviço, estruturando todas as composições de custo unitário. Logo em seguida,\nexecuta-se a coleta de preços de mercado dos insumos. O uso de sistemas referenciais de custos, a exemplo\ndo Sicro e do Sinapi, racionaliza o processo, na medida em que tais sistemas já apresentam composições\nde custo padronizadas e fazem a coleta do preço dos insumos junto a fornecedores. Sempre que necessário,\ndevem ser realizados ajustes nas composições referenciais de custos para adequá-las ao projeto e às\nespecificações da obra a ser orçada.",
+              "locator": "p.37 impressa / PDF física42: segunda etapa, custos unitários/sistemas referenciais"
+            }
+          ],
+          "citations": [
+            {
+              "reference": "R_TCU",
+              "quote": "[TCU, 2014]"
+            }
+          ]
+        },
+        {
+          "id": "VO011",
+          "start": 288,
+          "end": 320,
+          "quote": "Projeto → Serviços e quantidades",
+          "origin": "external",
+          "mode": "paraphrase",
+          "status": "PASS",
+          "reason": "Primeira relação sintetiza análise de projeto e levantamento/quantificação de serviços, não saída observada do método.",
+          "support": [
+            {
+              "source": "TCU",
+              "quote": "O ciclo de orçamentação de uma obra começa com uma análise minuciosa dos projetos, em que se busca\nrelacionar e quantificar todos os serviços necessários.",
+              "locator": "p.37 impressa / PDF física42: primeiro parágrafo, O Processo de Orçamentação de Obras"
+            }
+          ],
+          "citations": [
+            {
+              "reference": "R_TCU",
+              "quote": "[TCU, 2014]"
+            }
+          ]
+        },
+        {
+          "id": "VO012",
+          "start": 320,
+          "end": 343,
+          "quote": " → Custos de referência",
+          "origin": "external",
+          "mode": "paraphrase",
+          "status": "PASS",
+          "reason": "Relação seguinte sintetiza uso de sistemas referenciais na etapa de custos; não afirma que consulta dispensa ajustes/projeto.",
+          "support": [
+            {
+              "source": "TCU",
+              "quote": "Na segunda etapa do processo, são calculados os custos unitários de cada serviço. Sugere-se\ninicialmente apropriar os coeficientes de consumo dos materiais, equipamentos e mão de obra necessários\npara execução de cada serviço, estruturando todas as composições de custo unitário. Logo em seguida,\nexecuta-se a coleta de preços de mercado dos insumos. O uso de sistemas referenciais de custos, a exemplo\ndo Sicro e do Sinapi, racionaliza o processo, na medida em que tais sistemas já apresentam composições\nde custo padronizadas e fazem a coleta do preço dos insumos junto a fornecedores. Sempre que necessário,\ndevem ser realizados ajustes nas composições referenciais de custos para adequá-las ao projeto e às\nespecificações da obra a ser orçada.",
+              "locator": "p.37 impressa / PDF física42: segunda etapa, custos unitários/sistemas referenciais"
+            }
+          ],
+          "citations": [
+            {
+              "reference": "R_TCU",
+              "quote": "[TCU, 2014]"
+            }
+          ]
+        },
+        {
+          "id": "VO013",
+          "start": 343,
+          "end": 380,
+          "quote": " → Planilha orçamentária [TCU, 2014].",
+          "origin": "external",
+          "mode": "paraphrase",
+          "status": "PASS",
+          "reason": "Planilha reúne serviços, unidades, quantidades e valores; o fluxo é esquema simplificado com crédito local ao final, não cópia integral do procedimento.",
+          "support": [
+            {
+              "source": "TCU",
+              "quote": "2.12 Planilha orçamentária ou orçamento sintético é a relação de todos os serviços com as\nrespectivas unidades de medida, quantidades e preços unitários, calculados a partir dos projetos,\ncronograma, demais especificações técnicas e critérios de medição..\n\n      Assim, o orçamento sintético é aquele que apresenta a relação completa dos serviços necessários à\nobra, porém, sem desdobrar os insumos presentes em cada serviço.",
+              "locator": "p.20 impressa / PDF física25: §2.12 Planilha orçamentária; figura5 na p.21"
+            }
+          ],
+          "citations": [
+            {
+              "reference": "R_TCU",
+              "quote": "[TCU, 2014]"
+            }
+          ]
+        },
+        {
+          "id": "VO014",
+          "start": 381,
+          "end": 402,
+          "quote": "Esquema simplificado;",
+          "origin": "own_definition",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Estatuto didático é definição explícita da representação, delimitando sua abrangência.",
+          "support": [
+            {
+              "source": "PLAN",
+              "quote": "O diagrama será uma síntese visual autoral baseada no manual do TCU, com crédito visível; não reproduzir a figura original.",
+              "locator": "Design planejado, parágrafo final"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "VO015",
+          "start": 402,
+          "end": 475,
+          "quote": " síntese visual autoral baseada em TCU [2014, páginas 18, 20–21 e 37–38].",
+          "origin": "own_method",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Autor declara adaptação conceitual: citei/comparei TCU, ficha e p37 renderizada; quatro ilustrações não são reprodução da figura18 de três etapas. Páginas conferidas com definição e processo.",
+          "support": [
+            {
+              "source": "PLAN",
+              "quote": "O diagrama será uma síntese visual autoral baseada no manual do TCU, com crédito visível; não reproduzir a figura original.",
+              "locator": "Design planejado, parágrafo final"
+            },
+            {
+              "source": "TCU",
+              "quote": "O ciclo de orçamentação de uma obra começa com uma análise minuciosa dos projetos, em que se busca\nrelacionar e quantificar todos os serviços necessários.",
+              "locator": "p.37 impressa / PDF física42: primeiro parágrafo, O Processo de Orçamentação de Obras"
+            },
+            {
+              "source": "TCU",
+              "quote": "Na segunda etapa do processo, são calculados os custos unitários de cada serviço. Sugere-se\ninicialmente apropriar os coeficientes de consumo dos materiais, equipamentos e mão de obra necessários\npara execução de cada serviço, estruturando todas as composições de custo unitário. Logo em seguida,\nexecuta-se a coleta de preços de mercado dos insumos. O uso de sistemas referenciais de custos, a exemplo\ndo Sicro e do Sinapi, racionaliza o processo, na medida em que tais sistemas já apresentam composições\nde custo padronizadas e fazem a coleta do preço dos insumos junto a fornecedores. Sempre que necessário,\ndevem ser realizados ajustes nas composições referenciais de custos para adequá-las ao projeto e às\nespecificações da obra a ser orçada.",
+              "locator": "p.37 impressa / PDF física42: segunda etapa, custos unitários/sistemas referenciais"
+            },
+            {
+              "source": "TCU",
+              "quote": "2.12 Planilha orçamentária ou orçamento sintético é a relação de todos os serviços com as\nrespectivas unidades de medida, quantidades e preços unitários, calculados a partir dos projetos,\ncronograma, demais especificações técnicas e critérios de medição..\n\n      Assim, o orçamento sintético é aquele que apresenta a relação completa dos serviços necessários à\nobra, porém, sem desdobrar os insumos presentes em cada serviço.",
+              "locator": "p.20 impressa / PDF física25: §2.12 Planilha orçamentária; figura5 na p.21"
+            }
+          ],
+          "citations": [
+            {
+              "reference": "R_TCU",
+              "quote": "[2014, páginas 18, 20–21 e 37–38]"
+            }
+          ]
+        },
+        {
+          "id": "VO016",
+          "start": 476,
+          "end": 525,
+          "quote": "Nosso recorte: descrição → serviço de referência.",
+          "origin": "own_method",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Artigo define vinculação de descrições a itens SINAPI; código seleciona/retorna candidatos, não preços.",
+          "support": [
+            {
+              "source": "ART",
+              "quote": "The proposed approach links construction service descriptions to standardized SINAPI service items through a staged LLM+KG pipeline.",
+              "locator": "sbc-template.tex:72, início da seção método"
+            },
+            {
+              "source": "PIPE",
+              "quote": "selected_codes = [\n        candidate.code\n        for candidate in (disambiguation_result.candidates if disambiguation_result else [])\n    ]",
+              "locator": "_build_class_component_result_item, pipeline.py:2640–2643"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "VO017",
+          "start": 526,
+          "end": 562,
+          "quote": "Não calculamos o orçamento completo.",
+          "origin": "own_method",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Negação refere-se ao recorte da pesquisa apresentada, autorizado no planejamento e consistente com contrato/saída de vinculação do artigo/código; não é alegação de inexistência sobre software externo.",
+          "support": [
+            {
+              "source": "PLAN",
+              "quote": "A associação não deve ser desenhada como extração de quantidades, cálculo de preços ou automação do orçamento inteiro.",
+              "locator": "Design planejado, faixa inferior"
+            },
+            {
+              "source": "ART",
+              "quote": "The proposed approach links construction service descriptions to standardized SINAPI service items through a staged LLM+KG pipeline.",
+              "locator": "sbc-template.tex:72, início da seção método"
+            },
+            {
+              "source": "PIPE",
+              "quote": "selected_codes = [\n        candidate.code\n        for candidate in (disambiguation_result.candidates if disambiguation_result else [])\n    ]",
+              "locator": "_build_class_component_result_item, pipeline.py:2640–2643"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "VO018",
+          "start": 563,
+          "end": 592,
+          "quote": "Observação visual localizada:",
+          "origin": "organizational",
+          "mode": "label",
+          "status": "PASS",
+          "reason": "Rótulo separa observação interna de revisão do texto realmente projetado.",
+          "support": [],
+          "citations": []
+        },
+        {
+          "id": "VO019",
+          "start": 593,
+          "end": 644,
+          "quote": "Cabeçalho ENIAC/CONTEXTO e título grande navy/teal.",
+          "origin": "own_result",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Localiza hierarquia observada, não fato de domínio.",
+          "support": [
+            {
+              "source": "VISUAL",
+              "quote": "Cabeçalho ENIAC/CONTEXTO e título grande navy/teal. O título inteiro 'Do projeto ao orçamento' cabe sem recorte e introduz contexto, não promete execução do orçamento.",
+              "locator": "observations.V01"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "VO020",
+          "start": 645,
+          "end": 694,
+          "quote": "Quatro zonas conectadas por setas para a direita:",
+          "origin": "own_result",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Conta quatro zonas efetivamente observadas; não contagem amostral.",
+          "support": [
+            {
+              "source": "VISUAL",
+              "quote": "Quatro zonas conectadas por setas para a direita: prancha de projeto com edificação, relação tabular de serviços e quantidades, documento encadernado de custos de referência e planilha. As tabelas são esquemáticas e não exibem preços, quantidades ou dados de execução.",
+              "locator": "observations.V03"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "VO021",
+          "start": 694,
+          "end": 729,
+          "quote": " prancha de projeto com edificação,",
+          "origin": "own_result",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Primeira ilustração observada.",
+          "support": [
+            {
+              "source": "VISUAL",
+              "quote": "Quatro zonas conectadas por setas para a direita: prancha de projeto com edificação, relação tabular de serviços e quantidades, documento encadernado de custos de referência e planilha. As tabelas são esquemáticas e não exibem preços, quantidades ou dados de execução.",
+              "locator": "observations.V03"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "VO022",
+          "start": 729,
+          "end": 772,
+          "quote": " relação tabular de serviços e quantidades,",
+          "origin": "own_result",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Segunda ilustração observada.",
+          "support": [
+            {
+              "source": "VISUAL",
+              "quote": "Quatro zonas conectadas por setas para a direita: prancha de projeto com edificação, relação tabular de serviços e quantidades, documento encadernado de custos de referência e planilha. As tabelas são esquemáticas e não exibem preços, quantidades ou dados de execução.",
+              "locator": "observations.V03"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "VO023",
+          "start": 772,
+          "end": 830,
+          "quote": " documento encadernado de custos de referência e planilha.",
+          "origin": "own_result",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Terceira e quarta ilustrações observadas, sem afirmar dados reais.",
+          "support": [
+            {
+              "source": "VISUAL",
+              "quote": "Quatro zonas conectadas por setas para a direita: prancha de projeto com edificação, relação tabular de serviços e quantidades, documento encadernado de custos de referência e planilha. As tabelas são esquemáticas e não exibem preços, quantidades ou dados de execução.",
+              "locator": "observations.V03"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "VO024",
+          "start": 831,
+          "end": 913,
+          "quote": "As tabelas são esquemáticas e não exibem preços, quantidades ou dados de execução.",
+          "origin": "own_result",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Ausência verificada apenas nas tabelas visíveis desta tela, sem alegação de ausência na fonte.",
+          "support": [
+            {
+              "source": "VISUAL",
+              "quote": "Quatro zonas conectadas por setas para a direita: prancha de projeto com edificação, relação tabular de serviços e quantidades, documento encadernado de custos de referência e planilha. As tabelas são esquemáticas e não exibem preços, quantidades ou dados de execução.",
+              "locator": "observations.V03"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "VO025",
+          "start": 914,
+          "end": 957,
+          "quote": "A citação TCU aparece na frase explicativa,",
+          "origin": "own_result",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Crédito local lido na frase superior.",
+          "support": [
+            {
+              "source": "VISUAL",
+              "quote": "Orçamentar envolve identificar e quantificar serviços e avaliar seus custos unitários [TCU, 2014]. Texto escuro sobre fundo claro, sem sobreposição; crédito visível na própria frase.",
+              "locator": "observations.V02"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "VO026",
+          "start": 957,
+          "end": 998,
+          "quote": " ao fim do fluxo e no crédito da síntese.",
+          "origin": "own_result",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Crédito do fluxo e legenda foram lidos na imagem, não apenas no metadado.",
+          "support": [
+            {
+              "source": "VISUAL",
+              "quote": "Projeto → Serviços e quantidades → Custos de referência → Planilha orçamentária [TCU, 2014]. Os rótulos grandes estão legíveis e a citação está imediatamente abaixo da última zona, não apenas no rodapé geral.",
+              "locator": "observations.V04"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "VO027",
+          "start": 999,
+          "end": 1075,
+          "quote": "A faixa inferior teal destaca a associação descrição → serviço de referência",
+          "origin": "own_result",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Objeto de observação é a faixa efetivamente aberta.",
+          "support": [
+            {
+              "source": "VISUAL",
+              "quote": "A faixa inferior teal destaca a associação descrição → serviço de referência e a ressalva de que o orçamento completo não é calculado. 'Nosso recorte: descrição → serviço de referência.' e 'Não calculamos o orçamento completo.' têm alto contraste e destaque.",
+              "locator": "observations.V06"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "VO028",
+          "start": 1075,
+          "end": 1133,
+          "quote": " e a ressalva de que o orçamento completo não é calculado.",
+          "origin": "own_result",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Ressalva visível foi preservada e não vira resultado empírico.",
+          "support": [
+            {
+              "source": "VISUAL",
+              "quote": "A faixa inferior teal destaca a associação descrição → serviço de referência e a ressalva de que o orçamento completo não é calculado. 'Nosso recorte: descrição → serviço de referência.' e 'Não calculamos o orçamento completo.' têm alto contraste e destaque.",
+              "locator": "observations.V06"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "VO029",
+          "start": 1134,
+          "end": 1186,
+          "quote": "As setas do percurso são uma simplificação didática,",
+          "origin": "own_result",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Legenda e composição delimitam a leitura do percurso.",
+          "support": [
+            {
+              "source": "VISUAL",
+              "quote": "As setas do percurso são uma simplificação didática, não um procedimento automatizado executado pelo método; a faixa inferior delimita seu recorte. A ausência de BDI e formação de preço completo não é escondida como automação integral: o esquema está explicitamente simplificado.",
+              "locator": "observations.V07"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "VO030",
+          "start": 1186,
+          "end": 1242,
+          "quote": " não um procedimento automatizado executado pelo método;",
+          "origin": "own_result",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Não transforma desenho em execução; plano e faixa isolam o recorte.",
+          "support": [
+            {
+              "source": "VISUAL",
+              "quote": "As setas do percurso são uma simplificação didática, não um procedimento automatizado executado pelo método; a faixa inferior delimita seu recorte. A ausência de BDI e formação de preço completo não é escondida como automação integral: o esquema está explicitamente simplificado.",
+              "locator": "observations.V07"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "VO031",
+          "start": 1242,
+          "end": 1281,
+          "quote": " a faixa inferior delimita seu recorte.",
+          "origin": "own_result",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Delimitação do método aparece materialmente na faixa inferior.",
+          "support": [
+            {
+              "source": "VISUAL",
+              "quote": "A faixa inferior teal destaca a associação descrição → serviço de referência e a ressalva de que o orçamento completo não é calculado. 'Nosso recorte: descrição → serviço de referência.' e 'Não calculamos o orçamento completo.' têm alto contraste e destaque.",
+              "locator": "observations.V06"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "VO032",
+          "start": 1282,
+          "end": 1368,
+          "quote": "Não há fórmula, resultado, código de serviço, alegação de acerto, contador ou duração.",
+          "origin": "own_result",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Inspeção exaustiva desta única tela: ausências referem-se aos pixels, não ao deck/UI.",
+          "support": [
+            {
+              "source": "VISUAL",
+              "quote": "Não há fórmula, resultado, código de serviço, alegação de acerto, contador ou duração. Ilustrações novas, não reproduções de figuras do manual.",
+              "locator": "observations.V08"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "VO033",
+          "start": 1369,
+          "end": 1425,
+          "quote": "Ilustrações novas, não reproduções de figuras do manual.",
+          "origin": "own_result",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Comparei a figura18 renderizada de p37 do TCU: três blocos com BDI, distinta desta composição de quatro objetos; afirmação de autoria segue o planejamento.",
+          "support": [
+            {
+              "source": "VISUAL",
+              "quote": "Não há fórmula, resultado, código de serviço, alegação de acerto, contador ou duração. Ilustrações novas, não reproduções de figuras do manual.",
+              "locator": "observations.V08"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "VO034",
+          "start": 1426,
+          "end": 1429,
+          "quote": "```",
+          "origin": "organizational",
+          "mode": "label",
+          "status": "PASS",
+          "reason": "Fechamento da representação textual, não alegação científica.",
+          "support": [],
+          "citations": []
+        }
+      ]
+    }
+  ]
+}

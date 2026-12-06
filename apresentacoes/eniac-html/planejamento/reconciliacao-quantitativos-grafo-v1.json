@@ -1,0 +1,1379 @@
+{
+  "schema_version": 1,
+  "report_type": "BOUNDED_HISTORICAL_QUANTITATIVE_DIAGNOSTIC",
+  "version": "v1",
+  "reviewer": {
+    "id": "/root/html_article_coverage",
+    "type": "agent",
+    "role": "Revisor independente do escopo numérico; não autor das telas 1–16."
+  },
+  "status": "PARTIALLY_RECONCILED_NOT_APPROVED",
+  "stable": true,
+  "consulted_at": "2026-10-18T03:50:50.246020+00:00",
+  "contract": {
+    "operation": "review",
+    "language": "pt-BR",
+    "audience": "Pesquisadores de Ciência da Computação sem Engenharia Civil pressuposta",
+    "profile": "PROFILE",
+    "purpose": "Reconciliar os cinco quantitativos publicados da tela 15 com snapshots e convenções históricas, sem alterar números ou fontes para obter correspondência.",
+    "permitted_sources": [
+      "artefatos-artigo/",
+      "src/sinapi_graphdb/",
+      "src/sinapi_extract_taxonomy_deprecated/",
+      "Git dos artefatos e dos antigos caminhos do materializador/grafo em src/chain_kg/",
+      "parecer próprio anterior como baseline, não prova substituta"
+    ],
+    "excluded_sources": [
+      "README/Markdown como prova do funcionamento ou da contagem",
+      "dados externos ou nova revisão bibliográfica",
+      "alteração de artigo, grafo, código, apresentação, registro canônico ou Git"
+    ],
+    "output_scope": [
+      "apresentacoes/eniac-html/planejamento/reconciliacao-quantitativos-grafo-v1.md",
+      "apresentacoes/eniac-html/planejamento/reconciliacao-quantitativos-grafo-v1.json"
+    ],
+    "does_not_approve": [
+      "C01",
+      "F21",
+      "C04 integral da tela 15",
+      "gate científico",
+      "deck completo",
+      "importação histórica GraphDB",
+      "qualidade conceitual do grafo"
+    ]
+  },
+  "skills": {
+    "scientific": "SKILL_SCIENTIFIC",
+    "html_catalog": "CRITERIA_HTML",
+    "mandatory_resources_read": [
+      ".agents/skills/write-scientific-text/references/criteria.json",
+      ".agents/skills/write-scientific-text/references/review-protocol.md",
+      ".agents/skills/write-scientific-text/references/draft-source-workflow.md",
+      ".agents/skills/write-scientific-text/references/evidence-and-reporting.md",
+      ".agents/skills/write-scientific-text/references/attribution-and-references.md",
+      ".agents/skills/create-html-slides/SKILL.md",
+      ".agents/skills/create-html-slides/references/review-criteria.json",
+      ".agents/skills/create-html-slides/references/review-protocol.md",
+      "perfil-escrita.json"
+    ],
+    "application": "F09/F19/O03/O04/D02/D06 orientam o confronto da população, cardinalidade, mecanismo e versão; C04 permanece UNKNOWN enquanto faltam definição histórica e vínculo necessários. Não foi executado um gate de aprovação da prosa/conjunto, nem é alegado."
+  },
+  "freeze": {
+    "git_head_at_metadata": "ff728ee21cce3bb322dfa09a235768d71a60169c",
+    "prior_report_sha256": "f955039f714acd181f1029d3c51c1e86e54d5c36cff524b1645f47aa7217ef33",
+    "prior_report_preserved": true,
+    "ui_not_examined_or_modified": true,
+    "article_numeric_scope": "3174 serviços / 35 unidades documentais / 307 grupos normalizados / 133 tipos de atributos / 1227 valores"
+  },
+  "sources": [
+    {
+      "id": "HGRAPH",
+      "kind": "git_blob",
+      "revision": "058b19e8695cec8e49b74b401e05b93e5e1bec98",
+      "path": "src/chain_kg/generated/sinapi_kg.ttl",
+      "blob_oid": "c79297fbd0201842b2d0c7630131f37b7f089e89",
+      "sha256": "87cb0002edf451ffaa69c608656b7bcb2200b61764cbd176a9fd1c0ea663903d",
+      "bytes": 22610836
+    },
+    {
+      "id": "HENRICH",
+      "kind": "git_blob",
+      "revision": "058b19e8695cec8e49b74b401e05b93e5e1bec98",
+      "path": "src/chain_kg/generated/sinapi_kg.enriched.ttl",
+      "blob_oid": "b71f64951ae6808a1b41c0bc5d6a18ebd9ac16d4",
+      "sha256": "05669f588a43792a5c7ffd15882dd37e0b15af1c400a9068f8b313e3cf155a42",
+      "bytes": 22347204
+    },
+    {
+      "id": "HGRAPH_EARLY",
+      "kind": "git_blob",
+      "revision": "4d7721fd35efd2e9b76650467e6dcfde962a4ef1",
+      "path": "src/chain_kg/generated/sinapi_kg.ttl",
+      "blob_oid": "7f549c6ac693403a8ea1ee893fdb2871d350f420",
+      "sha256": "5989b6f6b5b497945657e222c95fd3efd044b790774ae531dc6ce70b12d541c0",
+      "bytes": 22353439
+    },
+    {
+      "id": "HBUILDER",
+      "kind": "git_blob",
+      "revision": "058b19e8695cec8e49b74b401e05b93e5e1bec98",
+      "path": "src/chain_kg/kg_builder.py",
+      "blob_oid": "d9211f7d42c9c2944856205020dbac3229316884",
+      "sha256": "9a57c1d2e32f96041578e538556659936a8a537f37add7b1c0803e00dbf050e5",
+      "bytes": 25993
+    },
+    {
+      "id": "HSTORE",
+      "kind": "git_blob",
+      "revision": "058b19e8695cec8e49b74b401e05b93e5e1bec98",
+      "path": "src/chain_kg/kg_store.py",
+      "blob_oid": "978e22e84efef1bb79f00974693bd3c480ab3698",
+      "sha256": "561e81865912b071e4c2057dda5fb1939f78c3ffacb27369c959eb23e820e4ad",
+      "bytes": 17586
+    },
+    {
+      "id": "HGSTORE",
+      "kind": "git_blob",
+      "revision": "4d7721fd35efd2e9b76650467e6dcfde962a4ef1",
+      "path": "src/chain_kg/graphdb_store.py",
+      "blob_oid": "1f88f114c3fe4d2f1a0b796f1680812133f9c6f2",
+      "sha256": "db1e273415a6fc898a94168973364111d2864f8d112453d99bbf737caa9de3c5",
+      "bytes": 22421
+    },
+    {
+      "id": "HARTICLE_FIRST",
+      "kind": "git_blob",
+      "revision": "4d7721fd35efd2e9b76650467e6dcfde962a4ef1",
+      "path": "artefatos-artigo/template-latex/sbc-template.tex",
+      "blob_oid": "9757eef97131e336cf08992eecbb22c618d558ce",
+      "sha256": "c68120cead02a641d414c963f553535c957fc46b04596ac3ed8849625fe244d6",
+      "bytes": 57189
+    },
+    {
+      "id": "HARTICLE_NORMALIZED",
+      "kind": "git_blob",
+      "revision": "3ba9f08bff4e3360d278ee71c48af85b4673fea4",
+      "path": "artefatos-artigo/template-latex/sbc-template.tex",
+      "blob_oid": "2c926df4e5cee2a74a52316125b52337cf6be58a",
+      "sha256": "e0061501daec7a44cf3bd24c852525c2d0c60ccc1ee131eefcfa64be34ac73b4",
+      "bytes": 48099
+    },
+    {
+      "id": "ARTICLE",
+      "kind": "working_file",
+      "path": "artefatos-artigo/template-latex/sbc-template.tex",
+      "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d",
+      "bytes": 35998
+    },
+    {
+      "id": "JSONLD",
+      "kind": "working_file",
+      "path": "src/sinapi_graphdb/data/sinapi_kg.jsonld",
+      "sha256": "98fb99ac47c3b3935163a4d72f9996bd85f9e2763acbb5c1a9fa3258d594e964",
+      "bytes": 44722964
+    },
+    {
+      "id": "TTL",
+      "kind": "working_file",
+      "path": "src/sinapi_graphdb/kg/sinapi_kg.ttl",
+      "sha256": "1b0da61a2bdf553784142da8dfc5cf77dc5fa52e5a2dd809c890f00ea2688db1",
+      "bytes": 24346350
+    },
+    {
+      "id": "BUILDER_CURRENT",
+      "kind": "working_file",
+      "path": "src/sinapi_graphdb/scripts/kg_builder.py",
+      "sha256": "661cf3fe8f9c9382defa423d0ad999dedeb637444249dc955016ab36c98c31f0",
+      "bytes": 3511
+    },
+    {
+      "id": "ROUNDTRIP_CURRENT",
+      "kind": "working_file",
+      "path": "src/sinapi_graphdb/scripts/validate_roundtrip.py",
+      "sha256": "644deeb2091782599c4fc4d2ebe0ca1613ff44f0a7a482056c0e555b485b9324",
+      "bytes": 3674
+    },
+    {
+      "id": "PRIOR",
+      "kind": "working_file",
+      "path": "apresentacoes/eniac-html/planejamento/revisao-semantica-01-16-v1.json",
+      "sha256": "f955039f714acd181f1029d3c51c1e86e54d5c36cff524b1645f47aa7217ef33",
+      "bytes": 119133
+    },
+    {
+      "id": "PROFILE",
+      "kind": "working_file",
+      "path": "perfil-escrita.json",
+      "sha256": "115e7ff7e58d6cd0eed4578bdc927176d3d340bfca70e80b40c7f1ead89e700d",
+      "bytes": 875
+    },
+    {
+      "id": "CRITERIA_HTML",
+      "kind": "working_file",
+      "path": ".agents/skills/create-html-slides/references/review-criteria.json",
+      "sha256": "7bd23eed9972cd2f6ea601a49b005474aee532562fafef6e222c04194a3bafac",
+      "bytes": 6762
+    },
+    {
+      "id": "SKILL_SCIENTIFIC",
+      "kind": "working_file",
+      "path": ".agents/skills/write-scientific-text/SKILL.md",
+      "sha256": "fb0a918315deab85117c42ecd24277ea83e5394c68bcee5d9dd1eb3a38631f11",
+      "bytes": 18936
+    },
+    {
+      "id": "CRITERIA_SCIENTIFIC",
+      "kind": "working_file",
+      "path": ".agents/skills/write-scientific-text/references/criteria.json",
+      "sha256": "516a705a154bd207268f16d67149109cdd23bd9a7a0ff23c1243662d70f6f856",
+      "bytes": 33770
+    }
+  ],
+  "environment": {
+    "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:09:02) [GCC 11.2.0]",
+    "interpreter": ".venv/bin/python",
+    "rdflib": "7.6.0",
+    "system_python_probe": "python sem o ambiente .venv retornou ModuleNotFoundError: No module named rdflib; nenhuma dependência foi instalada."
+  },
+  "definitions": {
+    "namespace_kg": "https://example.org/sinapi-kg/ontology/",
+    "service_scope": "S={s | (s,rdf:type,kg:ServicoSinapi) e (s,kg:classeSinapiCodigo,l), l em {INHI,INEL}}.",
+    "docs": "Objetos distintos de pertenceAoCaderno a partir de S, não todos os serviços existentes nos 35 documentos.",
+    "original_components": "Objetos distintos de COMPONENTE a partir de S.",
+    "normalized_groups": "Objetos distintos de normalizadoComo a partir dos componentes anteriores.",
+    "technical_attribute_pairs": "P={(p,v) | existe s em S, (s,p,v) em G e (v,rdf:type,kg:ValorAtributo) em G}. Predicados/valores são projeções distintas de P.",
+    "implementation_equivalence": "Conferida a mesma cardinalidade por exclusão dos STRUCTURAL_PREDICATES lidos via AST do KGStore histórico; e por predicados declarados rdf:Property.",
+    "possible_mixed_count": "P união {(kg:pertenceAGrupoFuncional,g) | s em S e s kg:pertenceAGrupoFuncional g}. É uma mistura explícita de papéis, não a definição técnica anterior."
+  },
+  "checks": [
+    {
+      "id": "Q01",
+      "target": "3.174 serviços",
+      "published": 3174,
+      "status": "PASS",
+      "reason": "O snapshot HGRAPH contém exatamente 3.174 recursos ServicoSinapi com classe INHI ou INEL e 3.174 códigos distintos. O mesmo total foi obtido em HGRAPH_EARLY e HENRICH.",
+      "sources": [
+        "HGRAPH",
+        "HGRAPH_EARLY",
+        "HENRICH"
+      ],
+      "definition": "Cardinalidade do conjunto S: recursos RDF.type kg:ServicoSinapi com kg:classeSinapiCodigo literal INHI ou INEL."
+    },
+    {
+      "id": "Q02",
+      "target": "35 documentos técnicos",
+      "published": 35,
+      "status": "PASS",
+      "reason": "São 35 objetos distintos de kg:pertenceAoCaderno dos serviços S, nas três variantes históricas examinadas.",
+      "sources": [
+        "HGRAPH",
+        "HGRAPH_EARLY",
+        "HENRICH"
+      ],
+      "definition": "|{d: existe s em S, (s,kg:pertenceAoCaderno,d) em G}|."
+    },
+    {
+      "id": "Q03",
+      "target": "307 grupos normalizados",
+      "published": 307,
+      "status": "PASS",
+      "reason": "HGRAPH materializa exatamente 307 destinos normalizadoComo alcançados pelos 500 componentes originais de S. O artigo acrescenta 307 no commit seguinte consultado, 3ba9f08b, que preserva os mesmos bytes do TTL HGRAPH. As variantes anteriores sem normalização têm zero, não 307 errado.",
+      "sources": [
+        "HGRAPH",
+        "HBUILDER",
+        "HARTICLE_NORMALIZED"
+      ],
+      "definition": "|{n: existe s em S e componente c, s kg:COMPONENTE c e c kg:normalizadoComo n}|."
+    },
+    {
+      "id": "Q04",
+      "target": "133 tipos de atributos",
+      "published": 133,
+      "status": "UNKNOWN",
+      "reason": "Os snapshots examinados e a exclusão estrutural efetivamente usada pelo KGStore histórico retornam 132 predicados técnicos. Somar pertenceAGrupoFuncional reproduz 133, mas o próprio código a classifica como estrutural. Não foi localizado o comando original que gerou a estatística publicada; a coincidência não prova sua origem ou a validade do rótulo tipos de atributos.",
+      "sources": [
+        "HGRAPH",
+        "HGRAPH_EARLY",
+        "HENRICH",
+        "HSTORE",
+        "HGSTORE",
+        "ARTICLE"
+      ],
+      "definition": "Convenção técnica executada: predicados p de triplas (s,p,v), s em S, com v RDF.type kg:ValorAtributo; conferida também por exclusão de STRUCTURAL_PREDICATES e por declaração rdf:Property."
+    },
+    {
+      "id": "Q05",
+      "target": "1.227 valores de atributos",
+      "published": 1227,
+      "status": "UNKNOWN",
+      "reason": "A mesma convenção técnica fornece 1.215 recursos ValorAtributo distintos. Acrescentar os 12 recursos GrupoFuncional produz exatamente 1.227 objetos distintos; esses recursos não se tornam valores técnicos por terem sido incluídos na cardinalidade. A convenção original permanece não demonstrada.",
+      "sources": [
+        "HGRAPH",
+        "HGRAPH_EARLY",
+        "HENRICH",
+        "HSTORE",
+        "ARTICLE"
+      ],
+      "definition": "Convenção técnica executada: objetos v distintos das triplas (s,p,v) do conjunto anterior."
+    },
+    {
+      "id": "Q06",
+      "target": "Origem do par 133/1227",
+      "published": [
+        133,
+        1227
+      ],
+      "status": "UNKNOWN",
+      "reason": "A identidade 132+1=133 e 1215+12=1227 é um resultado diagnóstico reproduzido nesta tarefa. A hipótese de uma contagem estrutural misturada é compatível com esses números, mas não há script/recibo histórico consultado que demonstre ter sido essa a convenção efetivamente usada.",
+      "sources": [
+        "HGRAPH",
+        "HSTORE",
+        "HARTICLE_FIRST"
+      ],
+      "not_a_confirmation": "Não classificar como erro confirmado, nem como convenção aprovada."
+    },
+    {
+      "id": "Q07",
+      "target": "Vínculo entre snapshot preservado e grafo efetivamente importado nos experimentos",
+      "status": "UNKNOWN",
+      "reason": "Foi estabelecida a contemporaneidade entre artigo e blob versionado, inclusive igualdade do TTL em 058b19e86 e 3ba9f08b. Não foi estabelecido um recibo histórico de importação GraphDB com checksum desse blob. Presença no Git não comprova automaticamente o conteúdo servido pelo endpoint experimental.",
+      "sources": [
+        "HGRAPH",
+        "HARTICLE_NORMALIZED"
+      ],
+      "scope_limit": "Esta tarefa não voltou a executar os experimentos ou a carregar o GraphDB."
+    }
+  ],
+  "summary": {
+    "pass": 3,
+    "unknown": 4,
+    "fail": 0,
+    "na": 0,
+    "overall": "UNKNOWN",
+    "published_figures_unchanged": true,
+    "three_exact_historical_recounts": [
+      3174,
+      35,
+      307
+    ],
+    "technical_recount_not_replacement": [
+      132,
+      1215
+    ],
+    "mixed_cardinality_diagnostic": [
+      133,
+      1227
+    ],
+    "not_an_error_verdict": true
+  },
+  "historical_results": [
+    {
+      "path": "src/chain_kg/generated/sinapi_kg.ttl",
+      "revision": "058b19e8695cec8e49b74b401e05b93e5e1bec98",
+      "sha256": "87cb0002edf451ffaa69c608656b7bcb2200b61764cbd176a9fd1c0ea663903d",
+      "blob": "c79297fbd0201842b2d0c7630131f37b7f089e89",
+      "triples": 259235,
+      "by_class": {
+        "services": 3174,
+        "docs": 35,
+        "original_components": 500,
+        "normalized": 307,
+        "attrs_to_typed_values": 132,
+        "typed_values": 1215,
+        "declared_RDF_Property_preds": 132,
+        "values_of_declared_preds": 1215,
+        "untyped_values_in_declared": []
+      },
+      "by_docs": {
+        "services": 3182,
+        "docs": 35,
+        "original_components": 503,
+        "normalized": 307,
+        "attrs_to_typed_values": 132,
+        "typed_values": 1221,
+        "declared_RDF_Property_preds": 132,
+        "values_of_declared_preds": 1221,
+        "untyped_values_in_declared": []
+      },
+      "by_group": {
+        "services": 3174,
+        "docs": 35,
+        "original_components": 500,
+        "normalized": 307,
+        "attrs_to_typed_values": 132,
+        "typed_values": 1215,
+        "declared_RDF_Property_preds": 132,
+        "values_of_declared_preds": 1215,
+        "untyped_values_in_declared": []
+      },
+      "extra_doc_services": [
+        {
+          "uri": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_CAIXAS_ENTERRADAS/101795",
+          "codes": [
+            "101795"
+          ],
+          "class": [
+            "INES"
+          ]
+        },
+        {
+          "uri": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_CAIXAS_ENTERRADAS/101796",
+          "codes": [
+            "101796"
+          ],
+          "class": [
+            "INES"
+          ]
+        },
+        {
+          "uri": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_CAIXAS_ENTERRADAS/101797",
+          "codes": [
+            "101797"
+          ],
+          "class": [
+            "INES"
+          ]
+        },
+        {
+          "uri": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_CAIXAS_ENTERRADAS/101800",
+          "codes": [
+            "101800"
+          ],
+          "class": [
+            "DROP"
+          ]
+        },
+        {
+          "uri": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_CAIXAS_ENTERRADAS/101801",
+          "codes": [
+            "101801"
+          ],
+          "class": [
+            "DROP"
+          ]
+        },
+        {
+          "uri": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_FOSSAS_E_SUMIDOUROS/101806",
+          "codes": [
+            "101806"
+          ],
+          "class": [
+            "DROP"
+          ]
+        },
+        {
+          "uri": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_FOSSAS_E_SUMIDOUROS/101807",
+          "codes": [
+            "101807"
+          ],
+          "class": [
+            "DROP"
+          ]
+        },
+        {
+          "uri": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_FOSSAS_E_SUMIDOUROS/101808",
+          "codes": [
+            "101808"
+          ],
+          "class": [
+            "DROP"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "src/chain_kg/generated/sinapi_kg.enriched.ttl",
+      "revision": "058b19e8695cec8e49b74b401e05b93e5e1bec98",
+      "sha256": "05669f588a43792a5c7ffd15882dd37e0b15af1c400a9068f8b313e3cf155a42",
+      "blob": "b71f64951ae6808a1b41c0bc5d6a18ebd9ac16d4",
+      "triples": 251731,
+      "by_class": {
+        "services": 3174,
+        "docs": 35,
+        "original_components": 500,
+        "normalized": 0,
+        "attrs_to_typed_values": 132,
+        "typed_values": 1215,
+        "declared_RDF_Property_preds": 132,
+        "values_of_declared_preds": 1215,
+        "untyped_values_in_declared": []
+      },
+      "by_docs": {
+        "services": 3182,
+        "docs": 35,
+        "original_components": 503,
+        "normalized": 0,
+        "attrs_to_typed_values": 132,
+        "typed_values": 1221,
+        "declared_RDF_Property_preds": 132,
+        "values_of_declared_preds": 1221,
+        "untyped_values_in_declared": []
+      },
+      "by_group": {
+        "services": 0,
+        "docs": 0,
+        "original_components": 0,
+        "normalized": 0,
+        "attrs_to_typed_values": 0,
+        "typed_values": 0,
+        "declared_RDF_Property_preds": 0,
+        "values_of_declared_preds": 0,
+        "untyped_values_in_declared": []
+      },
+      "extra_doc_services": [
+        {
+          "uri": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_CAIXAS_ENTERRADAS/101795",
+          "codes": [
+            "101795"
+          ],
+          "class": [
+            "INES"
+          ]
+        },
+        {
+          "uri": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_CAIXAS_ENTERRADAS/101796",
+          "codes": [
+            "101796"
+          ],
+          "class": [
+            "INES"
+          ]
+        },
+        {
+          "uri": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_CAIXAS_ENTERRADAS/101797",
+          "codes": [
+            "101797"
+          ],
+          "class": [
+            "INES"
+          ]
+        },
+        {
+          "uri": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_CAIXAS_ENTERRADAS/101800",
+          "codes": [
+            "101800"
+          ],
+          "class": [
+            "DROP"
+          ]
+        },
+        {
+          "uri": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_CAIXAS_ENTERRADAS/101801",
+          "codes": [
+            "101801"
+          ],
+          "class": [
+            "DROP"
+          ]
+        },
+        {
+          "uri": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_FOSSAS_E_SUMIDOUROS/101806",
+          "codes": [
+            "101806"
+          ],
+          "class": [
+            "DROP"
+          ]
+        },
+        {
+          "uri": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_FOSSAS_E_SUMIDOUROS/101807",
+          "codes": [
+            "101807"
+          ],
+          "class": [
+            "DROP"
+          ]
+        },
+        {
+          "uri": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_FOSSAS_E_SUMIDOUROS/101808",
+          "codes": [
+            "101808"
+          ],
+          "class": [
+            "DROP"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "src/chain_kg/generated/sinapi_kg.ttl",
+      "revision": "4d7721fd35efd2e9b76650467e6dcfde962a4ef1",
+      "sha256": "5989b6f6b5b497945657e222c95fd3efd044b790774ae531dc6ce70b12d541c0",
+      "blob": "7f549c6ac693403a8ea1ee893fdb2871d350f420",
+      "triples": 256581,
+      "by_class": {
+        "services": 3174,
+        "docs": 35,
+        "original_components": 500,
+        "normalized": 0,
+        "attrs_to_typed_values": 132,
+        "typed_values": 1215,
+        "declared_RDF_Property_preds": 132,
+        "values_of_declared_preds": 1215,
+        "untyped_values_in_declared": []
+      },
+      "by_docs": {
+        "services": 3182,
+        "docs": 35,
+        "original_components": 503,
+        "normalized": 0,
+        "attrs_to_typed_values": 132,
+        "typed_values": 1221,
+        "declared_RDF_Property_preds": 132,
+        "values_of_declared_preds": 1221,
+        "untyped_values_in_declared": []
+      },
+      "by_group": {
+        "services": 3174,
+        "docs": 35,
+        "original_components": 500,
+        "normalized": 0,
+        "attrs_to_typed_values": 132,
+        "typed_values": 1215,
+        "declared_RDF_Property_preds": 132,
+        "values_of_declared_preds": 1215,
+        "untyped_values_in_declared": []
+      },
+      "extra_doc_services": [
+        {
+          "uri": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_CAIXAS_ENTERRADAS/101795",
+          "codes": [
+            "101795"
+          ],
+          "class": [
+            "INES"
+          ]
+        },
+        {
+          "uri": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_CAIXAS_ENTERRADAS/101796",
+          "codes": [
+            "101796"
+          ],
+          "class": [
+            "INES"
+          ]
+        },
+        {
+          "uri": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_CAIXAS_ENTERRADAS/101797",
+          "codes": [
+            "101797"
+          ],
+          "class": [
+            "INES"
+          ]
+        },
+        {
+          "uri": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_CAIXAS_ENTERRADAS/101800",
+          "codes": [
+            "101800"
+          ],
+          "class": [
+            "DROP"
+          ]
+        },
+        {
+          "uri": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_CAIXAS_ENTERRADAS/101801",
+          "codes": [
+            "101801"
+          ],
+          "class": [
+            "DROP"
+          ]
+        },
+        {
+          "uri": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_FOSSAS_E_SUMIDOUROS/101806",
+          "codes": [
+            "101806"
+          ],
+          "class": [
+            "DROP"
+          ]
+        },
+        {
+          "uri": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_FOSSAS_E_SUMIDOUROS/101807",
+          "codes": [
+            "101807"
+          ],
+          "class": [
+            "DROP"
+          ]
+        },
+        {
+          "uri": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_FOSSAS_E_SUMIDOUROS/101808",
+          "codes": [
+            "101808"
+          ],
+          "class": [
+            "DROP"
+          ]
+        }
+      ]
+    }
+  ],
+  "detailed_historical_normalized_recount": {
+    "revision": "058b19e8695cec8e49b74b401e05b93e5e1bec98",
+    "path": "src/chain_kg/generated/sinapi_kg.ttl",
+    "blob": "c79297fbd0201842b2d0c7630131f37b7f089e89",
+    "sha256": "87cb0002edf451ffaa69c608656b7bcb2200b61764cbd176a9fd1c0ea663903d",
+    "bytes": 22610836,
+    "triples": 259235,
+    "scope_direct_service": {
+      "services": 3174,
+      "codes": 3174,
+      "docs": 35,
+      "original_components": 500,
+      "normalized_groups": 307,
+      "dynamic_predicates_to_typed_values": 132,
+      "typed_values": 1215
+    },
+    "class_association": {
+      "ServicoSinapi": 3174,
+      "CadernoTecnico": 35,
+      "Componente": 500,
+      "NormalizedComponent": 307
+    },
+    "component_possible_attributes": 132,
+    "global_values_of_component_possible_attributes": 2337,
+    "global_typed": {
+      "ServicoSinapi": 9888,
+      "CadernoTecnico": 170,
+      "Componente": 1112,
+      "NormalizedComponent": 307,
+      "Atributo": 489,
+      "ValorAtributo": 3890
+    },
+    "class_uris": [
+      "https://example.org/sinapi-kg/resource/classe_sinapi/INEL",
+      "https://example.org/sinapi-kg/resource/classe_sinapi/INHI"
+    ],
+    "dynamic_predicates": [
+      "https://example.org/sinapi-kg/ontology/ACABAMENTO",
+      "https://example.org/sinapi-kg/ontology/ACESSORIO",
+      "https://example.org/sinapi-kg/ontology/ACIONAMENTO",
+      "https://example.org/sinapi-kg/ontology/ALTURA_DE_INSTALACAO",
+      "https://example.org/sinapi-kg/ontology/ANGULACAO",
+      "https://example.org/sinapi-kg/ontology/ANGULO",
+      "https://example.org/sinapi-kg/ontology/APLICACAO",
+      "https://example.org/sinapi-kg/ontology/BASE",
+      "https://example.org/sinapi-kg/ontology/BITOLA",
+      "https://example.org/sinapi-kg/ontology/BITOLA_DO_CABO",
+      "https://example.org/sinapi-kg/ontology/CAPACIDADE",
+      "https://example.org/sinapi-kg/ontology/CAPACIDADE_DE_CARGA",
+      "https://example.org/sinapi-kg/ontology/CAPACIDADE_E_QUANTIDADE_COMPONENTES",
+      "https://example.org/sinapi-kg/ontology/COBERTURA",
+      "https://example.org/sinapi-kg/ontology/COMBINACAO_DE_COMPONENTES",
+      "https://example.org/sinapi-kg/ontology/COMPONENTE_SUBSTITUIDO",
+      "https://example.org/sinapi-kg/ontology/COMPOSICAO",
+      "https://example.org/sinapi-kg/ontology/COMPRIMENTO",
+      "https://example.org/sinapi-kg/ontology/CONFIGURACAO",
+      "https://example.org/sinapi-kg/ontology/CONFIGURACAO_CONEXAO",
+      "https://example.org/sinapi-kg/ontology/CONFIGURACAO_DAS_LAMPADAS",
+      "https://example.org/sinapi-kg/ontology/CONFIGURACAO_DE_COMPONENTES",
+      "https://example.org/sinapi-kg/ontology/CONFIGURACAO_DIMENSIONAL",
+      "https://example.org/sinapi-kg/ontology/CONFIGURACAO_DISJUNTORES",
+      "https://example.org/sinapi-kg/ontology/CONFIGURACAO_FIXACAO",
+      "https://example.org/sinapi-kg/ontology/CONFIGURACAO_PASSAGEM",
+      "https://example.org/sinapi-kg/ontology/CONFIGURACAO_POLOS",
+      "https://example.org/sinapi-kg/ontology/CONFIGURACAO_TRECHO",
+      "https://example.org/sinapi-kg/ontology/CORRENTE_NOMINAL",
+      "https://example.org/sinapi-kg/ontology/DESTINACAO",
+      "https://example.org/sinapi-kg/ontology/DIAMETRO",
+      "https://example.org/sinapi-kg/ontology/DIAMETRO_NOMINAL",
+      "https://example.org/sinapi-kg/ontology/DIMENSAO",
+      "https://example.org/sinapi-kg/ontology/DIMENSAO_NOMINAL",
+      "https://example.org/sinapi-kg/ontology/DIMENSOES",
+      "https://example.org/sinapi-kg/ontology/DIMENSOES_NOMINAIS",
+      "https://example.org/sinapi-kg/ontology/ESPESSURA",
+      "https://example.org/sinapi-kg/ontology/FAIXA_DE_ALCANCE",
+      "https://example.org/sinapi-kg/ontology/FAIXA_DE_SECAO_DE_CABO",
+      "https://example.org/sinapi-kg/ontology/FAIXA_DIAMETRO",
+      "https://example.org/sinapi-kg/ontology/FAMILIA",
+      "https://example.org/sinapi-kg/ontology/FASE",
+      "https://example.org/sinapi-kg/ontology/FINALIDADE",
+      "https://example.org/sinapi-kg/ontology/FIXACAO",
+      "https://example.org/sinapi-kg/ontology/FORMATO",
+      "https://example.org/sinapi-kg/ontology/FORMATO_MATERIAL_CONSTRUTIVO",
+      "https://example.org/sinapi-kg/ontology/FORMA_EXECUCAO",
+      "https://example.org/sinapi-kg/ontology/FORNECIMENTO",
+      "https://example.org/sinapi-kg/ontology/FOTOCELULA",
+      "https://example.org/sinapi-kg/ontology/FUNCAO",
+      "https://example.org/sinapi-kg/ontology/INSTALACAO",
+      "https://example.org/sinapi-kg/ontology/ISOLAMENTO",
+      "https://example.org/sinapi-kg/ontology/LARGURA",
+      "https://example.org/sinapi-kg/ontology/LOCAL_DE_INSTALACAO",
+      "https://example.org/sinapi-kg/ontology/MATERIAL",
+      "https://example.org/sinapi-kg/ontology/MATERIAL_CONSTRUTIVO",
+      "https://example.org/sinapi-kg/ontology/MATERIAL_DO_POSTE",
+      "https://example.org/sinapi-kg/ontology/METODO_EXECUCAO",
+      "https://example.org/sinapi-kg/ontology/MODO_DE_FIXACAO",
+      "https://example.org/sinapi-kg/ontology/MODO_FIXACAO",
+      "https://example.org/sinapi-kg/ontology/NUMERO_DE_CONTRIBUINTES",
+      "https://example.org/sinapi-kg/ontology/NUMERO_DE_PONTOS",
+      "https://example.org/sinapi-kg/ontology/NUMERO_DE_SAIDAS",
+      "https://example.org/sinapi-kg/ontology/NUMERO_ESTRIBOS",
+      "https://example.org/sinapi-kg/ontology/OPERACAO",
+      "https://example.org/sinapi-kg/ontology/ORIENTACAO",
+      "https://example.org/sinapi-kg/ontology/PADRAO",
+      "https://example.org/sinapi-kg/ontology/POTENCIA",
+      "https://example.org/sinapi-kg/ontology/POTENCIA_ALTURA_VAZAO",
+      "https://example.org/sinapi-kg/ontology/POTENCIA_CADA_BOMBA",
+      "https://example.org/sinapi-kg/ontology/PRESENCA_ALMA",
+      "https://example.org/sinapi-kg/ontology/PRESENCA_ISOLADOR",
+      "https://example.org/sinapi-kg/ontology/PRESSAO_NOMINAL",
+      "https://example.org/sinapi-kg/ontology/QUANTIDADE_DE_MEDIDORES",
+      "https://example.org/sinapi-kg/ontology/QUANTIDADE_DE_MPPT",
+      "https://example.org/sinapi-kg/ontology/QUANTIDADE_DISJUNTORES",
+      "https://example.org/sinapi-kg/ontology/QUANTIDADE_MEDIDORES",
+      "https://example.org/sinapi-kg/ontology/REVESTIMENTO",
+      "https://example.org/sinapi-kg/ontology/SECAO",
+      "https://example.org/sinapi-kg/ontology/SECAO_CONDUTOR",
+      "https://example.org/sinapi-kg/ontology/SECAO_NOMINAL",
+      "https://example.org/sinapi-kg/ontology/SEXO",
+      "https://example.org/sinapi-kg/ontology/SISTEMA_CONSTRUTIVO",
+      "https://example.org/sinapi-kg/ontology/SUBTIPO",
+      "https://example.org/sinapi-kg/ontology/SUBTIPO_ESTRUTURA",
+      "https://example.org/sinapi-kg/ontology/TECNOLOGIA_CONSTRUTIVA",
+      "https://example.org/sinapi-kg/ontology/TENSAO_NOMINAL",
+      "https://example.org/sinapi-kg/ontology/TIPO",
+      "https://example.org/sinapi-kg/ontology/TIPO_ACIONAMENTO",
+      "https://example.org/sinapi-kg/ontology/TIPO_ALIMENTACAO",
+      "https://example.org/sinapi-kg/ontology/TIPO_CAIXA",
+      "https://example.org/sinapi-kg/ontology/TIPO_COMPONENTE",
+      "https://example.org/sinapi-kg/ontology/TIPO_CONECTOR",
+      "https://example.org/sinapi-kg/ontology/TIPO_CONEXAO",
+      "https://example.org/sinapi-kg/ontology/TIPO_DE_ANCORA",
+      "https://example.org/sinapi-kg/ontology/TIPO_DE_APOIO",
+      "https://example.org/sinapi-kg/ontology/TIPO_DE_BASE",
+      "https://example.org/sinapi-kg/ontology/TIPO_DE_CIRCUITO",
+      "https://example.org/sinapi-kg/ontology/TIPO_DE_COLETOR",
+      "https://example.org/sinapi-kg/ontology/TIPO_DE_COMBINACAO",
+      "https://example.org/sinapi-kg/ontology/TIPO_DE_COMPONENTE",
+      "https://example.org/sinapi-kg/ontology/TIPO_DE_CONDUTOR",
+      "https://example.org/sinapi-kg/ontology/TIPO_DE_CONECTOR",
+      "https://example.org/sinapi-kg/ontology/TIPO_DE_CONEXAO",
+      "https://example.org/sinapi-kg/ontology/TIPO_DE_ENGASTE",
+      "https://example.org/sinapi-kg/ontology/TIPO_DE_EQUIPAMENTO",
+      "https://example.org/sinapi-kg/ontology/TIPO_DE_EXECUCAO",
+      "https://example.org/sinapi-kg/ontology/TIPO_DE_EXTREMIDADE",
+      "https://example.org/sinapi-kg/ontology/TIPO_DE_FIXACAO",
+      "https://example.org/sinapi-kg/ontology/TIPO_DE_GAS",
+      "https://example.org/sinapi-kg/ontology/TIPO_DE_INSTALACAO",
+      "https://example.org/sinapi-kg/ontology/TIPO_DE_INSTALACAO_E_MATERIAL",
+      "https://example.org/sinapi-kg/ontology/TIPO_DE_INTERRUPTOR",
+      "https://example.org/sinapi-kg/ontology/TIPO_DE_LIGACAO",
+      "https://example.org/sinapi-kg/ontology/TIPO_DE_PECA",
+      "https://example.org/sinapi-kg/ontology/TIPO_DE_PONTO_DE_CONSUMO",
+      "https://example.org/sinapi-kg/ontology/TIPO_DE_POSTE",
+      "https://example.org/sinapi-kg/ontology/TIPO_DE_ROSCA",
+      "https://example.org/sinapi-kg/ontology/TIPO_DE_SUPERFICIE",
+      "https://example.org/sinapi-kg/ontology/TIPO_DE_TELHA",
+      "https://example.org/sinapi-kg/ontology/TIPO_DE_TUBO",
+      "https://example.org/sinapi-kg/ontology/TIPO_ESTRUTURA",
+      "https://example.org/sinapi-kg/ontology/TIPO_FERRAMENTA",
+      "https://example.org/sinapi-kg/ontology/TIPO_INSTALACAO",
+      "https://example.org/sinapi-kg/ontology/TIPO_ISOLADOR",
+      "https://example.org/sinapi-kg/ontology/TIPO_POSTE",
+      "https://example.org/sinapi-kg/ontology/TIPO_TENSAO",
+      "https://example.org/sinapi-kg/ontology/TIPO_TUBO",
+      "https://example.org/sinapi-kg/ontology/TIPO_TUBO_COM_ISOLAMENTO",
+      "https://example.org/sinapi-kg/ontology/TRAJETO",
+      "https://example.org/sinapi-kg/ontology/TRAJETO_VERTICAL",
+      "https://example.org/sinapi-kg/ontology/VAZAO_NOMINAL"
+    ]
+  },
+  "mixed_relation_probe": {
+    "revision": "058b19e8695cec8e49b74b401e05b93e5e1bec98",
+    "path": "src/chain_kg/generated/sinapi_kg.ttl",
+    "graph_sha256": "87cb0002edf451ffaa69c608656b7bcb2200b61764cbd176a9fd1c0ea663903d",
+    "store_sha256": "561e81865912b071e4c2057dda5fb1939f78c3ffacb27369c959eb23e820e4ad",
+    "structural_predicates": [
+      "COMPONENTE",
+      "agrupaGrupoSinapi",
+      "classeSinapiCodigo",
+      "classeSinapiDescricao",
+      "classeSinapiFonte",
+      "codigoSinapi",
+      "descricao",
+      "escopoCaderno",
+      "escopoClasseSinapi",
+      "fonteSinapi",
+      "grupoFuncionalId",
+      "grupoFuncionalLabel",
+      "grupoSinapi",
+      "imagem",
+      "introducaoCaderno",
+      "itemComposicaoDescricao",
+      "macroclasseSinapi",
+      "macroclasseSinapiDescricao",
+      "numeroRevisaoSinapi",
+      "paginaPdf",
+      "pertenceAClasseSinapi",
+      "pertenceAGrupoFuncional",
+      "pertenceAoCaderno"
+    ],
+    "exact_store_exclusion": {
+      "predicates": 132,
+      "values": 1215,
+      "all_objects_are_typed_attr_values": true
+    },
+    "metadata": [
+      {
+        "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "distinct_objects": 1,
+        "types": [
+          "URIRef"
+        ]
+      },
+      {
+        "predicate": "http://www.w3.org/2000/01/rdf-schema#label",
+        "distinct_objects": 3163,
+        "types": [
+          "Literal"
+        ]
+      },
+      {
+        "predicate": "https://example.org/sinapi-kg/ontology/COMPONENTE",
+        "distinct_objects": 500,
+        "types": [
+          "URIRef"
+        ]
+      },
+      {
+        "predicate": "https://example.org/sinapi-kg/ontology/classeSinapiCodigo",
+        "distinct_objects": 2,
+        "types": [
+          "Literal"
+        ]
+      },
+      {
+        "predicate": "https://example.org/sinapi-kg/ontology/codigoSinapi",
+        "distinct_objects": 3174,
+        "types": [
+          "Literal"
+        ]
+      },
+      {
+        "predicate": "https://example.org/sinapi-kg/ontology/descricao",
+        "distinct_objects": 3163,
+        "types": [
+          "Literal"
+        ]
+      },
+      {
+        "predicate": "https://example.org/sinapi-kg/ontology/fonteSinapi",
+        "distinct_objects": 3174,
+        "types": [
+          "Literal"
+        ]
+      },
+      {
+        "predicate": "https://example.org/sinapi-kg/ontology/grupoSinapi",
+        "distinct_objects": 41,
+        "types": [
+          "Literal"
+        ]
+      },
+      {
+        "predicate": "https://example.org/sinapi-kg/ontology/imagem",
+        "distinct_objects": 507,
+        "types": [
+          "Literal"
+        ]
+      },
+      {
+        "predicate": "https://example.org/sinapi-kg/ontology/itemComposicaoDescricao",
+        "distinct_objects": 2818,
+        "types": [
+          "Literal"
+        ]
+      },
+      {
+        "predicate": "https://example.org/sinapi-kg/ontology/macroclasseSinapi",
+        "distinct_objects": 2,
+        "types": [
+          "Literal"
+        ]
+      },
+      {
+        "predicate": "https://example.org/sinapi-kg/ontology/macroclasseSinapiDescricao",
+        "distinct_objects": 2,
+        "types": [
+          "Literal"
+        ]
+      },
+      {
+        "predicate": "https://example.org/sinapi-kg/ontology/numeroRevisaoSinapi",
+        "distinct_objects": 707,
+        "types": [
+          "Literal"
+        ]
+      },
+      {
+        "predicate": "https://example.org/sinapi-kg/ontology/paginaPdf",
+        "distinct_objects": 568,
+        "types": [
+          "Literal"
+        ]
+      },
+      {
+        "predicate": "https://example.org/sinapi-kg/ontology/pertenceAClasseSinapi",
+        "distinct_objects": 2,
+        "types": [
+          "URIRef"
+        ]
+      },
+      {
+        "predicate": "https://example.org/sinapi-kg/ontology/pertenceAGrupoFuncional",
+        "distinct_objects": 12,
+        "types": [
+          "URIRef"
+        ]
+      },
+      {
+        "predicate": "https://example.org/sinapi-kg/ontology/pertenceAoCaderno",
+        "distinct_objects": 35,
+        "types": [
+          "URIRef"
+        ]
+      }
+    ],
+    "plus_functional_group_relation": {
+      "predicates": 133,
+      "distinct_objects": 1227,
+      "group_uris": [
+        "https://example.org/sinapi-kg/resource/grupo_funcional/INEL/CONDUTOS_CAIXAS_E_PONTOS_ELETRICOS_PREDIAIS",
+        "https://example.org/sinapi-kg/resource/grupo_funcional/INEL/ENTRADA_DISTRIBUICAO_EXTERNA_POSTES_E_TRANSFORMACAO",
+        "https://example.org/sinapi-kg/resource/grupo_funcional/INEL/ILUMINACAO_E_MONITORAMENTO",
+        "https://example.org/sinapi-kg/resource/grupo_funcional/INEL/INFRAESTRUTURA_ELETRICA_ENTERRADA",
+        "https://example.org/sinapi-kg/resource/grupo_funcional/INEL/QUADROS_DISPOSITIVOS_DE_PROTECAO_E_SPDA",
+        "https://example.org/sinapi-kg/resource/grupo_funcional/INHI/ABASTECIMENTO_PREDIAL_DE_AGUA_RESERVACAO_MEDICAO_E_RECALQUE",
+        "https://example.org/sinapi-kg/resource/grupo_funcional/INHI/APARELHOS_SANITARIOS_METAIS_VALVULAS_E_REGISTROS",
+        "https://example.org/sinapi-kg/resource/grupo_funcional/INHI/APOIO_EXECUTIVO_PARA_INSTALACOES",
+        "https://example.org/sinapi-kg/resource/grupo_funcional/INHI/AR_CONDICIONADO_E_DRENAGEM_DE_CONDENSADO",
+        "https://example.org/sinapi-kg/resource/grupo_funcional/INHI/ENERGIA_SOLAR_PREDIAL",
+        "https://example.org/sinapi-kg/resource/grupo_funcional/INHI/ESGOTO_AGUAS_PLUVIAIS_CAIXAS_ENTERRADAS_E_TRATAMENTO_LOCAL",
+        "https://example.org/sinapi-kg/resource/grupo_funcional/INHI/GAS_COMBUSTIVEL_INCENDIO_E_GASES_MEDICINAIS"
+      ],
+      "group_labels": [
+        {
+          "uri": "https://example.org/sinapi-kg/resource/grupo_funcional/INEL/CONDUTOS_CAIXAS_E_PONTOS_ELETRICOS_PREDIAIS",
+          "label": [
+            "INEL - Condutos, caixas, eletrocalhas e pontos elétricos prediais de baixa tensão"
+          ]
+        },
+        {
+          "uri": "https://example.org/sinapi-kg/resource/grupo_funcional/INEL/ENTRADA_DISTRIBUICAO_EXTERNA_POSTES_E_TRANSFORMACAO",
+          "label": [
+            "INEL - Entrada de energia, distribuição externa, postes e transformação"
+          ]
+        },
+        {
+          "uri": "https://example.org/sinapi-kg/resource/grupo_funcional/INEL/ILUMINACAO_E_MONITORAMENTO",
+          "label": [
+            "INEL - Iluminação predial, iluminação externa e monitoramento"
+          ]
+        },
+        {
+          "uri": "https://example.org/sinapi-kg/resource/grupo_funcional/INEL/INFRAESTRUTURA_ELETRICA_ENTERRADA",
+          "label": [
+            "INEL - Infraestrutura elétrica enterrada para passagem, proteção e distribuição subterrânea"
+          ]
+        },
+        {
+          "uri": "https://example.org/sinapi-kg/resource/grupo_funcional/INEL/QUADROS_DISPOSITIVOS_DE_PROTECAO_E_SPDA",
+          "label": [
+            "INEL - Quadros elétricos, dispositivos de proteção/manobra e SPDA"
+          ]
+        },
+        {
+          "uri": "https://example.org/sinapi-kg/resource/grupo_funcional/INHI/ABASTECIMENTO_PREDIAL_DE_AGUA_RESERVACAO_MEDICAO_E_RECALQUE",
+          "label": [
+            "INHI - Abastecimento predial de água: distribuição, reservação, medição, recalque e automação de bombas"
+          ]
+        },
+        {
+          "uri": "https://example.org/sinapi-kg/resource/grupo_funcional/INHI/APARELHOS_SANITARIOS_METAIS_VALVULAS_E_REGISTROS",
+          "label": [
+            "INHI - Aparelhos sanitários, metais, válvulas e registros prediais"
+          ]
+        },
+        {
+          "uri": "https://example.org/sinapi-kg/resource/grupo_funcional/INHI/APOIO_EXECUTIVO_PARA_INSTALACOES",
+          "label": [
+            "INHI - Apoio executivo para instalações: rasgos, chumbamentos e fixações"
+          ]
+        },
+        {
+          "uri": "https://example.org/sinapi-kg/resource/grupo_funcional/INHI/AR_CONDICIONADO_E_DRENAGEM_DE_CONDENSADO",
+          "label": [
+            "INHI - Ar-condicionado: tubulação frigorígena em cobre e drenagem de condensado"
+          ]
+        },
+        {
+          "uri": "https://example.org/sinapi-kg/resource/grupo_funcional/INHI/ENERGIA_SOLAR_PREDIAL",
+          "label": [
+            "INHI - Energia solar predial: sistemas fotovoltaicos e aquecimento solar"
+          ]
+        },
+        {
+          "uri": "https://example.org/sinapi-kg/resource/grupo_funcional/INHI/ESGOTO_AGUAS_PLUVIAIS_CAIXAS_ENTERRADAS_E_TRATAMENTO_LOCAL",
+          "label": [
+            "INHI - Esgoto sanitário, águas pluviais, caixas enterradas e tratamento local"
+          ]
+        },
+        {
+          "uri": "https://example.org/sinapi-kg/resource/grupo_funcional/INHI/GAS_COMBUSTIVEL_INCENDIO_E_GASES_MEDICINAIS",
+          "label": [
+            "INHI - Gás combustível, combate a incêndio e gases medicinais"
+          ]
+        }
+      ],
+      "publication_pair_matches": true
+    }
+  },
+  "chronology": [
+    {
+      "revision": "4d7721fd35efd2e9b76650467e6dcfde962a4ef1",
+      "author_date": "2026-06-19T00:45:26-03:00",
+      "evidence": "git log -S '1,227' e git show desse commit",
+      "observation": "Primeiro commit localizado nessa busca do artigo que troca a apresentação do grafo global por 3174/35/500/133/1227 no recorte INHI/INEL; texto diz valores usados por serviços nessas classes.",
+      "source": "HARTICLE_FIRST"
+    },
+    {
+      "revision": "058b19e8695cec8e49b74b401e05b93e5e1bec98",
+      "author_date": "2026-06-20T14:30:35-03:00",
+      "observation": "Commit graphdb updated with the normalized componentes; preserva o materializador histórico e o grafo com 307 grupos.",
+      "source": "HGRAPH"
+    },
+    {
+      "revision": "3ba9f08bff4e3360d278ee71c48af85b4673fea4",
+      "author_date": "2026-06-20T15:42:54-03:00",
+      "observation": "Artigo passa a 500 original component labels consolidated into 307 normalized component groups; TTL tem o mesmo SHA256 de HGRAPH.",
+      "source": "HARTICLE_NORMALIZED"
+    },
+    {
+      "revision": "38c2b0fd8abadff124f9351714afa0399f7d45fa",
+      "author_date": "2026-07-30T17:37:22-03:00",
+      "observation": "Git log do JSON-LD identifica exportação canônica posterior ao texto histórico; não confundir essa versão com evidência direta da população original.",
+      "source": "JSONLD"
+    }
+  ],
+  "source_code_anchors": [
+    {
+      "source": "HBUILDER",
+      "locator": "_add_attribute/_add_value, aproximadamente linhas 165–188",
+      "quote": "graph.add((value_uri, RDF.type, KG.ValorAtributo))",
+      "meaning": "Valor técnico é recurso tipado; grupo funcional é outro tipo de recurso."
+    },
+    {
+      "source": "HBUILDER",
+      "locator": "_emit_service, aproximadamente linhas 276–296",
+      "quote": "graph.add((servico_uri, KG.pertenceAGrupoFuncional, group_uri))",
+      "meaning": "Relação estrutural materializada separadamente dos predicados de atributo."
+    },
+    {
+      "source": "HBUILDER",
+      "locator": "_emit_component_normalization, linhas 531–571",
+      "quote": "graph.add((component_uri, KG.normalizadoComo, normalized_uri))",
+      "meaning": "Define os destinos contados como grupos normalizados."
+    },
+    {
+      "source": "HSTORE",
+      "locator": "STRUCTURAL_PREDICATES, linhas 17–45",
+      "quote": "\"pertenceAGrupoFuncional\",",
+      "meaning": "O material de implementação explicitamente exclui a relação de grupo funcional do universo técnico de atributos."
+    },
+    {
+      "source": "HGSTORE",
+      "locator": "get_component_attribute_combinations, linhas 408–455",
+      "quote": "kg:pertenceAGrupoFuncional",
+      "meaning": "A consulta histórica também a inclui na lista NOT IN dos predicados não técnicos."
+    },
+    {
+      "source": "ARTICLE",
+      "locator": "linha 85, sec:kg-construction",
+      "quote": "This scope comprises 3,174 SINAPI services, 35 technical documentation units, 307 normalized component groups, 133 attribute types, and 1,227 attribute values.",
+      "meaning": "Alegação preservada, não reescrita por este diagnóstico."
+    }
+  ],
+  "population_warning": {
+    "class_scope": [
+      3174,
+      35,
+      500,
+      307,
+      132,
+      1215
+    ],
+    "all_services_in_same_docs": [
+      3182,
+      35,
+      503,
+      307,
+      132,
+      1221
+    ],
+    "meaning": "Trocar serviço de classe INHI/INEL por serviço de qualquer classe nos mesmos documentos traz mais 8 serviços de INES/DROP. Não é outra forma equivalente de contar o mesmo recorte.",
+    "extra_services": [
+      {
+        "uri": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_CAIXAS_ENTERRADAS/101795",
+        "codes": [
+          "101795"
+        ],
+        "class": [
+          "INES"
+        ]
+      },
+      {
+        "uri": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_CAIXAS_ENTERRADAS/101796",
+        "codes": [
+          "101796"
+        ],
+        "class": [
+          "INES"
+        ]
+      },
+      {
+        "uri": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_CAIXAS_ENTERRADAS/101797",
+        "codes": [
+          "101797"
+        ],
+        "class": [
+          "INES"
+        ]
+      },
+      {
+        "uri": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_CAIXAS_ENTERRADAS/101800",
+        "codes": [
+          "101800"
+        ],
+        "class": [
+          "DROP"
+        ]
+      },
+      {
+        "uri": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_CAIXAS_ENTERRADAS/101801",
+        "codes": [
+          "101801"
+        ],
+        "class": [
+          "DROP"
+        ]
+      },
+      {
+        "uri": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_FOSSAS_E_SUMIDOUROS/101806",
+        "codes": [
+          "101806"
+        ],
+        "class": [
+          "DROP"
+        ]
+      },
+      {
+        "uri": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_FOSSAS_E_SUMIDOUROS/101807",
+        "codes": [
+          "101807"
+        ],
+        "class": [
+          "DROP"
+        ]
+      },
+      {
+        "uri": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_FOSSAS_E_SUMIDOUROS/101808",
+        "codes": [
+          "101808"
+        ],
+        "class": [
+          "DROP"
+        ]
+      }
+    ],
+    "global_possible_values": 2337,
+    "global_possible_values_meaning": "Os valores globais associados aos atributos possíveis dos componentes podem incluir serviços de outras classes; esse número do primeiro recálculo não equivale ao uso por S.",
+    "current_baseline_from_prior": {
+      "services": 3174,
+      "docs": 35,
+      "reachable_normalized": 306,
+      "class_associated_normalized": 308,
+      "technical_attributes": 132,
+      "technical_values": 1215,
+      "note": "Baseline registrado no parecer v1 anterior; não promovido a população histórica nem usado para corrigir o artigo."
+    }
+  },
+  "commands": [
+    {
+      "id": "COUNT_HISTORICAL_BASE",
+      "executed": true,
+      "exit_code": 0,
+      "command": ".venv/bin/python - <<'PY'\nimport subprocess,hashlib,json,time\nfrom rdflib import Graph,Namespace,Literal,RDF\nKG=Namespace('https://example.org/sinapi-kg/ontology/')\nRES=Namespace('https://example.org/sinapi-kg/resource/')\nrev='058b19e8695cec8e49b74b401e05b93e5e1bec98'\np='src/chain_kg/generated/sinapi_kg.ttl'\nraw=subprocess.check_output(['git','show',rev+':'+p])\ng=Graph().parse(data=raw.decode(),format='turtle')\ncls={RES['classe_sinapi/INHI'],RES['classe_sinapi/INEL']}\nscope={s for s in g.subjects(RDF.type,KG.ServicoSinapi) if set(g.objects(s,KG.pertenceAClasseSinapi))&cls or set(g.objects(s,KG.classeSinapiCodigo))&{Literal('INHI'),Literal('INEL')}}\ndef objs(ss,p): return {o for s in ss for o in g.objects(s,p)}\ndef typ(t):return set(g.subjects(RDF.type,KG[t]))\ncomponents=objs(scope,KG.COMPONENTE); normalized=objs(components,KG.normalizadoComo); docs=objs(scope,KG.pertenceAoCaderno)\nvaltyped=typ('ValorAtributo'); pairs={(p,o) for s in scope for p,o in g.predicate_objects(s) if o in valtyped}; attrs={p for p,o in pairs};vals={o for p,o in pairs}\nscoped={s for s in g.subjects(KG.pertenceAClasseSinapi,None) if set(g.objects(s,KG.pertenceAClasseSinapi))&cls}\nattrs_component=objs(components,KG.atributoPossivel);vals_attribute=objs(attrs_component,KG.valorPossivel)\nresult={'revision':rev,'path':p,'blob':subprocess.check_output(['git','rev-parse',rev+':'+p],text=True).strip(),'sha256':hashlib.sha256(raw).hexdigest(),'bytes':len(raw),'triples':len(g),'scope_direct_service':{'services':len(scope),'codes':len(objs(scope,KG.codigoSinapi)),'docs':len(docs),'original_components':len(components),'normalized_groups':len(normalized),'dynamic_predicates_to_typed_values':len(attrs),'typed_values':len(vals)},'class_association':{t:len(typ(t)&scoped) for t in ['ServicoSinapi','CadernoTecnico','Componente','NormalizedComponent']},'component_possible_attributes':len(attrs_component),'global_values_of_component_possible_attributes':len(vals_attribute),'global_typed':{t:len(typ(t)) for t in ['ServicoSinapi','CadernoTecnico','Componente','NormalizedComponent','Atributo','ValorAtributo']},'class_uris':[str(c) for c in cls], 'dynamic_predicates':[str(x) for x in sorted(attrs)]}\nprint(json.dumps(result,ensure_ascii=False))\nPY",
+      "result": "detailed_historical_normalized_recount"
+    },
+    {
+      "id": "COUNT_VARIANTS_AND_POPULATIONS",
+      "executed": true,
+      "exit_code": 0,
+      "command": ".venv/bin/python - <<'PY'\nimport subprocess,hashlib,json,datetime\nfrom rdflib import Graph,Namespace,Literal,RDF\nKG=Namespace('https://example.org/sinapi-kg/ontology/');RES=Namespace('https://example.org/sinapi-kg/resource/')\noutputs=[]\nfor rev,path in [('058b19e8695cec8e49b74b401e05b93e5e1bec98','src/chain_kg/generated/sinapi_kg.ttl'),('058b19e8695cec8e49b74b401e05b93e5e1bec98','src/chain_kg/generated/sinapi_kg.enriched.ttl'),('4d7721fd35efd2e9b76650467e6dcfde962a4ef1','src/chain_kg/generated/sinapi_kg.ttl')]:\n raw=subprocess.check_output(['git','show',rev+':'+path]);g=Graph().parse(data=raw.decode(),format='turtle')\n def typ(t):return set(g.subjects(RDF.type,KG[t]))\n def objs(ss,p):return {o for s in ss for o in g.objects(s,p)}\n vals=typ('ValorAtributo');properties=set(g.subjects(RDF.type,RDF.Property))\n def measure(ss):\n  comps=objs(ss,KG.COMPONENTE);pairs={(p,o) for s in ss for p,o in g.predicate_objects(s) if o in vals};dyn={(p,o) for s in ss for p,o in g.predicate_objects(s) if p in properties}\n  return {'services':len(ss),'docs':len(objs(ss,KG.pertenceAoCaderno)),'original_components':len(comps),'normalized':len(objs(comps,KG.normalizadoComo)),'attrs_to_typed_values':len({p for p,o in pairs}),'typed_values':len({o for p,o in pairs}),'declared_RDF_Property_preds':len({p for p,o in dyn}),'values_of_declared_preds':len({o for p,o in dyn}),'untyped_values_in_declared':sorted({str(o) for p,o in dyn if o not in vals})[:25]}\n services=typ('ServicoSinapi');sc={s for s in services if set(g.objects(s,KG.classeSinapiCodigo))&{Literal('INHI'),Literal('INEL')}};docs=objs(sc,KG.pertenceAoCaderno);groups=objs(sc,KG.pertenceAGrupoFuncional)\n bydoc={s for s in services if set(g.objects(s,KG.pertenceAoCaderno))&docs};bygroup={s for s in services if set(g.objects(s,KG.pertenceAGrupoFuncional))&groups}\n out={'path':path,'revision':rev,'sha256':hashlib.sha256(raw).hexdigest(),'blob':subprocess.check_output(['git','rev-parse',rev+':'+path],text=True).strip(),'triples':len(g),'by_class':measure(sc),'by_docs':measure(bydoc),'by_group':measure(bygroup),'extra_doc_services':[{'uri':str(s),'codes':[str(x) for x in g.objects(s,KG.codigoSinapi)],'class':[str(x) for x in g.objects(s,KG.classeSinapiCodigo)]}for s in sorted(bydoc-sc)][:25]}\n print(json.dumps(out,ensure_ascii=False),flush=True)\nPY",
+      "result": "historical_results"
+    },
+    {
+      "id": "COUNT_IMPLEMENTATION_AND_MIXED_RELATION",
+      "executed": true,
+      "exit_code": 0,
+      "command": ".venv/bin/python - <<'PY'\nimport subprocess,json,hashlib,ast\nfrom rdflib import Graph,Namespace,Literal,RDF,RDFS\nrev='058b19e8695cec8e49b74b401e05b93e5e1bec98';path='src/chain_kg/generated/sinapi_kg.ttl';KG=Namespace('https://example.org/sinapi-kg/ontology/')\nraw=subprocess.check_output(['git','show',rev+':'+path]);g=Graph().parse(data=raw.decode(),format='turtle')\nss={s for s in g.subjects(RDF.type,KG.ServicoSinapi) if set(g.objects(s,KG.classeSinapiCodigo)) & {Literal('INHI'),Literal('INEL')}}\nvalues=set(g.subjects(RDF.type,KG.ValorAtributo));pairs={(p,o)for s in ss for p,o in g.predicate_objects(s)if o in values}\ncode=subprocess.check_output(['git','show',rev+':src/chain_kg/kg_store.py'],text=True);tree=ast.parse(code);excluded=next(ast.literal_eval(n.value)for n in tree.body if isinstance(n,ast.Assign)and any(isinstance(t,ast.Name)and t.id=='STRUCTURAL_PREDICATES'for t in n.targets))\nselected={(p,o)for s in ss for p,o in g.predicate_objects(s)if str(p).startswith(str(KG))and str(p)[len(str(KG)):]not in excluded}\nmetadata=[]\nfor p in sorted({p for s in ss for p,o in g.predicate_objects(s)}-{p for p,o in pairs}):\n os={o for s in ss for o in g.objects(s,p)};metadata.append({'predicate':str(p),'distinct_objects':len(os),'types':sorted({type(o).__name__ for o in os})})\nfgpairs={(KG.pertenceAGrupoFuncional,o)for s in ss for o in g.objects(s,KG.pertenceAGrupoFuncional)};combined=pairs|fgpairs\nprint(json.dumps({'revision':rev,'path':path,'graph_sha256':hashlib.sha256(raw).hexdigest(),'store_sha256':hashlib.sha256(code.encode()).hexdigest(),'structural_predicates':sorted(excluded),'exact_store_exclusion':{'predicates':len({p for p,o in selected}),'values':len({o for p,o in selected}),'all_objects_are_typed_attr_values':all(o in values for p,o in selected)},'metadata':metadata,'plus_functional_group_relation':{'predicates':len({p for p,o in combined}),'distinct_objects':len({o for p,o in combined}),'group_uris':[str(o)for p,o in sorted(fgpairs)],'group_labels':[{ 'uri':str(o),'label':[str(l)for l in g.objects(o,RDFS.label)]}for p,o in sorted(fgpairs)],'publication_pair_matches':len({p for p,o in combined})==133 and len({o for p,o in combined})==1227}},ensure_ascii=False))\nPY",
+      "result": "mixed_relation_probe"
+    },
+    {
+      "id": "FREEZE_SOURCES",
+      "executed": true,
+      "exit_code": 0,
+      "command": ".venv/bin/python - <<'PY'\nimport subprocess,hashlib,json,sys,datetime\nfrom pathlib import Path\nhistorical=[('HGRAPH','058b19e8695cec8e49b74b401e05b93e5e1bec98','src/chain_kg/generated/sinapi_kg.ttl'),('HENRICH','058b19e8695cec8e49b74b401e05b93e5e1bec98','src/chain_kg/generated/sinapi_kg.enriched.ttl'),('HGRAPH_EARLY','4d7721fd35efd2e9b76650467e6dcfde962a4ef1','src/chain_kg/generated/sinapi_kg.ttl'),('HBUILDER','058b19e8695cec8e49b74b401e05b93e5e1bec98','src/chain_kg/kg_builder.py'),('HSTORE','058b19e8695cec8e49b74b401e05b93e5e1bec98','src/chain_kg/kg_store.py'),('HGSTORE','4d7721fd35efd2e9b76650467e6dcfde962a4ef1','src/chain_kg/graphdb_store.py'),('HARTICLE_FIRST','4d7721fd35efd2e9b76650467e6dcfde962a4ef1','artefatos-artigo/template-latex/sbc-template.tex'),('HARTICLE_NORMALIZED','3ba9f08bff4e3360d278ee71c48af85b4673fea4','artefatos-artigo/template-latex/sbc-template.tex')]\nfiles=[]\nfor ident,rev,path in historical:\n data=subprocess.check_output(['git','show',rev+':'+path]);files.append({'id':ident,'kind':'git_blob','revision':rev,'path':path,'blob_oid':subprocess.check_output(['git','rev-parse',rev+':'+path],text=True).strip(),'sha256':hashlib.sha256(data).hexdigest(),'bytes':len(data)})\nfor ident,path in [('ARTICLE','artefatos-artigo/template-latex/sbc-template.tex'),('JSONLD','src/sinapi_graphdb/data/sinapi_kg.jsonld'),('TTL','src/sinapi_graphdb/kg/sinapi_kg.ttl'),('BUILDER_CURRENT','src/sinapi_graphdb/scripts/kg_builder.py'),('ROUNDTRIP_CURRENT','src/sinapi_graphdb/scripts/validate_roundtrip.py'),('PRIOR','apresentacoes/eniac-html/planejamento/revisao-semantica-01-16-v1.json'),('PROFILE','perfil-escrita.json'),('CRITERIA_HTML','.agents/skills/create-html-slides/references/review-criteria.json'),('SKILL_SCIENTIFIC','.agents/skills/write-scientific-text/SKILL.md'),('CRITERIA_SCIENTIFIC','.agents/skills/write-scientific-text/references/criteria.json')]:\n data=Path(path).read_bytes();files.append({'id':ident,'kind':'working_file','path':path,'sha256':hashlib.sha256(data).hexdigest(),'bytes':len(data)})\nprint(json.dumps({'consulted_at':datetime.datetime.now(datetime.timezone.utc).isoformat(),'head':subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),'python':sys.version,'sources':files},ensure_ascii=False))\nPY",
+      "result": "sources/environment/freeze"
+    },
+    {
+      "id": "LOCATE_307_ARTICLE",
+      "executed": true,
+      "exit_code": 0,
+      "command": "git log --all --format='%H %aI %s' -S '307 normalized' -- artefatos-artigo",
+      "result": "Localizados 3ba9f08bff4e3360d278ee71c48af85b4673fea4 e 94166bcc8d5f30018baa776fafa9a4c832d161e3."
+    },
+    {
+      "id": "LOCATE_1227_ARTICLE",
+      "executed": true,
+      "exit_code": 0,
+      "command": "git log --all --format='%H %aI %s' -S '1,227' -- artefatos-artigo",
+      "result": "Localizados 4d7721fd35efd2e9b76650467e6dcfde962a4ef1, 5900f89a4e4ac511d4e874bb74d860b6072b3082 e 94166bcc8d5f30018baa776fafa9a4c832d161e3."
+    },
+    {
+      "id": "CHECK_SAME_BYTES_NEXT_ARTICLE_COMMIT",
+      "executed": true,
+      "exit_code": 0,
+      "command": "git show 3ba9f08bff4e3360d278ee71c48af85b4673fea4:src/chain_kg/generated/sinapi_kg.ttl | sha256sum",
+      "result": "87cb0002edf451ffaa69c608656b7bcb2200b61764cbd176a9fd1c0ea663903d"
+    },
+    {
+      "id": "LOOK_FOR_HISTORICAL_COUNTER",
+      "executed": true,
+      "exit_code": 0,
+      "command": "git grep -n -E '3174|1227|307|COUNT\\(|COUNT \\(|count.*[Aa]ttr|[Aa]ttr.*count|graph_metrics|normalized_component_count' 058b19e8695cec8e49b74b401e05b93e5e1bec98 -- 'src/chain_kg/*.py' 'src/sinapi_graphdb/*.py' 'src/taxonomy/*.py' 'data/component_normalization/*.json' | head -n 90",
+      "result": "Saída consultada trouxe COUNT(DISTINCT ?matchedAttrPredForScore), inspector de combinações e metadata.attributes_count; não foi encontrado nessa busca o comando gerador dos totais publicados.",
+      "limitation": "Busca delimitada por caminhos/padrões; resultado negativo não demonstra inexistência universal de um script."
+    }
+  ],
+  "execution_notes": [
+    {
+      "kind": "terminated_own_computation",
+      "reason": "Uma primeira versão da checagem de variantes recalculava os grupos dentro da iteração de todos os serviços. O processo desta tarefa foi encerrado explicitamente (PID 534121; exit 143); nenhum dado original foi alterado. O comando corrigido pré-computa os grupos e terminou com exit 0.",
+      "discarded": true
+    },
+    {
+      "kind": "syntax_error",
+      "reason": "Primeira tentativa do probe de metadados tinha __name__for sem espaço e terminou com SyntaxError. Foi corrigida antes da execução; somente o resultado do comando corrigido é evidência.",
+      "discarded": true
+    }
+  ],
+  "workflow": {
+    "contract": "DONE",
+    "draft_under_review": "DONE",
+    "initial_review": "DONE",
+    "bounded_source_search": "DONE",
+    "source_validation": "UNKNOWN para convenção original 133/1227 e vínculo da importação experimental",
+    "final_review": "NOT_APPROVED",
+    "gate": "Não executado como aprovação; escopo diagnóstico e pendências explícitas."
+  },
+  "stop_rule": {
+    "applied": true,
+    "reason": "Após encontrar três blobs relevantes, reproduzir três totais, comparar os recortes documentais e confrontar a lista real de exclusão estrutural, a contagem mista é apenas hipótese. Não houve repetição indefinida, busca externa ou alteração para forçar correspondência. Interrompida a investigação antes de tratar a hipótese como fato.",
+    "remaining_evidence_needed": [
+      "Comando/consulta/caderno de estatística que efetivamente gerou 133 e 1227, ou recibo histórico da convenção usada.",
+      "Quando exigido para reprodução estrita do experimento, recibo/hash do snapshot importado e servido pelo GraphDB."
+    ]
+  },
+  "handoff": {
+    "decision": "Manter os números publicados e a qualificação de publicação; não substituir por dados atuais nem aprovar C04 integral por coincidência numérica. A integração decide se acrescenta ressalva sobre não reconciliação das duas categorias.",
+    "no_user_download_requested": true,
+    "no_external_queries": true,
+    "no_originals_modified": true,
+    "no_git_mutation": true,
+    "prior_v1_not_overwritten": true
+  }
+}

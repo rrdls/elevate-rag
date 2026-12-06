@@ -1,0 +1,783 @@
+{
+  "status": "BYTE_REGRESSION_VERIFIED_NOT_SCIENTIFIC_APPROVAL",
+  "historical_revision": "931e167aa5c122c7984df4cee6f76aecfadca0e1",
+  "images_total": 92,
+  "identical_images": 90,
+  "changed_images": [
+    {
+      "id": 15,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-15.png",
+      "before_sha256": "77ec30f79743d3fd0a423f7a376989486d88543a8def1948cc87ba9705de8ade",
+      "after_sha256": "2ad2f3365879d7cea776d2d2b90f6cbcfdfede7b5fad8095b11868c06f69ca8b",
+      "byte_equal": false
+    },
+    {
+      "id": 15,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-15.png",
+      "before_sha256": "ef4152fb78c9a570b04614c093c7ccbe854d51ac9328d7b5173202ade68f1adc",
+      "after_sha256": "37670a022c3f7d7a695d76c2566434d7b9e8975546db5f61b8e7f4701e1708a2",
+      "byte_equal": false
+    }
+  ],
+  "all_images": [
+    {
+      "id": 1,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-01.png",
+      "before_sha256": "0176f9ed838bb46e2241410f2f006a069c10baa44ed55857a11ff6a07916aa32",
+      "after_sha256": "0176f9ed838bb46e2241410f2f006a069c10baa44ed55857a11ff6a07916aa32",
+      "byte_equal": true
+    },
+    {
+      "id": 2,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-02.png",
+      "before_sha256": "b3dcbf0499cd485f50b9a99618c3324b1b3c56140219477c76fea261670962a7",
+      "after_sha256": "b3dcbf0499cd485f50b9a99618c3324b1b3c56140219477c76fea261670962a7",
+      "byte_equal": true
+    },
+    {
+      "id": 3,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-03.png",
+      "before_sha256": "d188e20c5872753b43320c8bee5498c4ceb794172b757ac6471df575157fbdda",
+      "after_sha256": "d188e20c5872753b43320c8bee5498c4ceb794172b757ac6471df575157fbdda",
+      "byte_equal": true
+    },
+    {
+      "id": 4,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-04.png",
+      "before_sha256": "6ca326670581e546b4ff5ba6e3ace935f60dfd1b02b4dcc75a9205a75e3670eb",
+      "after_sha256": "6ca326670581e546b4ff5ba6e3ace935f60dfd1b02b4dcc75a9205a75e3670eb",
+      "byte_equal": true
+    },
+    {
+      "id": 5,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-05.png",
+      "before_sha256": "8f8cb334222c3f33a83c22d9fdc374d0b73744751842fbe610eaf91689333f11",
+      "after_sha256": "8f8cb334222c3f33a83c22d9fdc374d0b73744751842fbe610eaf91689333f11",
+      "byte_equal": true
+    },
+    {
+      "id": 6,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-06.png",
+      "before_sha256": "dff118493ead87d44332e6a324326dcbb7bd846dc6b59bf52cc456663d421ec6",
+      "after_sha256": "dff118493ead87d44332e6a324326dcbb7bd846dc6b59bf52cc456663d421ec6",
+      "byte_equal": true
+    },
+    {
+      "id": 7,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-07.png",
+      "before_sha256": "9e57c8eaa8632e087ee12a503a91ba7d7ca58c3b7a32db835c201ddc45ecfefc",
+      "after_sha256": "9e57c8eaa8632e087ee12a503a91ba7d7ca58c3b7a32db835c201ddc45ecfefc",
+      "byte_equal": true
+    },
+    {
+      "id": 8,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-08.png",
+      "before_sha256": "f965e6f7f5744d89ea776ed2f441868a884b478f016c2c3369bc3426b5719829",
+      "after_sha256": "f965e6f7f5744d89ea776ed2f441868a884b478f016c2c3369bc3426b5719829",
+      "byte_equal": true
+    },
+    {
+      "id": 9,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-09.png",
+      "before_sha256": "ec25047acb0e966f8d60e166b108c875953e29a64d54b1139fcc84b1dfc4df03",
+      "after_sha256": "ec25047acb0e966f8d60e166b108c875953e29a64d54b1139fcc84b1dfc4df03",
+      "byte_equal": true
+    },
+    {
+      "id": 10,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-10.png",
+      "before_sha256": "c579bd535cbca9d54b5dc7e2eb80c0bfc9247d0a81097d1990970ed68d8ff9ce",
+      "after_sha256": "c579bd535cbca9d54b5dc7e2eb80c0bfc9247d0a81097d1990970ed68d8ff9ce",
+      "byte_equal": true
+    },
+    {
+      "id": 11,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-11.png",
+      "before_sha256": "f0643f8bf6d7d7031017c9fc7f2baefa28a48f7f9ea208d557217c0eb40b25b0",
+      "after_sha256": "f0643f8bf6d7d7031017c9fc7f2baefa28a48f7f9ea208d557217c0eb40b25b0",
+      "byte_equal": true
+    },
+    {
+      "id": 12,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-12.png",
+      "before_sha256": "fd1781f270cb7a1cfa7040faecfc8f37903e68e56f5b0b619ba66e4724f71f66",
+      "after_sha256": "fd1781f270cb7a1cfa7040faecfc8f37903e68e56f5b0b619ba66e4724f71f66",
+      "byte_equal": true
+    },
+    {
+      "id": 13,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-13.png",
+      "before_sha256": "3850ede05158b13e611484c982cd3d00a6f613ee53a5fc35fb3234f192a61beb",
+      "after_sha256": "3850ede05158b13e611484c982cd3d00a6f613ee53a5fc35fb3234f192a61beb",
+      "byte_equal": true
+    },
+    {
+      "id": 14,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-14.png",
+      "before_sha256": "8ac914fe6032e56209134fd55476a5e10fd3dbacc11120ed67ec9881ff1746b7",
+      "after_sha256": "8ac914fe6032e56209134fd55476a5e10fd3dbacc11120ed67ec9881ff1746b7",
+      "byte_equal": true
+    },
+    {
+      "id": 15,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-15.png",
+      "before_sha256": "77ec30f79743d3fd0a423f7a376989486d88543a8def1948cc87ba9705de8ade",
+      "after_sha256": "2ad2f3365879d7cea776d2d2b90f6cbcfdfede7b5fad8095b11868c06f69ca8b",
+      "byte_equal": false
+    },
+    {
+      "id": 16,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-16.png",
+      "before_sha256": "fbf70c02c2de1664aaf86ec92ab33068d40c07bf46d1ef1e346497f3605830ee",
+      "after_sha256": "fbf70c02c2de1664aaf86ec92ab33068d40c07bf46d1ef1e346497f3605830ee",
+      "byte_equal": true
+    },
+    {
+      "id": 17,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-17.png",
+      "before_sha256": "d27d6ec5f8047424103e0bbd0bdad4f4dfd5ecb40468b681e9727018260aa43f",
+      "after_sha256": "d27d6ec5f8047424103e0bbd0bdad4f4dfd5ecb40468b681e9727018260aa43f",
+      "byte_equal": true
+    },
+    {
+      "id": 18,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-18.png",
+      "before_sha256": "26cb4cad1eea957bc950e9e95720326e75f0663a995bbd6da36ab3826bd14681",
+      "after_sha256": "26cb4cad1eea957bc950e9e95720326e75f0663a995bbd6da36ab3826bd14681",
+      "byte_equal": true
+    },
+    {
+      "id": 19,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-19.png",
+      "before_sha256": "ce65e6b7d8f62d9b2e17873d47a0c3bad6e4c8542e7e7f2a620e369b244531cf",
+      "after_sha256": "ce65e6b7d8f62d9b2e17873d47a0c3bad6e4c8542e7e7f2a620e369b244531cf",
+      "byte_equal": true
+    },
+    {
+      "id": 20,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-20.png",
+      "before_sha256": "4a080918ee349a6e028823cca0482e8a079edd5e88ee55287fd32adbd4788e7b",
+      "after_sha256": "4a080918ee349a6e028823cca0482e8a079edd5e88ee55287fd32adbd4788e7b",
+      "byte_equal": true
+    },
+    {
+      "id": 21,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-21.png",
+      "before_sha256": "956f5a1c3940d3418ac65bcb5de2d3b16fa6cace9bcfeb5119772e42c493be08",
+      "after_sha256": "956f5a1c3940d3418ac65bcb5de2d3b16fa6cace9bcfeb5119772e42c493be08",
+      "byte_equal": true
+    },
+    {
+      "id": 22,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-22.png",
+      "before_sha256": "48064787c9c43930d124051576acdefc64212d0c0a22a83bb0d51c0ba658bb6f",
+      "after_sha256": "48064787c9c43930d124051576acdefc64212d0c0a22a83bb0d51c0ba658bb6f",
+      "byte_equal": true
+    },
+    {
+      "id": 23,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-23.png",
+      "before_sha256": "244988ded15428614ae12e92aa7a9e2c6f8515e06e9bbe66a7d5df8da18b7e7b",
+      "after_sha256": "244988ded15428614ae12e92aa7a9e2c6f8515e06e9bbe66a7d5df8da18b7e7b",
+      "byte_equal": true
+    },
+    {
+      "id": 24,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-24.png",
+      "before_sha256": "17fa9282e0588e5b71148d595945eabedd3e4230ada7605884128951101160d9",
+      "after_sha256": "17fa9282e0588e5b71148d595945eabedd3e4230ada7605884128951101160d9",
+      "byte_equal": true
+    },
+    {
+      "id": 25,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-25.png",
+      "before_sha256": "8699930f6ce1372464dc731e49010c8a28a2062eb4ad31b5e763aa6f31d6afd9",
+      "after_sha256": "8699930f6ce1372464dc731e49010c8a28a2062eb4ad31b5e763aa6f31d6afd9",
+      "byte_equal": true
+    },
+    {
+      "id": 26,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-26.png",
+      "before_sha256": "67989b55ff0abd9b511e316a9561ee2593a595adb85f803b5d889528d5e22d6b",
+      "after_sha256": "67989b55ff0abd9b511e316a9561ee2593a595adb85f803b5d889528d5e22d6b",
+      "byte_equal": true
+    },
+    {
+      "id": 27,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-27.png",
+      "before_sha256": "42a31215af8e9b9233bc2f763cdbf242e0741fd621af5829158ad462ebbe6762",
+      "after_sha256": "42a31215af8e9b9233bc2f763cdbf242e0741fd621af5829158ad462ebbe6762",
+      "byte_equal": true
+    },
+    {
+      "id": 28,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-28.png",
+      "before_sha256": "dccf4209d97f70f18eb7f79f71547151123d6d946b7599c0957424e3174c4c54",
+      "after_sha256": "dccf4209d97f70f18eb7f79f71547151123d6d946b7599c0957424e3174c4c54",
+      "byte_equal": true
+    },
+    {
+      "id": 29,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-29.png",
+      "before_sha256": "27915f676c564f74bd7f9229796517f11a0444e30f675e1361d7704752319601",
+      "after_sha256": "27915f676c564f74bd7f9229796517f11a0444e30f675e1361d7704752319601",
+      "byte_equal": true
+    },
+    {
+      "id": 30,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-30.png",
+      "before_sha256": "57e13ababe5d819aed2d17bb6e94d5923bb4556cf2e0710073a84668d2a25d64",
+      "after_sha256": "57e13ababe5d819aed2d17bb6e94d5923bb4556cf2e0710073a84668d2a25d64",
+      "byte_equal": true
+    },
+    {
+      "id": 31,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-31.png",
+      "before_sha256": "e4ae3c12f315ed7ff409c0873d101e590352b413d3b45b5e27a8dc34f5a070a7",
+      "after_sha256": "e4ae3c12f315ed7ff409c0873d101e590352b413d3b45b5e27a8dc34f5a070a7",
+      "byte_equal": true
+    },
+    {
+      "id": 32,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-32.png",
+      "before_sha256": "6f4dbcf0f1350f6bf79f62b214d755748c277e196faa8cb99e5d2ec9d2708f4e",
+      "after_sha256": "6f4dbcf0f1350f6bf79f62b214d755748c277e196faa8cb99e5d2ec9d2708f4e",
+      "byte_equal": true
+    },
+    {
+      "id": 33,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-33.png",
+      "before_sha256": "96a71c53b73184bd311406c5ef7154e28af7aa0354c123ee310af0419d42bdf0",
+      "after_sha256": "96a71c53b73184bd311406c5ef7154e28af7aa0354c123ee310af0419d42bdf0",
+      "byte_equal": true
+    },
+    {
+      "id": 34,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-34.png",
+      "before_sha256": "661cff052be356f05153371a7ac67378a9e6b53ef5300d9a10a89869b6b72c02",
+      "after_sha256": "661cff052be356f05153371a7ac67378a9e6b53ef5300d9a10a89869b6b72c02",
+      "byte_equal": true
+    },
+    {
+      "id": 35,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-35.png",
+      "before_sha256": "14be89cda8372eb4d440677702d6d10417b90978a26983ea95a4abcda4b9bdfe",
+      "after_sha256": "14be89cda8372eb4d440677702d6d10417b90978a26983ea95a4abcda4b9bdfe",
+      "byte_equal": true
+    },
+    {
+      "id": 36,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-36.png",
+      "before_sha256": "2a19a8d3a9e78b19581f9e07be404bf7b3160dfe2ed06cd7f75a404c4772ed39",
+      "after_sha256": "2a19a8d3a9e78b19581f9e07be404bf7b3160dfe2ed06cd7f75a404c4772ed39",
+      "byte_equal": true
+    },
+    {
+      "id": 37,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-37.png",
+      "before_sha256": "1c3a6d7306c14ac5c517ecd183ae808d2eb2feba8a262903f6e5cceb39da75f9",
+      "after_sha256": "1c3a6d7306c14ac5c517ecd183ae808d2eb2feba8a262903f6e5cceb39da75f9",
+      "byte_equal": true
+    },
+    {
+      "id": 38,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-38.png",
+      "before_sha256": "fc5f834d7ce16a2ab829ff7cab60082d7673823cd36ec87cd13c411758ada543",
+      "after_sha256": "fc5f834d7ce16a2ab829ff7cab60082d7673823cd36ec87cd13c411758ada543",
+      "byte_equal": true
+    },
+    {
+      "id": 39,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-39.png",
+      "before_sha256": "69ccdcf31f75030183180f52d8a684c704ffba6d7f7f0a99571a35119b96e5f1",
+      "after_sha256": "69ccdcf31f75030183180f52d8a684c704ffba6d7f7f0a99571a35119b96e5f1",
+      "byte_equal": true
+    },
+    {
+      "id": 40,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-40.png",
+      "before_sha256": "3a47f1cf2560d74bc0e4ca20636f800b6026d0481e464f4cce4b7cca9c2dbfdb",
+      "after_sha256": "3a47f1cf2560d74bc0e4ca20636f800b6026d0481e464f4cce4b7cca9c2dbfdb",
+      "byte_equal": true
+    },
+    {
+      "id": 41,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-41.png",
+      "before_sha256": "b35a0473a17294eaad09af993d9e318b54662dcca0505307ed5131863ba80243",
+      "after_sha256": "b35a0473a17294eaad09af993d9e318b54662dcca0505307ed5131863ba80243",
+      "byte_equal": true
+    },
+    {
+      "id": 42,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-42.png",
+      "before_sha256": "0176f9ed838bb46e2241410f2f006a069c10baa44ed55857a11ff6a07916aa32",
+      "after_sha256": "0176f9ed838bb46e2241410f2f006a069c10baa44ed55857a11ff6a07916aa32",
+      "byte_equal": true
+    },
+    {
+      "id": 43,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-43.png",
+      "before_sha256": "fd6ad87a1d1b6c7b65a849088839b77cbbb4ea3bcdf4cca203e8677750e39c37",
+      "after_sha256": "fd6ad87a1d1b6c7b65a849088839b77cbbb4ea3bcdf4cca203e8677750e39c37",
+      "byte_equal": true
+    },
+    {
+      "id": 44,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-44.png",
+      "before_sha256": "2c27b6575394f67d9188bc25ce6bb153c0c4e4195ce980cd247b32147fb9c511",
+      "after_sha256": "2c27b6575394f67d9188bc25ce6bb153c0c4e4195ce980cd247b32147fb9c511",
+      "byte_equal": true
+    },
+    {
+      "id": 45,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-45.png",
+      "before_sha256": "cafab9b01094e998101e35702bc617e597fff4531d688eab3c803cd364d62bc3",
+      "after_sha256": "cafab9b01094e998101e35702bc617e597fff4531d688eab3c803cd364d62bc3",
+      "byte_equal": true
+    },
+    {
+      "id": 46,
+      "media": "render",
+      "path": "apresentacoes/eniac-html/validacao/render/slide-46.png",
+      "before_sha256": "4b5220865f1053b6aac8665f7e9e88bf6f0ff92cce5a4bc5eac7f5be423cdbc6",
+      "after_sha256": "4b5220865f1053b6aac8665f7e9e88bf6f0ff92cce5a4bc5eac7f5be423cdbc6",
+      "byte_equal": true
+    },
+    {
+      "id": 1,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-01.png",
+      "before_sha256": "6b039198a9282772b3a8ab0aec823054e523eb338301582a3bfb0c81f695db49",
+      "after_sha256": "6b039198a9282772b3a8ab0aec823054e523eb338301582a3bfb0c81f695db49",
+      "byte_equal": true
+    },
+    {
+      "id": 2,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-02.png",
+      "before_sha256": "8f402645e41b277b65877ca218c52f3ade152a9714a8733c108dc0ca1e065df2",
+      "after_sha256": "8f402645e41b277b65877ca218c52f3ade152a9714a8733c108dc0ca1e065df2",
+      "byte_equal": true
+    },
+    {
+      "id": 3,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-03.png",
+      "before_sha256": "c52aa41380bdebd7106a5e90f7fba1631d4c7d971c2f7d4f34d3cb94c7082f26",
+      "after_sha256": "c52aa41380bdebd7106a5e90f7fba1631d4c7d971c2f7d4f34d3cb94c7082f26",
+      "byte_equal": true
+    },
+    {
+      "id": 4,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-04.png",
+      "before_sha256": "b3273ecad42f02e7c6df4d15c2ad1ae1e3e8e24f8d75ea2b4a6d1b1af8739dea",
+      "after_sha256": "b3273ecad42f02e7c6df4d15c2ad1ae1e3e8e24f8d75ea2b4a6d1b1af8739dea",
+      "byte_equal": true
+    },
+    {
+      "id": 5,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-05.png",
+      "before_sha256": "1ca65af3b85e224e75aa56a6f334106b0cd225b7e140d7c719e3f65a85053424",
+      "after_sha256": "1ca65af3b85e224e75aa56a6f334106b0cd225b7e140d7c719e3f65a85053424",
+      "byte_equal": true
+    },
+    {
+      "id": 6,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-06.png",
+      "before_sha256": "ec93aa34e8eec79a1667b59819bb56cf19113d4f97ec050913d668c4261312c6",
+      "after_sha256": "ec93aa34e8eec79a1667b59819bb56cf19113d4f97ec050913d668c4261312c6",
+      "byte_equal": true
+    },
+    {
+      "id": 7,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-07.png",
+      "before_sha256": "14a69131a8c775eddc6a111f1157b7f2823a5d12d263f302b4461cb232d59489",
+      "after_sha256": "14a69131a8c775eddc6a111f1157b7f2823a5d12d263f302b4461cb232d59489",
+      "byte_equal": true
+    },
+    {
+      "id": 8,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-08.png",
+      "before_sha256": "6d51362c7ded6fbcc77dbe0111522831cd1f788b60d1180821a450ee20674e49",
+      "after_sha256": "6d51362c7ded6fbcc77dbe0111522831cd1f788b60d1180821a450ee20674e49",
+      "byte_equal": true
+    },
+    {
+      "id": 9,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-09.png",
+      "before_sha256": "c65db7d48befe56ed491caf71a3558a1bf31c6c7a6bfd3afc34420b945d6d657",
+      "after_sha256": "c65db7d48befe56ed491caf71a3558a1bf31c6c7a6bfd3afc34420b945d6d657",
+      "byte_equal": true
+    },
+    {
+      "id": 10,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-10.png",
+      "before_sha256": "0d5eb56e086b482098b7964f2b52ca97e2047184c4e90131609343aa1c3e6af5",
+      "after_sha256": "0d5eb56e086b482098b7964f2b52ca97e2047184c4e90131609343aa1c3e6af5",
+      "byte_equal": true
+    },
+    {
+      "id": 11,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-11.png",
+      "before_sha256": "768fc722d17309dc4c0c8279c06be4ea6b3dc654e7ceb43c584f0a0243088a9d",
+      "after_sha256": "768fc722d17309dc4c0c8279c06be4ea6b3dc654e7ceb43c584f0a0243088a9d",
+      "byte_equal": true
+    },
+    {
+      "id": 12,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-12.png",
+      "before_sha256": "0d4549cae8ef857d0bd05a9c3bd9158c87260e3c3caa11bc053a95180788d31c",
+      "after_sha256": "0d4549cae8ef857d0bd05a9c3bd9158c87260e3c3caa11bc053a95180788d31c",
+      "byte_equal": true
+    },
+    {
+      "id": 13,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-13.png",
+      "before_sha256": "679bdc593d0f359c3cce395a3136b188255ee666482dd36669d75f780d98651a",
+      "after_sha256": "679bdc593d0f359c3cce395a3136b188255ee666482dd36669d75f780d98651a",
+      "byte_equal": true
+    },
+    {
+      "id": 14,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-14.png",
+      "before_sha256": "8d3f6110772fd622f86c40f4250f1360b31ba15d963aff8c674b0cb0834302e5",
+      "after_sha256": "8d3f6110772fd622f86c40f4250f1360b31ba15d963aff8c674b0cb0834302e5",
+      "byte_equal": true
+    },
+    {
+      "id": 15,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-15.png",
+      "before_sha256": "ef4152fb78c9a570b04614c093c7ccbe854d51ac9328d7b5173202ade68f1adc",
+      "after_sha256": "37670a022c3f7d7a695d76c2566434d7b9e8975546db5f61b8e7f4701e1708a2",
+      "byte_equal": false
+    },
+    {
+      "id": 16,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-16.png",
+      "before_sha256": "3d4a343cee2e04dc413116aa4d55af6557b9b22905b750f7d9d60615cdcdccd7",
+      "after_sha256": "3d4a343cee2e04dc413116aa4d55af6557b9b22905b750f7d9d60615cdcdccd7",
+      "byte_equal": true
+    },
+    {
+      "id": 17,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-17.png",
+      "before_sha256": "73faea0dbde72344f920dcafd79ece7a02632f286b2204b0296ae9b2003eed3f",
+      "after_sha256": "73faea0dbde72344f920dcafd79ece7a02632f286b2204b0296ae9b2003eed3f",
+      "byte_equal": true
+    },
+    {
+      "id": 18,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-18.png",
+      "before_sha256": "b0033d96d062642f7386a0390bdf19bafd8e70798776219cbec0a47a8e0834ed",
+      "after_sha256": "b0033d96d062642f7386a0390bdf19bafd8e70798776219cbec0a47a8e0834ed",
+      "byte_equal": true
+    },
+    {
+      "id": 19,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-19.png",
+      "before_sha256": "2833fd77fe65cc2039659eeac40044e05dfa154032d8e467f8c4a8ab3bcc420c",
+      "after_sha256": "2833fd77fe65cc2039659eeac40044e05dfa154032d8e467f8c4a8ab3bcc420c",
+      "byte_equal": true
+    },
+    {
+      "id": 20,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-20.png",
+      "before_sha256": "1689df0004c70bd317ca3c768dbf62bb57aa9f8e1af7329dea8beb7404443f25",
+      "after_sha256": "1689df0004c70bd317ca3c768dbf62bb57aa9f8e1af7329dea8beb7404443f25",
+      "byte_equal": true
+    },
+    {
+      "id": 21,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-21.png",
+      "before_sha256": "d4a1e954f18b0efb52c0791634ce2f70f4403fabdb37623ff10c26d78a4f2dc1",
+      "after_sha256": "d4a1e954f18b0efb52c0791634ce2f70f4403fabdb37623ff10c26d78a4f2dc1",
+      "byte_equal": true
+    },
+    {
+      "id": 22,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-22.png",
+      "before_sha256": "96dd11d2be9f9d1557f2501daaf4595d063bae9f16d4747cb417aee2cae06ab6",
+      "after_sha256": "96dd11d2be9f9d1557f2501daaf4595d063bae9f16d4747cb417aee2cae06ab6",
+      "byte_equal": true
+    },
+    {
+      "id": 23,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-23.png",
+      "before_sha256": "fc94a03e34a6d1846778351138610bdbc6820526a197438c15f38d1f9a1b7d3a",
+      "after_sha256": "fc94a03e34a6d1846778351138610bdbc6820526a197438c15f38d1f9a1b7d3a",
+      "byte_equal": true
+    },
+    {
+      "id": 24,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-24.png",
+      "before_sha256": "70a0ae97e518080263d41d7337d695a75af931df9f6c202477d26cbd4007445d",
+      "after_sha256": "70a0ae97e518080263d41d7337d695a75af931df9f6c202477d26cbd4007445d",
+      "byte_equal": true
+    },
+    {
+      "id": 25,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-25.png",
+      "before_sha256": "88992ab5ab4006fd5d9182c18c801b0967e121db541cbfc64e3b557e9019b2fc",
+      "after_sha256": "88992ab5ab4006fd5d9182c18c801b0967e121db541cbfc64e3b557e9019b2fc",
+      "byte_equal": true
+    },
+    {
+      "id": 26,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-26.png",
+      "before_sha256": "1547082657bc3f1b3aa950ca2878e36a26e175fc8325aab9f024a089b74bc78c",
+      "after_sha256": "1547082657bc3f1b3aa950ca2878e36a26e175fc8325aab9f024a089b74bc78c",
+      "byte_equal": true
+    },
+    {
+      "id": 27,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-27.png",
+      "before_sha256": "35c0f64fe22670165636a504a562027513a75046ef900cc3af1d1e343c8516b7",
+      "after_sha256": "35c0f64fe22670165636a504a562027513a75046ef900cc3af1d1e343c8516b7",
+      "byte_equal": true
+    },
+    {
+      "id": 28,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-28.png",
+      "before_sha256": "e61a0e86217c858246f6c10f57aa5a28e8283cb212e6aee13e77b6a32874efb6",
+      "after_sha256": "e61a0e86217c858246f6c10f57aa5a28e8283cb212e6aee13e77b6a32874efb6",
+      "byte_equal": true
+    },
+    {
+      "id": 29,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-29.png",
+      "before_sha256": "9ce92934a1110c64c0ae079b7c9acf677d52bd27f53420cb4f3894cc8cacb408",
+      "after_sha256": "9ce92934a1110c64c0ae079b7c9acf677d52bd27f53420cb4f3894cc8cacb408",
+      "byte_equal": true
+    },
+    {
+      "id": 30,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-30.png",
+      "before_sha256": "b79d6544e7e9bd9212d7cec8a4329fbfcaa82512c9b2e3d48cbe1eaa965f495c",
+      "after_sha256": "b79d6544e7e9bd9212d7cec8a4329fbfcaa82512c9b2e3d48cbe1eaa965f495c",
+      "byte_equal": true
+    },
+    {
+      "id": 31,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-31.png",
+      "before_sha256": "9905b86bfa975b85b3cc32183c61ef72a2356e14efcb23522b59915c497a0ba0",
+      "after_sha256": "9905b86bfa975b85b3cc32183c61ef72a2356e14efcb23522b59915c497a0ba0",
+      "byte_equal": true
+    },
+    {
+      "id": 32,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-32.png",
+      "before_sha256": "88ab51fe235264cedf5e0a5ab5be086fcf7fe33c1f660d831cf308c9d8004c1e",
+      "after_sha256": "88ab51fe235264cedf5e0a5ab5be086fcf7fe33c1f660d831cf308c9d8004c1e",
+      "byte_equal": true
+    },
+    {
+      "id": 33,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-33.png",
+      "before_sha256": "4f70865b82451ca04989fb3ad01a1831aad557039abee97b327f1c522c117a91",
+      "after_sha256": "4f70865b82451ca04989fb3ad01a1831aad557039abee97b327f1c522c117a91",
+      "byte_equal": true
+    },
+    {
+      "id": 34,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-34.png",
+      "before_sha256": "efd2ceecd6ef132bcc1b4ed4d59c04a2896e82cb4d5c367cdc1a0d6d3a3c983d",
+      "after_sha256": "efd2ceecd6ef132bcc1b4ed4d59c04a2896e82cb4d5c367cdc1a0d6d3a3c983d",
+      "byte_equal": true
+    },
+    {
+      "id": 35,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-35.png",
+      "before_sha256": "05cb3670d791bd1c93dab2dfb42e437991e0be461c419dcf6c5e1907abd888ca",
+      "after_sha256": "05cb3670d791bd1c93dab2dfb42e437991e0be461c419dcf6c5e1907abd888ca",
+      "byte_equal": true
+    },
+    {
+      "id": 36,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-36.png",
+      "before_sha256": "fc65b53bc50abdc3494d7e4bd4da98f94d3a5975e0390ced92b05940dcdead1b",
+      "after_sha256": "fc65b53bc50abdc3494d7e4bd4da98f94d3a5975e0390ced92b05940dcdead1b",
+      "byte_equal": true
+    },
+    {
+      "id": 37,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-37.png",
+      "before_sha256": "6a52562772364f15d757c94cff897e81b7b3a612e6cc95bd07381cac2ae83808",
+      "after_sha256": "6a52562772364f15d757c94cff897e81b7b3a612e6cc95bd07381cac2ae83808",
+      "byte_equal": true
+    },
+    {
+      "id": 38,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-38.png",
+      "before_sha256": "a88ea0196737214ddf0cb9bb651c974ab6cee497d46ddb747b96b43792c5389a",
+      "after_sha256": "a88ea0196737214ddf0cb9bb651c974ab6cee497d46ddb747b96b43792c5389a",
+      "byte_equal": true
+    },
+    {
+      "id": 39,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-39.png",
+      "before_sha256": "415e98e59faca592a423b5b13a26d94f5f95d2e17e1ee6c2c995cbc0eb5925ef",
+      "after_sha256": "415e98e59faca592a423b5b13a26d94f5f95d2e17e1ee6c2c995cbc0eb5925ef",
+      "byte_equal": true
+    },
+    {
+      "id": 40,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-40.png",
+      "before_sha256": "d219fad87e830705520c021727904bfe75e7ff5ea91bccbf6a2308c5c57fc113",
+      "after_sha256": "d219fad87e830705520c021727904bfe75e7ff5ea91bccbf6a2308c5c57fc113",
+      "byte_equal": true
+    },
+    {
+      "id": 41,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-41.png",
+      "before_sha256": "733b358f85420ae42a54a1728bd57fd81b34716bebfc3d2cb4440a5bab983509",
+      "after_sha256": "733b358f85420ae42a54a1728bd57fd81b34716bebfc3d2cb4440a5bab983509",
+      "byte_equal": true
+    },
+    {
+      "id": 42,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-42.png",
+      "before_sha256": "6b039198a9282772b3a8ab0aec823054e523eb338301582a3bfb0c81f695db49",
+      "after_sha256": "6b039198a9282772b3a8ab0aec823054e523eb338301582a3bfb0c81f695db49",
+      "byte_equal": true
+    },
+    {
+      "id": 43,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-43.png",
+      "before_sha256": "db20540edca0250be7bbaf9f5fed0b6132bf53632ddb89574ba9e133dec95684",
+      "after_sha256": "db20540edca0250be7bbaf9f5fed0b6132bf53632ddb89574ba9e133dec95684",
+      "byte_equal": true
+    },
+    {
+      "id": 44,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-44.png",
+      "before_sha256": "e98f98f7e72b611c1fe9da8d6d5c82ed163956bf5b77dd7a84b92e4fc8e24141",
+      "after_sha256": "e98f98f7e72b611c1fe9da8d6d5c82ed163956bf5b77dd7a84b92e4fc8e24141",
+      "byte_equal": true
+    },
+    {
+      "id": 45,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-45.png",
+      "before_sha256": "366b05725d092c4bd46dbbcca7508c8d7bf30b1332e114fe2e9019ed55ddfe8c",
+      "after_sha256": "366b05725d092c4bd46dbbcca7508c8d7bf30b1332e114fe2e9019ed55ddfe8c",
+      "byte_equal": true
+    },
+    {
+      "id": 46,
+      "media": "pdf-render",
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-46.png",
+      "before_sha256": "46b227012dc4323fe065afe15d03dd8f530b0accb78efd87a37136e2f50d760e",
+      "after_sha256": "46b227012dc4323fe065afe15d03dd8f530b0accb78efd87a37136e2f50d760e",
+      "byte_equal": true
+    }
+  ],
+  "preserved": [
+    {
+      "path": "apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+      "sha256": "667c3271c673042e8caefb926485ed45e4053098f7f0ff04f2a9ccf150f66203",
+      "byte_equal": true
+    },
+    {
+      "path": "apresentacoes/eniac-html/src/content/deck.json",
+      "sha256": "c0f4fd467fbdc39ae8a988fb5bed1b6eb651d35642aac0f35980c77badea697d",
+      "byte_equal": true
+    },
+    {
+      "path": "apresentacoes/eniac-html/src/content/results.json",
+      "sha256": "341df51c713987c1687b6c8395429782971451af9668d652413962b9b70cdd76",
+      "byte_equal": true
+    }
+  ],
+  "limitations": [
+    "Somente a tela15 mudou nas duas mídias; igualdade de bytes conserva a inspeção histórica, não aprova conteúdo ou qualidade por consequência.",
+    "O reexame visual localizado está em planejamento/revisao-ilustracoes-inhi-inel-v1.md."
+  ]
+}

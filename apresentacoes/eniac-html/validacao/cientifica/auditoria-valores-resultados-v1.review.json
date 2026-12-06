@@ -1,0 +1,2715 @@
+{
+  "schema_version": 1,
+  "document_sha256": "862e4925222ac70065cf9b6772e12aeba6007ece4d18fb429f94359f1829f7df",
+  "catalog_sha256": "516a705a154bd207268f16d67149109cdd23bd9a7a0ff23c1243662d70f6f856",
+  "protocol_sha256": "e879ffe4ec49d2503fd61e0a9b03a5637a3fabbd799a1018853f428eaf3c63c6",
+  "manifest_sha256": "c401c7dc0b6c74cbc7a409847cef4b2b6e33fb602399412bd9abb83451fd1d9f",
+  "contract": {
+    "operation": "review",
+    "scope": "fragment",
+    "language": "pt-BR",
+    "audience": "Banca de mestrado e pesquisadores de Ciência da Computação",
+    "discipline": "Ciência da Computação aplicada à construção civil",
+    "purpose": "Resumo da dupla checagem de todos os valores apresentados nas seções de resultados, incluindo gráficos/tabelas/realces/notas e transcrição numérica de PDF; exclui design/layout e validação da verdade dos gabaritos.",
+    "position": "standalone",
+    "before_is_boundary": null,
+    "after_is_boundary": null,
+    "citation_policy": {
+      "external_sentence_citation": true,
+      "consulted_support_required": true,
+      "verified_reference_required": true,
+      "common_knowledge_exemption": false
+    },
+    "reader_context": {
+      "assumed_knowledge": [
+        "Fundamentos de Ciência da Computação"
+      ],
+      "not_assumed": [
+        "Engenharia Civil",
+        "Orçamentação de obras",
+        "SINAPI e seus catálogos e cadernos técnicos"
+      ],
+      "explanation_policy": "Definir os conceitos da construção civil antes de depender deles; explicar objeto, função, relações e consequência para a pesquisa. Não tratar familiaridade com Computação como domínio automático de toda técnica especializada."
+    },
+    "permitted_sources": [
+      "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/compacta/auditoria-valores-resultados.json"
+    ],
+    "excluded_sources": []
+  },
+  "reviewer": {
+    "id": "codex-root",
+    "kind": "agent",
+    "independent": false
+  },
+  "sources": [
+    {
+      "id": "AUD",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/compacta/auditoria-valores-resultados.json",
+      "sha256": "d98bd8d0dfbc07216ead3c700607498628aa422b62bed49c448f14e4663ee735",
+      "role": "evidence"
+    }
+  ],
+  "witnesses": {},
+  "coverage": {
+    "status": "PASS",
+    "reason": "Cinco frases e parágrafos,quatro conexões e escoposglobal/fragmento:16unidades; números auditados nos artefatos primários, sem transformar este relatório em parecer de layout ou validação dos gabaritos.",
+    "anchors": [
+      {
+        "unit": "F0001",
+        "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+      },
+      {
+        "unit": "F0003",
+        "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+      },
+      {
+        "unit": "F0005",
+        "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+      }
+    ]
+  },
+  "checks": [
+    {
+      "unit": "P0001",
+      "criterion": "P01",
+      "status": "PASS",
+      "reason": "Oito telasENIAC24–31 e oito correspondentes completas40–46/49 compõem escopo numérico efetivamente lido. é função única do parágrafo.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P02",
+      "status": "PASS",
+      "reason": "presentation_checks.scope lista os16artefatos; cada registro do DOM foi coletado por título/kind e conferido contra fonte correspondente.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P03",
+      "status": "PASS",
+      "reason": "As telas são localizadores na sequência atual; correspondentes refere-se a mesmos tipos de resultado, não títulos de outras seções.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P04",
+      "status": "PASS",
+      "reason": "Oito telasENIAC24–31 e oito correspondentes completas40–46/49 compõem escopo numérico efetivamente lido. acrescenta escopo, prova, distinção ou limite sem repetição vazia.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P05",
+      "status": "PASS",
+      "reason": "Oito telasENIAC24–31 e oito correspondentes completas40–46/49 compõem escopo numérico efetivamente lido. responde ao pedido de correção dos dados, sem auditar design/layout.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P06",
+      "status": "PASS",
+      "reason": "presentation_checks.scope lista os16artefatos; cada registro do DOM foi coletado por título/kind e conferido contra fonte correspondente. A ressalva tem alcance local explícito.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P07",
+      "status": "PASS",
+      "reason": "24–31 tem8telas;40–46 mais49tem8; lista.scope contém16registros e nenhuma seção de resultados ficou sem tratamento.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F01",
+      "status": "PASS",
+      "reason": "Oito telasENIAC24–31 e oito correspondentes completas40–46/49 compõem escopo numérico efetivamente lido.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F02",
+      "status": "PASS",
+      "reason": "Oito telasENIAC24–31 e oito correspondentes completas40–46/49 compõem escopo numérico efetivamente lido. Sujeito, operação e objeto delimitados na própria frase.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F03",
+      "status": "PASS",
+      "reason": "As telas são localizadores na sequência atual; correspondentes refere-se a mesmos tipos de resultado, não títulos de outras seções.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F04",
+      "status": "PASS",
+      "reason": "As telas são localizadores na sequência atual; correspondentes refere-se a mesmos tipos de resultado, não títulos de outras seções.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F05",
+      "status": "PASS",
+      "reason": "As telas são localizadores na sequência atual; correspondentes refere-se a mesmos tipos de resultado, não títulos de outras seções. Escopo é limitado aos dados explicitamente inventariados.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F06",
+      "status": "PASS",
+      "reason": "presentation_checks.scope lista os16artefatos; cada registro do DOM foi coletado por título/kind e conferido contra fonte correspondente.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F07",
+      "status": "NA",
+      "reason": "NA: operações, resultados e inferências próprios desta auditoria; nenhum conteúdo de terceiros introduzido.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F08",
+      "status": "NA",
+      "reason": "NA: Oito telasENIAC24–31 e oito correspondentes completas40–46/49 compõem escopo numérico efetivamente lido. Não afirma relação causal de desempenho.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F09",
+      "status": "PASS",
+      "reason": "24–31 tem8telas;40–46 mais49tem8; lista.scope contém16registros e nenhuma seção de resultados ficou sem tratamento.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F10",
+      "status": "NA",
+      "reason": "NA: Oito telasENIAC24–31 e oito correspondentes completas40–46/49 compõem escopo numérico efetivamente lido. Não afirma ranking de modelos ou equivalência estatística.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F11",
+      "status": "NA",
+      "reason": "NA: Oito telasENIAC24–31 e oito correspondentes completas40–46/49 compõem escopo numérico efetivamente lido. Não estima população, efeito, teste ou intervalo estatístico.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "As telas são localizadores na sequência atual; correspondentes refere-se a mesmos tipos de resultado, não títulos de outras seções. Métricas são nomes das saídas auditadas, não definição teórica nova.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F13",
+      "status": "PASS",
+      "reason": "Não depende de conhecimento de engenharia; As telas são localizadores na sequência atual; correspondentes refere-se a mesmos tipos de resultado, não títulos de outras seções.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F14",
+      "status": "PASS",
+      "reason": "Oito telasENIAC24–31 e oito correspondentes completas40–46/49 compõem escopo numérico efetivamente lido. Relações de enumeração/qualificação preservam alcance das orações.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F15",
+      "status": "NA",
+      "reason": "NA: não há empréstimo de prosa de terceiros; relatório descreve execução própria.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "DOM de cada resultado, notas, arquivos de dados, três tabelas do artigo e PDFs foram cruzados por modelo/método/k.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F17",
+      "status": "PASS",
+      "reason": "Oito telasENIAC24–31 e oito correspondentes completas40–46/49 compõem escopo numérico efetivamente lido. Tempo verbal relata execução comprovada; limite impede promovê-la a estudo independente.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F18",
+      "status": "PASS",
+      "reason": "Foram conferidos concorda com dados; síntese/apresentação têm acentos corretos.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F19",
+      "status": "NA",
+      "reason": "NA: Oito telasENIAC24–31 e oito correspondentes completas40–46/49 compõem escopo numérico efetivamente lido. Não introduz métrica de desempenho ou regra de sucesso.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F20",
+      "status": "NA",
+      "reason": "NA: Oito telasENIAC24–31 e oito correspondentes completas40–46/49 compõem escopo numérico efetivamente lido. Sem alegação de inexistência ou equivalência.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F21",
+      "status": "PASS",
+      "reason": "Origem autoral da auditoria, com registro primário: presentation_checks.scope lista os16artefatos; cada registro do DOM foi coletado por título/kind e conferido contra fonte correspondente.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F22",
+      "status": "NA",
+      "reason": "NA: resultados e métodos da auditoria própria; nenhuma proposição de terceiro atribuída.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        }
+      ]
+    },
+    {
+      "unit": "P0002",
+      "criterion": "P01",
+      "status": "PASS",
+      "reason": "Recontagem4248/12/N354 e cálculo separado2124/6 sem chamar evaluate_single/_build_summary. é função única do parágrafo.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "A recontagem utilizou os 4.248 registros preservados das 12 condições, com 354 descrições por condição, e o recálculo separado de classe, roteamento e atributos cobriu os 2.124 registros da proposta sem chamar as funções do avaliador."
+        }
+      ]
+    },
+    {
+      "unit": "P0002",
+      "criterion": "P02",
+      "status": "PASS",
+      "reason": "raw_record_count4248/condition_count12 eindependent_stage_recount.record_count2124, com6condições; scripts independentes não importam avaliador.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "A recontagem utilizou os 4.248 registros preservados das 12 condições, com 354 descrições por condição, e o recálculo separado de classe, roteamento e atributos cobriu os 2.124 registros da proposta sem chamar as funções do avaliador."
+        }
+      ]
+    },
+    {
+      "unit": "P0002",
+      "criterion": "P03",
+      "status": "PASS",
+      "reason": "Recontagem/recálculo separado distinguem reutilização de avaliador da implementação adicional de contagens/F1.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "A recontagem utilizou os 4.248 registros preservados das 12 condições, com 354 descrições por condição, e o recálculo separado de classe, roteamento e atributos cobriu os 2.124 registros da proposta sem chamar as funções do avaliador."
+        }
+      ]
+    },
+    {
+      "unit": "P0002",
+      "criterion": "P04",
+      "status": "PASS",
+      "reason": "Recontagem4248/12/N354 e cálculo separado2124/6 sem chamar evaluate_single/_build_summary. acrescenta escopo, prova, distinção ou limite sem repetição vazia.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "A recontagem utilizou os 4.248 registros preservados das 12 condições, com 354 descrições por condição, e o recálculo separado de classe, roteamento e atributos cobriu os 2.124 registros da proposta sem chamar as funções do avaliador."
+        }
+      ]
+    },
+    {
+      "unit": "P0002",
+      "criterion": "P05",
+      "status": "PASS",
+      "reason": "Recontagem4248/12/N354 e cálculo separado2124/6 sem chamar evaluate_single/_build_summary. responde ao pedido de correção dos dados, sem auditar design/layout.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "A recontagem utilizou os 4.248 registros preservados das 12 condições, com 354 descrições por condição, e o recálculo separado de classe, roteamento e atributos cobriu os 2.124 registros da proposta sem chamar as funções do avaliador."
+        }
+      ]
+    },
+    {
+      "unit": "P0002",
+      "criterion": "P06",
+      "status": "PASS",
+      "reason": "raw_record_count4248/condition_count12 eindependent_stage_recount.record_count2124, com6condições; scripts independentes não importam avaliador. A ressalva tem alcance local explícito.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "A recontagem utilizou os 4.248 registros preservados das 12 condições, com 354 descrições por condição, e o recálculo separado de classe, roteamento e atributos cobriu os 2.124 registros da proposta sem chamar as funções do avaliador."
+        }
+      ]
+    },
+    {
+      "unit": "P0002",
+      "criterion": "P07",
+      "status": "PASS",
+      "reason": "354×12=4248 e354×6=2124; cada condição usa mesmos354IDs; não são novas chamadas a modelos.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "A recontagem utilizou os 4.248 registros preservados das 12 condições, com 354 descrições por condição, e o recálculo separado de classe, roteamento e atributos cobriu os 2.124 registros da proposta sem chamar as funções do avaliador."
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F01",
+      "status": "PASS",
+      "reason": "Recontagem4248/12/N354 e cálculo separado2124/6 sem chamar evaluate_single/_build_summary.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "A recontagem utilizou os 4.248 registros preservados das 12 condições, com 354 descrições por condição, e o recálculo separado de classe, roteamento e atributos cobriu os 2.124 registros da proposta sem chamar as funções do avaliador."
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F02",
+      "status": "PASS",
+      "reason": "Recontagem4248/12/N354 e cálculo separado2124/6 sem chamar evaluate_single/_build_summary. Sujeito, operação e objeto delimitados na própria frase.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "A recontagem utilizou os 4.248 registros preservados das 12 condições, com 354 descrições por condição, e o recálculo separado de classe, roteamento e atributos cobriu os 2.124 registros da proposta sem chamar as funções do avaliador."
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F03",
+      "status": "PASS",
+      "reason": "Recontagem/recálculo separado distinguem reutilização de avaliador da implementação adicional de contagens/F1.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "A recontagem utilizou os 4.248 registros preservados das 12 condições, com 354 descrições por condição, e o recálculo separado de classe, roteamento e atributos cobriu os 2.124 registros da proposta sem chamar as funções do avaliador."
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F04",
+      "status": "PASS",
+      "reason": "Recontagem/recálculo separado distinguem reutilização de avaliador da implementação adicional de contagens/F1.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "A recontagem utilizou os 4.248 registros preservados das 12 condições, com 354 descrições por condição, e o recálculo separado de classe, roteamento e atributos cobriu os 2.124 registros da proposta sem chamar as funções do avaliador."
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F05",
+      "status": "PASS",
+      "reason": "Recontagem/recálculo separado distinguem reutilização de avaliador da implementação adicional de contagens/F1. Escopo é limitado aos dados explicitamente inventariados.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "A recontagem utilizou os 4.248 registros preservados das 12 condições, com 354 descrições por condição, e o recálculo separado de classe, roteamento e atributos cobriu os 2.124 registros da proposta sem chamar as funções do avaliador."
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F06",
+      "status": "PASS",
+      "reason": "raw_record_count4248/condition_count12 eindependent_stage_recount.record_count2124, com6condições; scripts independentes não importam avaliador.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "A recontagem utilizou os 4.248 registros preservados das 12 condições, com 354 descrições por condição, e o recálculo separado de classe, roteamento e atributos cobriu os 2.124 registros da proposta sem chamar as funções do avaliador."
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F07",
+      "status": "NA",
+      "reason": "NA: operações, resultados e inferências próprios desta auditoria; nenhum conteúdo de terceiros introduzido.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "A recontagem utilizou os 4.248 registros preservados das 12 condições, com 354 descrições por condição, e o recálculo separado de classe, roteamento e atributos cobriu os 2.124 registros da proposta sem chamar as funções do avaliador."
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F08",
+      "status": "NA",
+      "reason": "NA: Recontagem4248/12/N354 e cálculo separado2124/6 sem chamar evaluate_single/_build_summary. Não afirma relação causal de desempenho.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "A recontagem utilizou os 4.248 registros preservados das 12 condições, com 354 descrições por condição, e o recálculo separado de classe, roteamento e atributos cobriu os 2.124 registros da proposta sem chamar as funções do avaliador."
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F09",
+      "status": "PASS",
+      "reason": "354×12=4248 e354×6=2124; cada condição usa mesmos354IDs; não são novas chamadas a modelos.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "A recontagem utilizou os 4.248 registros preservados das 12 condições, com 354 descrições por condição, e o recálculo separado de classe, roteamento e atributos cobriu os 2.124 registros da proposta sem chamar as funções do avaliador."
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F10",
+      "status": "NA",
+      "reason": "NA: Recontagem4248/12/N354 e cálculo separado2124/6 sem chamar evaluate_single/_build_summary. Não afirma ranking de modelos ou equivalência estatística.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "A recontagem utilizou os 4.248 registros preservados das 12 condições, com 354 descrições por condição, e o recálculo separado de classe, roteamento e atributos cobriu os 2.124 registros da proposta sem chamar as funções do avaliador."
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F11",
+      "status": "NA",
+      "reason": "NA: Recontagem4248/12/N354 e cálculo separado2124/6 sem chamar evaluate_single/_build_summary. Não estima população, efeito, teste ou intervalo estatístico.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "A recontagem utilizou os 4.248 registros preservados das 12 condições, com 354 descrições por condição, e o recálculo separado de classe, roteamento e atributos cobriu os 2.124 registros da proposta sem chamar as funções do avaliador."
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Recontagem/recálculo separado distinguem reutilização de avaliador da implementação adicional de contagens/F1. Métricas são nomes das saídas auditadas, não definição teórica nova.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "A recontagem utilizou os 4.248 registros preservados das 12 condições, com 354 descrições por condição, e o recálculo separado de classe, roteamento e atributos cobriu os 2.124 registros da proposta sem chamar as funções do avaliador."
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F13",
+      "status": "PASS",
+      "reason": "Não depende de conhecimento de engenharia; Recontagem/recálculo separado distinguem reutilização de avaliador da implementação adicional de contagens/F1.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "A recontagem utilizou os 4.248 registros preservados das 12 condições, com 354 descrições por condição, e o recálculo separado de classe, roteamento e atributos cobriu os 2.124 registros da proposta sem chamar as funções do avaliador."
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F14",
+      "status": "PASS",
+      "reason": "Recontagem4248/12/N354 e cálculo separado2124/6 sem chamar evaluate_single/_build_summary. Relações de enumeração/qualificação preservam alcance das orações.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "A recontagem utilizou os 4.248 registros preservados das 12 condições, com 354 descrições por condição, e o recálculo separado de classe, roteamento e atributos cobriu os 2.124 registros da proposta sem chamar as funções do avaliador."
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F15",
+      "status": "NA",
+      "reason": "NA: não há empréstimo de prosa de terceiros; relatório descreve execução própria.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "A recontagem utilizou os 4.248 registros preservados das 12 condições, com 354 descrições por condição, e o recálculo separado de classe, roteamento e atributos cobriu os 2.124 registros da proposta sem chamar as funções do avaliador."
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Hit/Recall/vazios/tokens/chamadas recontados diretamente; métricas intermediárias verificadas pelo avaliador e por contagens independentes nos mesmos registros.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "A recontagem utilizou os 4.248 registros preservados das 12 condições, com 354 descrições por condição, e o recálculo separado de classe, roteamento e atributos cobriu os 2.124 registros da proposta sem chamar as funções do avaliador."
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F17",
+      "status": "PASS",
+      "reason": "Recontagem4248/12/N354 e cálculo separado2124/6 sem chamar evaluate_single/_build_summary. Tempo verbal relata execução comprovada; limite impede promovê-la a estudo independente.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "A recontagem utilizou os 4.248 registros preservados das 12 condições, com 354 descrições por condição, e o recálculo separado de classe, roteamento e atributos cobriu os 2.124 registros da proposta sem chamar as funções do avaliador."
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F18",
+      "status": "PASS",
+      "reason": "Recontagem e recálculo têm sujeitos próprios, com milhares sinalizados por ponto no padrão português.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "A recontagem utilizou os 4.248 registros preservados das 12 condições, com 354 descrições por condição, e o recálculo separado de classe, roteamento e atributos cobriu os 2.124 registros da proposta sem chamar as funções do avaliador."
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F19",
+      "status": "PASS",
+      "reason": "Nomes de medidas e regras computadas correspondem ao ledger: Hit/Recall/vazios/tokens/chamadas recontados diretamente; métricas intermediárias verificadas pelo avaliador e por contagens independentes nos mesmos registros.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "A recontagem utilizou os 4.248 registros preservados das 12 condições, com 354 descrições por condição, e o recálculo separado de classe, roteamento e atributos cobriu os 2.124 registros da proposta sem chamar as funções do avaliador."
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F20",
+      "status": "PASS",
+      "reason": "Escopo negativo delimitado: Recontagem/recálculo separado distinguem reutilização de avaliador da implementação adicional de contagens/F1.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "A recontagem utilizou os 4.248 registros preservados das 12 condições, com 354 descrições por condição, e o recálculo separado de classe, roteamento e atributos cobriu os 2.124 registros da proposta sem chamar as funções do avaliador."
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F21",
+      "status": "PASS",
+      "reason": "Origem autoral da auditoria, com registro primário: raw_record_count4248/condition_count12 eindependent_stage_recount.record_count2124, com6condições; scripts independentes não importam avaliador.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "A recontagem utilizou os 4.248 registros preservados das 12 condições, com 354 descrições por condição, e o recálculo separado de classe, roteamento e atributos cobriu os 2.124 registros da proposta sem chamar as funções do avaliador."
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F22",
+      "status": "NA",
+      "reason": "NA: resultados e métodos da auditoria própria; nenhuma proposição de terceiro atribuída.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "A recontagem utilizou os 4.248 registros preservados das 12 condições, com 354 descrições por condição, e o recálculo separado de classe, roteamento e atributos cobriu os 2.124 registros da proposta sem chamar as funções do avaliador."
+        }
+      ]
+    },
+    {
+      "unit": "P0003",
+      "criterion": "P01",
+      "status": "PASS",
+      "reason": "379verificações e200ocorrências encerradas sem discrepância de números ou campos apresentados, inclusive PDF. é função única do parágrafo.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        }
+      ]
+    },
+    {
+      "unit": "P0003",
+      "criterion": "P02",
+      "status": "PASS",
+      "reason": "presentation_checks.statusPASS/check_count379/narrative_count200/failures[]/unmapped[]; dois PDFs por página comparados numericamente, sem exame de layout.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        }
+      ]
+    },
+    {
+      "unit": "P0003",
+      "criterion": "P03",
+      "status": "PASS",
+      "reason": "Ocorrências numéricas são entradas repetidas no texto, não valores únicos; verificações incluem concordância e integridade, não só medidas.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        }
+      ]
+    },
+    {
+      "unit": "P0003",
+      "criterion": "P04",
+      "status": "PASS",
+      "reason": "379verificações e200ocorrências encerradas sem discrepância de números ou campos apresentados, inclusive PDF. acrescenta escopo, prova, distinção ou limite sem repetição vazia.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        }
+      ]
+    },
+    {
+      "unit": "P0003",
+      "criterion": "P05",
+      "status": "PASS",
+      "reason": "379verificações e200ocorrências encerradas sem discrepância de números ou campos apresentados, inclusive PDF. responde ao pedido de correção dos dados, sem auditar design/layout.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        }
+      ]
+    },
+    {
+      "unit": "P0003",
+      "criterion": "P06",
+      "status": "PASS",
+      "reason": "presentation_checks.statusPASS/check_count379/narrative_count200/failures[]/unmapped[]; dois PDFs por página comparados numericamente, sem exame de layout. A ressalva tem alcance local explícito.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        }
+      ]
+    },
+    {
+      "unit": "P0003",
+      "criterion": "P07",
+      "status": "PASS",
+      "reason": "379 élen(checks),200élen(narrative_occurrences); zero falhas e zero não mapeados no confronto final.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F01",
+      "status": "PASS",
+      "reason": "379verificações e200ocorrências encerradas sem discrepância de números ou campos apresentados, inclusive PDF.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F02",
+      "status": "PASS",
+      "reason": "379verificações e200ocorrências encerradas sem discrepância de números ou campos apresentados, inclusive PDF. Sujeito, operação e objeto delimitados na própria frase.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F03",
+      "status": "PASS",
+      "reason": "Ocorrências numéricas são entradas repetidas no texto, não valores únicos; verificações incluem concordância e integridade, não só medidas.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F04",
+      "status": "PASS",
+      "reason": "Ocorrências numéricas são entradas repetidas no texto, não valores únicos; verificações incluem concordância e integridade, não só medidas.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F05",
+      "status": "PASS",
+      "reason": "Ocorrências numéricas são entradas repetidas no texto, não valores únicos; verificações incluem concordância e integridade, não só medidas. Escopo é limitado aos dados explicitamente inventariados.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F06",
+      "status": "PASS",
+      "reason": "presentation_checks.statusPASS/check_count379/narrative_count200/failures[]/unmapped[]; dois PDFs por página comparados numericamente, sem exame de layout.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F07",
+      "status": "NA",
+      "reason": "NA: operações, resultados e inferências próprios desta auditoria; nenhum conteúdo de terceiros introduzido.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F08",
+      "status": "NA",
+      "reason": "NA: 379verificações e200ocorrências encerradas sem discrepância de números ou campos apresentados, inclusive PDF. Não afirma relação causal de desempenho.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F09",
+      "status": "PASS",
+      "reason": "379 élen(checks),200élen(narrative_occurrences); zero falhas e zero não mapeados no confronto final.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F10",
+      "status": "NA",
+      "reason": "NA: 379verificações e200ocorrências encerradas sem discrepância de números ou campos apresentados, inclusive PDF. Não afirma ranking de modelos ou equivalência estatística.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F11",
+      "status": "NA",
+      "reason": "NA: 379verificações e200ocorrências encerradas sem discrepância de números ou campos apresentados, inclusive PDF. Não estima população, efeito, teste ou intervalo estatístico.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Ocorrências numéricas são entradas repetidas no texto, não valores únicos; verificações incluem concordância e integridade, não só medidas. Métricas são nomes das saídas auditadas, não definição teórica nova.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F13",
+      "status": "PASS",
+      "reason": "Não depende de conhecimento de engenharia; Ocorrências numéricas são entradas repetidas no texto, não valores únicos; verificações incluem concordância e integridade, não só medidas.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F14",
+      "status": "PASS",
+      "reason": "379verificações e200ocorrências encerradas sem discrepância de números ou campos apresentados, inclusive PDF. Relações de enumeração/qualificação preservam alcance das orações.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F15",
+      "status": "NA",
+      "reason": "NA: não há empréstimo de prosa de terceiros; relatório descreve execução própria.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Cada tabela/label temgot/expected por condição; ocorrências de notas/roteiros foram inventariadas e lidas no contexto; multiconjuntos numéricos confrontam cada páginaPDF comDOM.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F17",
+      "status": "PASS",
+      "reason": "379verificações e200ocorrências encerradas sem discrepância de números ou campos apresentados, inclusive PDF. Tempo verbal relata execução comprovada; limite impede promovê-la a estudo independente.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F18",
+      "status": "PASS",
+      "reason": "Verificações/ocorrências não apontaram mantém concordância; F1 e PDFs preservam identificadores.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F19",
+      "status": "PASS",
+      "reason": "Nomes de medidas e regras computadas correspondem ao ledger: Cada tabela/label temgot/expected por condição; ocorrências de notas/roteiros foram inventariadas e lidas no contexto; multiconjuntos numéricos confrontam cada páginaPDF comDOM.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F20",
+      "status": "PASS",
+      "reason": "Ausência de divergência delimitada ao inventário e comparações executadas, sem garantia irrestrita da verdade dos gabaritos.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F21",
+      "status": "PASS",
+      "reason": "Origem autoral da auditoria, com registro primário: presentation_checks.statusPASS/check_count379/narrative_count200/failures[]/unmapped[]; dois PDFs por página comparados numericamente, sem exame de layout.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F22",
+      "status": "NA",
+      "reason": "NA: resultados e métodos da auditoria própria; nenhuma proposição de terceiro atribuída.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        }
+      ]
+    },
+    {
+      "unit": "P0004",
+      "criterion": "P01",
+      "status": "PASS",
+      "reason": "Delta3 é345−342 dentro da proposta, enquanto diferença entre recuperações dos métodos é345−294=51. é função única do parágrafo.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "No destaque da recuperação, o delta de três corresponde a 345 descrições com alvo nos candidatos menos 342 com acerto final da proposta; a diferença entre proposta e híbrido nessa recuperação é de 51 descrições, calculada como 345 menos 294."
+        }
+      ]
+    },
+    {
+      "unit": "P0004",
+      "criterion": "P02",
+      "status": "PASS",
+      "reason": "Condições Geminik15:graphcandidates345/final342 ehybridcandidates294; confronto pareado confirma3 perdas finais na proposta e2 no híbrido.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "No destaque da recuperação, o delta de três corresponde a 345 descrições com alvo nos candidatos menos 342 com acerto final da proposta; a diferença entre proposta e híbrido nessa recuperação é de 51 descrições, calculada como 345 menos 294."
+        }
+      ]
+    },
+    {
+      "unit": "P0004",
+      "criterion": "P03",
+      "status": "PASS",
+      "reason": "Nessa recuperação refere-se aGemini/k15; delta de três retoma recuperação versus resposta final da proposta.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "No destaque da recuperação, o delta de três corresponde a 345 descrições com alvo nos candidatos menos 342 com acerto final da proposta; a diferença entre proposta e híbrido nessa recuperação é de 51 descrições, calculada como 345 menos 294."
+        }
+      ]
+    },
+    {
+      "unit": "P0004",
+      "criterion": "P04",
+      "status": "PASS",
+      "reason": "Delta3 é345−342 dentro da proposta, enquanto diferença entre recuperações dos métodos é345−294=51. acrescenta escopo, prova, distinção ou limite sem repetição vazia.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "No destaque da recuperação, o delta de três corresponde a 345 descrições com alvo nos candidatos menos 342 com acerto final da proposta; a diferença entre proposta e híbrido nessa recuperação é de 51 descrições, calculada como 345 menos 294."
+        }
+      ]
+    },
+    {
+      "unit": "P0004",
+      "criterion": "P05",
+      "status": "PASS",
+      "reason": "Delta3 é345−342 dentro da proposta, enquanto diferença entre recuperações dos métodos é345−294=51. responde ao pedido de correção dos dados, sem auditar design/layout.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "No destaque da recuperação, o delta de três corresponde a 345 descrições com alvo nos candidatos menos 342 com acerto final da proposta; a diferença entre proposta e híbrido nessa recuperação é de 51 descrições, calculada como 345 menos 294."
+        }
+      ]
+    },
+    {
+      "unit": "P0004",
+      "criterion": "P06",
+      "status": "PASS",
+      "reason": "Condições Geminik15:graphcandidates345/final342 ehybridcandidates294; confronto pareado confirma3 perdas finais na proposta e2 no híbrido. A ressalva tem alcance local explícito.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "No destaque da recuperação, o delta de três corresponde a 345 descrições com alvo nos candidatos menos 342 com acerto final da proposta; a diferença entre proposta e híbrido nessa recuperação é de 51 descrições, calculada como 345 menos 294."
+        }
+      ]
+    },
+    {
+      "unit": "P0004",
+      "criterion": "P07",
+      "status": "PASS",
+      "reason": "345−342=3;345−294=51; são contagens de descrições, não pontos percentuais ou recuperação de todos os códigos.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "No destaque da recuperação, o delta de três corresponde a 345 descrições com alvo nos candidatos menos 342 com acerto final da proposta; a diferença entre proposta e híbrido nessa recuperação é de 51 descrições, calculada como 345 menos 294."
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F01",
+      "status": "PASS",
+      "reason": "Delta3 é345−342 dentro da proposta, enquanto diferença entre recuperações dos métodos é345−294=51.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "No destaque da recuperação, o delta de três corresponde a 345 descrições com alvo nos candidatos menos 342 com acerto final da proposta; a diferença entre proposta e híbrido nessa recuperação é de 51 descrições, calculada como 345 menos 294."
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F02",
+      "status": "PASS",
+      "reason": "Delta3 é345−342 dentro da proposta, enquanto diferença entre recuperações dos métodos é345−294=51. Sujeito, operação e objeto delimitados na própria frase.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "No destaque da recuperação, o delta de três corresponde a 345 descrições com alvo nos candidatos menos 342 com acerto final da proposta; a diferença entre proposta e híbrido nessa recuperação é de 51 descrições, calculada como 345 menos 294."
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F03",
+      "status": "PASS",
+      "reason": "Nessa recuperação refere-se aGemini/k15; delta de três retoma recuperação versus resposta final da proposta.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "No destaque da recuperação, o delta de três corresponde a 345 descrições com alvo nos candidatos menos 342 com acerto final da proposta; a diferença entre proposta e híbrido nessa recuperação é de 51 descrições, calculada como 345 menos 294."
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F04",
+      "status": "PASS",
+      "reason": "Nessa recuperação refere-se aGemini/k15; delta de três retoma recuperação versus resposta final da proposta.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "No destaque da recuperação, o delta de três corresponde a 345 descrições com alvo nos candidatos menos 342 com acerto final da proposta; a diferença entre proposta e híbrido nessa recuperação é de 51 descrições, calculada como 345 menos 294."
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F05",
+      "status": "PASS",
+      "reason": "Nessa recuperação refere-se aGemini/k15; delta de três retoma recuperação versus resposta final da proposta. Escopo é limitado aos dados explicitamente inventariados.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "No destaque da recuperação, o delta de três corresponde a 345 descrições com alvo nos candidatos menos 342 com acerto final da proposta; a diferença entre proposta e híbrido nessa recuperação é de 51 descrições, calculada como 345 menos 294."
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F06",
+      "status": "PASS",
+      "reason": "Condições Geminik15:graphcandidates345/final342 ehybridcandidates294; confronto pareado confirma3 perdas finais na proposta e2 no híbrido.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "No destaque da recuperação, o delta de três corresponde a 345 descrições com alvo nos candidatos menos 342 com acerto final da proposta; a diferença entre proposta e híbrido nessa recuperação é de 51 descrições, calculada como 345 menos 294."
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F07",
+      "status": "NA",
+      "reason": "NA: operações, resultados e inferências próprios desta auditoria; nenhum conteúdo de terceiros introduzido.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "No destaque da recuperação, o delta de três corresponde a 345 descrições com alvo nos candidatos menos 342 com acerto final da proposta; a diferença entre proposta e híbrido nessa recuperação é de 51 descrições, calculada como 345 menos 294."
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F08",
+      "status": "NA",
+      "reason": "NA: Delta3 é345−342 dentro da proposta, enquanto diferença entre recuperações dos métodos é345−294=51. Não afirma relação causal de desempenho.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "No destaque da recuperação, o delta de três corresponde a 345 descrições com alvo nos candidatos menos 342 com acerto final da proposta; a diferença entre proposta e híbrido nessa recuperação é de 51 descrições, calculada como 345 menos 294."
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F09",
+      "status": "PASS",
+      "reason": "345−342=3;345−294=51; são contagens de descrições, não pontos percentuais ou recuperação de todos os códigos.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "No destaque da recuperação, o delta de três corresponde a 345 descrições com alvo nos candidatos menos 342 com acerto final da proposta; a diferença entre proposta e híbrido nessa recuperação é de 51 descrições, calculada como 345 menos 294."
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F10",
+      "status": "PASS",
+      "reason": "Comparação de contagens refere-se à condiçãoGemini/k15 e separa métodos de etapas dentro de método.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "No destaque da recuperação, o delta de três corresponde a 345 descrições com alvo nos candidatos menos 342 com acerto final da proposta; a diferença entre proposta e híbrido nessa recuperação é de 51 descrições, calculada como 345 menos 294."
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F11",
+      "status": "NA",
+      "reason": "NA: Delta3 é345−342 dentro da proposta, enquanto diferença entre recuperações dos métodos é345−294=51. Não estima população, efeito, teste ou intervalo estatístico.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "No destaque da recuperação, o delta de três corresponde a 345 descrições com alvo nos candidatos menos 342 com acerto final da proposta; a diferença entre proposta e híbrido nessa recuperação é de 51 descrições, calculada como 345 menos 294."
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Nessa recuperação refere-se aGemini/k15; delta de três retoma recuperação versus resposta final da proposta. Métricas são nomes das saídas auditadas, não definição teórica nova.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "No destaque da recuperação, o delta de três corresponde a 345 descrições com alvo nos candidatos menos 342 com acerto final da proposta; a diferença entre proposta e híbrido nessa recuperação é de 51 descrições, calculada como 345 menos 294."
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F13",
+      "status": "PASS",
+      "reason": "Não depende de conhecimento de engenharia; Nessa recuperação refere-se aGemini/k15; delta de três retoma recuperação versus resposta final da proposta.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "No destaque da recuperação, o delta de três corresponde a 345 descrições com alvo nos candidatos menos 342 com acerto final da proposta; a diferença entre proposta e híbrido nessa recuperação é de 51 descrições, calculada como 345 menos 294."
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F14",
+      "status": "PASS",
+      "reason": "Delta3 é345−342 dentro da proposta, enquanto diferença entre recuperações dos métodos é345−294=51. Relações de enumeração/qualificação preservam alcance das orações.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "No destaque da recuperação, o delta de três corresponde a 345 descrições com alvo nos candidatos menos 342 com acerto final da proposta; a diferença entre proposta e híbrido nessa recuperação é de 51 descrições, calculada como 345 menos 294."
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F15",
+      "status": "NA",
+      "reason": "NA: não há empréstimo de prosa de terceiros; relatório descreve execução própria.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "No destaque da recuperação, o delta de três corresponde a 345 descrições com alvo nos candidatos menos 342 com acerto final da proposta; a diferença entre proposta e híbrido nessa recuperação é de 51 descrições, calculada como 345 menos 294."
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Subtrações explícitas permitem reconstruir qual diferença émedida; exame pareado mostra disponibilidade e resposta em cada descrição.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "No destaque da recuperação, o delta de três corresponde a 345 descrições com alvo nos candidatos menos 342 com acerto final da proposta; a diferença entre proposta e híbrido nessa recuperação é de 51 descrições, calculada como 345 menos 294."
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F17",
+      "status": "PASS",
+      "reason": "Delta3 é345−342 dentro da proposta, enquanto diferença entre recuperações dos métodos é345−294=51. Tempo verbal relata execução comprovada; limite impede promovê-la a estudo independente.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "No destaque da recuperação, o delta de três corresponde a 345 descrições com alvo nos candidatos menos 342 com acerto final da proposta; a diferença entre proposta e híbrido nessa recuperação é de 51 descrições, calculada como 345 menos 294."
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F18",
+      "status": "PASS",
+      "reason": "Corresponde/é/calculada descrevem duas diferenças distintas sem ambiguidade sintática.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "No destaque da recuperação, o delta de três corresponde a 345 descrições com alvo nos candidatos menos 342 com acerto final da proposta; a diferença entre proposta e híbrido nessa recuperação é de 51 descrições, calculada como 345 menos 294."
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F19",
+      "status": "PASS",
+      "reason": "Nomes de medidas e regras computadas correspondem ao ledger: Subtrações explícitas permitem reconstruir qual diferença émedida; exame pareado mostra disponibilidade e resposta em cada descrição.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "No destaque da recuperação, o delta de três corresponde a 345 descrições com alvo nos candidatos menos 342 com acerto final da proposta; a diferença entre proposta e híbrido nessa recuperação é de 51 descrições, calculada como 345 menos 294."
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F20",
+      "status": "NA",
+      "reason": "NA: Delta3 é345−342 dentro da proposta, enquanto diferença entre recuperações dos métodos é345−294=51. Sem alegação de inexistência ou equivalência.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "No destaque da recuperação, o delta de três corresponde a 345 descrições com alvo nos candidatos menos 342 com acerto final da proposta; a diferença entre proposta e híbrido nessa recuperação é de 51 descrições, calculada como 345 menos 294."
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F21",
+      "status": "PASS",
+      "reason": "Origem autoral da auditoria, com registro primário: Condições Geminik15:graphcandidates345/final342 ehybridcandidates294; confronto pareado confirma3 perdas finais na proposta e2 no híbrido.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "No destaque da recuperação, o delta de três corresponde a 345 descrições com alvo nos candidatos menos 342 com acerto final da proposta; a diferença entre proposta e híbrido nessa recuperação é de 51 descrições, calculada como 345 menos 294."
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F22",
+      "status": "NA",
+      "reason": "NA: resultados e métodos da auditoria própria; nenhuma proposição de terceiro atribuída.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "No destaque da recuperação, o delta de três corresponde a 345 descrições com alvo nos candidatos menos 342 com acerto final da proposta; a diferença entre proposta e híbrido nessa recuperação é de 51 descrições, calculada como 345 menos 294."
+        }
+      ]
+    },
+    {
+      "unit": "P0005",
+      "criterion": "P01",
+      "status": "PASS",
+      "reason": "Cálculo usa registros/gabaritos preservados e não substitui validação independente dos rótulos. é função única do parágrafo.",
+      "anchors": [
+        {
+          "unit": "F0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "P0005",
+      "criterion": "P02",
+      "status": "PASS",
+      "reason": "methodology.limitations distingue mesma amostra/rótulos de validação independente; same_gold_all_conditions confirma referência preservada, não verdade dos rótulos.",
+      "anchors": [
+        {
+          "unit": "F0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "P0005",
+      "criterion": "P03",
+      "status": "PASS",
+      "reason": "Esta conferência retoma a auditoria executada; gabaritos são os embutidos nos registros originais.",
+      "anchors": [
+        {
+          "unit": "F0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "P0005",
+      "criterion": "P04",
+      "status": "PASS",
+      "reason": "Cálculo usa registros/gabaritos preservados e não substitui validação independente dos rótulos. acrescenta escopo, prova, distinção ou limite sem repetição vazia.",
+      "anchors": [
+        {
+          "unit": "F0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "P0005",
+      "criterion": "P05",
+      "status": "PASS",
+      "reason": "Cálculo usa registros/gabaritos preservados e não substitui validação independente dos rótulos. responde ao pedido de correção dos dados, sem auditar design/layout.",
+      "anchors": [
+        {
+          "unit": "F0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "P0005",
+      "criterion": "P06",
+      "status": "PASS",
+      "reason": "methodology.limitations distingue mesma amostra/rótulos de validação independente; same_gold_all_conditions confirma referência preservada, não verdade dos rótulos. A ressalva tem alcance local explícito.",
+      "anchors": [
+        {
+          "unit": "F0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "P0005",
+      "criterion": "P07",
+      "status": "PASS",
+      "reason": "NA: não introduz quantidade, apenas limite da avaliação realizada.",
+      "anchors": [
+        {
+          "unit": "F0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F01",
+      "status": "PASS",
+      "reason": "Cálculo usa registros/gabaritos preservados e não substitui validação independente dos rótulos.",
+      "anchors": [
+        {
+          "unit": "F0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F02",
+      "status": "PASS",
+      "reason": "Cálculo usa registros/gabaritos preservados e não substitui validação independente dos rótulos. Sujeito, operação e objeto delimitados na própria frase.",
+      "anchors": [
+        {
+          "unit": "F0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F03",
+      "status": "PASS",
+      "reason": "Esta conferência retoma a auditoria executada; gabaritos são os embutidos nos registros originais.",
+      "anchors": [
+        {
+          "unit": "F0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F04",
+      "status": "PASS",
+      "reason": "Esta conferência retoma a auditoria executada; gabaritos são os embutidos nos registros originais.",
+      "anchors": [
+        {
+          "unit": "F0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F05",
+      "status": "PASS",
+      "reason": "Esta conferência retoma a auditoria executada; gabaritos são os embutidos nos registros originais. Escopo é limitado aos dados explicitamente inventariados.",
+      "anchors": [
+        {
+          "unit": "F0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F06",
+      "status": "PASS",
+      "reason": "methodology.limitations distingue mesma amostra/rótulos de validação independente; same_gold_all_conditions confirma referência preservada, não verdade dos rótulos.",
+      "anchors": [
+        {
+          "unit": "F0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F07",
+      "status": "NA",
+      "reason": "NA: operações, resultados e inferências próprios desta auditoria; nenhum conteúdo de terceiros introduzido.",
+      "anchors": [
+        {
+          "unit": "F0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F08",
+      "status": "NA",
+      "reason": "NA: Cálculo usa registros/gabaritos preservados e não substitui validação independente dos rótulos. Não afirma relação causal de desempenho.",
+      "anchors": [
+        {
+          "unit": "F0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F09",
+      "status": "NA",
+      "reason": "NA: não introduz quantidade, apenas limite da avaliação realizada.",
+      "anchors": [
+        {
+          "unit": "F0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F10",
+      "status": "NA",
+      "reason": "NA: Cálculo usa registros/gabaritos preservados e não substitui validação independente dos rótulos. Não afirma ranking de modelos ou equivalência estatística.",
+      "anchors": [
+        {
+          "unit": "F0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F11",
+      "status": "NA",
+      "reason": "NA: Cálculo usa registros/gabaritos preservados e não substitui validação independente dos rótulos. Não estima população, efeito, teste ou intervalo estatístico.",
+      "anchors": [
+        {
+          "unit": "F0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Esta conferência retoma a auditoria executada; gabaritos são os embutidos nos registros originais. Métricas são nomes das saídas auditadas, não definição teórica nova.",
+      "anchors": [
+        {
+          "unit": "F0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F13",
+      "status": "PASS",
+      "reason": "Não depende de conhecimento de engenharia; Esta conferência retoma a auditoria executada; gabaritos são os embutidos nos registros originais.",
+      "anchors": [
+        {
+          "unit": "F0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F14",
+      "status": "PASS",
+      "reason": "Cálculo usa registros/gabaritos preservados e não substitui validação independente dos rótulos. Relações de enumeração/qualificação preservam alcance das orações.",
+      "anchors": [
+        {
+          "unit": "F0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F15",
+      "status": "NA",
+      "reason": "NA: não há empréstimo de prosa de terceiros; relatório descreve execução própria.",
+      "anchors": [
+        {
+          "unit": "F0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Reprocessar saídas com rótulos existentes não cria um novo julgamento independente dos rótulos; limite do procedimento é explícito.",
+      "anchors": [
+        {
+          "unit": "F0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F17",
+      "status": "PASS",
+      "reason": "Cálculo usa registros/gabaritos preservados e não substitui validação independente dos rótulos. Tempo verbal relata execução comprovada; limite impede promovê-la a estudo independente.",
+      "anchors": [
+        {
+          "unit": "F0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F18",
+      "status": "PASS",
+      "reason": "Conferência/constitui/validação mantêm concordância, regência e acentuação corretas.",
+      "anchors": [
+        {
+          "unit": "F0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F19",
+      "status": "NA",
+      "reason": "NA: Cálculo usa registros/gabaritos preservados e não substitui validação independente dos rótulos. Não introduz métrica de desempenho ou regra de sucesso.",
+      "anchors": [
+        {
+          "unit": "F0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F20",
+      "status": "PASS",
+      "reason": "Escopo negativo delimitado: Esta conferência retoma a auditoria executada; gabaritos são os embutidos nos registros originais.",
+      "anchors": [
+        {
+          "unit": "F0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F21",
+      "status": "PASS",
+      "reason": "Origem autoral da auditoria, com registro primário: methodology.limitations distingue mesma amostra/rótulos de validação independente; same_gold_all_conditions confirma referência preservada, não verdade dos rótulos.",
+      "anchors": [
+        {
+          "unit": "F0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F22",
+      "status": "NA",
+      "reason": "NA: resultados e métodos da auditoria própria; nenhuma proposição de terceiro atribuída.",
+      "anchors": [
+        {
+          "unit": "F0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "T0001",
+      "criterion": "T01",
+      "status": "PASS",
+      "reason": "Escopo das telas→registros usados para conferir seus valores; origem/destino confirmados e relação de especificação/qualificação, sem causalidade. ",
+      "anchors": [
+        {
+          "unit": "P0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        },
+        {
+          "unit": "P0002",
+          "quote": "A recontagem utilizou os 4.248 registros preservados das 12 condições, com 354 descrições por condição, e o recálculo separado de classe, roteamento e atributos cobriu os 2.124 registros da proposta sem chamar as funções do avaliador."
+        }
+      ]
+    },
+    {
+      "unit": "T0001",
+      "criterion": "T02",
+      "status": "PASS",
+      "reason": "Escopo das telas→registros usados para conferir seus valores; origem/destino confirmados e relação de especificação/qualificação, sem causalidade. ",
+      "anchors": [
+        {
+          "unit": "P0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        },
+        {
+          "unit": "P0002",
+          "quote": "A recontagem utilizou os 4.248 registros preservados das 12 condições, com 354 descrições por condição, e o recálculo separado de classe, roteamento e atributos cobriu os 2.124 registros da proposta sem chamar as funções do avaliador."
+        }
+      ]
+    },
+    {
+      "unit": "T0001",
+      "criterion": "T03",
+      "status": "PASS",
+      "reason": "Escopo das telas→registros usados para conferir seus valores; origem/destino confirmados e relação de especificação/qualificação, sem causalidade. Recontagem/recálculo separado distinguem reutilização de avaliador da implementação adicional de contagens/F1.",
+      "anchors": [
+        {
+          "unit": "P0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        },
+        {
+          "unit": "P0002",
+          "quote": "A recontagem utilizou os 4.248 registros preservados das 12 condições, com 354 descrições por condição, e o recálculo separado de classe, roteamento e atributos cobriu os 2.124 registros da proposta sem chamar as funções do avaliador."
+        }
+      ]
+    },
+    {
+      "unit": "T0001",
+      "criterion": "T04",
+      "status": "PASS",
+      "reason": "Escopo das telas→registros usados para conferir seus valores; origem/destino confirmados e relação de especificação/qualificação, sem causalidade. 354×12=4248 e354×6=2124; cada condição usa mesmos354IDs; não são novas chamadas a modelos.",
+      "anchors": [
+        {
+          "unit": "P0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        },
+        {
+          "unit": "P0002",
+          "quote": "A recontagem utilizou os 4.248 registros preservados das 12 condições, com 354 descrições por condição, e o recálculo separado de classe, roteamento e atributos cobriu os 2.124 registros da proposta sem chamar as funções do avaliador."
+        }
+      ]
+    },
+    {
+      "unit": "T0001",
+      "criterion": "T05",
+      "status": "PASS",
+      "reason": "Escopo das telas→registros usados para conferir seus valores; origem/destino confirmados e relação de especificação/qualificação, sem causalidade. Recontagem4248/12/N354 e cálculo separado2124/6 sem chamar evaluate_single/_build_summary.",
+      "anchors": [
+        {
+          "unit": "P0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        },
+        {
+          "unit": "P0002",
+          "quote": "A recontagem utilizou os 4.248 registros preservados das 12 condições, com 354 descrições por condição, e o recálculo separado de classe, roteamento e atributos cobriu os 2.124 registros da proposta sem chamar as funções do avaliador."
+        }
+      ]
+    },
+    {
+      "unit": "T0002",
+      "criterion": "T01",
+      "status": "PASS",
+      "reason": "Recontagem→confronto das transcrições apresentadas; origem/destino confirmados e relação de especificação/qualificação, sem causalidade. ",
+      "anchors": [
+        {
+          "unit": "P0002",
+          "quote": "A recontagem utilizou os 4.248 registros preservados das 12 condições, com 354 descrições por condição, e o recálculo separado de classe, roteamento e atributos cobriu os 2.124 registros da proposta sem chamar as funções do avaliador."
+        },
+        {
+          "unit": "P0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        }
+      ]
+    },
+    {
+      "unit": "T0002",
+      "criterion": "T02",
+      "status": "PASS",
+      "reason": "Recontagem→confronto das transcrições apresentadas; origem/destino confirmados e relação de especificação/qualificação, sem causalidade. ",
+      "anchors": [
+        {
+          "unit": "P0002",
+          "quote": "A recontagem utilizou os 4.248 registros preservados das 12 condições, com 354 descrições por condição, e o recálculo separado de classe, roteamento e atributos cobriu os 2.124 registros da proposta sem chamar as funções do avaliador."
+        },
+        {
+          "unit": "P0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        }
+      ]
+    },
+    {
+      "unit": "T0002",
+      "criterion": "T03",
+      "status": "PASS",
+      "reason": "Recontagem→confronto das transcrições apresentadas; origem/destino confirmados e relação de especificação/qualificação, sem causalidade. Ocorrências numéricas são entradas repetidas no texto, não valores únicos; verificações incluem concordância e integridade, não só medidas.",
+      "anchors": [
+        {
+          "unit": "P0002",
+          "quote": "A recontagem utilizou os 4.248 registros preservados das 12 condições, com 354 descrições por condição, e o recálculo separado de classe, roteamento e atributos cobriu os 2.124 registros da proposta sem chamar as funções do avaliador."
+        },
+        {
+          "unit": "P0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        }
+      ]
+    },
+    {
+      "unit": "T0002",
+      "criterion": "T04",
+      "status": "PASS",
+      "reason": "Recontagem→confronto das transcrições apresentadas; origem/destino confirmados e relação de especificação/qualificação, sem causalidade. 379 élen(checks),200élen(narrative_occurrences); zero falhas e zero não mapeados no confronto final.",
+      "anchors": [
+        {
+          "unit": "P0002",
+          "quote": "A recontagem utilizou os 4.248 registros preservados das 12 condições, com 354 descrições por condição, e o recálculo separado de classe, roteamento e atributos cobriu os 2.124 registros da proposta sem chamar as funções do avaliador."
+        },
+        {
+          "unit": "P0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        }
+      ]
+    },
+    {
+      "unit": "T0002",
+      "criterion": "T05",
+      "status": "PASS",
+      "reason": "Recontagem→confronto das transcrições apresentadas; origem/destino confirmados e relação de especificação/qualificação, sem causalidade. 379verificações e200ocorrências encerradas sem discrepância de números ou campos apresentados, inclusive PDF.",
+      "anchors": [
+        {
+          "unit": "P0002",
+          "quote": "A recontagem utilizou os 4.248 registros preservados das 12 condições, com 354 descrições por condição, e o recálculo separado de classe, roteamento e atributos cobriu os 2.124 registros da proposta sem chamar as funções do avaliador."
+        },
+        {
+          "unit": "P0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        }
+      ]
+    },
+    {
+      "unit": "T0003",
+      "criterion": "T01",
+      "status": "PASS",
+      "reason": "Concordância geral→explicação de duas diferenças numéricas que podem ser confundidas; origem/destino confirmados e relação de especificação/qualificação, sem causalidade. ",
+      "anchors": [
+        {
+          "unit": "P0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        },
+        {
+          "unit": "P0004",
+          "quote": "No destaque da recuperação, o delta de três corresponde a 345 descrições com alvo nos candidatos menos 342 com acerto final da proposta; a diferença entre proposta e híbrido nessa recuperação é de 51 descrições, calculada como 345 menos 294."
+        }
+      ]
+    },
+    {
+      "unit": "T0003",
+      "criterion": "T02",
+      "status": "PASS",
+      "reason": "Concordância geral→explicação de duas diferenças numéricas que podem ser confundidas; origem/destino confirmados e relação de especificação/qualificação, sem causalidade. ",
+      "anchors": [
+        {
+          "unit": "P0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        },
+        {
+          "unit": "P0004",
+          "quote": "No destaque da recuperação, o delta de três corresponde a 345 descrições com alvo nos candidatos menos 342 com acerto final da proposta; a diferença entre proposta e híbrido nessa recuperação é de 51 descrições, calculada como 345 menos 294."
+        }
+      ]
+    },
+    {
+      "unit": "T0003",
+      "criterion": "T03",
+      "status": "PASS",
+      "reason": "Concordância geral→explicação de duas diferenças numéricas que podem ser confundidas; origem/destino confirmados e relação de especificação/qualificação, sem causalidade. Nessa recuperação refere-se aGemini/k15; delta de três retoma recuperação versus resposta final da proposta.",
+      "anchors": [
+        {
+          "unit": "P0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        },
+        {
+          "unit": "P0004",
+          "quote": "No destaque da recuperação, o delta de três corresponde a 345 descrições com alvo nos candidatos menos 342 com acerto final da proposta; a diferença entre proposta e híbrido nessa recuperação é de 51 descrições, calculada como 345 menos 294."
+        }
+      ]
+    },
+    {
+      "unit": "T0003",
+      "criterion": "T04",
+      "status": "PASS",
+      "reason": "Concordância geral→explicação de duas diferenças numéricas que podem ser confundidas; origem/destino confirmados e relação de especificação/qualificação, sem causalidade. 345−342=3;345−294=51; são contagens de descrições, não pontos percentuais ou recuperação de todos os códigos.",
+      "anchors": [
+        {
+          "unit": "P0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        },
+        {
+          "unit": "P0004",
+          "quote": "No destaque da recuperação, o delta de três corresponde a 345 descrições com alvo nos candidatos menos 342 com acerto final da proposta; a diferença entre proposta e híbrido nessa recuperação é de 51 descrições, calculada como 345 menos 294."
+        }
+      ]
+    },
+    {
+      "unit": "T0003",
+      "criterion": "T05",
+      "status": "PASS",
+      "reason": "Concordância geral→explicação de duas diferenças numéricas que podem ser confundidas; origem/destino confirmados e relação de especificação/qualificação, sem causalidade. Delta3 é345−342 dentro da proposta, enquanto diferença entre recuperações dos métodos é345−294=51.",
+      "anchors": [
+        {
+          "unit": "P0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        },
+        {
+          "unit": "P0004",
+          "quote": "No destaque da recuperação, o delta de três corresponde a 345 descrições com alvo nos candidatos menos 342 com acerto final da proposta; a diferença entre proposta e híbrido nessa recuperação é de 51 descrições, calculada como 345 menos 294."
+        }
+      ]
+    },
+    {
+      "unit": "T0004",
+      "criterion": "T01",
+      "status": "PASS",
+      "reason": "Diferenças calculadas→limite da validação baseada nos mesmos gabaritos; origem/destino confirmados e relação de especificação/qualificação, sem causalidade. ",
+      "anchors": [
+        {
+          "unit": "P0004",
+          "quote": "No destaque da recuperação, o delta de três corresponde a 345 descrições com alvo nos candidatos menos 342 com acerto final da proposta; a diferença entre proposta e híbrido nessa recuperação é de 51 descrições, calculada como 345 menos 294."
+        },
+        {
+          "unit": "P0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "T0004",
+      "criterion": "T02",
+      "status": "PASS",
+      "reason": "Diferenças calculadas→limite da validação baseada nos mesmos gabaritos; origem/destino confirmados e relação de especificação/qualificação, sem causalidade. ",
+      "anchors": [
+        {
+          "unit": "P0004",
+          "quote": "No destaque da recuperação, o delta de três corresponde a 345 descrições com alvo nos candidatos menos 342 com acerto final da proposta; a diferença entre proposta e híbrido nessa recuperação é de 51 descrições, calculada como 345 menos 294."
+        },
+        {
+          "unit": "P0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "T0004",
+      "criterion": "T03",
+      "status": "PASS",
+      "reason": "Diferenças calculadas→limite da validação baseada nos mesmos gabaritos; origem/destino confirmados e relação de especificação/qualificação, sem causalidade. Esta conferência retoma a auditoria executada; gabaritos são os embutidos nos registros originais.",
+      "anchors": [
+        {
+          "unit": "P0004",
+          "quote": "No destaque da recuperação, o delta de três corresponde a 345 descrições com alvo nos candidatos menos 342 com acerto final da proposta; a diferença entre proposta e híbrido nessa recuperação é de 51 descrições, calculada como 345 menos 294."
+        },
+        {
+          "unit": "P0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "T0004",
+      "criterion": "T04",
+      "status": "PASS",
+      "reason": "Diferenças calculadas→limite da validação baseada nos mesmos gabaritos; origem/destino confirmados e relação de especificação/qualificação, sem causalidade. NA: não introduz quantidade, apenas limite da avaliação realizada.",
+      "anchors": [
+        {
+          "unit": "P0004",
+          "quote": "No destaque da recuperação, o delta de três corresponde a 345 descrições com alvo nos candidatos menos 342 com acerto final da proposta; a diferença entre proposta e híbrido nessa recuperação é de 51 descrições, calculada como 345 menos 294."
+        },
+        {
+          "unit": "P0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "T0004",
+      "criterion": "T05",
+      "status": "PASS",
+      "reason": "Diferenças calculadas→limite da validação baseada nos mesmos gabaritos; origem/destino confirmados e relação de especificação/qualificação, sem causalidade. Cálculo usa registros/gabaritos preservados e não substitui validação independente dos rótulos.",
+      "anchors": [
+        {
+          "unit": "P0004",
+          "quote": "No destaque da recuperação, o delta de três corresponde a 345 descrições com alvo nos candidatos menos 342 com acerto final da proposta; a diferença entre proposta e híbrido nessa recuperação é de 51 descrições, calculada como 345 menos 294."
+        },
+        {
+          "unit": "P0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D01",
+      "status": "NA",
+      "reason": "NA: fragmento autônomo; sem certificação de título/resumo/conclusão dos documentos científicos.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        },
+        {
+          "unit": "F0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        },
+        {
+          "unit": "F0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D02",
+      "status": "PASS",
+      "reason": "8/16telas,12condições,4248registros,2124proposta e354porcondição consistentes;379e200 são contagens de tipos diferentes.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        },
+        {
+          "unit": "F0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        },
+        {
+          "unit": "F0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D03",
+      "status": "NA",
+      "reason": "NA: não declara contribuição científica ou pergunta nova; relata auditoria solicitada.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        },
+        {
+          "unit": "F0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        },
+        {
+          "unit": "F0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D04",
+      "status": "PASS",
+      "reason": "Execução própria e uso dos rótulos existentes declarados, sem simular revisores distintos ou novos experimentos.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        },
+        {
+          "unit": "F0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        },
+        {
+          "unit": "F0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D05",
+      "status": "PASS",
+      "reason": "Nenhuma divergência numérica detectada; distinção de delta e limite da verdade dos gabaritos preservados.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        },
+        {
+          "unit": "F0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        },
+        {
+          "unit": "F0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D06",
+      "status": "PASS",
+      "reason": "Scripts e critérios de recálculo preservados no ledger; pares modelo/método/k, campos, estados e hashes permitem repetir análise dos registros.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        },
+        {
+          "unit": "F0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        },
+        {
+          "unit": "F0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D07",
+      "status": "PASS",
+      "reason": "Fonte primária é o ledger desta execução, com caminhos/versões dos dados e scripts; sem referência externa inventada.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        },
+        {
+          "unit": "F0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        },
+        {
+          "unit": "F0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D08",
+      "status": "PASS",
+      "reason": "Auditoria restrita a dados; nenhum slide/layout, rótulo ou resultado experimental alterado; arquivos alheios preservados.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        },
+        {
+          "unit": "F0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        },
+        {
+          "unit": "F0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D09",
+      "status": "PASS",
+      "reason": "Relatório separa escopo, reprocessamento, comparação, interpretação de duas subtrações e limite, com exemplos numéricos suficientes.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        },
+        {
+          "unit": "F0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        },
+        {
+          "unit": "F0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D10",
+      "status": "PASS",
+      "reason": "16unidades e181critérios examinados na versão atual; escopo das16telas confirmado no ledger sem amostragem parcial.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        },
+        {
+          "unit": "F0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        },
+        {
+          "unit": "F0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D11",
+      "status": "NA",
+      "reason": "NA: relatório não introduz obra/bibliografia de terceiros; fonte é registro primário da própria execução.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        },
+        {
+          "unit": "F0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        },
+        {
+          "unit": "F0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D12",
+      "status": "PASS",
+      "reason": "Contrato, texto, revisão, busca, validação e revisão final registrados em checkpoints sequenciais, sem fonte pendente; gate atual exigido.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        },
+        {
+          "unit": "F0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        },
+        {
+          "unit": "F0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D13",
+      "status": "PASS",
+      "reason": "Ledger primário basta para relatar execução própria; não se formula consenso, estudo independente ou nova verdade dos gabaritos.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        },
+        {
+          "unit": "F0003",
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+        },
+        {
+          "unit": "F0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "G0001",
+      "criterion": "G01",
+      "status": "PASS",
+      "reason": "Escopo→recontagem→confronto apresentado→distinção de delta→limite dos rótulos; cadeia responde integralmente à auditoria dos números.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        },
+        {
+          "unit": "F0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "G0001",
+      "criterion": "G02",
+      "status": "NA",
+      "reason": "NA: resumo novo da execução, sem revisão/tradução da prosa do artigo.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        },
+        {
+          "unit": "F0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    },
+    {
+      "unit": "G0001",
+      "criterion": "G03",
+      "status": "NA",
+      "reason": "NA: relatório autônomo, sem inserção no manuscrito ou slide.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+        },
+        {
+          "unit": "F0005",
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+        }
+      ]
+    }
+  ],
+  "risk_reviews": [],
+  "profile_overrides": {},
+  "references": [],
+  "source_requests": [],
+  "workflow": {
+    "steps": [
+      {
+        "id": "contract",
+        "status": "DONE",
+        "reason": "Auditoria apenas dos dados numéricos de todas as seções de resultados, síntese e falas; escopo/fonteprimária delimitados.",
+        "anchors": [
+          {
+            "unit": "F0001",
+            "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+          },
+          {
+            "unit": "F0003",
+            "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+          },
+          {
+            "unit": "F0005",
+            "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+          }
+        ],
+        "basis_sha256": "c852ef2aa557e0ac163cddca9059240da1154bba3b11056cf67d782a01b7d5d1",
+        "recorded_at": "2026-10-19T18:44:35.443255+00:00",
+        "reviewer": "codex-root"
+      },
+      {
+        "id": "draft",
+        "status": "DONE",
+        "reason": "Resumo da execução em cinco frases inventariado; sem mudança nos números publicados ou de produção.",
+        "anchors": [
+          {
+            "unit": "F0001",
+            "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+          },
+          {
+            "unit": "F0003",
+            "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+          },
+          {
+            "unit": "F0005",
+            "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+          }
+        ],
+        "basis_sha256": "c852ef2aa557e0ac163cddca9059240da1154bba3b11056cf67d782a01b7d5d1",
+        "recorded_at": "2026-10-19T18:44:35.499038+00:00",
+        "reviewer": "codex-root"
+      },
+      {
+        "id": "initial_review",
+        "status": "DONE",
+        "reason": "181critérios semânticos,16unidades e quatro conexões examinados, sem alertas ou fontependente.",
+        "anchors": [
+          {
+            "unit": "F0001",
+            "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+          },
+          {
+            "unit": "F0003",
+            "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+          },
+          {
+            "unit": "F0005",
+            "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+          }
+        ],
+        "basis_sha256": "9043b51b06227817b8963811b50f8d9028f63ae534a0935d38aca6fa65539d60",
+        "recorded_at": "2026-10-19T18:44:35.555417+00:00",
+        "reviewer": "codex-root"
+      },
+      {
+        "id": "source_search",
+        "status": "DONE",
+        "reason": "12condições/rawfiles,artigoLaTeX/PDF,relatórios e16superfícies DOM/PDF e roteiros consultados; todos arquivos disponíveis.",
+        "anchors": [
+          {
+            "unit": "F0001",
+            "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+          },
+          {
+            "unit": "F0003",
+            "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+          },
+          {
+            "unit": "F0005",
+            "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+          }
+        ],
+        "basis_sha256": "76280b595da1da9edfbc0a686531ff193d3aee0f3b27aa0d9a6621f11191ebbd",
+        "recorded_at": "2026-10-19T18:44:35.606918+00:00",
+        "reviewer": "codex-root"
+      },
+      {
+        "id": "source_validation",
+        "status": "DONE",
+        "reason": "Recontagem4248,recálculo separado2124 e379checks/200ocorrências conferidos; fontes estáveis após reexportaçãoPDF concomitante sem mudança numérica.",
+        "anchors": [
+          {
+            "unit": "F0001",
+            "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+          },
+          {
+            "unit": "F0003",
+            "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+          },
+          {
+            "unit": "F0005",
+            "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+          }
+        ],
+        "basis_sha256": "76280b595da1da9edfbc0a686531ff193d3aee0f3b27aa0d9a6621f11191ebbd",
+        "recorded_at": "2026-10-19T18:44:35.662993+00:00",
+        "reviewer": "codex-root"
+      },
+      {
+        "id": "final_review",
+        "status": "DONE",
+        "reason": "Escopo completo sem discrepância; delta3 contextualizado e limite dos gabaritos exposto; números do resumo rastreiam ledger atual.",
+        "anchors": [
+          {
+            "unit": "F0001",
+            "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49."
+          },
+          {
+            "unit": "F0003",
+            "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs."
+          },
+          {
+            "unit": "F0005",
+            "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos."
+          }
+        ],
+        "basis_sha256": "3e42dd9a74ab8fdd678b5a69c5d229e78b4428b23315bd18a4dc6add9b562d7d",
+        "recorded_at": "2026-10-19T18:44:35.721472+00:00",
+        "reviewer": "codex-root"
+      }
+    ],
+    "history": [],
+    "reconciliation": null
+  },
+  "attribution_reviews": [
+    {
+      "unit": "F0001",
+      "unit_sha256": "54bc757df878cda420f1b3963dd1ce849e91cfb6b44944fa4c991d3ee7e03b73",
+      "status": "PASS",
+      "reason": "presentation_checks.scope lista os16artefatos; cada registro do DOM foi coletado por título/kind e conferido contra fonte correspondente.",
+      "claims": [
+        {
+          "id": "C-F0001",
+          "start": 0,
+          "end": 186,
+          "quote": "Foram conferidos os dados das oito seções de resultados e síntese da apresentação ENIAC, nas telas atuais 24–31, e os resultados correspondentes da versão completa, nas telas 40–46 e 49.",
+          "origin": "own_result",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Oito telasENIAC24–31 e oito correspondentes completas40–46/49 compõem escopo numérico efetivamente lido.",
+          "support": [
+            {
+              "source": "AUD",
+              "quote": "\"id\": 24",
+              "locator": "presentation_checks.scope"
+            }
+          ],
+          "citations": []
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "unit_sha256": "c09409d8aa02654646b19ccabeea28abe3f4730c86ed10af6038447320f57e20",
+      "status": "PASS",
+      "reason": "raw_record_count4248/condition_count12 eindependent_stage_recount.record_count2124, com6condições; scripts independentes não importam avaliador.",
+      "claims": [
+        {
+          "id": "C-F0002",
+          "start": 0,
+          "end": 234,
+          "quote": "A recontagem utilizou os 4.248 registros preservados das 12 condições, com 354 descrições por condição, e o recálculo separado de classe, roteamento e atributos cobriu os 2.124 registros da proposta sem chamar as funções do avaliador.",
+          "origin": "own_result",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Recontagem4248/12/N354 e cálculo separado2124/6 sem chamar evaluate_single/_build_summary.",
+          "support": [
+            {
+              "source": "AUD",
+              "quote": "\"raw_record_count\": 4248",
+              "locator": "raw_record_count, conditions e independent_stage_recount"
+            }
+          ],
+          "citations": []
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "unit_sha256": "0ad0221d5db0c604c5d7850ed2d6786cd0b2d69dcba651ae3e3cf07dc338da5c",
+      "status": "PASS",
+      "reason": "presentation_checks.statusPASS/check_count379/narrative_count200/failures[]/unmapped[]; dois PDFs por página comparados numericamente, sem exame de layout.",
+      "claims": [
+        {
+          "id": "C-F0003",
+          "start": 0,
+          "end": 296,
+          "quote": "As 379 verificações de concordância e integridade e as 200 ocorrências numéricas examinadas nas linhas de conteúdo, notas e roteiro oral não apontaram divergências nos percentuais, contagens, F1, denominadores, saídas vazias, chamadas, tokens ou razões, incluindo a transcrição numérica dos PDFs.",
+          "origin": "own_result",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "379verificações e200ocorrências encerradas sem discrepância de números ou campos apresentados, inclusive PDF.",
+          "support": [
+            {
+              "source": "AUD",
+              "quote": "\"check_count\": 379",
+              "locator": "presentation_checks checks/failures/narrative_occurrences"
+            }
+          ],
+          "citations": []
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "unit_sha256": "1c155380710071c9ad8fe62c1ea0c10538a2b28c47c8ea23b83a0d04c06d1a82",
+      "status": "PASS",
+      "reason": "Condições Geminik15:graphcandidates345/final342 ehybridcandidates294; confronto pareado confirma3 perdas finais na proposta e2 no híbrido.",
+      "claims": [
+        {
+          "id": "C-F0004",
+          "start": 0,
+          "end": 241,
+          "quote": "No destaque da recuperação, o delta de três corresponde a 345 descrições com alvo nos candidatos menos 342 com acerto final da proposta; a diferença entre proposta e híbrido nessa recuperação é de 51 descrições, calculada como 345 menos 294.",
+          "origin": "own_inference",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Delta3 é345−342 dentro da proposta, enquanto diferença entre recuperações dos métodos é345−294=51.",
+          "support": [
+            {
+              "source": "AUD",
+              "quote": "\"candidate_hit_count\": 345",
+              "locator": "conditions/Gemini/k15 e pairwise_checks"
+            }
+          ],
+          "citations": []
+        }
+      ]
+    },
+    {
+      "unit": "F0005",
+      "unit_sha256": "655589df598cf4694282e5fa02f4c4c67a604de867e603355e1c138282f8840f",
+      "status": "PASS",
+      "reason": "methodology.limitations distingue mesma amostra/rótulos de validação independente; same_gold_all_conditions confirma referência preservada, não verdade dos rótulos.",
+      "claims": [
+        {
+          "id": "C-F0005",
+          "start": 0,
+          "end": 154,
+          "quote": "Esta conferência recalcula os resultados usando os registros e gabaritos preservados; não constitui nova validação independente da correção dos gabaritos.",
+          "origin": "own_inference",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Cálculo usa registros/gabaritos preservados e não substitui validação independente dos rótulos.",
+          "support": [
+            {
+              "source": "AUD",
+              "quote": "Same observations and same labels, not independent validation of gold correctness.",
+              "locator": "methodology.limitations e source inventory"
+            }
+          ],
+          "citations": []
+        }
+      ]
+    }
+  ]
+}

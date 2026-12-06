@@ -1,0 +1,156 @@
+{
+  "state": "DRAFT_FOR_NATIVE_VISUAL_PRODUCTION_NOT_YET_ACCEPTED",
+  "spoken_source": "../replanejamento/ROTEIRO-FALA.md",
+  "spoken_sha256": "2a138b9fb0db2edc02e3414e6fbbc2f87f4e6fba79f56609451566edaca383ca",
+  "main_slides": 11,
+  "planned_seconds": 540,
+  "audience": "Cientistas da computação, sem conhecimento pressuposto de Engenharia Civil ou leitura do artigo",
+  "slides": [
+    {
+      "index": 1,
+      "title": "Knowledge Graph-Guided Entity Linking with LLMs for the Identification of Construction Cost Items",
+      "points": [
+        "Renato Ramos · Renato Fileto — Universidade Federal de Santa Catarina (UFSC)",
+        "Diego Calvetti — Pontificia Universidad Católica de Chile",
+        "ENIAC"
+      ],
+      "design": "Cover: make the full ORIGINAL ENGLISH PAPER TITLE dominant in 3–4 generous lines, navy and teal emphasis. Do not invent a competing Portuguese headline. White canvas, confident editorial hierarchy faithful to the approved pilot. Small authors below, with correct affiliations. A quiet text→graph→code motif may occupy the side, not dominate the title. No internal project name or draft footer."
+    },
+    {
+      "index": 2,
+      "title": "Da descrição ao serviço de referência",
+      "points": [
+        "Descrição do projeto → serviço do catálogo SINAPI",
+        "Exemplo: tubo para esgoto · dimensão nominal 100 mm",
+        "O alvo é um serviço de fornecimento e instalação, não só o material [CAIXA, 2023].",
+        "SINAPI: Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil [IBGE, 2017]."
+      ],
+      "design": "Reinterpret the FIRST approved pilot composition, with a large detailed line illustration of a pipe and socket, not a tiny icon. Pipe should occupy approximately one third of the content area. Two or three well-balanced zones: readable input description, catalog, service (material + installation). A small material-to-service contrast is central. Never draw a longitudinal 100mm dimension: label it nominal dimension, no physical measurement arrow. Do not introduce a code as the uniquely correct answer. No 'example from the article'. SCIENTIFIC VISUAL CORRECTION: the service illustration on the right MUST NOT have clamps, brackets, fixings, support bases or concrete pedestals. CAIXA excludes these from composition89714, and they must not be the visual transformation from material to service. Instead show the tube connected as a horizontal sewage branch leading from a sanitary collection point, with no support hardware depicted. Preserve the large isolated pipe on the left and all existing scientific text/citations. This is an installation-context illustration, not a bill of included components."
+    },
+    {
+      "index": 3,
+      "title": "O mesmo tubo, condições diferentes",
+      "points": [
+        "Ramal: trecho horizontal dos pontos de coleta · serviço 89714 [CAIXA, 2023].",
+        "Prumada: encaminhamento vertical · serviço 89800 [CAIXA, 2023].",
+        "Subcoletor aéreo: recebe o esgoto dos tubos de queda antes da tubulação enterrada · serviço 89848 [CAIXA, 2023].",
+        "A descrição não informa a posição de instalação.",
+        "Esquema didático, sem escala; códigos de serviços de fornecimento e instalação, não do tubo isolado."
+      ],
+      "design": "A large coherent building-section diagram, not three unrelated pipe icons. Show a sanitary collection point, horizontal ramal, vertical sewage drop pipe, and lower ABOVE-GROUND subcoletor going toward a separate buried line. Callouts connect each service code to its installation condition, not to isolated material. Show direction of SEWAGE flow only in the sewage network. If ventilation is shown, keep it separate; never route sewage through it. The subcoletor must not lie below the drawn ground. Do not imply every horizontal segment is the same service. Illustration didactic, no engineering approval stamp."
+    },
+    {
+      "index": 4,
+      "title": "A ontologia organiza o que será consultado",
+      "points": [
+        "Esquema: tipos de entidade e propriedades",
+        "Serviço SINAPI → COMPONENTE → Componente original",
+        "Serviço SINAPI → pertenceAoCaderno → Caderno técnico",
+        "Serviço SINAPI → predicado do atributo → Valor de atributo",
+        "Componente original → normalizadoComo → Família normalizada",
+        "TBox: terminologia · ABox: asserções sobre instâncias [Herman, 2005].",
+        "Projeção das relações implementadas; não representa axiomas de domínio, alcance ou cardinalidade."
+      ],
+      "design": "A true small node-edge NETWORK with clearly named directed predicates, not a row of cards or a process diagram. Central service type fans out to original component, technical document and value. Original component points to normalized family. Treat arrows as selected relations in the implemented model, not a domain/range axiom diagram; no reasoner shield. Do not draw service→attribute-resource→value as the service query path. Keep TBox/ABox as a compact lower distinction, not a second giant graph. Maintain generous whitespace and large labels."
+    },
+    {
+      "index": 5,
+      "title": "Da documentação ao grafo",
+      "points": [
+        "Composição 89714 · caderno de esgoto · página 20 [CAIXA, 2023].",
+        "Caminho ativo: componente instalado em ramal → 100 MM [CAIXA, 2023].",
+        "Leitura multimodal → caminhos reunidos → associação de código e origem",
+        "Organização e normalização → entidades e relações",
+        "Proveniência não garante extração documental perfeita."
+      ],
+      "design": "Show TRANSFORMATIONS of the same example, with real document tree excerpt → two-level structured path → code/provenance record → small resulting graph. Use the supplied actual tree as documentary content only, not a decorative fake PDF. The real path for89714 is component-installed-in-ramal then100MM; PVC is part of the component label, NOT a separate extracted MATERIAL node. Distinguish the construction process from later serialization; no implication the current builder reextracts PDF or reasons over OWL. Avoid four generic logos. Keep each intermediate visible. SCIENTIFIC LABEL CORRECTION: the left tree is a faithful REDRAW, not an unmodified facsimile; label it Árvore adaptada de CAIXA,2023·p.20. Preserve exactly the original component and40/50/75/100MMalternatives, only100MMactive. The final mini-network is a human-readable summary, not literal RDF triples: label the panel RESUMO DO REGISTRO with subtitle relações conceituais; rótulos abreviados. In particular origem summarizes document/page/source and must not be presented as an implemented RDF predicate. Slide6shows exact predicates separately. Preserve intermediate path, code89714and provenance."
+    },
+    {
+      "index": 6,
+      "title": "Um serviço concreto no grafo",
+      "points": [
+        "Serviço 89714 → COMPONENTE → tubo instalado em ramal",
+        "Serviço 89714 → pertenceAoCaderno → caderno de esgoto",
+        "Serviço 89714 → DIMENSAO_NOMINAL → recurso 100 MM",
+        "Componente original → normalizadoComo → família TUBO",
+        "RDF: sujeito · predicado · objeto [W3C, 2014].",
+        "Expansão da família: navegação inversa até os componentes originais",
+        "Subgrafo selecionado; identificadores e rótulos abreviados para apresentação."
+      ],
+      "design": "Make the real89714 node dominant. Directed solid edges must match the listed facts. Dimension is a RESOURCE value100MM, not pipe length or a literal substituted for the actual edge. Differentiate the code literal from the service type. Show original→family normalizadoComo as a solid labeled edge; show inverse NAVIGATION as a different dashed traversal, NOT a fabricated inverse RDF property. Tiny legend differentiates relation versus navigation. Reuse the visual grammar of slide4, now concrete. SCIENTIFIC LABEL CORRECTION: central89714resource is a concrete INSTANCE of ServicoSinapi, never a class/type89714. Its small header must read INSTÂNCIA · ServicoSinapi, not TIPO DE SERVIÇO. Preserve literal-code distinction, all directed predicates,100MMas resource and dashed inverse navigation."
+    },
+    {
+      "index": 7,
+      "title": "Interpretar, consultar, selecionar",
+      "points": [
+        "INTERPRETAR · categoria → grupo funcional → caderno → componente → atributos",
+        "Exemplo didático: contexto de esgoto · família TUBO · dimensão nominal 100 mm",
+        "CONSULTAR · expandir originais → filtrar ramo → pontuar coincidências",
+        "Reunir → remover códigos duplicados → ordenar por pontuação decrescente → até k candidatos",
+        "SELECIONAR · solicitar até 3 códigos dos candidatos",
+        "Coincidências de atributos somam pontos; não exigimos que todos coincidam.",
+        "Instruir a copiar códigos não garante, sozinho, sua validade."
+      ],
+      "design": "Recover the SECOND pilot's three large macrozones, while showing actual state changes of the recurring tube example. Five compact fields for interpretation, a real recognizable small graph and candidate list in the middle, and a restrained final-selection block. No five robots, no seven-call claim, no correctness shield/checkmarks. Use blue for language-model interpretation, teal for graph operations; preserve explicit captions. This is didactic, not a trace from a new execution. k is a maximum, never demand exactly15candidates. Avoid too many tiny boxes; the three macrooperations must read first. FREEZE THE DIDACTIC CONTENT: show interpretation fields category=instalações hidrossanitárias, functional group=esgoto, technical document=caderno de esgoto, normalized component=TUBO, nominal dimension=100 MM. Candidate-list excerpt may show ONLY the documented examples89714(ramal),89800(prumada),89848(subcoletor aéreo), explicitly captioned EXCERTO DIDÁTICO — NÃO É RETORNO OBSERVADO. Do not invent scores, ranks, confidence, actual returned candidates or observed final selections. Final block says only PEDIDO: ATÉ3CÓDIGOS DA LISTA; no specific code is asserted to have been selected. This illustration teaches the contract, not a recorded execution."
+    },
+    {
+      "index": 8,
+      "title": "Duas rotas, uma regra de acerto",
+      "points": [
+        "Proposta: interpretação em etapas → consulta ao grafo → seleção pelo modelo",
+        "Comparador híbrido: vetores por similaridade + termos ponderados → fusão por posições → seleção pelo modelo [Qwen3-Embedding] [FastEmbed 0.8.0] [Qdrant, s.d.].",
+        "354 descrições com referência não vazia · 3 projetos · catálogo do recorte: 3.174 serviços",
+        "GPT-5.4 nano · Gemini 3.1 Flash Lite · k = 5, 10 ou 15 candidatos",
+        "Hit@3: ao menos um código aceitável entre até 3 saídas",
+        "Métrica de presença de um alvo, não de correção de todas as saídas."
+      ],
+      "design": "Two clear lanes with common description input and output cap3. In hybrid lane visibly split dense vector comparison and lexical term weights, then join via rank-position fusion before model. Graph lane shows structured interpretation/query rather than just a database icon. Below, show the evaluation contract and a compact existential-hit example. Do not call contexts/post-validation identical or claim causal isolation. Population354 and catalog3174are distinct visual quantities; do not imply3174evaluation observations. Say fusão POR posições, never sum the rank numbers themselves. If separating the three operations into visual boxes, keep[Qwen3-Embedding] with vector comparison,[FastEmbed0.8.0] with lexical weights,[Qdrant,s.d.] with rank fusion. The existential-hit example must be purely symbolic (target A, outputs A/B/C), explicitly didactic, with only A marked acceptable; never claim all outputs are correct."
+    },
+    {
+      "index": 9,
+      "title": "Hit@3 maior nos seis pares observados",
+      "points": [
+        "N = 354 descrições por condição · até 3 códigos finais",
+        "GPT-5.4 nano · k5: 86,72% grafo / 61,86% híbrido · k10: 87,85% / 71,47% · k15: 87,85% / 77,12%",
+        "Gemini 3.1 Flash Lite · k5: 95,20% grafo / 62,43% híbrido · k10: 96,33% / 72,60% · k15: 96,61% / 82,49%",
+        "Gemini · k15: 342 / 354 contra 292 / 354 · diferença de 14,12 pontos percentuais",
+        "Comparação descritiva de sistemas completos; não isola o efeito causal da ontologia."
+      ],
+      "design": "Use a deterministic exact chart asset for the six paired conditions, not image-model-invented bar lengths. Large96,61%hero can accompany the highlighted Gemini15pair, not hide other conditions. Identical0–100Hit@3axis and series colors; sample and condition always recoverable. Use concise labels and precise numerical values. Native slide may compose around the exact chart asset after it is supplied."
+    },
+    {
+      "index": 10,
+      "title": "Contrapartida e alcance",
+      "points": [
+        "2,64× · tokens médios atribuídos por descrição: proposta / híbrido",
+        "Mesma condição: Gemini 3.1 Flash Lite · k = 15 · N = 354",
+        "Não é medida de preço nem de latência.",
+        "Referências não vazias · duas classes de instalações",
+        "Anotação assistida, conferida por engenheiro civil; sem segundo anotador independente documentado",
+        "Não avaliamos aqui a rejeição dos casos sem referência."
+      ],
+      "design": "One operational contrast plus two or three grouped limitations, not six tiny defensive bullets. Large2,64×with explicit numerator/divisor and SAME Gemini15condition. Tokens should not be drawn as dollars, clocks, or physical call counts. An engineer/annotation icon may support the reference limitation but does not certify independent review. Keep scope limits legible; no universal-performance claim."
+    },
+    {
+      "index": 11,
+      "title": "Representação explícita, uso operacional, evidência",
+      "points": [
+        "Representação: serviços, documentos, componentes e características conectados",
+        "Método: interpretar → consultar → selecionar",
+        "No recorte avaliado: Hit@3 maior nos seis pares, com mais tokens na condição destacada",
+        "Obrigado. Perguntas?",
+        "Renato Ramos · Renato Fileto — UFSC",
+        "Diego Calvetti — Pontificia Universidad Católica de Chile"
+      ],
+      "design": "A confident closing that reuses document→representation→linking visual motifs. Three contributions aligned with the preceding argument, no new result, product name, slogan promising reliability, or giant thank-you drowning the synthesis. Small authors/affiliations. End main talk here at the9-minute editorial target, leave questions separate."
+    }
+  ],
+  "previous_spec_sha256": "0d24e46ac6f68b2999c13cc5d6673acebc56b5ed26e231d75515a7c7c1805d4b",
+  "change_notes": [
+    "Conteúdo ilustrativo da tela7congelado, sem retorno/seleção/escore inventados.",
+    "Tela8: fusão por posições; referências locais preservadas por operação.",
+    "Tela2: remover suportes/bases da comparação material→serviço, pois não integram a composição89714.",
+    "Tela5: identificar árvore adaptada e rede final como resumo conceitual, não fac-símile/triplas literais.",
+    "Tela6: cabeçalho explícito de instância, não tipo de serviço."
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "projectId": "20261015215843-eniac-artigo-10-minutos-sk6s",
+  "title": "ENIAC — artigo · 10 minutos",
+  "status": "ready",
+  "config": {
+    "requirement": "Apresentação em português do artigo Knowledge Graph-Guided Entity Linking with LLMs for the Identification of Construction Cost Items. 10 slides principais para 9 minutos estimados + 1 minuto de margem até10; 2 slidesde apoio somente para perguntas(5min adicionais). Ramos/Fileto UFSC, Calvetti Pontificia Universidad Católica de Chile. Usar exatamente conteúdo auditado fornecido separadamente. Os PNGs serão compostos deterministicamente e importados pelo recurso nativo de upload de slides para preservar texto, geometria e escalas; não executar geração autônoma. Não herdar três slides/semcapa/rascunho do piloto. Visual Scientific Web Navy&Teal aprovado. Não tratar ganho descritivo como causal ou significância.",
+    "aspect": "16:9",
+    "pages": 12,
+    "language": "auto",
+    "style": "Modern scientific presentation with a precise web landing-page visual system. Light backgrounds, navy ink, teal primary and blue accents, generous whitespace, large readable Inter sans-serif typography, subtle cards and consistent line icons. One unmistakable message per slide. Diagrams have simple left-to-right arrows, explicit labels and no crossed lines. Use plots and examples where useful. The NEW brief determines slide count, cover, topic, language and content. Reference images guide visual style only: do not copy their claims, figures, page numbers, dimensional annotations or validation symbols.",
+    "resolution": "2K",
+    "engine": "codex",
+    "projectTemplateId": "20261015213759865-renato-scientific-web-navy-teal-4qhqa",
+    "materialIds": [
+      "20261015213259377-6vjz.txt",
+      "tpl-ntific-web-navy-teal-4qhqa-reference-1.png",
+      "tpl-ntific-web-navy-teal-4qhqa-reference-2.png",
+      "tpl-ntific-web-navy-teal-4qhqa-reference-3.png"
+    ],
+    "materialContexts": [
+      {
+        "id": "20261015213259377-6vjz.txt",
+        "name": "artigo-eniac-fonte.txt",
+        "role": "Fonte autoral de conteúdo: artigo apresentado, sem garantias de que cada simplificação corresponda ao código."
+      },
+      {
+        "id": "tpl-ntific-web-navy-teal-4qhqa-reference-1.png",
+        "name": "ENIAC — piloto visual de 3 slides · slide 1.png",
+        "role": "Project template visual reference"
+      },
+      {
+        "id": "tpl-ntific-web-navy-teal-4qhqa-reference-2.png",
+        "name": "ENIAC — piloto visual de 3 slides · slide 2.png",
+        "role": "Project template visual reference"
+      },
+      {
+        "id": "tpl-ntific-web-navy-teal-4qhqa-reference-3.png",
+        "name": "ENIAC — piloto visual de 3 slides · slide 3.png",
+        "role": "Project template visual reference"
+      }
+    ],
+    "designSystem": {
+      "version": 1,
+      "brand": {
+        "name": "ENIAC · Chain KG · Apresentação do artigo",
+        "tagline": "",
+        "voice": "Científica, direta, didática, sem promessas não avaliadas",
+        "logoUsage": "Text-only author affiliations; do not invent logos.",
+        "assetMaterialIds": []
+      },
+      "style": {
+        "direction": "Web landing page aplicada a slides científicos, com diagramas precisos",
+        "keywords": "Modern scientific presentation with a precise web landing-page visual system. Light backgrounds, navy ink, teal primary and blue accents, generous whitespace, large readable Inter sans-serif typography, subtle cards and consistent line icons. One unmistakable message per slide. Diagrams have simple left-to-right arrows, explicit labels and no crossed lines. Use plots and examples where useful. The NEW brief determines slide count, cover, topic, language and content. Reference images guide visual",
+        "imageTreatment": "Sem fotografias ou decoração; diagrama e gráfico prioritários"
+      },
+      "colors": {
+        "primary": "#0F766E",
+        "primaryTint": "#E7F1F1",
+        "accent": "#2563EB",
+        "accentTint": "#EBECEE",
+        "ink": "#0F172A",
+        "surface": "#FFFFFF",
+        "background": "#F8FAFC",
+        "backgroundWarm": "#FBF7F2"
+      },
+      "typography": {
+        "headingFont": "Inter",
+        "bodyFont": "Inter",
+        "monoFont": "JetBrains Mono",
+        "headingWeight": 700,
+        "bodyWeight": 400,
+        "scale": "Títulos muito grandes; corpo mínimo24px; rodapés legíveis"
+      },
+      "effects": {
+        "shadow": "Soft, low-elevation shadow; avoid heavy floating cards",
+        "border": "1px hairline using Ink at 12% opacity",
+        "texture": "Clean surfaces; use texture only when it belongs to the selected visual direction"
+      },
+      "spacing": {
+        "density": "spacious",
+        "baseUnit": 8,
+        "sectionGap": 32
+      },
+      "radius": {
+        "card": 16,
+        "control": 10,
+        "pill": 999
+      }
+    },
+    "fast": true,
+    "template": "acad-lab-poster",
+    "mode": "direct"
+  },
+  "pages": [
+    {
+      "index": 1,
+      "title": "Da descrição ao código SINAPI",
+      "points": [
+        "Vinculação de itens de construção com modelos de linguagem e grafo de conhecimento",
+        "Descrição do projeto",
+        "Grafo + modelo de linguagem",
+        "Códigos do catálogo",
+        "SINAPI: Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil [IBGE, 2017]",
+        "Artigo: título e autoria; afiliações confirmadas pelos autores."
+      ],
+      "status": "rendered",
+      "image": "01.png",
+      "imageUpdatedAt": 1792101922195,
+      "description": "User-uploaded slide image",
+      "speakerNotes": "Tempo-alvo: 40s (estimativa editorial).\n\nOlá, eu sou Renato Ramos, da UFSC. Este é um trabalho com Renato Fileto, também da UFSC, e Diego Calvetti, da Pontificia Universidad Católica de Chile. SINAPI significa Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil [IBGE, 2017]. Investigamos como associar descrições de serviços de construção aos códigos desse sistema. A proposta combina a interpretação de um modelo de linguagem com a estrutura técnica de um grafo de conhecimento. Vou mostrar o problema, como o método funciona e o que encontramos na comparação experimental."
+    },
+    {
+      "index": 2,
+      "title": "Uma descrição, mais de uma alternativa",
+      "points": [
+        "No exemplo do artigo, o texto informa o tubo, mas não a posição de instalação.",
+        "EXEMPLO DIDÁTICO DO ARTIGO",
+        "Tubo PVC para esgoto · 100 mm",
+        "Posição de instalação não informada",
+        "89714 · ramal: trecho horizontal dos pontos de coleta [CAIXA, 2023]",
+        "89800 · prumada: encaminhamento vertical [CAIXA, 2023]",
+        "89848 · subcoletor aéreo: trecho inferior que conduz às tubulações enterradas [CAIXA, 2023]",
+        "Objetivo: vincular a descrição a códigos tecnicamente aceitáveis do catálogo.",
+        "Artigo, §3.3; CAIXA (2023), Caderno de esgoto, item 5: rótulos abreviados, não descrições oficiais completas."
+      ],
+      "status": "rendered",
+      "image": "02.png",
+      "imageUpdatedAt": 1792101922249,
+      "description": "User-uploaded slide image",
+      "speakerNotes": "Tempo-alvo: 55s (estimativa editorial).\n\nComecemos pelo exemplo do artigo, aqui abreviado: um tubo de PVC para esgoto com dimensão nominal de cem milímetros. A descrição não informa onde o tubo será instalado. Na referência do estudo, há alternativas para ramal, prumada e subcoletor aéreo. O ramal é um trecho horizontal dos pontos de coleta; a prumada é o encaminhamento vertical; o subcoletor é o trecho inferior que conduz às tubulações enterradas [CAIXA, 2023]. Portanto, não estamos simplesmente escolhendo a descrição com palavras mais parecidas. Queremos ligar o texto a códigos tecnicamente aceitáveis, respeitando o que foi informado e sem inventar a informação que falta. Essa ausência também explica por que admitimos mais de um código como resposta. O exemplo é didático: não representa uma nova execução feita para esta apresentação."
+    },
+    {
+      "index": 3,
+      "title": "O catálogo vira uma estrutura de decisão",
+      "points": [
+        "No nosso grafo, entidades e relações tornam os caminhos do catálogo consultáveis.",
+        "Classe",
+        "Grupo funcional",
+        "Caderno técnico",
+        "Componente",
+        "Serviço SINAPI",
+        "Atributo → valor",
+        "3.174 serviços no recorte avaliado",
+        "Instalações hidrossanitárias · instalações elétricas",
+        "Cadernos → entidades e relações → consultas estruturadas",
+        "Artigo, §3.2; grafo RDF local e consultas em src/chain_kg/graphdb_store.py."
+      ],
+      "status": "rendered",
+      "image": "03.png",
+      "imageUpdatedAt": 1792101922309,
+      "description": "User-uploaded slide image",
+      "speakerNotes": "Tempo-alvo: 45s (estimativa editorial).\n\nEm vez de tratar o SINAPI apenas como uma lista de textos, representamos seus serviços por entidades e relações. O recorte experimental reúne três mil cento e setenta e quatro serviços de instalações hidrossanitárias e elétricas. A estrutura conecta classe, grupo funcional, caderno técnico, componente, serviço e seus atributos e valores. Na nossa representação, o caderno identifica a documentação técnica daquela família de serviços. Essa organização permite consultar quais opções existem em cada contexto. Não estamos afirmando que o grafo comprova a compatibilidade sozinho: ele fornece opções e relações para as decisões seguintes."
+    },
+    {
+      "index": 4,
+      "title": "Interpretar o texto, consultar o grafo",
+      "points": [
+        "Cinco etapas de interpretação antecedem a recuperação; o modelo decide novamente ao final.",
+        "Entrada: descrição do projeto",
+        "1 · Classe",
+        "2 · Grupo funcional",
+        "3 · Caderno",
+        "4 · Componente",
+        "5 · Atributos",
+        "6 · Recuperação no grafo",
+        "7 · Desambiguação final",
+        "Modelo de linguagem: interpreta o texto entre opções fornecidas",
+        "Grafo: fornece opções, expande componentes e recupera candidatos",
+        "Até k candidatos → até K = 3 códigos finais",
+        "Artigo, §3.3; pipeline.py e graphdb_store.py: implementação, não garantia de correção semântica."
+      ],
+      "status": "rendered",
+      "image": "04.png",
+      "imageUpdatedAt": 1792101922361,
+      "description": "User-uploaded slide image",
+      "speakerNotes": "Tempo-alvo: 65s (estimativa editorial).\n\nO método tem sete etapas. Nas cinco primeiras, o modelo de linguagem interpreta a descrição para selecionar classe, grupo funcional, caderno, componente e atributos. As opções oferecidas são obtidas do grafo. Um componente normalizado agrupa nomes originais do catálogo: TUBO reúne variantes de instalação. O código verifica rótulos e prepara as consultas; uma instrução ao modelo, sozinha, não seria uma garantia de validade. Na sexta etapa, o grafo expande esse agrupamento para componentes originais e recupera uma lista de serviços. Na sétima, o modelo faz a desambiguação, isto é, escolhe os códigos finais a partir dos candidatos apresentados. Aqui é importante distinguir dois limites: k minúsculo limita os candidatos; K maiúsculo vale três e limita a saída final. Sete etapas não significam sete chamadas obrigatórias ao modelo."
+    },
+    {
+      "index": 5,
+      "title": "Do tubo descrito às alternativas do catálogo",
+      "points": [
+        "Exemplo didático do artigo · a informação ausente continua ausente.",
+        "Texto: tubo PVC para esgoto · 100 mm",
+        "Classe: instalações hidrossanitárias",
+        "Grupo: esgoto sanitário",
+        "Caderno: tubos e conexões de esgoto",
+        "Componente normalizado: TUBO",
+        "Atributo: DIMENSAO_NOMINAL = 100 MM",
+        "Expansão: componentes originais de ramal, prumada e subcoletor",
+        "Consulta: filtrar ramo → pontuar coincidências de atributos → deduplicar → cortar em k",
+        "Alternativas na referência: 89714 · 89800 · 89848 [CAIXA, 2023]",
+        "Atributos pontuam candidatos; não são uma garantia de que todos os atributos coincidem.",
+        "Artigo, §3.3; CAIXA (2023), Caderno de esgoto; código: pipeline.py e graphdb_store.py."
+      ],
+      "status": "rendered",
+      "image": "05.png",
+      "imageUpdatedAt": 1792101922414,
+      "description": "User-uploaded slide image",
+      "speakerNotes": "Tempo-alvo: 60s (estimativa editorial).\n\nRetomando o tubo, a interpretação identifica instalações hidrossanitárias, o grupo de esgoto, o caderno de tubos e conexões e o componente normalizado TUBO. A dimensão informada vira o par atributo–valor dimensão nominal igual a cem milímetros. O grafo expande esse componente para as variantes originais. A consulta restringe o ramo e pontua os serviços pelas coincidências exatas com os atributos extraídos. Depois, os candidatos são reunidos, deduplicados e limitados a k. Essa pontuação não exige que todo atributo coincida: não devemos confundir preferência de ordenação com uma restrição absoluta. Como a posição de instalação não foi informada, os três códigos mostrados são alternativas da referência, não uma promessa de que toda execução retornará os três."
+    },
+    {
+      "index": 6,
+      "title": "Comparar métodos completos, nas mesmas entradas",
+      "points": [
+        "354 descrições com referência não vazia · 3 projetos públicos · 3.174 serviços",
+        "Proposta: interpretação em etapas + recuperação no grafo → modelo → até 3 códigos",
+        "Comparador híbrido: busca densa + busca lexical → fusão das listas → modelo → até 3 códigos",
+        "Densa: texto → vetor numérico → similaridade entre vetores [Qwen3-Embedding]",
+        "Lexical: termos → pesos BM25 → ordenação por correspondência [FastEmbed 0.8.0]",
+        "RRF (Reciprocal Rank Fusion): combina posições nas duas listas [Qdrant, s.d.]",
+        "GPT-5.4 nano · Gemini 3.1 Flash Lite",
+        "k = 5, 10 ou 15 candidatos",
+        "Hit@3: percentual de descrições com ao menos um código aceitável na saída",
+        "Mesmo núcleo de regras; contexto e pós-validação não são idênticos.",
+        "Artigo, §4; semantic_baseline/pipeline.py; sinapi/qdrant_simple.py; Qdrant: Hybrid and Multi-Stage Queries (s.d.)."
+      ],
+      "status": "rendered",
+      "image": "06.png",
+      "imageUpdatedAt": 1792101922461,
+      "description": "User-uploaded slide image",
+      "speakerNotes": "Tempo-alvo: 65s (estimativa editorial).\n\nA avaliação usa as mesmas trezentas e cinquenta e quatro descrições elegíveis de três projetos públicos. O comparador troca as decisões intermediárias por uma busca híbrida. A parte densa transforma o texto em um vetor numérico e compara vetores [Qwen3-Embedding]. A parte lexical pondera correspondências de termos com a implementação BM25 do FastEmbed [FastEmbed 0.8.0]. A fusão RRF, Reciprocal Rank Fusion, combina as posições nas duas listas antes da decisão do modelo [Qdrant, s.d.]. Avaliamos dois modelos e três limites de candidatos: cinco, dez e quinze. O indicador principal, Hit em três, conta uma descrição como acerto quando pelo menos um dos até três códigos finais é aceitável. É uma comparação de métodos completos: há diferenças no contexto final e na pós-validação, então não isolamos causalmente o efeito do grafo."
+    },
+    {
+      "index": 7,
+      "title": "Hit@3 maior nas seis configurações avaliadas",
+      "points": [
+        "Ganho observado: 10,73 a 32,77 pontos percentuais · N = 354 por configuração",
+        "Proposta com grafo",
+        "Comparador híbrido",
+        "GPT-5.4 nano",
+        "Gemini 3.1 Flash Lite",
+        "Hit@3 (%) · escala de 0 a 100",
+        "k = 5",
+        "k = 10",
+        "k = 15",
+        "Melhor condição: 96,61% com grafo versus 82,49% com busca híbrida.",
+        "Comparação descritiva; sem teste de significância reportado.",
+        "Artigo, Tabela 1; valores confrontados com os 4.248 registros preservados das 12 condições."
+      ],
+      "status": "rendered",
+      "image": "07.png",
+      "imageUpdatedAt": 1792101922507,
+      "description": "User-uploaded slide image",
+      "speakerNotes": "Tempo-alvo: 60s (estimativa editorial).\n\nOs gráficos mostram o resultado final para todas as seis configurações, sempre com a mesma base de avaliação. Em azul está o comparador híbrido; em turquesa, a proposta com grafo. A proposta apresentou Hit em três maior em todas as configurações, com diferenças entre dez vírgula setenta e três e trinta e dois vírgula setenta e sete pontos percentuais. O comparador melhora quando ampliamos a lista de candidatos. A melhor condição foi Gemini com quinze candidatos: noventa e seis vírgula sessenta e um por cento, contra oitenta e dois vírgula quarenta e nove do comparador. São diferenças observadas neste conjunto, não uma afirmação de significância estatística ou de superioridade em toda descrição individual."
+    },
+    {
+      "index": 8,
+      "title": "Recuperar um código não basta: é preciso escolhê-lo",
+      "points": [
+        "Melhor condição · Gemini 3.1 Flash Lite · k = 15 · N = 354",
+        "345 / 354",
+        "Com ao menos um código aceitável entre os candidatos",
+        "Candidate Recall@15 = 97,46%",
+        "342 / 354",
+        "Com ao menos um código aceitável na saída final",
+        "Hit@3 = 96,61%",
+        "3 descrições perdem o acerto na decisão final",
+        "As duas medidas verificam a presença de algum alvo; não a correção de todos os códigos.",
+        "Artigo, Tabelas 1 e 2; contagens conferidas nos registros da mesma condição."
+      ],
+      "status": "rendered",
+      "image": "08.png",
+      "imageUpdatedAt": 1792101922553,
+      "description": "User-uploaded slide image",
+      "speakerNotes": "Tempo-alvo: 50s (estimativa editorial).\n\nPodemos separar a recuperação da escolha final. Na melhor condição, trezentas e quarenta e cinco descrições tinham pelo menos um código aceitável entre os quinze candidatos. Esse é o Candidate Recall usado no artigo: presença de algum alvo, não recuperação de todos os alvos possíveis. Após a decisão final, trezentas e quarenta e duas descrições continuaram com algum código aceitável. Portanto, três casos perderam esse acerto na última etapa. Essa distinção ajuda a localizar o problema sem concluir que uma boa recuperação garante uma boa resposta. E nenhum dos dois indicadores garante que todos os códigos devolvidos estejam corretos."
+    },
+    {
+      "index": 9,
+      "title": "O ganho veio com mais consumo registrado",
+      "points": [
+        "Indicadores operacionais por descrição · não são custo monetário nem medida de latência",
+        "2,49–5,66×",
+        "Tokens médios da proposta / comparador, nas seis configurações",
+        "6,31–6,35",
+        "Chamadas médias atribuídas à proposta, por modelo",
+        "1",
+        "Chamada atribuída ao comparador",
+        "Recorte: apenas instalações hidrossanitárias e elétricas",
+        "Só 354 referências não vazias: não mede rejeição dos 329 casos excluídos",
+        "Sem repetições independentes nem concordância entre anotadores documentada",
+        "Artigo, Tabela 3; avaliação e registros de uso; prefixo compartilhado entre valores de k."
+      ],
+      "status": "rendered",
+      "image": "09.png",
+      "imageUpdatedAt": 1792101922601,
+      "description": "User-uploaded slide image",
+      "speakerNotes": "Tempo-alvo: 55s (estimativa editorial).\n\nO ganho não veio de graça em termos operacionais. Os tokens médios registrados foram de duas vírgula quarenta e nove a cinco vírgula sessenta e seis vezes os do comparador. A proposta teve cerca de seis vírgula três chamadas atribuídas por descrição, contra uma no comparador. Esses contadores não medem diretamente dinheiro ou latência, e o prefixo compartilhado entre valores de k impede somar as variantes como execuções totalmente independentes. Há também limites de validade: o recorte cobre duas classes de instalações, a avaliação usa apenas referências não vazias e não mede rejeição dos casos excluídos. Não temos repetições independentes nem concordância entre anotadores documentada."
+    },
+    {
+      "index": 10,
+      "title": "Interpretar com o modelo. Estruturar com o grafo.",
+      "points": [
+        "No recorte estudado, a proposta alcançou Hit@3 maior nas seis configurações.",
+        "Representação: catálogo técnico organizado em entidades e relações",
+        "Método: decisões intermediárias + candidatos do grafo + escolha final",
+        "Evidência: até 96,61% de Hit@3, com maior consumo de tokens",
+        "Próximos passos: ampliar o recorte e avaliar a rejeição de entradas sem correspondência",
+        "Obrigado. Perguntas?",
+        "Renato Ramos · Renato Fileto — UFSC",
+        "Diego Calvetti — Pontificia Universidad Católica de Chile",
+        "Síntese dos resultados e limites do artigo; próximos passos são propostas, não resultados."
+      ],
+      "status": "rendered",
+      "image": "10.png",
+      "imageUpdatedAt": 1792101922647,
+      "description": "User-uploaded slide image",
+      "speakerNotes": "Tempo-alvo: 45s (estimativa editorial).\n\nPara concluir: a contribuição é combinar a interpretação do texto com uma representação consultável do catálogo técnico. O modelo faz as escolhas linguísticas; o grafo organiza opções e candidatos, sem substituir a necessidade de avaliar os erros. No recorte estudado, a proposta teve Hit em três maior nas seis configurações e chegou a noventa e seis vírgula sessenta e um por cento, com mais consumo de tokens. Ampliar o recorte e avaliar entradas sem correspondência são próximos passos, não capacidades demonstradas aqui. Muito obrigado. Fico à disposição para as perguntas."
+    },
+    {
+      "index": 11,
+      "title": "Os seis pares de comparação",
+      "points": [
+        "N = 354 · k: candidatos · K = 3: saídas finais · ganho em pontos percentuais",
+        "Modelo",
+        "k",
+        "Hit@3 grafo",
+        "Hit@3 híbrido",
+        "Ganho pp",
+        "Candidatos grafo",
+        "Candidatos híbrido",
+        "Candidatos: percentual com ao menos um alvo aceitável entre os k candidatos.",
+        "Artigo, Tabela 1; todas as taxas percentuais, exceto k e ganho pp."
+      ],
+      "status": "rendered",
+      "image": "11.png",
+      "imageUpdatedAt": 1792101922687,
+      "description": "User-uploaded slide image",
+      "speakerNotes": "Apoio: não usar na fala principal.\n\nSlide de apoio, fora dos nove minutos estimados. Usar se houver pergunta sobre uma configuração específica. Comparar sempre mesmo modelo e mesmo k. O ganho é a subtração das taxas de Hit em três, em pontos percentuais; não é variação percentual relativa. As colunas de candidatos usam a presença de ao menos um código aceitável. Não chamar essa medida de recuperação integral de todos os códigos da referência."
+    },
+    {
+      "index": 12,
+      "title": "Como a referência foi construída",
+      "points": [
+        "Anotação pelo autor, engenheiro civil · sugestões automáticas conferidas manualmente",
+        "813 descrições extraídas",
+        "683 descrições únicas",
+        "354 com referência não vazia",
+        "329 com referência vazia, fora da avaliação reportada",
+        "332 códigos aceitáveis distintos",
+        "Conferência das sugestões: grafo e documentação SINAPI",
+        "Alternativas de códigos são aceitas quando o texto não distingue variantes compatíveis",
+        "Sem segundo anotador independente documentado",
+        "Os motivos individuais das 329 exclusões não estão documentados.",
+        "Artigo, §4.1; avaliação da dissertação; dataset_gold.json; esclarecimentos do autor."
+      ],
+      "status": "rendered",
+      "image": "12.png",
+      "imageUpdatedAt": 1792101922734,
+      "description": "User-uploaded slide image",
+      "speakerNotes": "Apoio: não usar na fala principal.\n\nSlide de apoio. As oitocentas e treze descrições extraídas foram consolidadas em seiscentas e oitenta e três únicas. O benchmark usa as trezentas e cinquenta e quatro com códigos de referência; as outras trezentas e vinte e nove não entram nas métricas reportadas. A referência foi anotada por Renato Ramos, engenheiro civil, com sugestões automáticas e conferência no grafo e na documentação SINAPI. Um código sugerido não era aceito automaticamente. Quando a descrição permite variantes compatíveis, a referência pode aceitar mais de um código. Não há segundo anotador independente documentado, nem motivos individuais completos para todas as exclusões."
+    }
+  ],
+  "workflow": {
+    "stage": "deck",
+    "researchMode": false,
+    "workspaceMode": "canvas",
+    "selectedDesignFileId": "questions",
+    "questions": [],
+    "clarifyForm": {
+      "answers": {
+        "output-resolution": "2K"
+      },
+      "custom": {},
+      "images": {}
+    },
+    "clarifyAnswerSummary": "Artigo ENIAC, português,10slides9min+1minmargem,2apoios5minperguntas. Afiliaçõesconfirmadas. DesignScientificWebpreservado. V4 local em revisão científica final, imagens nativas compostas deterministicamente.",
+    "inspirationSkipped": true,
+    "queuedRequests": [],
+    "updatedAt": 1792101922842
+  },
+  "version": {
+    "id": "719588e0-a2aa-4da7-9cfe-cab167908f92",
+    "version": 28,
+    "label": "Generated deck",
+    "createdAt": 1792102450190,
+    "source": "ai",
+    "prompt": "Apresentação em português do artigo Knowledge Graph-Guided Entity Linking with LLMs for the Identification of Construction Cost Items. 10 slides principais para 9 minutos estimados + 1 minuto de margem até10; 2 slidesde apoio somente para perguntas(5min adicionais). Ramos/Fileto UFSC, Calvetti Pontificia Universidad Católica de Chile. Usar exatamente conteúdo auditado fornecido separadamente. Os PNGs serão compostos deterministicamente e importados pelo recurso nativo de upload de slides para preservar texto, geometria e escalas; não executar geração autônoma. Não herdar três slides/semcapa/rascunho do piloto. Visual Scientific Web Navy&Teal aprovado. Não tratar ganho descritivo como causal ou significância.",
+    "current": true,
+    "title": "ENIAC — artigo · 10 minutos",
+    "aspect": "16:9",
+    "slideCount": 12,
+    "renderedCount": 12,
+    "promptSource": "project",
+    "coverImage": "01.png"
+  }
+}

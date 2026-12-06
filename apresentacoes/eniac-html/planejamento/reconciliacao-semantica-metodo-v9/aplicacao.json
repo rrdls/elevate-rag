@@ -1,0 +1,119 @@
+{
+  "status": "SCOPED_METHOD_SEMANTICS_APPLIED_NOT_DECK_APPROVAL",
+  "created_at": "2026-10-18T11:44:13.127Z",
+  "coordinator": "/root",
+  "baseline_commit": "e1fda315f7599a95177233dacbd7b40e0c5238bb",
+  "review_before_sha256": "7164a35149f376d64f1d45cbe6e51c7707c359116bbd4fda652856fa4fe2848b",
+  "review": {
+    "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-review-v6.json",
+    "sha256": "1fb6b6367559e1769667910ee43b93739f4261ea2a1535e4a44402af569fbcac"
+  },
+  "changed_pairs": [
+    "S017/C02",
+    "S017/C03",
+    "S017/C04",
+    "S018/C02",
+    "S018/C03",
+    "S018/C04",
+    "S019/C02",
+    "S019/C03",
+    "S019/C04",
+    "S020/C02",
+    "S020/C03",
+    "S020/C04",
+    "S021/C02",
+    "S021/C03",
+    "S021/C04",
+    "S022/C02",
+    "S022/C03",
+    "S022/C04",
+    "S023/C02",
+    "S023/C03",
+    "S023/C04",
+    "S024/C02",
+    "S024/C03",
+    "S024/C04",
+    "S025/C02",
+    "S025/C03",
+    "S025/C04",
+    "S026/C02",
+    "S026/C03",
+    "S026/C04",
+    "S027/C02",
+    "S027/C03",
+    "S027/C04",
+    "S028/C02",
+    "S028/C03",
+    "S028/C04",
+    "S029/C02",
+    "S029/C03",
+    "S029/C04",
+    "S030/C02",
+    "S030/C03",
+    "S030/C04",
+    "S031/C02",
+    "S031/C03",
+    "S031/C04"
+  ],
+  "statuses_in_delta": {
+    "PASS": 42,
+    "NA": 3
+  },
+  "other_judgments_preserved_literal_bytes": 512,
+  "tests": {
+    "passed": 8,
+    "failed": 0
+  },
+  "preflight": {
+    "decision": "REJECTED_RECORD",
+    "coverage": {
+      "slides": 46,
+      "expected_pairs": 557,
+      "recorded_judgments": 557,
+      "unique_expected_pairs": 557,
+      "statuses": {
+        "NA": 12,
+        "PASS": 165,
+        "UNKNOWN": 380
+      },
+      "evidence_references": 1189,
+      "source_files": 217
+    },
+    "expected_incomplete_errors": 1140
+  },
+  "evidence": [
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/reconciliacao-semantica-metodo-v9/PLANO.md",
+      "sha256": "06dcab029ab8316b6c092e9f49b2bd501587005e940c664bbdabef183ae8f252"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/reconciliacao-semantica-metodo-v9/REEXAME.md",
+      "sha256": "1746efb19a5537286961b33c5c5a7d859341ee8c3f575ce33af0d7da0a6aee40"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/reconciliacao-semantica-metodo-v9/helper.mjs",
+      "sha256": "bfdbdfa573ba8d7dfef6c2d0d3d1561973be2b0b4ceb06987b835846fd766bdc"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/reconciliacao-semantica-metodo-v9/test-helper.mjs",
+      "sha256": "01b9a4d9c7487d5cd7dfb2c7b98fbe277b3c17b91ece38fc75a604c8f0fdcad3"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/reconciliacao-semantica-metodo-v9/testes.txt",
+      "sha256": "ffd3d54b7dc7d29f5193ac12d91697988a4a8eac15303390147ec3a33df154e0"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/reconciliacao-semantica-metodo-v9/correspondencia.json",
+      "sha256": "327c05e77ad4a80f52abd67160cfacb7cd6ee7e7f73ee690f9e44d5f41e51691"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/reconciliacao-semantica-metodo-v9/apply.mjs",
+      "sha256": "2b747c5a8dc9c7fc784bf3435445bf755f6621d74d47fdfed68373cb9ed7faeb"
+    }
+  ],
+  "limits": [
+    "C01, F21, deck e C04/15 preservados sem aprovação.",
+    "Revisão científica integral e 380 pares do gate de slides continuam abertos.",
+    "Exames atuais não certificam todo o ambiente histórico; recálculos anteriores foram preservados como históricos."
+  ]
+}

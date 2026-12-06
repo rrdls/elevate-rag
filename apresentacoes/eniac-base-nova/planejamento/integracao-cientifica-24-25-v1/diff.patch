@@ -1,0 +1,2077 @@
+--- original/delta-alvo.json
++++ candidato/delta-alvo.json
+@@ -3,522 +3,1850 @@
+     {
+       "unit": "F0440",
+       "criterion": "F12",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Embedding e codificador estão apresentados funcionalmente; a frase seguinte fornece o elo de formação do vetor.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0440"
++        },
++        {
++          "ref": "M2425V2_P_EOS"
++        },
++        {
++          "ref": "M2425V2_U_F0441"
++        },
++        {
++          "ref": "M2425V2_U_F0442"
++        }
++      ]
+     },
+     {
+       "unit": "F0440",
+       "criterion": "F16",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "A definição não fica mais isolada no nome do modelo: F0441/F0442 explicam a posição de leitura e o contexto.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0440"
++        },
++        {
++          "ref": "M2425V2_P_EOS"
++        },
++        {
++          "ref": "M2425V2_U_F0441"
++        },
++        {
++          "ref": "M2425V2_U_F0442"
++        }
++      ]
+     },
+     {
+       "unit": "F0441",
+       "criterion": "F12",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "EOS é definido imediatamente como marcador de fim. Sequência de entrada é o texto ordenado já identificado; vetor interno na última camada indica a representação lida, sem exigir que o público conheça o token por memória.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0441"
++        },
++        {
++          "ref": "M2425V2_P_EOS"
++        },
++        {
++          "ref": "M2425V2_U_F0440"
++        },
++        {
++          "ref": "M2425V2_U_F0442"
++        }
++      ]
+     },
+     {
+       "unit": "F0441",
+       "criterion": "F16",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Explicita acréscimo do marcador e leitura do vetor correspondente na última camada, em conformidade com a descrição pública consultada. Essa profundidade é proporcional à finalidade, não promete reconstruir treino/atenção completos.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0441"
++        },
++        {
++          "ref": "M2425V2_P_EOS"
++        },
++        {
++          "ref": "M2425V2_U_F0440"
++        },
++        {
++          "ref": "M2425V2_U_F0442"
++        }
++      ]
+     },
+     {
+       "unit": "F0442",
+       "criterion": "F12",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Nessa posição retoma univocamente EOS; texto precedente retoma a entrada.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0442"
++        },
++        {
++          "ref": "M2425V2_P_EOS"
++        },
++        {
++          "ref": "M2425V2_U_F0441"
++        }
++      ]
+     },
+     {
+       "unit": "F0442",
+       "criterion": "F16",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Torna explícito que a representação final considera o contexto anterior, em vez de tratar o marcador como um vetor fixo independente do texto. Apoio no mecanismo causal de Qwen consultado.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0442"
++        },
++        {
++          "ref": "M2425V2_P_EOS"
++        },
++        {
++          "ref": "M2425V2_U_F0441"
++        }
++      ]
+     },
+     {
+       "unit": "F0443",
+       "criterion": "F12",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Codificador, vetor e benchmark retomam os papéis já acessíveis; pesos é empregado somente para delimitar o que não está sendo recuperado.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0443"
++        },
++        {
++          "ref": "M2425V2_U_F0441"
++        },
++        {
++          "ref": "M2425V2_U_F0442"
++        }
++      ]
+     },
+     {
+       "unit": "F0443",
+       "criterion": "F16",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Delimita a ponte pública recém-explicada e não converte um exemplo em vetor observado. Não acrescenta promessa de reprodução integral.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0443"
++        },
++        {
++          "ref": "M2425V2_U_F0441"
++        },
++        {
++          "ref": "M2425V2_U_F0442"
++        }
++      ]
+     },
+     {
+       "unit": "F0444",
+       "criterion": "F12",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Literal qwen3-embedding:0.6b corresponde ao código observado e ao diagrama.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0444"
++        },
++        {
++          "ref": "M2425V2_P_MODEL"
++        },
++        {
++          "ref": "M2425V2_U_F0440"
++        },
++        {
++          "ref": "M2425V2_U_F0441"
++        },
++        {
++          "ref": "M2425V2_U_F0443"
++        }
++      ]
+     },
+     {
+       "unit": "F0444",
+       "criterion": "F16",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "No contexto F0440–F0443, nomeia a escolha implementada sem substituir a explicação por esse nome; input e descrições têm os mesmos papéis do contexto 23.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0444"
++        },
++        {
++          "ref": "M2425V2_P_MODEL"
++        },
++        {
++          "ref": "M2425V2_U_F0440"
++        },
++        {
++          "ref": "M2425V2_U_F0441"
++        },
++        {
++          "ref": "M2425V2_U_F0443"
++        }
++      ]
+     },
+     {
+       "unit": "F0445",
+       "criterion": "F12",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Cosseno, produto interno, comprimento e não nulo são definidos e conectados às fórmulas projetadas.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0445"
++        },
++        {
++          "ref": "M2425V2_U_F0446"
++        },
++        {
++          "ref": "M2425V2_U_F0447"
++        }
++      ]
+     },
+     {
+       "unit": "F0445",
+       "criterion": "F16",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Divisão e condição de domínio são recuperáveis e o exemplo F0447 permite refazer a operação; não houve modificação desse mecanismo.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0445"
++        },
++        {
++          "ref": "M2425V2_U_F0446"
++        },
++        {
++          "ref": "M2425V2_U_F0447"
++        }
++      ]
+     },
+     {
+       "unit": "F0446",
+       "criterion": "F12",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Coordenadas, produto interno e norma recebem definições operacionais explícitas.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0446"
++        },
++        {
++          "ref": "M2425V2_U_F0445"
++        },
++        {
++          "ref": "M2425V2_U_F0447"
++        }
++      ]
+     },
+     {
+       "unit": "F0446",
+       "criterion": "F16",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Soma dos produtos e raiz da soma dos quadrados produzem os intermediários necessários ao cálculo de cosseno.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0446"
++        },
++        {
++          "ref": "M2425V2_U_F0445"
++        },
++        {
++          "ref": "M2425V2_U_F0447"
++        }
++      ]
+     },
+     {
+       "unit": "F0447",
+       "criterion": "F12",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "u/v são atribuídos e as normas têm definição precedente.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0447"
++        },
++        {
++          "ref": "M2425V2_U_F0445"
++        },
++        {
++          "ref": "M2425V2_U_F0446"
++        }
++      ]
+     },
+     {
+       "unit": "F0447",
+       "criterion": "F16",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Refeito: u=(1;0), v=(0,8;0,6), normas 1, produto interno 0,8 e quociente 0,8. Estatuto sintético preservado.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0447"
++        },
++        {
++          "ref": "M2425V2_U_F0445"
++        },
++        {
++          "ref": "M2425V2_U_F0446"
++        }
++      ]
+     },
+     {
+       "unit": "F0448",
+       "criterion": "F12",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Embedding é definido em F0440 antes da ressalva negativa.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0448"
++        },
++        {
++          "ref": "M2425V2_U_F0440"
++        },
++        {
++          "ref": "M2425V2_U_F0447"
++        }
++      ]
+     },
+     {
+       "unit": "F0448",
+       "criterion": "F16",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "NA",
++      "reason": "Declara apenas que o exemplo não é medição do codificador; não descreve nova transformação.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0448"
++        },
++        {
++          "ref": "M2425V2_U_F0440"
++        },
++        {
++          "ref": "M2425V2_U_F0447"
++        }
++      ],
++      "na_condition": "Não há descrição material de método, ferramenta, transformação ou procedimento."
+     },
+     {
+       "unit": "F0449",
+       "criterion": "F12",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Similaridade e compatibilidade técnica mantêm os sentidos preparados na tela e no exemplo.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0449"
++        },
++        {
++          "ref": "M2425V2_U_F0445"
++        },
++        {
++          "ref": "M2425V2_U_F0447"
++        },
++        {
++          "ref": "M2425V2_U_F0448"
++        }
++      ]
+     },
+     {
+       "unit": "F0449",
+       "criterion": "F16",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "A limitação impede a conclusão indevida de que o valor calculado valida compatibilidade do serviço.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0449"
++        },
++        {
++          "ref": "M2425V2_U_F0445"
++        },
++        {
++          "ref": "M2425V2_U_F0447"
++        },
++        {
++          "ref": "M2425V2_U_F0448"
++        }
++      ]
+     },
+     {
+       "unit": "F0450",
+       "criterion": "F12",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Busca lexical é anunciada e imediatamente especificada na definição inicial da fala 25.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0450"
++        },
++        {
++          "ref": "M2425V2_U_F0475"
++        }
++      ]
+     },
+     {
+       "unit": "F0450",
+       "criterion": "F16",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "NA",
++      "reason": "É uma transição de tópico que anuncia a próxima representação, não sua transformação.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0450"
++        },
++        {
++          "ref": "M2425V2_U_F0475"
++        }
++      ],
++      "na_condition": "Não há descrição material de método, ferramenta, transformação ou procedimento."
+     },
+     {
+       "unit": "F0475",
+       "criterion": "F12",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "BM25 é definido antes do exame do exemplo e da ressalva de que os valores não são pesos BM25. Raridade recebe sentido operacional no mesmo percurso em F0489/F0490.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0475"
++        },
++        {
++          "ref": "M2425V2_P_BM25"
++        },
++        {
++          "ref": "M2425V2_U_F0485"
++        },
++        {
++          "ref": "M2425V2_U_F0489"
++        },
++        {
++          "ref": "M2425V2_U_F0490"
++        },
++        {
++          "ref": "M2425V2_U_F0494"
++        }
++      ]
+     },
+     {
+       "unit": "F0475",
+       "criterion": "F16",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "A finalidade e os fatores do escore são apresentados; fórmula documental, consulta e combinação serão explicitadas em F0485/F0488/F0494, não delegadas à marca.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0475"
++        },
++        {
++          "ref": "M2425V2_P_BM25"
++        },
++        {
++          "ref": "M2425V2_U_F0485"
++        },
++        {
++          "ref": "M2425V2_U_F0489"
++        },
++        {
++          "ref": "M2425V2_U_F0490"
++        },
++        {
++          "ref": "M2425V2_U_F0494"
++        }
++      ]
+     },
+     {
+       "unit": "F0476",
+       "criterion": "F12",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Marcas diacríticas/sinais combinantes são ligados à operação concreta e ao exemplo SIFÃO→SIFAO; Unicode é identificador de representação conhecido do público de Computação.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0476"
++        },
++        {
++          "ref": "M2425V2_P_ASCII"
++        },
++        {
++          "ref": "M2425V2_P_ASCII_QUERY"
++        }
++      ]
+     },
+     {
+       "unit": "F0476",
+       "criterion": "F16",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Código executa decomposição NFKD e remove caracteres combinantes; o exemplo foi executado isoladamente e produziu SIFAO. A afirmação se limita ao código inspecionado.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0476"
++        },
++        {
++          "ref": "M2425V2_P_ASCII"
++        },
++        {
++          "ref": "M2425V2_P_ASCII_QUERY"
++        }
++      ]
+     },
+     {
+       "unit": "F0477",
+       "criterion": "F12",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Mesma transformação retoma a remoção de diacríticos; documento e indexação foram preparados no contexto 23.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0477"
++        },
++        {
++          "ref": "M2425V2_U_F0476"
++        },
++        {
++          "ref": "M2425V2_P_ASCII_DOC"
++        }
++      ]
+     },
+     {
+       "unit": "F0477",
+       "criterion": "F16",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Preserva exatamente a condição normalize_content: texto documental é alterado apenas quando habilitada. Não transforma o default em fato experimental.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0477"
++        },
++        {
++          "ref": "M2425V2_U_F0476"
++        },
++        {
++          "ref": "M2425V2_P_ASCII_DOC"
++        }
++      ]
+     },
+     {
+       "unit": "F0478",
+       "criterion": "F12",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Limpeza e tokenizador são definidos pela própria transformação: substituição, minúsculas e divisão em termos.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0478"
++        },
++        {
++          "ref": "M2425V2_P_CLEAN"
++        },
++        {
++          "ref": "M2425V2_P_TOKENIZER"
++        },
++        {
++          "ref": "M2425V2_P_PREP"
++        }
++      ]
+     },
+     {
+       "unit": "F0478",
+       "criterion": "F16",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "As duas rotinas primárias consultadas sustentam essas operações. O código usa classes de caracteres Unicode, preservando alfanuméricos/sublinhado/espaços na limpeza; tokenização separa os termos.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0478"
++        },
++        {
++          "ref": "M2425V2_P_CLEAN"
++        },
++        {
++          "ref": "M2425V2_P_TOKENIZER"
++        },
++        {
++          "ref": "M2425V2_P_PREP"
++        }
++      ]
+     },
+     {
+       "unit": "F0479",
+       "criterion": "F12",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Redução morfológica é explicada imediatamente como regras linguísticas para reduzir variantes à forma contada; lista de exclusão tem papel explícito.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0479"
++        },
++        {
++          "ref": "M2425V2_P_STEM_OPTIONS"
++        },
++        {
++          "ref": "M2425V2_P_PREP"
++        },
++        {
++          "ref": "M2425V2_P_OPTIONS"
++        }
++      ]
+     },
+     {
+       "unit": "F0479",
+       "criterion": "F16",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "As opções realmente controlam stopwords e stemmer. O texto é condicional e não inventa idioma histórico. Não se exige expor as regras internas completas de cada idioma neste argumento.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0479"
++        },
++        {
++          "ref": "M2425V2_P_STEM_OPTIONS"
++        },
++        {
++          "ref": "M2425V2_P_PREP"
++        },
++        {
++          "ref": "M2425V2_P_OPTIONS"
++        }
++      ]
+     },
+     {
+       "unit": "F0480",
+       "criterion": "F12",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Hash é apresentado como transformação determinística termo→inteiro; índice e peso têm os papéis explicitados.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0480"
++        },
++        {
++          "ref": "M2425V2_P_WEIGHT"
++        },
++        {
++          "ref": "M2425V2_U_F0485"
++        }
++      ]
+     },
+     {
+       "unit": "F0480",
+       "criterion": "F16",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "abs(mmh3.hash(token)) corresponde à implementação. Peso documental é definido pela fórmula em F0485. Não há alegação de índices sequenciais reais nem de ausência de colisões.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0480"
++        },
++        {
++          "ref": "M2425V2_P_WEIGHT"
++        },
++        {
++          "ref": "M2425V2_U_F0485"
++        }
++      ]
+     },
+     {
+       "unit": "F0481",
+       "criterion": "F12",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Essa chave retoma o inteiro de hash; coordenada semântica é contrastada com a representação de embedding já preparada.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0481"
++        },
++        {
++          "ref": "M2425V2_U_F0480"
++        },
++        {
++          "ref": "M2425V2_P_WEIGHT"
++        },
++        {
++          "ref": "M2425V2_U_F0440"
++        }
++      ]
+     },
+     {
+       "unit": "F0481",
+       "criterion": "F16",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "A diferença é recuperável do cálculo por hash; não se atribui aprendizado semântico ao índice lexical.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0481"
++        },
++        {
++          "ref": "M2425V2_U_F0480"
++        },
++        {
++          "ref": "M2425V2_P_WEIGHT"
++        },
++        {
++          "ref": "M2425V2_U_F0440"
++        }
++      ]
+     },
+     {
+       "unit": "F0482",
+       "criterion": "F12",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Versão/idioma/opções/servidor histórico delimitam o alcance da inspeção presente, sem sigla nova.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0482"
++        },
++        {
++          "ref": "M2425V2_U_F0478"
++        },
++        {
++          "ref": "M2425V2_U_F0479"
++        },
++        {
++          "ref": "M2425V2_P_OPTIONS"
++        },
++        {
++          "ref": "M2425V2_P_SPARSE"
++        }
++      ]
+     },
+     {
+       "unit": "F0482",
+       "criterion": "F16",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Não promove default de biblioteca ou possibilidade pública a configuração efetivamente usada; é uma fronteira material corretamente preservada.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0482"
++        },
++        {
++          "ref": "M2425V2_U_F0478"
++        },
++        {
++          "ref": "M2425V2_U_F0479"
++        },
++        {
++          "ref": "M2425V2_P_OPTIONS"
++        },
++        {
++          "ref": "M2425V2_P_SPARSE"
++        }
++      ]
+     },
+     {
+       "unit": "F0483",
+       "criterion": "F12",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Vocabulário, contagens e pares índice/valor têm correspondência explícita no exemplo e no objeto.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0483"
++        },
++        {
++          "ref": "M2425V2_U_F0480"
++        },
++        {
++          "ref": "M2425V2_U_F0484"
++        }
++      ]
+     },
+     {
+       "unit": "F0483",
+       "criterion": "F16",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Recontagem: tubo/pvc/100 presentes, 75 ausente; vetor (1,1,1,0) vira índices 0/1/2 e valores unitários. Nenhum resultado real é alegado.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0483"
++        },
++        {
++          "ref": "M2425V2_U_F0480"
++        },
++        {
++          "ref": "M2425V2_U_F0484"
++        }
++      ]
+     },
+     {
+       "unit": "F0484",
+       "criterion": "F12",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "BM25 já foi definido na primeira frase da fala; a negação não é mais o primeiro contato conceitual do percurso oral.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0484"
++        },
++        {
++          "ref": "M2425V2_U_F0475"
++        },
++        {
++          "ref": "M2425V2_U_F0480"
++        },
++        {
++          "ref": "M2425V2_U_F0483"
++        },
++        {
++          "ref": "M2425V2_P_WEIGHT"
++        }
++      ]
+     },
+     {
+       "unit": "F0484",
+       "criterion": "F16",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Distingue hash real e peso calculado de uma convenção estrutural didática, necessária à correta leitura da figura.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0484"
++        },
++        {
++          "ref": "M2425V2_U_F0475"
++        },
++        {
++          "ref": "M2425V2_U_F0480"
++        },
++        {
++          "ref": "M2425V2_U_F0483"
++        },
++        {
++          "ref": "M2425V2_P_WEIGHT"
++        }
++      ]
+     },
+     {
+       "unit": "F0485",
+       "criterion": "F12",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "f,L,a,b,L₀ recebem definição; termos preparados têm agora a preparação explicada em F0476–F0479.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0485"
++        },
++        {
++          "ref": "M2425V2_P_WEIGHT"
++        },
++        {
++          "ref": "M2425V2_P_OPTIONS"
++        },
++        {
++          "ref": "M2425V2_U_F0478"
++        },
++        {
++          "ref": "M2425V2_U_F0479"
++        }
++      ]
+     },
+     {
+       "unit": "F0485",
+       "criterion": "F16",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Parcela corresponde à implementação; a renomeia k de saturação e não é confundido com contagem de candidatos. Teoria e parâmetro histórico permanecem distintos.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0485"
++        },
++        {
++          "ref": "M2425V2_P_WEIGHT"
++        },
++        {
++          "ref": "M2425V2_P_OPTIONS"
++        },
++        {
++          "ref": "M2425V2_U_F0478"
++        },
++        {
++          "ref": "M2425V2_U_F0479"
++        }
++      ]
+     },
+     {
+       "unit": "F0486",
+       "criterion": "F12",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "a,L,L₀ e ocorrência foram preparados na frase anterior e no objeto.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0486"
++        },
++        {
++          "ref": "M2425V2_U_F0485"
++        },
++        {
++          "ref": "M2425V2_P_WEIGHT"
++        }
++      ]
+     },
+     {
+       "unit": "F0486",
+       "criterion": "F16",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Cálculos refeitos: com a=1,2 e L=L₀, f=1 dá 1 e f=2 dá 1,375; a comparação é exclusivamente a esse exemplo.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0486"
++        },
++        {
++          "ref": "M2425V2_U_F0485"
++        },
++        {
++          "ref": "M2425V2_P_WEIGHT"
++        }
++      ]
+     },
+     {
+       "unit": "F0487",
+       "criterion": "F12",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "NA",
++      "reason": "Rótulo de estatuto em linguagem ordinária; não introduz sigla, símbolo ou termo técnico a definir.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0487"
++        },
++        {
++          "ref": "M2425V2_U_F0486"
++        }
++      ],
++      "na_condition": "Não há sigla, símbolo, notação, termo técnico ou identificador cuja interpretação dependa de definição."
+     },
+     {
+       "unit": "F0487",
+       "criterion": "F16",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "NA",
++      "reason": "Só classifica a proveniência estipulada das contas, sem descrever um mecanismo.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0487"
++        },
++        {
++          "ref": "M2425V2_U_F0486"
++        }
++      ],
++      "na_condition": "Não há descrição material de método, ferramenta, transformação ou procedimento."
+     },
+     {
+       "unit": "F0488",
+       "criterion": "F12",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Consulta/índices/termos/peso já foram definidos antes de usar os únicos com peso um.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0488"
++        },
++        {
++          "ref": "M2425V2_P_QUERY"
++        },
++        {
++          "ref": "M2425V2_U_F0480"
++        }
++      ]
+     },
+     {
+       "unit": "F0488",
+       "criterion": "F16",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "query_embed usa conjunto de IDs e valores unitários; a frequência da consulta não é promovida a peso documental.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0488"
++        },
++        {
++          "ref": "M2425V2_P_QUERY"
++        },
++        {
++          "ref": "M2425V2_U_F0480"
++        }
++      ]
+     },
+     {
+       "unit": "F0489",
+       "criterion": "F12",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Define frequência documental e a distingue da contagem dentro de um documento antes de introduzir IDF.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0489"
++        },
++        {
++          "ref": "M2425V2_P_DF"
++        },
++        {
++          "ref": "M2425V2_U_F0490"
++        }
++      ]
+     },
+     {
+       "unit": "F0489",
+       "criterion": "F16",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "O leitor consegue contar documentos que contêm o termo, em vez de somar suas repetições. A fonte primária faz essa distinção.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0489"
++        },
++        {
++          "ref": "M2425V2_P_DF"
++        },
++        {
++          "ref": "M2425V2_U_F0490"
++        }
++      ]
+     },
+     {
+       "unit": "F0490",
+       "criterion": "F12",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "IDF recebe expansão em português e efeito operacional imediatamente depois de df.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0490"
++        },
++        {
++          "ref": "M2425V2_P_IDF"
++        },
++        {
++          "ref": "M2425V2_U_F0489"
++        },
++        {
++          "ref": "M2425V2_U_F0494"
++        }
++      ]
+     },
+     {
+       "unit": "F0490",
+       "criterion": "F16",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Explica a direção do fator: termos menos presentes em documentos recebem peso maior, preparando o produto do escore em F0494.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0490"
++        },
++        {
++          "ref": "M2425V2_P_IDF"
++        },
++        {
++          "ref": "M2425V2_U_F0489"
++        },
++        {
++          "ref": "M2425V2_U_F0494"
++        }
++      ]
+     },
+     {
+       "unit": "F0491",
+       "criterion": "F12",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "N e df são definidos na própria frase; log₁₀ usa notação matemática básica e base explícita. Considera-se termo presente na coleção, como nas frases e exemplos adjacentes.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0491"
++        },
++        {
++          "ref": "M2425V2_P_IDF"
++        },
++        {
++          "ref": "M2425V2_U_F0489"
++        },
++        {
++          "ref": "M2425V2_U_F0490"
++        },
++        {
++          "ref": "M2425V2_U_F0492"
++        },
++        {
++          "ref": "M2425V2_U_F0493"
++        }
++      ]
+     },
+     {
+       "unit": "F0491",
+       "criterion": "F16",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Fórmula didática corresponde à definição de Manning e é expressamente afastada da fórmula histórica Qdrant em F0493. O domínio do log requer N>0 e df>0; exemplo usa 1≤df≤N e não promete tratamento de termos ausentes.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0491"
++        },
++        {
++          "ref": "M2425V2_P_IDF"
++        },
++        {
++          "ref": "M2425V2_U_F0489"
++        },
++        {
++          "ref": "M2425V2_U_F0490"
++        },
++        {
++          "ref": "M2425V2_U_F0492"
++        },
++        {
++          "ref": "M2425V2_U_F0493"
++        }
++      ]
+     },
+     {
+       "unit": "F0492",
+       "criterion": "F12",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Cem documentos e número dos que contêm o termo fixam N e df; todos refere-se unicamente aos cem documentos do exemplo.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0492"
++        },
++        {
++          "ref": "M2425V2_U_F0491"
++        },
++        {
++          "ref": "M2425V2_P_IDF"
++        }
++      ]
+     },
+     {
+       "unit": "F0492",
+       "criterion": "F16",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Contas executadas: log10(100/10)=1 e log10(100/100)=0. Caso comum e caso raro tornam o efeito interpretável, sem medição histórica.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0492"
++        },
++        {
++          "ref": "M2425V2_U_F0491"
++        },
++        {
++          "ref": "M2425V2_P_IDF"
++        }
++      ]
+     },
+     {
+       "unit": "F0493",
+       "criterion": "F12",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Livro, fórmula e configuração histórica têm antecedentes inequívocos nas frases anteriores.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0493"
++        },
++        {
++          "ref": "M2425V2_U_F0491"
++        },
++        {
++          "ref": "M2425V2_U_F0492"
++        },
++        {
++          "ref": "M2425V2_P_INDEX"
++        }
++      ]
+     },
+     {
+       "unit": "F0493",
+       "criterion": "F16",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "A ressalva mantém o exemplo de Manning distinto do servidor; não se presume que Qdrant use a mesma forma de IDF.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0493"
++        },
++        {
++          "ref": "M2425V2_U_F0491"
++        },
++        {
++          "ref": "M2425V2_U_F0492"
++        },
++        {
++          "ref": "M2425V2_P_INDEX"
++        }
++      ]
+     },
+     {
+       "unit": "F0494",
+       "criterion": "F12",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Termos coincidentes, parcela documental e IDF foram definidos e exemplificados antes da combinação.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0494"
++        },
++        {
++          "ref": "M2425V2_P_BM25"
++        },
++        {
++          "ref": "M2425V2_U_F0485"
++        },
++        {
++          "ref": "M2425V2_U_F0488"
++        },
++        {
++          "ref": "M2425V2_U_F0489"
++        },
++        {
++          "ref": "M2425V2_U_F0490"
++        },
++        {
++          "ref": "M2425V2_U_F0495"
++        }
++      ]
+     },
+     {
+       "unit": "F0494",
+       "criterion": "F16",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Reconstitui soma de contribuições e multiplicação peso documental×IDF, como a implementação documenta; a qualificação seguinte impede promover isso a configuração histórica observada.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0494"
++        },
++        {
++          "ref": "M2425V2_P_BM25"
++        },
++        {
++          "ref": "M2425V2_U_F0485"
++        },
++        {
++          "ref": "M2425V2_U_F0488"
++        },
++        {
++          "ref": "M2425V2_U_F0489"
++        },
++        {
++          "ref": "M2425V2_U_F0490"
++        },
++        {
++          "ref": "M2425V2_U_F0495"
++        }
++      ]
+     },
+     {
+       "unit": "F0495",
+       "criterion": "F12",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Modificador retoma o IDF no servidor; a ausência de declaração no construtor é específica e verificável.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0495"
++        },
++        {
++          "ref": "M2425V2_P_INDEX"
++        },
++        {
++          "ref": "M2425V2_P_BM25"
++        },
++        {
++          "ref": "M2425V2_U_F0494"
++        }
++      ]
+     },
+     {
+       "unit": "F0495",
+       "criterion": "F16",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "A leitura do construtor confirma que não declara modifier. A conclusão correta é não afirmar atividade histórica, e não declarar desativação. Parcela documental não vira escore completo.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0495"
++        },
++        {
++          "ref": "M2425V2_P_INDEX"
++        },
++        {
++          "ref": "M2425V2_P_BM25"
++        },
++        {
++          "ref": "M2425V2_U_F0494"
++        }
++      ]
+     },
+     {
+       "unit": "F0496",
+       "criterion": "F12",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Qdrant/bm25 já aparece como dependência e modelo lexical no percurso explicado.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0496"
++        },
++        {
++          "ref": "M2425V2_P_SPARSE"
++        },
++        {
++          "ref": "M2425V2_U_F0482"
++        },
++        {
++          "ref": "M2425V2_U_F0495"
++        }
++      ]
+     },
+     {
+       "unit": "F0496",
+       "criterion": "F16",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "O nome é associado à dependência configurada no código, sem ser usado como certificado de configuração integral.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0496"
++        },
++        {
++          "ref": "M2425V2_P_SPARSE"
++        },
++        {
++          "ref": "M2425V2_U_F0482"
++        },
++        {
++          "ref": "M2425V2_U_F0495"
++        }
++      ]
+     },
+     {
+       "unit": "S0140",
+       "criterion": "S02",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Figura e fala agora permitem acompanhar texto, função do codificador, posição pública de leitura EOS/última camada, vetor e comparação. O cálculo sintético é interpretado sem virar geração real. A ponte verbal adicional é proporcional; não exige um vetor medido.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0440"
++        },
++        {
++          "ref": "M2425V2_U_F0441"
++        },
++        {
++          "ref": "M2425V2_U_F0442"
++        },
++        {
++          "ref": "M2425V2_U_F0443"
++        },
++        {
++          "ref": "M2425V2_U_F0445"
++        },
++        {
++          "ref": "M2425V2_U_F0446"
++        },
++        {
++          "ref": "M2425V2_U_F0447"
++        },
++        {
++          "ref": "M2425V2_P_EOS"
++        }
++      ]
+     },
+     {
+       "unit": "S0146",
+       "criterion": "S02",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Abertura define BM25; preparo liga texto a termos, hash e pesos. Os exemplos esparso e documental continuam reconstruíveis. df/IDF, raridade e combinação do escore são explicados, preservando a fronteira histórica. Não é necessário exemplificar cada regra linguística.",
++      "anchors": [
++        {
++          "ref": "M2425V2_U_F0475"
++        },
++        {
++          "ref": "M2425V2_U_F0476"
++        },
++        {
++          "ref": "M2425V2_U_F0477"
++        },
++        {
++          "ref": "M2425V2_U_F0478"
++        },
++        {
++          "ref": "M2425V2_U_F0479"
++        },
++        {
++          "ref": "M2425V2_U_F0480"
++        },
++        {
++          "ref": "M2425V2_U_F0483"
++        },
++        {
++          "ref": "M2425V2_U_F0485"
++        },
++        {
++          "ref": "M2425V2_U_F0489"
++        },
++        {
++          "ref": "M2425V2_U_F0490"
++        },
++        {
++          "ref": "M2425V2_U_F0491"
++        },
++        {
++          "ref": "M2425V2_U_F0492"
++        },
++        {
++          "ref": "M2425V2_U_F0494"
++        },
++        {
++          "ref": "M2425V2_U_F0495"
++        }
++      ]
+     },
+     {
+       "unit": "O0024",
+       "criterion": "O02",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Imagem reaberta: subscritos, vetores, não nulos, norma e estatuto sintético permanecem identificáveis. A fala define EOS ao explicar o modelo; o rótulo do modelo não funciona mais como definição completa.",
++      "anchors": [
++        {
++          "unit": "O0024",
++          "quote": "![](../render/slide-24.png)"
++        },
++        {
++          "ref": "M2425V2_U_F0441"
++        },
++        {
++          "ref": "M2425V2_U_F0445"
++        },
++        {
++          "ref": "M2425V2_U_F0446"
++        }
++      ]
+     },
+     {
+       "unit": "O0024",
+       "criterion": "O04",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Vetores atuais (1;0) e (0,8;0,6) têm normas 1 e quociente 0,8. A nova fala não atribui a conta a uma saída medida nem altera o significado da fórmula.",
++      "anchors": [
++        {
++          "unit": "O0024",
++          "quote": "![](../render/slide-24.png)"
++        },
++        {
++          "ref": "M2425V2_U_F0447"
++        },
++        {
++          "ref": "M2425V2_U_F0448"
++        },
++        {
++          "ref": "M2425V2_U_F0449"
++        },
++        {
++          "ref": "M2425V2_P_COSINE"
++        }
++      ]
+     },
+     {
+       "unit": "O0024",
+       "criterion": "O06",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "A nova fala fornece EOS/última camada como ponte pública antes ausente na etapa Codificador. O mecanismo pode ser acompanhado no par imagem+fala, sem afirmar reprodução de todos os internos de inferência.",
++      "anchors": [
++        {
++          "unit": "O0024",
++          "quote": "![](../render/slide-24.png)"
++        },
++        {
++          "ref": "M2425V2_U_F0441"
++        },
++        {
++          "ref": "M2425V2_U_F0442"
++        },
++        {
++          "ref": "M2425V2_U_F0443"
++        },
++        {
++          "ref": "M2425V2_P_EOS"
++        }
++      ]
+     },
+     {
+       "unit": "O0025",
+       "criterion": "O02",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Imagem reaberta: vocabulário, frequências, índices/valores e f,L,a,b,L₀ são recuperáveis. BM25 abre a explicação antes de percorrer a legenda negativa; IDF é definido na fala. Não se aprova a legenda isolada como texto autônomo.",
++      "anchors": [
++        {
++          "unit": "O0025",
++          "quote": "![](../render/slide-25.png)"
++        },
++        {
++          "ref": "M2425V2_U_F0475"
++        },
++        {
++          "ref": "M2425V2_U_F0484"
++        },
++        {
++          "ref": "M2425V2_U_F0485"
++        },
++        {
++          "ref": "M2425V2_U_F0489"
++        },
++        {
++          "ref": "M2425V2_U_F0490"
++        }
++      ]
+     },
+     {
+       "unit": "O0025",
+       "criterion": "O04",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "Recontados (1,1,1,0) e três valores unitários; a=1,2 e L=L₀ geram 1 e 1,375. Novo exemplo oral IDF dá log10(100/10)=1 e log10(100/100)=0. Todos continuam didáticos, não servidor histórico.",
++      "anchors": [
++        {
++          "unit": "O0025",
++          "quote": "![](../render/slide-25.png)"
++        },
++        {
++          "ref": "M2425V2_U_F0483"
++        },
++        {
++          "ref": "M2425V2_U_F0486"
++        },
++        {
++          "ref": "M2425V2_U_F0491"
++        },
++        {
++          "ref": "M2425V2_U_F0492"
++        },
++        {
++          "ref": "M2425V2_U_F0493"
++        }
++      ]
+     },
+     {
+       "unit": "O0025",
+       "criterion": "O06",
+-      "status": "UNKNOWN",
+-      "reason": "",
+-      "anchors": []
++      "status": "PASS",
++      "reason": "A fala explica preparo, hash/peso, BM25 e IDF. Equação e consulta unitária correspondem à dependência lida; ressalva e construtor mantêm desconhecido o estado histórico. O par imagem+fala não oculta os elos específicos apontados na v1.",
++      "anchors": [
++        {
++          "unit": "O0025",
++          "quote": "![](../render/slide-25.png)"
++        },
++        {
++          "ref": "M2425V2_U_F0476"
++        },
++        {
++          "ref": "M2425V2_U_F0477"
++        },
++        {
++          "ref": "M2425V2_U_F0478"
++        },
++        {
++          "ref": "M2425V2_U_F0479"
++        },
++        {
++          "ref": "M2425V2_U_F0480"
++        },
++        {
++          "ref": "M2425V2_U_F0488"
++        },
++        {
++          "ref": "M2425V2_U_F0489"
++        },
++        {
++          "ref": "M2425V2_U_F0490"
++        },
++        {
++          "ref": "M2425V2_U_F0494"
++        },
++        {
++          "ref": "M2425V2_U_F0495"
++        },
++        {
++          "ref": "M2425V2_P_PREP"
++        },
++        {
++          "ref": "M2425V2_P_QUERY"
++        },
++        {
++          "ref": "M2425V2_P_INDEX"
++        }
++      ]
+     }
+   ],
+-  "sources_added": [],
+-  "witnesses_added": {}
++  "sources_added": [
++    {
++      "id": "M2425V2_SRC_CLEAN",
++      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-cientifica-24-25-v1/fontes/clean.txt",
++      "sha256": "1e5b733b6c33dc1ac5cd1f3ffe76b477549392f0c45f8a46f6945b9a71b16f6d",
++      "role": "evidence",
++      "reference": null,
++      "identity_check": {
++        "status": "UNKNOWN",
++        "reason": "Conteúdo primário consultado no parecer; cadeia bibliográfica/F21 fora deste pacote, sem declaração de aprovação."
++      },
++      "original_path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/fastembed-clean-v11.txt",
++      "original_sha256": "1e5b733b6c33dc1ac5cd1f3ffe76b477549392f0c45f8a46f6945b9a71b16f6d",
++      "consulted_at": "2026-10-18T03:01:55Z",
++      "extent": "excerpt"
++    },
++    {
++      "id": "M2425V2_SRC_CODE_BASE",
++      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-cientifica-24-25-v1/fontes/code_base.py",
++      "sha256": "515ccccd36c7e57d5134da788c3ab36e4b91377c145d76f29c3201948c91c2cb",
++      "role": "original"
++    },
++    {
++      "id": "M2425V2_SRC_CODE_QS",
++      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-cientifica-24-25-v1/fontes/code_qs.py",
++      "sha256": "afa356c478b29f55a2f7219288f5dee0ca97623c999cb55145185b98af5859cc",
++      "role": "original"
++    },
++    {
++      "id": "M2425V2_SRC_FAST",
++      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-cientifica-24-25-v1/fontes/fast.txt",
++      "sha256": "2e1b06b64056b5af2156cae8f6d0f2dd5063642e7415d6f8ad9b4a2d2be350c0",
++      "role": "evidence",
++      "reference": null,
++      "identity_check": {
++        "status": "UNKNOWN",
++        "reason": "Conteúdo primário consultado no parecer; cadeia bibliográfica/F21 fora deste pacote, sem declaração de aprovação."
++      },
++      "original_path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/fastembed.txt",
++      "original_sha256": "2e1b06b64056b5af2156cae8f6d0f2dd5063642e7415d6f8ad9b4a2d2be350c0",
++      "consulted_at": "2026-10-18T03:01:55Z",
++      "extent": "excerpt"
++    },
++    {
++      "id": "M2425V2_SRC_IDF",
++      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-cientifica-24-25-v1/fontes/idf.txt",
++      "sha256": "ffd2b5fe03a7ce9d46cd22f3c760476457ef65d35a7c2397fb01957d0ecba286",
++      "role": "evidence",
++      "reference": null,
++      "identity_check": {
++        "status": "UNKNOWN",
++        "reason": "Conteúdo primário consultado no parecer; cadeia bibliográfica/F21 fora deste pacote, sem declaração de aprovação."
++      },
++      "original_path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/ir-idf.txt",
++      "original_sha256": "ffd2b5fe03a7ce9d46cd22f3c760476457ef65d35a7c2397fb01957d0ecba286",
++      "consulted_at": "2026-10-18T03:01:55Z",
++      "extent": "excerpt"
++    },
++    {
++      "id": "M2425V2_SRC_MANNING",
++      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-cientifica-24-25-v1/fontes/manning.txt",
++      "sha256": "c2ed032f1f686e0a954f8637b78e58cb6d4b34814bb83b2e92042e00139790aa",
++      "role": "evidence",
++      "reference": null,
++      "identity_check": {
++        "status": "UNKNOWN",
++        "reason": "Conteúdo primário consultado no parecer; cadeia bibliográfica/F21 fora deste pacote, sem declaração de aprovação."
++      },
++      "original_path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/ir-passagens-identificadas.txt",
++      "original_sha256": "c2ed032f1f686e0a954f8637b78e58cb6d4b34814bb83b2e92042e00139790aa",
++      "consulted_at": "2026-10-18T03:01:55Z",
++      "extent": "excerpt"
++    },
++    {
++      "id": "M2425V2_SRC_QWEN",
++      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-cientifica-24-25-v1/fontes/qwen.txt",
++      "sha256": "1b87f8b52b1eb33349530db35db476977f8a4474a85d4b9515fc574a148d91be",
++      "role": "evidence",
++      "reference": null,
++      "identity_check": {
++        "status": "UNKNOWN",
++        "reason": "Conteúdo primário consultado no parecer; cadeia bibliográfica/F21 fora deste pacote, sem declaração de aprovação."
++      },
++      "original_path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/qwen.txt",
++      "original_sha256": "1b87f8b52b1eb33349530db35db476977f8a4474a85d4b9515fc574a148d91be",
++      "consulted_at": "2026-10-18T03:01:55Z",
++      "extent": "excerpt"
++    },
++    {
++      "id": "M2425V2_SRC_TOKEN",
++      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-cientifica-24-25-v1/fontes/token.txt",
++      "sha256": "13e349f329aa69afdf8bb927bb0c173876d328d49baaaef23d97f74a95b125f0",
++      "role": "evidence",
++      "reference": null,
++      "identity_check": {
++        "status": "UNKNOWN",
++        "reason": "Conteúdo primário consultado no parecer; cadeia bibliográfica/F21 fora deste pacote, sem declaração de aprovação."
++      },
++      "original_path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/fastembed-tokenizer-v11.txt",
++      "original_sha256": "13e349f329aa69afdf8bb927bb0c173876d328d49baaaef23d97f74a95b125f0",
++      "consulted_at": "2026-10-18T03:01:55Z",
++      "extent": "excerpt"
++    }
++  ],
++  "witnesses_added": {
++    "M2425V2_P_ASCII_QUERY": {
++      "source": "M2425V2_SRC_CODE_QS",
++      "quote": "        fetch_k = k * 2 if deduplicate else k\n        # ASCII folding na query para match accent-insensitive no BM25\n        folded_query = ascii_fold(query)\n        results = vector_store.similarity_search(\n            query=folded_query,\n            k=fetch_k,\n            filter=filter_object,\n        )"
++    },
++    "M2425V2_P_QUERY": {
++      "source": "M2425V2_SRC_FAST",
++      "quote": "    def query_embed(self, query: str | Iterable[str], **kwargs: Any) -> Iterable[SparseEmbedding]:\n        \"\"\"To emulate BM25 behaviour, we don't need to use weights in the query, and\n        it's enough to just hash the tokens and assign a weight of 1.0 to them.\n        \"\"\"\n        if isinstance(query, str):\n            query = [query]\n\n        for text in query:\n            text = remove_non_alphanumeric(text)\n            tokens = self.tokenizer.tokenize(text)\n            stemmed_tokens = self._stem(tokens)\n            token_ids = np.array(\n                list(set(self.compute_token_id(token) for token in stemmed_tokens)),\n                dtype=np.int32,\n            )\n            values = np.ones_like(token_ids)\n            yield SparseEmbedding(indices=token_ids, values=values)"
++    },
++    "M2425V2_U_F0476": {
++      "unit": "F0476",
++      "quote": "No código próprio inspecionado, a consulta perde marcas diacríticas por decomposição Unicode e descarte dos sinais combinantes; SIFÃO torna-se SIFAO."
++    },
++    "M2425V2_P_MODEL": {
++      "source": "M2425V2_SRC_CODE_BASE",
++      "quote": "DEFAULT_COLLECTION = \"chain_kg_services\"\nDEFAULT_QDRANT_URL = \"http://localhost:6333\"\nDEFAULT_DENSE_PROVIDER = \"ollama\"\nDEFAULT_DENSE_MODEL = \"qwen3-embedding:0.6b\"\nDEFAULT_DENSE_VECTOR_SIZE = 1024"
++    },
++    "M2425V2_U_F0494": {
++      "unit": "F0494",
++      "quote": "Na pontuação documentada pela dependência, somam-se as contribuições dos termos coincidentes; cada contribuição multiplica a parcela documental pelo fator IDF calculado no servidor [FastEmbed 0.8.0]."
++    },
++    "M2425V2_U_F0487": {
++      "unit": "F0487",
++      "quote": "São contas sintéticas."
++    },
++    "M2425V2_U_F0475": {
++      "unit": "F0475",
++      "quote": "BM25 é uma função de pontuação lexical que combina frequência de termos, ajuste pelo comprimento do documento e raridade dos termos na coleção [FastEmbed 0.8.0]."
++    },
++    "M2425V2_P_DF": {
++      "source": "M2425V2_SRC_IDF",
++      "quote": "Instead, it is more commonplace to use for this purpose the document frequency $\\mbox{df}_t$ , defined to be the number of documents in the collection that contain a term $t$ . This is because in trying to discriminate between documents for the purpose of scoring it is better to use a document-level statistic (such as the number of documents containing a term) than to use a collection-wide statistic for the term."
++    },
++    "M2425V2_U_F0446": {
++      "unit": "F0446",
++      "quote": "O produto interno soma os produtos das coordenadas correspondentes; a norma é a raiz da soma dos quadrados das coordenadas [Manning et al., 2008]."
++    },
++    "M2425V2_P_CLEAN": {
++      "source": "M2425V2_SRC_CLEAN",
++      "quote": "def remove_non_alphanumeric(text: str) -> str:\n    return re.sub(r\"[^\\w\\s]\", \" \", text, flags=re.UNICODE)"
++    },
++    "M2425V2_U_F0442": {
++      "unit": "F0442",
++      "quote": "A representação nessa posição é calculada no contexto do texto precedente [Qwen3-Embedding]."
++    },
++    "M2425V2_U_F0479": {
++      "unit": "F0479",
++      "quote": "As opções da dependência podem ainda excluir termos de uma lista e aplicar redução morfológica, isto é, regras do idioma que reduzem variantes a uma forma usada na contagem [FastEmbed 0.8.0]."
++    },
++    "M2425V2_P_COSINE": {
++      "source": "M2425V2_SRC_MANNING",
++      "quote": "To compensate for the effect of document length, the standard way of quantifying the similarity between two documents $d_1$ and $d_2$ is to compute the cosine similarity of their vector representations $\\vec{V}(d_1)$ and $\\vec{V}(d_2)$ \n\n \\begin{displaymath}\n\\mbox{sim}(d_1,d_2)= \\frac{\\vec{V}(d_1)\\cdot \\vec{V}(d_2)}{\\vert\\vec{V}(d_1)\\vert \\vert\\vec{V}(d_2)\\vert},\n\\end{displaymath} \n\n(24)\n\nwhere the numerator represents the dot product (also known as the inner product ) of the vectors $\\vec{V}(d_1)$ and $\\vec{V}(d_2)$ , while the denominator is the product of\ntheir Euclidean lengths . The dot product \n $\\vec{x} \\cdot \\vec{y}$ of two vectors is defined as \n $\\sum_{i=1}^Mx_iy_i$ . Let $\\vec{V}(d)$ denote the document vector for $d$ , with $M$ components \n $\\vec{V}_1(d)\\ldots \\vec{V}_M(d)$ . The Euclidean length of $d$ is defined to be \n $\\sqrt{\\sum_{i=1}^M\\vec{V}_i^2(d)}$ ."
++    },
++    "M2425V2_U_F0447": {
++      "unit": "F0447",
++      "quote": "No exemplo sintético, estipulamos u igual a um e zero, e v igual a zero vírgula oito e zero vírgula seis: as duas normas valem um, e a conta resulta em zero vírgula oito."
++    },
++    "M2425V2_P_ASCII_DOC": {
++      "source": "M2425V2_SRC_CODE_QS",
++      "quote": "        normalize_content: bool = True,\n    ) -> None:\n        \"\"\"Indexa documentos já montados usando a coleção híbrida configurada.\"\"\"\n        documents = list(documents)\n        if not documents:\n            raise ValueError(\"Nenhum documento disponível para gerar embeddings.\")\n\n        # ASCII folding: normaliza o page_content para que o BM25 tokenize\n        # sem acentos (ex: SIFÃO → SIFAO), garantindo match accent-insensitive.\n        if normalize_content:\n            for doc in documents:\n                doc.page_content = ascii_fold(doc.page_content)\n        vector_store = self._build_vector_store(RetrievalMode.HYBRID)\n        document_ids = list(ids) if ids is not None else [str(uuid4()) for _ in documents]\n        if len(document_ids) != len(documents):\n            raise ValueError(\"A quantidade de ids deve ser igual à quantidade de documentos.\")\n        vector_store.add_documents(documents=documents, ids=document_ids)"
++    },
++    "M2425V2_P_IDF": {
++      "source": "M2425V2_SRC_IDF",
++      "quote": "How is the document frequency df of a term used to scale its weight? Denoting as usual the total number of documents in a collection by $N$ , we define the inverse document frequency of a term $t$ as follows:\n\n \\begin{displaymath}\n\\mbox{idf}_t = \\log {N\\over \\mbox{df}_t}.\n\\end{displaymath} \n\n(21)\n\nThus the idf of a rare term is high, whereas the idf of a\nfrequent term is likely to be low. Figure 6.8 gives\nan example of idf's in the Reuters collection of 806,791\ndocuments; in this example logarithms are to the base 10. In\nfact, as we will see in Exercise 6.2.2 , the precise\nbase of the logarithm is not material to ranking. We will give\non page 11.3.3 a justification of the\nparticular form in Equation 21."
++    },
++    "M2425V2_U_F0477": {
++      "unit": "F0477",
++      "quote": "A mesma transformação é aplicada ao texto do documento quando a opção de normalização da indexação está habilitada."
++    },
++    "M2425V2_U_F0493": {
++      "unit": "F0493",
++      "quote": "Essa conta ilustra a definição do livro, não a fórmula ou a configuração histórica do Qdrant."
++    },
++    "M2425V2_P_ASCII": {
++      "source": "M2425V2_SRC_CODE_QS",
++      "quote": "def ascii_fold(text: str) -> str:\n    \"\"\"Remove diacríticos via NFKD decomposition (ex: SIFÃO → SIFAO).\n\n    Aplicado ao texto antes de gerar sparse vectors (BM25), garantindo\n    que termos com e sem acento produzam os mesmos tokens.\n    \"\"\"\n    nfkd = unicodedata.normalize(\"NFKD\", text)\n    return \"\".join(c for c in nfkd if not unicodedata.combining(c))"
++    },
++    "M2425V2_P_PREP": {
++      "source": "M2425V2_SRC_FAST",
++      "quote": "def _stem(self, tokens: list[str]) -> list[str]:\n        stemmed_tokens: list[str] = []\n        for token in tokens:\n            lower_token = token.lower()\n\n            if token in self.punctuation:\n                continue\n\n            if lower_token in self.stopwords:\n                continue\n\n            if len(token) > self.token_max_length:\n                continue\n\n            stemmed_token = self.stemmer.stem_word(lower_token) if self.stemmer else lower_token\n\n            if stemmed_token:\n                stemmed_tokens.append(stemmed_token)\n        return stemmed_tokens\n\n    def raw_embed(\n        self,\n        documents: list[str],\n    ) -> list[SparseEmbedding]:\n        embeddings: list[SparseEmbedding] = []\n        for document in documents:\n            document = remove_non_alphanumeric(document)\n            tokens = self.tokenizer.tokenize(document)\n            stemmed_tokens = self._stem(tokens)\n            token_id2value = self._term_frequency(stemmed_tokens)\n            embeddings.append(SparseEmbedding.from_dict(token_id2value))\n        return embeddings"
++    },
++    "M2425V2_U_F0496": {
++      "unit": "F0496",
++      "quote": "O nome Qdrant/bm25 identifica a dependência usada, não comprova sua configuração histórica integral."
++    },
++    "M2425V2_U_F0481": {
++      "unit": "F0481",
++      "quote": "Essa chave não é uma coordenada semântica aprendida."
++    },
++    "M2425V2_U_F0483": {
++      "unit": "F0483",
++      "quote": "Para explicar apenas a forma esparsa, nosso vocabulário didático tem tubo, pvc, 100 e 75: o texto tubo pvc 100 teria frequências um, um, um e zero; guardamos índices zero, um e dois, com valores um, um e um."
++    },
++    "M2425V2_U_F0484": {
++      "unit": "F0484",
++      "quote": "Esses índices pequenos são convenção didática, não os hashes reais; as frequências simples também não são os pesos documentais BM25."
++    },
++    "M2425V2_U_F0445": {
++      "unit": "F0445",
++      "quote": "A similaridade de cosseno divide o produto interno pelo produto dos comprimentos euclidianos dos vetores, para vetores não nulos [Manning et al., 2008]."
++    },
++    "M2425V2_U_F0489": {
++      "unit": "F0489",
++      "quote": "A frequência documental conta quantos documentos contêm um termo, não quantas vezes ele se repete dentro de um documento [Manning et al., 2008]."
++    },
++    "M2425V2_U_F0492": {
++      "unit": "F0492",
++      "quote": "Num exemplo sintético com cem documentos, um termo presente em dez recebe IDF um; um termo presente em todos recebe zero."
++    },
++    "M2425V2_U_F0441": {
++      "unit": "F0441",
++      "quote": "Na arquitetura publicada da família Qwen3 Embedding, acrescenta-se à sequência de entrada um marcador de fim chamado EOS; o embedding é o vetor interno desse marcador na última camada do modelo [Qwen3-Embedding]."
++    },
++    "M2425V2_P_WEIGHT": {
++      "source": "M2425V2_SRC_FAST",
++      "quote": "    def _term_frequency(self, tokens: list[str]) -> dict[int, float]:\n        \"\"\"Calculate the term frequency part of the BM25 formula.\n\n        (\n            f(q_i, d) * (k + 1)\n        ) / (\n            f(q_i, d) + k * (1 - b + b * (|d| / avg_len))\n        )\n\n        Args:\n            tokens (list[str]): The list of tokens in the document.\n\n        Returns:\n            dict[int, float]: The token_id to term frequency mapping.\n        \"\"\"\n        tf_map: dict[int, float] = {}\n        counter: defaultdict[str, int] = defaultdict(int)\n        for stemmed_token in tokens:\n            counter[stemmed_token] += 1\n\n        doc_len = len(tokens)\n        for stemmed_token in counter:\n            token_id = self.compute_token_id(stemmed_token)\n            num_occurrences = counter[stemmed_token]\n            tf_map[token_id] = num_occurrences * (self.k + 1)\n            tf_map[token_id] /= num_occurrences + self.k * (\n                1 - self.b + self.b * doc_len / self.avg_len\n            )\n        return tf_map\n\n    @classmethod\n    def compute_token_id(cls, token: str) -> int:\n        return abs(mmh3.hash(token))"
++    },
++    "M2425V2_P_INDEX": {
++      "source": "M2425V2_SRC_CODE_QS",
++      "quote": "    def create_collection(self):\n        \"\"\"Cria uma coleção híbrida (densa + esparsa)\"\"\"\n        self.client.recreate_collection(\n            collection_name=self.collection_name,\n            vectors_config={\n                \"dense\": VectorParams(size=self.dense_size, distance=Distance.COSINE)\n            },\n            sparse_vectors_config={\n                \"sparse\": SparseVectorParams(\n                    index=models.SparseIndexParams(on_disk=False)\n                )\n            },\n        )\n\n    def _build_vector_store(self, retrieval_mode: RetrievalMode):\n        \"\"\"Cria um VectorStore configurado com o modo desejado\"\"\"\n        return QdrantVectorStore(\n            client=self.client,\n            collection_name=self.collection_name,\n            embedding=self.dense_embeddings,\n            sparse_embedding=self.sparse_embeddings,\n            retrieval_mode=retrieval_mode,\n            vector_name=\"dense\",\n            sparse_vector_name=\"sparse\",\n        )"
++    },
++    "M2425V2_U_F0450": {
++      "unit": "F0450",
++      "quote": "A busca lexical, apresentada a seguir, usa outra representação."
++    },
++    "M2425V2_U_F0449": {
++      "unit": "F0449",
++      "quote": "Esse valor ilustra uma medida de similaridade, não um certificado de compatibilidade técnica."
++    },
++    "M2425V2_U_F0444": {
++      "unit": "F0444",
++      "quote": "No comparador, usamos qwen3-embedding:0.6b para representar a entrada e as descrições dos serviços."
++    },
++    "M2425V2_U_F0486": {
++      "unit": "F0486",
++      "quote": "Fixando a em 1,2 e L igual a L₀ no exemplo, uma ocorrência dá peso um, e duas dão 1,375: cresce menos que o dobro."
++    },
++    "M2425V2_P_EOS": {
++      "source": "M2425V2_SRC_QWEN",
++      "quote": "The Qwen3 embedding and reranking models are built on the dense version of Qwen3 foundation models and are available in three sizes: 0.6B, 4B, and 8B parameters. We initialize these models using the Qwen3 foundation models to leverage their capabilities in text modeling and instruction following. The model layers, hidden size, and context length for each model configuration are detailed in Table 1.\n\nEmbedding Models\n\nFor text embeddings, we utilize LLMs with causal attention, appending an [EOS] token at the end of the input sequence. The final embedding is derived from the hidden state of the last layer corresponding to this [EOS] token.\n\nTo ensure embeddings follow instructions during downstream tasks, we concatenate the instruction and the query into a single input context, while leaving the document unchanged before processing with LLMs. The input format for queries is as follows:"
++    },
++    "M2425V2_P_OPTIONS": {
++      "source": "M2425V2_SRC_FAST",
++      "quote": "        k (float, optional): The k parameter in the BM25 formula. Defines the saturation of the term frequency.\n            I.e. defines how fast the moment when additional terms stop to increase the score. Defaults to 1.2.\n        b (float, optional): The b parameter in the BM25 formula. Defines the importance of the document length.\n            Defaults to 0.75.\n        avg_len (float, optional): The average length of the documents in the corpus. Defaults to 256.0.\n        language (str): Specifies the language for the stemmer.\n        disable_stemmer (bool): Disable the stemmer."
++    },
++    "M2425V2_P_SPARSE": {
++      "source": "M2425V2_SRC_CODE_QS",
++      "quote": "        self.sparse_embeddings = FastEmbedSparse(model_name=\"Qdrant/bm25\")"
++    },
++    "M2425V2_U_F0440": {
++      "unit": "F0440",
++      "quote": "Um embedding é uma representação numérica produzida pelo codificador a partir do texto [Qwen3-Embedding]."
++    },
++    "M2425V2_U_F0482": {
++      "unit": "F0482",
++      "quote": "Não inferimos dessas operações a versão, o idioma ou todas as opções efetivamente usados no servidor histórico."
++    },
++    "M2425V2_U_F0478": {
++      "unit": "F0478",
++      "quote": "Na dependência FastEmbed 0.8.0 inspecionada, a limpeza substitui por espaços caracteres que não sejam alfanuméricos, sublinhado ou espaço; o tokenizador converte para minúsculas e separa o texto em termos [FastEmbed 0.8.0]."
++    },
++    "M2425V2_U_F0480": {
++      "unit": "F0480",
++      "quote": "O índice real é calculado por abs(mmh3.hash(termo)), uma transformação determinística do termo em um inteiro, e o documento associa esse índice a um peso de ocorrências [FastEmbed 0.8.0]."
++    },
++    "M2425V2_U_F0448": {
++      "unit": "F0448",
++      "quote": "Não são embeddings medidos do codificador."
++    },
++    "M2425V2_P_TOKENIZER": {
++      "source": "M2425V2_SRC_TOKEN",
++      "quote": "class SimpleTokenizer:\n    @staticmethod\n    def tokenize(text: str) -> list[str]:\n        text = re.sub(r\"[^\\w]\", \" \", text.lower())\n        text = re.sub(r\"\\s+\", \" \", text)\n\n        return text.strip().split()"
++    },
++    "M2425V2_U_F0443": {
++      "unit": "F0443",
++      "quote": "Isso identifica de onde se lê a saída do codificador; não estamos recuperando seus pesos nem apresentando um vetor observado deste benchmark."
++    },
++    "M2425V2_U_F0490": {
++      "unit": "F0490",
++      "quote": "A frequência inversa de documentos, ou IDF, dá maior peso aos termos presentes em menos documentos da coleção [Manning et al., 2008]."
++    },
++    "M2425V2_P_BM25": {
++      "source": "M2425V2_SRC_FAST",
++      "quote": "class Bm25(SparseTextEmbeddingBase):\n    \"\"\"Implements traditional BM25 in a form of sparse embeddings.\n    Uses a count of tokens in the document to evaluate the importance of the token.\n\n    WARNING: This model is expected to be used with `modifier=\"idf\"` in the sparse vector index of Qdrant.\n\n    BM25 formula:\n\n    score(q, d) = SUM[ IDF(q_i) * (f(q_i, d) * (k + 1)) / (f(q_i, d) + k * (1 - b + b * (|d| / avg_len))) ],\n\n    where IDF is the inverse document frequency, computed on Qdrant's side\n    f(q_i, d) is the term frequency of the token q_i in the document d\n    k, b, avg_len are hyperparameters, described below."
++    },
++    "M2425V2_U_F0495": {
++      "unit": "F0495",
++      "quote": "O construtor local não declara esse modificador; por isso, não afirmamos que ele esteve ativo nos experimentos nem que a parcela documental isolada seja a pontuação histórica completa."
++    },
++    "M2425V2_P_STEM_OPTIONS": {
++      "source": "M2425V2_SRC_FAST",
++      "quote": "        self.token_max_length = token_max_length\n        self.punctuation = set(get_all_punctuation())\n        self.disable_stemmer = disable_stemmer\n\n        if disable_stemmer:\n            self.stopwords: set[str] = set()\n            self.stemmer = None\n        else:\n            self.stopwords = set(self._load_stopwords(self._model_dir, self.language))\n            self.stemmer = SnowballStemmer(language)\n\n        self.tokenizer = SimpleTokenizer"
++    },
++    "M2425V2_U_F0488": {
++      "unit": "F0488",
++      "quote": "A consulta usa índices de termos únicos com peso um [FastEmbed 0.8.0]."
++    },
++    "M2425V2_U_F0491": {
++      "unit": "F0491",
++      "quote": "Uma definição didática é IDF = log₁₀(N/df), em que N é o total de documentos e df é o número dos que contêm o termo [Manning et al., 2008]."
++    },
++    "M2425V2_U_F0485": {
++      "unit": "F0485",
++      "quote": "A fórmula mostrada é a parcela documental implementada na dependência: f conta ocorrências do termo preparado, L conta os termos preparados do documento, a controla a saturação, b o ajuste pelo comprimento e L₀ o comprimento de referência [FastEmbed 0.8.0]."
++    }
++  }
+ }

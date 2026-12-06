@@ -1,0 +1,80 @@
+{
+  "status": "MECHANICAL_PROPOSAL_ONLY_NOT_APPLIED_NOT_NEW_JUDGMENTS",
+  "original_review_v6_sha256": "1e7a6d840707f0e799be010f2c454c34b537ea5c1b5ff3c5ee609b8987138687",
+  "historical_review_v4_sha256": "180cdfeb0809339d5151b2a2ca9ffe8dd44c6f30ac3ef47e3d1a711871f4ae4e",
+  "proposed_review_sha256": "e59904ff6a83b0d700fc7a6327cad72e3187a578f1165774ea4b730115ebc178",
+  "helper_sha256": "32f04e56931be4920e5245ef324c1b5f169a32e9f9381ecbf651efb8d29d4e4b",
+  "criteria": [
+    "F12",
+    "F16",
+    "O02",
+    "O04",
+    "O06",
+    "S02"
+  ],
+  "slides": [
+    24,
+    25
+  ],
+  "judgment_count": 74,
+  "statuses": {
+    "PASS": 70,
+    "NA": 4
+  },
+  "unit_count": 37,
+  "witnesses_added": 51,
+  "reason_id_transpositions": 10,
+  "sources_added_or_changed": 0,
+  "preserved_fields": [
+    "attribution_reviews",
+    "catalog_sha256",
+    "contract",
+    "coverage",
+    "document_sha256",
+    "manifest_sha256",
+    "profile_overrides",
+    "progress",
+    "protocol_sha256",
+    "references",
+    "reviewer",
+    "risk_reviews",
+    "schema_version",
+    "source_requests",
+    "sources",
+    "workflow"
+  ],
+  "gate_state": "REJECTED",
+  "artifacts": [
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/reconciliacao-cientifica-24-25-v6/candidato/delta-74.json",
+      "sha256": "1737348a350414a9a22274f8e7d6b7505aed35360ae0fe12fe9dee02994bc584"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/reconciliacao-cientifica-24-25-v6/candidato/gate-diagnostico.json",
+      "sha256": "acac3b1bcef1f18f93cc796942c4881e1a3a77ab7c09a878e1707a4c82dbca21"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/reconciliacao-cientifica-24-25-v6/candidato/mapa-unidades.json",
+      "sha256": "297a5401febf3b445f382bc2ac94dd8bacbe3475f22d759419e6444ee14828d1"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/reconciliacao-cientifica-24-25-v6/candidato/mapa-witnesses.json",
+      "sha256": "1b7646feca46b5e89d69c5d375339103f0ee46f71f0961c99842f43965084d3f"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/reconciliacao-cientifica-24-25-v6/candidato/premissas-fontes-pixels.json",
+      "sha256": "f3d02eac21920f5d8795f340caaafe9f1953c0cb3ecc06fe7ef180d10bfa721e"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/reconciliacao-cientifica-24-25-v6/candidato/review-v6-proposto.json",
+      "sha256": "e59904ff6a83b0d700fc7a6327cad72e3187a578f1165774ea4b730115ebc178"
+    }
+  ],
+  "limits": [
+    "Correspondência mecânica de decisões humanas/agentes já examinadas; não cria análise semântica nem comprova verdade científica.",
+    "O material completo mudou fora das telas 24/25; não se transfere aprovação global ou de outra unidade.",
+    "F21, atribuição, referências, filas de fontes e workflow permanecem exatamente como no review-v6 de entrada.",
+    "Fontes externas conservam role=evidence, identidade UNKNOWN e quotes exatas; código próprio conserva role=original.",
+    "Nenhuma aplicação, alteração de produção ou operação Git foi executada."
+  ]
+}

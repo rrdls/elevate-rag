@@ -1,0 +1,4528 @@
+{
+  "checked_at": "2026-10-18T04:03:53.288Z",
+  "status": "TECHNICAL_EXPORT_VERIFIED_DRAFT",
+  "mode": "DRAFT_NOT_SCIENTIFICALLY_APPROVED",
+  "geometry": {
+    "logical": [
+      1600,
+      900
+    ],
+    "printCss": [
+      1280,
+      720
+    ],
+    "pdfPoints": [
+      960,
+      540
+    ],
+    "raster": [
+      1600,
+      900
+    ]
+  },
+  "source_files": [
+    {
+      "path": "../index.html",
+      "sha256": "0159c9ddcbc0082adfa6826d060db4e495583a2035d3a6bc51d6511127111038"
+    },
+    {
+      "path": "../package-lock.json",
+      "sha256": "324c12919c302844cf3f35ec0abb198b4742e759a623969608a00de789b2cc63"
+    },
+    {
+      "path": "../package.json",
+      "sha256": "40e38bc2462f8daa6e4bb830287992db92f45faf7316aeb66cb1a1b2c3fc9cca"
+    },
+    {
+      "path": "../planejamento/ROTEIRO-MESTRE.md",
+      "sha256": "9cf1ca2965d9ef680d451ffe10e2f8ad6d8b47aca75fcb604df40b89217ff972"
+    },
+    {
+      "path": "../public/assets/Inter-LICENSE.txt",
+      "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a"
+    },
+    {
+      "path": "../public/assets/InterVariable.woff2",
+      "sha256": "693b77d4f32ee9b8bfc995589b5fad5e99adf2832738661f5402f9978429a8e3"
+    },
+    {
+      "path": "../public/assets/fapesc.png",
+      "sha256": "dbc076a756b51bc901f293b0fedb1bfc4ebda8bcab80f362c463ffedafdceda2"
+    },
+    {
+      "path": "../public/assets/fonts/Inter-OFL.txt",
+      "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a"
+    },
+    {
+      "path": "../public/assets/fonts/JetBrains-Mono-OFL.txt",
+      "sha256": "403581b69dac5cff4079205e01c6b467e56af449ecbd7247693ddb1baafa005b"
+    },
+    {
+      "path": "../public/assets/fonts/manifest.json",
+      "sha256": "c66fba7e8aaeea53e8184e22794439d6f9686ba92a80b510c45beeac42a83683"
+    },
+    {
+      "path": "../public/assets/fonts/mono-400.ttf",
+      "sha256": "97dad9bd1d6bd16ea4903ed5b82bb3a9ac60a7b7981584a8458d215149730ef3"
+    },
+    {
+      "path": "../public/assets/fonts/mono-500.ttf",
+      "sha256": "24922333ac2b02ee7158cc5f7ec0b9a79b726631269b310d062b2a4b6449e6c5"
+    },
+    {
+      "path": "../public/assets/fonts/mono-600.ttf",
+      "sha256": "84df7a31b89b6873cc5c42977dfbfc2c96b6c387e30470c9932db64654f9818b"
+    },
+    {
+      "path": "../public/assets/fonts/mono-650.ttf",
+      "sha256": "6d0dd0a737c5e574723231a3aa7b181d24634df74220c4b31f2f50c3be6e45f8"
+    },
+    {
+      "path": "../public/assets/fonts/mono-700.ttf",
+      "sha256": "eee215e8e5e096741eb4a36c51d906bea8864702fa81bb20dfcc71ab4cd66e0b"
+    },
+    {
+      "path": "../public/assets/fonts/mono-750.ttf",
+      "sha256": "22c7f84cf301473f3ba31c41f23e4020d6f6451a8904a679e3fd101d241012d3"
+    },
+    {
+      "path": "../public/assets/fonts/mono-greek-400.ttf",
+      "sha256": "6a7bceb4bb9dab71acc570624b54f23d54a8da020f5c00ccf1dbee2379fe51f3"
+    },
+    {
+      "path": "../public/assets/fonts/mono-greek-500.ttf",
+      "sha256": "ebd57dbc3c6d438c22450503bffd1c69537ee38f6bba9712ce4c7a2428796534"
+    },
+    {
+      "path": "../public/assets/fonts/mono-greek-600.ttf",
+      "sha256": "dc061001b2b932990877e4cafd4ce6c5c20f767dd690d73aa377730253e78fe2"
+    },
+    {
+      "path": "../public/assets/fonts/mono-greek-650.ttf",
+      "sha256": "d99a58bedcba5887fbfea38e0b2bad349e1f53978489a777f89873a2c78153fc"
+    },
+    {
+      "path": "../public/assets/fonts/mono-greek-700.ttf",
+      "sha256": "52b7ec0c3f1d56a307574bd342b4317a918e601f477784950cb0fd2cd9406a43"
+    },
+    {
+      "path": "../public/assets/fonts/mono-greek-750.ttf",
+      "sha256": "0413d1f22ca5e2328e5a9e368143197cff88d03eb1365a1d9f0ba99a7529dd5d"
+    },
+    {
+      "path": "../public/assets/fonts/sans-display-400.ttf",
+      "sha256": "4a07027ed9564b4afad9ab6dfe3a181d7c3b0e3dfc7db067249ad101e34ccb10"
+    },
+    {
+      "path": "../public/assets/fonts/sans-display-500.ttf",
+      "sha256": "1da564d3c95b4eae836bc19069a975566b039b6c44712fa8578c2c3704cf10e8"
+    },
+    {
+      "path": "../public/assets/fonts/sans-display-600.ttf",
+      "sha256": "b857292d94fc588f85ed69c937e7f5aa96fbfe23e97587e1f064b1da121d087a"
+    },
+    {
+      "path": "../public/assets/fonts/sans-display-650.ttf",
+      "sha256": "634bc148e296fa9ddb159ae3f218f314a88ae1341d7c0a9df6a6e89fa324f70d"
+    },
+    {
+      "path": "../public/assets/fonts/sans-display-700.ttf",
+      "sha256": "a022785b358d8aced8071140668467f933b1ab0e9538b1bb8b1c665b1227bfa8"
+    },
+    {
+      "path": "../public/assets/fonts/sans-display-750.ttf",
+      "sha256": "731974784c6b5ecf7fe32ec104d889a03c4bce9369a6cabd9add524b2532ff75"
+    },
+    {
+      "path": "../public/assets/fonts/sans-text-400.ttf",
+      "sha256": "89a2a8f4c01be4008fcabe637687f1e20362b7bc743bcd00242a8f8c0b90996d"
+    },
+    {
+      "path": "../public/assets/fonts/sans-text-500.ttf",
+      "sha256": "1ec1047703cadf6ce52edd9113ea3f9a71e42888c9b67a062e4eeccd70117732"
+    },
+    {
+      "path": "../public/assets/fonts/sans-text-600.ttf",
+      "sha256": "9b17fb889d0cfbc06aa29dc1ea5ed5cb30ad2cb267f907b1628123c07333a199"
+    },
+    {
+      "path": "../public/assets/fonts/sans-text-650.ttf",
+      "sha256": "c297e8c9594409d05b76cf7171aa8aac4e4f9757fc8f249cf13dfe589df9f8c0"
+    },
+    {
+      "path": "../public/assets/fonts/sans-text-700.ttf",
+      "sha256": "e67e23362dc6f66cd0d19c88576230418d58b2cd4b8d8d36f6aa958b7dcb9cc2"
+    },
+    {
+      "path": "../public/assets/fonts/sans-text-750.ttf",
+      "sha256": "e7e9715bdd5f6faa6eacfb4b60d363bd2fd1c95cc07a9271ef75049de59d78fe"
+    },
+    {
+      "path": "../public/assets/ine.png",
+      "sha256": "5fa439a4caea45d30875e6fef26151d0334727b950cdcfe0f760a2d173643856"
+    },
+    {
+      "path": "../public/assets/renato-ramos.jpg",
+      "sha256": "c045c4c222674c2ca841bea84d2506076439dc1f4e27dde96e390824b6a0a9fa"
+    },
+    {
+      "path": "../public/assets/uc-chile.jpg",
+      "sha256": "27fe612e9d721866bad3d4c29e9a8af8ebd3888c56bcb93794f707c08211c730"
+    },
+    {
+      "path": "../public/assets/ufsc.svg",
+      "sha256": "b3837bb755c056633ce510064c652d275733b729e15d063c866f32fb776d248f"
+    },
+    {
+      "path": "../scripts/acquire-assets.mjs",
+      "sha256": "3cbaee7643322cf9c5c81f7c522c8e05cd0a87b574ef0213a35d27c76bfb4110"
+    },
+    {
+      "path": "../scripts/browser.mjs",
+      "sha256": "2649d729af51d31ebabe63c74d37c1b2f697a6e627fe1e1c9d3999ae8597ec99"
+    },
+    {
+      "path": "../scripts/check-browser.mjs",
+      "sha256": "89bc5ad8a9aeee64ca5b6c3c36e6cd16c92dc21e87a1559dbff020bf44c76dee"
+    },
+    {
+      "path": "../scripts/check-print-layout.mjs",
+      "sha256": "bdd24d83c7a1c994fff0e40b0c60acd74e8f9702a5708f0537fee75af96e9fb8"
+    },
+    {
+      "path": "../scripts/compile-deck.mjs",
+      "sha256": "38a6a56ebd5e69dfbc020cbe219a683e6e23e37dbe2da7a49053a8bd135854c0"
+    },
+    {
+      "path": "../scripts/configure-scientific-review.mjs",
+      "sha256": "39b18244c366a1fd0ccffecc5dc1f03d37126c7e6f20dc8368498782b5752403"
+    },
+    {
+      "path": "../scripts/export-pdf.mjs",
+      "sha256": "7f8bda898ff021da9903440681df5c96f666c9a5807ff6629ed41c4198f2420e"
+    },
+    {
+      "path": "../scripts/import-source.mjs",
+      "sha256": "77f3d783c14f1b01004c7311f530a9f159dac3f833aca4d69b96e467a7332796"
+    },
+    {
+      "path": "../scripts/layout-checks.mjs",
+      "sha256": "a627a48a2e9ae3c9a1c2df4d05994ab8fbda08a8c471bde299275c77049afe8a"
+    },
+    {
+      "path": "../scripts/prepare-audit-input.mjs",
+      "sha256": "63ccb35b37702943cec70806c560517674d2e819a669a6b86699bc1b747388f2"
+    },
+    {
+      "path": "../scripts/prepare-print-fonts.py",
+      "sha256": "e05cbdc10d5e51f4d9a88afccc40a2e8bbddd68593222647abf348bb6d0ad3ae"
+    },
+    {
+      "path": "../scripts/server.mjs",
+      "sha256": "91d8ec0155154829208ec2c52df792f0967472df4dbbe65c9d85a1b1f2845f88"
+    },
+    {
+      "path": "../src/App.tsx",
+      "sha256": "5a2af2823c6c959c22c3ee0cd121238461cf3fda8ea0b9e56ac131415fe322b3"
+    },
+    {
+      "path": "../src/RetrievalRepresentations.tsx",
+      "sha256": "fcadf2f25fd175bab67c32ab6e3dbfa8bc52be5c3dee10854bcb89b11909214d"
+    },
+    {
+      "path": "../src/SlideBody.tsx",
+      "sha256": "75b6312f23fa62e3081587794bb83d61b6dde44204417ae4df07856aac1cedcf"
+    },
+    {
+      "path": "../src/SlideBodyMore.tsx",
+      "sha256": "6f3d95a3139b3db6eacd7882f8e51f2fa8b06ffb5824c6c5ea7321a8f9063185"
+    },
+    {
+      "path": "../src/SlideView.tsx",
+      "sha256": "a4de93a5c9c7d10325ce55c4bd669716ef8d673cb677a0cbcf5d18aa57f787f2"
+    },
+    {
+      "path": "../src/content/deck.json",
+      "sha256": "aa7a00998e8d35db8262704db0706257c047ecd3d071a947d8c06575f4ac092e"
+    },
+    {
+      "path": "../src/content/results.json",
+      "sha256": "341df51c713987c1687b6c8395429782971451af9668d652413962b9b70cdd76"
+    },
+    {
+      "path": "../src/content/slides.json",
+      "sha256": "f73c0bf0bb96ddb6c8224b837f8f455b250a6befa9023e464d9956db18563c0e"
+    },
+    {
+      "path": "../src/diagrams.tsx",
+      "sha256": "e9e5322c2347fc800e724be531d5e08ad0cadbb175e615bce2c2d57426e30e08"
+    },
+    {
+      "path": "../src/illustrations.tsx",
+      "sha256": "5f1360c5c8006968a0574f09f7c905cfa0f0177825d40b2e5c51ee5bd4da3d0b"
+    },
+    {
+      "path": "../src/main.tsx",
+      "sha256": "1b63fb31e86dc3561348f30decbb09a14e1dd8710cd4753449c1641e2d488c02"
+    },
+    {
+      "path": "../src/navigation.d.mts",
+      "sha256": "3da2555bafeec7275cf7046e695f8b3368cad4b0b1ccefdf4833403416540f5e"
+    },
+    {
+      "path": "../src/navigation.mjs",
+      "sha256": "c5d7f1a047e97f5e1bf063b468c5fe16b1640b4cedec1733e22b9fcff77646bb"
+    },
+    {
+      "path": "../src/styles.css",
+      "sha256": "18bc30cc0fef1d011198b5ddbadd715087bd6da84df300a75349d300de6c4ffb"
+    },
+    {
+      "path": "../tsconfig.json",
+      "sha256": "9fc0df99d4c3dcd74e5de048097bdd43afef723fd243d3bbe0e8c0ade6eb919f"
+    },
+    {
+      "path": "../validacao/compilacao-conteudo.json",
+      "sha256": "3e006e7466f6881c172d647c45cc35c36f45a6f202e4b03c4c5f8aa8e66930f2"
+    },
+    {
+      "path": "../vite.config.ts",
+      "sha256": "2f79d849106114b0ad9e1661b6d9fcb812736bb3607d976f84b536e7cf0207fe"
+    },
+    {
+      "path": "../../../artefatos-artigo/template-latex/sbc-template.tex",
+      "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+    }
+  ],
+  "external_requests": [],
+  "failed_requests": [],
+  "page_errors": [],
+  "commands": [
+    {
+      "command": "npm",
+      "args": [
+        "run",
+        "build"
+      ],
+      "stdout": "\n> eniac-html-slides@0.1.0 build\n> tsc --noEmit && vite build\n\nvite v8.3.4 building client environment for production...\ntransforming...\n✓ 1931 modules transformed.\nrendering chunks...\ncomputing gzip size...\ndist/index.html                                                     0.48 kB │ gzip:   0.32 kB\ndist/assets/jetbrains-mono-vietnamese-wght-normal-Bt-aOZkq.woff2    7.50 kB\ndist/assets/jetbrains-mono-greek-wght-normal-Bw9x6K1M.woff2         9.00 kB\ndist/assets/jetbrains-mono-cyrillic-wght-normal-D73BlboJ.woff2     12.10 kB\ndist/assets/jetbrains-mono-latin-ext-wght-normal-DBQx-q_a.woff2    15.19 kB\ndist/assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2        40.40 kB\ndist/assets/index-BPI3GWwD.css                                     47.28 kB │ gzip:  11.90 kB\ndist/assets/index-BfMfnXix.js                                     349.34 kB │ gzip: 107.31 kB\n\n✓ built in 463ms\n",
+      "stderr": "\u001b[33m[MODULE_LEVEL_DIRECTIVE] \u001b[0mThe semantics of the module level directive \"use client\" in \"node_modules/lucide-react/dist/esm/context.mjs\" may not be preserved when bundling.\n   \u001b[38;5;246m╭\u001b[0m\u001b[38;5;246m─\u001b[0m\u001b[38;5;246m[\u001b[0m node_modules/lucide-react/dist/esm/context.mjs:2:1 \u001b[38;5;246m]\u001b[0m\n   \u001b[38;5;246m│\u001b[0m\n \u001b[38;5;246m2 │\u001b[0m \"use client\";\n \u001b[38;5;240m  │\u001b[0m ──────┬──────  \n \u001b[38;5;240m  │\u001b[0m       ╰──────── module level directive may not be preserved\n \u001b[38;5;240m  │\u001b[0m \n \u001b[38;5;240m  │\u001b[0m \u001b[38;5;115mHelp\u001b[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives\n\u001b[38;5;246m───╯\u001b[0m\n\n\u001b[33m[MODULE_LEVEL_DIRECTIVE] \u001b[0mThe semantics of the module level directive \"use client\" in \"node_modules/lucide-react/dist/esm/Icon.mjs\" may not be preserved when bundling.\n   \u001b[38;5;246m╭\u001b[0m\u001b[38;5;246m─\u001b[0m\u001b[38;5;246m[\u001b[0m node_modules/lucide-react/dist/esm/Icon.mjs:2:1 \u001b[38;5;246m]\u001b[0m\n   \u001b[38;5;246m│\u001b[0m\n \u001b[38;5;246m2 │\u001b[0m \"use client\";\n \u001b[38;5;240m  │\u001b[0m ──────┬──────  \n \u001b[38;5;240m  │\u001b[0m       ╰──────── module level directive may not be preserved\n \u001b[38;5;240m  │\u001b[0m \n \u001b[38;5;240m  │\u001b[0m \u001b[38;5;115mHelp\u001b[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives\n\u001b[38;5;246m───╯\u001b[0m\n\n",
+      "exit_code": 0
+    },
+    {
+      "command": "pdftotext",
+      "args": [
+        "-layout",
+        "-enc",
+        "UTF-8",
+        "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-draft.pdf",
+        "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-draft.txt"
+      ],
+      "stdout": "",
+      "stderr": "",
+      "exit_code": 0
+    },
+    {
+      "command": "pdffonts",
+      "args": [
+        "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-draft.pdf"
+      ],
+      "stdout": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nAAAAAA+ScientificSansPrintText-650   CID TrueType      Identity-H       yes yes yes      4  0\nBAAAAA+ScientificSansPrintText-500   CID TrueType      Identity-H       yes yes yes      5  0\nCAAAAA+ScientificSansPrintDisplay-750 CID TrueType      Identity-H       yes yes yes      6  0\nDAAAAA+ScientificSansPrintText-400   CID TrueType      Identity-H       yes yes yes      7  0\nEAAAAA+ScientificSansPrintText-600   CID TrueType      Identity-H       yes yes yes     13  0\nFAAAAA+ScientificSansPrintText-700   CID TrueType      Identity-H       yes yes yes     33  0\nGAAAAA+ScientificSansPrintDisplay-700 CID TrueType      Identity-H       yes yes yes     81  0\nHAAAAA+ScientificMonoPrint-650       CID TrueType      Identity-H       yes yes yes    115  0\nIAAAAA+ScientificMonoPrint-400       CID TrueType      Identity-H       yes yes yes    173  0\nJAAAAA+ScientificSansPrintText-750   CID TrueType      Identity-H       yes yes yes    215  0\nKAAAAA+ScientificMonoPrint-700       CID TrueType      Identity-H       yes yes yes    263  0\nLAAAAA+ScientificMonoPrintGreek-400  CID TrueType      Identity-H       yes yes yes    277  0\n",
+      "stderr": "",
+      "exit_code": 0
+    },
+    {
+      "command": "pdftoppm",
+      "args": [
+        "-png",
+        "-r",
+        "120",
+        "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-draft.pdf",
+        "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide"
+      ],
+      "stdout": "",
+      "stderr": "",
+      "exit_code": 0
+    }
+  ],
+  "limits": [
+    "Exportação técnica DRAFT: não aprova ciência, clareza, legibilidade em projetor ou qualidade estética.",
+    "Texto extraído e operadores de desenho comprovam conteúdo PDF não limitado a screenshots integrais; não certificam cada elemento vetorial individualmente.",
+    "Screenshots de todas as páginas são fornecidas para inspeção humana; geometria e títulos corretos não provam ausência de colisões ou equivalência visual completa."
+  ],
+  "compiled_content": {
+    "path": "compilacao-conteudo.json",
+    "sha256": "3e006e7466f6881c172d647c45cc35c36f45a6f202e4b03c4c5f8aa8e66930f2",
+    "source_sha256": "9cf1ca2965d9ef680d451ffe10e2f8ad6d8b47aca75fcb604df40b89217ff972",
+    "article": {
+      "path": "../../artefatos-artigo/template-latex/sbc-template.tex",
+      "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+    },
+    "slides": 45
+  },
+  "print_fonts": {
+    "path": "../public/assets/fonts/manifest.json",
+    "sha256": "c66fba7e8aaeea53e8184e22794439d6f9686ba92a80b510c45beeac42a83683",
+    "static_font_count": 24,
+    "source_families": [
+      "Inter",
+      "JetBrains Mono"
+    ]
+  },
+  "build_output": "\n> eniac-html-slides@0.1.0 build\n> tsc --noEmit && vite build\n\nvite v8.3.4 building client environment for production...\ntransforming...\n✓ 1931 modules transformed.\nrendering chunks...\ncomputing gzip size...\ndist/index.html                                                     0.48 kB │ gzip:   0.32 kB\ndist/assets/jetbrains-mono-vietnamese-wght-normal-Bt-aOZkq.woff2    7.50 kB\ndist/assets/jetbrains-mono-greek-wght-normal-Bw9x6K1M.woff2         9.00 kB\ndist/assets/jetbrains-mono-cyrillic-wght-normal-D73BlboJ.woff2     12.10 kB\ndist/assets/jetbrains-mono-latin-ext-wght-normal-DBQx-q_a.woff2    15.19 kB\ndist/assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2        40.40 kB\ndist/assets/index-BPI3GWwD.css                                     47.28 kB │ gzip:  11.90 kB\ndist/assets/index-BfMfnXix.js                                     349.34 kB │ gzip: 107.31 kB\n\n✓ built in 463ms\n",
+  "build_files": [
+    {
+      "path": "../dist/assets/Inter-LICENSE.txt",
+      "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a"
+    },
+    {
+      "path": "../dist/assets/InterVariable.woff2",
+      "sha256": "693b77d4f32ee9b8bfc995589b5fad5e99adf2832738661f5402f9978429a8e3"
+    },
+    {
+      "path": "../dist/assets/fapesc.png",
+      "sha256": "dbc076a756b51bc901f293b0fedb1bfc4ebda8bcab80f362c463ffedafdceda2"
+    },
+    {
+      "path": "../dist/assets/fonts/Inter-OFL.txt",
+      "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a"
+    },
+    {
+      "path": "../dist/assets/fonts/JetBrains-Mono-OFL.txt",
+      "sha256": "403581b69dac5cff4079205e01c6b467e56af449ecbd7247693ddb1baafa005b"
+    },
+    {
+      "path": "../dist/assets/fonts/manifest.json",
+      "sha256": "c66fba7e8aaeea53e8184e22794439d6f9686ba92a80b510c45beeac42a83683"
+    },
+    {
+      "path": "../dist/assets/fonts/mono-400.ttf",
+      "sha256": "97dad9bd1d6bd16ea4903ed5b82bb3a9ac60a7b7981584a8458d215149730ef3"
+    },
+    {
+      "path": "../dist/assets/fonts/mono-500.ttf",
+      "sha256": "24922333ac2b02ee7158cc5f7ec0b9a79b726631269b310d062b2a4b6449e6c5"
+    },
+    {
+      "path": "../dist/assets/fonts/mono-600.ttf",
+      "sha256": "84df7a31b89b6873cc5c42977dfbfc2c96b6c387e30470c9932db64654f9818b"
+    },
+    {
+      "path": "../dist/assets/fonts/mono-650.ttf",
+      "sha256": "6d0dd0a737c5e574723231a3aa7b181d24634df74220c4b31f2f50c3be6e45f8"
+    },
+    {
+      "path": "../dist/assets/fonts/mono-700.ttf",
+      "sha256": "eee215e8e5e096741eb4a36c51d906bea8864702fa81bb20dfcc71ab4cd66e0b"
+    },
+    {
+      "path": "../dist/assets/fonts/mono-750.ttf",
+      "sha256": "22c7f84cf301473f3ba31c41f23e4020d6f6451a8904a679e3fd101d241012d3"
+    },
+    {
+      "path": "../dist/assets/fonts/mono-greek-400.ttf",
+      "sha256": "6a7bceb4bb9dab71acc570624b54f23d54a8da020f5c00ccf1dbee2379fe51f3"
+    },
+    {
+      "path": "../dist/assets/fonts/mono-greek-500.ttf",
+      "sha256": "ebd57dbc3c6d438c22450503bffd1c69537ee38f6bba9712ce4c7a2428796534"
+    },
+    {
+      "path": "../dist/assets/fonts/mono-greek-600.ttf",
+      "sha256": "dc061001b2b932990877e4cafd4ce6c5c20f767dd690d73aa377730253e78fe2"
+    },
+    {
+      "path": "../dist/assets/fonts/mono-greek-650.ttf",
+      "sha256": "d99a58bedcba5887fbfea38e0b2bad349e1f53978489a777f89873a2c78153fc"
+    },
+    {
+      "path": "../dist/assets/fonts/mono-greek-700.ttf",
+      "sha256": "52b7ec0c3f1d56a307574bd342b4317a918e601f477784950cb0fd2cd9406a43"
+    },
+    {
+      "path": "../dist/assets/fonts/mono-greek-750.ttf",
+      "sha256": "0413d1f22ca5e2328e5a9e368143197cff88d03eb1365a1d9f0ba99a7529dd5d"
+    },
+    {
+      "path": "../dist/assets/fonts/sans-display-400.ttf",
+      "sha256": "4a07027ed9564b4afad9ab6dfe3a181d7c3b0e3dfc7db067249ad101e34ccb10"
+    },
+    {
+      "path": "../dist/assets/fonts/sans-display-500.ttf",
+      "sha256": "1da564d3c95b4eae836bc19069a975566b039b6c44712fa8578c2c3704cf10e8"
+    },
+    {
+      "path": "../dist/assets/fonts/sans-display-600.ttf",
+      "sha256": "b857292d94fc588f85ed69c937e7f5aa96fbfe23e97587e1f064b1da121d087a"
+    },
+    {
+      "path": "../dist/assets/fonts/sans-display-650.ttf",
+      "sha256": "634bc148e296fa9ddb159ae3f218f314a88ae1341d7c0a9df6a6e89fa324f70d"
+    },
+    {
+      "path": "../dist/assets/fonts/sans-display-700.ttf",
+      "sha256": "a022785b358d8aced8071140668467f933b1ab0e9538b1bb8b1c665b1227bfa8"
+    },
+    {
+      "path": "../dist/assets/fonts/sans-display-750.ttf",
+      "sha256": "731974784c6b5ecf7fe32ec104d889a03c4bce9369a6cabd9add524b2532ff75"
+    },
+    {
+      "path": "../dist/assets/fonts/sans-text-400.ttf",
+      "sha256": "89a2a8f4c01be4008fcabe637687f1e20362b7bc743bcd00242a8f8c0b90996d"
+    },
+    {
+      "path": "../dist/assets/fonts/sans-text-500.ttf",
+      "sha256": "1ec1047703cadf6ce52edd9113ea3f9a71e42888c9b67a062e4eeccd70117732"
+    },
+    {
+      "path": "../dist/assets/fonts/sans-text-600.ttf",
+      "sha256": "9b17fb889d0cfbc06aa29dc1ea5ed5cb30ad2cb267f907b1628123c07333a199"
+    },
+    {
+      "path": "../dist/assets/fonts/sans-text-650.ttf",
+      "sha256": "c297e8c9594409d05b76cf7171aa8aac4e4f9757fc8f249cf13dfe589df9f8c0"
+    },
+    {
+      "path": "../dist/assets/fonts/sans-text-700.ttf",
+      "sha256": "e67e23362dc6f66cd0d19c88576230418d58b2cd4b8d8d36f6aa958b7dcb9cc2"
+    },
+    {
+      "path": "../dist/assets/fonts/sans-text-750.ttf",
+      "sha256": "e7e9715bdd5f6faa6eacfb4b60d363bd2fd1c95cc07a9271ef75049de59d78fe"
+    },
+    {
+      "path": "../dist/assets/index-BPI3GWwD.css",
+      "sha256": "862d76b49ce5c72c11e77b359c817a05eec3e2751ed78f20854a10c2a6f6ee6d"
+    },
+    {
+      "path": "../dist/assets/index-BfMfnXix.js",
+      "sha256": "e068ec1010b887c5e80d2a2cd455caf2d348c83ae37cdd8a41c780f78d640807"
+    },
+    {
+      "path": "../dist/assets/ine.png",
+      "sha256": "5fa439a4caea45d30875e6fef26151d0334727b950cdcfe0f760a2d173643856"
+    },
+    {
+      "path": "../dist/assets/jetbrains-mono-cyrillic-wght-normal-D73BlboJ.woff2",
+      "sha256": "d274604c40757f98f07df623a8b8fb5194508a6fa4f5413a7a107f09e3b7452a"
+    },
+    {
+      "path": "../dist/assets/jetbrains-mono-greek-wght-normal-Bw9x6K1M.woff2",
+      "sha256": "ee863198077f3093ffa81c072581cc4bd608a04e60a8a9c0b846396ce4f14109"
+    },
+    {
+      "path": "../dist/assets/jetbrains-mono-latin-ext-wght-normal-DBQx-q_a.woff2",
+      "sha256": "79bfdab9ba467e26eea4122e6f2567e188dd8a09a8c730d501fc487c4ab99c6e"
+    },
+    {
+      "path": "../dist/assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2",
+      "sha256": "18be452724bfdc236c074ca94a249a7f41a86752c7d04ab258ce9ed5651f6a7e"
+    },
+    {
+      "path": "../dist/assets/jetbrains-mono-vietnamese-wght-normal-Bt-aOZkq.woff2",
+      "sha256": "2288795da89dd97e648954b96e22b4501bd85dfc453264460b252f888b582ca2"
+    },
+    {
+      "path": "../dist/assets/renato-ramos.jpg",
+      "sha256": "c045c4c222674c2ca841bea84d2506076439dc1f4e27dde96e390824b6a0a9fa"
+    },
+    {
+      "path": "../dist/assets/uc-chile.jpg",
+      "sha256": "27fe612e9d721866bad3d4c29e9a8af8ebd3888c56bcb93794f707c08211c730"
+    },
+    {
+      "path": "../dist/assets/ufsc.svg",
+      "sha256": "b3837bb755c056633ce510064c652d275733b729e15d063c866f32fb776d248f"
+    },
+    {
+      "path": "../dist/index.html",
+      "sha256": "256867ccecccece45661d6deb0aff6f17ab78ba6e3a994be60434812031358a0"
+    }
+  ],
+  "browser": "153.0.8010.12",
+  "print_dom": {
+    "fonts": {
+      "interText": true,
+      "interDisplay": true,
+      "mono": true
+    },
+    "variable_font_elements": [],
+    "hidden_interface": true,
+    "notes_present": 0,
+    "images": [
+      {
+        "src": "./assets/ufsc.svg",
+        "loaded": true,
+        "natural": [
+          488,
+          673
+        ]
+      },
+      {
+        "src": "./assets/ine.png",
+        "loaded": true,
+        "natural": [
+          11148,
+          4240
+        ]
+      },
+      {
+        "src": "./assets/uc-chile.jpg",
+        "loaded": true,
+        "natural": [
+          280,
+          238
+        ]
+      },
+      {
+        "src": "./assets/fapesc.png",
+        "loaded": true,
+        "natural": [
+          184,
+          76
+        ]
+      },
+      {
+        "src": "./assets/renato-ramos.jpg",
+        "loaded": true,
+        "natural": [
+          400,
+          400
+        ]
+      }
+    ],
+    "slides": [
+      {
+        "id": 1,
+        "box": {
+          "width": 1280,
+          "height": 720
+        },
+        "slot": {
+          "width": 1280,
+          "height": 720
+        },
+        "logical": {
+          "width": 1600,
+          "height": 900
+        },
+        "visible": true,
+        "pending_layout": false,
+        "anchors": {
+          "header_rule": {
+            "x": 74.990234375,
+            "y": 38.232421875,
+            "rgb": [
+              15,
+              118,
+              110
+            ]
+          },
+          "footer_rule": {
+            "x": 85.99609375,
+            "y": 844.03515625,
+            "rgb": [
+              203,
+              213,
+              225
+            ]
+          }
+        }
+      },
+      {
+        "id": 2,
+        "box": {
+          "width": 1280,
+          "height": 720
+        },
+        "slot": {
+          "width": 1280,
+          "height": 720
+        },
+        "logical": {
+          "width": 1600,
+          "height": 900
+        },
+        "visible": true,
+        "pending_layout": false,
+        "anchors": {
+          "header_rule": {
+            "x": 74.990234375,
+            "y": 38.232421875,
+            "rgb": [
+              15,
+              118,
+              110
+            ]
+          },
+          "footer_rule": {
+            "x": 85.99609375,
+            "y": 844.03515625,
+            "rgb": [
+              203,
+              213,
+              225
+            ]
+          }
+        }
+      },
+      {
+        "id": 3,
+        "box": {
+          "width": 1280,
+          "height": 720
+        },
+        "slot": {
+          "width": 1280,
+          "height": 720
+        },
+        "logical": {
+          "width": 1600,
+          "height": 900
+        },
+        "visible": true,
+        "pending_layout": false,
+        "anchors": {
+          "header_rule": {
+            "x": 74.990234375,
+            "y": 38.232421875,
+            "rgb": [
+              15,
+              118,
+              110
+            ]
+          },
+          "footer_rule": {
+            "x": 85.99609375,
+            "y": 844.03515625,
+            "rgb": [
+              203,
+              213,
+              225
+            ]
+          }
+        }
+      },
+      {
+        "id": 4,
+        "box": {
+          "width": 1280,
+          "height": 720
+        },
+        "slot": {
+          "width": 1280,
+          "height": 720
+        },
+        "logical": {
+          "width": 1600,
+          "height": 900
+        },
+        "visible": true,
+        "pending_layout": false,
+        "anchors": {
+          "header_rule": {
+            "x": 74.990234375,
+            "y": 38.232421875,
+            "rgb": [
+              15,
+              118,
+              110
+            ]
+          },
+          "footer_rule": {
+            "x": 85.99609375,
+            "y": 844.03515625,
+            "rgb": [
+              203,
+              213,
+              225
+            ]
+          }
+        }
+      },
+      {
+        "id": 5,
+        "box": {
+          "width": 1280,
+          "height": 720
+        },
+        "slot": {
+          "width": 1280,
+          "height": 720
+        },
+        "logical": {
+          "width": 1600,
+          "height": 900
+        },
+        "visible": true,
+        "pending_layout": false,
+        "anchors": {
+          "header_rule": {
+            "x": 74.990234375,
+            "y": 38.232421875,
+            "rgb": [
+              15,
+              118,
+              110
+            ]
+          },
+          "footer_rule": {
+            "x": 85.99609375,
+            "y": 844.03515625,
+            "rgb": [
+              203,
+              213,
+              225
+            ]
+          }
+        }
+      },
+      {
+        "id": 6,
+        "box": {
+          "width": 1280,
+          "height": 720
+        },
+        "slot": {
+          "width": 1280,
+          "height": 720
+        },
+        "logical": {
+          "width": 1600,
+          "height": 900
+        },
+        "visible": true,
+        "pending_layout": false,
+        "anchors": {
+          "header_rule": {
+            "x": 74.990234375,
+            "y": 38.232421875,
+            "rgb": [
+              15,
+              118,
+              110
+            ]
+          },
+          "footer_rule": {
+            "x": 85.99609375,
+            "y": 844.03515625,
+            "rgb": [
+              203,
+              213,
+              225
+            ]
+          }
+        }
+      },
+      {
+        "id": 7,
+        "box": {
+          "width": 1280,
+          "height": 720
+        },
+        "slot": {
+          "width": 1280,
+          "height": 720
+        },
+        "logical": {
+          "width": 1600,
+          "height": 900
+        },
+        "visible": true,
+        "pending_layout": false,
+        "anchors": {
+          "header_rule": {
+            "x": 74.990234375,
+            "y": 38.232421875,
+            "rgb": [
+              15,
+              118,
+              110
+            ]
+          },
+          "footer_rule": {
+            "x": 85.99609375,
+            "y": 844.03515625,
+            "rgb": [
+              203,
+              213,
+              225
+            ]
+          }
+        }
+      },
+      {
+        "id": 8,
+        "box": {
+          "width": 1280,
+          "height": 720
+        },
+        "slot": {
+          "width": 1280,
+          "height": 720
+        },
+        "logical": {
+          "width": 1600,
+          "height": 900
+        },
+        "visible": true,
+        "pending_layout": false,
+        "anchors": {
+          "header_rule": {
+            "x": 74.990234375,
+            "y": 38.232421875,
+            "rgb": [
+              15,
+              118,
+              110
+            ]
+          },
+          "footer_rule": {
+            "x": 85.99609375,
+            "y": 844.03515625,
+            "rgb": [
+              203,
+              213,
+              225
+            ]
+          }
+        }
+      },
+      {
+        "id": 9,
+        "box": {
+          "width": 1280,
+          "height": 720
+        },
+        "slot": {
+          "width": 1280,
+          "height": 720
+        },
+        "logical": {
+          "width": 1600,
+          "height": 900
+        },
+        "visible": true,
+        "pending_layout": false,
+        "anchors": {
+          "header_rule": {
+            "x": 74.990234375,
+            "y": 38.232421875,
+            "rgb": [
+              15,
+              118,
+              110
+            ]
+          },
+          "footer_rule": {
+            "x": 85.99609375,
+            "y": 844.03515625,
+            "rgb": [
+              203,
+              213,
+              225
+            ]
+          }
+        }
+      },
+      {
+        "id": 10,
+        "box": {
+          "width": 1280,
+          "height": 720
+        },
+        "slot": {
+          "width": 1280,
+          "height": 720
+        },
+        "logical": {
+          "width": 1600,
+          "height": 900
+        },
+        "visible": true,
+        "pending_layout": false,
+        "anchors": {
+          "header_rule": {
+            "x": 74.990234375,
+            "y": 38.232421875,
+            "rgb": [
+              15,
+              118,
+              110
+            ]
+          },
+          "footer_rule": {
+            "x": 85.99609375,
+            "y": 844.03515625,
+            "rgb": [
+              203,
+              213,
+              225
+            ]
+          }
+        }
+      },
+      {
+        "id": 11,
+        "box": {
+          "width": 1280,
+          "height": 720
+        },
+        "slot": {
+          "width": 1280,
+          "height": 720
+        },
+        "logical": {
+          "width": 1600,
+          "height": 900
+        },
+        "visible": true,
+        "pending_layout": false,
+        "anchors": {
+          "header_rule": {
+            "x": 74.990234375,
+            "y": 38.232421875,
+            "rgb": [
+              15,
+              118,
+              110
+            ]
+          },
+          "footer_rule": {
+            "x": 85.99609375,
+            "y": 844.03515625,
+            "rgb": [
+              203,
+              213,
+              225
+            ]
+          }
+        }
+      },
+      {
+        "id": 12,
+        "box": {
+          "width": 1280,
+          "height": 720
+        },
+        "slot": {
+          "width": 1280,
+          "height": 720
+        },
+        "logical": {
+          "width": 1600,
+          "height": 900
+        },
+        "visible": true,
+        "pending_layout": false,
+        "anchors": {
+          "header_rule": {
+            "x": 74.990234375,
+            "y": 38.232421875,
+            "rgb": [
+              15,
+              118,
+              110
+            ]
+          },
+          "footer_rule": {
+            "x": 85.99609375,
+            "y": 844.03515625,
+            "rgb": [
+              203,
+              213,
+              225
+            ]
+          }
+        }
+      },
+      {
+        "id": 13,
+        "box": {
+          "width": 1280,
+          "height": 720
+        },
+        "slot": {
+          "width": 1280,
+          "height": 720
+        },
+        "logical": {
+          "width": 1600,
+          "height": 900
+        },
+        "visible": true,
+        "pending_layout": false,
+        "anchors": {
+          "header_rule": {
+            "x": 74.990234375,
+            "y": 38.232421875,
+            "rgb": [
+              15,
+              118,
+              110
+            ]
+          },
+          "footer_rule": {
+            "x": 85.99609375,
+            "y": 844.03515625,
+            "rgb": [
+              203,
+              213,
+              225
+            ]
+          }
+        }
+      },
+      {
+        "id": 14,
+        "box": {
+          "width": 1280,
+          "height": 720
+        },
+        "slot": {
+          "width": 1280,
+          "height": 720
+        },
+        "logical": {
+          "width": 1600,
+          "height": 900
+        },
+        "visible": true,
+        "pending_layout": false,
+        "anchors": {
+          "header_rule": {
+            "x": 74.990234375,
+            "y": 38.232421875,
+            "rgb": [
+              15,
+              118,
+              110
+            ]
+          },
+          "footer_rule": {
+            "x": 85.99609375,
+            "y": 844.03515625,
+            "rgb": [
+              203,
+              213,
+              225
+            ]
+          }
+        }
+      },
+      {
+        "id": 15,
+        "box": {
+          "width": 1280,
+          "height": 720
+        },
+        "slot": {
+          "width": 1280,
+          "height": 720
+        },
+        "logical": {
+          "width": 1600,
+          "height": 900
+        },
+        "visible": true,
+        "pending_layout": false,
+        "anchors": {
+          "header_rule": {
+            "x": 74.990234375,
+            "y": 38.232421875,
+            "rgb": [
+              15,
+              118,
+              110
+            ]
+          },
+          "footer_rule": {
+            "x": 85.99609375,
+            "y": 844.03515625,
+            "rgb": [
+              203,
+              213,
+              225
+            ]
+          }
+        }
+      },
+      {
+        "id": 16,
+        "box": {
+          "width": 1280,
+          "height": 720
+        },
+        "slot": {
+          "width": 1280,
+          "height": 720
+        },
+        "logical": {
+          "width": 1600,
+          "height": 900
+        },
+        "visible": true,
+        "pending_layout": false,
+        "anchors": {
+          "header_rule": {
+            "x": 74.990234375,
+            "y": 38.232421875,
+            "rgb": [
+              15,
+              118,
+              110
+            ]
+          },
+          "footer_rule": {
+            "x": 85.99609375,
+            "y": 844.03515625,
+            "rgb": [
+              203,
+              213,
+              225
+            ]
+          }
+        }
+      },
+      {
+        "id": 17,
+        "box": {
+          "width": 1280,
+          "height": 720
+        },
+        "slot": {
+          "width": 1280,
+          "height": 720
+        },
+        "logical": {
+          "width": 1600,
+          "height": 900
+        },
+        "visible": true,
+        "pending_layout": false,
+        "anchors": {
+          "header_rule": {
+            "x": 74.990234375,
+            "y": 38.232421875,
+            "rgb": [
+              15,
+              118,
+              110
+            ]
+          },
+          "footer_rule": {
+            "x": 85.99609375,
+            "y": 844.03515625,
+            "rgb": [
+              203,
+              213,
+              225
+            ]
+          }
+        }
+      },
+      {
+        "id": 18,
+        "box": {
+          "width": 1280,
+          "height": 720
+        },
+        "slot": {
+          "width": 1280,
+          "height": 720
+        },
+        "logical": {
+          "width": 1600,
+          "height": 900
+        },
+        "visible": true,
+        "pending_layout": false,
+        "anchors": {
+          "header_rule": {
+            "x": 74.990234375,
+            "y": 38.232421875,
+            "rgb": [
+              15,
+              118,
+              110
+            ]
+          },
+          "footer_rule": {
+            "x": 85.99609375,
+            "y": 844.03515625,
+            "rgb": [
+              203,
+              213,
+              225
+            ]
+          }
+        }
+      },
+      {
+        "id": 19,
+        "box": {
+          "width": 1280,
+          "height": 720
+        },
+        "slot": {
+          "width": 1280,
+          "height": 720
+        },
+        "logical": {
+          "width": 1600,
+          "height": 900
+        },
+        "visible": true,
+        "pending_layout": false,
+        "anchors": {
+          "header_rule": {
+            "x": 74.990234375,
+            "y": 38.232421875,
+            "rgb": [
+              15,
+              118,
+              110
+            ]
+          },
+          "footer_rule": {
+            "x": 85.99609375,
+            "y": 844.03515625,
+            "rgb": [
+              203,
+              213,
+              225
+            ]
+          }
+        }
+      },
+      {
+        "id": 20,
+        "box": {
+          "width": 1280,
+          "height": 720
+        },
+        "slot": {
+          "width": 1280,
+          "height": 720
+        },
+        "logical": {
+          "width": 1600,
+          "height": 900
+        },
+        "visible": true,
+        "pending_layout": false,
+        "anchors": {
+          "header_rule": {
+            "x": 74.990234375,
+            "y": 38.232421875,
+            "rgb": [
+              15,
+              118,
+              110
+            ]
+          },
+          "footer_rule": {
+            "x": 85.99609375,
+            "y": 844.03515625,
+            "rgb": [
+              203,
+              213,
+              225
+            ]
+          }
+        }
+      },
+      {
+        "id": 21,
+        "box": {
+          "width": 1280,
+          "height": 720
+        },
+        "slot": {
+          "width": 1280,
+          "height": 720
+        },
+        "logical": {
+          "width": 1600,
+          "height": 900
+        },
+        "visible": true,
+        "pending_layout": false,
+        "anchors": {
+          "header_rule": {
+            "x": 74.990234375,
+            "y": 38.232421875,
+            "rgb": [
+              15,
+              118,
+              110
+            ]
+          },
+          "footer_rule": {
+            "x": 85.99609375,
+            "y": 844.03515625,
+            "rgb": [
+              203,
+              213,
+              225
+            ]
+          }
+        }
+      },
+      {
+        "id": 22,
+        "box": {
+          "width": 1280,
+          "height": 720
+        },
+        "slot": {
+          "width": 1280,
+          "height": 720
+        },
+        "logical": {
+          "width": 1600,
+          "height": 900
+        },
+        "visible": true,
+        "pending_layout": false,
+        "anchors": {
+          "header_rule": {
+            "x": 74.990234375,
+            "y": 38.232421875,
+            "rgb": [
+              15,
+              118,
+              110
+            ]
+          },
+          "footer_rule": {
+            "x": 85.99609375,
+            "y": 844.03515625,
+            "rgb": [
+              203,
+              213,
+              225
+            ]
+          }
+        }
+      },
+      {
+        "id": 23,
+        "box": {
+          "width": 1280,
+          "height": 720
+        },
+        "slot": {
+          "width": 1280,
+          "height": 720
+        },
+        "logical": {
+          "width": 1600,
+          "height": 900
+        },
+        "visible": true,
+        "pending_layout": false,
+        "anchors": {
+          "header_rule": {
+            "x": 74.990234375,
+            "y": 38.232421875,
+            "rgb": [
+              15,
+              118,
+              110
+            ]
+          },
+          "footer_rule": {
+            "x": 85.99609375,
+            "y": 844.03515625,
+            "rgb": [
+              203,
+              213,
+              225
+            ]
+          }
+        }
+      },
+      {
+        "id": 24,
+        "box": {
+          "width": 1280,
+          "height": 720
+        },
+        "slot": {
+          "width": 1280,
+          "height": 720
+        },
+        "logical": {
+          "width": 1600,
+          "height": 900
+        },
+        "visible": true,
+        "pending_layout": false,
+        "anchors": {
+          "header_rule": {
+            "x": 74.990234375,
+            "y": 38.232421875,
+            "rgb": [
+              15,
+              118,
+              110
+            ]
+          },
+          "footer_rule": {
+            "x": 85.99609375,
+            "y": 844.03515625,
+            "rgb": [
+              203,
+              213,
+              225
+            ]
+          }
+        }
+      },
+      {
+        "id": 25,
+        "box": {
+          "width": 1280,
+          "height": 720
+        },
+        "slot": {
+          "width": 1280,
+          "height": 720
+        },
+        "logical": {
+          "width": 1600,
+          "height": 900
+        },
+        "visible": true,
+        "pending_layout": false,
+        "anchors": {
+          "header_rule": {
+            "x": 74.990234375,
+            "y": 38.232421875,
+            "rgb": [
+              15,
+              118,
+              110
+            ]
+          },
+          "footer_rule": {
+            "x": 85.99609375,
+            "y": 844.03515625,
+            "rgb": [
+              203,
+              213,
+              225
+            ]
+          }
+        }
+      },
+      {
+        "id": 26,
+        "box": {
+          "width": 1280,
+          "height": 720
+        },
+        "slot": {
+          "width": 1280,
+          "height": 720
+        },
+        "logical": {
+          "width": 1600,
+          "height": 900
+        },
+        "visible": true,
+        "pending_layout": false,
+        "anchors": {
+          "header_rule": {
+            "x": 74.990234375,
+            "y": 38.232421875,
+            "rgb": [
+              15,
+              118,
+              110
+            ]
+          },
+          "footer_rule": {
+            "x": 85.99609375,
+            "y": 844.03515625,
+            "rgb": [
+              203,
+              213,
+              225
+            ]
+          }
+        }
+      },
+      {
+        "id": 27,
+        "box": {
+          "width": 1280,
+          "height": 720
+        },
+        "slot": {
+          "width": 1280,
+          "height": 720
+        },
+        "logical": {
+          "width": 1600,
+          "height": 900
+        },
+        "visible": true,
+        "pending_layout": false,
+        "anchors": {
+          "header_rule": {
+            "x": 74.990234375,
+            "y": 38.232421875,
+            "rgb": [
+              15,
+              118,
+              110
+            ]
+          },
+          "footer_rule": {
+            "x": 85.99609375,
+            "y": 844.03515625,
+            "rgb": [
+              203,
+              213,
+              225
+            ]
+          }
+        }
+      },
+      {
+        "id": 28,
+        "box": {
+          "width": 1280,
+          "height": 720
+        },
+        "slot": {
+          "width": 1280,
+          "height": 720
+        },
+        "logical": {
+          "width": 1600,
+          "height": 900
+        },
+        "visible": true,
+        "pending_layout": false,
+        "anchors": {
+          "header_rule": {
+            "x": 74.990234375,
+            "y": 38.232421875,
+            "rgb": [
+              15,
+              118,
+              110
+            ]
+          },
+          "footer_rule": {
+            "x": 85.99609375,
+            "y": 844.03515625,
+            "rgb": [
+              203,
+              213,
+              225
+            ]
+          }
+        }
+      },
+      {
+        "id": 29,
+        "box": {
+          "width": 1280,
+          "height": 720
+        },
+        "slot": {
+          "width": 1280,
+          "height": 720
+        },
+        "logical": {
+          "width": 1600,
+          "height": 900
+        },
+        "visible": true,
+        "pending_layout": false,
+        "anchors": {
+          "header_rule": {
+            "x": 74.990234375,
+            "y": 38.232421875,
+            "rgb": [
+              15,
+              118,
+              110
+            ]
+          },
+          "footer_rule": {
+            "x": 85.99609375,
+            "y": 844.03515625,
+            "rgb": [
+              203,
+              213,
+              225
+            ]
+          }
+        }
+      },
+      {
+        "id": 30,
+        "box": {
+          "width": 1280,
+          "height": 720
+        },
+        "slot": {
+          "width": 1280,
+          "height": 720
+        },
+        "logical": {
+          "width": 1600,
+          "height": 900
+        },
+        "visible": true,
+        "pending_layout": false,
+        "anchors": {
+          "header_rule": {
+            "x": 74.990234375,
+            "y": 38.232421875,
+            "rgb": [
+              15,
+              118,
+              110
+            ]
+          },
+          "footer_rule": {
+            "x": 85.99609375,
+            "y": 844.03515625,
+            "rgb": [
+              203,
+              213,
+              225
+            ]
+          }
+        }
+      },
+      {
+        "id": 31,
+        "box": {
+          "width": 1280,
+          "height": 720
+        },
+        "slot": {
+          "width": 1280,
+          "height": 720
+        },
+        "logical": {
+          "width": 1600,
+          "height": 900
+        },
+        "visible": true,
+        "pending_layout": false,
+        "anchors": {
+          "header_rule": {
+            "x": 74.990234375,
+            "y": 38.232421875,
+            "rgb": [
+              15,
+              118,
+              110
+            ]
+          },
+          "footer_rule": {
+            "x": 85.99609375,
+            "y": 844.03515625,
+            "rgb": [
+              203,
+              213,
+              225
+            ]
+          }
+        }
+      },
+      {
+        "id": 32,
+        "box": {
+          "width": 1280,
+          "height": 720
+        },
+        "slot": {
+          "width": 1280,
+          "height": 720
+        },
+        "logical": {
+          "width": 1600,
+          "height": 900
+        },
+        "visible": true,
+        "pending_layout": false,
+        "anchors": {
+          "header_rule": {
+            "x": 74.990234375,
+            "y": 38.232421875,
+            "rgb": [
+              15,
+              118,
+              110
+            ]
+          },
+          "footer_rule": {
+            "x": 85.99609375,
+            "y": 844.03515625,
+            "rgb": [
+              203,
+              213,
+              225
+            ]
+          }
+        }
+      },
+      {
+        "id": 33,
+        "box": {
+          "width": 1280,
+          "height": 720
+        },
+        "slot": {
+          "width": 1280,
+          "height": 720
+        },
+        "logical": {
+          "width": 1600,
+          "height": 900
+        },
+        "visible": true,
+        "pending_layout": false,
+        "anchors": {
+          "header_rule": {
+            "x": 74.990234375,
+            "y": 38.232421875,
+            "rgb": [
+              15,
+              118,
+              110
+            ]
+          },
+          "footer_rule": {
+            "x": 85.99609375,
+            "y": 844.03515625,
+            "rgb": [
+              203,
+              213,
+              225
+            ]
+          }
+        }
+      },
+      {
+        "id": 34,
+        "box": {
+          "width": 1280,
+          "height": 720
+        },
+        "slot": {
+          "width": 1280,
+          "height": 720
+        },
+        "logical": {
+          "width": 1600,
+          "height": 900
+        },
+        "visible": true,
+        "pending_layout": false,
+        "anchors": {
+          "header_rule": {
+            "x": 74.990234375,
+            "y": 38.232421875,
+            "rgb": [
+              15,
+              118,
+              110
+            ]
+          },
+          "footer_rule": {
+            "x": 85.99609375,
+            "y": 844.03515625,
+            "rgb": [
+              203,
+              213,
+              225
+            ]
+          }
+        }
+      },
+      {
+        "id": 35,
+        "box": {
+          "width": 1280,
+          "height": 720
+        },
+        "slot": {
+          "width": 1280,
+          "height": 720
+        },
+        "logical": {
+          "width": 1600,
+          "height": 900
+        },
+        "visible": true,
+        "pending_layout": false,
+        "anchors": {
+          "header_rule": {
+            "x": 74.990234375,
+            "y": 38.232421875,
+            "rgb": [
+              15,
+              118,
+              110
+            ]
+          },
+          "footer_rule": {
+            "x": 85.99609375,
+            "y": 844.03515625,
+            "rgb": [
+              203,
+              213,
+              225
+            ]
+          }
+        }
+      },
+      {
+        "id": 36,
+        "box": {
+          "width": 1280,
+          "height": 720
+        },
+        "slot": {
+          "width": 1280,
+          "height": 720
+        },
+        "logical": {
+          "width": 1600,
+          "height": 900
+        },
+        "visible": true,
+        "pending_layout": false,
+        "anchors": {
+          "header_rule": {
+            "x": 74.990234375,
+            "y": 38.232421875,
+            "rgb": [
+              15,
+              118,
+              110
+            ]
+          },
+          "footer_rule": {
+            "x": 85.99609375,
+            "y": 844.03515625,
+            "rgb": [
+              203,
+              213,
+              225
+            ]
+          }
+        }
+      },
+      {
+        "id": 37,
+        "box": {
+          "width": 1280,
+          "height": 720
+        },
+        "slot": {
+          "width": 1280,
+          "height": 720
+        },
+        "logical": {
+          "width": 1600,
+          "height": 900
+        },
+        "visible": true,
+        "pending_layout": false,
+        "anchors": {
+          "header_rule": {
+            "x": 74.990234375,
+            "y": 38.232421875,
+            "rgb": [
+              15,
+              118,
+              110
+            ]
+          },
+          "footer_rule": {
+            "x": 85.99609375,
+            "y": 844.03515625,
+            "rgb": [
+              203,
+              213,
+              225
+            ]
+          }
+        }
+      },
+      {
+        "id": 38,
+        "box": {
+          "width": 1280,
+          "height": 720
+        },
+        "slot": {
+          "width": 1280,
+          "height": 720
+        },
+        "logical": {
+          "width": 1600,
+          "height": 900
+        },
+        "visible": true,
+        "pending_layout": false,
+        "anchors": {
+          "header_rule": {
+            "x": 74.990234375,
+            "y": 38.232421875,
+            "rgb": [
+              15,
+              118,
+              110
+            ]
+          },
+          "footer_rule": {
+            "x": 85.99609375,
+            "y": 844.03515625,
+            "rgb": [
+              203,
+              213,
+              225
+            ]
+          }
+        }
+      },
+      {
+        "id": 39,
+        "box": {
+          "width": 1280,
+          "height": 720
+        },
+        "slot": {
+          "width": 1280,
+          "height": 720
+        },
+        "logical": {
+          "width": 1600,
+          "height": 900
+        },
+        "visible": true,
+        "pending_layout": false,
+        "anchors": {
+          "header_rule": {
+            "x": 74.990234375,
+            "y": 38.232421875,
+            "rgb": [
+              15,
+              118,
+              110
+            ]
+          },
+          "footer_rule": {
+            "x": 85.99609375,
+            "y": 844.03515625,
+            "rgb": [
+              203,
+              213,
+              225
+            ]
+          }
+        }
+      },
+      {
+        "id": 40,
+        "box": {
+          "width": 1280,
+          "height": 720
+        },
+        "slot": {
+          "width": 1280,
+          "height": 720
+        },
+        "logical": {
+          "width": 1600,
+          "height": 900
+        },
+        "visible": true,
+        "pending_layout": false,
+        "anchors": {
+          "header_rule": {
+            "x": 74.990234375,
+            "y": 38.232421875,
+            "rgb": [
+              15,
+              118,
+              110
+            ]
+          },
+          "footer_rule": {
+            "x": 85.99609375,
+            "y": 844.03515625,
+            "rgb": [
+              203,
+              213,
+              225
+            ]
+          }
+        }
+      },
+      {
+        "id": 41,
+        "box": {
+          "width": 1280,
+          "height": 720
+        },
+        "slot": {
+          "width": 1280,
+          "height": 720
+        },
+        "logical": {
+          "width": 1600,
+          "height": 900
+        },
+        "visible": true,
+        "pending_layout": false,
+        "anchors": {
+          "header_rule": {
+            "x": 74.990234375,
+            "y": 38.232421875,
+            "rgb": [
+              15,
+              118,
+              110
+            ]
+          },
+          "footer_rule": {
+            "x": 85.99609375,
+            "y": 844.03515625,
+            "rgb": [
+              203,
+              213,
+              225
+            ]
+          }
+        }
+      },
+      {
+        "id": 42,
+        "box": {
+          "width": 1280,
+          "height": 720
+        },
+        "slot": {
+          "width": 1280,
+          "height": 720
+        },
+        "logical": {
+          "width": 1600,
+          "height": 900
+        },
+        "visible": true,
+        "pending_layout": false,
+        "anchors": {
+          "header_rule": {
+            "x": 74.990234375,
+            "y": 38.232421875,
+            "rgb": [
+              15,
+              118,
+              110
+            ]
+          },
+          "footer_rule": {
+            "x": 85.99609375,
+            "y": 844.03515625,
+            "rgb": [
+              203,
+              213,
+              225
+            ]
+          }
+        }
+      },
+      {
+        "id": 43,
+        "box": {
+          "width": 1280,
+          "height": 720
+        },
+        "slot": {
+          "width": 1280,
+          "height": 720
+        },
+        "logical": {
+          "width": 1600,
+          "height": 900
+        },
+        "visible": true,
+        "pending_layout": false,
+        "anchors": {
+          "header_rule": {
+            "x": 74.990234375,
+            "y": 38.232421875,
+            "rgb": [
+              15,
+              118,
+              110
+            ]
+          },
+          "footer_rule": {
+            "x": 85.99609375,
+            "y": 844.03515625,
+            "rgb": [
+              203,
+              213,
+              225
+            ]
+          }
+        }
+      },
+      {
+        "id": 44,
+        "box": {
+          "width": 1280,
+          "height": 720
+        },
+        "slot": {
+          "width": 1280,
+          "height": 720
+        },
+        "logical": {
+          "width": 1600,
+          "height": 900
+        },
+        "visible": true,
+        "pending_layout": false,
+        "anchors": {
+          "header_rule": {
+            "x": 74.990234375,
+            "y": 38.232421875,
+            "rgb": [
+              15,
+              118,
+              110
+            ]
+          },
+          "footer_rule": {
+            "x": 85.99609375,
+            "y": 844.03515625,
+            "rgb": [
+              203,
+              213,
+              225
+            ]
+          }
+        }
+      },
+      {
+        "id": 45,
+        "box": {
+          "width": 1280,
+          "height": 720
+        },
+        "slot": {
+          "width": 1280,
+          "height": 720
+        },
+        "logical": {
+          "width": 1600,
+          "height": 900
+        },
+        "visible": true,
+        "pending_layout": false,
+        "anchors": {
+          "header_rule": {
+            "x": 74.990234375,
+            "y": 38.232421875,
+            "rgb": [
+              15,
+              118,
+              110
+            ]
+          },
+          "footer_rule": {
+            "x": 85.99609375,
+            "y": 844.03515625,
+            "rgb": [
+              203,
+              213,
+              225
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "pdf": {
+    "path": "exportacao-draft.pdf",
+    "sha256": "bd95efaa3ba019b286b6354d3090a5448309a8f4e01607906e38b1ccea34ae88",
+    "page_count": 45
+  },
+  "pages": [
+    {
+      "page": 1,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 18,
+      "vector_path_operators": 17924,
+      "id": 1,
+      "title": "Knowledge Graph-Guided Entity Linking with LLMs for the Identification of Construction Cost Items",
+      "characters": 514,
+      "title_found": true,
+      "text_sha256": "52318e495c917b8d1e64b44f2d56e61843c42a4961a652240514a7a49700f5ec"
+    },
+    {
+      "page": 2,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 13,
+      "vector_path_operators": 155,
+      "id": 2,
+      "title": "Renato Ramos",
+      "characters": 225,
+      "title_found": true,
+      "text_sha256": "7023a33a96aeb33a25357a369acd33a7ff39230a8d5360ef771a7d0f37f0a5a2"
+    },
+    {
+      "page": 3,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 22,
+      "vector_path_operators": 616,
+      "id": 3,
+      "title": "Do projeto ao orçamento",
+      "characters": 853,
+      "title_found": true,
+      "text_sha256": "6b1c013078f0182d77b79710f3a4bae034fc3dd5754737237d3db9fc32b0c84e"
+    },
+    {
+      "page": 4,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 17,
+      "vector_path_operators": 1552,
+      "id": 4,
+      "title": "O alvo é um serviço, não apenas um material",
+      "characters": 1024,
+      "title_found": true,
+      "text_sha256": "7d796ffe5f04384744d36648e0ca835944becee545df34d99c6d6e64eb7979c3"
+    },
+    {
+      "page": 5,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 25,
+      "vector_path_operators": 669,
+      "id": 5,
+      "title": "O mesmo tubo, condições diferentes",
+      "characters": 1549,
+      "title_found": true,
+      "text_sha256": "8269ed134daa359bd08adfd112b37c382fe17733eb680b61087851257f3979bf"
+    },
+    {
+      "page": 6,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 24,
+      "vector_path_operators": 223,
+      "id": 6,
+      "title": "Da descrição a entidades de um catálogo",
+      "characters": 1061,
+      "title_found": true,
+      "text_sha256": "cf31a1aa1487e2bcfc8c4b5943c51e42cb06849f692ac199e43a58be53b47a26"
+    },
+    {
+      "page": 7,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 22,
+      "vector_path_operators": 418,
+      "id": 7,
+      "title": "Pergunta e contribuições",
+      "characters": 899,
+      "title_found": true,
+      "text_sha256": "d80f824e1327ce353b3bb7409364f6b648e5d8431887652015fec19cc2118f24"
+    },
+    {
+      "page": 8,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 17,
+      "vector_path_operators": 1323,
+      "id": 8,
+      "title": "Trabalhos com textos de custos",
+      "characters": 544,
+      "title_found": true,
+      "text_sha256": "119e5a8339ba51338516813ccbb6f286e68d2c535c05d6e6e63bf37b7e2adc12"
+    },
+    {
+      "page": 9,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 15,
+      "vector_path_operators": 1426,
+      "id": 9,
+      "title": "Grafos e modelos de linguagem: para qual tarefa?",
+      "characters": 653,
+      "title_found": true,
+      "text_sha256": "6995cefbc2f45f686e3b0cc962a320fe9d47587bd4910cdce9708946a1685883"
+    },
+    {
+      "page": 10,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 20,
+      "vector_path_operators": 774,
+      "id": 10,
+      "title": "Duas camadas conectadas",
+      "characters": 936,
+      "title_found": true,
+      "text_sha256": "5510727ec86030e4a099ddab555e9403258b5d5c7f4b3bb51b7a898e106e38b2"
+    },
+    {
+      "page": 11,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 23,
+      "vector_path_operators": 607,
+      "id": 11,
+      "title": "A ontologia organiza o que será consultado",
+      "characters": 1227,
+      "title_found": true,
+      "text_sha256": "c65e09b4b09987dfce2de100f788dc5100cfb258def6104aa2de7c13448d32dd"
+    },
+    {
+      "page": 12,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 24,
+      "vector_path_operators": 871,
+      "id": 12,
+      "title": "Um serviço concreto no grafo",
+      "characters": 1254,
+      "title_found": true,
+      "text_sha256": "f06ce1abc916c51e0d9a8083c7f66e8448805a8fe73924c003d987c7d4de2c63"
+    },
+    {
+      "page": 13,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 26,
+      "vector_path_operators": 732,
+      "id": 13,
+      "title": "Ler o caminho ativo na documentação",
+      "characters": 1065,
+      "title_found": true,
+      "text_sha256": "66b2c04b9f7051e969e9d2cbb4ba6e9644533d5a365bdbc9dd3f52eaedce0038"
+    },
+    {
+      "page": 14,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 54,
+      "vector_path_operators": 622,
+      "id": 14,
+      "title": "Do caminho extraído às entidades e relações",
+      "characters": 2278,
+      "title_found": true,
+      "text_sha256": "d626767ebe5335e7f78324796ccdfc12e1b3777ac5256d36e748b69c80ba22c4"
+    },
+    {
+      "page": 15,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 25,
+      "vector_path_operators": 745,
+      "id": 15,
+      "title": "O recorte do grafo avaliado",
+      "characters": 997,
+      "title_found": true,
+      "text_sha256": "7302472d0599cfea3a2a47d9362cfc79d6afc7ad3157d2179b077481a28c8319"
+    },
+    {
+      "page": 16,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 19,
+      "vector_path_operators": 284,
+      "id": 16,
+      "title": "Da linha da planilha à descrição de entrada",
+      "characters": 787,
+      "title_found": true,
+      "text_sha256": "4e5b609dfb1c549ad5be38b4b6f1d220a6c438981ed48b18c0170ba385942cfe"
+    },
+    {
+      "page": 17,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 27,
+      "vector_path_operators": 621,
+      "id": 17,
+      "title": "O grafo oferece opções em cada decisão",
+      "characters": 958,
+      "title_found": true,
+      "text_sha256": "62e41ee841ff6a1426c9c4fb6b8877784a77993dd791ec89e1e5c2d082725fcd"
+    },
+    {
+      "page": 18,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 15,
+      "vector_path_operators": 1737,
+      "id": 18,
+      "title": "Uma família preserva componentes originais distintos",
+      "characters": 733,
+      "title_found": true,
+      "text_sha256": "aa5898adede64a1595066e05ee1c6047400201ad7ae09588041486eaf9e29fe7"
+    },
+    {
+      "page": 19,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 23,
+      "vector_path_operators": 828,
+      "id": 19,
+      "title": "Atributos: contexto do ramo e saída do modelo",
+      "characters": 1011,
+      "title_found": true,
+      "text_sha256": "18640ff0d4b16c3cc637f6824682bb93069664c6391270ba00c8a3f5030bd3b9"
+    },
+    {
+      "page": 20,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 35,
+      "vector_path_operators": 312,
+      "id": 20,
+      "title": "Filtros estruturais e coincidências não são a mesma coisa",
+      "characters": 1217,
+      "title_found": true,
+      "text_sha256": "beb853d6d7aed2824220f8ad26c5473975eb07f4185c22ae2c100ff3b4e9f84b"
+    },
+    {
+      "page": 21,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 22,
+      "vector_path_operators": 398,
+      "id": 21,
+      "title": "Selecionar da lista: instrução e verificação",
+      "characters": 835,
+      "title_found": true,
+      "text_sha256": "1ea6dd2ef5bbd227dc92203ca905eb96d102b1fc62c3e9f584b0016ab1214a0d"
+    },
+    {
+      "page": 22,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 44,
+      "vector_path_operators": 777,
+      "id": 22,
+      "title": "O percurso completo do exemplo",
+      "characters": 1455,
+      "title_found": true,
+      "text_sha256": "4d5a29cefd3b1f32b1d1221e892a04bca32f9d1133e3c5a4881d99f3ed61ecb1"
+    },
+    {
+      "page": 23,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 17,
+      "vector_path_operators": 430,
+      "id": 23,
+      "title": "O comparador indexa descrições e metadados",
+      "characters": 976,
+      "title_found": true,
+      "text_sha256": "e30abe25fe1ea3af52e08650d09fe94c431b11b0da8c9094c12e27a534c89439"
+    },
+    {
+      "page": 24,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 35,
+      "vector_path_operators": 400,
+      "id": 24,
+      "title": "Texto, embeddings e similaridade",
+      "characters": 1622,
+      "title_found": true,
+      "text_sha256": "15c7dd0f1e756c62b573189223d3c3421e8403457081e9cf2d3c2ba2e5caea79"
+    },
+    {
+      "page": 25,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 36,
+      "vector_path_operators": 319,
+      "id": 25,
+      "title": "Busca lexical: dos termos aos pesos",
+      "characters": 2168,
+      "title_found": true,
+      "text_sha256": "c20dfb81b6dc3cfaa1e523b5013e20d53fea388ac6adbcd058b5dee6581b56d7"
+    },
+    {
+      "page": 26,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 38,
+      "vector_path_operators": 415,
+      "id": 26,
+      "title": "Combinar posições, depois desambiguar",
+      "characters": 1453,
+      "title_found": true,
+      "text_sha256": "4b9ee9797f460c789a3cbb5c0784cb78a0a7fa8cffc0d96b5b22e6ff7a3efd76"
+    },
+    {
+      "page": 27,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 24,
+      "vector_path_operators": 1181,
+      "id": 27,
+      "title": "Das planilhas ao benchmark",
+      "characters": 975,
+      "title_found": true,
+      "text_sha256": "739e266ae98098b1f354ba5e7174f78181d2cd3e8f0967783fa03449b4e42f02"
+    },
+    {
+      "page": 28,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 20,
+      "vector_path_operators": 405,
+      "id": 28,
+      "title": "A referência é um conjunto de códigos aceitáveis",
+      "characters": 1067,
+      "title_found": true,
+      "text_sha256": "cd8a2e5bdabe141b27dfd95f0fe5f05f7ea797c92cd232ab910da8f2c34a77ad"
+    },
+    {
+      "page": 29,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 27,
+      "vector_path_operators": 387,
+      "id": 29,
+      "title": "O protocolo distingue k de K",
+      "characters": 1058,
+      "title_found": true,
+      "text_sha256": "e4a338edd0533a87ff196269c9d3f789e7505ff17df402dff2703599c3b29470"
+    },
+    {
+      "page": 30,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 24,
+      "vector_path_operators": 591,
+      "id": 30,
+      "title": "Recuperar um alvo não é o mesmo que selecioná-lo",
+      "characters": 875,
+      "title_found": true,
+      "text_sha256": "2c12d830dd8bdfca151c903866c919c17a27f28955880cdab915d683923bfe91"
+    },
+    {
+      "page": 31,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 26,
+      "vector_path_operators": 371,
+      "id": 31,
+      "title": "Precisão, revocação e F1 medem conjuntos de decisões",
+      "characters": 1266,
+      "title_found": true,
+      "text_sha256": "00050ede026420eb15f0675b328de50acd32d221243c0da9ff3fae071c79a51f"
+    },
+    {
+      "page": 32,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 65,
+      "vector_path_operators": 445,
+      "id": 32,
+      "title": "Hit@3 maior nos seis pares observados",
+      "characters": 2443,
+      "title_found": true,
+      "text_sha256": "0960877cee39da2a3b1225224162d35cf427dcb961e982f84f117487c18183f7"
+    },
+    {
+      "page": 33,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 66,
+      "vector_path_operators": 445,
+      "id": 33,
+      "title": "Alvos disponíveis na lista candidata",
+      "characters": 2625,
+      "title_found": true,
+      "text_sha256": "ed93733d3b192f9f006e56cdd6f3c34bf9ceed7aa044a165bd0be0ca98507af8"
+    },
+    {
+      "page": 34,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 31,
+      "vector_path_operators": 123,
+      "id": 34,
+      "title": "Diagnóstico das decisões de roteamento",
+      "characters": 1182,
+      "title_found": true,
+      "text_sha256": "433242344015f9e2d2671ab2e865914836115efac9779e9bdbb99a8cdfcf9cac"
+    },
+    {
+      "page": 35,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 20,
+      "vector_path_operators": 245,
+      "id": 35,
+      "title": "Atributos: medida e subconjuntos diferentes",
+      "characters": 1090,
+      "title_found": true,
+      "text_sha256": "c187058ece88c4448ff96543ea31e24ea060756908ecfe2163a2f7a4e268c736"
+    },
+    {
+      "page": 36,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 72,
+      "vector_path_operators": 145,
+      "id": 36,
+      "title": "Mais chamadas e tokens no caminho completo",
+      "characters": 1558,
+      "title_found": true,
+      "text_sha256": "957d74a789bc0455915a216d208540054b7cc8e380b558d5e88f1bd2ae38895b"
+    },
+    {
+      "page": 37,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 33,
+      "vector_path_operators": 123,
+      "id": 37,
+      "title": "Menos saídas vazias não significa rejeição correta",
+      "characters": 1504,
+      "title_found": true,
+      "text_sha256": "56f75fa899b5a3b1b2ce7519fa0527055aa4e41003b66a26f84e839a8bf32823"
+    },
+    {
+      "page": 38,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 32,
+      "vector_path_operators": 3485,
+      "id": 38,
+      "title": "O trace ajuda a localizar onde o alvo se perde",
+      "characters": 1312,
+      "title_found": true,
+      "text_sha256": "3137dcdc925874b2735738d3228438b110c6e4907709e7c47c42e2c3477a7698"
+    },
+    {
+      "page": 39,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 23,
+      "vector_path_operators": 140,
+      "id": 39,
+      "title": "O que esta avaliação não demonstra",
+      "characters": 872,
+      "title_found": true,
+      "text_sha256": "dbb1ade8545e707e9fb56349bc9d3b7776c9db557349e9b2b2b630940defd840"
+    },
+    {
+      "page": 40,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 22,
+      "vector_path_operators": 193,
+      "id": 40,
+      "title": "Próximas investigações",
+      "characters": 732,
+      "title_found": true,
+      "text_sha256": "43dd4a2264401a22b439e4754612f64dd6d69ce39512620625cb9fabc31fe983"
+    },
+    {
+      "page": 41,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 23,
+      "vector_path_operators": 530,
+      "id": 41,
+      "title": "Representação explícita, uso operacional, evidência",
+      "characters": 876,
+      "title_found": true,
+      "text_sha256": "7b4225132df75847bac7e3e846fb889620d0e2561f7a985814f86f281246fca6"
+    },
+    {
+      "page": 42,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 49,
+      "vector_path_operators": 225,
+      "id": 42,
+      "title": "Referências: domínio e vinculação",
+      "characters": 1699,
+      "title_found": true,
+      "text_sha256": "2000f067bf82cefaef9f28ee3e789e36537efe4aadea896e9493f4a968bf8720"
+    },
+    {
+      "page": 43,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 39,
+      "vector_path_operators": 41,
+      "id": 43,
+      "title": "Referências: trabalhos relacionados",
+      "characters": 1517,
+      "title_found": true,
+      "text_sha256": "1cee438c70d66cb9dadb6ec50f11aa4e8ce65b1d99498d229343c37094aa9ea2"
+    },
+    {
+      "page": 44,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 26,
+      "vector_path_operators": 76,
+      "id": 44,
+      "title": "Referências: representação",
+      "characters": 889,
+      "title_found": true,
+      "text_sha256": "29c54b4f93e33f71a267a0752ab821ca612e01e1fa841c011d52c4e2d0359c5f"
+    },
+    {
+      "page": 45,
+      "media_box": {
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 540
+      },
+      "rotation": 0,
+      "text_objects": 50,
+      "vector_path_operators": 106,
+      "id": 45,
+      "title": "Referências: recuperação e código",
+      "characters": 1836,
+      "title_found": true,
+      "text_sha256": "b6a0b6aebf176a17bca6818e474d9f810cafa840271052085812aee7ed11aac5"
+    }
+  ],
+  "extracted_text": {
+    "path": "exportacao-draft.txt",
+    "sha256": "9770124885e8f72b7e174381e21330d086cf66502cdc92d9817d30ac819e815c"
+  },
+  "pdf_fonts": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nAAAAAA+ScientificSansPrintText-650   CID TrueType      Identity-H       yes yes yes      4  0\nBAAAAA+ScientificSansPrintText-500   CID TrueType      Identity-H       yes yes yes      5  0\nCAAAAA+ScientificSansPrintDisplay-750 CID TrueType      Identity-H       yes yes yes      6  0\nDAAAAA+ScientificSansPrintText-400   CID TrueType      Identity-H       yes yes yes      7  0\nEAAAAA+ScientificSansPrintText-600   CID TrueType      Identity-H       yes yes yes     13  0\nFAAAAA+ScientificSansPrintText-700   CID TrueType      Identity-H       yes yes yes     33  0\nGAAAAA+ScientificSansPrintDisplay-700 CID TrueType      Identity-H       yes yes yes     81  0\nHAAAAA+ScientificMonoPrint-650       CID TrueType      Identity-H       yes yes yes    115  0\nIAAAAA+ScientificMonoPrint-400       CID TrueType      Identity-H       yes yes yes    173  0\nJAAAAA+ScientificSansPrintText-750   CID TrueType      Identity-H       yes yes yes    215  0\nKAAAAA+ScientificMonoPrint-700       CID TrueType      Identity-H       yes yes yes    263  0\nLAAAAA+ScientificMonoPrintGreek-400  CID TrueType      Identity-H       yes yes yes    277  0\n",
+  "raster_pages": [
+    {
+      "page": 1,
+      "image": {
+        "path": "pdf-render/slide-01.png",
+        "sha256": "8d1302d9ccb9dd2fae84681d9cd26be9475862396fa023baecdd8fb597ef43d5"
+      },
+      "width": 1600,
+      "height": 900,
+      "geometric_anchors": [
+        {
+          "name": "header_rule",
+          "x": 74.990234375,
+          "y": 38.232421875,
+          "rgb": [
+            15,
+            118,
+            110
+          ],
+          "found": true
+        },
+        {
+          "name": "footer_rule",
+          "x": 85.99609375,
+          "y": 844.03515625,
+          "rgb": [
+            203,
+            213,
+            225
+          ],
+          "found": true
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "image": {
+        "path": "pdf-render/slide-02.png",
+        "sha256": "5ff3f823648fe98c64f67900f0382100f4677c62ebbed9e63a5b5bd831cddf8f"
+      },
+      "width": 1600,
+      "height": 900,
+      "geometric_anchors": [
+        {
+          "name": "header_rule",
+          "x": 74.990234375,
+          "y": 38.232421875,
+          "rgb": [
+            15,
+            118,
+            110
+          ],
+          "found": true
+        },
+        {
+          "name": "footer_rule",
+          "x": 85.99609375,
+          "y": 844.03515625,
+          "rgb": [
+            203,
+            213,
+            225
+          ],
+          "found": true
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "image": {
+        "path": "pdf-render/slide-03.png",
+        "sha256": "9284b3d283b8852084724c28fe2ac7739d565241219bed90c25a27483d4820ba"
+      },
+      "width": 1600,
+      "height": 900,
+      "geometric_anchors": [
+        {
+          "name": "header_rule",
+          "x": 74.990234375,
+          "y": 38.232421875,
+          "rgb": [
+            15,
+            118,
+            110
+          ],
+          "found": true
+        },
+        {
+          "name": "footer_rule",
+          "x": 85.99609375,
+          "y": 844.03515625,
+          "rgb": [
+            203,
+            213,
+            225
+          ],
+          "found": true
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "image": {
+        "path": "pdf-render/slide-04.png",
+        "sha256": "371e444c09cdc23002dc07ac1d1598cb4a5b834ff076cb54f6e1675d5fc0ac88"
+      },
+      "width": 1600,
+      "height": 900,
+      "geometric_anchors": [
+        {
+          "name": "header_rule",
+          "x": 74.990234375,
+          "y": 38.232421875,
+          "rgb": [
+            15,
+            118,
+            110
+          ],
+          "found": true
+        },
+        {
+          "name": "footer_rule",
+          "x": 85.99609375,
+          "y": 844.03515625,
+          "rgb": [
+            203,
+            213,
+            225
+          ],
+          "found": true
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "image": {
+        "path": "pdf-render/slide-05.png",
+        "sha256": "3b045b71e1527a5506a586bce12a9dd3299fd542f71d33f339fe3af59577cc06"
+      },
+      "width": 1600,
+      "height": 900,
+      "geometric_anchors": [
+        {
+          "name": "header_rule",
+          "x": 74.990234375,
+          "y": 38.232421875,
+          "rgb": [
+            15,
+            118,
+            110
+          ],
+          "found": true
+        },
+        {
+          "name": "footer_rule",
+          "x": 85.99609375,
+          "y": 844.03515625,
+          "rgb": [
+            203,
+            213,
+            225
+          ],
+          "found": true
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "image": {
+        "path": "pdf-render/slide-06.png",
+        "sha256": "06a58bbe0dc8a2fb8cb2572dbf1f1f51a579ddc3047d9dcf5355ad14d07b571e"
+      },
+      "width": 1600,
+      "height": 900,
+      "geometric_anchors": [
+        {
+          "name": "header_rule",
+          "x": 74.990234375,
+          "y": 38.232421875,
+          "rgb": [
+            15,
+            118,
+            110
+          ],
+          "found": true
+        },
+        {
+          "name": "footer_rule",
+          "x": 85.99609375,
+          "y": 844.03515625,
+          "rgb": [
+            203,
+            213,
+            225
+          ],
+          "found": true
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "image": {
+        "path": "pdf-render/slide-07.png",
+        "sha256": "7a536075af0e13ede11c2980a0a791555d6dc2e730bed5c34ef7d547e4038b3d"
+      },
+      "width": 1600,
+      "height": 900,
+      "geometric_anchors": [
+        {
+          "name": "header_rule",
+          "x": 74.990234375,
+          "y": 38.232421875,
+          "rgb": [
+            15,
+            118,
+            110
+          ],
+          "found": true
+        },
+        {
+          "name": "footer_rule",
+          "x": 85.99609375,
+          "y": 844.03515625,
+          "rgb": [
+            203,
+            213,
+            225
+          ],
+          "found": true
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "image": {
+        "path": "pdf-render/slide-08.png",
+        "sha256": "3ac56960fbf13e3fbe06576a12887e5a625cb98865e29ed908b3c90bec759959"
+      },
+      "width": 1600,
+      "height": 900,
+      "geometric_anchors": [
+        {
+          "name": "header_rule",
+          "x": 74.990234375,
+          "y": 38.232421875,
+          "rgb": [
+            15,
+            118,
+            110
+          ],
+          "found": true
+        },
+        {
+          "name": "footer_rule",
+          "x": 85.99609375,
+          "y": 844.03515625,
+          "rgb": [
+            203,
+            213,
+            225
+          ],
+          "found": true
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "image": {
+        "path": "pdf-render/slide-09.png",
+        "sha256": "a1f614f79d44f3af572904b7d4b8b48dd1c731fe2889741cb71cf3c87a24e344"
+      },
+      "width": 1600,
+      "height": 900,
+      "geometric_anchors": [
+        {
+          "name": "header_rule",
+          "x": 74.990234375,
+          "y": 38.232421875,
+          "rgb": [
+            15,
+            118,
+            110
+          ],
+          "found": true
+        },
+        {
+          "name": "footer_rule",
+          "x": 85.99609375,
+          "y": 844.03515625,
+          "rgb": [
+            203,
+            213,
+            225
+          ],
+          "found": true
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "image": {
+        "path": "pdf-render/slide-10.png",
+        "sha256": "10a78ff85830785d4255db741569d2cb2f383e581bf038679a956753a1d29a0a"
+      },
+      "width": 1600,
+      "height": 900,
+      "geometric_anchors": [
+        {
+          "name": "header_rule",
+          "x": 74.990234375,
+          "y": 38.232421875,
+          "rgb": [
+            15,
+            118,
+            110
+          ],
+          "found": true
+        },
+        {
+          "name": "footer_rule",
+          "x": 85.99609375,
+          "y": 844.03515625,
+          "rgb": [
+            203,
+            213,
+            225
+          ],
+          "found": true
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "image": {
+        "path": "pdf-render/slide-11.png",
+        "sha256": "3bd5d242101b9b3f9deae60f3363f7c673609a65355eb4806a8e38ff2b6e8c4b"
+      },
+      "width": 1600,
+      "height": 900,
+      "geometric_anchors": [
+        {
+          "name": "header_rule",
+          "x": 74.990234375,
+          "y": 38.232421875,
+          "rgb": [
+            15,
+            118,
+            110
+          ],
+          "found": true
+        },
+        {
+          "name": "footer_rule",
+          "x": 85.99609375,
+          "y": 844.03515625,
+          "rgb": [
+            203,
+            213,
+            225
+          ],
+          "found": true
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "image": {
+        "path": "pdf-render/slide-12.png",
+        "sha256": "0358d8d0e055e1eccad92c320460410b14e5f9235aca8c1779af8f7137752455"
+      },
+      "width": 1600,
+      "height": 900,
+      "geometric_anchors": [
+        {
+          "name": "header_rule",
+          "x": 74.990234375,
+          "y": 38.232421875,
+          "rgb": [
+            15,
+            118,
+            110
+          ],
+          "found": true
+        },
+        {
+          "name": "footer_rule",
+          "x": 85.99609375,
+          "y": 844.03515625,
+          "rgb": [
+            203,
+            213,
+            225
+          ],
+          "found": true
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "image": {
+        "path": "pdf-render/slide-13.png",
+        "sha256": "4ced31d8989f6a5782db96dabd38901bb866cac67542f27d76f4acd384129f6f"
+      },
+      "width": 1600,
+      "height": 900,
+      "geometric_anchors": [
+        {
+          "name": "header_rule",
+          "x": 74.990234375,
+          "y": 38.232421875,
+          "rgb": [
+            15,
+            118,
+            110
+          ],
+          "found": true
+        },
+        {
+          "name": "footer_rule",
+          "x": 85.99609375,
+          "y": 844.03515625,
+          "rgb": [
+            203,
+            213,
+            225
+          ],
+          "found": true
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "image": {
+        "path": "pdf-render/slide-14.png",
+        "sha256": "00e78f035a7fdad41d8785bc921f9d59ed6767f6fa1e5c03dea5a3a9364211a1"
+      },
+      "width": 1600,
+      "height": 900,
+      "geometric_anchors": [
+        {
+          "name": "header_rule",
+          "x": 74.990234375,
+          "y": 38.232421875,
+          "rgb": [
+            15,
+            118,
+            110
+          ],
+          "found": true
+        },
+        {
+          "name": "footer_rule",
+          "x": 85.99609375,
+          "y": 844.03515625,
+          "rgb": [
+            203,
+            213,
+            225
+          ],
+          "found": true
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "image": {
+        "path": "pdf-render/slide-15.png",
+        "sha256": "1bbc28eeaca2e68ac8148c49727da4f4c3f5e8c36ea9bb4a181406b3cb2b617a"
+      },
+      "width": 1600,
+      "height": 900,
+      "geometric_anchors": [
+        {
+          "name": "header_rule",
+          "x": 74.990234375,
+          "y": 38.232421875,
+          "rgb": [
+            15,
+            118,
+            110
+          ],
+          "found": true
+        },
+        {
+          "name": "footer_rule",
+          "x": 85.99609375,
+          "y": 844.03515625,
+          "rgb": [
+            203,
+            213,
+            225
+          ],
+          "found": true
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "image": {
+        "path": "pdf-render/slide-16.png",
+        "sha256": "e0b427c1ab063ad2b45662332306ff258b1a701d0e7ab8802fd54a264e8a9a16"
+      },
+      "width": 1600,
+      "height": 900,
+      "geometric_anchors": [
+        {
+          "name": "header_rule",
+          "x": 74.990234375,
+          "y": 38.232421875,
+          "rgb": [
+            15,
+            118,
+            110
+          ],
+          "found": true
+        },
+        {
+          "name": "footer_rule",
+          "x": 85.99609375,
+          "y": 844.03515625,
+          "rgb": [
+            203,
+            213,
+            225
+          ],
+          "found": true
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "image": {
+        "path": "pdf-render/slide-17.png",
+        "sha256": "628f4245f529f31f3c466f3ff002cfbe824e1a4daaa23c75e3ede67db8401cc2"
+      },
+      "width": 1600,
+      "height": 900,
+      "geometric_anchors": [
+        {
+          "name": "header_rule",
+          "x": 74.990234375,
+          "y": 38.232421875,
+          "rgb": [
+            15,
+            118,
+            110
+          ],
+          "found": true
+        },
+        {
+          "name": "footer_rule",
+          "x": 85.99609375,
+          "y": 844.03515625,
+          "rgb": [
+            203,
+            213,
+            225
+          ],
+          "found": true
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "image": {
+        "path": "pdf-render/slide-18.png",
+        "sha256": "ee7615a71b70b90f2e256cbbda3d0413b908b3ef54f38df6bc40c2e2bb9b51a6"
+      },
+      "width": 1600,
+      "height": 900,
+      "geometric_anchors": [
+        {
+          "name": "header_rule",
+          "x": 74.990234375,
+          "y": 38.232421875,
+          "rgb": [
+            15,
+            118,
+            110
+          ],
+          "found": true
+        },
+        {
+          "name": "footer_rule",
+          "x": 85.99609375,
+          "y": 844.03515625,
+          "rgb": [
+            203,
+            213,
+            225
+          ],
+          "found": true
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "image": {
+        "path": "pdf-render/slide-19.png",
+        "sha256": "e8d20024693f02f3d64aa79f8ca887c0e145341fb70bfe3b0a0300aaed5f63be"
+      },
+      "width": 1600,
+      "height": 900,
+      "geometric_anchors": [
+        {
+          "name": "header_rule",
+          "x": 74.990234375,
+          "y": 38.232421875,
+          "rgb": [
+            15,
+            118,
+            110
+          ],
+          "found": true
+        },
+        {
+          "name": "footer_rule",
+          "x": 85.99609375,
+          "y": 844.03515625,
+          "rgb": [
+            203,
+            213,
+            225
+          ],
+          "found": true
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "image": {
+        "path": "pdf-render/slide-20.png",
+        "sha256": "02417a9da2568a78e160c716ee9b53cef946831f60c6b3f3b29fc1ae861740d2"
+      },
+      "width": 1600,
+      "height": 900,
+      "geometric_anchors": [
+        {
+          "name": "header_rule",
+          "x": 74.990234375,
+          "y": 38.232421875,
+          "rgb": [
+            15,
+            118,
+            110
+          ],
+          "found": true
+        },
+        {
+          "name": "footer_rule",
+          "x": 85.99609375,
+          "y": 844.03515625,
+          "rgb": [
+            203,
+            213,
+            225
+          ],
+          "found": true
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "image": {
+        "path": "pdf-render/slide-21.png",
+        "sha256": "66394da8de87ccf9495d4756777fe2928e65eef7e36c7b460d238213dba6076e"
+      },
+      "width": 1600,
+      "height": 900,
+      "geometric_anchors": [
+        {
+          "name": "header_rule",
+          "x": 74.990234375,
+          "y": 38.232421875,
+          "rgb": [
+            15,
+            118,
+            110
+          ],
+          "found": true
+        },
+        {
+          "name": "footer_rule",
+          "x": 85.99609375,
+          "y": 844.03515625,
+          "rgb": [
+            203,
+            213,
+            225
+          ],
+          "found": true
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "image": {
+        "path": "pdf-render/slide-22.png",
+        "sha256": "5535f0859d927fa0ee7aaebc52c29d37ce2e00ffcc16a6f89ab3a768cb218309"
+      },
+      "width": 1600,
+      "height": 900,
+      "geometric_anchors": [
+        {
+          "name": "header_rule",
+          "x": 74.990234375,
+          "y": 38.232421875,
+          "rgb": [
+            15,
+            118,
+            110
+          ],
+          "found": true
+        },
+        {
+          "name": "footer_rule",
+          "x": 85.99609375,
+          "y": 844.03515625,
+          "rgb": [
+            203,
+            213,
+            225
+          ],
+          "found": true
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "image": {
+        "path": "pdf-render/slide-23.png",
+        "sha256": "584ae67adb69b559e40b6430a1c28b55b91c620493d16f8a94daf2b3ef7be720"
+      },
+      "width": 1600,
+      "height": 900,
+      "geometric_anchors": [
+        {
+          "name": "header_rule",
+          "x": 74.990234375,
+          "y": 38.232421875,
+          "rgb": [
+            15,
+            118,
+            110
+          ],
+          "found": true
+        },
+        {
+          "name": "footer_rule",
+          "x": 85.99609375,
+          "y": 844.03515625,
+          "rgb": [
+            203,
+            213,
+            225
+          ],
+          "found": true
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "image": {
+        "path": "pdf-render/slide-24.png",
+        "sha256": "37996fa72eb83ac16ac9014a89a4c651c1e5e826ceb5d7fc50a299d762038eb0"
+      },
+      "width": 1600,
+      "height": 900,
+      "geometric_anchors": [
+        {
+          "name": "header_rule",
+          "x": 74.990234375,
+          "y": 38.232421875,
+          "rgb": [
+            15,
+            118,
+            110
+          ],
+          "found": true
+        },
+        {
+          "name": "footer_rule",
+          "x": 85.99609375,
+          "y": 844.03515625,
+          "rgb": [
+            203,
+            213,
+            225
+          ],
+          "found": true
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "image": {
+        "path": "pdf-render/slide-25.png",
+        "sha256": "56de98782c1310bed692c55b4e0a137cd83dc5c73915d061025f2ed95e9969ae"
+      },
+      "width": 1600,
+      "height": 900,
+      "geometric_anchors": [
+        {
+          "name": "header_rule",
+          "x": 74.990234375,
+          "y": 38.232421875,
+          "rgb": [
+            15,
+            118,
+            110
+          ],
+          "found": true
+        },
+        {
+          "name": "footer_rule",
+          "x": 85.99609375,
+          "y": 844.03515625,
+          "rgb": [
+            203,
+            213,
+            225
+          ],
+          "found": true
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "image": {
+        "path": "pdf-render/slide-26.png",
+        "sha256": "7eefa0aa7462103e7e60f546ce28b6d74b0de6c44150840f7693c2fad04e4f62"
+      },
+      "width": 1600,
+      "height": 900,
+      "geometric_anchors": [
+        {
+          "name": "header_rule",
+          "x": 74.990234375,
+          "y": 38.232421875,
+          "rgb": [
+            15,
+            118,
+            110
+          ],
+          "found": true
+        },
+        {
+          "name": "footer_rule",
+          "x": 85.99609375,
+          "y": 844.03515625,
+          "rgb": [
+            203,
+            213,
+            225
+          ],
+          "found": true
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "image": {
+        "path": "pdf-render/slide-27.png",
+        "sha256": "eb887dd27a3d2568258c1b45e0a27a1aaabe4c8884e42b680447d281afcba4ba"
+      },
+      "width": 1600,
+      "height": 900,
+      "geometric_anchors": [
+        {
+          "name": "header_rule",
+          "x": 74.990234375,
+          "y": 38.232421875,
+          "rgb": [
+            15,
+            118,
+            110
+          ],
+          "found": true
+        },
+        {
+          "name": "footer_rule",
+          "x": 85.99609375,
+          "y": 844.03515625,
+          "rgb": [
+            203,
+            213,
+            225
+          ],
+          "found": true
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "image": {
+        "path": "pdf-render/slide-28.png",
+        "sha256": "2f1604ee45195dba1f87c8815d8b71c56859819798b02660c90405974cc07b79"
+      },
+      "width": 1600,
+      "height": 900,
+      "geometric_anchors": [
+        {
+          "name": "header_rule",
+          "x": 74.990234375,
+          "y": 38.232421875,
+          "rgb": [
+            15,
+            118,
+            110
+          ],
+          "found": true
+        },
+        {
+          "name": "footer_rule",
+          "x": 85.99609375,
+          "y": 844.03515625,
+          "rgb": [
+            203,
+            213,
+            225
+          ],
+          "found": true
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "image": {
+        "path": "pdf-render/slide-29.png",
+        "sha256": "cb1971cb0390013032f7f40102ea463ad8c8e1ee519d8ad9a2b91a2f57090842"
+      },
+      "width": 1600,
+      "height": 900,
+      "geometric_anchors": [
+        {
+          "name": "header_rule",
+          "x": 74.990234375,
+          "y": 38.232421875,
+          "rgb": [
+            15,
+            118,
+            110
+          ],
+          "found": true
+        },
+        {
+          "name": "footer_rule",
+          "x": 85.99609375,
+          "y": 844.03515625,
+          "rgb": [
+            203,
+            213,
+            225
+          ],
+          "found": true
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "image": {
+        "path": "pdf-render/slide-30.png",
+        "sha256": "869925560158e91baee052c85b90298ea12acff1891f0414c6501b279817f3d8"
+      },
+      "width": 1600,
+      "height": 900,
+      "geometric_anchors": [
+        {
+          "name": "header_rule",
+          "x": 74.990234375,
+          "y": 38.232421875,
+          "rgb": [
+            15,
+            118,
+            110
+          ],
+          "found": true
+        },
+        {
+          "name": "footer_rule",
+          "x": 85.99609375,
+          "y": 844.03515625,
+          "rgb": [
+            203,
+            213,
+            225
+          ],
+          "found": true
+        }
+      ]
+    },
+    {
+      "page": 31,
+      "image": {
+        "path": "pdf-render/slide-31.png",
+        "sha256": "79e5c74f9a4a7447857715d4c644c1985a5b5998d4d1d6d08f97d65d6c898cc6"
+      },
+      "width": 1600,
+      "height": 900,
+      "geometric_anchors": [
+        {
+          "name": "header_rule",
+          "x": 74.990234375,
+          "y": 38.232421875,
+          "rgb": [
+            15,
+            118,
+            110
+          ],
+          "found": true
+        },
+        {
+          "name": "footer_rule",
+          "x": 85.99609375,
+          "y": 844.03515625,
+          "rgb": [
+            203,
+            213,
+            225
+          ],
+          "found": true
+        }
+      ]
+    },
+    {
+      "page": 32,
+      "image": {
+        "path": "pdf-render/slide-32.png",
+        "sha256": "e1550253fd23a7f1a2afbc99711fcc557961c521f83c95df7555138eeb8e597c"
+      },
+      "width": 1600,
+      "height": 900,
+      "geometric_anchors": [
+        {
+          "name": "header_rule",
+          "x": 74.990234375,
+          "y": 38.232421875,
+          "rgb": [
+            15,
+            118,
+            110
+          ],
+          "found": true
+        },
+        {
+          "name": "footer_rule",
+          "x": 85.99609375,
+          "y": 844.03515625,
+          "rgb": [
+            203,
+            213,
+            225
+          ],
+          "found": true
+        }
+      ]
+    },
+    {
+      "page": 33,
+      "image": {
+        "path": "pdf-render/slide-33.png",
+        "sha256": "a58cc090aac1138aafc864aed14e3fde03e79f9925169e3c1b3e176ab6c5e8a3"
+      },
+      "width": 1600,
+      "height": 900,
+      "geometric_anchors": [
+        {
+          "name": "header_rule",
+          "x": 74.990234375,
+          "y": 38.232421875,
+          "rgb": [
+            15,
+            118,
+            110
+          ],
+          "found": true
+        },
+        {
+          "name": "footer_rule",
+          "x": 85.99609375,
+          "y": 844.03515625,
+          "rgb": [
+            203,
+            213,
+            225
+          ],
+          "found": true
+        }
+      ]
+    },
+    {
+      "page": 34,
+      "image": {
+        "path": "pdf-render/slide-34.png",
+        "sha256": "995fe8ec646f1ac3dba37f850967abf0fc3292a507f005f281c91439f462a256"
+      },
+      "width": 1600,
+      "height": 900,
+      "geometric_anchors": [
+        {
+          "name": "header_rule",
+          "x": 74.990234375,
+          "y": 38.232421875,
+          "rgb": [
+            15,
+            118,
+            110
+          ],
+          "found": true
+        },
+        {
+          "name": "footer_rule",
+          "x": 85.99609375,
+          "y": 844.03515625,
+          "rgb": [
+            203,
+            213,
+            225
+          ],
+          "found": true
+        }
+      ]
+    },
+    {
+      "page": 35,
+      "image": {
+        "path": "pdf-render/slide-35.png",
+        "sha256": "bbeb7fee575d9ceb54cb03b2e75df602732f85758fb5a0339e205f0a8fc3772a"
+      },
+      "width": 1600,
+      "height": 900,
+      "geometric_anchors": [
+        {
+          "name": "header_rule",
+          "x": 74.990234375,
+          "y": 38.232421875,
+          "rgb": [
+            15,
+            118,
+            110
+          ],
+          "found": true
+        },
+        {
+          "name": "footer_rule",
+          "x": 85.99609375,
+          "y": 844.03515625,
+          "rgb": [
+            203,
+            213,
+            225
+          ],
+          "found": true
+        }
+      ]
+    },
+    {
+      "page": 36,
+      "image": {
+        "path": "pdf-render/slide-36.png",
+        "sha256": "6153da01f1df5620d870a5087baf43b39ca05b6cac1ca1725b39f48ae2dae6b8"
+      },
+      "width": 1600,
+      "height": 900,
+      "geometric_anchors": [
+        {
+          "name": "header_rule",
+          "x": 74.990234375,
+          "y": 38.232421875,
+          "rgb": [
+            15,
+            118,
+            110
+          ],
+          "found": true
+        },
+        {
+          "name": "footer_rule",
+          "x": 85.99609375,
+          "y": 844.03515625,
+          "rgb": [
+            203,
+            213,
+            225
+          ],
+          "found": true
+        }
+      ]
+    },
+    {
+      "page": 37,
+      "image": {
+        "path": "pdf-render/slide-37.png",
+        "sha256": "3b77b0ac9c0c301f76206a78917bb88bada461f9284ac224fe3c665432b8208b"
+      },
+      "width": 1600,
+      "height": 900,
+      "geometric_anchors": [
+        {
+          "name": "header_rule",
+          "x": 74.990234375,
+          "y": 38.232421875,
+          "rgb": [
+            15,
+            118,
+            110
+          ],
+          "found": true
+        },
+        {
+          "name": "footer_rule",
+          "x": 85.99609375,
+          "y": 844.03515625,
+          "rgb": [
+            203,
+            213,
+            225
+          ],
+          "found": true
+        }
+      ]
+    },
+    {
+      "page": 38,
+      "image": {
+        "path": "pdf-render/slide-38.png",
+        "sha256": "8c2d3291ead105ceabd022e7d63fbefe7d43bca578d672a9c317422be4c7dea4"
+      },
+      "width": 1600,
+      "height": 900,
+      "geometric_anchors": [
+        {
+          "name": "header_rule",
+          "x": 74.990234375,
+          "y": 38.232421875,
+          "rgb": [
+            15,
+            118,
+            110
+          ],
+          "found": true
+        },
+        {
+          "name": "footer_rule",
+          "x": 85.99609375,
+          "y": 844.03515625,
+          "rgb": [
+            203,
+            213,
+            225
+          ],
+          "found": true
+        }
+      ]
+    },
+    {
+      "page": 39,
+      "image": {
+        "path": "pdf-render/slide-39.png",
+        "sha256": "3fd8b57db090bedc01c643c7d3ee937c7a7e46a76d49d42e9801a002e6aba56f"
+      },
+      "width": 1600,
+      "height": 900,
+      "geometric_anchors": [
+        {
+          "name": "header_rule",
+          "x": 74.990234375,
+          "y": 38.232421875,
+          "rgb": [
+            15,
+            118,
+            110
+          ],
+          "found": true
+        },
+        {
+          "name": "footer_rule",
+          "x": 85.99609375,
+          "y": 844.03515625,
+          "rgb": [
+            203,
+            213,
+            225
+          ],
+          "found": true
+        }
+      ]
+    },
+    {
+      "page": 40,
+      "image": {
+        "path": "pdf-render/slide-40.png",
+        "sha256": "8d14e8e014e520b56cf9c0b6b7c325d0d5b1bb07209db72c3c82d1c13b42aa04"
+      },
+      "width": 1600,
+      "height": 900,
+      "geometric_anchors": [
+        {
+          "name": "header_rule",
+          "x": 74.990234375,
+          "y": 38.232421875,
+          "rgb": [
+            15,
+            118,
+            110
+          ],
+          "found": true
+        },
+        {
+          "name": "footer_rule",
+          "x": 85.99609375,
+          "y": 844.03515625,
+          "rgb": [
+            203,
+            213,
+            225
+          ],
+          "found": true
+        }
+      ]
+    },
+    {
+      "page": 41,
+      "image": {
+        "path": "pdf-render/slide-41.png",
+        "sha256": "8f9a99eba19a0b311b5b153552dc9c1f8e516cf1ba28f6b1a33a3c1053a92121"
+      },
+      "width": 1600,
+      "height": 900,
+      "geometric_anchors": [
+        {
+          "name": "header_rule",
+          "x": 74.990234375,
+          "y": 38.232421875,
+          "rgb": [
+            15,
+            118,
+            110
+          ],
+          "found": true
+        },
+        {
+          "name": "footer_rule",
+          "x": 85.99609375,
+          "y": 844.03515625,
+          "rgb": [
+            203,
+            213,
+            225
+          ],
+          "found": true
+        }
+      ]
+    },
+    {
+      "page": 42,
+      "image": {
+        "path": "pdf-render/slide-42.png",
+        "sha256": "a0a5bead7646d1e4f4fdb218c795afcd1d1d05dd1ad09e275cf986265a53f0b0"
+      },
+      "width": 1600,
+      "height": 900,
+      "geometric_anchors": [
+        {
+          "name": "header_rule",
+          "x": 74.990234375,
+          "y": 38.232421875,
+          "rgb": [
+            15,
+            118,
+            110
+          ],
+          "found": true
+        },
+        {
+          "name": "footer_rule",
+          "x": 85.99609375,
+          "y": 844.03515625,
+          "rgb": [
+            203,
+            213,
+            225
+          ],
+          "found": true
+        }
+      ]
+    },
+    {
+      "page": 43,
+      "image": {
+        "path": "pdf-render/slide-43.png",
+        "sha256": "7368fb82aea9a7d1f5953a6ad0e6feceb20f1e1e73d7e0bf1e94d4eea2eb8c34"
+      },
+      "width": 1600,
+      "height": 900,
+      "geometric_anchors": [
+        {
+          "name": "header_rule",
+          "x": 74.990234375,
+          "y": 38.232421875,
+          "rgb": [
+            15,
+            118,
+            110
+          ],
+          "found": true
+        },
+        {
+          "name": "footer_rule",
+          "x": 85.99609375,
+          "y": 844.03515625,
+          "rgb": [
+            203,
+            213,
+            225
+          ],
+          "found": true
+        }
+      ]
+    },
+    {
+      "page": 44,
+      "image": {
+        "path": "pdf-render/slide-44.png",
+        "sha256": "ba9950c8335a9c51b246ce953922806e92fd1067f3dc4bfe732035dd4ee5b68a"
+      },
+      "width": 1600,
+      "height": 900,
+      "geometric_anchors": [
+        {
+          "name": "header_rule",
+          "x": 74.990234375,
+          "y": 38.232421875,
+          "rgb": [
+            15,
+            118,
+            110
+          ],
+          "found": true
+        },
+        {
+          "name": "footer_rule",
+          "x": 85.99609375,
+          "y": 844.03515625,
+          "rgb": [
+            203,
+            213,
+            225
+          ],
+          "found": true
+        }
+      ]
+    },
+    {
+      "page": 45,
+      "image": {
+        "path": "pdf-render/slide-45.png",
+        "sha256": "426f42daeff2db249d87f33bc096b3f00a2a9eeac3fc8ccbad7402857c08d43d"
+      },
+      "width": 1600,
+      "height": 900,
+      "geometric_anchors": [
+        {
+          "name": "header_rule",
+          "x": 74.990234375,
+          "y": 38.232421875,
+          "rgb": [
+            15,
+            118,
+            110
+          ],
+          "found": true
+        },
+        {
+          "name": "footer_rule",
+          "x": 85.99609375,
+          "y": 844.03515625,
+          "rgb": [
+            203,
+            213,
+            225
+          ],
+          "found": true
+        }
+      ]
+    }
+  ],
+  "pending_layouts": [],
+  "finished_at": "2026-10-18T04:04:06.419Z"
+}

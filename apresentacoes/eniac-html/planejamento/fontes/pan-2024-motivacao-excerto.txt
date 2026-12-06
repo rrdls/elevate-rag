@@ -1,0 +1,16 @@
+Unifying Large Language Models and Knowledge Graphs: A Roadmap
+Shirui Pan; Linhao Luo; Yufei Wang; Chen Chen; Jiapu Wang; Xindong Wu.
+arXiv:2306.08302v3 [cs.CL] 25 Jan 2024.
+Fonte consultada: https://arxiv.org/html/2306.08302v3
+Consulta: 19/10/2026. Transcrição de passagens consultadas, não reprodução integral nem leitura alegada de outra versão.
+
+I Introduction
+However, further studies reveal that LLMs are not able to recall facts and often experience hallucinations by generating statements that are factually incorrect.
+
+II-A3 Decoder-only LLMs
+Large-scale decoder-only LLMs can generally perform downstream tasks from a few examples or simple instructions, without adding prediction heads or finetuning.
+
+II-B Knowledge Graphs
+Knowledge graphs (KGs) store structured knowledge as a collection of triples.
+
+Limite do uso: capacidade de executar tarefas por instruções, risco de informação factualmente incorreta e representação estruturada. Não sustenta uma garantia de correção, uma taxa de alucinação SINAPI nem avaliação de eficácia do nosso grafo.

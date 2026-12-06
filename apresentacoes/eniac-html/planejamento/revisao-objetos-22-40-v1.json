@@ -1,0 +1,4179 @@
+{
+  "schema_version": 1,
+  "kind": "INDEPENDENT_RENDERED_OBJECTS_SCIENTIFIC_AUDIT",
+  "state": "SCOPED_DIAGNOSTIC_WITH_LOCATED_FAILURES_NOT_DECK_APPROVAL",
+  "reviewer": "/root/html_method_evidence",
+  "recorded_at": "2026-10-18T01:40:33Z",
+  "contract": {
+    "operation": "Auditoria somente leitura dos objetos adicionais de SlideBodyMore, telas22–40; alterações propostas somente neste parecer.",
+    "audience": "Cientistas da Computação sem pressupor conhecimento de Engenharia Civil.",
+    "scope": {
+      "slide_ids": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "object_groups": 34,
+      "included": "Texto fixo, notação, exemplos, tabelas, gráficos, legendas e conexões necessárias com roteiro/código/fontes.",
+      "excluded": "Reescrita do conteúdo; código-fonte; dados; dissertação; registro/gate canônico; referências41em diante; Git; certificação do PDF."
+    },
+    "skills": [
+      ".agents/skills/write-scientific-text/SKILL.md",
+      ".agents/skills/create-html-slides/SKILL.md"
+    ],
+    "criteria_policy": "PASS refere-se apenas ao teste descrito e executado. FAIL histórico resolvido não é pendência atual. UNKNOWN permanece quando a tarefa não executou a verificação. Não há aceitação integral por esta matriz.",
+    "permitted_sources": "Artigo ENIAC, roteiro HTML atual, código e registros locais autorizados, passagens primárias locais já registradas.",
+    "external_consultations_this_task": [],
+    "new_experiment": false,
+    "subagents_spawned": 0
+  },
+  "versions": {
+    "frozen_files": [
+      {
+        "path": "/tmp/eniac-objects-audit.Qfg5vT/SlideBodyMore.tsx",
+        "sha256": "9d0e71573e0c7d89927c26fe351423307cb495bd0262437e73f5023eae5d4179"
+      },
+      {
+        "path": "/tmp/eniac-objects-audit.Qfg5vT/ROTEIRO-MESTRE.md",
+        "sha256": "81b472f90de7dac5e85b135e79a42450842caa413e5aa9a86b4da2b24f058ff5"
+      },
+      {
+        "path": "/tmp/eniac-objects-audit.Qfg5vT/deck.json",
+        "sha256": "f53c2d2edf8a24c9fd6ae6ed43ec313d26d55b7070dc5dfd0d6a2d346b9de44e"
+      },
+      {
+        "path": "/tmp/eniac-objects-audit.Qfg5vT/results.json",
+        "sha256": "341df51c713987c1687b6c8395429782971451af9668d652413962b9b70cdd76"
+      },
+      {
+        "path": "/tmp/eniac-objects-audit.Qfg5vT/navegador.json",
+        "sha256": "a9fbca7903bbb7de22ae9e9285d7f03ab349d753bbcfe4b7a968b0daa0955f62"
+      }
+    ],
+    "current_files_at_scope_check": [
+      {
+        "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/SlideBodyMore.tsx",
+        "sha256": "568bcb6d2f788c2c6810d7baee0154e26809f9185e20b5a75d7e84d8418f4415"
+      },
+      {
+        "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+        "sha256": "cfa0f24a0afc91dc672506627ccb7f86c95dc7c4007232bf7195642e4b5e569f"
+      },
+      {
+        "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/styles.css",
+        "sha256": "84244a80d721e2e0965b76bfe8ddab6544199ce5dcebb9e11371deed59674e09"
+      },
+      {
+        "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+        "sha256": "d0f61d6f30521de0775aff2c2dab214a5401292efe8d9111ba0f78c9a3f611ab"
+      },
+      {
+        "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/results.json",
+        "sha256": "341df51c713987c1687b6c8395429782971451af9668d652413962b9b70cdd76"
+      },
+      {
+        "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/navegador.json",
+        "sha256": "b9fbcde80bf03173306cb1631fe8a187e80d537d1020181e86886e8c89aaf4f1"
+      }
+    ],
+    "scoped_code": {
+      "selector": "Do primeiro 'function PerformanceChart' ao início de 'case references', excluindo a nova função ReferenceText e as referências finais.",
+      "sha256": "37357728400a8c6d7e00a6bc4b3a51406ec1745f3a27642d4fa4f8eaf310d5fd",
+      "current_sha256": "37357728400a8c6d7e00a6bc4b3a51406ec1745f3a27642d4fa4f8eaf310d5fd",
+      "unchanged": true
+    },
+    "script_slide_scopes": [
+      {
+        "id": 22,
+        "snapshotSha256": "94fc0208a03ada00353f9cd02e9cd448561c8d6739b601c1e58d5105e70370b4",
+        "currentSha256": "94fc0208a03ada00353f9cd02e9cd448561c8d6739b601c1e58d5105e70370b4",
+        "equal": true
+      },
+      {
+        "id": 23,
+        "snapshotSha256": "e55b213f656c09ec1537f37096711e90a6217782c6c50d5ee3d1efc1214754ab",
+        "currentSha256": "e55b213f656c09ec1537f37096711e90a6217782c6c50d5ee3d1efc1214754ab",
+        "equal": true
+      },
+      {
+        "id": 24,
+        "snapshotSha256": "88e3df35d6128d9a407ffa5bab9a7872fb7ab1cef3b5f58a8e9f7d987ec4e1c3",
+        "currentSha256": "88e3df35d6128d9a407ffa5bab9a7872fb7ab1cef3b5f58a8e9f7d987ec4e1c3",
+        "equal": true
+      },
+      {
+        "id": 25,
+        "snapshotSha256": "3f1fa4f3a0090147d08321074e1f50cb2285edaeb32b4189d02857eba1554ccb",
+        "currentSha256": "3f1fa4f3a0090147d08321074e1f50cb2285edaeb32b4189d02857eba1554ccb",
+        "equal": true
+      },
+      {
+        "id": 26,
+        "snapshotSha256": "d2b27eca1623e4afbbdb882b947bedb1fa879af27d999d3466ec4f25eac88681",
+        "currentSha256": "d2b27eca1623e4afbbdb882b947bedb1fa879af27d999d3466ec4f25eac88681",
+        "equal": true
+      },
+      {
+        "id": 27,
+        "snapshotSha256": "19c328174b68a39670130301a43181340be416d9b67a0de3a223546681d46990",
+        "currentSha256": "19c328174b68a39670130301a43181340be416d9b67a0de3a223546681d46990",
+        "equal": true
+      },
+      {
+        "id": 28,
+        "snapshotSha256": "73476bac0a43ea99c9da69e283e79d36e799e96637213aa67759affe24c84ce4",
+        "currentSha256": "73476bac0a43ea99c9da69e283e79d36e799e96637213aa67759affe24c84ce4",
+        "equal": true
+      },
+      {
+        "id": 29,
+        "snapshotSha256": "55154dc1548a1e2cbb29fa992993d58a85fe501d61034b4ace204dcd11ed9722",
+        "currentSha256": "55154dc1548a1e2cbb29fa992993d58a85fe501d61034b4ace204dcd11ed9722",
+        "equal": true
+      },
+      {
+        "id": 30,
+        "snapshotSha256": "b7b38360cd5bb7a99846bcc8ab04e00fe8c69a2db25c9dc5d7d359b3f93614be",
+        "currentSha256": "b7b38360cd5bb7a99846bcc8ab04e00fe8c69a2db25c9dc5d7d359b3f93614be",
+        "equal": true
+      },
+      {
+        "id": 31,
+        "snapshotSha256": "0f70d9f2618e0b0b1893c813947034c9ebed8c889b825ee7ab062a79caeca579",
+        "currentSha256": "0f70d9f2618e0b0b1893c813947034c9ebed8c889b825ee7ab062a79caeca579",
+        "equal": true
+      },
+      {
+        "id": 32,
+        "snapshotSha256": "039b5e269c88f9eb2401f48cc51036c9b00155a4c1dd03d5f1a677afee4565dd",
+        "currentSha256": "5b06d900b88581708d742b6404fd960fd14478b9017b0848c971f12e99004034",
+        "equal": false
+      },
+      {
+        "id": 33,
+        "snapshotSha256": "19289699d120a5f7c534a36da2bc53c15b93d0186066d7615170e4a4485efd9e",
+        "currentSha256": "19289699d120a5f7c534a36da2bc53c15b93d0186066d7615170e4a4485efd9e",
+        "equal": true
+      },
+      {
+        "id": 34,
+        "snapshotSha256": "8f290f763b6dd04eecdbd0a733451f9038560c972a573caf9bab84a75b1b16b2",
+        "currentSha256": "8f290f763b6dd04eecdbd0a733451f9038560c972a573caf9bab84a75b1b16b2",
+        "equal": true
+      },
+      {
+        "id": 35,
+        "snapshotSha256": "1cb3dd4099b5a2207a254e52b38b6214023eb9cdc1edcdc2862e38bcd6adf1f3",
+        "currentSha256": "1cb3dd4099b5a2207a254e52b38b6214023eb9cdc1edcdc2862e38bcd6adf1f3",
+        "equal": true
+      },
+      {
+        "id": 36,
+        "snapshotSha256": "f1646c708a065d4258cc469c4355f58fb804e73a6ad88034b8f36bdadd98fc5f",
+        "currentSha256": "f1646c708a065d4258cc469c4355f58fb804e73a6ad88034b8f36bdadd98fc5f",
+        "equal": true
+      },
+      {
+        "id": 37,
+        "snapshotSha256": "3536516fc0e18f9306522c664c527d1b20fd7c3eaeeba12fdfc5992ee396b128",
+        "currentSha256": "3536516fc0e18f9306522c664c527d1b20fd7c3eaeeba12fdfc5992ee396b128",
+        "equal": true
+      },
+      {
+        "id": 38,
+        "snapshotSha256": "3697bfcd6a1d01e2a095a018ecef208ae55b2400dd1da4a4daacdb8c58a75a76",
+        "currentSha256": "3697bfcd6a1d01e2a095a018ecef208ae55b2400dd1da4a4daacdb8c58a75a76",
+        "equal": true
+      },
+      {
+        "id": 39,
+        "snapshotSha256": "a30559f8c5dd27f28df37d5e39a83d1b2a29f134f9223be1ed0a5a96b4944728",
+        "currentSha256": "a30559f8c5dd27f28df37d5e39a83d1b2a29f134f9223be1ed0a5a96b4944728",
+        "equal": true
+      },
+      {
+        "id": 40,
+        "snapshotSha256": "b883bc40c1743a8a1c685d3c1ade1f6909a66a83bda0d7c27db8f3e3fd4a6425",
+        "currentSha256": "b883bc40c1743a8a1c685d3c1ade1f6909a66a83bda0d7c27db8f3e3fd4a6425",
+        "equal": true
+      }
+    ],
+    "note": "As cópias em/tmp congelam a revisão. A numeração analisada é do draft43telas. Reagrupar somente as referências depois da40não altera estes juízos; alteração em22–40exige regressão localizada."
+  },
+  "sources": [
+    {
+      "id": "article",
+      "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+      "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d",
+      "opened_content": true,
+      "passages": [
+        {
+          "locator": "linhas 114–158"
+        },
+        {
+          "locator": "linhas 181–186"
+        },
+        {
+          "locator": "linhas 197–216"
+        },
+        {
+          "locator": "linhas 224–244"
+        },
+        {
+          "locator": "linhas 255–269"
+        }
+      ],
+      "excerpt_or_locator_note": "The reported metrics are therefore restricted to 354 manually annotated service descriptions and 332 distinct valid target SINAPI codes.",
+      "note": "A frase curta é apenas âncora de localização; a verificação considerou o trecho primário contextualizado aberto, não só este prefixo."
+    },
+    {
+      "id": "pipeline",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/pipeline.py",
+      "sha256": "0bae46d982ba579bdf60a548de5b9fd21dd7e6b890965095929f14f3fb0d16f8",
+      "opened_content": true,
+      "passages": [
+        {
+          "locator": "linhas 404–424"
+        },
+        {
+          "locator": "linhas 1284–1311"
+        },
+        {
+          "locator": "linhas 2520–2555"
+        },
+        {
+          "locator": "linhas 2981–3010"
+        },
+        {
+          "locator": "linhas 3320–3401"
+        }
+      ],
+      "excerpt_or_locator_note": "sparql_query = getattr(kg_store, \"last_sparql_query\", None)",
+      "note": "A frase curta é apenas âncora de localização; a verificação considerou o trecho primário contextualizado aberto, não só este prefixo."
+    },
+    {
+      "id": "graphdb",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/graphdb_store.py",
+      "sha256": "439d645f6c7559005b26b7586d66953205227a97406669c180f09cff247ba0f1",
+      "opened_content": true,
+      "passages": [
+        {
+          "locator": "linhas 529–598"
+        }
+      ],
+      "excerpt_or_locator_note": "BIND(COALESCE(?matchCount, 0) AS ?score)",
+      "note": "A frase curta é apenas âncora de localização; a verificação considerou o trecho primário contextualizado aberto, não só este prefixo."
+    },
+    {
+      "id": "baseline",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/semantic_baseline/pipeline.py",
+      "sha256": "515ccccd36c7e57d5134da788c3ab36e4b91377c145d76f29c3201948c91c2cb",
+      "opened_content": true,
+      "passages": [
+        {
+          "locator": "linhas 98–120"
+        },
+        {
+          "locator": "linhas 180–215"
+        }
+      ],
+      "excerpt_or_locator_note": "if not code or code in seen or code not in by_code:",
+      "note": "A frase curta é apenas âncora de localização; a verificação considerou o trecho primário contextualizado aberto, não só este prefixo."
+    },
+    {
+      "id": "qdrant",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/sinapi/qdrant_simple.py",
+      "sha256": "afa356c478b29f55a2f7219288f5dee0ca97623c999cb55145185b98af5859cc",
+      "opened_content": true,
+      "passages": [
+        {
+          "locator": "linhas 29–36"
+        },
+        {
+          "locator": "linhas 94–163"
+        },
+        {
+          "locator": "linhas 350–398"
+        }
+      ],
+      "excerpt_or_locator_note": "self.sparse_embeddings = FastEmbedSparse(model_name=\"Qdrant/bm25\")",
+      "note": "A frase curta é apenas âncora de localização; a verificação considerou o trecho primário contextualizado aberto, não só este prefixo."
+    },
+    {
+      "id": "evaluator",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/evaluation_kg/evaluator.py",
+      "sha256": "f3f70757b1292190bc03bb7ad42a3dedfd9f3102ba113cf10092f01c09135a59",
+      "opened_content": true,
+      "passages": [
+        {
+          "locator": "linhas 206–210"
+        },
+        {
+          "locator": "linhas 263–328"
+        },
+        {
+          "locator": "linhas 682–728"
+        },
+        {
+          "locator": "linhas 738–832"
+        },
+        {
+          "locator": "linhas 971–1027"
+        },
+        {
+          "locator": "linhas 1142–1163"
+        }
+      ],
+      "excerpt_or_locator_note": "\"evaluated\": component_top1_result.get(\"f1\") == 1.0",
+      "note": "A frase curta é apenas âncora de localização; a verificação considerou o trecho primário contextualizado aberto, não só este prefixo."
+    },
+    {
+      "id": "fastembed",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/fastembed.txt",
+      "sha256": "2e1b06b64056b5af2156cae8f6d0f2dd5063642e7415d6f8ad9b4a2d2be350c0",
+      "opened_content": true,
+      "passages": [
+        {
+          "locator": "linhas 5–29"
+        },
+        {
+          "locator": "linhas 100–134"
+        },
+        {
+          "locator": "linhas 145–195"
+        }
+      ],
+      "excerpt_or_locator_note": "tf_map[token_id] = num_occurrences * (self.k + 1)",
+      "note": "A frase curta é apenas âncora de localização; a verificação considerou o trecho primário contextualizado aberto, não só este prefixo."
+    },
+    {
+      "id": "qwen",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/qwen.txt",
+      "sha256": "1b87f8b52b1eb33349530db35db476977f8a4474a85d4b9515fc574a148d91be",
+      "opened_content": true,
+      "passages": [
+        {
+          "locator": "linhas 9–13"
+        }
+      ],
+      "excerpt_or_locator_note": "The final embedding is derived from the hidden state",
+      "note": "A frase curta é apenas âncora de localização; a verificação considerou o trecho primário contextualizado aberto, não só este prefixo."
+    },
+    {
+      "id": "manning-cos",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/ir-passagens-identificadas.txt",
+      "sha256": "c2ed032f1f686e0a954f8637b78e58cb6d4b34814bb83b2e92042e00139790aa",
+      "opened_content": true,
+      "passages": [
+        {
+          "locator": "linhas 71–71"
+        },
+        {
+          "locator": "linhas 93–127"
+        }
+      ],
+      "excerpt_or_locator_note": "The dot product",
+      "note": "A frase curta é apenas âncora de localização; a verificação considerou o trecho primário contextualizado aberto, não só este prefixo."
+    },
+    {
+      "id": "manning-prf",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/avaliacao-experimental-mecanismos/fontes/manning-v6/metricas.txt",
+      "sha256": "15e21137ace82c77350c93b9300b0b3588c93b7d3d8ef0c1ed0e0af16a3070d5",
+      "opened_content": true,
+      "passages": [
+        {
+          "locator": "linhas 42–50"
+        },
+        {
+          "locator": "linhas 112–124"
+        }
+      ],
+      "excerpt_or_locator_note": "F_{\\beta=1} = \\frac{2PR}{P+R}",
+      "note": "A frase curta é apenas âncora de localização; a verificação considerou o trecho primário contextualizado aberto, não só este prefixo."
+    },
+    {
+      "id": "rrf",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/referencial/fontes/rrf.txt",
+      "sha256": "51f700e419a8787e7326847bbc674ddd37cfc4848862fe45f6bb94ec0ccc913e",
+      "opened_content": true,
+      "passages": [
+        {
+          "locator": "linhas 39–50"
+        }
+      ],
+      "excerpt_or_locator_note": "where k = 60 was fixed during a pilot investigation",
+      "note": "A frase curta é apenas âncora de localização; a verificação considerou o trecho primário contextualizado aberto, não só este prefixo."
+    },
+    {
+      "id": "langchain",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/langchain-qdrant.txt",
+      "sha256": "bc4aaff5e17ee9168854f9c2d0e70e9538052bfe6b6d07a83e03530e4b4c7cdc",
+      "opened_content": true,
+      "passages": [
+        {
+          "locator": "linhas 6–34"
+        }
+      ],
+      "excerpt_or_locator_note": "query=hybrid_fusion or models.FusionQuery(fusion=models.Fusion.RRF)",
+      "note": "A frase curta é apenas âncora de localização; a verificação considerou o trecho primário contextualizado aberto, não só este prefixo."
+    },
+    {
+      "id": "caixa89714",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/esgoto-89714.txt",
+      "sha256": "c57c1f3fbd373d0eb630b5a918e6f4b153db833fafdf599c8f4f35e3c83c8b4a",
+      "opened_content": true,
+      "passages": [
+        {
+          "locator": "linhas 5–8"
+        },
+        {
+          "locator": "linhas 40–48"
+        }
+      ],
+      "excerpt_or_locator_note": "INSTALADO EM RAMAL",
+      "note": "A frase curta é apenas âncora de localização; a verificação considerou o trecho primário contextualizado aberto, não só este prefixo."
+    },
+    {
+      "id": "caixa89800",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/esgoto-89800.txt",
+      "sha256": "9d241848dfb0636f7fa188f7ce12a5e4c4096ae23e16318b6c505be59f8871ca",
+      "opened_content": true,
+      "passages": [
+        {
+          "locator": "linhas 5–8"
+        }
+      ],
+      "excerpt_or_locator_note": "INSTALADO EM PRUMADA",
+      "note": "A frase curta é apenas âncora de localização; a verificação considerou o trecho primário contextualizado aberto, não só este prefixo."
+    },
+    {
+      "id": "caixa89848",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/esgoto-89848.txt",
+      "sha256": "1e317a39d4dce99bd6d94ac64be5d22d1ab7154899fe31fc1d2b187776dba42c",
+      "opened_content": true,
+      "passages": [
+        {
+          "locator": "linhas 5–8"
+        }
+      ],
+      "excerpt_or_locator_note": "INSTALADO EM SUBCOLETOR AÉREO",
+      "note": "A frase curta é apenas âncora de localização; a verificação considerou o trecho primário contextualizado aberto, não só este prefixo."
+    },
+    {
+      "id": "author1",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/avaliacao-experimental-mecanismos/fontes/relato-autor-referencia-v1.txt",
+      "sha256": "b7dd3f19be10e37c0d40ac25e4e5c9ab85b316cae7eb384811881d23124ad9b4",
+      "opened_content": true,
+      "passages": [
+        {
+          "locator": "linhas 1–14"
+        }
+      ],
+      "excerpt_or_locator_note": "ia sugeria e eu conferia. eu sou engenheiro civil",
+      "note": "A frase curta é apenas âncora de localização; a verificação considerou o trecho primário contextualizado aberto, não só este prefixo."
+    },
+    {
+      "id": "author2",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/avaliacao-experimental-mecanismos/fontes/relato-autor-referencia-v2.txt",
+      "sha256": "2bf8aa7ec87f45b65cc2e4965736192b1d2321a47fa406bfbe84d4ad86ade922",
+      "opened_content": true,
+      "passages": [
+        {
+          "locator": "linhas 1–20"
+        }
+      ],
+      "excerpt_or_locator_note": "tudo",
+      "note": "A frase curta é apenas âncora de localização; a verificação considerou o trecho primário contextualizado aberto, não só este prefixo."
+    },
+    {
+      "id": "recount-script",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/resultados-discussao-mecanismos/recontar_quantitativo_v5.py",
+      "sha256": "1144a08022e9a3d8edf87bd16d4d4a12b6327022511524a279f8af9f04e21503",
+      "opened_content": true,
+      "passages": [
+        {
+          "locator": "linhas 20–28"
+        }
+      ],
+      "excerpt_or_locator_note": "nodes=[n for n in tree.body if isinstance(n,(ast.FunctionDef,ast.AsyncFunctionDef))]",
+      "note": "A frase curta é apenas âncora de localização; a verificação considerou o trecho primário contextualizado aberto, não só este prefixo."
+    }
+  ],
+  "excerpt_integrity": [
+    {
+      "id": "article",
+      "literalSubstring": true
+    },
+    {
+      "id": "pipeline",
+      "literalSubstring": true
+    },
+    {
+      "id": "graphdb",
+      "literalSubstring": true
+    },
+    {
+      "id": "baseline",
+      "literalSubstring": true
+    },
+    {
+      "id": "qdrant",
+      "literalSubstring": true
+    },
+    {
+      "id": "evaluator",
+      "literalSubstring": true
+    },
+    {
+      "id": "fastembed",
+      "literalSubstring": true
+    },
+    {
+      "id": "qwen",
+      "literalSubstring": true
+    },
+    {
+      "id": "manning-cos",
+      "literalSubstring": true
+    },
+    {
+      "id": "manning-prf",
+      "literalSubstring": true
+    },
+    {
+      "id": "rrf",
+      "literalSubstring": true
+    },
+    {
+      "id": "langchain",
+      "literalSubstring": true
+    },
+    {
+      "id": "caixa89714",
+      "literalSubstring": true
+    },
+    {
+      "id": "caixa89800",
+      "literalSubstring": true
+    },
+    {
+      "id": "caixa89848",
+      "literalSubstring": true
+    },
+    {
+      "id": "author1",
+      "literalSubstring": true
+    },
+    {
+      "id": "author2",
+      "literalSubstring": true
+    },
+    {
+      "id": "recount-script",
+      "literalSubstring": true
+    }
+  ],
+  "executed_checks": {
+    "images_individually_opened": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "image_hashes_match_frozen_browser_receipt": true,
+    "browser_receipt_is_not_source_hash_binding": true,
+    "read_only_raw_recount": {
+      "rows": [
+        {
+          "model": "gpt-5.4-nano",
+          "k": 5,
+          "method": "graph",
+          "n": 354,
+          "hits": 307,
+          "candidateHits": 308,
+          "noanswers": 27,
+          "tokens": 5154651,
+          "calls": 2234,
+          "finalOutsideCandidateCount": 0,
+          "discordantCount": 1,
+          "agreesPublishedRecord": true
+        },
+        {
+          "model": "gpt-5.4-nano",
+          "k": 10,
+          "method": "graph",
+          "n": 354,
+          "hits": 311,
+          "candidateHits": 313,
+          "noanswers": 23,
+          "tokens": 5722310,
+          "calls": 2234,
+          "finalOutsideCandidateCount": 0,
+          "discordantCount": 2,
+          "agreesPublishedRecord": true
+        },
+        {
+          "model": "gpt-5.4-nano",
+          "k": 15,
+          "method": "graph",
+          "n": 354,
+          "hits": 311,
+          "candidateHits": 313,
+          "noanswers": 24,
+          "tokens": 6172795,
+          "calls": 2234,
+          "finalOutsideCandidateCount": 0,
+          "discordantCount": 2,
+          "agreesPublishedRecord": true
+        },
+        {
+          "model": "gemini-3.1-flash-lite",
+          "k": 5,
+          "method": "graph",
+          "n": 354,
+          "hits": 337,
+          "candidateHits": 340,
+          "noanswers": 7,
+          "tokens": 5704032,
+          "calls": 2248,
+          "finalOutsideCandidateCount": 0,
+          "discordantCount": 3,
+          "agreesPublishedRecord": true
+        },
+        {
+          "model": "gemini-3.1-flash-lite",
+          "k": 10,
+          "method": "graph",
+          "n": 354,
+          "hits": 341,
+          "candidateHits": 343,
+          "noanswers": 5,
+          "tokens": 6308493,
+          "calls": 2248,
+          "finalOutsideCandidateCount": 0,
+          "discordantCount": 2,
+          "agreesPublishedRecord": true
+        },
+        {
+          "model": "gemini-3.1-flash-lite",
+          "k": 15,
+          "method": "graph",
+          "n": 354,
+          "hits": 342,
+          "candidateHits": 345,
+          "noanswers": 6,
+          "tokens": 6875714,
+          "calls": 2248,
+          "finalOutsideCandidateCount": 0,
+          "discordantCount": 3,
+          "gemini15GraphDiscordant": [
+            {
+              "name": "consolidated-spreadsheet-chunk-0270.json",
+              "hit": false,
+              "candidateHit": true
+            },
+            {
+              "name": "consolidated-spreadsheet-chunk-0348.json",
+              "hit": false,
+              "candidateHit": true
+            },
+            {
+              "name": "consolidated-spreadsheet-chunk-0431.json",
+              "hit": false,
+              "candidateHit": true
+            }
+          ],
+          "agreesPublishedRecord": true
+        },
+        {
+          "model": "gpt-5.4-nano",
+          "k": 5,
+          "method": "hybrid",
+          "n": 354,
+          "hits": 219,
+          "candidateHits": 222,
+          "noanswers": 53,
+          "tokens": 1033565,
+          "calls": 354,
+          "finalOutsideCandidateCount": 0,
+          "discordantCount": 3,
+          "agreesPublishedRecord": true
+        },
+        {
+          "model": "gpt-5.4-nano",
+          "k": 10,
+          "method": "hybrid",
+          "n": 354,
+          "hits": 253,
+          "candidateHits": 262,
+          "noanswers": 40,
+          "tokens": 1760633,
+          "calls": 354,
+          "finalOutsideCandidateCount": 0,
+          "discordantCount": 9,
+          "agreesPublishedRecord": true
+        },
+        {
+          "model": "gpt-5.4-nano",
+          "k": 15,
+          "method": "hybrid",
+          "n": 354,
+          "hits": 273,
+          "candidateHits": 293,
+          "noanswers": 40,
+          "tokens": 2482585,
+          "calls": 354,
+          "finalOutsideCandidateCount": 0,
+          "discordantCount": 20,
+          "agreesPublishedRecord": true
+        },
+        {
+          "model": "gemini-3.1-flash-lite",
+          "k": 5,
+          "method": "hybrid",
+          "n": 354,
+          "hits": 221,
+          "candidateHits": 223,
+          "noanswers": 67,
+          "tokens": 1008582,
+          "calls": 354,
+          "finalOutsideCandidateCount": 0,
+          "discordantCount": 2,
+          "agreesPublishedRecord": true
+        },
+        {
+          "model": "gemini-3.1-flash-lite",
+          "k": 10,
+          "method": "hybrid",
+          "n": 354,
+          "hits": 257,
+          "candidateHits": 261,
+          "noanswers": 40,
+          "tokens": 1801340,
+          "calls": 354,
+          "finalOutsideCandidateCount": 0,
+          "discordantCount": 4,
+          "agreesPublishedRecord": true
+        },
+        {
+          "model": "gemini-3.1-flash-lite",
+          "k": 15,
+          "method": "hybrid",
+          "n": 354,
+          "hits": 292,
+          "candidateHits": 294,
+          "noanswers": 25,
+          "tokens": 2608078,
+          "calls": 354,
+          "finalOutsideCandidateCount": 0,
+          "discordantCount": 2,
+          "agreesPublishedRecord": true
+        }
+      ],
+      "inventorySha256": "92a4fbbe9324a5399d8972c976eee1dc43e04930ffb045775ad777738b650f03",
+      "records": 4248,
+      "calc": {
+        "cosine": 0.8,
+        "rrf": {
+          "A": 0.032266458495966696,
+          "B": 0.03252247488101534,
+          "C": 0.03200204813108039
+        },
+        "f1": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5
+        }
+      }
+    },
+    "stage_recalculation": {
+      "n": 354,
+      "recomputed": {
+        "sinapi_class": {
+          "avg_precision": 0.9958,
+          "avg_recall": 1,
+          "avg_f1": 0.9972,
+          "evaluated": 354
+        },
+        "sinapi_class_top1": {
+          "avg_precision": 0.9915,
+          "avg_recall": 0.9915,
+          "avg_f1": 0.9915,
+          "evaluated": 354
+        },
+        "functional_group_hit": {
+          "avg_hit_rate": 0.9887,
+          "evaluated": 354
+        },
+        "caderno_hit": {
+          "avg_hit_rate": 0.9774,
+          "evaluated": 354
+        },
+        "component_hit": {
+          "avg_hit_rate": 0.9831,
+          "evaluated": 354
+        },
+        "extraction": {
+          "avg_precision": 0.92,
+          "avg_recall": 0.9167,
+          "avg_f1": 0.9132,
+          "evaluated": 348
+        },
+        "extraction_component_top1": {
+          "avg_precision": 0.9374,
+          "avg_recall": 0.9369,
+          "avg_f1": 0.9322,
+          "evaluated": 325
+        }
+      },
+      "attr_macro_unrounded": 0.9132204022988506,
+      "subset_macro_unrounded": 0.932207076923077,
+      "multiclass_ids": [
+        "consolidated-spreadsheet-chunk-0235",
+        "consolidated-spreadsheet-chunk-0236",
+        "consolidated-spreadsheet-chunk-0237"
+      ]
+    },
+    "gold_counts": {
+      "source": "data/consolidated/gold/dataset_gold.json",
+      "sha256": "acb6a34214d3e1fa6ef04b84f839fd30991219c3c0b68787e8be743465cb5c37",
+      "entries": 683,
+      "eligible": 354,
+      "uniqueTargets": 332
+    },
+    "discarded_diagnostic": "O primeiro ensaio independente de contagem usou somente a chave code nos candidatos. Os registros do grafo usam codigo_sinapi. Esse ensaio foi rejeitado, a regra foi confrontada com _pred_candidate_codes_ordered e toda a contagem foi refeita com code||codigo_sinapi; apenas o resultado corrigido está em read_only_raw_recount.",
+    "recalculation_mechanism": "JavaScript leu diretamente os4248JSONs e somou interseções/campos de uso. Para as métricas de etapas, engine() do script existente carregou somente funções do avaliador viaAST; evaluate_single e _build_summary foram executadas em354JSONs deGemini15. Nenhum modelo/servidor foi invocado e nenhum dado foi escrito.",
+    "proposal_math": {
+      "cosine": {
+        "u": [
+          1,
+          0
+        ],
+        "v": [
+          0.8,
+          0.6
+        ],
+        "value": 0.8
+      },
+      "bm25_saturation": {
+        "hypothesis": "L=L₀; a=1.2; toy, not experiment",
+        "f1": 1,
+        "f2": 1.375
+      },
+      "rrf": {
+        "A": 0.032266458495966696,
+        "B": 0.03252247488101534,
+        "C": 0.03200204813108039
+      }
+    }
+  },
+  "slides": [
+    {
+      "id": 22,
+      "title": "O percurso completo do exemplo",
+      "kind": "worked-flow",
+      "script_locator": "## Slide 22 —",
+      "citations_visible": [
+        "CAIXA, 2023"
+      ],
+      "objects": [
+        {
+          "id": "S22-O1",
+          "label": "Entrada e sete passos",
+          "propositions": [
+            {
+              "id": "S22-O1-P1",
+              "text": "Exemplo ilustrativo, não trace novo: classe→grupo→caderno→família→atributo→recuperação→seleção.",
+              "origin": "ILLUSTRATIVE_OR_OWN"
+            },
+            {
+              "id": "S22-O1-P2",
+              "text": "Os valores INHI/Esgoto/Tubos e conexões são rótulos abreviados de contexto; TUBO é família normalizada.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            },
+            {
+              "id": "S22-O1-P3",
+              "text": "A recuperação expande originais e oferece candidatos; o limite final é até três códigos, não garantia de três respostas.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            }
+          ],
+          "definitions_before": [
+            {
+              "slide": 5,
+              "term": "Tubo PVC, condições de instalação e códigos"
+            },
+            {
+              "slide": 17,
+              "term": "Opções e etapas"
+            },
+            {
+              "slide": 18,
+              "term": "Família normalizada e expansão"
+            },
+            {
+              "slide": 19,
+              "term": "Atributos"
+            },
+            {
+              "slide": 20,
+              "term": "Filtros, escore, ordem e corte"
+            },
+            {
+              "slide": 21,
+              "term": "Instrução versus verificação"
+            }
+          ],
+          "evidence_ids": [
+            "pipeline",
+            "graphdb",
+            "article"
+          ],
+          "checks": [
+            {
+              "criteria": [
+                "O01",
+                "O06",
+                "F17"
+              ],
+              "status": "PASS",
+              "reason": "A sequência recupera os mecanismos examinados no código e conserva o rótulo explícito de exemplo didático, sem declarar resultados de execução."
+            }
+          ],
+          "correction": null,
+          "source_binding": {
+            "source_case_sha256": "50f16032726d2cf26b364e85aa0519cc1962842747fd7b82656ba99a19181d29",
+            "slide_content_sha256": "876eba743f69e223dd7dd46ddc5bd06afe2b61b6ac6064041f2c1a37dd016aff",
+            "render_sha256": "07 a 469 ba 723938 da 7604 c 8 f 90 b 2 a 0 dca 9829 b 67 de 8 d 2 e 285 e 4 bf 7 d 3 e 553 bbfbe",
+            "selector": "case worked-flow; objetos conforme label/propositions"
+          }
+        },
+        {
+          "id": "S22-O2",
+          "label": "Alternativas 89714/89800/89848",
+          "propositions": [
+            {
+              "id": "S22-O2-P1",
+              "text": "Os três códigos ilustram tubo PVC série normal DN 100 em ramal, prumada ou subcoletor aéreo, não uma resposta necessária a qualquer descrição abreviada.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            }
+          ],
+          "definitions_before": [
+            {
+              "slide": 5,
+              "term": "Condições de instalação contrastadas"
+            }
+          ],
+          "evidence_ids": [
+            "caixa89714",
+            "caixa89800",
+            "caixa89848"
+          ],
+          "checks": [
+            {
+              "criteria": [
+                "F07",
+                "O03",
+                "O07"
+              ],
+              "status": "PASS",
+              "reason": "Os três cabeçalhos primários CAIXA foram abertos; a tela credita CAIXA 2023 e a fala não os apresenta como execução."
+            }
+          ],
+          "correction": "Melhoria opcional: repetir 'tubo PVC, série normal, esgoto predial, DN 100 mm' na entrada compacta se a tela for reutilizada isoladamente; na sequência atual essas condições estão preparadas no slide 5.",
+          "source_binding": {
+            "source_case_sha256": "50f16032726d2cf26b364e85aa0519cc1962842747fd7b82656ba99a19181d29",
+            "slide_content_sha256": "876eba743f69e223dd7dd46ddc5bd06afe2b61b6ac6064041f2c1a37dd016aff",
+            "render_sha256": "07 a 469 ba 723938 da 7604 c 8 f 90 b 2 a 0 dca 9829 b 67 de 8 d 2 e 285 e 4 bf 7 d 3 e 553 bbfbe",
+            "selector": "case worked-flow; objetos conforme label/propositions"
+          }
+        }
+      ],
+      "notes": [],
+      "render": {
+        "id": 22,
+        "path": "/tmp/eniac-objects-audit.Qfg 5 vT/slide-22.png",
+        "sha256": "07 a 469 ba 723938 da 7604 c 8 f 90 b 2 a 0 dca 9829 b 67 de 8 d 2 e 285 e 4 bf 7 d 3 e 553 bbfbe",
+        "receiptSha256": "07 a 469 ba 723938 da 7604 c 8 f 90 b 2 a 0 dca 9829 b 67 de 8 d 2 e 285 e 4 bf 7 d 3 e 553 bbfbe",
+        "inspected": true,
+        "fonts": [
+          {
+            "text": "O percurso completo do exemplo",
+            "px": 66,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "PVC para esgoto · 100 mm.",
+            "px": 26,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Classe",
+            "px": 24,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Grupo",
+            "px": 24,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Caderno",
+            "px": 24,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Família",
+            "px": 24,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Atributo",
+            "px": 24,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Recuperação",
+            "px": 24,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Seleção",
+            "px": 24,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Exemplo didático do mecanismo; não uma nova execução experimental. Rótulos de co",
+            "px": 18,
+            "family": "Inter, Arial, sans-serif"
+          }
+        ],
+        "overflow": [],
+        "inspection_scope": "Conteúdo/semântica dos objetos e legibilidade material no PNG 1600 × 900; não certificação de todos os tamanhos nem PDF."
+      },
+      "source_binding": {
+        "id": 22,
+        "kind": "worked-flow",
+        "sourceCaseSha256": "50f16032726d2cf26b364e85aa0519cc1962842747fd7b82656ba99a19181d29",
+        "contentSha256": "876eba743f69e223dd7dd46ddc5bd06afe2b61b6ac6064041f2c1a37dd016aff",
+        "sourceCaseByteLength": 675
+      }
+    },
+    {
+      "id": 23,
+      "title": "O comparador indexa descrições e metadados",
+      "kind": "indexing",
+      "script_locator": "## Slide 23 —",
+      "citations_visible": [],
+      "objects": [
+        {
+          "id": "S23-O1",
+          "label": "Documento→texto/metadados→índice",
+          "propositions": [
+            {
+              "id": "S23-O1-P1",
+              "text": "Cada serviço dá origem a um documento indexado.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            },
+            {
+              "id": "S23-O1-P2",
+              "text": "Descrição oficial é o texto; classe/grupo/caderno/componente/atributos/composição são contexto em metadados.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            },
+            {
+              "id": "S23-O1-P3",
+              "text": "O grafo serve como origem offline dos registros; a busca não reproduz o roteamento em etapas da proposta.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            }
+          ],
+          "definitions_before": [
+            {
+              "slide": 15,
+              "term": "Recorte do catálogo"
+            },
+            {
+              "slide": 17,
+              "term": "Roteamento da proposta"
+            }
+          ],
+          "evidence_ids": [
+            "article",
+            "baseline",
+            "qdrant"
+          ],
+          "checks": [
+            {
+              "criteria": [
+                "F06",
+                "O03",
+                "O06"
+              ],
+              "status": "PASS",
+              "reason": "Artigo 129–135 e leitura do adaptador de candidatos 98–120 sustentam a separação descrição/metadados; a chamada direta de recuperação e os dois modos são distinguíveis no código."
+            }
+          ],
+          "correction": null,
+          "source_binding": {
+            "source_case_sha256": "cd3ae3da045e9f3dfc3ce22efac64787d3f5946883b364e8218f8fe102546d90",
+            "slide_content_sha256": "f7935bd1c88093d97e9cb4618fef9d7fbd7706c64ae741f17318eef88cb6d8e6",
+            "render_sha256": "0485240 d 7 abd 3 d 0203 ae 7 f 1321430665 ecaa 158081 baa 0 c 71 d 234 ceaeb 2 c 4 b 57",
+            "selector": "case indexing; objetos conforme label/propositions"
+          }
+        }
+      ],
+      "notes": [],
+      "render": {
+        "id": 23,
+        "path": "/tmp/eniac-objects-audit.Qfg 5 vT/slide-23.png",
+        "sha256": "0485240 d 7 abd 3 d 0203 ae 7 f 1321430665 ecaa 158081 baa 0 c 71 d 234 ceaeb 2 c 4 b 57",
+        "receiptSha256": "0485240 d 7 abd 3 d 0203 ae 7 f 1321430665 ecaa 158081 baa 0 c 71 d 234 ceaeb 2 c 4 b 57",
+        "inspected": true,
+        "fonts": [
+          {
+            "text": "O comparador indexa descrições e metadados",
+            "px": 66,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Um serviço SINAPI → um documento indexado.",
+            "px": 30,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Descrição oficial",
+            "px": 30,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Descrição oficial → representação textual para busca.",
+            "px": 26,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Classe, grupo, caderno, componente, atributos e composição → metadados para a se",
+            "px": 26,
+            "family": "Inter, Arial, sans-serif"
+          }
+        ],
+        "overflow": [],
+        "inspection_scope": "Conteúdo/semântica dos objetos e legibilidade material no PNG 1600 × 900; não certificação de todos os tamanhos nem PDF."
+      },
+      "source_binding": {
+        "id": 23,
+        "kind": "indexing",
+        "sourceCaseSha256": "cd3ae3da045e9f3dfc3ce22efac64787d3f5946883b364e8218f8fe102546d90",
+        "contentSha256": "f7935bd1c88093d97e9cb4618fef9d7fbd7706c64ae741f17318eef88cb6d8e6",
+        "sourceCaseByteLength": 543
+      }
+    },
+    {
+      "id": 24,
+      "title": "Busca densa e busca lexical",
+      "kind": "representations",
+      "script_locator": "## Slide 24 —",
+      "citations_visible": [
+        "Qwen3-Embedding",
+        "FastEmbed 0.8.0"
+      ],
+      "objects": [
+        {
+          "id": "S24-O1",
+          "label": "Cartão denso e vetores estipulados",
+          "propositions": [
+            {
+              "id": "S24-O1-P1",
+              "text": "O codificador denso é qwen3-embedding:0.6b; vetores representacionais podem ser comparados por cosseno.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            },
+            {
+              "id": "S24-O1-P2",
+              "text": "u=(1,0), v=(0.8,0.6) são vetores sintéticos, não saída do codificador.",
+              "origin": "ILLUSTRATIVE_OR_OWN"
+            },
+            {
+              "id": "S24-O1-P3",
+              "text": "O valor exibido 0.8 é matematicamente correto.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            }
+          ],
+          "definitions_before": [
+            {
+              "slide": 23,
+              "term": "Texto representado para busca"
+            }
+          ],
+          "evidence_ids": [
+            "qwen",
+            "qdrant",
+            "manning-cos"
+          ],
+          "checks": [
+            {
+              "criteria": [
+                "O03",
+                "O04"
+              ],
+              "status": "PASS",
+              "reason": "Recalculei produto interno e normas:0.8/(1 × 1)=0.8. A figura rotula 'estipulados' e 'não é saída do codificador'."
+            },
+            {
+              "criteria": [
+                "F12",
+                "F16",
+                "S02",
+                "C02"
+              ],
+              "status": "FAIL",
+              "reason": "O objeto mostra o resultado do cosseno sem definir a operação nem o papel de u/v. A fórmula e a conta são públicas e acessíveis; a marca do codificador não supre essa etapa."
+            }
+          ],
+          "correction": "Inserir fórmula/definições e cálculo curto em corrections.S 24; identificar u como consulta e v como descrição documental no exemplo apenas ilustrativo.",
+          "source_binding": {
+            "source_case_sha256": "080b83b8d09683921c14309c8e4965e30ec03a675780390cafb27bd7d2025c23",
+            "slide_content_sha256": "c53cd0afec1cb4857bd0eb952c94e99b51dbd22360fbdf289754e788f603991b",
+            "render_sha256": "6 d 023 b 33058 d 7 ad 29 cda 461 eaba 32 acf 496 e 23568 f 252259 e 7 e 293534 d 4 ed 10 a",
+            "selector": "case representations; objetos conforme label/propositions"
+          }
+        },
+        {
+          "id": "S24-O2",
+          "label": "Vocabulário e pares índices/valores",
+          "propositions": [
+            {
+              "id": "S24-O2-P1",
+              "text": "Vocabulário didático ordenado [tubo, pvc,100,75]; 'tubo pvc 100' tem frequências[1,1,1,0].",
+              "origin": "ILLUSTRATIVE_OR_OWN"
+            },
+            {
+              "id": "S24-O2-P2",
+              "text": "Armazenar somente entradas presentes dá índices[0,1,2] e valores[1,1,1].",
+              "origin": "EXAMINED_IN_CONTEXT"
+            },
+            {
+              "id": "S24-O2-P3",
+              "text": "Esses valores são frequências simples, explicitamente não pesos BM25.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            }
+          ],
+          "definitions_before": [
+            {
+              "slide": 23,
+              "term": "Texto indexado e consulta"
+            }
+          ],
+          "evidence_ids": [
+            "fastembed"
+          ],
+          "checks": [
+            {
+              "criteria": [
+                "O03",
+                "O04"
+              ],
+              "status": "PASS",
+              "reason": "A indexação 0-based da pequena lista e as três contagens estão corretas; a legenda não transforma o exemplo em saída real."
+            },
+            {
+              "criteria": [
+                "F12",
+                "O02"
+              ],
+              "status": "FAIL",
+              "reason": "A ligação entre vocabulário completo e posições omitidas está implícita: o zero de '75' não é mostrado nem 'esparsa' é definido como a representação das entradas presentes."
+            }
+          ],
+          "correction": "Acrescentar a forma completa(1,1,1,0)→índices[0,1,2], valores[1,1,1]; manter a ressalva de frequência simples.",
+          "source_binding": {
+            "source_case_sha256": "080b83b8d09683921c14309c8e4965e30ec03a675780390cafb27bd7d2025c23",
+            "slide_content_sha256": "c53cd0afec1cb4857bd0eb952c94e99b51dbd22360fbdf289754e788f603991b",
+            "render_sha256": "6 d 023 b 33058 d 7 ad 29 cda 461 eaba 32 acf 496 e 23568 f 252259 e 7 e 293534 d 4 ed 10 a",
+            "selector": "case representations; objetos conforme label/propositions"
+          }
+        },
+        {
+          "id": "S24-O3",
+          "label": "Identificação Qdrant/bm25 e ressalva histórica",
+          "propositions": [
+            {
+              "id": "S24-O3-P1",
+              "text": "O modelo lexical passa pela dependência FastEmbed; código e documentação 0.8.0 distinguem pesos documentais de pesos unitários da consulta.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            },
+            {
+              "id": "S24-O3-P2",
+              "text": "Não há prova da configuração histórica completa do servidor; o construtor local de SparseVectorParams não declara modificador de frequência inversa de documentos.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            }
+          ],
+          "definitions_before": [
+            {
+              "slide": 23,
+              "term": "Índice híbrido e texto/metadados"
+            }
+          ],
+          "evidence_ids": [
+            "fastembed",
+            "qdrant"
+          ],
+          "checks": [
+            {
+              "criteria": [
+                "F06",
+                "F17"
+              ],
+              "status": "PASS",
+              "reason": "A incerteza histórica é explicitamente mantida, e o arquivo local cria SparseVectorParams apenas com index."
+            },
+            {
+              "criteria": [
+                "F12",
+                "F16",
+                "S02",
+                "C02"
+              ],
+              "status": "FAIL",
+              "reason": "A fala apenas nomeia frequência e comprimento; não explica saturação, normalização de comprimento nem consulta/documento. O mecanismo público disponível em _term_frequency e query_embed continua insuficientemente reconstruível."
+            }
+          ],
+          "correction": "Usar a parcela documental e a explicação pronta em corrections.S 24; não atribuir parâmetros default ou fator do servidor à configuração histórica.",
+          "source_binding": {
+            "source_case_sha256": "080b83b8d09683921c14309c8e4965e30ec03a675780390cafb27bd7d2025c23",
+            "slide_content_sha256": "c53cd0afec1cb4857bd0eb952c94e99b51dbd22360fbdf289754e788f603991b",
+            "render_sha256": "6 d 023 b 33058 d 7 ad 29 cda 461 eaba 32 acf 496 e 23568 f 252259 e 7 e 293534 d 4 ed 10 a",
+            "selector": "case representations; objetos conforme label/propositions"
+          }
+        }
+      ],
+      "notes": [],
+      "render": {
+        "id": 24,
+        "path": "/tmp/eniac-objects-audit.Qfg 5 vT/slide-24.png",
+        "sha256": "6 d 023 b 33058 d 7 ad 29 cda 461 eaba 32 acf 496 e 23568 f 252259 e 7 e 293534 d 4 ed 10 a",
+        "receiptSha256": "6 d 023 b 33058 d 7 ad 29 cda 461 eaba 32 acf 496 e 23568 f 252259 e 7 e 293534 d 4 ed 10 a",
+        "inspected": true,
+        "fonts": [
+          {
+            "text": "Busca densa e busca lexical",
+            "px": 66,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Texto → representação → similaridade",
+            "px": 29,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Densa: texto → vetor numérico → similaridade [Qwen3-Embedding].",
+            "px": 24,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "u = (1; 0)v = (0,8; 0,6)",
+            "px": 27,
+            "family": "\"JetBrains Mono Variable\", monospace"
+          },
+          {
+            "text": "Exemplo numérico sintético; não é saída do codificador.",
+            "px": 18,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Codificador denso: qwen3-embedding:0.6b.",
+            "px": 24,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Termos → índices e pesos",
+            "px": 29,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Lexical: termos → índices e pesos → coincidências ponderadas [FastEmbed 0.8.0].",
+            "px": 24,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "tubo · pvc · 100 · 75",
+            "px": 24,
+            "family": "\"JetBrains Mono Variable\", monospace"
+          },
+          {
+            "text": "[0, 1, 2]",
+            "px": 24,
+            "family": "\"JetBrains Mono Variable\", monospace"
+          },
+          {
+            "text": "[1, 1, 1]",
+            "px": 24,
+            "family": "\"JetBrains Mono Variable\", monospace"
+          },
+          {
+            "text": "Frequências sintéticas de “tubo pvc 100”; não pesos BM25.",
+            "px": 18,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Recuperador esparso: Qdrant/bm25, via FastEmbed.",
+            "px": 24,
+            "family": "Inter, Arial, sans-serif"
+          }
+        ],
+        "overflow": [],
+        "inspection_scope": "Conteúdo/semântica dos objetos e legibilidade material no PNG 1600 × 900; não certificação de todos os tamanhos nem PDF."
+      },
+      "source_binding": {
+        "id": 24,
+        "kind": "representations",
+        "sourceCaseSha256": "080b83b8d09683921c14309c8e4965e30ec03a675780390cafb27bd7d2025c23",
+        "contentSha256": "c53cd0afec1cb4857bd0eb952c94e99b51dbd22360fbdf289754e788f603991b",
+        "sourceCaseByteLength": 1041
+      }
+    },
+    {
+      "id": 25,
+      "title": "Combinar posições, depois desambiguar",
+      "kind": "fusion",
+      "script_locator": "## Slide 25 —",
+      "citations_visible": [
+        "Cormack et al., 2009"
+      ],
+      "objects": [
+        {
+          "id": "S25-O1",
+          "label": "Duas listas e fórmula RRF",
+          "propositions": [
+            {
+              "id": "S25-O1-P1",
+              "text": "Listas didáticas A, B, C e B, C, A têm posições desde 1.",
+              "origin": "ILLUSTRATIVE_OR_OWN"
+            },
+            {
+              "id": "S25-O1-P2",
+              "text": "Com c 60 didático, RRF soma 1/(c+posição) nas duas listas.",
+              "origin": "ILLUSTRATIVE_OR_OWN"
+            },
+            {
+              "id": "S25-O1-P3",
+              "text": "As contribuições resultam em B>A>C; não é soma de cosseno com escore lexical.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            }
+          ],
+          "definitions_before": [
+            {
+              "slide": 24,
+              "term": "Dois recuperadores"
+            },
+            {
+              "slide": 23,
+              "term": "Documentos que podem ocupar as listas"
+            }
+          ],
+          "evidence_ids": [
+            "rrf"
+          ],
+          "checks": [
+            {
+              "criteria": [
+                "F07",
+                "O02",
+                "O04",
+                "O07"
+              ],
+              "status": "PASS",
+              "reason": "A fonte Cormack define soma sobre rankings. Recalculei B=.03252247488101534, A=.032266458495966696, C=.03200204813108039; arredondamentos e ordem exibidos conferem. A constante é declarada didática, sem vínculo histórico."
+            }
+          ],
+          "correction": "Melhoria opcional: escrever RRF(x)=Σ_lista 1/(60+posição_lista(x)) e uma expansão numérica de B, mantendo o espaço disponível.",
+          "source_binding": {
+            "source_case_sha256": "f3d6935af9778a5a072c1003e2c3418766f1caa532e63d3a810cffe05f3273f9",
+            "slide_content_sha256": "036cdd410e7052397fe9caa6d82d42e3f14b2f6ef6cd5837435cb6de710ecc77",
+            "render_sha256": "b 31 e 9 ba 8 a 46 cd 9162970 f 3 a 75 cd 2 d 6 b 73 ffccb 494 dbc 90 f 5 bcb 90911 e 0 d 6 b 682",
+            "selector": "case fusion; objetos conforme label/propositions"
+          }
+        },
+        {
+          "id": "S25-O2",
+          "label": "Fusão→deduplicação→até k→seleção",
+          "propositions": [
+            {
+              "id": "S25-O2-P1",
+              "text": "A integração delega fusão RRF ao Qdrant via LangChain.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            },
+            {
+              "id": "S25-O2-P2",
+              "text": "O invólucro procura 2 k resultados quando deduplica, conserva a primeira ocorrência por código e termina em k únicos.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            },
+            {
+              "id": "S25-O2-P3",
+              "text": "A fusão precede a seleção final pelo modelo.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            }
+          ],
+          "definitions_before": [
+            {
+              "slide": 21,
+              "term": "Seleção e pós-controles"
+            },
+            {
+              "slide": 24,
+              "term": "Duas representações"
+            }
+          ],
+          "evidence_ids": [
+            "langchain",
+            "qdrant",
+            "baseline"
+          ],
+          "checks": [
+            {
+              "criteria": [
+                "F06",
+                "O06"
+              ],
+              "status": "PASS",
+              "reason": "ModoHYBRID usa dois prefetches e Fusion.RRF na dependência inspecionada; search 350–398 e deduplicate_documents 54–89 mostram fetch 2 k/dedup/corte. Não é confirmação de versão histórica do servidor."
+            }
+          ],
+          "correction": null,
+          "source_binding": {
+            "source_case_sha256": "f3d6935af9778a5a072c1003e2c3418766f1caa532e63d3a810cffe05f3273f9",
+            "slide_content_sha256": "036cdd410e7052397fe9caa6d82d42e3f14b2f6ef6cd5837435cb6de710ecc77",
+            "render_sha256": "b 31 e 9 ba 8 a 46 cd 9162970 f 3 a 75 cd 2 d 6 b 73 ffccb 494 dbc 90 f 5 bcb 90911 e 0 d 6 b 682",
+            "selector": "case fusion; objetos conforme label/propositions"
+          }
+        }
+      ],
+      "notes": [],
+      "render": {
+        "id": 25,
+        "path": "/tmp/eniac-objects-audit.Qfg 5 vT/slide-25.png",
+        "sha256": "b 31 e 9 ba 8 a 46 cd 9162970 f 3 a 75 cd 2 d 6 b 73 ffccb 494 dbc 90 f 5 bcb 90911 e 0 d 6 b 682",
+        "receiptSha256": "b 31 e 9 ba 8 a 46 cd 9162970 f 3 a 75 cd 2 d 6 b 73 ffccb 494 dbc 90 f 5 bcb 90911 e 0 d 6 b 682",
+        "inspected": true,
+        "fonts": [
+          {
+            "text": "Combinar posições, depois desambiguar",
+            "px": 66,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Densa",
+            "px": 30,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Lexical",
+            "px": 30,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Σ 1 / (c + posição)",
+            "px": 28,
+            "family": "\"JetBrains Mono Variable\", monospace"
+          },
+          {
+            "text": "c = 60 · posições desde 1",
+            "px": 24,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Lista fundida",
+            "px": 30,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "RRF soma contribuições inversamente relacionadas à posição em cada lista [Cormac",
+            "px": 28,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Não somamos diretamente cosseno e pontuação lexical. Pontuações do exemplo: B ≈ ",
+            "px": 18,
+            "family": "Inter, Arial, sans-serif"
+          }
+        ],
+        "overflow": [],
+        "inspection_scope": "Conteúdo/semântica dos objetos e legibilidade material no PNG 1600 × 900; não certificação de todos os tamanhos nem PDF."
+      },
+      "source_binding": {
+        "id": 25,
+        "kind": "fusion",
+        "sourceCaseSha256": "f3d6935af9778a5a072c1003e2c3418766f1caa532e63d3a810cffe05f3273f9",
+        "contentSha256": "036cdd410e7052397fe9caa6d82d42e3f14b2f6ef6cd5837435cb6de710ecc77",
+        "sourceCaseByteLength": 958
+      }
+    },
+    {
+      "id": 26,
+      "title": "Das planilhas ao benchmark",
+      "kind": "dataset",
+      "script_locator": "## Slide 26 —",
+      "citations_visible": [],
+      "objects": [
+        {
+          "id": "S26-O1",
+          "label": "Ilustrações e nomes dos três projetos",
+          "propositions": [
+            {
+              "id": "S26-O1-P1",
+              "text": "Três ícones esquemáticos de edificação acompanham os nomes UBS, creche, CEU; não são plantas reais nem medições de geometria.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            }
+          ],
+          "definitions_before": [
+            {
+              "slide": 3,
+              "term": "Projeto e orçamento"
+            }
+          ],
+          "evidence_ids": [
+            "article"
+          ],
+          "checks": [
+            {
+              "criteria": [
+                "O01",
+                "O03"
+              ],
+              "status": "PASS",
+              "reason": "Os nomes correspondem ao conjunto do artigo. O mesmo desenho genérico é empregado, sem apresentar escala, planta ou dado observado."
+            }
+          ],
+          "correction": "Melhoria opcional: legenda 'Ilustrações esquemáticas dos tipos de equipamento; não representam os projetos reais'.",
+          "source_binding": {
+            "source_case_sha256": "0b04600dc078632c0749e64402d57e183257feca9f997215655d39847827227a",
+            "slide_content_sha256": "22d4f4906963eeaff7a19ae1fcec7e2347b57aa64315cea032d837621a5aedf9",
+            "render_sha256": "f 14 e 17 df 632 a 391 aad 29 c 8 f 6 e 7 b 299 eed 4 be 9 d 7755853 b 0 cbec 645 b 37 fc 2 c 4 d 8",
+            "selector": "case dataset; objetos conforme label/propositions"
+          }
+        },
+        {
+          "id": "S26-O2",
+          "label": "Contagens e setas 7→813→683→354",
+          "propositions": [
+            {
+              "id": "S26-O2-P1",
+              "text": "Sete fontes geraram 813 descrições; consolidação de duplicatas exatas gerou 683 descrições únicas.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            },
+            {
+              "id": "S26-O2-P2",
+              "text": "O benchmark tem 354 entradas com referência não vazia e 332 códigos-alvo distintos.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            },
+            {
+              "id": "S26-O2-P3",
+              "text": "Os excluídos não são automaticamente negativos corretamente rejeitados.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            }
+          ],
+          "definitions_before": [
+            {
+              "slide": 16,
+              "term": "Linha de planilha/descrição"
+            }
+          ],
+          "evidence_ids": [
+            "article"
+          ],
+          "checks": [
+            {
+              "criteria": [
+                "F09",
+                "O03",
+                "O04"
+              ],
+              "status": "PASS",
+              "reason": "Artigo 116–118 sustenta 7/813/683/354/332; recontagem direta do gold atual confirmou 683 entradas,354 elegíveis,332 códigos. Não reconstruí nesta rodada a extração original das 813 ocorrências."
+            }
+          ],
+          "correction": null,
+          "source_binding": {
+            "source_case_sha256": "0b04600dc078632c0749e64402d57e183257feca9f997215655d39847827227a",
+            "slide_content_sha256": "22d4f4906963eeaff7a19ae1fcec7e2347b57aa64315cea032d837621a5aedf9",
+            "render_sha256": "f 14 e 17 df 632 a 391 aad 29 c 8 f 6 e 7 b 299 eed 4 be 9 d 7755853 b 0 cbec 645 b 37 fc 2 c 4 d 8",
+            "selector": "case dataset; objetos conforme label/propositions"
+          }
+        }
+      ],
+      "notes": [],
+      "render": {
+        "id": 26,
+        "path": "/tmp/eniac-objects-audit.Qfg 5 vT/slide-26.png",
+        "sha256": "f 14 e 17 df 632 a 391 aad 29 c 8 f 6 e 7 b 299 eed 4 be 9 d 7755853 b 0 cbec 645 b 37 fc 2 c 4 d 8",
+        "receiptSha256": "f 14 e 17 df 632 a 391 aad 29 c 8 f 6 e 7 b 299 eed 4 be 9 d 7755853 b 0 cbec 645 b 37 fc 2 c 4 d 8",
+        "inspected": true,
+        "fonts": [
+          {
+            "text": "Das planilhas ao benchmark",
+            "px": 66,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Recorte de avaliação → 354 descrições com referência não vazia. Duplicatas exata",
+            "px": 18,
+            "family": "Inter, Arial, sans-serif"
+          }
+        ],
+        "overflow": [],
+        "inspection_scope": "Conteúdo/semântica dos objetos e legibilidade material no PNG 1600 × 900; não certificação de todos os tamanhos nem PDF."
+      },
+      "source_binding": {
+        "id": 26,
+        "kind": "dataset",
+        "sourceCaseSha256": "0b04600dc078632c0749e64402d57e183257feca9f997215655d39847827227a",
+        "contentSha256": "22d4f4906963eeaff7a19ae1fcec7e2347b57aa64315cea032d837621a5aedf9",
+        "sourceCaseByteLength": 659
+      }
+    },
+    {
+      "id": 27,
+      "title": "A referência é um conjunto de códigos aceitáveis",
+      "kind": "gold",
+      "script_locator": "## Slide 27 —",
+      "citations_visible": [],
+      "objects": [
+        {
+          "id": "S27-O1",
+          "label": "Sugestões→conferência técnica→conjunto aceitável",
+          "propositions": [
+            {
+              "id": "S27-O1-P1",
+              "text": "Sugestões de IA serviram como auxílio, e o autor, engenheiro civil, declarou conferir grafo e documentos SINAPI.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            },
+            {
+              "id": "S27-O1-P2",
+              "text": "A referência anotada não é saída automática do sistema.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            },
+            {
+              "id": "S27-O1-P3",
+              "text": "Não foi documentada segunda anotação independente.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            }
+          ],
+          "definitions_before": [
+            {
+              "slide": 5,
+              "term": "Alternativas de um tubo"
+            },
+            {
+              "slide": 26,
+              "term": "População avaliada"
+            }
+          ],
+          "evidence_ids": [
+            "author1",
+            "author2",
+            "article"
+          ],
+          "checks": [
+            {
+              "criteria": [
+                "F06",
+                "F17",
+                "F20",
+                "O03"
+              ],
+              "status": "PASS",
+              "reason": "Abri os dois relatos autorais: 'ia sugeria e eu conferia' e resposta 'tudo' à pergunta grafo/documentos. O limite 'não documentada' não é convertido em prova de inexistência."
+            }
+          ],
+          "correction": null,
+          "source_binding": {
+            "source_case_sha256": "45722473bbeb4df4b14770eb360627e994045dfa3c078fde524a96ac9a4ab6d6",
+            "slide_content_sha256": "0e080ad226fb6414176725facec09aec41aaa959b0970d528b7b5f44c2f8c953",
+            "render_sha256": "776 cee 68 d 6255 b 98 a 9 d 723 ab 3 f 7315 c 26 b 7 e 5 d 03 bd 1 b 669 cfb 717 c 987 a 2 b 68 f 5",
+            "selector": "case gold; objetos conforme label/propositions"
+          }
+        },
+        {
+          "id": "S27-O2",
+          "label": "Conjunto{89714,89800,89848}",
+          "propositions": [
+            {
+              "id": "S27-O2-P1",
+              "text": "O conjunto é ilustrativo das alternativas já explicadas; não regra universal nem prova de que toda etapa intermediária do gold real tem múltiplas opções.",
+              "origin": "ILLUSTRATIVE_OR_OWN"
+            }
+          ],
+          "definitions_before": [
+            {
+              "slide": 5,
+              "term": "Três condições e seus códigos"
+            },
+            {
+              "slide": 22,
+              "term": "Caráter didático"
+            }
+          ],
+          "evidence_ids": [
+            "caixa89714",
+            "caixa89800",
+            "caixa89848",
+            "article"
+          ],
+          "checks": [
+            {
+              "criteria": [
+                "F05",
+                "O03",
+                "O07"
+              ],
+              "status": "PASS",
+              "reason": "A legenda 'Alternativas do exemplo; não regra para toda entrada' impede generalização indevida; os três cabeçalhos primários foram conferidos."
+            }
+          ],
+          "correction": null,
+          "source_binding": {
+            "source_case_sha256": "45722473bbeb4df4b14770eb360627e994045dfa3c078fde524a96ac9a4ab6d6",
+            "slide_content_sha256": "0e080ad226fb6414176725facec09aec41aaa959b0970d528b7b5f44c2f8c953",
+            "render_sha256": "776 cee 68 d 6255 b 98 a 9 d 723 ab 3 f 7315 c 26 b 7 e 5 d 03 bd 1 b 669 cfb 717 c 987 a 2 b 68 f 5",
+            "selector": "case gold; objetos conforme label/propositions"
+          }
+        }
+      ],
+      "notes": [],
+      "render": {
+        "id": 27,
+        "path": "/tmp/eniac-objects-audit.Qfg 5 vT/slide-27.png",
+        "sha256": "776 cee 68 d 6255 b 98 a 9 d 723 ab 3 f 7315 c 26 b 7 e 5 d 03 bd 1 b 669 cfb 717 c 987 a 2 b 68 f 5",
+        "receiptSha256": "776 cee 68 d 6255 b 98 a 9 d 723 ab 3 f 7315 c 26 b 7 e 5 d 03 bd 1 b 669 cfb 717 c 987 a 2 b 68 f 5",
+        "inspected": true,
+        "fonts": [
+          {
+            "text": "A referência é um conjunto de códigos aceitáveis",
+            "px": 66,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Sugestões automáticas",
+            "px": 30,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Auxílio de consulta",
+            "px": 26,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Conferência técnica",
+            "px": 30,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Autor · engenheiro civilGrafo + documentos SINAPI",
+            "px": 26,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Conjunto aceitável",
+            "px": 30,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Alternativas do exemplo; não regra para toda entrada.",
+            "px": 26,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Uma descrição pode admitir vários caminhos e códigos compatíveis.",
+            "px": 28,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Sem segundo anotador independente documentado.",
+            "px": 18,
+            "family": "Inter, Arial, sans-serif"
+          }
+        ],
+        "overflow": [],
+        "inspection_scope": "Conteúdo/semântica dos objetos e legibilidade material no PNG 1600 × 900; não certificação de todos os tamanhos nem PDF."
+      },
+      "source_binding": {
+        "id": 27,
+        "kind": "gold",
+        "sourceCaseSha256": "45722473bbeb4df4b14770eb360627e994045dfa3c078fde524a96ac9a4ab6d6",
+        "contentSha256": "0e080ad226fb6414176725facec09aec41aaa959b0970d528b7b5f44c2f8c953",
+        "sourceCaseByteLength": 626
+      }
+    },
+    {
+      "id": 28,
+      "title": "O protocolo distingue k de K",
+      "kind": "protocol",
+      "script_locator": "## Slide 28 —",
+      "citations_visible": [],
+      "objects": [
+        {
+          "id": "S28-O1",
+          "label": "Quatro cartões 2 estratégias/2 modelos/k/K",
+          "propositions": [
+            {
+              "id": "S28-O1-P1",
+              "text": "k 5/10/15 limita candidatos; K 3 limita saídas finais.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            },
+            {
+              "id": "S28-O1-P2",
+              "text": "O desenho compreende 12 condições, não 12 repetições independentes.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            },
+            {
+              "id": "S28-O1-P3",
+              "text": "Temperatura 0 e reuso do prefixo são características registradas; não garantias semânticas.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            }
+          ],
+          "definitions_before": [
+            {
+              "slide": 21,
+              "term": "Recepção e seleção"
+            },
+            {
+              "slide": 25,
+              "term": "Corte da lista"
+            }
+          ],
+          "evidence_ids": [
+            "article",
+            "pipeline"
+          ],
+          "checks": [
+            {
+              "criteria": [
+                "F09",
+                "O02",
+                "O03"
+              ],
+              "status": "PASS",
+              "reason": "Artigo 140–146 e leitura de variantes 3320–3401 distinguem parâmetros e prefixo. As doze condições reabertas têm 354 registros cada."
+            }
+          ],
+          "correction": null,
+          "source_binding": {
+            "source_case_sha256": "6a0d2cdbeee1811df39bbf78ecbb369782d3bb4946a4f3fcd39da4d8466e9992",
+            "slide_content_sha256": "ba2c7bab63d3c0ec73fd682b74e983948e20b8b96e328ee0c4181ccbeca4b64c",
+            "render_sha256": "1 c 29 ca 8 cca 9 f 983 ced 3 efb 4 caf 921 f 486490652 c 8915 b 227 baafd 3 cd 4688 f 299",
+            "selector": "case protocol; objetos conforme label/propositions"
+          }
+        },
+        {
+          "id": "S28-O2",
+          "label": "Caption adicional 'mesmo ... protocolo final'",
+          "propositions": [
+            {
+              "id": "S28-O2-P1",
+              "text": "O caption adiciona equivalência de protocolo final, embora os métodos tenham controles pós-resposta diferentes.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            }
+          ],
+          "definitions_before": [
+            {
+              "slide": 21,
+              "term": "Proposta corta quantidade; híbrido verifica pertencimento e deduplica"
+            }
+          ],
+          "evidence_ids": [
+            "pipeline",
+            "baseline"
+          ],
+          "checks": [
+            {
+              "criteria": [
+                "F10",
+                "O06",
+                "C01",
+                "C03"
+              ],
+              "status": "FAIL",
+              "reason": "A formulação pode ser entendida como identidade operacional, apagando a diferença material do slide 21. _coerce_disambiguation_result corta a lista; _selected_candidates também valida código/deduplica."
+            }
+          ],
+          "correction": "Substituir pela frase exata em corrections.S 28, que conserva limite/núcleo de instruções comuns e explicita os controles diferentes.",
+          "source_binding": {
+            "source_case_sha256": "6a0d2cdbeee1811df39bbf78ecbb369782d3bb4946a4f3fcd39da4d8466e9992",
+            "slide_content_sha256": "ba2c7bab63d3c0ec73fd682b74e983948e20b8b96e328ee0c4181ccbeca4b64c",
+            "render_sha256": "1 c 29 ca 8 cca 9 f 983 ced 3 efb 4 caf 921 f 486490652 c 8915 b 227 baafd 3 cd 4688 f 299",
+            "selector": "case protocol; objetos conforme label/propositions"
+          }
+        }
+      ],
+      "notes": [],
+      "render": {
+        "id": 28,
+        "path": "/tmp/eniac-objects-audit.Qfg 5 vT/slide-28.png",
+        "sha256": "1 c 29 ca 8 cca 9 f 983 ced 3 efb 4 caf 921 f 486490652 c 8915 b 227 baafd 3 cd 4688 f 299",
+        "receiptSha256": "1 c 29 ca 8 cca 9 f 983 ced 3 efb 4 caf 921 f 486490652 c 8915 b 227 baafd 3 cd 4688 f 299",
+        "inspected": true,
+        "fonts": [
+          {
+            "text": "O protocolo distingue k de K",
+            "px": 66,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Grafo + modeloHíbrido + modelo",
+            "px": 26,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "GPT-5.4 nanoGemini 3.1 Flash Lite",
+            "px": 26,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "5 · 10 · 15",
+            "px": 26,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "até 3",
+            "px": 26,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Etapas anteriores à recuperação são reutilizadas entre valores de k.",
+            "px": 28,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Mesmas entradas, universo de serviços e protocolo final; comparação de implement",
+            "px": 18,
+            "family": "Inter, Arial, sans-serif"
+          }
+        ],
+        "overflow": [],
+        "inspection_scope": "Conteúdo/semântica dos objetos e legibilidade material no PNG 1600 × 900; não certificação de todos os tamanhos nem PDF."
+      },
+      "source_binding": {
+        "id": 28,
+        "kind": "protocol",
+        "sourceCaseSha256": "6a0d2cdbeee1811df39bbf78ecbb369782d3bb4946a4f3fcd39da4d8466e9992",
+        "contentSha256": "ba2c7bab63d3c0ec73fd682b74e983948e20b8b96e328ee0c4181ccbeca4b64c",
+        "sourceCaseByteLength": 734
+      }
+    },
+    {
+      "id": 29,
+      "title": "Recuperar um alvo não é o mesmo que selecioná-lo",
+      "kind": "metrics",
+      "script_locator": "## Slide 29 —",
+      "citations_visible": [],
+      "objects": [
+        {
+          "id": "S29-O1",
+          "label": "ReferênciaA→candidatosABC→saídaB",
+          "propositions": [
+            {
+              "id": "S29-O1-P1",
+              "text": "No exemplo sintético há alvo nos candidatos mas não na saída.",
+              "origin": "ILLUSTRATIVE_OR_OWN"
+            },
+            {
+              "id": "S29-O1-P2",
+              "text": "Candidate Recall é presença de ao menos um código aceitável, não fração de todos os alvos.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            },
+            {
+              "id": "S29-O1-P3",
+              "text": "Hit@3 aceita ao menos um código compatível entre até três, não todas as saídas corretas.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            }
+          ],
+          "definitions_before": [
+            {
+              "slide": 27,
+              "term": "Conjunto de referência"
+            },
+            {
+              "slide": 28,
+              "term": "k/K"
+            }
+          ],
+          "evidence_ids": [
+            "article",
+            "evaluator"
+          ],
+          "checks": [
+            {
+              "criteria": [
+                "F19",
+                "O02",
+                "O03",
+                "O04"
+              ],
+              "status": "PASS",
+              "reason": "evaluate_single separa conjuntos de códigos candidatos e preditos; interseções no exemplo dão verdadeiro/falso. A notação e o caráter didático estão no objeto."
+            }
+          ],
+          "correction": null,
+          "source_binding": {
+            "source_case_sha256": "8d68e5f67ca3531fd7fe72e33adeec400d06086978c39302f76f2c53b7864a24",
+            "slide_content_sha256": "893918b6073cdee37e54cfdb92f0cd2a8950ece9e99ebd483e2df0bd8b7b0c59",
+            "render_sha256": "184 bda 0628 b 837 bf 0955 d 11 f 0 df 28771778618 f 7 c 8 c 02 d 92 a 8029 f 42 f 31 bab 51",
+            "selector": "case metrics; objetos conforme label/propositions"
+          }
+        }
+      ],
+      "notes": [],
+      "render": {
+        "id": 29,
+        "path": "/tmp/eniac-objects-audit.Qfg 5 vT/slide-29.png",
+        "sha256": "184 bda 0628 b 837 bf 0955 d 11 f 0 df 28771778618 f 7 c 8 c 02 d 92 a 8029 f 42 f 31 bab 51",
+        "receiptSha256": "184 bda 0628 b 837 bf 0955 d 11 f 0 df 28771778618 f 7 c 8 c 02 d 92 a 8029 f 42 f 31 bab 51",
+        "inspected": true,
+        "fonts": [
+          {
+            "text": "Recuperar um alvo não é o mesmo que selecioná-lo",
+            "px": 66,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Lista candidata",
+            "px": 30,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Candidate Recall: acerto",
+            "px": 26,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Saída final",
+            "px": 30,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Hit@3: erro",
+            "px": 26,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Candidate Recall@k: ao menos um código aceitável entre os candidatos.",
+            "px": 26,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Hit@3: ao menos um código aceitável entre as até três saídas finais.",
+            "px": 26,
+            "family": "Inter, Arial, sans-serif"
+          }
+        ],
+        "overflow": [],
+        "inspection_scope": "Conteúdo/semântica dos objetos e legibilidade material no PNG 1600 × 900; não certificação de todos os tamanhos nem PDF."
+      },
+      "source_binding": {
+        "id": 29,
+        "kind": "metrics",
+        "sourceCaseSha256": "8d68e5f67ca3531fd7fe72e33adeec400d06086978c39302f76f2c53b7864a24",
+        "contentSha256": "893918b6073cdee37e54cfdb92f0cd2a8950ece9e99ebd483e2df0bd8b7b0c59",
+        "sourceCaseByteLength": 659
+      }
+    },
+    {
+      "id": 30,
+      "title": "Precisão, revocação e F1 medem conjuntos de decisões",
+      "kind": "f1",
+      "script_locator": "## Slide 30 —",
+      "citations_visible": [
+        "Manning et al., 2008"
+      ],
+      "objects": [
+        {
+          "id": "S30-O1",
+          "label": "DefiniçõesP/R/F1",
+          "propositions": [
+            {
+              "id": "S30-O1-P1",
+              "text": "PrecisãoTP/(TP+FP), revocaçãoTP/(TP+FN), F1 média harmônica.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            },
+            {
+              "id": "S30-O1-P2",
+              "text": "A convenção local atribui zero a denominadores nulos e somaP+Rzero.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            }
+          ],
+          "definitions_before": [
+            {
+              "slide": 29,
+              "term": "Conjuntos de decisões e referência"
+            }
+          ],
+          "evidence_ids": [
+            "manning-prf",
+            "evaluator"
+          ],
+          "checks": [
+            {
+              "criteria": [
+                "F07",
+                "F12",
+                "F19",
+                "O04",
+                "O07"
+              ],
+              "status": "PASS",
+              "reason": "As equações 38,39,41 de Manning foram abertas; código 714–728 confirma a convenção, atribuída ao avaliador e não ao livro."
+            }
+          ],
+          "correction": null,
+          "source_binding": {
+            "source_case_sha256": "b0e4b7af03b55dea2a91713c06b7beac6c6083742218bc47f2508f0818310cbc",
+            "slide_content_sha256": "d07926ce075a4ea88b7a1d3c38ce87b34b4e73741b45698eda29a36c13c7d364",
+            "render_sha256": "afd 26111 e 7677 df 8 eec 9 b 0 ec 70507 a 86 cf 308 c 2467 eae 6100 aec 802 dc 3 e 93889",
+            "selector": "case f1; objetos conforme label/propositions"
+          }
+        },
+        {
+          "id": "S30-O2",
+          "label": "Paresdimensão/material e 50%",
+          "propositions": [
+            {
+              "id": "S30-O2-P1",
+              "text": "MaterialPVC coincide; dimensão 75 éFP e dimensão 100 éFN.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            },
+            {
+              "id": "S30-O2-P2",
+              "text": "TP 1, FP 1, FN 1 produzemP=.5, R=.5, F1=.5.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            },
+            {
+              "id": "S30-O2-P3",
+              "text": "Valores são sintéticos, não medida adicional do experimento.",
+              "origin": "ILLUSTRATIVE_OR_OWN"
+            }
+          ],
+          "definitions_before": [
+            {
+              "slide": 19,
+              "term": "Atributo–valor"
+            },
+            {
+              "slide": 27,
+              "term": "Esperado versus previsto"
+            }
+          ],
+          "evidence_ids": [
+            "evaluator"
+          ],
+          "checks": [
+            {
+              "criteria": [
+                "O03",
+                "O04"
+              ],
+              "status": "PASS",
+              "reason": "Recalculei o exemplo e confrontei o Counter por chave no avaliador. Rótulos 'sintético' estão em ambos os conjuntos."
+            }
+          ],
+          "correction": null,
+          "source_binding": {
+            "source_case_sha256": "b0e4b7af03b55dea2a91713c06b7beac6c6083742218bc47f2508f0818310cbc",
+            "slide_content_sha256": "d07926ce075a4ea88b7a1d3c38ce87b34b4e73741b45698eda29a36c13c7d364",
+            "render_sha256": "afd 26111 e 7677 df 8 eec 9 b 0 ec 70507 a 86 cf 308 c 2467 eae 6100 aec 802 dc 3 e 93889",
+            "selector": "case f1; objetos conforme label/propositions"
+          }
+        },
+        {
+          "id": "S30-O3",
+          "label": "Média por descrição",
+          "propositions": [
+            {
+              "id": "S30-O3-P1",
+              "text": "O F1 é calculado por descrição e depois recebe média dos elegíveis; não é F1 micro de todos os pares concatenados.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            }
+          ],
+          "definitions_before": [
+            {
+              "slide": 26,
+              "term": "Unidade: descrição"
+            }
+          ],
+          "evidence_ids": [
+            "evaluator"
+          ],
+          "checks": [
+            {
+              "criteria": [
+                "F09",
+                "F19",
+                "O04"
+              ],
+              "status": "PASS",
+              "reason": "O filtro 1011–1019 e _avg/agregação 1142–1163 usam média dos F1 individuais. A nova reexecução em 354 JSONs confirmou os dois n e médias."
+            }
+          ],
+          "correction": null,
+          "source_binding": {
+            "source_case_sha256": "b0e4b7af03b55dea2a91713c06b7beac6c6083742218bc47f2508f0818310cbc",
+            "slide_content_sha256": "d07926ce075a4ea88b7a1d3c38ce87b34b4e73741b45698eda29a36c13c7d364",
+            "render_sha256": "afd 26111 e 7677 df 8 eec 9 b 0 ec 70507 a 86 cf 308 c 2467 eae 6100 aec 802 dc 3 e 93889",
+            "selector": "case f1; objetos conforme label/propositions"
+          }
+        }
+      ],
+      "notes": [],
+      "render": {
+        "id": 30,
+        "path": "/tmp/eniac-objects-audit.Qfg 5 vT/slide-30.png",
+        "sha256": "afd 26111 e 7677 df 8 eec 9 b 0 ec 70507 a 86 cf 308 c 2467 eae 6100 aec 802 dc 3 e 93889",
+        "receiptSha256": "afd 26111 e 7677 df 8 eec 9 b 0 ec 70507 a 86 cf 308 c 2467 eae 6100 aec 802 dc 3 e 93889",
+        "inspected": true,
+        "fonts": [
+          {
+            "text": "Precisão, revocação e F1 medem conjuntos de decisões",
+            "px": 66,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Precisão = acertos previstos / total previsto; revocação = acertos previstos / t",
+            "px": 26,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "F1 = 2 × precisão × revocação / (precisão + revocação) [Manning et al., 2008].",
+            "px": 30,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Precisão · revocação · F1",
+            "px": 26,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Convenção do avaliador: denominadores nulos produzem zero; quando precisão + rev",
+            "px": 18,
+            "family": "Inter, Arial, sans-serif"
+          }
+        ],
+        "overflow": [],
+        "inspection_scope": "Conteúdo/semântica dos objetos e legibilidade material no PNG 1600 × 900; não certificação de todos os tamanhos nem PDF."
+      },
+      "source_binding": {
+        "id": 30,
+        "kind": "f1",
+        "sourceCaseSha256": "b0e4b7af03b55dea2a91713c06b7beac6c6083742218bc47f2508f0818310cbc",
+        "contentSha256": "d07926ce075a4ea88b7a1d3c38ce87b34b4e73741b45698eda29a36c13c7d364",
+        "sourceCaseByteLength": 971
+      }
+    },
+    {
+      "id": 31,
+      "title": "Hit@3 maior nos seis pares observados",
+      "kind": "hit-chart",
+      "script_locator": "## Slide 31 —",
+      "citations_visible": [],
+      "objects": [
+        {
+          "id": "S31-O1",
+          "label": "Barras e escala dos doze percentuais de Hit",
+          "propositions": [
+            {
+              "id": "S31-O1-P1",
+              "text": "Seis condições mostram maior Hit@3 da proposta em cada par.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            },
+            {
+              "id": "S31-O1-P2",
+              "text": "As barras têm origem zero e comprimento percentual/100 × 724; a escala de 0 a 100 é compartilhada.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            },
+            {
+              "id": "S31-O1-P3",
+              "text": "A legenda mantém proposta em teal e híbrido em azul.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            }
+          ],
+          "definitions_before": [
+            {
+              "slide": 28,
+              "term": "Condições k/K"
+            },
+            {
+              "slide": 29,
+              "term": "Hit@3"
+            }
+          ],
+          "evidence_ids": [
+            "article",
+            "evaluator"
+          ],
+          "checks": [
+            {
+              "criteria": [
+                "F09",
+                "F10",
+                "O03",
+                "O04",
+                "O05"
+              ],
+              "status": "PASS",
+              "reason": "Conferi os doze percentuais de Hit com o artigo e a nova contagem dos4.248JSONs. A fórmula SVG e a imagem31 foram inspecionadas: não identifiquei inversão de séries, base truncada ou sobreposição material."
+            }
+          ],
+          "correction": null,
+          "source_binding": {
+            "source_case_sha256": "f1c975faad6e192aa59b62cd57b46b88037873b9d364f3920b63844df830e176",
+            "slide_content_sha256": "4978420e845d8195c967709306f39c46e93dad0ee678665d05f05e8d87f93230",
+            "render_sha256": "bb 9 e 2 dd 1 cfc 5 bcc 579 f 9487 cc 18 b 033 e 8 cc 3 f 642 c 96851266 faed 7 f 3 bc 9 d 0 b 75",
+            "selector": "case hit-chart; objetos conforme label/propositions"
+          }
+        },
+        {
+          "id": "S31-O2",
+          "label": "Destaque 342/354 versus 292/354",
+          "propositions": [
+            {
+              "id": "S31-O2-P1",
+              "text": "96,61% versus 82,49%, diferença de 14,12 pontos percentuais.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            },
+            {
+              "id": "S31-O2-P2",
+              "text": "São sistemas completos no recorte avaliado; a comparação não isola o efeito causal da ontologia.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            }
+          ],
+          "definitions_before": [
+            {
+              "slide": 29,
+              "term": "Presença existencial"
+            }
+          ],
+          "evidence_ids": [
+            "article"
+          ],
+          "checks": [
+            {
+              "criteria": [
+                "F08",
+                "F09",
+                "O04"
+              ],
+              "status": "PASS",
+              "reason": "342/354 e292/354, multiplicados por100, arredondam aos percentuais mostrados; a diferença50/354×100 é14,1242937853pp. A ressalva causal é visível."
+            }
+          ],
+          "correction": null,
+          "source_binding": {
+            "source_case_sha256": "f1c975faad6e192aa59b62cd57b46b88037873b9d364f3920b63844df830e176",
+            "slide_content_sha256": "4978420e845d8195c967709306f39c46e93dad0ee678665d05f05e8d87f93230",
+            "render_sha256": "bb 9 e 2 dd 1 cfc 5 bcc 579 f 9487 cc 18 b 033 e 8 cc 3 f 642 c 96851266 faed 7 f 3 bc 9 d 0 b 75",
+            "selector": "case hit-chart; objetos conforme label/propositions"
+          }
+        }
+      ],
+      "notes": [],
+      "render": {
+        "id": 31,
+        "path": "/tmp/eniac-objects-audit.Qfg 5 vT/slide-31.png",
+        "sha256": "bb 9 e 2 dd 1 cfc 5 bcc 579 f 9487 cc 18 b 033 e 8 cc 3 f 642 c 96851266 faed 7 f 3 bc 9 d 0 b 75",
+        "receiptSha256": "bb 9 e 2 dd 1 cfc 5 bcc 579 f 9487 cc 18 b 033 e 8 cc 3 f 642 c 96851266 faed 7 f 3 bc 9 d 0 b 75",
+        "inspected": true,
+        "fonts": [
+          {
+            "text": "Hit@3 maior nos seis pares observados",
+            "px": 66,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "N = 354 descrições por condição",
+            "px": 30,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "0",
+            "px": 25,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "20",
+            "px": 25,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "40",
+            "px": 25,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "60",
+            "px": 25,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "80",
+            "px": 25,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "100",
+            "px": 25,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "GPT-5.4 nano",
+            "px": 29,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "k = 5",
+            "px": 26,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "86,72%",
+            "px": 25,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "61,86%",
+            "px": 25,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "k = 10",
+            "px": 26,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "87,85%",
+            "px": 25,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "71,47%",
+            "px": 25,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "k = 15",
+            "px": 26,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "87,85%",
+            "px": 25,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "77,12%",
+            "px": 25,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Gemini 3.1 Flash Lite",
+            "px": 29,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "k = 5",
+            "px": 26,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "95,20%",
+            "px": 25,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "62,43%",
+            "px": 25,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "k = 10",
+            "px": 26,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "96,33%",
+            "px": 25,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "72,60%",
+            "px": 25,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "k = 15",
+            "px": 26,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "96,61%",
+            "px": 25,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "82,49%",
+            "px": 25,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "342 / 354 · proposta",
+            "px": 22,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "292 / 354 · híbrido",
+            "px": 22,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Hit@3 (%) · escala de 0 a 100. Comparação descritiva de sistemas completos; não ",
+            "px": 18,
+            "family": "Inter, Arial, sans-serif"
+          }
+        ],
+        "overflow": [],
+        "inspection_scope": "Conteúdo/semântica dos objetos e legibilidade material no PNG 1600 × 900; não certificação de todos os tamanhos nem PDF."
+      },
+      "source_binding": {
+        "id": 31,
+        "kind": "hit-chart",
+        "sourceCaseSha256": "f1c975faad6e192aa59b62cd57b46b88037873b9d364f3920b63844df830e176",
+        "contentSha256": "4978420e845d8195c967709306f39c46e93dad0ee678665d05f05e8d87f93230",
+        "sourceCaseByteLength": 1021
+      }
+    },
+    {
+      "id": 32,
+      "title": "Disponibilidade de códigos aceitáveis na lista candidata",
+      "kind": "recall-chart",
+      "script_locator": "## Slide 32 —",
+      "citations_visible": [],
+      "objects": [
+        {
+          "id": "S32-O1",
+          "label": "Barras e escala dos doze percentuais de Candidate Recall",
+          "propositions": [
+            {
+              "id": "S32-O1-P1",
+              "text": "As seis condições de recuperação usam a mesma população 354 e escala de 0 a 100.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            },
+            {
+              "id": "S32-O1-P2",
+              "text": "O desfecho é presença de algum alvo, não recuperação de todos os alvos.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            }
+          ],
+          "definitions_before": [
+            {
+              "slide": 29,
+              "term": "Definição de CandidateRecall"
+            }
+          ],
+          "evidence_ids": [
+            "article",
+            "evaluator"
+          ],
+          "checks": [
+            {
+              "criteria": [
+                "F19",
+                "O03",
+                "O04"
+              ],
+              "status": "PASS",
+              "reason": "Os doze percentuais de Candidate Recall coincidem com artigo e contagem direta; a fórmula SVG usa as mesmas unidades."
+            },
+            {
+              "criteria": [
+                "O05"
+              ],
+              "status": "FAIL",
+              "reason": "Achado histórico: no primeiro PNG o caption encobria as marcações do eixo. Regressão visual posterior resolveu o defeito; ver regression.S32."
+            }
+          ],
+          "correction": "Histórico resolvido: título menor e ajuste de composição; nova imagem 32 foi aberta e os eixos/caption estão separados.",
+          "source_binding": {
+            "source_case_sha256": "f1c975faad6e192aa59b62cd57b46b88037873b9d364f3920b63844df830e176",
+            "slide_content_sha256": "9c03d311c1525f4e20f4f6fb84f2ce85b80469b8ecbde8a2a01ca9ea50ae202e",
+            "render_sha256": "545 e 5 f 62 faef 609240093 b 7 d 4 b 66 ece 8 ccf 3 af 09 a 91139 e 1 e 1 f 058388 d 3 df 820",
+            "selector": "case recall-chart; objetos conforme label/propositions"
+          }
+        },
+        {
+          "id": "S32-O2",
+          "label": "345/354 versus 294/354 e diferença de 3 casos",
+          "propositions": [
+            {
+              "id": "S32-O2-P1",
+              "text": "Na proposta,345 casos têm alvo candidato e 342 têm acerto final.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            },
+            {
+              "id": "S32-O2-P2",
+              "text": "A diferença de 3 casos exige examinar interseções e respeitar pertencimento à lista; não prova motivo interno da seleção.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            }
+          ],
+          "definitions_before": [
+            {
+              "slide": 21,
+              "term": "Limite do controle de pertencimento"
+            },
+            {
+              "slide": 29,
+              "term": "Recuperação versus seleção"
+            }
+          ],
+          "evidence_ids": [
+            "article",
+            "evaluator"
+          ],
+          "checks": [
+            {
+              "criteria": [
+                "F09",
+                "O03",
+                "O04"
+              ],
+              "status": "PASS",
+              "reason": "Reabri os354JSONs de Gemini15: três descrições0270/0348/0431 têm alvo candidato e não final; nenhuma tem acerto final sem alvo candidato. Nenhum código final fora da lista foi observado; não é garantia programática."
+            }
+          ],
+          "correction": null,
+          "source_binding": {
+            "source_case_sha256": "f1c975faad6e192aa59b62cd57b46b88037873b9d364f3920b63844df830e176",
+            "slide_content_sha256": "9c03d311c1525f4e20f4f6fb84f2ce85b80469b8ecbde8a2a01ca9ea50ae202e",
+            "render_sha256": "545 e 5 f 62 faef 609240093 b 7 d 4 b 66 ece 8 ccf 3 af 09 a 91139 e 1 e 1 f 058388 d 3 df 820",
+            "selector": "case recall-chart; objetos conforme label/propositions"
+          }
+        }
+      ],
+      "notes": [],
+      "render": {
+        "id": 32,
+        "path": "/tmp/eniac-objects-audit.Qfg 5 vT/slide-32.png",
+        "sha256": "545 e 5 f 62 faef 609240093 b 7 d 4 b 66 ece 8 ccf 3 af 09 a 91139 e 1 e 1 f 058388 d 3 df 820",
+        "receiptSha256": "545 e 5 f 62 faef 609240093 b 7 d 4 b 66 ece 8 ccf 3 af 09 a 91139 e 1 e 1 f 058388 d 3 df 820",
+        "inspected": true,
+        "fonts": [
+          {
+            "text": "Disponibilidade de códigos aceitáveis na lista candidata",
+            "px": 66,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "N = 354 descrições por condição",
+            "px": 30,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "0",
+            "px": 25,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "20",
+            "px": 25,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "40",
+            "px": 25,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "60",
+            "px": 25,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "80",
+            "px": 25,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "100",
+            "px": 25,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "GPT-5.4 nano",
+            "px": 29,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "k = 5",
+            "px": 26,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "87,01%",
+            "px": 25,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "62,71%",
+            "px": 25,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "k = 10",
+            "px": 26,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "88,42%",
+            "px": 25,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "74,01%",
+            "px": 25,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "k = 15",
+            "px": 26,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "88,42%",
+            "px": 25,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "82,77%",
+            "px": 25,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Gemini 3.1 Flash Lite",
+            "px": 29,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "k = 5",
+            "px": 26,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "96,05%",
+            "px": 25,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "62,99%",
+            "px": 25,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "k = 10",
+            "px": 26,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "96,89%",
+            "px": 25,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "73,73%",
+            "px": 25,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "k = 15",
+            "px": 26,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "97,46%",
+            "px": 25,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "83,05%",
+            "px": 25,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "345 / 354 · proposta",
+            "px": 22,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "294 / 354 · híbrido",
+            "px": 22,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Candidate Recall@k (%) · escala de 0 a 100. Presença de ao menos um alvo nos can",
+            "px": 18,
+            "family": "Inter, Arial, sans-serif"
+          }
+        ],
+        "overflow": [],
+        "inspection_scope": "Conteúdo/semântica dos objetos e legibilidade material no PNG 1600 × 900; não certificação de todos os tamanhos nem PDF."
+      },
+      "source_binding": {
+        "id": 32,
+        "kind": "recall-chart",
+        "sourceCaseSha256": "f1c975faad6e192aa59b62cd57b46b88037873b9d364f3920b63844df830e176",
+        "contentSha256": "9c03d311c1525f4e20f4f6fb84f2ce85b80469b8ecbde8a2a01ca9ea50ae202e",
+        "sourceCaseByteLength": 1021
+      }
+    },
+    {
+      "id": 33,
+      "title": "Diagnóstico das decisões de roteamento",
+      "kind": "stage-table",
+      "script_locator": "## Slide 33 —",
+      "citations_visible": [],
+      "objects": [
+        {
+          "id": "S33-O1",
+          "label": "Tabela de F1 de classe e Hits de roteamento",
+          "propositions": [
+            {
+              "id": "S33-O1-P1",
+              "text": "F1 de classe 99,72% com n 354 não é acurácia top-1.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            },
+            {
+              "id": "S33-O1-P2",
+              "text": "Grupo 98,87%, documentação 97,74% e componente 98,31% usam Hit.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            },
+            {
+              "id": "S33-O1-P3",
+              "text": "A tabela não é um funil cumulativo homogêneo.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            }
+          ],
+          "definitions_before": [
+            {
+              "slide": 17,
+              "term": "Etapas"
+            },
+            {
+              "slide": 29,
+              "term": "Hitexistencial"
+            },
+            {
+              "slide": 30,
+              "term": "F1"
+            }
+          ],
+          "evidence_ids": [
+            "article",
+            "evaluator"
+          ],
+          "checks": [
+            {
+              "criteria": [
+                "F09",
+                "F19",
+                "O03",
+                "O04"
+              ],
+              "status": "PASS",
+              "reason": "Reexecutei evaluate_single e _build_summary nos354registros. As médias coincidem. Três saídas multiclasse0235/0236/0237 produzem distinção entre F1=.9972 e top-1=.9915. O caption não mascara essa diferença."
+            }
+          ],
+          "correction": null,
+          "source_binding": {
+            "source_case_sha256": "52be5089f3c03503ffdbc246b9ca9722450e79f0e781a48d316b7a4f29f731f7",
+            "slide_content_sha256": "e463eaddfc22e1346396239bcd3eb4b01d8e6dc14c57242fae0df670914eebd8",
+            "render_sha256": "2 de 98 b 2 ff 42 ed 44 e 81 aeb 1 c 977 f 6 db 168 c 1 ab 3947 ff 96 b 38 b 91 b 80 a 723198 aa 2",
+            "selector": "case stage-table; objetos conforme label/propositions"
+          }
+        }
+      ],
+      "notes": [],
+      "render": {
+        "id": 33,
+        "path": "/tmp/eniac-objects-audit.Qfg 5 vT/slide-33.png",
+        "sha256": "2 de 98 b 2 ff 42 ed 44 e 81 aeb 1 c 977 f 6 db 168 c 1 ab 3947 ff 96 b 38 b 91 b 80 a 723198 aa 2",
+        "receiptSha256": "2 de 98 b 2 ff 42 ed 44 e 81 aeb 1 c 977 f 6 db 168 c 1 ab 3947 ff 96 b 38 b 91 b 80 a 723198 aa 2",
+        "inspected": true,
+        "fonts": [
+          {
+            "text": "Diagnóstico das decisões de roteamento",
+            "px": 66,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Gemini · k = 15 · n = 354.",
+            "px": 30,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "F1 de classe avalia a lista de rótulos; não é acerto da primeira opção. Hit pres",
+            "px": 18,
+            "family": "Inter, Arial, sans-serif"
+          }
+        ],
+        "overflow": [],
+        "inspection_scope": "Conteúdo/semântica dos objetos e legibilidade material no PNG 1600 × 900; não certificação de todos os tamanhos nem PDF."
+      },
+      "source_binding": {
+        "id": 33,
+        "kind": "stage-table",
+        "sourceCaseSha256": "52be5089f3c03503ffdbc246b9ca9722450e79f0e781a48d316b7a4f29f731f7",
+        "contentSha256": "e463eaddfc22e1346396239bcd3eb4b01d8e6dc14c57242fae0df670914eebd8",
+        "sourceCaseByteLength": 639
+      }
+    },
+    {
+      "id": 34,
+      "title": "Atributos: medida e subconjuntos diferentes",
+      "kind": "attribute-table",
+      "script_locator": "## Slide 34 —",
+      "citations_visible": [],
+      "objects": [
+        {
+          "id": "S34-O1",
+          "label": "Cartões de F1 e subconjuntos diferentes",
+          "propositions": [
+            {
+              "id": "S34-O1-P1",
+              "text": "91,32% é a média de F1 por descrição com atributos de referência, n 348.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            },
+            {
+              "id": "S34-O1-P2",
+              "text": "93,22% é o mesmo diagnóstico no subconjunto com atributos gold e F1 do componente top-1 igual a 1, n 325.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            },
+            {
+              "id": "S34-O1-P3",
+              "text": "Top-1 significa primeira opção de componente, não qualquer Hit entre várias rotas.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            },
+            {
+              "id": "S34-O1-P4",
+              "text": "A diferença não demonstra efeito causal de corrigir o componente.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            }
+          ],
+          "definitions_before": [
+            {
+              "slide": 19,
+              "term": "Extração e síntese de atributos"
+            },
+            {
+              "slide": 30,
+              "term": "Média por descrição"
+            },
+            {
+              "slide": 33,
+              "term": "F1/Hitnãointercambiáveis"
+            }
+          ],
+          "evidence_ids": [
+            "article",
+            "evaluator"
+          ],
+          "checks": [
+            {
+              "criteria": [
+                "F08",
+                "F09",
+                "F19",
+                "O03",
+                "O04"
+              ],
+              "status": "PASS",
+              "reason": "Reexecutei os filtros e médias:348/325 e F1=.9132/.9322. O subconjunto requer component_top1.f1==1.0 e atributos na referência. O texto informa denominadores diferentes e não alega intervenção causal."
+            }
+          ],
+          "correction": "Preservar: o subconjunto é condicionado pelo componente top-1, mas o campo de atributos avaliado continua sendo o resumo produzido; não afirmar que os atributos foram recalculados somente no primeiro ramo.",
+          "source_binding": {
+            "source_case_sha256": "6039a8f4c122fac0851c3306114b796cd8c30bdd1d4ddba004287ee4e7677d65",
+            "slide_content_sha256": "ee1e8b2cd58c5a1904ee7f210cf2ebf368e4cb43f10a98c42301536dd2e5c4ab",
+            "render_sha256": "0 e 65023 f 41 fbc 293 c 8 e 74 d 7 a 6 c 48 d 09294281 fe 9733 aa 0 dd 705 ac 4 e 6 f 41 d 2327",
+            "selector": "case attribute-table; objetos conforme label/propositions"
+          }
+        }
+      ],
+      "notes": [],
+      "render": {
+        "id": 34,
+        "path": "/tmp/eniac-objects-audit.Qfg 5 vT/slide-34.png",
+        "sha256": "0 e 65023 f 41 fbc 293 c 8 e 74 d 7 a 6 c 48 d 09294281 fe 9733 aa 0 dd 705 ac 4 e 6 f 41 d 2327",
+        "receiptSha256": "0 e 65023 f 41 fbc 293 c 8 e 74 d 7 a 6 c 48 d 09294281 fe 9733 aa 0 dd 705 ac 4 e 6 f 41 d 2327",
+        "inspected": true,
+        "fonts": [
+          {
+            "text": "Atributos: medida e subconjuntos diferentes",
+            "px": 66,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Top-1: primeira opção de componente produzida.",
+            "px": 30,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "n = 348 descrições",
+            "px": 30,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Média de F1 por descrição",
+            "px": 26,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "n = 325 descrições",
+            "px": 30,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Subconjunto com atributos gold ecomponente top-1 correto",
+            "px": 26,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Gemini 3.1 Flash Lite · k = 15. Os conjuntos e denominadores são diferentes; não",
+            "px": 18,
+            "family": "Inter, Arial, sans-serif"
+          }
+        ],
+        "overflow": [],
+        "inspection_scope": "Conteúdo/semântica dos objetos e legibilidade material no PNG 1600 × 900; não certificação de todos os tamanhos nem PDF."
+      },
+      "source_binding": {
+        "id": 34,
+        "kind": "attribute-table",
+        "sourceCaseSha256": "6039a8f4c122fac0851c3306114b796cd8c30bdd1d4ddba004287ee4e7677d65",
+        "contentSha256": "ee1e8b2cd58c5a1904ee7f210cf2ebf368e4cb43f10a98c42301536dd2e5c4ab",
+        "sourceCaseByteLength": 741
+      }
+    },
+    {
+      "id": 35,
+      "title": "Mais chamadas e tokens no caminho completo",
+      "kind": "tokens",
+      "script_locator": "## Slide 35 —",
+      "citations_visible": [],
+      "objects": [
+        {
+          "id": "S35-O1",
+          "label": "Chamadas e tabela nas seis condições",
+          "propositions": [
+            {
+              "id": "S35-O1-P1",
+              "text": "Uma chamada no híbrido,6,31 na proposta/GPT e 6,35 na proposta/Gemini são médias contabilizadas.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            },
+            {
+              "id": "S35-O1-P2",
+              "text": "Os tokens da tabela são milhares por descrição, com N 354.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            },
+            {
+              "id": "S35-O1-P3",
+              "text": "As razões usam totais não arredondados e variam de 2,49 × a 5,66 ×; os ganhos de Hit@3 estão em pontos percentuais.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            },
+            {
+              "id": "S35-O1-P4",
+              "text": "Prefixos compartilhados não autorizam somar três variantes como gastos físicos independentes.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            }
+          ],
+          "definitions_before": [
+            {
+              "slide": 28,
+              "term": "Reusoprefixo"
+            },
+            {
+              "slide": 31,
+              "term": "DiferençasHit"
+            }
+          ],
+          "evidence_ids": [
+            "article",
+            "pipeline"
+          ],
+          "checks": [
+            {
+              "criteria": [
+                "F09",
+                "O02",
+                "O03",
+                "O04"
+              ],
+              "status": "PASS",
+              "reason": "Somei tokens e chamadas nos4.248JSONs e comparei cada célula. Gemini15=6875714/2608078=2.636314558...→2.64. O caption informa médias em milhares e razões de totais, evitando divisão de19.4por7.4."
+            }
+          ],
+          "correction": null,
+          "source_binding": {
+            "source_case_sha256": "293859ac86fda463ac5266aff5c05266daf2e6ed0a6ecf705f6d5f795643ad4c",
+            "slide_content_sha256": "c1a86fc389283609f5c374a3201d2ada54ffb0f083fc9f736355da0446a2b513",
+            "render_sha256": "29 ac 3 fa 707 ec 9 b 49 b 681 caf 850 f 302 af 6 ceed 196925 b 8 b 7 e 5955 eec 3 d 99840 c 1",
+            "selector": "case tokens; objetos conforme label/propositions"
+          }
+        },
+        {
+          "id": "S35-O2",
+          "label": "Limite dos indicadores operacionais",
+          "propositions": [
+            {
+              "id": "S35-O2-P1",
+              "text": "Os contadores examinados não medem preço monetário, tempo de resposta ou custo integral de implantação.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            }
+          ],
+          "definitions_before": [
+            {
+              "slide": 28,
+              "term": "Condições e contabilidade"
+            }
+          ],
+          "evidence_ids": [
+            "article"
+          ],
+          "checks": [
+            {
+              "criteria": [
+                "F09",
+                "F17"
+              ],
+              "status": "PASS",
+              "reason": "O objeto não transforma contagem de tokens em preço, latência ou custo de implantação não medidos."
+            }
+          ],
+          "correction": null,
+          "source_binding": {
+            "source_case_sha256": "293859ac86fda463ac5266aff5c05266daf2e6ed0a6ecf705f6d5f795643ad4c",
+            "slide_content_sha256": "c1a86fc389283609f5c374a3201d2ada54ffb0f083fc9f736355da0446a2b513",
+            "render_sha256": "29 ac 3 fa 707 ec 9 b 49 b 681 caf 850 f 302 af 6 ceed 196925 b 8 b 7 e 5955 eec 3 d 99840 c 1",
+            "selector": "case tokens; objetos conforme label/propositions"
+          }
+        }
+      ],
+      "notes": [],
+      "render": {
+        "id": 35,
+        "path": "/tmp/eniac-objects-audit.Qfg 5 vT/slide-35.png",
+        "sha256": "29 ac 3 fa 707 ec 9 b 49 b 681 caf 850 f 302 af 6 ceed 196925 b 8 b 7 e 5955 eec 3 d 99840 c 1",
+        "receiptSha256": "29 ac 3 fa 707 ec 9 b 49 b 681 caf 850 f 302 af 6 ceed 196925 b 8 b 7 e 5955 eec 3 d 99840 c 1",
+        "inspected": true,
+        "fonts": [
+          {
+            "text": "Mais chamadas e tokens no caminho completo",
+            "px": 66,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Tokens médios por descrição em milhares, como no artigo; razões calculadas dos t",
+            "px": 18,
+            "family": "Inter, Arial, sans-serif"
+          }
+        ],
+        "overflow": [],
+        "inspection_scope": "Conteúdo/semântica dos objetos e legibilidade material no PNG 1600 × 900; não certificação de todos os tamanhos nem PDF."
+      },
+      "source_binding": {
+        "id": 35,
+        "kind": "tokens",
+        "sourceCaseSha256": "293859ac86fda463ac5266aff5c05266daf2e6ed0a6ecf705f6d5f795643ad4c",
+        "contentSha256": "c1a86fc389283609f5c374a3201d2ada54ffb0f083fc9f736355da0446a2b513",
+        "sourceCaseByteLength": 920
+      }
+    },
+    {
+      "id": 36,
+      "title": "Menos saídas vazias não significa rejeição correta",
+      "kind": "noanswers",
+      "script_locator": "## Slide 36 —",
+      "citations_visible": [],
+      "objects": [
+        {
+          "id": "S36-O1",
+          "label": "Tabela de doze contagens de ausência",
+          "propositions": [
+            {
+              "id": "S36-O1-P1",
+              "text": "Proposta/GPT 27/23/24 e Gemini 7/5/6; híbrido/GPT 53/40/40 e Gemini 67/40/25.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            },
+            {
+              "id": "S36-O1-P2",
+              "text": "Os valores centrais do híbrido detalham os mesmos registros; não são nova amostra nem números explicitados no parágrafo do artigo.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            }
+          ],
+          "definitions_before": [
+            {
+              "slide": 28,
+              "term": "Condições"
+            },
+            {
+              "slide": 29,
+              "term": "Saídafinal"
+            }
+          ],
+          "evidence_ids": [
+            "article",
+            "evaluator"
+          ],
+          "checks": [
+            {
+              "criteria": [
+                "F09",
+                "O03",
+                "O04"
+              ],
+              "status": "PASS",
+              "reason": "A contagem direta dos doze diretórios confirma a tabela. O artigo255 explicita as tríades da proposta e extremos do híbrido; o detalhamento central tem procedência indicada."
+            }
+          ],
+          "correction": null,
+          "source_binding": {
+            "source_case_sha256": "bdca0512e13d8d71c8d2d81e5ddfcd8441acd7911aede385e30bd41fbd28f3de",
+            "slide_content_sha256": "c9f6590410b24bb4a793dea01fd5f7ddb53f4780baeffbdbaab217dc9f72a759",
+            "render_sha256": "cd 0 e 8 ad 4 a 466 a 54 d 41 dc 1086 de 8 d 747 c 41 f 071 f 4442 a 1 d 8016 ca 3 e 56 b 0 e 5876 c",
+            "selector": "case noanswers; objetos conforme label/propositions"
+          }
+        },
+        {
+          "id": "S36-O2",
+          "label": "Ressalvas sobre referência não vazia e rejeição",
+          "propositions": [
+            {
+              "id": "S36-O2-P1",
+              "text": "Todos os 354 casos têm alvo aceitável; saída vazia não demonstra rejeição correta de incompatíveis.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            },
+            {
+              "id": "S36-O2-P2",
+              "text": "Não se infere motivo interno do modelo dessas contagens.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            }
+          ],
+          "definitions_before": [
+            {
+              "slide": 26,
+              "term": "Benchmark elegível"
+            },
+            {
+              "slide": 27,
+              "term": "Gold"
+            }
+          ],
+          "evidence_ids": [
+            "article"
+          ],
+          "checks": [
+            {
+              "criteria": [
+                "F05",
+                "F17",
+                "O04"
+              ],
+              "status": "PASS",
+              "reason": "Recontagem do gold confirma354casos com código aceitável. As negativas de extrapolação correspondem à população examinada."
+            },
+            {
+              "criteria": [
+                "O05"
+              ],
+              "status": "FAIL",
+              "reason": "Achado histórico: o caption do primeiro PNG atravessava a área de conteúdo e o navegador apontava overflow. A nova imagem36 resolve a ocorrência; ver regression.S36."
+            }
+          ],
+          "correction": "Histórico resolvido: menor padding na tabela; nova imagem 36 aberta mostra legenda dentro da área de conteúdo.",
+          "source_binding": {
+            "source_case_sha256": "bdca0512e13d8d71c8d2d81e5ddfcd8441acd7911aede385e30bd41fbd28f3de",
+            "slide_content_sha256": "c9f6590410b24bb4a793dea01fd5f7ddb53f4780baeffbdbaab217dc9f72a759",
+            "render_sha256": "cd 0 e 8 ad 4 a 466 a 54 d 41 dc 1086 de 8 d 747 c 41 f 071 f 4442 a 1 d 8016 ca 3 e 56 b 0 e 5876 c",
+            "selector": "case noanswers; objetos conforme label/propositions"
+          }
+        }
+      ],
+      "notes": [],
+      "render": {
+        "id": 36,
+        "path": "/tmp/eniac-objects-audit.Qfg 5 vT/slide-36.png",
+        "sha256": "cd 0 e 8 ad 4 a 466 a 54 d 41 dc 1086 de 8 d 747 c 41 f 071 f 4442 a 1 d 8016 ca 3 e 56 b 0 e 5876 c",
+        "receiptSha256": "cd 0 e 8 ad 4 a 466 a 54 d 41 dc 1086 de 8 d 747 c 41 f 071 f 4442 a 1 d 8016 ca 3 e 56 b 0 e 5876 c",
+        "inspected": true,
+        "fonts": [
+          {
+            "text": "Menos saídas vazias não significa rejeição correta",
+            "px": 66,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Descrições sem código final · N = 354 por condição",
+            "px": 30,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Valores centrais do híbrido: detalhe dos registros preservados. Menos saídas vaz",
+            "px": 18,
+            "family": "Inter, Arial, sans-serif"
+          }
+        ],
+        "overflow": [
+          {
+            "text": "Valores centrais do híbrido: detalhe dos registros preservados. Menos saídas vazias não demonstra rejeição correta de casos incompatíveis nem o motivo interno de uma decisão.",
+            "bounds": {
+              "x": 56,
+              "y": 798.71875,
+              "width": 1488,
+              "height": 48.59375
+            }
+          }
+        ],
+        "inspection_scope": "Conteúdo/semântica dos objetos e legibilidade material no PNG 1600 × 900; não certificação de todos os tamanhos nem PDF."
+      },
+      "source_binding": {
+        "id": 36,
+        "kind": "noanswers",
+        "sourceCaseSha256": "bdca0512e13d8d71c8d2d81e5ddfcd8441acd7911aede385e30bd41fbd28f3de",
+        "contentSha256": "c9f6590410b24bb4a793dea01fd5f7ddb53f4780baeffbdbaab217dc9f72a759",
+        "sourceCaseByteLength": 713
+      }
+    },
+    {
+      "id": 37,
+      "title": "O trace ajuda a localizar onde o alvo se perde",
+      "kind": "trace",
+      "script_locator": "## Slide 37 —",
+      "citations_visible": [],
+      "objects": [
+        {
+          "id": "S37-O1",
+          "label": "Cinco nós e círculos preenchidos ou vazios",
+          "propositions": [
+            {
+              "id": "S37-O1-P1",
+              "text": "O fluxo é conceitual, não um caso observado específico.",
+              "origin": "ILLUSTRATIVE_OR_OWN"
+            },
+            {
+              "id": "S37-O1-P2",
+              "text": "Os círculos não têm referente explicitamente declarado.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            },
+            {
+              "id": "S37-O1-P3",
+              "text": "A mudança de cheio para vazio no nó Atributos pode parecer eliminação rígida ou lista real de candidatos, apesar de o código usar pontuação suave.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            }
+          ],
+          "definitions_before": [
+            {
+              "slide": 20,
+              "term": "Filtros versusmatchCount+ordenação+corte"
+            },
+            {
+              "slide": 21,
+              "term": "Saídaobservada≠garantiaprogramática"
+            },
+            {
+              "slide": 27,
+              "term": "Alternativasdereferência"
+            }
+          ],
+          "evidence_ids": [
+            "graphdb",
+            "pipeline"
+          ],
+          "checks": [
+            {
+              "criteria": [
+                "O03",
+                "F17"
+              ],
+              "status": "PASS",
+              "reason": "A legenda declara diagrama conceitual e nega que represente um erro observado."
+            },
+            {
+              "criteria": [
+                "O02",
+                "O06",
+                "C02",
+                "C03"
+              ],
+              "status": "FAIL",
+              "reason": "O referente dos círculos não é definido. Sua perda em Atributos não distingue par incorreto de alvo removido pela ordenação/corte posterior. O desenho admite uma leitura de filtro conjuntivo rígido, divergente do slide20."
+            }
+          ],
+          "correction": "Aplicar a legenda pronta em corrections.S37 e, de preferência, mover a perda dos círculos para 'Lista após recuperação/corte'. Assim, a figura não pressupõe filtro rígido por atributos.",
+          "source_binding": {
+            "source_case_sha256": "b51e0a12479a192255938376445daa01d52fad3dd578b09d2b39caa49eb488a9",
+            "slide_content_sha256": "55c2ee87cbec6b7d42c2ac25985607d0c926663e7b51e006c34e33b817b67eb1",
+            "render_sha256": "e 6 b 3570 af 8 a 02 cfa 13 f 911330 a 3 ab 071 a 16 a 5 f 42 e 15 f 6 aea 6904 e 018769 ddcd 6",
+            "selector": "case trace; objetos conforme label/propositions"
+          }
+        },
+        {
+          "id": "S37-O2",
+          "label": "Capacidade e limite do trace",
+          "propositions": [
+            {
+              "id": "S37-O2-P1",
+              "text": "O trace preserva entradas, saídas e etapas; não fornece raciocínio interno.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            },
+            {
+              "id": "S37-O2-P2",
+              "text": "A ramificação guarda last_sparql_query após expandir os componentes originais, não a série completa de consultas.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            }
+          ],
+          "definitions_before": [
+            {
+              "slide": 18,
+              "term": "Expansão 1 família→váriosoriginais"
+            },
+            {
+              "slide": 20,
+              "term": "Consulta"
+            }
+          ],
+          "evidence_ids": [
+            "pipeline"
+          ],
+          "checks": [
+            {
+              "criteria": [
+                "F06",
+                "F16",
+                "O06"
+              ],
+              "status": "PASS",
+              "reason": "O laço2528–2538 executa as consultas; depois dele o campo last_sparql_query é lido e guardado na ramificação. A ressalva escrita não promete todas as consultas ou raciocínio interno."
+            }
+          ],
+          "correction": null,
+          "source_binding": {
+            "source_case_sha256": "b51e0a12479a192255938376445daa01d52fad3dd578b09d2b39caa49eb488a9",
+            "slide_content_sha256": "55c2ee87cbec6b7d42c2ac25985607d0c926663e7b51e006c34e33b817b67eb1",
+            "render_sha256": "e 6 b 3570 af 8 a 02 cfa 13 f 911330 a 3 ab 071 a 16 a 5 f 42 e 15 f 6 aea 6904 e 018769 ddcd 6",
+            "selector": "case trace; objetos conforme label/propositions"
+          }
+        }
+      ],
+      "notes": [],
+      "render": {
+        "id": 37,
+        "path": "/tmp/eniac-objects-audit.Qfg 5 vT/slide-37.png",
+        "sha256": "e 6 b 3570 af 8 a 02 cfa 13 f 911330 a 3 ab 071 a 16 a 5 f 42 e 15 f 6 aea 6904 e 018769 ddcd 6",
+        "receiptSha256": "e 6 b 3570 af 8 a 02 cfa 13 f 911330 a 3 ab 071 a 16 a 5 f 42 e 15 f 6 aea 6904 e 018769 ddcd 6",
+        "inspected": true,
+        "fonts": [
+          {
+            "text": "O trace ajuda a localizar onde o alvo se perde",
+            "px": 66,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Rótulos escolhidos · atributos · candidatos · seleção.",
+            "px": 30,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Roteamento",
+            "px": 26,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Componente",
+            "px": 26,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Atributos",
+            "px": 26,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Candidatos",
+            "px": 26,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Seleção",
+            "px": 26,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Erros: informação ausente, roteamento, componente, atributos, recuperação ou sel",
+            "px": 28,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Diagrama conceitual, não erro observado específico. Diagnóstico das saídas, não ",
+            "px": 18,
+            "family": "Inter, Arial, sans-serif"
+          }
+        ],
+        "overflow": [],
+        "inspection_scope": "Conteúdo/semântica dos objetos e legibilidade material no PNG 1600 × 900; não certificação de todos os tamanhos nem PDF."
+      },
+      "source_binding": {
+        "id": 37,
+        "kind": "trace",
+        "sourceCaseSha256": "b51e0a12479a192255938376445daa01d52fad3dd578b09d2b39caa49eb488a9",
+        "contentSha256": "55c2ee87cbec6b7d42c2ac25985607d0c926663e7b51e006c34e33b817b67eb1",
+        "sourceCaseByteLength": 651
+      }
+    },
+    {
+      "id": 38,
+      "title": "O que esta avaliação não demonstra",
+      "kind": "limitations",
+      "script_locator": "## Slide 38 —",
+      "citations_visible": [],
+      "objects": [
+        {
+          "id": "S38-O1",
+          "label": "Limitações e ícone de alcance",
+          "propositions": [
+            {
+              "id": "S38-O1-P1",
+              "text": "Duas classes, três projetos, referência assistida e ausência de segunda anotação independente documentada delimitam a evidência.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            },
+            {
+              "id": "S38-O1-P2",
+              "text": "Benchmark com referência não vazia não avalia rejeição fora do recorte.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            },
+            {
+              "id": "S38-O1-P3",
+              "text": "Os sistemas dependem da representação, dos metadados e das saídas; a comparação não isola causalmente a ontologia.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            }
+          ],
+          "definitions_before": [
+            {
+              "slide": 15,
+              "term": "Recorte"
+            },
+            {
+              "slide": 26,
+              "term": "Seleção"
+            },
+            {
+              "slide": 27,
+              "term": "Curadoria"
+            },
+            {
+              "slide": 31,
+              "term": "Comparação descritiva"
+            }
+          ],
+          "evidence_ids": [
+            "article",
+            "author1",
+            "author2"
+          ],
+          "checks": [
+            {
+              "criteria": [
+                "F05",
+                "F08",
+                "F17",
+                "O01",
+                "O04"
+              ],
+              "status": "PASS",
+              "reason": "As limitações correspondem à seleção, ao protocolo e ao relato autoral consultados. O ícone acompanha 'ALCANCE DA EVIDÊNCIA', não um selo de certificação técnica."
+            }
+          ],
+          "correction": null,
+          "source_binding": {
+            "source_case_sha256": "ab8e4b7fd584fb779f351fe91a2e72ea999c70f9b085533d8b636c94941fabe1",
+            "slide_content_sha256": "25175e1a2eb852ac1a4efe35376978d409c8df5734967024fc84b98c91f81c38",
+            "render_sha256": "4 dfd 884 f 9 ffa 7 fb 4 d 6488 b 4710 f 1 c 6 f 6 fe 115 d 619 bdea 721 e 0 a 504 e 3116419 c 0",
+            "selector": "case limitations; objetos conforme label/propositions"
+          }
+        }
+      ],
+      "notes": [],
+      "render": {
+        "id": 38,
+        "path": "/tmp/eniac-objects-audit.Qfg 5 vT/slide-38.png",
+        "sha256": "4 dfd 884 f 9 ffa 7 fb 4 d 6488 b 4710 f 1 c 6 f 6 fe 115 d 619 bdea 721 e 0 a 504 e 3116419 c 0",
+        "receiptSha256": "4 dfd 884 f 9 ffa 7 fb 4 d 6488 b 4710 f 1 c 6 f 6 fe 115 d 619 bdea 721 e 0 a 504 e 3116419 c 0",
+        "inspected": true,
+        "fonts": [
+          {
+            "text": "O que esta avaliação não demonstra",
+            "px": 66,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Duas classes de instalações e três projetos.",
+            "px": 29,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Referência assistida, sem segunda anotação independente documentada.",
+            "px": 29,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Descrições com referência não vazia; não mede rejeição fora do recorte.",
+            "px": 29,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Dependência da representação, dos metadados e das saídas dos modelos.",
+            "px": 29,
+            "family": "Inter, Arial, sans-serif"
+          }
+        ],
+        "overflow": [],
+        "inspection_scope": "Conteúdo/semântica dos objetos e legibilidade material no PNG 1600 × 900; não certificação de todos os tamanhos nem PDF."
+      },
+      "source_binding": {
+        "id": 38,
+        "kind": "limitations",
+        "sourceCaseSha256": "ab8e4b7fd584fb779f351fe91a2e72ea999c70f9b085533d8b636c94941fabe1",
+        "contentSha256": "25175e1a2eb852ac1a4efe35376978d409c8df5734967024fc84b98c91f81c38",
+        "sourceCaseByteLength": 530
+      }
+    },
+    {
+      "id": 39,
+      "title": "Próximas investigações",
+      "kind": "future",
+      "script_locator": "## Slide 39 —",
+      "citations_visible": [],
+      "objects": [
+        {
+          "id": "S39-O1",
+          "label": "Agenda com quatro itens e ícone de ramificação",
+          "propositions": [
+            {
+              "id": "S39-O1-P1",
+              "text": "Ampliar classes, normalização, narrativas longas e pós-validação simbólica são investigações futuras.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            },
+            {
+              "id": "S39-O1-P2",
+              "text": "Nenhum item é declarado como capacidade já demonstrada.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            }
+          ],
+          "definitions_before": [
+            {
+              "slide": 38,
+              "term": "Limitesqueoriginamagenda"
+            }
+          ],
+          "evidence_ids": [
+            "article"
+          ],
+          "checks": [
+            {
+              "criteria": [
+                "F17",
+                "O01",
+                "O03"
+              ],
+              "status": "PASS",
+              "reason": "As quatro direções constam da conclusão269. A notice distingue propostas de capacidades executadas; não se promete vantagem já medida em narrativas."
+            }
+          ],
+          "correction": null,
+          "source_binding": {
+            "source_case_sha256": "ab8e4b7fd584fb779f351fe91a2e72ea999c70f9b085533d8b636c94941fabe1",
+            "slide_content_sha256": "664b05b29fe1dc4a549c1f12d339c54afeaa347c6cb110042c09fc4ee9300afc",
+            "render_sha256": "f 0 d 535 ea 61 d 317 a 6 f 6 a 8 e 6 c 1869 f 0 c 9 d 79 f 35 db 2 efca 8 fe 795 deb 5877031260 e",
+            "selector": "case future; objetos conforme label/propositions"
+          }
+        }
+      ],
+      "notes": [],
+      "render": {
+        "id": 39,
+        "path": "/tmp/eniac-objects-audit.Qfg 5 vT/slide-39.png",
+        "sha256": "f 0 d 535 ea 61 d 317 a 6 f 6 a 8 e 6 c 1869 f 0 c 9 d 79 f 35 db 2 efca 8 fe 795 deb 5877031260 e",
+        "receiptSha256": "f 0 d 535 ea 61 d 317 a 6 f 6 a 8 e 6 c 1869 f 0 c 9 d 79 f 35 db 2 efca 8 fe 795 deb 5877031260 e",
+        "inspected": true,
+        "fonts": [
+          {
+            "text": "Próximas investigações",
+            "px": 66,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Ampliar classes SINAPI representadas.",
+            "px": 29,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Aperfeiçoar normalização e mapeamentos.",
+            "px": 29,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Avaliar descrições narrativas mais longas.",
+            "px": 29,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Investigar pós-validação simbólica dos serviços selecionados.",
+            "px": 29,
+            "family": "Inter, Arial, sans-serif"
+          }
+        ],
+        "overflow": [],
+        "inspection_scope": "Conteúdo/semântica dos objetos e legibilidade material no PNG 1600 × 900; não certificação de todos os tamanhos nem PDF."
+      },
+      "source_binding": {
+        "id": 39,
+        "kind": "future",
+        "sourceCaseSha256": "ab8e4b7fd584fb779f351fe91a2e72ea999c70f9b085533d8b636c94941fabe1",
+        "contentSha256": "664b05b29fe1dc4a549c1f12d339c54afeaa347c6cb110042c09fc4ee9300afc",
+        "sourceCaseByteLength": 530
+      }
+    },
+    {
+      "id": 40,
+      "title": "Representação explícita, uso operacional, evidência",
+      "kind": "closing",
+      "script_locator": "## Slide 40 —",
+      "citations_visible": [],
+      "objects": [
+        {
+          "id": "S40-O1",
+          "label": "Descrição para serviço e três contribuições",
+          "propositions": [
+            {
+              "id": "S40-O1-P1",
+              "text": "Representação, método e comparação respondem à tarefa de vinculação.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            },
+            {
+              "id": "S40-O1-P2",
+              "text": "O maior Hit nos seis pares é retomado com a contrapartida de chamadas e tokens.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            },
+            {
+              "id": "S40-O1-P3",
+              "text": "Não é geração de orçamento completo nem garantia sem restrição.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            }
+          ],
+          "definitions_before": [
+            {
+              "slide": 7,
+              "term": "Perguntaecontribuições"
+            },
+            {
+              "slide": 10,
+              "term": "Representação"
+            },
+            {
+              "slide": 22,
+              "term": "Percursodidático"
+            },
+            {
+              "slide": 31,
+              "term": "Desempenho"
+            },
+            {
+              "slide": 35,
+              "term": "Tokens"
+            },
+            {
+              "slide": 38,
+              "term": "Alcance"
+            }
+          ],
+          "evidence_ids": [
+            "article"
+          ],
+          "checks": [
+            {
+              "criteria": [
+                "F10",
+                "F17",
+                "O01",
+                "O04"
+              ],
+              "status": "PASS",
+              "reason": "A síntese é compatível com fontes e resultados recontados. A fala conserva recorte e limitações, sem novo experimento ou generalização."
+            }
+          ],
+          "correction": null,
+          "source_binding": {
+            "source_case_sha256": "976d9a63eee5837743f78b442359110ecfe7ef3172f17f8e1e9ca4bcb854d07c",
+            "slide_content_sha256": "82cccba8d976c6753ab24293a285a90e0edcc4d190dcdc805a0165823ad514c5",
+            "render_sha256": "7 bd 0 ad 5 ef 7 d 29 c 29422 b 9 d 350 e 78918 a 7 c 76 c 3 f 68 d 8 c 46 b 324 a 8 ab 117611 c 087",
+            "selector": "case closing; objetos conforme label/propositions"
+          }
+        },
+        {
+          "id": "S40-O2",
+          "label": "Agradecimento e afiliações",
+          "propositions": [
+            {
+              "id": "S40-O2-P1",
+              "text": "Renato Ramos e Renato Fileto — UFSC; Diego Calvetti — UC Chile.",
+              "origin": "EXAMINED_IN_CONTEXT"
+            }
+          ],
+          "definitions_before": [],
+          "evidence_ids": [],
+          "checks": [
+            {
+              "criteria": [
+                "F06"
+              ],
+              "status": "PASS",
+              "reason": "As afiliações foram informadas pelo usuário no histórico. Não foram inferidas do artigo anonimizado nem ampliadas para departamentos ou cargos não informados."
+            }
+          ],
+          "correction": null,
+          "source_binding": {
+            "source_case_sha256": "976d9a63eee5837743f78b442359110ecfe7ef3172f17f8e1e9ca4bcb854d07c",
+            "slide_content_sha256": "82cccba8d976c6753ab24293a285a90e0edcc4d190dcdc805a0165823ad514c5",
+            "render_sha256": "7 bd 0 ad 5 ef 7 d 29 c 29422 b 9 d 350 e 78918 a 7 c 76 c 3 f 68 d 8 c 46 b 324 a 8 ab 117611 c 087",
+            "selector": "case closing; objetos conforme label/propositions"
+          }
+        }
+      ],
+      "notes": [],
+      "render": {
+        "id": 40,
+        "path": "/tmp/eniac-objects-audit.Qfg 5 vT/slide-40.png",
+        "sha256": "7 bd 0 ad 5 ef 7 d 29 c 29422 b 9 d 350 e 78918 a 7 c 76 c 3 f 68 d 8 c 46 b 324 a 8 ab 117611 c 087",
+        "receiptSha256": "7 bd 0 ad 5 ef 7 d 29 c 29422 b 9 d 350 e 78918 a 7 c 76 c 3 f 68 d 8 c 46 b 324 a 8 ab 117611 c 087",
+        "inspected": true,
+        "fonts": [
+          {
+            "text": "Representação explícita, uso operacional, evidência",
+            "px": 66,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Representação: documentos, componentes, características e serviços conectados.",
+            "px": 28,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Método: opções do grafo + interpretação + consulta + seleção.",
+            "px": 28,
+            "family": "Inter, Arial, sans-serif"
+          },
+          {
+            "text": "Evidência: Hit@3 maior nos seis pares; mais tokens no caminho destacado.",
+            "px": 28,
+            "family": "Inter, Arial, sans-serif"
+          }
+        ],
+        "overflow": [],
+        "inspection_scope": "Conteúdo/semântica dos objetos e legibilidade material no PNG 1600 × 900; não certificação de todos os tamanhos nem PDF."
+      },
+      "source_binding": {
+        "id": 40,
+        "kind": "closing",
+        "sourceCaseSha256": "976d9a63eee5837743f78b442359110ecfe7ef3172f17f8e1e9ca4bcb854d07c",
+        "contentSha256": "82cccba8d976c6753ab24293a285a90e0edcc4d190dcdc805a0165823ad514c5",
+        "sourceCaseByteLength": 591
+      }
+    }
+  ],
+  "regression": {
+    "receipt": {
+      "path": "/tmp/eniac-objects-regressao.t4y3tV/navegador.json",
+      "sha256": "b9fbcde80bf03173306cb1631fe8a187e80d537d1020181e86886e8c89aaf4f1"
+    },
+    "checked_at": "2026-10-18T01:29:06.117Z",
+    "files": [
+      {
+        "path": "/tmp/eniac-objects-regressao.t4y3tV/styles.css",
+        "sha256": "84244a80d721e2e0965b76bfe8ddab6544199ce5dcebb9e11371deed59674e09"
+      },
+      {
+        "path": "/tmp/eniac-objects-regressao.t4y3tV/deck.json",
+        "sha256": "d0f61d6f30521de0775aff2c2dab214a5401292efe8d9111ba0f78c9a3f611ab"
+      }
+    ],
+    "S32": {
+      "status": "PASS",
+      "previous": "FAIL emO05: eixo e caption se sobrepunham no PNG antigo.",
+      "current": "Nova imagem aberta; título em uma linha e caption separado dos eixos. Sem overflow no recibo atual.",
+      "image": {
+        "id": 32,
+        "path": "/tmp/eniac-objects-regressao.t4y3tV/slide-32.png",
+        "sha256": "ecbd094f0d953289b5387e1b5ec075804d329acb431b5ee9bbe7f95f0e3382de",
+        "receiptImageSha256": "ecbd094f0d953289b5387e1b5ec075804d329acb431b5ee9bbe7f95f0e3382de",
+        "overflow": [],
+        "view_image_opened": true
+      }
+    },
+    "S36": {
+      "status": "PASS",
+      "previous": "FAIL emO05: caption ultrapassava área de conteúdo.",
+      "current": "Nova imagem aberta; tabela menor e caption contido. Sem overflow no recibo atual.",
+      "image": {
+        "id": 36,
+        "path": "/tmp/eniac-objects-regressao.t4y3tV/slide-36.png",
+        "sha256": "953c6dc1eada7b928fc63d66c851f784ca01f43504e5542d8255e2202f6f4324",
+        "receiptImageSha256": "953c6dc1eada7b928fc63d66c851f784ca01f43504e5542d8255e2202f6f4324",
+        "overflow": [],
+        "view_image_opened": true
+      }
+    },
+    "scope": "Apenas as duas ocorrências específicas e suas imagens, não aprovação deCSSoudoPDFinteiro."
+  },
+  "corrections": {
+    "S24": {
+      "status": "PROPOSED_NOT_APPLIED",
+      "targets": [
+        "S24-O1",
+        "S24-O2",
+        "S24-O3"
+      ],
+      "dense_formula": "cos(u,v) = (u·v)/(||u|| ||v||), com u e v não nulos; u·v = Σᵢuᵢvᵢ e ||u|| = √Σᵢuᵢ² [Manning et al., 2008].",
+      "dense_example": "Exemplo sintético de consulta u=(1;0) e documento v=(0,8;0,6): ambas as normas valem1; (1×0,8+0×0,6)/(1×1)=0,8. Não são vetores produzidos pelo codificador.",
+      "sparse_definition": "No vocabulário didático [tubo,pvc,100,75], o texto 'tubo pvc100' tem frequências(1,1,1,0). A forma esparsa guarda as posições presentes: índices[0,1,2] e valores[1,1,1]. Este exemplo é de frequência simples, não dos pesos BM25.",
+      "bm25_formula": "Parcela documental da dependência FastEmbed 0.8.0: w(t,d)=f(t,d)(a+1)/[f(t,d)+a(1−b+bL/L₀)] [FastEmbed 0.8.0].",
+      "bm25_symbols": {
+        "t": "termo preparado",
+        "d": "documento preparado",
+        "f": "quantas vezes o termo aparece no documento",
+        "L": "número de termos preparados do documento",
+        "a": "parâmetro de saturação da frequência; renomeia self.k para não confundir com o limite k de candidatos",
+        "b": "intensidade da normalização de comprimento",
+        "L0": "referência de comprimento; não pressupor média observada da coleção"
+      },
+      "bm25_notes": [
+        "Na dependência0.8.0 inspecionada, o documento passa por preparo em termos e cada termo observado recebe o peso w(t,d); a consulta usa termos únicos com peso1 [FastEmbed0.8.0].",
+        "O fator de frequência cresce menos que linearmente quando as ocorrências aumentam, e a parcela L/L₀ ajusta o peso em função do comprimento [FastEmbed0.8.0].",
+        "Para ilustrar somente a saturação, fixamos L=L₀ e a=1,2: uma ocorrência dá w=1; duas dão w=1,375, não2. São contas didáticas, não medições do experimento.",
+        "Os defaults do arquivo inspecionado são a=1,2, b=0,75 e L₀=256; esses valores não provam a configuração histórica efetivamente usada [FastEmbed0.8.0].",
+        "A documentação delega ao servidor um fator de frequência inversa de documentos, isto é, baseado em quantos documentos contêm o termo [FastEmbed0.8.0].",
+        "O construtor local de coleção não declara esse modificador; portanto, não afirmamos que o fator esteve ativo na avaliação, nem que a parcela w isolada seja a pontuação BM25 completa do servidor."
+      ],
+      "implementation_locator": "fastembed.txt:145–195 e:9–28; src/sinapi/qdrant_simple.py:119–148",
+      "source_ids": [
+        "manning-cos",
+        "fastembed",
+        "qdrant"
+      ],
+      "integration_constraints": [
+        "Não inserir fórmulas novas ilegíveis em um cartão já cheio; subdividir a tela ou usar exemplo complementar se necessário.",
+        "Manter citação explícita em cada frase conceitual externa; as contas sintéticas têm origem declarada.",
+        "Não trocar o exemplo de frequência simples por pesos reais não medidos.",
+        "Não tratar os defaults0.8.0 como reconstrução do servidor histórico.",
+        "Se mencionar IDF como sigla, definir frequência inversa de documentos e manter a incerteza sobre ativação. A redação proposta não exige a sigla."
+      ]
+    },
+    "S28": {
+      "status": "PROPOSED_NOT_APPLIED",
+      "target": "S28-O2",
+      "replace": "Mesmas entradas, universo de serviços e protocolo final; comparação de implementações completas.",
+      "with": "Mesmas entradas, universo de serviços e limite final K; núcleo de instruções de seleção comum, mas pós-controles diferentes (slide21).",
+      "optional_note": "Na proposta, a recepção limita a quantidade; no híbrido, também verifica pertencimento à lista, deduplica os códigos e recupera a descrição oficial. A comparação é de implementações completas, não de controles idênticos.",
+      "source_ids": [
+        "pipeline",
+        "baseline"
+      ]
+    },
+    "S37": {
+      "status": "PROPOSED_NOT_APPLIED",
+      "target": "S37-O1",
+      "visible_legend": "Círculos: alvos aceitáveis hipotéticos. Cheio: preservado. Contorno: ausente após recuperação/corte.",
+      "diagram_change": "Mover o destaque para Candidatos/Lista após recuperação e corte. Conservar círculos cheios em Roteamento, Componente e Atributos; usar contorno apenas em Candidatos e Seleção. Não desenhar uma perda determinística no nó Atributos.",
+      "note": "Nesta ilustração, os círculos acompanham apenas alternativas aceitáveis hipotéticas, não todos os candidatos. Mostramos a ausência desses alvos após a recuperação e o corte. Atributos divergentes podem mudar coincidências, pontuação e ordenação, mas o código não exige a conjunção rígida de todos os atributos. O destaque indica uma etapa a investigar no exemplo; não atribui causa comprovada a um caso real.",
+      "preserve": "Diagrama conceitual, não erro observado. Diagnóstico das saídas, não acesso ao raciocínio interno. Registro da ramificação conserva a última consulta expandida.",
+      "source_ids": [
+        "graphdb",
+        "pipeline"
+      ],
+      "integration_constraints": [
+        "Não substituir os círculos vazios por lista candidata vazia: podem existir serviços incorretos na lista.",
+        "A perda ilustrativa não entra nas contagens do artigo.",
+        "Se mantiver destaque em Atributos, nomear explicitamente 'hipótese de divergência a investigar' e deslocar a ausência dos códigos para após recuperação/corte."
+      ]
+    }
+  },
+  "remaining_unknowns": [
+    {
+      "status": "UNKNOWN",
+      "object": "PDF da versão final após as correções24/28/37",
+      "reason": "Não foi aberto neste pacote. As imagens examinadas são de navegador, não páginas doPDF final."
+    },
+    {
+      "status": "UNKNOWN",
+      "object": "Configuração histórica integral do Qdrant/IDF/constanteRRF/versionamento da dependência",
+      "reason": "Código e documentação local atual explicam contratos, não congelam o servidor usado no experimento. As ressalvas históricas precisam ser mantidas."
+    },
+    {
+      "status": "UNKNOWN",
+      "object": "Aprovação científica integral por todos os critérios/unidades",
+      "reason": "Este parecer é uma revisão localizada de objetos, não registro canônico com offsets/checkpoints/gate integral."
+    },
+    {
+      "status": "UNKNOWN",
+      "object": "Verificação visual de quaisquer outras imagens produzidas após as identificadas aqui",
+      "reason": "Hashes e recorte explicitam o alcance. Referências reagrupadas em44não foram revistas neste pacote."
+    }
+  ],
+  "integration": {
+    "open_failures": [
+      "S24-O1:F12/F16/S02/C02",
+      "S24-O2:F12/O02",
+      "S24-O3:F12/F16/S02/C02",
+      "S28-O2:F10/O06/C01/C03",
+      "S37-O1:O02/O06/C02/C03"
+    ],
+    "historical_resolved_failures": [
+      "S32-O1:O05",
+      "S36-O2:O05"
+    ],
+    "gate": "NOT_EXECUTED_NOT_APPROVED",
+    "required_next_step": "Coordenador aplicar correções, reinspecionar textos/objetos alterados e conexões24→25,21→28,20→37,regenerar e inspecionar PNG/PDF afetados e integrar evidências ao registro canônico antes de qualquer aprovação."
+  }
+}

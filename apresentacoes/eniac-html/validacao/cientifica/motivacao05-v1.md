@@ -1,0 +1,9 @@
+# Da linguagem ao conhecimento técnico
+
+O exemplo da torneira mostra por que reconhecer o objeto não basta: precisamos associar a descrição a um serviço tecnicamente compatível. Essa é a tarefa de vinculação de entidades, ou Entity Linking, que associa uma menção textual a uma entidade de referência [Sevgili et al., 2022]. Aqui, as entidades de destino são os serviços SINAPI identificados por códigos.
+
+Os grandes modelos de linguagem, ou LLMs, permitem executar tarefas de processamento de linguagem natural a partir de instruções [Pan et al., 2024]. No domínio da construção, há aplicações à classificação de descrições de custos e à extração de informações [Gatto et al., 2025]. Para a nossa tarefa, interessa aproveitar essa interpretação para identificar o serviço de referência.
+
+Mas essa possibilidade não é uma garantia de correção. LLMs podem gerar informação factualmente incorreta, problema conhecido como alucinação [Pan et al., 2024]. No nosso problema, uma resposta linguisticamente plausível ainda precisa corresponder às características técnicas de um serviço do catálogo. São questões diferentes: interpretar o que foi escrito e estabelecer uma associação tecnicamente compatível.
+
+Por isso, estruturamos o conhecimento SINAPI em um grafo com serviços, componentes, atributos, valores e relações. Em vez de depender apenas do conhecimento interno do modelo, fornecemos opções explícitas do catálogo; as escolhas do modelo orientam consultas que recuperam candidatos. O papel do grafo é organizar conhecimento técnico consultável e orientar as decisões, não provar automaticamente que toda escolha final está correta. Tampouco passamos a conhecer o acionamento da torneira se a descrição não o informa. É essa combinação entre interpretação e conhecimento técnico explícito que investigamos; a próxima tela apresenta a pergunta e o comparador.

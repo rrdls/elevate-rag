@@ -1,0 +1,1460 @@
+{
+  "schema_version": 1,
+  "state": "BIBLIOGRAPHIC_SUPPORT_PACKAGE_NOT_FINAL_SCIENTIFIC_APPROVAL",
+  "responsible_agent": "html_method_evidence",
+  "consultation_date": "2026-10-17",
+  "remote_consultations_this_task": 0,
+  "script_snapshot": {
+    "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+    "sha256": "7442c69eee7f73c117f646723651d0f6d466fc53f43af93728e25a82bf36b51f",
+    "scope": "43 telas, antes da retirada de Shen pelo coordenador; nenhum trecho foi alterado por este agente."
+  },
+  "reference_count": 15,
+  "references": [
+    {
+      "id": "TCU2014",
+      "citation_label": "TCU, 2014",
+      "citation_key_existing": "tcu2014planilhas",
+      "proposed_reference_slide": 41,
+      "entry_full": "TRIBUNAL DE CONTAS DA UNIÃO. Orientações para elaboração de planilhas orçamentárias de obras públicas. Brasília: TCU, 2014.",
+      "link": "https://portal.tcu.gov.br/publicacoes-institucionais/cartilha-manual-ou-tutorial/orientacoes-para-elaboracao-de-planilhas-orcamentarias-de-obras-publicas",
+      "identity": {
+        "title": "Orientações para elaboração de planilhas orçamentárias de obras públicas",
+        "author": "Tribunal de Contas da União",
+        "year": 2014,
+        "version": "Brasília, TCU, 2014; manual conceitual preservado",
+        "identifier": "https://portal.tcu.gov.br/publicacoes-institucionais/cartilha-manual-ou-tutorial/orientacoes-para-elaboracao-de-planilhas-orcamentarias-de-obras-publicas"
+      },
+      "identity_status": "CHECKED_AGAINST_LOCAL_PRIMARY_MATERIAL",
+      "consulted_extent": "excerpt",
+      "assets": [
+        {
+          "role": "primary_pdf",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/introducao/fontes/originais/tcu-2014.pdf",
+          "sha256": "00d9662d42678d6a42842d1cda62598e58d9ccb5a1b03542a5c5500ca013bd12"
+        },
+        {
+          "role": "content",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/introducao/fontes/extracoes/tcu-2014.txt",
+          "sha256": "07410c6692960ea7da5bbaaa7997bb46ee9c6ce0d7dc3f8840e9050e9b597c7e"
+        },
+        {
+          "role": "metadata",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/introducao/fontes/tcu-metadata.txt",
+          "sha256": "dd38a5682f9e6c89633e7fbf8e96c8bb5463ed23d70f6cf972f70e66ce44dbfd"
+        }
+      ],
+      "support_corpus": [
+        {
+          "locator": "p.18 item2.8;pp.20–21 orçamento sintético;pp.21–22 composição unitária;pp.37–38 processo de orçamentação",
+          "quote": "O ciclo de orçamentação de uma obra começa com uma análise minuciosa dos projetos",
+          "quote_note": "Passagem curta consultada; quebras de linha podem estar normalizadas."
+        }
+      ],
+      "permitted_support": [
+        "Sequência conceitual de projeto para serviços e quantitativos",
+        "Custo unitário, composição e necessidade de compatibilidade das referências com o projeto"
+      ],
+      "limits": [
+        "Não usar manual de2014 como prova de legislação vigente em2026",
+        "Não confundir vinculação a códigos do estudo com geração integral do orçamento ou levantamento geométrico"
+      ],
+      "script_contexts": [
+        {
+          "slide": 3,
+          "quote": "- Projeto → serviços e quantidades → custos de referência → planilha orçamentária [TCU, 2014]."
+        },
+        {
+          "slide": 3,
+          "quote": "O orçamento de uma obra envolve identificar os serviços previstos, medir suas quantidades e avaliar seus custos unitários [TCU, 2014]. A planilha reúne descrições, unidades, quantidades e valores dos itens [TCU, 2014]. Nosso trabalho se concentra em uma ligação dentro desse processo: associar uma descrição ao serviço correspondente no catálogo de referência. Não estimamos quantidades nem geramos o orçamento completo."
+        }
+      ],
+      "existing_bibtex": {
+        "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/bibliografia-usada-v25.bib",
+        "sha256": "ef70b81cc7f5e20d7005627e25386b9f1c11444b14bb60fac369428e084608f3",
+        "key": "tcu2014planilhas",
+        "quote": "@manual{tcu2014planilhas,\n  author       = {{TCU}},\n  title        = {Orientações para elaboração de planilhas orçamentárias de obras públicas},\n  organization = {Tribunal de Contas da União},\n  address      = {Brasília},\n  year         = {2014},\n  url          = {https://portal.tcu.gov.br/publicacoes-institucionais/cartilha-manual-ou-tutorial/orientacoes-para-elaboracao-de-planilhas-orcamentarias-de-obras-publicas},\n  urlaccessdate = {13 out. 2026}\n}"
+      },
+      "publication_status": {
+        "state": "NOT_RECERTIFIED_REMOTELY_IN_THIS_TASK",
+        "reason": "Foram reabertos snapshots primários autorizados; não se presume ausência atual/global de errata, retratação ou nova versão."
+      },
+      "final_prose_approval": "NOT_GRANTED_BY_THIS_LOCATOR"
+    },
+    {
+      "id": "IBGE2017",
+      "citation_label": "IBGE, 2017",
+      "citation_key_existing": "ibge2017sinapi",
+      "proposed_reference_slide": 41,
+      "entry_full": "IBGE. Sistema nacional de pesquisa de custos e índices da construção civil: métodos de cálculo. Rio de Janeiro: IBGE, 2017. Relatórios metodológicos, v. 43. ISBN 978-85-240-4408-3.",
+      "link": "https://biblioteca.ibge.gov.br/visualizacao/livros/liv99992.pdf",
+      "identity": {
+        "title": "Sistema nacional de pesquisa de custos e índices da construção civil: métodos de cálculo",
+        "author": "Instituto Brasileiro de Geografia e Estatística — IBGE, Coordenação de Índices de Preços",
+        "year": 2017,
+        "version": "Relatórios metodológicos, v.43; Rio de Janeiro,2017; ISBN978-85-240-4408-3",
+        "identifier": "978-85-240-4408-3"
+      },
+      "identity_status": "CHECKED_AGAINST_LOCAL_PRIMARY_MATERIAL",
+      "consulted_extent": "excerpt",
+      "assets": [
+        {
+          "role": "content_and_primary_identity",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/ibge2017sinapi.txt",
+          "sha256": "1eef82baba8b0fe4c4fc44317d2b0bff26f89b2477e5bbbaff28bdc4952e8d89"
+        },
+        {
+          "role": "prior_receipt",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/ibge2017sinapi-recibo.json",
+          "sha256": "e429877728dc31be50276da75eae3b5ff705bee5f0eef0ae0d312bf5d9ca5263"
+        }
+      ],
+      "support_corpus": [
+        {
+          "locator": "Folha de rosto e ficha catalográfica no excerto primário preservado",
+          "quote": "Sistema Nacional de Pesquisa de\nCustos e Índices da Construção Civil",
+          "additional_quotes": [
+            "ISBN 978-85-240-4408-3",
+            "Rio de Janeiro\n                               2017"
+          ]
+        }
+      ],
+      "permitted_support": [
+        "Identificação nominal de SINAPI, somente esse uso no slide04"
+      ],
+      "limits": [
+        "Não certifica detalhes do método de cálculo nem legislação atual; leitura restrita à folha de rosto/ficha"
+      ],
+      "script_contexts": [
+        {
+          "slide": 4,
+          "quote": "- SINAPI: Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil [IBGE, 2017]."
+        },
+        {
+          "slide": 4,
+          "quote": "O SINAPI é o Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil [IBGE, 2017]. Vamos acompanhar um tubo PVC para esgoto, de dimensão nominal de 100 milímetros. No exemplo, o serviço não é o tubo isolado: a composição 89714 inclui seu fornecimento e sua instalação em uma condição específica [CAIXA, 2023]. O desenho destaca o tubo; os demais elementos de uma instalação são contexto, não insumos que estamos atribuindo a essa composição."
+        }
+      ],
+      "existing_bibtex": {
+        "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/bibliografia-usada-v25.bib",
+        "sha256": "ef70b81cc7f5e20d7005627e25386b9f1c11444b14bb60fac369428e084608f3",
+        "key": "ibge2017sinapi",
+        "quote": "@book{ibge2017sinapi,\n  author = {{IBGE}},\n  title = {Sistema nacional de pesquisa de custos e índices da construção civil: métodos de cálculo},\n  publisher = {IBGE},\n  address = {Rio de Janeiro},\n  series = {Relatórios metodológicos},\n  volume = {43},\n  year = {2017},\n  isbn = {978-85-240-4408-3},\n  url = {https://biblioteca.ibge.gov.br/visualizacao/livros/liv99992.pdf},\n  urlaccessdate = {14 out. 2026},\n  note = {Folha de rosto e ficha catalográfica consultadas para a identificação institucional}\n}"
+      },
+      "publication_status": {
+        "state": "NOT_RECERTIFIED_REMOTELY_IN_THIS_TASK",
+        "reason": "Foram reabertos snapshots primários autorizados; não se presume ausência atual/global de errata, retratação ou nova versão."
+      },
+      "final_prose_approval": "NOT_GRANTED_BY_THIS_LOCATOR"
+    },
+    {
+      "id": "CAIXA2023_ESGOTO",
+      "citation_label": "CAIXA, 2023",
+      "citation_key_existing": "caixa2023esgoto",
+      "proposed_reference_slide": 41,
+      "entry_full": "CAIXA ECONÔMICA FEDERAL. SINAPI: caderno técnico de composições — instalações prediais de esgoto: tubos e conexões. Última atualização: ago. 2023; aferição: ago. 2022. Versão documental preservada localmente.",
+      "link": "https://www.caixa.gov.br/sinapi",
+      "identity": {
+        "title": "CADERNO TÉCNICO DE COMPOSIÇÕES INSTALAÇÕES PREDIAIS DE ESGOTO - TUBOS E CONEXÕES",
+        "author": "CAIXA Econômica Federal",
+        "year": 2023,
+        "version": "Última atualização 08/2023; aferido em 08/2022; não confundir atualização com AF_08/2022",
+        "identifier": "SINAPI-CT-INSTALACOES-PREDIAIS-DE-ESGOTO-TUBOS-E-CONEXOES"
+      },
+      "identity_status": "CHECKED_AGAINST_LOCAL_PRIMARY_MATERIAL",
+      "consulted_extent": "excerpt",
+      "assets": [
+        {
+          "role": "primary_pdf",
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/sinapi_extract_taxonomy_deprecated/cadernos_tecnicos/pdfs/SINAPI-CT-INSTALACOES-PREDIAIS-DE-ESGOTO-TUBOS-E-CONEXOES.pdf",
+          "sha256": "3f537d5dc4073d4cebce0f15e845dc995ca3241da281fb06ba8fa019a445e994"
+        },
+        {
+          "role": "identity",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/esgoto-identidade.txt",
+          "sha256": "9360f53b6946388d4110fd242b8944143d91d6c4f86133332102fcbc06f3e8f0"
+        },
+        {
+          "role": "content",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/esgoto-89714.txt",
+          "sha256": "c57c1f3fbd373d0eb630b5a918e6f4b153db833fafdf599c8f4f35e3c83c8b4a"
+        },
+        {
+          "role": "content",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/esgoto-89800.txt",
+          "sha256": "9d241848dfb0636f7fa188f7ce12a5e4c4096ae23e16318b6c505be59f8871ca"
+        },
+        {
+          "role": "content",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/esgoto-89848.txt",
+          "sha256": "1e317a39d4dce99bd6d94ac64be5d22d1ab7154899fe31fc1d2b187776dba42c"
+        },
+        {
+          "role": "content",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/esgoto-introducao.txt",
+          "sha256": "81472e6891b1e17b0d0ea92c907e58697d5bb999dc06e7b087d3f62c2f3bc316"
+        }
+      ],
+      "support_corpus": [
+        {
+          "locator": "Identidade pp.1–2; introdução p.3; composição89714 pp.20–21;89800 p.88;89848 p.138",
+          "quote": "Utilizar os comprimentos de tubo indicados no projeto para instalação nesta parte do sistema",
+          "quote_note": "Passagem curta consultada; quebras de linha podem estar normalizadas."
+        }
+      ],
+      "permitted_support": [
+        "Composição é serviço com materiais e mão de obra, não apenas objeto tubo",
+        "Mesma família/dimensão100mm pode diferir pela aplicação",
+        "Definições documentais de ramal, prumada e subcoletor aéreo"
+      ],
+      "limits": [
+        "Trechos reabertos nesta tarefa; desenho da árvore no PDF não reinspecionado visualmente nesta rodada",
+        "Não incluir pia, sifão, abraçadeiras ou suportes como fornecidos pelo serviço89714",
+        "Não atribuir qualquer código a tubo sem preservar série normal e demais condições"
+      ],
+      "script_contexts": [
+        {
+          "slide": 4,
+          "quote": "- Serviço de referência: fornecimento e instalação do tubo [CAIXA, 2023]."
+        },
+        {
+          "slide": 4,
+          "quote": "O SINAPI é o Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil [IBGE, 2017]. Vamos acompanhar um tubo PVC para esgoto, de dimensão nominal de 100 milímetros. No exemplo, o serviço não é o tubo isolado: a composição 89714 inclui seu fornecimento e sua instalação em uma condição específica [CAIXA, 2023]. O desenho destaca o tubo; os demais elementos de uma instalação são contexto, não insumos que estamos atribuindo a essa composição."
+        },
+        {
+          "slide": 5,
+          "quote": "- Ramal: trecho horizontal dos pontos de coleta · 89714 [CAIXA, 2023]."
+        },
+        {
+          "slide": 5,
+          "quote": "- Prumada: encaminhamento vertical · 89800 [CAIXA, 2023]."
+        },
+        {
+          "slide": 5,
+          "quote": "- Subcoletor aéreo: recebe o esgoto dos tubos de queda antes da tubulação enterrada · 89848 [CAIXA, 2023]."
+        },
+        {
+          "slide": 5,
+          "quote": "No caderno de esgoto, os ramais recebem horizontalmente os efluentes dos pontos de coleta; as prumadas são encaminhamentos verticais; e os subcoletores aéreos conduzem o esgoto dos tubos de queda até as tubulações enterradas [CAIXA, 2023]. Mantendo PVC série normal e dimensão nominal de 100 milímetros, essas condições distinguem os serviços 89714, 89800 e 89848 [CAIXA, 2023]. A descrição do nosso exemplo não resolve a posição de instalação. Portanto, não vamos inventar essa informação para forçar um único código."
+        },
+        {
+          "slide": 13,
+          "quote": "- Composição 89714 · caderno de esgoto · página 20 [CAIXA, 2023]."
+        },
+        {
+          "slide": 13,
+          "quote": "- Componente: tubo PVC série normal instalado em ramal [CAIXA, 2023]."
+        },
+        {
+          "slide": 13,
+          "quote": "- Alternativas visíveis: 40 · 50 · 75 · 100 MM; caminho ativo: 100 MM [CAIXA, 2023]."
+        },
+        {
+          "slide": 13,
+          "quote": "O caderno apresenta composições com código, descrição e árvores de fatores [CAIXA, 2023]. A leitura multimodal solicita a sequência destacada da raiz até a folha e separa essa sequência das alternativas visíveis. Na composição 89714, o componente instalado em ramal e a dimensão de 100 milímetros formam o caminho ilustrado [CAIXA, 2023]. Pedir esse comportamento ao modelo não garante que toda imagem tenha sido lida corretamente."
+        },
+        {
+          "slide": 22,
+          "quote": "- Alternativas ilustradas: 89714 · 89800 · 89848 [CAIXA, 2023]."
+        },
+        {
+          "slide": 22,
+          "quote": "Agora podemos percorrer o exemplo inteiro sem saltar operações. A descrição orienta escolhas em opções do grafo; o par caderno e família define o contexto dos atributos; a família é expandida; e a consulta produz candidatos ordenados. A ausência da posição de instalação explica por que ilustramos alternativas de ramal, prumada e subcoletor aéreo, associadas aos códigos 89714, 89800 e 89848 [CAIXA, 2023]. O modelo ainda precisa selecionar entre os candidatos recebidos. Esse percurso é uma explicação didática do mecanismo, não um trace novo ou uma promessa de que toda execução devolva essas três alternativas."
+        }
+      ],
+      "existing_bibtex": {
+        "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/ReferenciasGrafoSinapi.bib",
+        "sha256": "a7b70719e6c22b09108682bf26e8c00d6ab458d80ae38c663017ae82d40faee9",
+        "key": "caixa2023esgoto",
+        "quote": "@manual{caixa2023esgoto,\n  author = {{Caixa Econômica Federal}},\n  title = {{SINAPI}: Caderno Técnico de Composições: Instalações Prediais de Esgoto -- Tubos e Conexões},\n  organization = {Caixa Econômica Federal},\n  year = {2023},\n  note = {Aferido em agosto de 2022; última atualização em agosto de 2023. Versão documental preservada no projeto, arquivo SINAPI-CT-INSTALACOES-PREDIAIS-DE-ESGOTO-TUBOS-E-CONEXOES.pdf}\n}"
+      },
+      "publication_status": {
+        "state": "NOT_RECERTIFIED_REMOTELY_IN_THIS_TASK",
+        "reason": "Foram reabertos snapshots primários autorizados; não se presume ausência atual/global de errata, retratação ou nova versão."
+      },
+      "final_prose_approval": "NOT_GRANTED_BY_THIS_LOCATOR",
+      "visual_support": {
+        "source_path": "/home/rrdls/eqm-code-renato-ramos/src/sinapi_extract_taxonomy_deprecated/cadernos_tecnicos/pdfs/SINAPI-CT-INSTALACOES-PREDIAIS-DE-ESGOTO-TUBOS-E-CONEXOES.pdf",
+        "source_sha256": "3f537d5dc4073d4cebce0f15e845dc995ca3241da281fb06ba8fa019a445e994",
+        "physical_pdf_page": 20,
+        "printed_page": 20,
+        "inspection": "A página foi renderizada com pdftoppm e examinada visualmente nesta tarefa. Cabeçalho89714; raiz TUBO PVC SÉRIE NORMAL INSTALADO EM RAMAL; folhas40,50,75,100MM; raiz e100MM destacadas em preto; três outras folhas claras.",
+        "rendered_temporary_path": "/tmp/eniac-caixa-bib.fioQde/esgoto-20.png",
+        "limits": "A observação comprova a aparência dessa página de origem, não fidelidade da árvore redesenhada nos slides."
+      }
+    },
+    {
+      "id": "SEVGILI2022",
+      "citation_label": "Sevgili et al., 2022",
+      "citation_key_existing": "sevgili2022neuralel",
+      "proposed_reference_slide": 41,
+      "entry_full": "SEVGILI, Özge; SHELMANOV, Artem; ARKHIPOV, Mikhail; PANCHENKO, Alexander; BIEMANN, Chris. Neural Entity Linking: A Survey of Models Based on Deep Learning. Semantic Web, v. 13, n. 3, p. 527–570, 2022. DOI: 10.3233/SW-222986. Conteúdo consultado: arXiv:2006.00575v4, 7 abr. 2022.",
+      "link": "https://arxiv.org/abs/2006.00575v4",
+      "identity": {
+        "title": "Neural Entity Linking: A Survey of Models Based on Deep Learning",
+        "author": "Özge Sevgili; Artem Shelmanov; Mikhail Arkhipov; Alexander Panchenko; Chris Biemann",
+        "year": 2022,
+        "version": "arXiv:2006.00575v4, 7 April 2022; manuscrito que identifica publicação definitiva em Semantic Web",
+        "identifier": "arXiv:2006.00575v4; DOI de publicação 10.3233/SW-222986"
+      },
+      "identity_status": "CHECKED_AGAINST_LOCAL_PRIMARY_MATERIAL",
+      "consulted_extent": "excerpt",
+      "assets": [
+        {
+          "role": "content",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/introducao/fontes/extracoes/sevgili-2022.txt",
+          "sha256": "19fa8789f0e5d2bb512deb9b85b299be5336c281b905d8b6c259bb6b2318ab31"
+        },
+        {
+          "role": "primary_pdf",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/introducao/fontes/originais/sevgili-2022.pdf",
+          "sha256": "88cc8ed7952c1806a3061f19557441d7c81aa83dfe48b0996d868da1ea468b4a"
+        },
+        {
+          "role": "prior_receipt",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/introducao/fontes/sevgili-receipt.json",
+          "sha256": "0636a662622e72480cf69450fa8fd553af0a244f16414e5f77fad7e3f47831ba"
+        },
+        {
+          "role": "metadata_primary_registry",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/sevgili-crossref-v9.json",
+          "sha256": "a402973d37b0c54782d10574485a139ef8ce0c80d0d7dcc65258da5ca83066ea"
+        }
+      ],
+      "support_corpus": [
+        {
+          "locator": "Identidade e seção 1 Introduction; seção 2.2 e legenda da Figura 2 (linhas 308–312)",
+          "quote": "EL is the task of identifying an entity mention in the",
+          "quote_note": "Passagem curta consultada; quebras de linha podem estar normalizadas."
+        }
+      ],
+      "permitted_support": [
+        "Vincular menção em contexto a registro da base",
+        "Geração de candidatos seguida de desambiguação/ranking"
+      ],
+      "limits": [
+        "O texto efetivamente consultado é preprint v4, não alegar cotejo integral da versão definitiva",
+        "O método próprio recebe descrição consolidada, não executa toda arquitetura genérica de detecção de menções da revisão"
+      ],
+      "script_contexts": [
+        {
+          "slide": 6,
+          "quote": "- Vinculação de entidades: associar uma menção textual a uma entidade de referência [Shen et al., 2015; Sevgili et al., 2022]."
+        },
+        {
+          "slide": 6,
+          "quote": "Em vinculação de entidades, uma expressão textual é associada a uma entidade de uma base de referência [Shen et al., 2015; Sevgili et al., 2022]. Aqui, a entidade de destino é um serviço SINAPI, não apenas uma categoria como tubulação. A descrição pode omitir distinções do catálogo; por isso, nossa política de avaliação admite conjuntos de códigos aceitáveis. A saída é limitada a até três serviços, e a métrica verificará se ao menos um deles pertence a esse conjunto."
+        }
+      ],
+      "existing_bibtex": {
+        "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.bib",
+        "sha256": "45f4b500c370c6ae27dff66e2dd0ec73503bae4eab673c0d0d2bd37de731dcde",
+        "key": "sevgili2022neuralel",
+        "quote": "@article{sevgili2022neuralel,\n  author       = {Sevgili, {\\\"O}zge and Shelmanov, Artem and Arkhipov, Mikhail and Panchenko, Alexander and Biemann, Chris},\n  title        = {Neural Entity Linking: A Survey of Models Based on Deep Learning},\n  journal      = {Semantic Web},\n  volume       = {13},\n  number       = {3},\n  pages        = {527--570},\n  year         = {2022},\n  doi          = {10.3233/SW-222986}\n}"
+      },
+      "publication_status": {
+        "state": "NOT_RECERTIFIED_REMOTELY_IN_THIS_TASK",
+        "reason": "Foram reabertos snapshots primários autorizados; não se presume ausência atual/global de errata, retratação ou nova versão."
+      },
+      "final_prose_approval": "NOT_GRANTED_BY_THIS_LOCATOR",
+      "version_note": "Título/autores/DOI/volume13/numero3/pp527–570 conferidos no Crossref local; o conteúdo aberto é o preprint v4. A entrada distingue os dois materiais."
+    },
+    {
+      "id": "MANNING2008",
+      "citation_label": "Manning et al., 2008",
+      "citation_key_existing": "manning2008ir",
+      "proposed_reference_slide": 41,
+      "entry_full": "MANNING, Christopher D.; RAGHAVAN, Prabhakar; SCHÜTZE, Hinrich. Introduction to Information Retrieval. Cambridge University Press, 2008. Edição HTML dos autores, seção Evaluation of unranked retrieval sets.",
+      "link": "https://nlp.stanford.edu/IR-book/html/htmledition/evaluation-of-unranked-retrieval-sets-1.html",
+      "identity": {
+        "title": "Introduction to Information Retrieval",
+        "author": "Christopher D. Manning; Prabhakar Raghavan; Hinrich Schütze",
+        "year": 2008,
+        "version": "Cambridge University Press; edição HTML identificada no site dos autores como 2009.04.07",
+        "identifier": "ISBN0521865719; https://nlp.stanford.edu/IR-book/"
+      },
+      "identity_status": "CHECKED_AGAINST_LOCAL_PRIMARY_MATERIAL",
+      "consulted_extent": "excerpt",
+      "assets": [
+        {
+          "role": "content_metrics",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/avaliacao-experimental-mecanismos/fontes/manning-v6/metricas.txt",
+          "sha256": "15e21137ace82c77350c93b9300b0b3588c93b7d3d8ef0c1ed0e0af16a3070d5"
+        },
+        {
+          "role": "primary_html",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/avaliacao-experimental-mecanismos/fontes/manning-v6/metricas.html",
+          "sha256": "87f89e227470202e8d1b71f9618c442c574cb8169800b115129c952b980b3a2e"
+        },
+        {
+          "role": "identity",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/avaliacao-experimental-mecanismos/fontes/manning-v6/identidade.txt",
+          "sha256": "c00bd469a4f22e815f0dd019a2990bca28ab0ce18a4907ccb8e0984478f93bc6"
+        },
+        {
+          "role": "prior_receipt",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/avaliacao-experimental-mecanismos/fontes/manning-v6/recibo-consulta.json",
+          "sha256": "d5d0f48f79831ce20303c1758686c9487b4ca651dd2239c6ecc93f16d9d2f93d"
+        },
+        {
+          "role": "content_vectors",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/ir-passagens-identificadas.txt",
+          "sha256": "c2ed032f1f686e0a954f8637b78e58cb6d4b34814bb83b2e92042e00139790aa"
+        },
+        {
+          "role": "content_idf",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/ir-idf.txt",
+          "sha256": "ffd2b5fe03a7ce9d46cd22f3c760476457ef65d35a7c2397fb01957d0ecba286"
+        },
+        {
+          "role": "content_inverted_index",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/ir-index.txt",
+          "sha256": "c20b2f6bb042faee7ae29283b9d30fe9bcc65f6559a284614ec62d25362c729a"
+        }
+      ],
+      "support_corpus": [
+        {
+          "asset": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/avaliacao-experimental-mecanismos/fontes/manning-v6/metricas.txt",
+          "locator": "Capítulo8, Evaluation of unranked retrieval sets: definições P/R e equações38/39 (linhas14–50); F1 balanceado e equação41 (linhas98–131)",
+          "quote": "tp/(tp + fp)",
+          "additional_quotes": [
+            "tp/(tp + fn)",
+            "F_{\\beta=1} = \\frac{2PR}{P+R}"
+          ],
+          "supports": "Definições de precisão/revocação e F1 como média harmônica balanceada, não uma média aritmética."
+        },
+        {
+          "asset": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/ir-passagens-identificadas.txt",
+          "locator": "Página Dot products, trecho após URL específica: linhas95 em diante",
+          "quote": "one component in the vector for each dictionary term",
+          "supports": "Representação documental por eixos de termos, produto interno e normalização pelo comprimento vetorial."
+        },
+        {
+          "asset": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/ir-idf.txt",
+          "locator": "Página Inverse document frequency: definição de df e equação21",
+          "quote": "the number of documents in the collection that contain a term",
+          "supports": "Distinguir frequência documental de frequência de ocorrências; IDF como ponderação por coleção."
+        },
+        {
+          "asset": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/ir-index.txt",
+          "locator": "Seção A first take at building an inverted index: passos e relação dictionary/postings",
+          "quote": "creating an inverted index",
+          "supports": "Do texto a termos normalizados e associação termo→documentos."
+        }
+      ],
+      "permitted_support": [
+        "P=TP/(TP+FP),R=TP/(TP+FN),F1=2PR/(P+R)",
+        "Representação por uma coordenada por termo e operações vetoriais",
+        "Dicionário e postings do índice invertido; definição de df/IDF"
+      ],
+      "limits": [
+        "Aplicação a pares de atributos do estudo é definição operacional própria, conferida no código do avaliador; o livro não é um resultado SINAPI.",
+        "Os trechos locais de Manning sobre vetores não contêm literalmente a explicação de armazenamento somente de não zeros; para a identificação explícita de representação esparsa, DPR2020 p6769 já foi consultado.",
+        "Não atribuir IDF ativo ao baseline sem prova da configuração do servidor.",
+        "Partes de fórmulas na extração HTML possuem marcadores de truncamento; P/R das equações38/39 e F1 da equação41 estão explícitos no texto e HTML preservados."
+      ],
+      "script_contexts": [
+        {
+          "slide": 30,
+          "quote": "- Precisão = acertos previstos / total previsto; revocação = acertos previstos / total esperado [Manning et al., 2008]."
+        },
+        {
+          "slide": 30,
+          "quote": "- F1 = 2 × precisão × revocação / (precisão + revocação) [Manning et al., 2008]."
+        },
+        {
+          "slide": 30,
+          "quote": "Precisão mede a fração aceitável do que foi previsto, enquanto revocação mede a fração recuperada do conjunto esperado [Manning et al., 2008]. F1 combina as duas pela média harmônica, que é duas vezes seu produto dividido por sua soma quando essa soma é positiva [Manning et al., 2008]. No avaliador de atributos, frações com denominador zero e F1 com soma zero recebem o valor zero. Neste exemplo sintético, material PVC coincide, mas dimensão 75 milímetros não coincide com dimensão 100 milímetros: temos um par correto, um falso positivo e um falso negativo. As duas frações e o F1 valem cinquenta por cento. Nos resultados de atributos, calculamos o F1 de cada descrição e depois a média entre os casos elegíveis; não somamos todos os pares do benchmark para produzir um único F1 micro."
+        }
+      ],
+      "existing_bibtex": {
+        "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/bibliografia-usada-v25.bib",
+        "sha256": "ef70b81cc7f5e20d7005627e25386b9f1c11444b14bb60fac369428e084608f3",
+        "key": "manning2008ir",
+        "quote": "@book{manning2008ir,\n author = {Manning, Christopher D. and Raghavan, Prabhakar and Sch{\\\"u}tze, Hinrich},\n title = {Introduction to Information Retrieval},\n publisher = {Cambridge University Press},\n year = {2008},\n isbn = {0521865719},\n url = {https://nlp.stanford.edu/IR-book/},\n urlaccessdate = {13 out. 2026}\n}"
+      },
+      "publication_status": {
+        "state": "NOT_RECERTIFIED_REMOTELY_IN_THIS_TASK",
+        "reason": "Foram reabertos snapshots primários autorizados; não se presume ausência atual/global de errata, retratação ou nova versão."
+      },
+      "final_prose_approval": "NOT_GRANTED_BY_THIS_LOCATOR"
+    },
+    {
+      "id": "GATTO2025",
+      "citation_label": "Gatto et al., 2025",
+      "citation_key_existing": "gatto2025cost",
+      "proposed_reference_slide": 42,
+      "entry_full": "GATTO, Chiara; MIRARCHI, Claudio; PAVAN, Alberto. Towards Automation in Cost Estimation: LLM-based Methodology for Classifying and Extracting Cost Data from Tender Documents. European Conference on Computing in Construction, 2025. DOI: 10.35490/EC3.2025.370.",
+      "link": "https://ec-3.org/publication/ec32025_370/",
+      "identity": {
+        "title": "Towards Automation in Cost Estimation: LLM-based Methodology for Classifying and Extracting Cost Data from Tender Documents",
+        "author": "Chiara Gatto; Claudio Mirarchi; Alberto Pavan",
+        "year": 2025,
+        "version": "EC3/CIB W78, Porto, July14–17,2025; DOI10.35490/EC3.2025.370",
+        "identifier": "10.35490/EC3.2025.370"
+      },
+      "identity_status": "CHECKED_AGAINST_LOCAL_PRIMARY_MATERIAL",
+      "consulted_extent": "abstract",
+      "assets": [
+        {
+          "role": "primary_pdf",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/introducao/fontes/originais/ec3-2025-370.pdf",
+          "sha256": "5f8dd0bc7e6fb057b20dfc8e287020ac2734ba7b212a34e29a1a957e841fc2e2"
+        },
+        {
+          "role": "primary_page_image",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/introducao/fontes/extracoes/ec3-2025-370-p1.png",
+          "sha256": "0e2bbf889db5b9bc1c076813625570d934ef25a0966d55af4a99b3bf9ac8231e"
+        },
+        {
+          "role": "content",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/introducao-mecanismos/fontes/externas/gatto-transcricao-p1-v4.txt",
+          "sha256": "8a210c8447dc236b83fbbac8945468bc428e0066dcccd31990c3d40ebf112133"
+        },
+        {
+          "role": "publisher_abstract",
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/fonte-ec32025_370.txt",
+          "sha256": "8281eb89b6102510511aadd4ad103d846daa02361930cb3bc27b26dea1eac3c3"
+        },
+        {
+          "role": "metadata",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/introducao/fontes/originais/gatto-crossref.json",
+          "sha256": "c05881f2f4ab7cecdc752fada6f0febf5d4022869c05572f9cd56eb72b1b5289"
+        },
+        {
+          "role": "prior_receipt",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/introducao/fontes/gatto-receipt.json",
+          "sha256": "b2ff9034d01538bb5e7a215cb681ca13cea826cee1cc79e867b37e500550a7e6"
+        }
+      ],
+      "support_corpus": [
+        {
+          "locator": "p.1 do PDF, Abstract; imagem da p.1 reaberta visualmente; página oficial EC3",
+          "quote": "classifies cost descriptions into a three-level hierarchical taxonomy and extracts relevant information",
+          "quote_note": "Passagem curta consultada; quebras de linha podem estar normalizadas."
+        }
+      ],
+      "permitted_support": [
+        "Classificação de descrições de custos em taxonomia de três níveis",
+        "Extração de informação e organização em banco como saída descrita no resumo"
+      ],
+      "limits": [
+        "Extração textual geral do PDF é corrompida; não usar bytes ilegíveis como fonte de texto",
+        "Sem alegar ausência de etapas em todo o método só pelo abstract",
+        "F1 do trabalho não é comparável diretamente a Hit@3 SINAPI"
+      ],
+      "script_contexts": [
+        {
+          "slide": 8,
+          "quote": "- Descrições de custos → classificação em taxonomia e extração de informações [Gatto et al., 2025]."
+        },
+        {
+          "slide": 8,
+          "quote": "Gatto e colaboradores tratam classificação de descrições de custos em uma taxonomia de três níveis e extração de informações para uma base de dados [Gatto et al., 2025]. Sousa e colaboradores apresentam tarefas de contratos públicos portugueses rotuladas para classificação multirrótulo, com ampliação do treinamento por dados sintéticos [Sousa et al., 2025]. No nosso método, categorias são decisões intermediárias; o destino pretendido é o serviço codificado. Essa comparação situa tarefas e saídas, sem declarar que todo trabalho anterior se limita a classificar."
+        }
+      ],
+      "existing_bibtex": {
+        "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.bib",
+        "sha256": "45f4b500c370c6ae27dff66e2dd0ec73503bae4eab673c0d0d2bd37de731dcde",
+        "key": "gatto2025cost",
+        "quote": "@inproceedings{gatto2025cost,\n  author    = {Gatto, Chiara and Mirarchi, Claudio and Pavan, Alberto},\n  title     = {Towards Automation in Cost Estimation: {LLM}-Based Methodology for Classifying and Extracting Cost Data from Tender Documents},\n  booktitle = {Proceedings of the 2025 European Conference on Computing in Construction},\n  year      = {2025},\n  doi       = {10.35490/EC3.2025.370},\n  url       = {https://doi.org/10.35490/EC3.2025.370}\n}"
+      },
+      "publication_status": {
+        "state": "NOT_RECERTIFIED_REMOTELY_IN_THIS_TASK",
+        "reason": "Foram reabertos snapshots primários autorizados; não se presume ausência atual/global de errata, retratação ou nova versão."
+      },
+      "final_prose_approval": "NOT_GRANTED_BY_THIS_LOCATOR"
+    },
+    {
+      "id": "SOUSA2025",
+      "citation_label": "Sousa et al., 2025",
+      "citation_key_existing": "sousa2025boq",
+      "proposed_reference_slide": 42,
+      "entry_full": "SOUSA, Luís Jacques de; MARTINS, João Poças; SANHUDO, Luís; SILVA, João Miguel. Portuguese Construction Dataset for AI: BOQ Text Extraction and Synthetic Data Augmentation Using LLMs. European Conference on Computing in Construction, 2025. DOI: 10.35490/EC3.2025.454.",
+      "link": "https://ec-3.org/publication/ec32025_454/",
+      "identity": {
+        "title": "Portuguese Construction Dataset for AI: BOQ Text Extraction and Synthetic Data Augmentation Using LLMs",
+        "author": "Luís Jacques de Sousa; João Poças Martins; Luís Sanhudo; João Miguel Silva",
+        "year": 2025,
+        "version": "EC3/CIB W78, Porto, July14–17,2025; DOI10.35490/EC3.2025.454",
+        "identifier": "10.35490/EC3.2025.454"
+      },
+      "identity_status": "CHECKED_AGAINST_LOCAL_PRIMARY_MATERIAL",
+      "consulted_extent": "excerpt",
+      "assets": [
+        {
+          "role": "primary_pdf",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/introducao/fontes/originais/ec3-2025-454.pdf",
+          "sha256": "e2507ff73a73ab44aba2c16e2adb8b0c474389f1a006e1f16d5efcaf764eb5a3"
+        },
+        {
+          "role": "content",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/introducao/fontes/extracoes/ec3-2025-454.txt",
+          "sha256": "f583948024278f856e2ec23e11b8f7aeba762e529a1795efa1db20937a708ef7"
+        },
+        {
+          "role": "publisher_abstract",
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/fonte-ec32025_454.txt",
+          "sha256": "292bd0a1da8a150a9d79a65431ba795fa3f2b0f1e7aedbe1b6d6794ed4be231b"
+        },
+        {
+          "role": "metadata",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/introducao/fontes/originais/sousa-crossref.json",
+          "sha256": "82860446dff34742f5ec08baa6172885cdc7d424cf4f392a7b15ddb79a44c8d0"
+        },
+        {
+          "role": "prior_receipt",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/introducao/fontes/sousa-receipt.json",
+          "sha256": "7b003722efb1e658ce110aca49c4096870eec0675153de56c4c0b171bf864ea4"
+        }
+      ],
+      "support_corpus": [
+        {
+          "locator": "Abstract e Methods, pp.1–2; hierarquia e Synthetic Data Generation",
+          "quote": "structured for multilabel classification",
+          "quote_note": "Passagem curta consultada; quebras de linha podem estar normalizadas."
+        }
+      ],
+      "permitted_support": [
+        "Corpus português de tarefas BoQ com rótulos hierárquicos",
+        "Uso de GPT-4o mini para aumento sintético restrito ao treinamento, conforme trecho do método"
+      ],
+      "limits": [
+        "Português refere-se ao corpus de contratos de Portugal, não evidência automática sobre SINAPI brasileiro",
+        "Não afirmar que o estudo avaliou o mesmo problema/métrica/catálogo",
+        "Não converter descrição de dataset em avaliação causal da técnica"
+      ],
+      "script_contexts": [
+        {
+          "slide": 8,
+          "quote": "- Itens de contratação em português → classificação multirrótulo e ampliação sintética do treinamento [Sousa et al., 2025]."
+        },
+        {
+          "slide": 8,
+          "quote": "Gatto e colaboradores tratam classificação de descrições de custos em uma taxonomia de três níveis e extração de informações para uma base de dados [Gatto et al., 2025]. Sousa e colaboradores apresentam tarefas de contratos públicos portugueses rotuladas para classificação multirrótulo, com ampliação do treinamento por dados sintéticos [Sousa et al., 2025]. No nosso método, categorias são decisões intermediárias; o destino pretendido é o serviço codificado. Essa comparação situa tarefas e saídas, sem declarar que todo trabalho anterior se limita a classificar."
+        }
+      ],
+      "existing_bibtex": {
+        "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.bib",
+        "sha256": "45f4b500c370c6ae27dff66e2dd0ec73503bae4eab673c0d0d2bd37de731dcde",
+        "key": "sousa2025boq",
+        "quote": "@inproceedings{sousa2025boq,\n  author    = {Sousa, Lu{\\'i}s Jacques de and Martins, Jo{\\~a}o Po{\\c{c}}as and Sanhudo, Lu{\\'i}s and Silva, Jo{\\~a}o Miguel},\n  title     = {Portuguese Construction Dataset for {AI}: {BOQ} Text Extraction and Synthetic Data Augmentation Using {LLM}s},\n  booktitle = {Proceedings of the 2025 European Conference on Computing in Construction},\n  year      = {2025},\n  doi       = {10.35490/EC3.2025.454},\n  url       = {https://doi.org/10.35490/EC3.2025.454}\n}"
+      },
+      "publication_status": {
+        "state": "NOT_RECERTIFIED_REMOTELY_IN_THIS_TASK",
+        "reason": "Foram reabertos snapshots primários autorizados; não se presume ausência atual/global de errata, retratação ou nova versão."
+      },
+      "final_prose_approval": "NOT_GRANTED_BY_THIS_LOCATOR"
+    },
+    {
+      "id": "BOSCARIOL2024",
+      "citation_label": "Boscariol et al., 2024",
+      "citation_key_existing": "boscariol2024aim",
+      "proposed_reference_slide": 42,
+      "entry_full": "BOSCARIOL, Marta; MESCHINI, Silvia; TAGLIABUE, Lavinia Chiara. A Methodological Approach to Asset Information Management via Knowledge Graphs and Large Language Models. European Conference on Computing in Construction, 2024. DOI: 10.35490/EC3.2024.286.",
+      "link": "https://ec-3.org/publication/ec32024_286/",
+      "identity": {
+        "title": "A Methodological Approach to Asset Information Management via Knowledge Graphs and Large Language Models",
+        "author": "Marta Boscariol; Silvia Meschini; Lavinia Chiara Tagliabue",
+        "year": 2024,
+        "version": "EC3 2024; DOI10.35490/EC3.2024.286",
+        "identifier": "10.35490/EC3.2024.286"
+      },
+      "identity_status": "CHECKED_AGAINST_LOCAL_PRIMARY_MATERIAL",
+      "consulted_extent": "abstract_and_excerpt",
+      "assets": [
+        {
+          "role": "publisher_abstract",
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/fonte-ec32024_286.txt",
+          "sha256": "2c10e70ab8c25174d2abeb2d74955afb65c813b475b20ec25bf5b399c0b5056a"
+        },
+        {
+          "role": "primary_html",
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/fonte-ec32024_286.html",
+          "sha256": "91ea9824a4e474fd4e091370ce76076d404a5904f8e1f05a426cda300aef0182"
+        },
+        {
+          "role": "content_excerpt",
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/trecho-boscariol-grafo.txt",
+          "sha256": "90830e1751a451c9ae5ad8d7819441ce030b7fd9737d7043575f246965f67794"
+        },
+        {
+          "role": "prior_receipts",
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/consultas-fontes-texto.json",
+          "sha256": "8b3a16fe22d7852ee559080d9bfd820cb1871aa3a8d699bebf802313d310d64c"
+        }
+      ],
+      "support_corpus": [
+        {
+          "locator": "Abstract da página oficial, linhas 54–60; excerto registrado da p.4, LLMs for Knowledge Graph generation from text: the technological pipeline",
+          "quote": "are meant to be used both in the graph creation phase",
+          "quote_note": "Passagem curta consultada; quebras de linha podem estar normalizadas."
+        }
+      ],
+      "permitted_support": [
+        "Gestão de informações de ativos via ontologias/KGs e LLMs",
+        "LLMs previstos para criação do grafo e consulta/conhecimento na abordagem descrita"
+      ],
+      "limits": [
+        "Não foi localizado aqui o PDF integral atual; existe excerto fiel identificado da p.4",
+        "Abstract chama pipeline de theorized e menciona teste de amostra; não promover a validação ampla",
+        "Não alegar inexistência de entidade/catálogo/validação não relatada no trecho"
+      ],
+      "script_contexts": [
+        {
+          "slide": 9,
+          "quote": "- Gestão de informações de ativos construídos: proposta com grafos e modelos de linguagem [Boscariol et al., 2024]."
+        },
+        {
+          "slide": 9,
+          "quote": "Boscariol e colaboradoras propõem combinar modelos de linguagem e grafos para organizar informações e apoiar consultas na gestão de ativos construídos [Boscariol et al., 2024]. Iranmanesh e colaboradoras recuperam propriedades e relações de modelos digitais de edificações por perguntas em linguagem natural [Iranmanesh et al., 2025]. Nosso recorte é outro: usar a estrutura de um catálogo de custos para fornecer opções às decisões intermediárias e recuperar serviços candidatos. Não compararemos os números desses estudos com os nossos."
+        }
+      ],
+      "existing_bibtex": {
+        "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.bib",
+        "sha256": "45f4b500c370c6ae27dff66e2dd0ec73503bae4eab673c0d0d2bd37de731dcde",
+        "key": "boscariol2024aim",
+        "quote": "@inproceedings{boscariol2024aim,\n  author    = {Boscariol, Marta and Meschini, Silvia and Tagliabue, Lavinia Chiara},\n  title     = {A Methodological Approach to Asset Information Management via Knowledge Graphs and Large Language Models},\n  booktitle = {Proceedings of the 2024 European Conference on Computing in Construction},\n  year      = {2024},\n  doi       = {10.35490/EC3.2024.286},\n  url       = {https://doi.org/10.35490/EC3.2024.286}\n}"
+      },
+      "publication_status": {
+        "state": "NOT_RECERTIFIED_REMOTELY_IN_THIS_TASK",
+        "reason": "Foram reabertos snapshots primários autorizados; não se presume ausência atual/global de errata, retratação ou nova versão."
+      },
+      "final_prose_approval": "NOT_GRANTED_BY_THIS_LOCATOR"
+    },
+    {
+      "id": "IRANMANESH2025",
+      "citation_label": "Iranmanesh et al., 2025",
+      "citation_key_existing": "iranmanesh2025graphrag",
+      "proposed_reference_slide": 42,
+      "entry_full": "IRANMANESH, Sima; SAADANY, Hadeel; VAKAJ, Edlira. LLM-assisted Graph-RAG Information Extraction from IFC Data. European Conference on Computing in Construction, 2025. DOI: 10.35490/EC3.2025.366.",
+      "link": "https://ec-3.org/publication/ec32025_366/",
+      "identity": {
+        "title": "LLM-assisted Graph-RAG Information Extraction from IFC Data",
+        "author": "Sima Iranmanesh; Hadeel Saadany; Edlira Vakaj",
+        "year": 2025,
+        "version": "EC3 2025; DOI10.35490/EC3.2025.366",
+        "identifier": "10.35490/EC3.2025.366"
+      },
+      "identity_status": "CHECKED_AGAINST_LOCAL_PRIMARY_MATERIAL",
+      "consulted_extent": "abstract",
+      "assets": [
+        {
+          "role": "publisher_abstract",
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/fonte-ec32025_366.txt",
+          "sha256": "5a5725607f587fbe212ed7e1afd9ab0cb05ecce243abef138e8196e3b4d1b9f4"
+        },
+        {
+          "role": "primary_html",
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/fonte-ec32025_366.html",
+          "sha256": "8d2d65c8c79d5c07fda176122abf9c56ea5154b50b8b6200715acaec482dd0d9"
+        },
+        {
+          "role": "prior_receipts",
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/consultas-fontes-texto.json",
+          "sha256": "8b3a16fe22d7852ee559080d9bfd820cb1871aa3a8d699bebf802313d310d64c"
+        }
+      ],
+      "support_corpus": [
+        {
+          "locator": "Título/autoria/DOI e Abstract na página oficial, linhas 54–58 do texto",
+          "quote": "retrieve building object properties and their relations",
+          "quote_note": "Passagem curta consultada; quebras de linha podem estar normalizadas."
+        }
+      ],
+      "permitted_support": [
+        "Extração de propriedades e relações de objetos IFC",
+        "Uso de Graph-RAG para consulta em linguagem natural com GPT-4o, conforme resumo"
+      ],
+      "limits": [
+        "Somente abstract reaberto; não alegar arquitetura detalhada, métricas ou limitações além do texto",
+        "Não confundir consulta ao modelo IFC com vinculação avaliada a códigos de custos"
+      ],
+      "script_contexts": [
+        {
+          "slide": 9,
+          "quote": "- Consulta a propriedades e relações de modelos de edificações [Iranmanesh et al., 2025]."
+        },
+        {
+          "slide": 9,
+          "quote": "Boscariol e colaboradoras propõem combinar modelos de linguagem e grafos para organizar informações e apoiar consultas na gestão de ativos construídos [Boscariol et al., 2024]. Iranmanesh e colaboradoras recuperam propriedades e relações de modelos digitais de edificações por perguntas em linguagem natural [Iranmanesh et al., 2025]. Nosso recorte é outro: usar a estrutura de um catálogo de custos para fornecer opções às decisões intermediárias e recuperar serviços candidatos. Não compararemos os números desses estudos com os nossos."
+        }
+      ],
+      "existing_bibtex": {
+        "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.bib",
+        "sha256": "45f4b500c370c6ae27dff66e2dd0ec73503bae4eab673c0d0d2bd37de731dcde",
+        "key": "iranmanesh2025graphrag",
+        "quote": "@inproceedings{iranmanesh2025graphrag,\n  author    = {Iranmanesh, Sima and Saadany, Hadeel and Vakaj, Edlira},\n  title     = {{LLM}-Assisted {Graph-RAG} Information Extraction from {IFC} Data},\n  booktitle = {Proceedings of the 2025 European Conference on Computing in Construction},\n  year      = {2025},\n  doi       = {10.35490/EC3.2025.366},\n  url       = {https://doi.org/10.35490/EC3.2025.366}\n}"
+      },
+      "publication_status": {
+        "state": "NOT_RECERTIFIED_REMOTELY_IN_THIS_TASK",
+        "reason": "Foram reabertos snapshots primários autorizados; não se presume ausência atual/global de errata, retratação ou nova versão."
+      },
+      "final_prose_approval": "NOT_GRANTED_BY_THIS_LOCATOR"
+    },
+    {
+      "id": "HERMAN2005",
+      "citation_label": "Herman, 2005",
+      "citation_key_existing": "herman2005tutorial",
+      "proposed_reference_slide": 42,
+      "entry_full": "HERMAN, Ivan. Tutorial on Semantic Web Technologies. W3C, Trento, 14 dez. 2005. Página 49 do PDF: distinção TBox/ABox.",
+      "link": "https://www.w3.org/2005/Talks/1214-Trento-IH/Overview.pdf",
+      "identity": {
+        "title": "Tutorial on Semantic Web Technologies",
+        "author": "Ivan Herman, W3C",
+        "year": 2005,
+        "version": "Trento, 14 December 2005; slide/página 49 do PDF",
+        "identifier": "https://www.w3.org/2005/Talks/1214-Trento-IH/Overview.pdf"
+      },
+      "identity_status": "CHECKED_AGAINST_LOCAL_PRIMARY_MATERIAL",
+      "consulted_extent": "excerpt",
+      "assets": [
+        {
+          "role": "content",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/herman-excerto.txt",
+          "sha256": "6261cc3104593bffcd41b2afdb37eabbadb18110e200f522ae6b25c5225f7f8e"
+        },
+        {
+          "role": "prior_receipt",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/herman-receipt.json",
+          "sha256": "52547e7b8519740c5a671b1b0aaf1756e841bf0df5f258fb56422ac4723618b4"
+        },
+        {
+          "role": "prior_identity_note",
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/replanejamento/fontes-herman-metadados.txt",
+          "sha256": "d73ad92473d689690fe57da2c375c5679806e6d71ad395e64e7a222296739f56"
+        }
+      ],
+      "support_corpus": [
+        {
+          "locator": "Schema Example in RDF/XML; página 49 do PDF, excerto local linhas 18–34",
+          "quote": "“Terminological box”, “TBox”; and “Assertions”, “Assertion box”, “ABox”",
+          "quote_note": "Passagem curta consultada; quebras de linha podem estar normalizadas."
+        }
+      ],
+      "permitted_support": [
+        "Distinção pedagógica entre esquema/tipos e asserções de dados"
+      ],
+      "limits": [
+        "Tutorial, não especificação normativa exclusiva de toda semântica TBox/ABox",
+        "Não implica separação física de arquivos nem reasoner executado no projeto"
+      ],
+      "script_contexts": [
+        {
+          "slide": 11,
+          "quote": "- TBox: terminologia; ABox: asserções sobre instâncias [Herman, 2005]."
+        },
+        {
+          "slide": 11,
+          "quote": "Nossa representação distingue tipos de entidade e as propriedades usadas para relacioná-los. A distinção entre terminologia e asserções sobre instâncias é expressa pelos termos TBox e ABox [Herman, 2005]. Aqui, isso ajuda a separar o esquema dos serviços concretos que o preenchem. Não estamos afirmando que toda compatibilidade técnica é demonstrada por um raciocinador ontológico: as operações que veremos são escolhas e consultas sobre relações registradas."
+        }
+      ],
+      "existing_bibtex": {
+        "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/ReferenciasGrafoSinapi.bib",
+        "sha256": "a7b70719e6c22b09108682bf26e8c00d6ab458d80ae38c663017ae82d40faee9",
+        "key": "herman2005tutorial",
+        "quote": "@misc{herman2005tutorial,\n  author = {Herman, Ivan},\n  title = {Tutorial on Semantic Web Technologies},\n  organization = {World Wide Web Consortium},\n  year = {2005},\n  note = {Tutorial apresentado em Trento, Itália, em 14 de dezembro de 2005, no SWAP2005. Página 49 do PDF consultada para a nomenclatura TBox/ABox},\n  url = {https://www.w3.org/2005/Talks/1214-Trento-IH/Overview.pdf},\n  urlaccessdate = {13 out. 2026}\n}"
+      },
+      "publication_status": {
+        "state": "NOT_RECERTIFIED_REMOTELY_IN_THIS_TASK",
+        "reason": "Foram reabertos snapshots primários autorizados; não se presume ausência atual/global de errata, retratação ou nova versão."
+      },
+      "final_prose_approval": "NOT_GRANTED_BY_THIS_LOCATOR"
+    },
+    {
+      "id": "RDF2014",
+      "citation_label": "W3C, 2014",
+      "citation_key_existing": "w3c2014rdf",
+      "proposed_reference_slide": 42,
+      "entry_full": "W3C. RDF 1.1 Concepts and Abstract Syntax. Editores: Richard Cyganiak, David Wood e Markus Lanthaler. W3C Recommendation, 25 fev. 2014.",
+      "link": "https://www.w3.org/TR/2014/REC-rdf11-concepts-20140225/",
+      "identity": {
+        "title": "RDF 1.1 Concepts and Abstract Syntax",
+        "author": "Richard Cyganiak; David Wood; Markus Lanthaler (editores), W3C",
+        "year": 2014,
+        "version": "W3C Recommendation, 25 February 2014",
+        "identifier": "https://www.w3.org/TR/2014/REC-rdf11-concepts-20140225/"
+      },
+      "identity_status": "CHECKED_AGAINST_LOCAL_PRIMARY_MATERIAL",
+      "consulted_extent": "excerpt",
+      "assets": [
+        {
+          "role": "content",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/rdf-texto.txt",
+          "sha256": "d8348ce24d797ddf9257906dfadbb3ad30c14eb10d98fd8d86d50bc1edeed546"
+        },
+        {
+          "role": "primary_html",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/rdf.html",
+          "sha256": "3838c992097f72ee8784b6c96194d9879f86f2e08f53ced5a05aa4031750c5ac"
+        },
+        {
+          "role": "prior_receipt",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/rdf-receipt.json",
+          "sha256": "ef6bf5d0d67df865b44c8f29f89b03d8be7621aad87dba31bfe789ac4410d43e"
+        }
+      ],
+      "support_corpus": [
+        {
+          "locator": "Abstract e seção 1.1 Graph-based Data Model; linhas 1–23, 58–70 e 250–280 do texto",
+          "quote": "RDF graphs are sets of subject-predicate-object triples",
+          "quote_note": "Passagem curta consultada; quebras de linha podem estar normalizadas."
+        }
+      ],
+      "permitted_support": [
+        "Grafo RDF como conjunto de triplas sujeito–predicado–objeto",
+        "Visualização de tripla como nó–arco–nó"
+      ],
+      "limits": [
+        "Não comprova a correção semântica das triplas do projeto",
+        "Não demonstra inferência OWL executada"
+      ],
+      "script_contexts": [
+        {
+          "slide": 12,
+          "quote": "- RDF: sujeito · predicado · objeto [W3C, 2014]."
+        },
+        {
+          "slide": 12,
+          "quote": "RDF representa relações por triplas de sujeito, predicado e objeto [W3C, 2014]. Neste subgrafo, o serviço 89714 é um recurso ligado ao caderno, ao componente original e ao recurso que representa a dimensão nominal. Seu código textual é um literal identificador, não uma segunda entidade de serviço. O componente original se liga à família TUBO; selecionar essa família permitirá recuperar os originais sem declará-los iguais."
+        }
+      ],
+      "existing_bibtex": {
+        "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/ReferenciasGrafoSinapi.bib",
+        "sha256": "a7b70719e6c22b09108682bf26e8c00d6ab458d80ae38c663017ae82d40faee9",
+        "key": "w3c2014rdf",
+        "quote": "@manual{w3c2014rdf,\n  author = {Cyganiak, Richard and Wood, David and Lanthaler, Markus},\n  title = {{RDF} 1.1 Concepts and Abstract Syntax},\n  organization = {World Wide Web Consortium},\n  year = {2014},\n  note = {W3C Recommendation, 25 February 2014},\n  url = {https://www.w3.org/TR/2014/REC-rdf11-concepts-20140225/},\n  urlaccessdate = {13 out. 2026}\n}"
+      },
+      "publication_status": {
+        "state": "NOT_RECERTIFIED_REMOTELY_IN_THIS_TASK",
+        "reason": "Foram reabertos snapshots primários autorizados; não se presume ausência atual/global de errata, retratação ou nova versão."
+      },
+      "final_prose_approval": "NOT_GRANTED_BY_THIS_LOCATOR"
+    },
+    {
+      "id": "NEON2015",
+      "citation_label": "Suárez-Figueroa et al., 2015",
+      "citation_key_existing": "suarez2015neon",
+      "proposed_reference_slide": 42,
+      "entry_full": "SUÁREZ-FIGUEROA, Mari Carmen; GÓMEZ-PÉREZ, Asunción; FERNÁNDEZ-LÓPEZ, Mariano. The NeOn Methodology framework: A scenario-based methodology for ontology development. Applied Ontology, v. 10, n. 2, 2015. DOI: 10.3233/AO-150145.",
+      "link": "https://doi.org/10.3233/AO-150145",
+      "identity": {
+        "title": "The NeOn Methodology framework: a scenario-based methodology for ontology development",
+        "author": "Mari Carmen Suárez-Figueroa; Asunción Gómez-Pérez; Mariano Fernández-López",
+        "year": 2015,
+        "version": "Applied Ontology 10(2), 2015; Crossref local informa107–145 e UPM105–145; paginação omitida da entrada exibida até reconciliação integral",
+        "identifier": "10.3233/AO-150145"
+      },
+      "identity_status": "CHECKED_AGAINST_LOCAL_PRIMARY_MATERIAL",
+      "consulted_extent": "abstract",
+      "assets": [
+        {
+          "role": "content",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/neon-primario.txt",
+          "sha256": "1bcac16cfd9f4fe8e3561f62cd65209dc1aec06f1d15e2dd44ad9ce05bc73190"
+        },
+        {
+          "role": "primary_html",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/neon-primario.html",
+          "sha256": "9ee6041757fa98b1fa65b494c1cd45d204b52ba6717b0c6f9f023d09e3acb9e6"
+        },
+        {
+          "role": "prior_abstract_excerpt",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/neon-excerto.txt",
+          "sha256": "7ae25237c6067ab8f3aac1f6c53a7156bad76b265afed3f67d99990ee25e1448"
+        },
+        {
+          "role": "prior_receipt",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/neon-pdf-receipt.json",
+          "sha256": "3e5bf6fec29eabe90e93b6e4e9f75b2bd90888b03e32f573a468e1ddd032afe0"
+        },
+        {
+          "role": "provenance",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/neon-proveniencia.json",
+          "sha256": "8a4d6c7615d8df774956a98a50b07d71f1957fca8b213634dca7d6016c8f9ace"
+        },
+        {
+          "role": "metadata_primary_registry",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/neon-metadata.json",
+          "sha256": "a8fdc7a821294b5b48b569595c54758b9205e028b9d1e3399bf35376e03e0a9e"
+        }
+      ],
+      "support_corpus": [
+        {
+          "locator": "Registro institucional UPM, Resumen, linha 130; identidade linhas 46–81",
+          "quote": "reusing available knowledge resources (ontologies, non-ontological resources and ontology design patterns)",
+          "quote_note": "Passagem curta consultada; quebras de linha podem estar normalizadas."
+        }
+      ],
+      "permitted_support": [
+        "NeOn admite reuso de recursos ontológicos e não ontológicos",
+        "Enquadramento conceitual do processo próprio como reengenharia/reuso, com detalhamento próprio documentado separadamente"
+      ],
+      "limits": [
+        "PDF temporário /tmp/neon-artigo-primario.pdf citado em recibo antigo não existe nesta revisão",
+        "Não certifica leitura integral do artigo nem cumprimento de todos os processos/cenários NeOn",
+        "Não usar o abstract para inventar um protocolo histórico completo"
+      ],
+      "script_contexts": [
+        {
+          "slide": 14,
+          "quote": "O extrator pede rótulos e papéis semânticos para os níveis do caminho. Caminhos com prefixos textuais comuns são reunidos; o texto da página é usado para associar código e descrição à folha correspondente. Configurações e mapeamentos do projeto organizam grupos funcionais, corrigem classificações e relacionam componentes originais a famílias normalizadas antes da materialização RDF. Esse reaproveitamento de um recurso técnico não ontológico é orientado pelos princípios de reengenharia de conhecimento da metodologia NeOn [Suárez-Figueroa et al., 2015]. A proveniência permite localizar a origem, mas não comprova fidelidade documental ou curadoria integral."
+        }
+      ],
+      "existing_bibtex": {
+        "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.bib",
+        "sha256": "45f4b500c370c6ae27dff66e2dd0ec73503bae4eab673c0d0d2bd37de731dcde",
+        "key": "suarez2015neon",
+        "quote": "@article{suarez2015neon,\n  author  = {Su{\\'a}rez-Figueroa, Mari Carmen and G{\\'o}mez-P{\\'e}rez, Asunci{\\'o}n and Fern{\\'a}ndez-L{\\'o}pez, Mariano},\n  title   = {The {NeOn} Methodology Framework: A Scenario-Based Methodology for Ontology Development},\n  journal = {Applied Ontology},\n  volume  = {10},\n  number  = {2},\n  pages   = {107--145},\n  year    = {2015},\n  doi     = {10.3233/AO-150145},\n  url     = {https://doi.org/10.3233/AO-150145}\n}"
+      },
+      "publication_status": {
+        "state": "NOT_RECERTIFIED_REMOTELY_IN_THIS_TASK",
+        "reason": "Foram reabertos snapshots primários autorizados; não se presume ausência atual/global de errata, retratação ou nova versão."
+      },
+      "final_prose_approval": "NOT_GRANTED_BY_THIS_LOCATOR",
+      "metadata_reconciliation": {
+        "page_conflict": "UPM descreve105–145; Crossref primário local e Bib existente descrevem107–145.",
+        "display_decision": "Paginação omitida na entrada exibida, sem escolher silenciosamente105.",
+        "support_gap": "O abstract sustenta reutilização de recursos não ontológicos; não contém detalhamento de reengenharia. Qualificar a frase da fala14 ou consultar integral antes de atribuir princípios/protocolo específicos.",
+        "support_state": "PARTIAL_FOR_CURRENT_REENGINEERING_WORDING"
+      }
+    },
+    {
+      "id": "QWEN2025",
+      "citation_label": "Qwen3-Embedding",
+      "citation_key_existing": "zhang2025qwenembedding",
+      "proposed_reference_slide": 43,
+      "entry_full": "ZHANG, Yanzhao; LI, Mingxin; LONG, Dingkun; ZHANG, Xin; LIN, Huan; YANG, Baosong; XIE, Pengjun; YANG, An; LIU, Dayiheng; LIN, Junyang; HUANG, Fei; ZHOU, Jingren. Qwen3 Embedding: Advancing Text Embedding and Reranking Through Foundation Models. arXiv:2506.05176v1, 2025. Versão v1 consultada; o registro informa versão posterior.",
+      "link": "https://arxiv.org/abs/2506.05176v1",
+      "identity": {
+        "title": "Qwen3 Embedding: Advancing Text Embedding and Reranking Through Foundation Models",
+        "author": "Yanzhao Zhang; Mingxin Li; Dingkun Long; Xin Zhang; Huan Lin; Baosong Yang; Pengjun Xie; An Yang; Dayiheng Liu; Junyang Lin; Fei Huang; Jingren Zhou",
+        "year": 2025,
+        "version": "arXiv:2506.05176v1, 5 June 2025; registro preservado informa v3 posterior",
+        "identifier": "arXiv:2506.05176v1"
+      },
+      "identity_status": "CHECKED_AGAINST_LOCAL_PRIMARY_MATERIAL",
+      "consulted_extent": "excerpt",
+      "assets": [
+        {
+          "role": "content",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/qwen.txt",
+          "sha256": "1b87f8b52b1eb33349530db35db476977f8a4474a85d4b9515fc574a148d91be"
+        },
+        {
+          "role": "metadata",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/qwen-metadata.txt",
+          "sha256": "920d3107e948caed6e094cd5e7b138ac5bf6bcc6741a8aeac131b3b639440edb"
+        }
+      ],
+      "support_corpus": [
+        {
+          "locator": "Architecture, Embedding Models e Table 1; conteúdo local linhas 7–114",
+          "quote": "The final embedding is derived from the hidden state of the last layer corresponding to this [EOS] token.",
+          "quote_note": "Passagem curta consultada; quebras de linha podem estar normalizadas."
+        }
+      ],
+      "permitted_support": [
+        "Arquitetura pública do codificador e representação por estado final",
+        "Variante 0.6B e dimensão 1024 na tabela do artigo"
+      ],
+      "limits": [
+        "Versão de fonte v1 explicitamente delimitada; não fingir consulta da v3",
+        "Fonte não comprova versão histórica do servidor nem vetores de uma entrada experimental concreta"
+      ],
+      "script_contexts": [
+        {
+          "slide": 24,
+          "quote": "- Densa: texto → vetor numérico → similaridade [Qwen3-Embedding]."
+        },
+        {
+          "slide": 24,
+          "quote": "Na recuperação densa, o codificador representa textos por vetores numéricos, permitindo compará-los no espaço de representações [Qwen3-Embedding]. No comparador, usamos qwen3-embedding:0.6b e similaridade de cosseno. Na recuperação lexical da dependência inspecionada, os textos produzem índices de termos e pesos documentais que consideram frequência e comprimento [FastEmbed 0.8.0]. Nessa interface, a representação esparsa é devolvida como índices e valores correspondentes [FastEmbed 0.8.0]. O nome BM25 não comprova, sozinho, que toda configuração histórica ativou ponderação IDF no servidor; não presumimos esse detalhe ausente. O exemplo vetorial mostrado será sintético, não uma saída medida do codificador."
+        }
+      ],
+      "existing_bibtex": {
+        "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/bibliografia-usada-v25.bib",
+        "sha256": "ef70b81cc7f5e20d7005627e25386b9f1c11444b14bb60fac369428e084608f3",
+        "key": "zhang2025qwenembedding",
+        "quote": "@misc{zhang2025qwenembedding,\n  author = {Zhang, Yanzhao and Li, Mingxin and Long, Dingkun and Zhang, Xin and Lin, Huan and Yang, Baosong and Xie, Pengjun and Yang, An and Liu, Dayiheng and Lin, Junyang and Huang, Fei and Zhou, Jingren},\n  title = {Qwen3 Embedding: Advancing Text Embedding and Reranking Through Foundation Models},\n  year = {2025},\n  howpublished = {arXiv:2506.05176v1},\n  url = {https://arxiv.org/abs/2506.05176v1},\n  urlaccessdate = {13 out. 2026},\n  note = {Consultada a versão v1, de 5 jun. 2025; existe versão posterior no registro arXiv}\n}"
+      },
+      "publication_status": {
+        "state": "NOT_RECERTIFIED_REMOTELY_IN_THIS_TASK",
+        "reason": "Foram reabertos snapshots primários autorizados; não se presume ausência atual/global de errata, retratação ou nova versão."
+      },
+      "final_prose_approval": "NOT_GRANTED_BY_THIS_LOCATOR"
+    },
+    {
+      "id": "FASTEMBED080",
+      "citation_label": "FastEmbed 0.8.0",
+      "citation_key_existing": "fastembed080bm25",
+      "proposed_reference_slide": 43,
+      "entry_full": "QDRANT. fastembed/sparse/bm25.py. FastEmbed, tag v0.8.0, s.d. Código-fonte versionado; não é prova do ambiente histórico completo.",
+      "link": "https://github.com/qdrant/fastembed/blob/v0.8.0/fastembed/sparse/bm25.py",
+      "identity": {
+        "title": "fastembed/sparse/bm25.py",
+        "author": "Qdrant, projeto FastEmbed",
+        "year": "s.d.",
+        "version": "Tag v0.8.0",
+        "identifier": "https://github.com/qdrant/fastembed/blob/v0.8.0/fastembed/sparse/bm25.py"
+      },
+      "identity_status": "CHECKED_AGAINST_LOCAL_PRIMARY_MATERIAL",
+      "consulted_extent": "excerpt",
+      "assets": [
+        {
+          "role": "content",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/fastembed.txt",
+          "sha256": "2e1b06b64056b5af2156cae8f6d0f2dd5063642e7415d6f8ad9b4a2d2be350c0"
+        },
+        {
+          "role": "metadata",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/fastembed-metadata.txt",
+          "sha256": "61bee485cd765eb8578ba9926aec446c45bb53b141b635ec0f759d3b30b8c7e2"
+        }
+      ],
+      "support_corpus": [
+        {
+          "locator": "Docstring Bm25; __init__; _term_frequency; compute_token_id; query_embed",
+          "quote": "This model is expected to be used with `modifier=\"idf\"` in the sparse vector index of Qdrant.",
+          "quote_note": "Passagem curta consultada; quebras de linha podem estar normalizadas."
+        }
+      ],
+      "permitted_support": [
+        "Pesos documentais por frequência/comprimento",
+        "Índices de termos por hash e consulta com pesos unitários",
+        "Fronteira: IDF esperado no servidor"
+      ],
+      "limits": [
+        "Código inspecionado versão0.8.0 não certifica versão instalada em todos os experimentos",
+        "Padrão avg_len=256 não é média automaticamente calculada na coleção",
+        "Não confundir índice por hash com coordenada semântica aprendida"
+      ],
+      "script_contexts": [
+        {
+          "slide": 24,
+          "quote": "- Lexical: termos → índices e pesos → coincidências ponderadas [FastEmbed 0.8.0]."
+        },
+        {
+          "slide": 24,
+          "quote": "Na recuperação densa, o codificador representa textos por vetores numéricos, permitindo compará-los no espaço de representações [Qwen3-Embedding]. No comparador, usamos qwen3-embedding:0.6b e similaridade de cosseno. Na recuperação lexical da dependência inspecionada, os textos produzem índices de termos e pesos documentais que consideram frequência e comprimento [FastEmbed 0.8.0]. Nessa interface, a representação esparsa é devolvida como índices e valores correspondentes [FastEmbed 0.8.0]. O nome BM25 não comprova, sozinho, que toda configuração histórica ativou ponderação IDF no servidor; não presumimos esse detalhe ausente. O exemplo vetorial mostrado será sintético, não uma saída medida do codificador."
+        }
+      ],
+      "existing_bibtex": {
+        "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/bibliografia-usada-v25.bib",
+        "sha256": "ef70b81cc7f5e20d7005627e25386b9f1c11444b14bb60fac369428e084608f3",
+        "key": "fastembed080bm25",
+        "quote": "@misc{fastembed080bm25,\n  author = {{Qdrant}},\n  title = {fastembed/sparse/bm25.py},\n  year = {s.d.},\n  url = {https://github.com/qdrant/fastembed/blob/v0.8.0/fastembed/sparse/bm25.py},\n  urlaccessdate = {13 out. 2026},\n  note = {Código-fonte da versão 0.8.0, licença Apache 2.0; consultados também sparse/utils/tokenizer.py e common/utils.py na mesma versão; não é ambiente histórico presumido}\n}"
+      },
+      "publication_status": {
+        "state": "NOT_RECERTIFIED_REMOTELY_IN_THIS_TASK",
+        "reason": "Foram reabertos snapshots primários autorizados; não se presume ausência atual/global de errata, retratação ou nova versão."
+      },
+      "final_prose_approval": "NOT_GRANTED_BY_THIS_LOCATOR"
+    },
+    {
+      "id": "RRF2009",
+      "citation_label": "Cormack et al., 2009",
+      "citation_key_existing": "cormack2009rrf",
+      "proposed_reference_slide": 43,
+      "entry_full": "CORMACK, Gordon V.; CLARKE, Charles L. A.; BÜTTCHER, Stefan. Reciprocal Rank Fusion outperforms Condorcet and individual Rank Learning Methods. SIGIR, 2009, p. 758–759. DOI: 10.1145/1571941.1572114.",
+      "link": "https://doi.org/10.1145/1571941.1572114",
+      "identity": {
+        "title": "Reciprocal Rank Fusion outperforms Condorcet and individual Rank Learning Methods",
+        "author": "Gordon V. Cormack; Charles L. A. Clarke; Stefan Büttcher",
+        "year": 2009,
+        "version": "SIGIR 2009, pp.758–759",
+        "identifier": "10.1145/1571941.1572114"
+      },
+      "identity_status": "CHECKED_AGAINST_LOCAL_PRIMARY_MATERIAL",
+      "consulted_extent": "excerpt",
+      "assets": [
+        {
+          "role": "content",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/referencial/fontes/rrf.txt",
+          "sha256": "51f700e419a8787e7326847bbc674ddd37cfc4848862fe45f6bb94ec0ccc913e"
+        },
+        {
+          "role": "primary_pdf",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/referencial/fontes/rrf.pdf",
+          "sha256": "5c1f9f1fe0d80f67d82041bbe151ea17437bc7a7d9a920564cf122d1b09eafb5"
+        },
+        {
+          "role": "prior_receipt",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/referencial/fontes/rrf-receipt.json",
+          "sha256": "eb88520ba2f1daab8a2760c084ca5f1bb0570f8acd3f19c15062afb9d1eb545b"
+        },
+        {
+          "role": "metadata",
+          "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/rrf-crossref-v10.json",
+          "sha256": "a3e7f4c8c26cf84d3739a2222068312f129bdfa4283a42907d640049a15b5d5c"
+        }
+      ],
+      "support_corpus": [
+        {
+          "locator": "Seção 1 RECIPROCAL RANK FUSION, p.758, equação e constante k=60",
+          "quote": "where k = 60 was fixed during a pilot investigation",
+          "quote_note": "Passagem curta consultada; quebras de linha podem estar normalizadas."
+        }
+      ],
+      "permitted_support": [
+        "Fusão de rankings pela soma de contribuições inversas às posições",
+        "Distinção entre constante de fusão e limite da lista"
+      ],
+      "limits": [
+        "Artigo original usa ordenações completas e posições 1..|D|; adaptar explicitamente para listas truncadas",
+        "Constante 60 do artigo não pode ser atribuída automaticamente ao Qdrant experimental"
+      ],
+      "script_contexts": [
+        {
+          "slide": 25,
+          "quote": "- RRF soma contribuições inversamente relacionadas à posição em cada lista [Cormack et al., 2009]."
+        },
+        {
+          "slide": 25,
+          "quote": "A fusão por posições recíprocas, ou RRF, soma contribuições que diminuem quando um item aparece mais abaixo em cada ordenação [Cormack et al., 2009]. Esse procedimento usa posições, não exige somar pontuações brutas de escalas diferentes [Cormack et al., 2009]. Na integração inspecionada, a consulta híbrida solicita essa fusão ao Qdrant; o invólucro preserva a primeira ocorrência de cada código e corta a lista ao atingir k serviços distintos. Um exemplo com listas A, B, C e B, C, A ilustrará a operação, com constante declaradamente didática. Não atribuímos essa constante à configuração histórica do servidor."
+        }
+      ],
+      "existing_bibtex": {
+        "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/bibliografia-usada-v25.bib",
+        "sha256": "ef70b81cc7f5e20d7005627e25386b9f1c11444b14bb60fac369428e084608f3",
+        "key": "cormack2009rrf",
+        "quote": "@inproceedings{cormack2009rrf,\n  author = {Cormack, Gordon V. and Clarke, Charles L. A. and B{\\\"u}ttcher, Stefan},\n  title = {Reciprocal Rank Fusion Outperforms Condorcet and Individual Rank Learning Methods},\n  booktitle = {Proceedings of the 32nd International ACM SIGIR Conference on Research and Development in Information Retrieval},\n  publisher = {Association for Computing Machinery},\n  year = {2009},\n  pages = {758--759},\n  doi = {10.1145/1571941.1572114},\n  url = {https://plg.uwaterloo.ca/~gvcormac/cormacksigir09-rrf.pdf},\n  urlaccessdate = {13 out. 2026}\n}"
+      },
+      "publication_status": {
+        "state": "NOT_RECERTIFIED_REMOTELY_IN_THIS_TASK",
+        "reason": "Foram reabertos snapshots primários autorizados; não se presume ausência atual/global de errata, retratação ou nova versão."
+      },
+      "final_prose_approval": "NOT_GRANTED_BY_THIS_LOCATOR"
+    }
+  ],
+  "known_pending_reconciliation": [
+    {
+      "label": "Shen et al., 2015",
+      "slide": 6,
+      "state": "AUTHORITATIVELY_PLANNED_FOR_REMOVAL_BY_COORDINATOR",
+      "reason": "Ainda aparece no snapshot recebido junto de Sevgili; coordenador informou que o retirará por não ser necessário. Nenhuma entrada nova foi criada e o roteiro não foi editado."
+    },
+    {
+      "label": "NeOn",
+      "slide": 14,
+      "state": "SUPPORT_QUALIFICATION_NEEDED",
+      "reason": "O abstract primário sustenta reuso de recursos não ontológicos; a redação atual atribui princípios de reengenharia com amplitude maior. A escolha de restringir a frase ou ampliar a consulta pertence ao coordenador."
+    }
+  ],
+  "excluded_not_used": [
+    "Shen2015 (remoção solicitada pelo coordenador)",
+    "OWL2012",
+    "DPR2020",
+    "Robertson/Zaragoza2009",
+    "Qdrant documentação (não há marca bibliográfica específica no roteiro atual)",
+    "Akanbi2021",
+    "Deza2022",
+    "Stellmacher2025"
+  ],
+  "own_materials": [
+    {
+      "id": "OWN_ARTICLE",
+      "label": "Artigo apresentado",
+      "entry": "RAMOS, Renato; FILETO, Renato; CALVETTI, Diego. Knowledge Graph-Guided Entity Linking with LLMs for the Identification of Construction Cost Items. Artigo apresentado no ENIAC; fonte autoral local preservada.",
+      "source": {
+        "id": "ARTICLE",
+        "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+        "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d",
+        "ranges": [
+          {
+            "start": 14,
+            "end": 27,
+            "quote": "\n\\title{Knowledge Graph-Guided Entity Linking with LLMs for the Identification of Construction Cost Items}\n\n\\author{Renato Ramos\\inst{1}, Renato Fileto\\inst{1}, Diego Calvetti\\inst{2}}\n\n\\address{Depart. of Informatics and Statistics \\\\\n  Federal University of Santa Catarina (UFSC) -- Florianópolis, Brazil\n\\nextinstitute\n  School of Civil Construction, Faculty of Engineering \\\\\n  Pontificia Universidad Católica de Chile -- Santiago, Chile\n  \\email{r.ramos.l.s@posgrad.ufsc.br, r.fileto@ufsc.br,\n  diego.calvetti@uc.cl}\n}\n"
+          },
+          {
+            "start": 85,
+            "end": 106,
+            "quote": "The method relies on a domain knowledge graph derived from SINAPI technical documentation. Rather than representing SINAPI as a flat catalog of codes, the graph encodes the decision structure used by the pipeline and constrains the admissible paths that lead to each service item. The evaluated graph covers hydrosanitary installations, including cold-water supply and sanitary sewage systems, and electrical installations, including building electrification and external lighting. This scope comprises 3,174 SINAPI services, 35 technical documentation units, 307 normalized component groups, 133 attribute types, and 1,227 attribute values.\n\nGraph construction was treated as a re-engineering process that transforms a non-ontological technical resource into an ontological representation, following NeOn ontology-engineering principles \\cite{suarez2015neon}. The ontology defines the decision hierarchy, while the KG instantiates SINAPI entities and relations as RDF resources. This design allows each intermediate LLM prediction to be checked against explicit graph constraints before a final service item is selected.\n\nDuring inference, the graph acts as a symbolic constraint layer. After the LLM predicts the intermediate decisions for a service-item description, the graph expands normalized component groups to their corresponding original SINAPI components and retrieves only service items available in compatible documentation branches and attribute-value configurations. KG Candidate Retrieval is implemented over the materialized RDF graph in GraphDB using SPARQL.\n\n\\subsection{Staged LLM+KG Linking Pipeline}\n\\label{sec:pipeline}\n\nThe linking pipeline separates language-dependent decisions, produced by the LLM as JSON outputs, from deterministic operations executed over the KG. At each LLM-based stage, the prompt contains the service description and admissible labels retrieved from the graph; the LLM must return only labels copied from that set. KG-based stages validate selections, expand normalized components to original SINAPI components, and retrieve service items using SPARQL. As a consequence, SINAPI service codes can be selected only during LLM Disambiguation and only from the retrieved candidate list.\n\nEach input instance corresponds to one row in a project service list. Descriptive columns, such as section, subsection, item, and description, are concatenated to form \\(d_i\\); quantity, unit, and source metadata are stored for provenance but not used as linking evidence. As a running example, consider \\texttt{PVC ACESSÓRIOS - PVC ESGOTO - TUBO PVC PONTA-BOLSA C/ VIROLA - 100 MM - 4\"}. The pipeline processes \\(d_i\\) through SINAPI Class Selection, Functional Group Selection, Documentation Selection, Component Resolution, Attribute Extraction, KG Candidate Retrieval, and LLM Disambiguation.\n\nFirst, Class, Functional Group, and Documentation Selection restrict downstream retrieval branches. In the example, \\texttt{PVC ESGOTO} and \\texttt{TUBO} support selecting \\texttt{INHI -- INSTALAÇÕES HIDROSSANITÁRIAS}, the functional group \\texttt{INHI - Esgoto sanitário, águas pluviais, caixas enterradas e tratamento local}, and the documentation unit \\texttt{SINAPI-CT-INSTALACOES-PREDIAIS-DE-ESGOTO-TUBOS-E-CONEXOES}. Class Selection is single-label because the evaluated SINAPI classes are broad and mutually exclusive, while multiple compatible functional groups or documentation units may be kept to avoid discarding the reference path too early.\n\nSecond, Component Resolution selects normalized component groups associated with the selected documentation units. In the example, \\texttt{TUBO PVC PONTA-BOLSA C/ VIROLA} is resolved to \\texttt{TUBO}. Each valid pair of documentation unit and normalized component defines a component branch; if multiple branches remain compatible with \\(d_i\\), they are processed independently.\n\nThird, Attribute Extraction selects attribute--value pairs from branch-specific constraints retrieved from the KG. In the example, \\texttt{100 MM} is mapped to \\texttt{DIMENSAO\\_NOMINAL=100 MM}; empty, null, non-applicable, or non-listed values are discarded, so candidate retrieval receives only graph-represented constraints.\n\nFourth, KG Candidate Retrieval queries the RDF graph using the selected documentation unit, expanded original SINAPI components, and extracted attributes. In the example, \\texttt{TUBO} expands to original SINAPI components for normal-series PVC tubes installed in ramal, prumada, or subcoletor aéreo; retrieval then returns services whose RDF attributes include nominal dimension 100 MM. Candidates are scored by exact attribute matches, merged across branches, deduplicated by SINAPI code, ranked, and truncated to the candidate-list size \\(k\\).\n\nFinally, LLM Disambiguation receives the retrieved candidates and returns at most \\(K\\) SINAPI service items. Multiple outputs are allowed because some descriptions omit catalog distinctions needed for a unique code. In the example, the description does not specify whether the tube is installed in a ramal, prumada, or subcoletor aéreo; therefore, the reference set contains technically compatible alternatives, such as \\texttt{89714} (\\texttt{TUBO PVC, SERIE NORMAL, ESGOTO PREDIAL, DN 100 MM, FORNECIDO E INSTALADO EM RAMAL DE DESCARGA OU RAMAL DE ESGOTO SANITÁRIO. AF\\_08/2022}), plus \\texttt{89800} for prumada de esgoto sanitário or ventilação and \\texttt{89848} for subcoletor aéreo de esgoto sanitário. The LLM must copy each selected code and description from the candidate list. The stored trace contains intermediate hypotheses, extracted attributes, retrieved candidates, and final selected services, allowing each error to be assigned to the first stage where all reference-compatible options are discarded."
+          },
+          {
+            "start": 114,
+            "end": 159,
+            "quote": "The experiments evaluate whether the proposed staged LLM+KG pipeline improves spreadsheet-to-SINAPI linking compared with a hybrid retrieval-and-disambiguation baseline. Both approaches use the same input descriptions, SINAPI service set, installation scope, candidate-list size \\(k\\), and LLM Disambiguation protocol. The main difference is candidate generation: the proposed pipeline applies graph-constrained intermediate decisions before retrieval, whereas the baseline retrieves candidates directly from embedded SINAPI service descriptions. The gold standard is used only after prediction generation, for evaluation.\n\nThe dataset was built from publicly available reference projects for Brazilian public facilities: the Novo PAC Saúde \\textit{Unidade Básica de Saúde (UBS) Porte I}, the FNDE \\textit{Creche Pré-Escola Tipo 1}, and the Ministry of Culture \\textit{CEU da Cultura -- Núcleo Básico}. The selected spreadsheets cover hydrosanitary material lists, including cold-water supply and sanitary sewage systems, and electrical installation material lists. The extractor generated 813 service descriptions from seven spreadsheet sources; after exact-duplicate consolidation, while preserving project provenance, the dataset contained 683 unique descriptions.\n\nRows outside the evaluated SINAPI scope, lacking sufficient technical evidence, representing administrative or generic rows, or without compatible SINAPI items in the evaluated graph subset were excluded from the benchmark. The reported metrics are therefore restricted to 354 manually annotated service descriptions and 332 distinct valid target SINAPI codes.\n\nThe gold standard was manually curated from the deduplicated descriptions. Each entry records one SINAPI class; acceptable functional groups, technical documentation units, and normalized component groups when multiple compatible paths are supported; relevant attribute--value pairs; and one or more valid target SINAPI codes. Automated retrieval outputs were used only as lookup aids during annotation, not as ground-truth labels, and each accepted code was verified against the SINAPI catalog information represented in the KG.\n\nThe annotation policy allows multiple acceptable functional groups, documentation units, normalized component groups, or SINAPI codes when the source description does not provide enough evidence to distinguish between technically compatible alternatives. A prediction is considered correct if the selected SINAPI code belongs to the valid target set defined for that description.\n\n\\subsection{Compared Methods}\n\\label{sec:compared-methods}\n\nThe experiments compare two linking strategies. The proposed method follows the staged LLM+KG pipeline described in Section~\\ref{sec:pipeline}. LLM-based stages produce structured JSON outputs, while graph-based stages provide closed option sets, validate selections, and retrieve service candidates that satisfy the structured constraints. LLM Disambiguation may select at most \\(K\\) final SINAPI service items by copying codes and descriptions from the retrieved candidate list.\n\nThe hybrid retrieval baseline uses the same inputs, SINAPI service set, installation scope, candidate-list sizes, and LLM Disambiguation protocol, but replaces staged symbolic interpretation with direct retrieval. It retrieves semantically and lexically similar SINAPI services and exposes service metadata during LLM Disambiguation, without enforcing graph-based compatibility constraints before retrieval.\n\nIn the offline indexing phase, the SINAPI KG is used only as a source of catalog records. Each indexed document represents one service item: the official SINAPI description is indexed as text, while class, functional group, documentation unit, component, attributes, and composition items are stored as metadata for disambiguation prompts.\n\nAt inference time, each spreadsheet-derived description is submitted directly to Qdrant using dense embeddings and BM25-based sparse vectors \\cite{robertson2009bm25,qdrant2026hybridqueries}. Dense embeddings capture semantic similarity, while sparse vectors preserve lexical evidence such as material, diameter, voltage, installation type, and component name. Dense vectors are generated with \\texttt{qwen3-embedding:0.6b}, while sparse vectors use \\texttt{Qdrant/bm25} through FastEmbed.\n\nThe top-\\(k\\) retrieved SINAPI services, with \\(k \\in \\{5,10,15\\}\\), are passed to the same LLM Disambiguation stage used by the proposed method. The LLM receives the input description, retrieved candidates, and candidate metadata. It may copy at most \\(K\\) codes and descriptions from the list or return an empty selection. Thus, unlike the proposed pipeline, the baseline generates candidates from dense--sparse (hybrid) similarity over service descriptions rather than from staged graph constraints over SINAPI classes, documentation units, components, and attributes.\n\n\\subsection{Implementation and Model Configuration}\n\\label{sec:configuration}\n\nThe reported protocol evaluates two linking strategies, two LLMs, and three candidate-list sizes \\(k \\in \\{5,10,15\\}\\). Each run stores input metadata, project provenance, model and retrieval configurations, pipeline outputs, token usage, execution time, and gold-standard annotations for evaluation. The candidate-list size \\(k\\) is global: after merging and ranking, both approaches pass at most \\(k\\) candidates to LLM Disambiguation. In the proposed pipeline, Functional Group Selection, Documentation Selection, and Component Resolution are also limited to at most three intermediate labels, preserving multiple compatible routes when the description is underspecified. The output limit \\(K\\), defined as the maximum number of final service items that LLM Disambiguation may return, is also applied equally to both approaches.\n\nFor the proposed pipeline, stages before KG Candidate Retrieval are executed once per model and input description, because they do not depend on \\(k\\). The implementation then reruns only KG Candidate Retrieval and LLM Disambiguation for each \\(k\\). The proposed pipeline uses GraphDB and SPARQL, while the baseline uses Qdrant over embedded SINAPI service descriptions.\n\nAll LLM calls use temperature 0. Structured outputs are used when supported by the selected model and provider. Invalid structured outputs, unavailable responses, invalid intermediate labels, or final codes absent from the candidate list are marked as unresolved. Unresolved final predictions count as incorrect in Hit@\\(K\\).\n\nThe evaluated model IDs are \\texttt{openai/gpt-5.4-nano} and \\texttt{google/gemini-3.1-flash-lite}, selected as cost-conscious LLMs from different providers. The implementation, generated artifacts, and curated benchmark data are available at \\url{https://github.com/rrdls/sinapi-kg-entity-linking}.\n\n\\subsection{Evaluation Metrics}\n\\label{sec:evaluation-metrics}\n\nThe evaluation reports final linking quality, candidate-generation quality, stage-wise diagnostics, and operational diagnostics. The evaluation unit is a spreadsheet-derived service description with at least one valid target SINAPI code. Before comparison, textual labels are normalized by converting them to uppercase, removing diacritics, and collapsing whitespace; attribute values are additionally normalized by removing internal spaces.\n\nFinal linking quality is measured with Hit@\\(K\\), where \\(K\\) is the maximum number of final service items returned by LLM Disambiguation. A prediction is correct when at least one selected SINAPI code belongs to the valid target set for the description. Empty outputs, unresolved disambiguation results, and selected codes outside the valid target set count as errors. Hit@\\(K\\) is the main comparison metric because both approaches use the same output limit \\(K\\). In the experiments, \\(K=3\\), so final-linking results are reported as Hit@3.\n\nCandidate generation is evaluated with Candidate Recall@\\(k\\), which equals 1 when at least one valid target SINAPI code appears in the candidate list passed to LLM Disambiguation, and 0 otherwise. This metric separates retrieval failures from LLM Disambiguation failures and is reported for both approaches.\n\nThe proposed pipeline is also evaluated with stage-wise diagnostics. Class Selection uses precision, recall, and F1. Functional Group Selection, Documentation Selection, and Component Resolution use Hit over their stage output sets, limited to at most three labels in this experiment; a stage is correct when at least one gold-compatible label remains available for downstream processing. This reflects their role as path-preserving filters rather than final single-label decisions: their objective is to keep the reference-compatible catalog path available for Attribute Extraction, KG Candidate Retrieval, and LLM Disambiguation. Attribute Extraction uses precision, recall, and F1 over aggregated gold and predicted attribute--value pairs.\n\nOperational diagnostics include candidate-set size, component-resolution rate, retrieval rate, LLM call count, token usage, execution time, unresolved-output counts, and no-answer counts. Because the baseline does not produce graph-validated functional groups, documentation units, components, or controlled attributes before retrieval, stage-wise metrics are reported only for the proposed pipeline."
+          },
+          {
+            "start": 181,
+            "end": 186,
+            "quote": "\\texttt{gpt-5.4-nano} & 5  & 86.72 & 61.86 & 24.86 & 87.01 & 62.71 \\\\\n\\texttt{gpt-5.4-nano} & 10 & 87.85 & 71.47 & 16.38 & 88.42 & 74.01 \\\\\n\\texttt{gpt-5.4-nano} & 15 & 87.85 & 77.12 & 10.73 & 88.42 & 82.77 \\\\\n\\texttt{gemini-3.1-flash-lite} & 5  & 95.20 & 62.43 & 32.77 & 96.05 & 62.99 \\\\\n\\texttt{gemini-3.1-flash-lite} & 10 & 96.33 & 72.60 & 23.73 & 96.89 & 73.73 \\\\\n\\texttt{gemini-3.1-flash-lite} & 15 & 96.61 & 82.49 & 14.12 & 97.46 & 83.05 \\\\"
+          },
+          {
+            "start": 209,
+            "end": 216,
+            "quote": "SINAPI Class Selection & F1 & 354 & 99.72 \\\\\nFunctional Group Selection & Hit & 354 & 98.87 \\\\\nDocumentation Selection & Hit & 354 & 97.74 \\\\\nComponent Resolution & Hit & 354 & 98.31 \\\\\nAttribute Extraction & F1 & 348 & 91.32 \\\\\nAttribute Extraction after correct component & F1 & 325 & 93.22 \\\\\nKG Candidate Retrieval & Recall@\\(k\\) & 354 & 97.46 \\\\\nLLM Disambiguation & Hit@3 & 354 & 96.61 \\\\"
+          },
+          {
+            "start": 239,
+            "end": 244,
+            "quote": "\\texttt{gpt-5.4-nano} & 5  & 2.9k & 14.6k & 4.99 & 24.86 \\\\\n\\texttt{gpt-5.4-nano} & 10 & 5.0k & 16.2k & 3.25 & 16.38 \\\\\n\\texttt{gpt-5.4-nano} & 15 & 7.0k & 17.4k & 2.49 & 10.73 \\\\\n\\texttt{gemini-3.1-flash-lite} & 5  & 2.8k & 16.1k & 5.66 & 32.77 \\\\\n\\texttt{gemini-3.1-flash-lite} & 10 & 5.1k & 17.8k & 3.50 & 23.73 \\\\\n\\texttt{gemini-3.1-flash-lite} & 15 & 7.4k & 19.4k & 2.64 & 14.12 \\\\"
+          },
+          {
+            "start": 264,
+            "end": 269,
+            "quote": "\\section{Conclusion}\n\\label{sec:conclusion}\n\nThis paper addressed the problem of linking construction service descriptions to standardized SINAPI cost items. The proposed staged LLM+KG pipeline uses LLMs for language-dependent interpretation, while a SINAPI knowledge graph constrains catalog decisions through documentation units, component groups, attributes, valid values, and graph-retrieved candidates.\n\nThe pipeline improves final Hit@3 by 10.73 to 32.77 percentage points over the dense--sparse (hybrid) retrieval-and-disambiguation baseline, reaching 96.61\\% Hit@3 and 97.46\\% Candidate Recall@15 in the best configuration. Stage-wise analysis shows that the trace can diagnose whether errors arise in class selection, documentation selection, component resolution, attribute extraction, candidate retrieval, or final disambiguation. The main contribution is to formulate SINAPI cost item identification as auditable entity linking rather than only text retrieval or classification. Future work includes extending the graph to additional SINAPI classes, improving normalization, evaluating longer narrative documents, and investigating symbolic post-validation of selected services."
+          }
+        ]
+      },
+      "year_note": "O cabeçalho LaTeX não declara ano/DOI/volume/páginas; esses campos não foram inventados nesta entrada.",
+      "declared_repository_pointer": "https://github.com/rrdls/sinapi-kg-entity-linking",
+      "pointer_note": "Endereço declarado no artigo, não revalidado remotamente nesta tarefa."
+    },
+    {
+      "id": "OWN_IMPLEMENTATION",
+      "label": "Implementação e avaliador do estudo",
+      "entry": "AUTORES DO ESTUDO. Implementação da vinculação guiada pelo grafo, comparador híbrido e avaliador. Código-fonte autoral preservado no projeto; versão identificada por hashes no inventário.",
+      "base_commit_observed": "295344c6cfe6b9cfa9afa1428c068452c663dbe8",
+      "source_worktree_note": "git diff --numstat sobre os seis arquivos operacionais e esquema consultados não apresentou alterações; hashes dos arquivos são a identidade de suporte, sem presumir que o commit congele outros artefatos.",
+      "sources": [
+        {
+          "id": "PIPELINE",
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/pipeline.py",
+          "sha256": "0bae46d982ba579bdf60a548de5b9fd21dd7e6b890965095929f14f3fb0d16f8",
+          "ranges": [
+            {
+              "start": 417,
+              "end": 424,
+              "quote": "def _coerce_disambiguation_result(\n    result: BaseModel,\n    *,\n    disambiguation_top_k: int,\n) -> DisambiguationResult:\n    top_k = max(1, int(disambiguation_top_k))\n    candidates = list(getattr(result, \"candidates\", []) or [])[:top_k]\n    return DisambiguationResult(candidates=candidates)"
+            },
+            {
+              "start": 1072,
+              "end": 1092,
+              "quote": "def _filter_sinapi_class_result(\n    result: SinapiClassClassificationResult | None,\n    *,\n    allowed_codes: set[str],\n) -> SinapiClassClassificationResult:\n    merged: list[SinapiClassCandidate] = []\n    seen: set[str] = set()\n    for candidate in (result.classes if result else []):\n        code = candidate.codigo.strip().upper()\n        if code not in allowed_codes or code in seen:\n            continue\n        seen.add(code)\n        merged.append(\n            SinapiClassCandidate(\n                codigo=code,\n                descricao=candidate.descricao,\n                trecho=candidate.trecho,\n                rationale=candidate.rationale,\n            )\n        )\n    return SinapiClassClassificationResult(classes=merged)"
+            },
+            {
+              "start": 2505,
+              "end": 2579,
+              "quote": "def _retrieve_class_component_branches(\n    *,\n    kg_store: KGStoreProtocol,\n    retrieval_inputs: list[dict[str, Any]],\n    limit_candidates: int,\n) -> tuple[\n    list[dict[str, Any]],\n    list[ServiceCandidate],\n    dict[str, dict[str, Any]],\n]:\n    component_branches: list[dict[str, Any]] = []\n    global_candidates: list[ServiceCandidate] = []\n    candidate_branch_by_code: dict[str, dict[str, Any]] = {}\n    candidate_branch_score_by_code: dict[str, int] = {}\n    candidate_branch_order_by_code: dict[str, int] = {}\n\n    for branch_order, item in enumerate(retrieval_inputs):\n        component_item: ClassComponentResolutionCandidate = item[\"component_item\"]\n        attrs = item[\"attributes\"]\n        expanded_components = kg_store.original_components_for_normalized(\n            component_item.caderno,\n            component_item.componente,\n        )\n        candidates: list[ServiceCandidate] = []\n        for original_component in expanded_components:\n            candidates.extend(\n                kg_store.search_services(\n                    caderno=component_item.caderno,\n                    componente=original_component,\n                    attributes=attrs,\n                    limit=limit_candidates,\n                    functional_group_id=component_item.grupo_funcional_id,\n                )\n            )\n        candidates = _dedupe_service_candidates(candidates)[:limit_candidates]\n        used_functional_group_filter = bool(component_item.grupo_funcional_id)\n        sparql_query = getattr(kg_store, \"last_sparql_query\", None)\n        branch = {\n            \"caderno\": component_item.caderno,\n            \"componente\": component_item.componente,\n            \"normalized_component\": component_item.componente,\n            \"expanded_components\": expanded_components,\n            \"grupo_funcional_id\": component_item.grupo_funcional_id,\n            \"grupo_funcional_label\": component_item.grupo_funcional_label,\n            \"used_functional_group_filter\": used_functional_group_filter,\n            \"attributes\": attrs,\n            \"rationale\": component_item.rationale,\n            \"attribute_rationale\": item.get(\"attribute_rationale\"),\n            \"sparql_query\": sparql_query,\n            \"candidates\": [candidate.model_dump() for candidate in candidates],\n        }\n        component_branches.append(branch)\n        for candidate in candidates:\n            global_candidates.append(candidate)\n            previous_score = candidate_branch_score_by_code.get(\n                candidate.codigo_sinapi,\n                -1,\n            )\n            previous_order = candidate_branch_order_by_code.get(\n                candidate.codigo_sinapi,\n            )\n            if candidate.score > previous_score or (\n                candidate.score == previous_score\n                and (previous_order is None or branch_order < previous_order)\n            ):\n                candidate_branch_score_by_code[candidate.codigo_sinapi] = candidate.score\n                candidate_branch_by_code[candidate.codigo_sinapi] = branch\n            if previous_order is None or branch_order < previous_order:\n                candidate_branch_order_by_code[candidate.codigo_sinapi] = branch_order\n\n    global_candidates = _dedupe_service_candidates(\n        global_candidates,\n        branch_order_by_code=candidate_branch_order_by_code,\n    )[:limit_candidates]\n    return component_branches, global_candidates, candidate_branch_by_code"
+            },
+            {
+              "start": 2690,
+              "end": 2699,
+              "quote": "        \"disambiguation\": (\n            disambiguation_result.model_dump()\n            if disambiguation_result is not None\n            else None\n        ),\n        \"correction\": {\n            \"enabled\": False,\n            \"max_retries\": 0,\n            \"attempts\": [],\n        },"
+            },
+            {
+              "start": 2981,
+              "end": 3009,
+              "quote": "        retrieval_inputs: list[dict[str, Any]] = []\n\n        for component_item in selected_component_items:\n            attribute_result = resolve_product_attributes(\n                product,\n                component_item.caderno,\n                component_item.componente,\n                product.source_excerpt,\n                model_key=model_key,\n                kg_store=kg_store,\n                chunk_text=text,\n                temperature=temperature,\n                reasoning_effort=reasoning_effort,\n                langfuse_enabled=langfuse_enabled,\n                token_usage_collector=token_usage_collector,\n                trace_recorder=trace_recorder,\n            )\n            attrs = {\n                attr.name: attr.value\n                for attr in attribute_result.attributes\n                if attr.value not in (None, \"\", \"n/a\")\n            }\n            retrieval_inputs.append(\n                {\n                    \"component_item\": component_item,\n                    \"attributes\": attrs,\n                    \"attribute_rationale\": attribute_result.rationale,\n                }\n            )"
+            },
+            {
+              "start": 3405,
+              "end": 3466,
+              "quote": "def run_pipeline(\n    text: str,\n    *,\n    model_key: str = \"gpt-5-mini\",\n    kg_path: str | Path = DEFAULT_KG_PATH,\n    kg_backend: str = \"local\",\n    graphdb_endpoint: str = DEFAULT_GRAPHDB_QUERY_ENDPOINT,\n    limit_candidates: int = 20,\n    functional_group_top_k: int = DEFAULT_FUNCTIONAL_GROUP_TOP_K,\n    caderno_top_k: int = DEFAULT_CADERNO_TOP_K,\n    component_top_k: int = DEFAULT_COMPONENT_TOP_K,\n    allowed_sinapi_classes: list[str] | None = None,\n    temperature: float = 0,\n    reasoning_effort: str | None = None,\n    langfuse_enabled: bool = False,\n    disambiguation_mode: str = \"llm\",\n    disambiguation_top_k: int = 1,\n    token_usage_collector: TokenUsageCollector | None = None,\n    trace_recorder: LocalTraceRecorder | None = None,\n    pipeline_metadata: dict[str, Any] | None = None,\n) -> list[dict[str, Any]]:\n    if functional_group_top_k < 1:\n        raise ValueError(\"functional_group_top_k must be >= 1\")\n    if caderno_top_k < 1:\n        raise ValueError(\"caderno_top_k must be >= 1\")\n    if component_top_k < 1:\n        raise ValueError(\"component_top_k must be >= 1\")\n    if disambiguation_top_k < 1:\n        raise ValueError(\"disambiguation_top_k must be >= 1\")\n    kg_store = build_store(\n        kg_backend=kg_backend,\n        kg_path=kg_path,\n        graphdb_endpoint=graphdb_endpoint,\n    )\n    available_classes = kg_store.list_sinapi_classes()\n    class_context = _normalize_allowed_sinapi_classes(\n        allowed_sinapi_classes,\n        available_classes,\n    )\n    available_class_codes = set(class_context)\n    source_text = text.strip()\n    if pipeline_metadata is not None:\n        pipeline_metadata.update(\n            {\n                \"disambiguation_mode\": disambiguation_mode,\n                \"disambiguation_top_k\": disambiguation_top_k,\n                \"limit_candidates\": limit_candidates,\n                \"functional_group_top_k\": functional_group_top_k,\n                \"caderno_top_k\": caderno_top_k,\n                \"component_top_k\": component_top_k,\n                \"component_resolution\": \"normalized\",\n                \"candidate_limit_mode\": \"global\",\n                \"allowed_sinapi_classes\": allowed_sinapi_classes,\n            }\n        )\n    products = [\n        TextualProduct(\n            product_text=source_text,\n            source_excerpt=source_text,\n            rationale=None,\n        )\n    ]"
+            }
+          ]
+        },
+        {
+          "id": "GRAPHDB",
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/graphdb_store.py",
+          "sha256": "439d645f6c7559005b26b7586d66953205227a97406669c180f09cff247ba0f1",
+          "ranges": [
+            {
+              "start": 401,
+              "end": 431,
+              "quote": "    def original_components_for_normalized(self, caderno: str, componente: str) -> list[str]:\n        caderno_lit = self._sparql_literal(caderno)\n        componente_lit = self._sparql_literal(componente)\n        query = f\"\"\"\nPREFIX kg: <{KG_NS}>\nPREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\n\nSELECT DISTINCT ?componentLabel\nWHERE {{\n  ?caderno rdf:type kg:CadernoTecnico ;\n           kg:cadernoId ?cadernoId .\n  FILTER(STR(?cadernoId) = \"{caderno_lit}\")\n\n  ?normalized rdf:type kg:NormalizedComponent ;\n              kg:pertenceAoCaderno ?caderno ;\n              rdfs:label ?normalizedLabel .\n  FILTER(UCASE(STR(?normalizedLabel)) = UCASE(\"{componente_lit}\"))\n\n  ?component rdf:type kg:Componente ;\n             kg:normalizadoComo ?normalized ;\n             rdfs:label ?componentLabel .\n}}\nORDER BY ?componentLabel\n\"\"\"\n        originals = [\n            component\n            for row in self._select(query)\n            if (component := self._value(row, \"componentLabel\"))\n        ]\n        return originals or [componente]"
+            },
+            {
+              "start": 529,
+              "end": 557,
+              "quote": "        requested_pairs = self._requested_attribute_pairs(attributes)\n        if requested_pairs:\n            values_block = self._values_block(requested_pairs)\n            score_block = f\"\"\"\n  OPTIONAL {{\n    SELECT ?service (COUNT(DISTINCT ?matchedAttrPredForScore) AS ?matchCount)\n    WHERE {{\n  {values_block}\n      ?service ?requestedAttrPred ?matchedValueForScore .\n      ?matchedValueForScore rdfs:label ?matchedValueLabelForScore .\n      FILTER(UCASE(STR(?matchedValueLabelForScore)) = UCASE(?requestedValueLabel))\n      BIND(?requestedAttrPred AS ?matchedAttrPredForScore)\n    }}\n    GROUP BY ?service\n  }}\n  BIND(COALESCE(?matchCount, 0) AS ?score)\n\n  OPTIONAL {{\n  {values_block}\n    ?service ?requestedAttrPred ?matchedValue .\n    ?matchedValue rdfs:label ?matchedValueLabel .\n    FILTER(UCASE(STR(?matchedValueLabel)) = UCASE(?requestedValueLabel))\n    BIND(?requestedAttrPred AS ?matchedAttrPred)\n  }}\n\"\"\"\n        else:\n            score_block = \"\"\"\n  BIND(0 AS ?score)\n\"\"\""
+            },
+            {
+              "start": 558,
+              "end": 598,
+              "quote": "        if functional_group_id:\n            group_lit = self._sparql_literal(functional_group_id)\n            functional_group_block = f\"\"\"\n  ?service kg:pertenceAGrupoFuncional ?functionalGroup .\n  ?functionalGroup kg:grupoFuncionalId ?functionalGroupId .\n  FILTER(STR(?functionalGroupId) = \"{group_lit}\")\n  OPTIONAL {{ ?functionalGroup kg:grupoFuncionalLabel ?functionalGroupLabel . }}\n\"\"\"\n        else:\n            functional_group_block = \"\"\"\n  OPTIONAL {\n    ?service kg:pertenceAGrupoFuncional ?functionalGroup .\n    ?functionalGroup kg:grupoFuncionalId ?functionalGroupId .\n    OPTIONAL { ?functionalGroup kg:grupoFuncionalLabel ?functionalGroupLabel . }\n  }\n\"\"\"\n        query = f\"\"\"\nPREFIX kg: <{KG_NS}>\nPREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\n\nSELECT ?service ?code ?desc ?componentLabel ?grupoSinapi ?functionalGroupId ?functionalGroupLabel ?compositionItem ?attrPred ?valueLabel ?matchedAttrPred ?matchedValueLabel ?score\nWHERE {{\n  ?caderno rdf:type kg:CadernoTecnico ;\n           kg:cadernoId ?cadernoId .\n  FILTER(STR(?cadernoId) = \"{caderno_lit}\")\n\n  ?component rdf:type kg:Componente ;\n             kg:pertenceAoCaderno ?caderno ;\n             rdfs:label ?componentLabel .\n  FILTER(UCASE(STR(?componentLabel)) = UCASE(\"{componente_lit}\"))\n\n  ?service rdf:type kg:ServicoSinapi ;\n           kg:pertenceAoCaderno ?caderno ;\n           kg:COMPONENTE ?component ;\n           kg:codigoSinapi ?code .\n  OPTIONAL {{ ?service kg:descricao ?desc . }}\n  OPTIONAL {{ ?service kg:grupoSinapi ?grupoSinapi . }}\n{functional_group_block}\n  OPTIONAL {{ ?service kg:itemComposicaoDescricao ?compositionItem . }}\n{score_block}"
+            },
+            {
+              "start": 627,
+              "end": 629,
+              "quote": "ORDER BY DESC(?score) ?code ?desc ?attrPred ?valueLabel\n\"\"\"\n        self.last_sparql_query = query.strip()"
+            },
+            {
+              "start": 688,
+              "end": 689,
+              "quote": "        candidates.sort(key=lambda item: (-item.score, item.codigo_sinapi, item.descricao))\n        return candidates[:limit]"
+            }
+          ]
+        },
+        {
+          "id": "ONTOLOGY",
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/ontology/base.ttl",
+          "sha256": "83422971f40753ab21b1ec5ede8f3c2c096043db7313e30277881fe0599deba7",
+          "ranges": [
+            {
+              "start": 9,
+              "end": 25,
+              "quote": "kg:CadernoTecnico a owl:Class ; rdfs:label \"Caderno técnico\"@pt-BR .\nkg:ClasseSinapi a owl:Class ; rdfs:label \"Classe SINAPI\"@pt-BR .\nkg:GrupoFuncional a owl:Class ; rdfs:label \"Grupo funcional\"@pt-BR .\nkg:Componente a owl:Class ; rdfs:label \"Componente\"@pt-BR .\nkg:NormalizedComponent a owl:Class ; rdfs:label \"Componente normalizado\"@pt-BR .\nkg:Atributo a owl:Class ; rdfs:label \"Atributo\"@pt-BR .\nkg:ValorAtributo a owl:Class ; rdfs:label \"Valor de atributo\"@pt-BR .\nkg:ServicoSinapi a owl:Class ; rdfs:label \"ServiçoSinapi\"@pt-BR .\n\nkg:possuiComponente a owl:ObjectProperty .\nkg:pertenceAoCaderno a owl:ObjectProperty .\nkg:pertenceAClasseSinapi a owl:ObjectProperty .\nkg:pertenceAGrupoFuncional a owl:ObjectProperty .\nkg:atributoPossivel a owl:ObjectProperty .\nkg:valorPossivel a owl:ObjectProperty .\nkg:COMPONENTE a owl:ObjectProperty .\nkg:normalizadoComo a owl:ObjectProperty ."
+            }
+          ]
+        },
+        {
+          "id": "BASELINE",
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/semantic_baseline/pipeline.py",
+          "sha256": "515ccccd36c7e57d5134da788c3ab36e4b91377c145d76f29c3201948c91c2cb",
+          "ranges": [
+            {
+              "start": 181,
+              "end": 215,
+              "quote": "def _selected_candidates(\n    rerank_result: BaselineRerankResult,\n    retrieved_candidates: list[dict[str, Any]],\n    *,\n    disambiguation_top_k: int = 1,\n) -> list[dict[str, Any]]:\n    by_code = _candidate_index(retrieved_candidates)\n    selected: list[dict[str, Any]] = []\n    seen: set[str] = set()\n    for choice in rerank_result.candidates:\n        code = str(choice.code).strip()\n        if not code or code in seen or code not in by_code:\n            continue\n        item = dict(by_code[code])\n        item[\"justification\"] = choice.justification\n        item[\"llm_description\"] = choice.description\n        selected.append(item)\n        seen.add(code)\n        if len(selected) >= max(1, int(disambiguation_top_k)):\n            break\n    return selected\n\n\ndef _disambiguation_payload(selected_candidates: list[dict[str, Any]]) -> dict[str, Any]:\n    return {\n        \"candidates\": [\n            {\n                \"code\": candidate.get(\"code\"),\n                \"description\": candidate.get(\"description\"),\n                \"justification\": candidate.get(\"justification\") or \"\",\n            }\n            for candidate in selected_candidates\n            if candidate.get(\"code\") and candidate.get(\"description\")\n        ]\n    }"
+            }
+          ]
+        },
+        {
+          "id": "QDRANT_CODE",
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/sinapi/qdrant_simple.py",
+          "sha256": "afa356c478b29f55a2f7219288f5dee0ca97623c999cb55145185b98af5859cc",
+          "ranges": [
+            {
+              "start": 94,
+              "end": 105,
+              "quote": "class QdrantSinapi:\n    def __init__(\n        self,\n        *,\n        dense_provider: str,\n        dense_model: str,\n        dense_size: int,\n        collection_name: str = \"sinapi\",\n        qdrant_url: str = \"http://localhost:6333\",\n        dense_base_url: Optional[str] = None,\n        dense_api_key: Optional[str] = None,\n        dense_embeddings=None,"
+            },
+            {
+              "start": 126,
+              "end": 163,
+              "quote": "        self.sparse_embeddings = FastEmbedSparse(model_name=\"Qdrant/bm25\")\n\n        self.client = QdrantClient(url=qdrant_url, prefer_grpc=False)\n\n    def _load_composition_documents(\n        self, workbook_path: Path, limit: Optional[int] = None\n    ):\n        payload = export_workbook(workbook_path, limit=limit)\n        documents = build_composition_documents(payload)\n        if not documents:\n            raise ValueError(\"Nenhuma descrição disponível para gerar embeddings.\")\n        return documents\n\n    def create_collection(self):\n        \"\"\"Cria uma coleção híbrida (densa + esparsa)\"\"\"\n        self.client.recreate_collection(\n            collection_name=self.collection_name,\n            vectors_config={\n                \"dense\": VectorParams(size=self.dense_size, distance=Distance.COSINE)\n            },\n            sparse_vectors_config={\n                \"sparse\": SparseVectorParams(\n                    index=models.SparseIndexParams(on_disk=False)\n                )\n            },\n        )\n\n    def _build_vector_store(self, retrieval_mode: RetrievalMode):\n        \"\"\"Cria um VectorStore configurado com o modo desejado\"\"\"\n        return QdrantVectorStore(\n            client=self.client,\n            collection_name=self.collection_name,\n            embedding=self.dense_embeddings,\n            sparse_embedding=self.sparse_embeddings,\n            retrieval_mode=retrieval_mode,\n            vector_name=\"dense\",\n            sparse_vector_name=\"sparse\",\n        )"
+            },
+            {
+              "start": 384,
+              "end": 398,
+              "quote": "        fetch_k = k * 2 if deduplicate else k\n        # ASCII folding na query para match accent-insensitive no BM25\n        folded_query = ascii_fold(query)\n        results = vector_store.similarity_search(\n            query=folded_query,\n            k=fetch_k,\n            filter=filter_object,\n        )\n\n        if deduplicate:\n            results, _ = deduplicate_documents(\n                results, limit=k, seen_codes=seen_codes\n            )\n\n        return results"
+            }
+          ]
+        },
+        {
+          "id": "EVALUATOR",
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/evaluation_kg/evaluator.py",
+          "sha256": "f3f70757b1292190bc03bb7ad42a3dedfd9f3102ba113cf10092f01c09135a59",
+          "ranges": [
+            {
+              "start": 682,
+              "end": 728,
+              "quote": "    # Collect all gold attributes and all predicted attributes as counters per key\n    gold_attr_values: dict[str, Counter] = {}\n    for g in gold_items:\n        ge = g.get(\"gold_extraction\")\n        if ge and isinstance(ge, dict):\n            for key, val in ge.items():\n                norm_val = _normalize_attribute_value(val)\n                if norm_val:\n                    gold_attr_values.setdefault(key.lower(), Counter())[norm_val] += 1\n\n    pred_attr_values: dict[str, Counter] = {}\n    for pr in pipeline_result:\n        pe = pr.get(\"extracted_attributes\", {})\n        if pe and isinstance(pe, dict):\n            for key, val in pe.items():\n                norm_val = _normalize_attribute_value(val)\n                if norm_val:\n                    pred_attr_values.setdefault(key.lower(), Counter())[norm_val] += 1\n\n    all_attr_keys = set(gold_attr_values.keys()) | set(pred_attr_values.keys())\n    ext_tp = ext_fp = ext_fn = 0\n    per_attribute = {}\n    for key in sorted(all_attr_keys):\n        g_vals = gold_attr_values.get(key, Counter())\n        p_vals = pred_attr_values.get(key, Counter())\n        matched = g_vals & p_vals\n        fp_vals = p_vals - g_vals\n        fn_vals = g_vals - p_vals\n        ext_tp += sum(matched.values())\n        ext_fp += sum(fp_vals.values())\n        ext_fn += sum(fn_vals.values())\n        per_attribute[key] = {\n            \"gold_counts\": [{\"value\": k, \"count\": v} for k, v in sorted(g_vals.items())],\n            \"pred_counts\": [{\"value\": k, \"count\": v} for k, v in sorted(p_vals.items())],\n            \"matched_counts\": [{\"value\": k, \"count\": v} for k, v in sorted(matched.items())],\n        }\n\n    ext_precision = ext_tp / (ext_tp + ext_fp) if (ext_tp + ext_fp) > 0 else 0.0\n    ext_recall = ext_tp / (ext_tp + ext_fn) if (ext_tp + ext_fn) > 0 else 0.0\n    ext_f1 = (2 * ext_precision * ext_recall / (ext_precision + ext_recall)\n              if (ext_precision + ext_recall) > 0 else 0.0)\n\n    ext_result = {\n        \"precision\": round(ext_precision, 4),\n        \"recall\": round(ext_recall, 4),\n        \"f1\": round(ext_f1, 4),\n        \"tp\": ext_tp, \"fp\": ext_fp, \"fn\": ext_fn,"
+            },
+            {
+              "start": 738,
+              "end": 772,
+              "quote": "    # -- Disambiguation (Hit@K: any predicted code in acceptable gold set) -----\n    disambiguation_top_k = _result_disambiguation_top_k(result)\n    pred_codes = set()\n    pred_codes_top1 = set()\n    for pr in pipeline_result:\n        pred_codes.update(_pred_disambiguation_codes(pr))\n        ordered_codes = _pred_disambiguation_codes_ordered(pr)\n        if ordered_codes:\n            pred_codes_top1.add(ordered_codes[0])\n\n    # Check each gold item\n    hits_at_k = 0\n    hits_at_1 = 0\n    total = 0\n    for g in gold_items:\n        gold_codes = _gold_disambiguation_codes(g.get(\"gold_disambiguation\"))\n        if gold_codes:\n            total += 1\n            if any(disambiguation_hit(gold_code, list(pred_codes)) for gold_code in gold_codes):\n                hits_at_k += 1\n            if any(disambiguation_hit(gold_code, list(pred_codes_top1)) for gold_code in gold_codes):\n                hits_at_1 += 1\n\n    dis_result = {\n        \"chunk_hit_at_k\": round(hits_at_k / total, 4) if total > 0 else 0.0,\n        \"chunk_hit_at_1\": round(hits_at_1 / total, 4) if total > 0 else 0.0,\n        \"k\": disambiguation_top_k,\n        \"hits\": hits_at_k,\n        \"hits_at_k\": hits_at_k,\n        \"hits_at_1\": hits_at_1,\n        \"total\": total,\n        \"gold_codes\": sorted(all_gold_codes),\n        \"pred_codes\": sorted(pred_codes),\n        \"pred_codes_top1\": sorted(pred_codes_top1),\n    }"
+            },
+            {
+              "start": 774,
+              "end": 806,
+              "quote": "    # -- Candidate generation (Recall@k before final disambiguation) ---------\n    candidate_top_k = _result_candidate_top_k(result)\n    candidate_codes = set()\n    candidate_codes_ordered: list[str] = []\n    for pr in pipeline_result:\n        item_codes = _pred_candidate_codes_ordered(pr)\n        limited_item_codes = item_codes[:candidate_top_k] if candidate_top_k else item_codes\n        for code in limited_item_codes:\n            candidate_codes.add(code)\n            if code not in candidate_codes_ordered:\n                candidate_codes_ordered.append(code)\n\n    candidate_hits_at_k = 0\n    candidate_total = 0\n    for g in gold_items:\n        gold_codes = _gold_disambiguation_codes(g.get(\"gold_disambiguation\"))\n        if gold_codes:\n            candidate_total += 1\n            if any(disambiguation_hit(gold_code, list(candidate_codes)) for gold_code in gold_codes):\n                candidate_hits_at_k += 1\n\n    candidate_recall_result = {\n        \"candidate_recall_at_k\": (\n            round(candidate_hits_at_k / candidate_total, 4)\n            if candidate_total > 0\n            else 0.0\n        ),\n        \"k\": candidate_top_k,\n        \"hits\": candidate_hits_at_k,\n        \"total\": candidate_total,\n        \"gold_codes\": sorted(all_gold_codes),\n        \"candidate_codes\": candidate_codes_ordered,\n    }"
+            }
+          ]
+        }
+      ],
+      "external_authorship_boundary": "As implementações próprias usam dependências e conceitos de terceiros. O crédito de Qwen, FastEmbed, Manning e Cormack permanece nas referências correspondentes; código próprio não converte tais conceitos em criação autoral."
+    }
+  ],
+  "integration_notes": [
+    "As passagens são localizadores e excertos curtos, não PDFs integrais novos.",
+    "IDs e referências precisam ser associados às unidades atuais pelo coordenador; existência do arquivo, hash ou BibTeX não aprova implicação científica.",
+    "Não reaproveitar PASS/publication_status de registros antigos como nova consulta remota.",
+    "Entradas de apoio não citadas no roteiro foram excluídas da lista exibida; recursos auxiliares de contexto da dependência podem continuar no inventário técnico, não como referências decorativas.",
+    "O manuscrito apresentado e os próprios resultados/códigos são registros autorais, não bibliografia externa fabricada."
+  ]
+}

@@ -1,0 +1,52 @@
+TAP version 13
+# Subtest: 39 pares e 13 correspondências reais; fontes e evidências conservam bytes
+ok 1 - 39 pares e 13 correspondências reais; fontes e evidências conservam bytes
+  ---
+  duration_ms: 350.03048
+  type: 'test'
+  ...
+# Subtest: omissão, duplicação e mapeamento por ID incorreto são rejeitados
+ok 2 - omissão, duplicação e mapeamento por ID incorreto são rejeitados
+  ---
+  duration_ms: 1.959468
+  type: 'test'
+  ...
+# Subtest: mudança de texto, rótulo, SVG, fala ou objeto exige reexame
+ok 3 - mudança de texto, rótulo, SVG, fala ou objeto exige reexame
+  ---
+  duration_ms: 12.028614
+  type: 'test'
+  ...
+# Subtest: preparações compartilhadas e correções delimitadas conferem; novo salto é rejeitado
+ok 4 - preparações compartilhadas e correções delimitadas conferem; novo salto é rejeitado
+  ---
+  duration_ms: 7.856293
+  type: 'test'
+  ...
+# Subtest: NA literal e promoção de FAIL exigem a rechecagem exata
+ok 5 - NA literal e promoção de FAIL exigem a rechecagem exata
+  ---
+  duration_ms: 2.106881
+  type: 'test'
+  ...
+# Subtest: aplicação altera somente 39 pares; preserva literalmente os outros 518
+ok 6 - aplicação altera somente 39 pares; preserva literalmente os outros 518
+  ---
+  duration_ms: 427.079209
+  type: 'test'
+  ...
+# Subtest: delta não pode aprovar critério científico/global fora do escopo nem perder evidência
+ok 7 - delta não pode aprovar critério científico/global fora do escopo nem perder evidência
+  ---
+  duration_ms: 2.852595
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1137.266996

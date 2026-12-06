@@ -1,0 +1,159 @@
+{
+  "consulted_at": "2026-10-15T22:06:49.521554+00:00",
+  "sources": [
+    {
+      "id": "M_IBGE",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/ibge2017sinapi.txt",
+      "sha256": "1eef82baba8b0fe4c4fc44317d2b0bff26f89b2477e5bbbaff28bdc4952e8d89",
+      "role": "evidence",
+      "reference": "IBGE2017",
+      "url": "https://biblioteca.ibge.gov.br/visualizacao/livros/liv99992.pdf",
+      "retrieved_at": "2026-10-14T05:35:31.152926+00:00",
+      "consulted_at": "2026-10-15T22:06:49.521554+00:00",
+      "version": "2017",
+      "extent": "excerpt",
+      "identity_check": {
+        "status": "PASS",
+        "reason": "Título e identificação IBGE, ano2017, volume43 e ISBN conferidos na folha de rosto e ficha preservadas; a alegação permitida limita-se à expansão de SINAPI.",
+        "quote": "Sistema nacional de pesquisa de custos e índices da construção civil :\n   métodos de cálculo / IBGE, Coordenação de Índices de Preços. – Rio de\n   Janeiro : IBGE, 2017."
+      }
+    },
+    {
+      "id": "M_IBGE_META",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/ibge2017sinapi.txt",
+      "sha256": "1eef82baba8b0fe4c4fc44317d2b0bff26f89b2477e5bbbaff28bdc4952e8d89",
+      "role": "metadata",
+      "url": "https://biblioteca.ibge.gov.br/visualizacao/livros/liv99992.pdf",
+      "retrieved_at": "2026-10-14T05:35:31.152926+00:00",
+      "authority": "institution",
+      "consulted_at": "2026-10-15T22:06:49.521554+00:00"
+    },
+    {
+      "id": "M_CAIXA",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/esgoto-excertos.txt",
+      "sha256": "57e702461f6f34a73f8c3decca5a66d6061b00aa7e7cab5612fe554a64eefb33",
+      "role": "evidence",
+      "reference": "CAIXA2023",
+      "original_path": "/home/rrdls/eqm-code-renato-ramos/src/sinapi_extract_taxonomy_deprecated/cadernos_tecnicos/pdfs/SINAPI-CT-INSTALACOES-PREDIAIS-DE-ESGOTO-TUBOS-E-CONEXOES.pdf",
+      "original_sha256": "3f537d5dc4073d4cebce0f15e845dc995ca3241da281fb06ba8fa019a445e994",
+      "consulted_at": "2026-10-15T22:06:49.521554+00:00",
+      "version": "Última Atualização08/2023; Aferido08/2022",
+      "extent": "excerpt",
+      "identity_check": {
+        "status": "PASS",
+        "reason": "Capa identifica caderno de esgoto tubos e conexões, aferição08/2022 e atualização08/2023; introdução declara autoria institucional CAIXA. Páginas20–21 extraídas novamente do PDF original durante esta revisão coincidem com o excerto preservado.",
+        "quote": "CADERNO TÉCNICO DE COMPOSIÇÕES\nINSTALAÇÕES PREDIAIS DE ESGOTO - TUBOS\n             E CONEXÕES"
+      }
+    },
+    {
+      "id": "M_CAIXA_META",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/esgoto-excertos.txt",
+      "sha256": "57e702461f6f34a73f8c3decca5a66d6061b00aa7e7cab5612fe554a64eefb33",
+      "role": "metadata",
+      "original_path": "/home/rrdls/eqm-code-renato-ramos/src/sinapi_extract_taxonomy_deprecated/cadernos_tecnicos/pdfs/SINAPI-CT-INSTALACOES-PREDIAIS-DE-ESGOTO-TUBOS-E-CONEXOES.pdf",
+      "original_sha256": "3f537d5dc4073d4cebce0f15e845dc995ca3241da281fb06ba8fa019a445e994",
+      "consulted_at": "2026-10-15T22:06:49.521554+00:00",
+      "authority": "institution"
+    },
+    {
+      "id": "M_BIB_METODO",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/validacao/metodo-bibliografia.md",
+      "sha256": "6d127216601cbf17ca854b0149024797e6aec031a4b43b566ec00a568f722aa1",
+      "role": "bibliography"
+    }
+  ],
+  "references": [
+    {
+      "id": "IBGE2017",
+      "citation_key": "IBGE",
+      "identity": {
+        "title": "Sistema nacional de pesquisa de custos e índices da construção civil: métodos de cálculo",
+        "author": "IBGE",
+        "year": "2017",
+        "identifier": "ISBN978-85-240-4408-3"
+      },
+      "entry": {
+        "source": "M_BIB_METODO",
+        "quote": "IBGE. Sistema nacional de pesquisa de custos e índices da construção civil: métodos de cálculo. Rio de Janeiro: IBGE, 2017."
+      },
+      "verification": {
+        "status": "PASS",
+        "reason": "Folha de rosto/ficha catalográfica primárias consultadas novamente; nome do sistema, autor institucional, ano e ISBN conferem.",
+        "anchor": {
+          "source": "M_IBGE_META",
+          "quote": "ISBN 978-85-240-4408-3"
+        }
+      },
+      "publication_status": {
+        "status": "PASS",
+        "state": "checked_no_notice",
+        "reason": "O original institucional preservado identifica edição2017; não há aviso na folha de rosto/ficha consultadas. Não é garantia sobre avisos externos posteriores.",
+        "anchor": {
+          "source": "M_IBGE_META",
+          "quote": "ISBN 978-85-240-4408-3"
+        }
+      },
+      "consulted_sources": [
+        "M_IBGE"
+      ]
+    },
+    {
+      "id": "CAIXA2023",
+      "citation_key": "CAIXA",
+      "identity": {
+        "title": "CADERNO TÉCNICO DE COMPOSIÇÕES INSTALAÇÕES PREDIAIS DE ESGOTO - TUBOS E CONEXÕES",
+        "author": "CAIXA ECONÔMICA FEDERAL",
+        "year": "2023",
+        "identifier": "/home/rrdls/eqm-code-renato-ramos/src/sinapi_extract_taxonomy_deprecated/cadernos_tecnicos/pdfs/SINAPI-CT-INSTALACOES-PREDIAIS-DE-ESGOTO-TUBOS-E-CONEXOES.pdf"
+      },
+      "entry": {
+        "source": "M_BIB_METODO",
+        "quote": "CAIXA ECONÔMICA FEDERAL. Caderno técnico de composições: Instalações prediais de esgoto — tubos e conexões. SINAPI. Aferido em agosto de 2022; última atualização em agosto de 2023."
+      },
+      "verification": {
+        "status": "PASS",
+        "reason": "Capa, histórico e introdução identificam autoria institucional e última atualização08/2023, sem converter data interna de criação do PDF em ano da edição.",
+        "anchor": {
+          "source": "M_CAIXA_META",
+          "quote": "Última Atualização: 08/2023"
+        }
+      },
+      "publication_status": {
+        "status": "PASS",
+        "state": "checked_no_notice",
+        "reason": "Histórico da versão consultada enumera alterações até08/2023; não há retratação/aviso adicional nesses elementos. Utiliza-se a versão local preservada, não se alega última edição online.",
+        "anchor": {
+          "source": "M_CAIXA_META",
+          "quote": "Última Atualização: 08/2023"
+        }
+      },
+      "consulted_sources": [
+        "M_CAIXA"
+      ]
+    }
+  ],
+  "support_for_repairs": [
+    {
+      "source": "M_CAIXA",
+      "quote": "Consideram-se ramais toda a tubulação horizontal que possibilita o escoamento dos efluentes vindos\n diretamente dos pontos de coleta através da gravidade;",
+      "locator": "p.20, item5"
+    },
+    {
+      "source": "M_CAIXA",
+      "quote": "As prumadas são constituídas pelos encaminhamentos verticais, formados pelos tubos de queda e\nsistema de ventilação;",
+      "locator": "p.21, item5"
+    },
+    {
+      "source": "M_CAIXA",
+      "quote": "Os subcoletores aéreos situados na parte inferior do edifício são\ndestinados a recolher e conduzir o esgoto até as tubulações enterradas.",
+      "locator": "p.21, item5"
+    }
+  ],
+  "limits": [
+    "Somente identidade nominal de SINAPI é apoiada pelo IBGE2017.",
+    "CAIXA2023apoia identidade técnica/definições; aceitabilidade no padrão de referência é resultado de curadoria própria e requer gold/artigo, não é dado institucional.",
+    "O recibo de acesso web CAIXA2026-10-13 retornou erro de redirecionamento; não foi reaproveitado como consulta bem-sucedida. A fonte utilizada é o original local autorizado, conferido diretamente.",
+    "Nomenclatura normalizada é agrupamento autoral, não categoria oficial CAIXA.",
+    "Nenhuma aprovação de texto/renderização é implícita neste bundle."
+  ]
+}

@@ -1,0 +1,15 @@
+import fs from 'node:fs';
+import path from 'node:path';
+const base=path.dirname(new URL(import.meta.url).pathname),id='20261015231124-eniac-sinapi-vers-o-replanejada-h53x';
+const endpoint=`http://127.0.0.1:4311/api/projects/${id}`,version='468e68ab-2dbe-4e90-acb2-6b5bea3444a3';
+const before=await(await fetch(endpoint)).json();
+if(before.id!==id||before.activeRun)throw new Error('Run ativo; aguardar estado terminal antes da restauração.');
+fs.writeFileSync(path.join(base,'incidente-outline-estado.json'),JSON.stringify(before,null,2)+'\n');
+const response=await fetch(`${endpoint}/versions/${version}/restore`,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({prompt:'Recuperar onze imagens e notas preservadas antes da fila interpretada como revisão de outline. Conservar histórico; reparos visuais ainda pendentes.'})});
+const result=await response.json();if(!response.ok)throw new Error(JSON.stringify(result));
+const after=await(await fetch(endpoint)).json();
+if(after.pages.length!==11||after.pages.some(p=>!p.image||!p.speakerNotes))throw new Error('Restauração incompleta.');
+const patch=await fetch(endpoint,{method:'PATCH',headers:{'content-type':'application/json'},body:JSON.stringify({workflow:{stage:'deck',queuedRequests:[],workspaceMode:'canvas'}})});
+if(!patch.ok)throw new Error('Não foi possível fixar etapa deck.');
+fs.writeFileSync(path.join(base,'recuperacao-nativa.json'),JSON.stringify({recorded_at:new Date().toISOString(),restoredFrom:version,result,reason:'Os pedidos enfileirados foram classificados como outline e a revisão eliminou imagens correntes; histórico imutável preservou todas. Configurador local mantinha stage:outline; a causa operacional será eliminada e não serão reutilizados pedidos em fila para estas correções.',images:after.pages.length,notes:after.pages.length,state:'RECOVERED_NOT_SCIENTIFICALLY_ACCEPTED'},null,2)+'\n');
+console.log(JSON.stringify({projectId:id,restoredFrom:version,images:after.pages.length,notes:after.pages.length,workflow:'deck'}));

@@ -1,0 +1,2536 @@
+{
+  "document_sha256": "2a138b9fb0db2edc02e3414e6fbbc2f87f4e6fba79f56609451566edaca383ca",
+  "protocol_sha256": "6e88e0ee0de1d16a3e99f31aaccd71e5efe6611a0cf0604cea2f3322cff09571",
+  "reviewer": {
+    "id": "/root/revisar_slides_avaliacao",
+    "kind": "agent",
+    "independence": "Reexame localizado separado da edição; não avaliação experimental ou revisão por pares."
+  },
+  "scope": {
+    "complete_units": [
+      "F0077",
+      "P0032",
+      "S0009",
+      "T0046",
+      "T0091",
+      "T0092",
+      "F0093"
+    ],
+    "selected_dependent_criteria": {
+      "F0083": [
+        "F05",
+        "F09",
+        "F10",
+        "F12",
+        "F19"
+      ],
+      "F0088": [
+        "F05",
+        "F19"
+      ],
+      "F0096": [
+        "F05",
+        "F20"
+      ]
+    },
+    "exclusions": "Não certifica restantes881checksanteriores,documentoS0001,figuras,app,tempoensaiado oureferênciasnãoalteradas;regressão globalcomcoordenador."
+  },
+  "coverage": {
+    "literal_change_verified": [
+      "P0032",
+      "F0077",
+      "T0046",
+      "S0001",
+      "S0009",
+      "T0091",
+      "T0092",
+      "D0001"
+    ],
+    "scientific_sentence_changed": "F0077",
+    "automatic_parent_changes": "P0032,S0009,S0001e transiçõesquecontêmtextoalterado",
+    "effect": "Removida enumeração técnica exclusiva; números,modelos,operações,métricas eorçamentos de tempo permanecem literais. Dependentes examinam referência a354e a duasclasses, sem reabrir achados não afetados."
+  },
+  "witnesses": {
+    "FA6W-F0096": {
+      "unit": "F0096",
+      "quote": "Portanto, não demonstramos aqui desempenho para rejeitar serviços incompatíveis nem para qualquer domínio da construção."
+    },
+    "FA6W-F0080": {
+      "unit": "F0080",
+      "quote": "Não exige que todas as saídas estejam corretas."
+    },
+    "FA6W-T0092": {
+      "unit": "T0092",
+      "quote": "Avaliamos 354 descrições com referência não vazia, de três projetos, usando um catálogo de 3.174 serviços de duas classes de instalações, que incluem água, esgoto e eletricidade. Nas decisões, usamos GPT-5.4 nano e Gemini 3.1 Flash Lite, com limites de cinco, dez e quinze candidatos.\n\nHit@3 conta acerto quando pelo menos um código devolvido pertence à referência. Não exige que todas as saídas estejam corretas."
+    },
+    "FA6W-F0083": {
+      "unit": "F0083",
+      "quote": "Os resultados comparam os mesmos 354 casos em seis pares de condições: dois modelos, cada um com três limites de candidatos."
+    },
+    "FA6W-F0078": {
+      "unit": "F0078",
+      "quote": "Nas decisões, usamos GPT-5.4 nano e Gemini 3.1 Flash Lite, com limites de cinco, dez e quinze candidatos."
+    },
+    "FA6W-P0032": {
+      "unit": "P0032",
+      "quote": "Avaliamos 354 descrições com referência não vazia, de três projetos, usando um catálogo de 3.174 serviços de duas classes de instalações, que incluem água, esgoto e eletricidade. Nas decisões, usamos GPT-5.4 nano e Gemini 3.1 Flash Lite, com limites de cinco, dez e quinze candidatos."
+    },
+    "FA6W-T0091": {
+      "unit": "T0091",
+      "quote": "O comparador combina busca híbrida e seleção pelo modelo. Na busca densa, um codificador transforma os textos em vetores, comparados por similaridade [Qwen3-Embedding]. Na lexical, pontuamos termos compartilhados por sua frequência e pelo comprimento das descrições dos serviços [FastEmbed 0.8.0]. Na fusão, posições mais altas em cada lista contribuem mais para a soma final [Qdrant, s.d.]. O modelo escolhe até três códigos entre os candidatos.\n\nAvaliamos 354 descrições com referência não vazia, de três projetos, usando um catálogo de 3.174 serviços de duas classes de instalações, que incluem água, esgoto e eletricidade. Nas decisões, usamos GPT-5.4 nano e Gemini 3.1 Flash Lite, com limites de cinco, dez e quinze candidatos."
+    },
+    "FA6W-F0079": {
+      "unit": "F0079",
+      "quote": "Hit@3 conta acerto quando pelo menos um código devolvido pertence à referência."
+    },
+    "FA6W-F0077": {
+      "unit": "F0077",
+      "quote": "Avaliamos 354 descrições com referência não vazia, de três projetos, usando um catálogo de 3.174 serviços de duas classes de instalações, que incluem água, esgoto e eletricidade."
+    },
+    "FA6W-P0033": {
+      "unit": "P0033",
+      "quote": "Hit@3 conta acerto quando pelo menos um código devolvido pertence à referência. Não exige que todas as saídas estejam corretas."
+    },
+    "FA6W-F0093": {
+      "unit": "F0093",
+      "quote": "O resultado está restrito a descrições com referência não vazia e a duas classes de instalações."
+    },
+    "FA6W-S0009": {
+      "unit": "S0009",
+      "quote": "## Slide 08 — Duas rotas, uma regra de acerto\n\nTempo-alvo: 60 segundos. Acumulado: 6:50.\n\nO comparador combina busca híbrida e seleção pelo modelo. Na busca densa, um codificador transforma os textos em vetores, comparados por similaridade [Qwen3-Embedding]. Na lexical, pontuamos termos compartilhados por sua frequência e pelo comprimento das descrições dos serviços [FastEmbed 0.8.0]. Na fusão, posições mais altas em cada lista contribuem mais para a soma final [Qdrant, s.d.]. O modelo escolhe até três códigos entre os candidatos.\n\nAvaliamos 354 descrições com referência não vazia, de três projetos, usando um catálogo de 3.174 serviços de duas classes de instalações, que incluem água, esgoto e eletricidade. Nas decisões, usamos GPT-5.4 nano e Gemini 3.1 Flash Lite, com limites de cinco, dez e quinze candidatos.\n\nHit@3 conta acerto quando pelo menos um código devolvido pertence à referência. Não exige que todas as saídas estejam corretas."
+    },
+    "FA6W-P0031": {
+      "unit": "P0031",
+      "quote": "O comparador combina busca híbrida e seleção pelo modelo. Na busca densa, um codificador transforma os textos em vetores, comparados por similaridade [Qwen3-Embedding]. Na lexical, pontuamos termos compartilhados por sua frequência e pelo comprimento das descrições dos serviços [FastEmbed 0.8.0]. Na fusão, posições mais altas em cada lista contribuem mais para a soma final [Qdrant, s.d.]. O modelo escolhe até três códigos entre os candidatos."
+    },
+    "FA6W-F0088": {
+      "unit": "F0088",
+      "quote": "Observamos maior presença de pelo menos um código aceitável entre as saídas, nesse conjunto de casos."
+    },
+    "FA6W-T0046": {
+      "unit": "T0046",
+      "quote": "Avaliamos 354 descrições com referência não vazia, de três projetos, usando um catálogo de 3.174 serviços de duas classes de instalações, que incluem água, esgoto e eletricidade. Nas decisões, usamos GPT-5.4 nano e Gemini 3.1 Flash Lite, com limites de cinco, dez e quinze candidatos."
+    }
+  },
+  "checks": [
+    {
+      "unit": "F0077",
+      "criterion": "F01",
+      "status": "PASS",
+      "reason": "Cinco parcelas inventariadas:354descrições com alvos,3projetos,catálogo3174,duasclasses e exemplos não exaustivos de instalações.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "O grafo local conferido contém 9.888 serviços, dos quais 3.174 pertencem ao recorte: 2.343 em INHI e 831 em INEL."
+        },
+        {
+          "source": "C6",
+          "quote": "As condições compartilham as descrições, as referências, o recorte das classes INHI e INEL e o limite final $K=3$."
+        },
+        {
+          "source": "M_GRAPH",
+          "quote": "kg:pertenceAGrupoFuncional <https://example.org/sinapi-kg/resource/grupo_funcional/INHI/GAS_COMBUSTIVEL_INCENDIO_E_GASES_MEDICINAIS>"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "The dataset was built from publicly available reference projects for Brazilian public facilities:"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "The evaluated graph covers hydrosanitary installations, including cold-water supply and sanitary sewage systems, and electrical installations, including building electrification and external lighting."
+        }
+      ]
+    },
+    {
+      "unit": "F0077",
+      "criterion": "F02",
+      "status": "PASS",
+      "reason": "Avaliamos tem objeto354descrições; usando introduz o catálogo. Serviços não são um segundo objeto coordenado de avaliação.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "O grafo local conferido contém 9.888 serviços, dos quais 3.174 pertencem ao recorte: 2.343 em INHI e 831 em INEL."
+        },
+        {
+          "source": "C6",
+          "quote": "As condições compartilham as descrições, as referências, o recorte das classes INHI e INEL e o limite final $K=3$."
+        },
+        {
+          "source": "M_GRAPH",
+          "quote": "kg:pertenceAGrupoFuncional <https://example.org/sinapi-kg/resource/grupo_funcional/INHI/GAS_COMBUSTIVEL_INCENDIO_E_GASES_MEDICINAIS>"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "The dataset was built from publicly available reference projects for Brazilian public facilities:"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "The evaluated graph covers hydrosanitary installations, including cold-water supply and sanitary sewage systems, and electrical installations, including building electrification and external lighting."
+        }
+      ]
+    },
+    {
+      "unit": "F0077",
+      "criterion": "F03",
+      "status": "PASS",
+      "reason": "Referência não vazia significa presença de códigos aceitáveis; catálogo3174 é o universo de busca; incluem introduz exemplos, não uma partição exaustiva.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "O grafo local conferido contém 9.888 serviços, dos quais 3.174 pertencem ao recorte: 2.343 em INHI e 831 em INEL."
+        },
+        {
+          "source": "C6",
+          "quote": "As condições compartilham as descrições, as referências, o recorte das classes INHI e INEL e o limite final $K=3$."
+        },
+        {
+          "source": "M_GRAPH",
+          "quote": "kg:pertenceAGrupoFuncional <https://example.org/sinapi-kg/resource/grupo_funcional/INHI/GAS_COMBUSTIVEL_INCENDIO_E_GASES_MEDICINAIS>"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "The dataset was built from publicly available reference projects for Brazilian public facilities:"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "The evaluated graph covers hydrosanitary installations, including cold-water supply and sanitary sewage systems, and electrical installations, including building electrification and external lighting."
+        }
+      ]
+    },
+    {
+      "unit": "F0077",
+      "criterion": "F04",
+      "status": "PASS",
+      "reason": "Que incluem retoma duas classes de instalações; catálogo é o recurso usado na avaliação e não a amostra de descrições.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "O grafo local conferido contém 9.888 serviços, dos quais 3.174 pertencem ao recorte: 2.343 em INHI e 831 em INEL."
+        },
+        {
+          "source": "C6",
+          "quote": "As condições compartilham as descrições, as referências, o recorte das classes INHI e INEL e o limite final $K=3$."
+        },
+        {
+          "source": "M_GRAPH",
+          "quote": "kg:pertenceAGrupoFuncional <https://example.org/sinapi-kg/resource/grupo_funcional/INHI/GAS_COMBUSTIVEL_INCENDIO_E_GASES_MEDICINAIS>"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "The dataset was built from publicly available reference projects for Brazilian public facilities:"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "The evaluated graph covers hydrosanitary installations, including cold-water supply and sanitary sewage systems, and electrical installations, including building electrification and external lighting."
+        }
+      ]
+    },
+    {
+      "unit": "F0077",
+      "criterion": "F05",
+      "status": "PASS",
+      "reason": "354positivos e catálogo3174 distintos; duas classes limita o recorte, enquanto incluem água/esgoto/eletricidade permite outras famílias como gás, efetivamente presente no INHI.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "O grafo local conferido contém 9.888 serviços, dos quais 3.174 pertencem ao recorte: 2.343 em INHI e 831 em INEL."
+        },
+        {
+          "source": "C6",
+          "quote": "As condições compartilham as descrições, as referências, o recorte das classes INHI e INEL e o limite final $K=3$."
+        },
+        {
+          "source": "M_GRAPH",
+          "quote": "kg:pertenceAGrupoFuncional <https://example.org/sinapi-kg/resource/grupo_funcional/INHI/GAS_COMBUSTIVEL_INCENDIO_E_GASES_MEDICINAIS>"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "The dataset was built from publicly available reference projects for Brazilian public facilities:"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "The evaluated graph covers hydrosanitary installations, including cold-water supply and sanitary sewage systems, and electrical installations, including building electrification and external lighting."
+        }
+      ]
+    },
+    {
+      "unit": "F0077",
+      "criterion": "F06",
+      "status": "PASS",
+      "reason": "Amostra354,origens3 e recorte3174INHI/INEL confrontados emC6/artigo; contraexemplo de gás antes incompatível agora é permitido pela enumeração exemplificativa.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "O grafo local conferido contém 9.888 serviços, dos quais 3.174 pertencem ao recorte: 2.343 em INHI e 831 em INEL."
+        },
+        {
+          "source": "C6",
+          "quote": "As condições compartilham as descrições, as referências, o recorte das classes INHI e INEL e o limite final $K=3$."
+        },
+        {
+          "source": "M_GRAPH",
+          "quote": "kg:pertenceAGrupoFuncional <https://example.org/sinapi-kg/resource/grupo_funcional/INHI/GAS_COMBUSTIVEL_INCENDIO_E_GASES_MEDICINAIS>"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "The dataset was built from publicly available reference projects for Brazilian public facilities:"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "The evaluated graph covers hydrosanitary installations, including cold-water supply and sanitary sewage systems, and electrical installations, including building electrification and external lighting."
+        }
+      ]
+    },
+    {
+      "unit": "F0077",
+      "criterion": "F07",
+      "status": "NA",
+      "reason": "A frase descreve dados, seleção e catálogo do próprio estudo; não atribui definição institucional, norma ou resultado de terceiros.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "O grafo local conferido contém 9.888 serviços, dos quais 3.174 pertencem ao recorte: 2.343 em INHI e 831 em INEL."
+        },
+        {
+          "source": "C6",
+          "quote": "As condições compartilham as descrições, as referências, o recorte das classes INHI e INEL e o limite final $K=3$."
+        },
+        {
+          "source": "M_GRAPH",
+          "quote": "kg:pertenceAGrupoFuncional <https://example.org/sinapi-kg/resource/grupo_funcional/INHI/GAS_COMBUSTIVEL_INCENDIO_E_GASES_MEDICINAIS>"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "The dataset was built from publicly available reference projects for Brazilian public facilities:"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "The evaluated graph covers hydrosanitary installations, including cold-water supply and sanitary sewage systems, and electrical installations, including building electrification and external lighting."
+        }
+      ]
+    },
+    {
+      "unit": "F0077",
+      "criterion": "F08",
+      "status": "NA",
+      "reason": "Não atribui causa, efeito ou isolamento experimental; informa amostra e universo usado.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "O grafo local conferido contém 9.888 serviços, dos quais 3.174 pertencem ao recorte: 2.343 em INHI e 831 em INEL."
+        },
+        {
+          "source": "C6",
+          "quote": "As condições compartilham as descrições, as referências, o recorte das classes INHI e INEL e o limite final $K=3$."
+        },
+        {
+          "source": "M_GRAPH",
+          "quote": "kg:pertenceAGrupoFuncional <https://example.org/sinapi-kg/resource/grupo_funcional/INHI/GAS_COMBUSTIVEL_INCENDIO_E_GASES_MEDICINAIS>"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "The dataset was built from publicly available reference projects for Brazilian public facilities:"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "The evaluated graph covers hydrosanitary installations, including cold-water supply and sanitary sewage systems, and electrical installations, including building electrification and external lighting."
+        }
+      ]
+    },
+    {
+      "unit": "F0077",
+      "criterion": "F09",
+      "status": "PASS",
+      "reason": "Unidade avaliada é descrição:N354;3 é quantidade de projetos;3174 é número de serviços do recorte;2équantidade de classes.INHI2343+INEL831=3174; nenhuma soma entre amostra e catálogo.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "O grafo local conferido contém 9.888 serviços, dos quais 3.174 pertencem ao recorte: 2.343 em INHI e 831 em INEL."
+        },
+        {
+          "source": "C6",
+          "quote": "As condições compartilham as descrições, as referências, o recorte das classes INHI e INEL e o limite final $K=3$."
+        },
+        {
+          "source": "M_GRAPH",
+          "quote": "kg:pertenceAGrupoFuncional <https://example.org/sinapi-kg/resource/grupo_funcional/INHI/GAS_COMBUSTIVEL_INCENDIO_E_GASES_MEDICINAIS>"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "The dataset was built from publicly available reference projects for Brazilian public facilities:"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "The evaluated graph covers hydrosanitary installations, including cold-water supply and sanitary sewage systems, and electrical installations, including building electrification and external lighting."
+        }
+      ]
+    },
+    {
+      "unit": "F0077",
+      "criterion": "F10",
+      "status": "NA",
+      "reason": "Não compara desempenho, ranking ou equivalência entre métodos; informa bases de avaliação.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "O grafo local conferido contém 9.888 serviços, dos quais 3.174 pertencem ao recorte: 2.343 em INHI e 831 em INEL."
+        },
+        {
+          "source": "C6",
+          "quote": "As condições compartilham as descrições, as referências, o recorte das classes INHI e INEL e o limite final $K=3$."
+        },
+        {
+          "source": "M_GRAPH",
+          "quote": "kg:pertenceAGrupoFuncional <https://example.org/sinapi-kg/resource/grupo_funcional/INHI/GAS_COMBUSTIVEL_INCENDIO_E_GASES_MEDICINAIS>"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "The dataset was built from publicly available reference projects for Brazilian public facilities:"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "The evaluated graph covers hydrosanitary installations, including cold-water supply and sanitary sewage systems, and electrical installations, including building electrification and external lighting."
+        }
+      ]
+    },
+    {
+      "unit": "F0077",
+      "criterion": "F11",
+      "status": "NA",
+      "reason": "São contagens descritivas preservadas, sem estimativa populacional, intervalo, significância ou incerteza inferida.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "O grafo local conferido contém 9.888 serviços, dos quais 3.174 pertencem ao recorte: 2.343 em INHI e 831 em INEL."
+        },
+        {
+          "source": "C6",
+          "quote": "As condições compartilham as descrições, as referências, o recorte das classes INHI e INEL e o limite final $K=3$."
+        },
+        {
+          "source": "M_GRAPH",
+          "quote": "kg:pertenceAGrupoFuncional <https://example.org/sinapi-kg/resource/grupo_funcional/INHI/GAS_COMBUSTIVEL_INCENDIO_E_GASES_MEDICINAIS>"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "The dataset was built from publicly available reference projects for Brazilian public facilities:"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "The evaluated graph covers hydrosanitary installations, including cold-water supply and sanitary sewage systems, and electrical installations, including building electrification and external lighting."
+        }
+      ]
+    },
+    {
+      "unit": "F0077",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Descrição/serviço/catálogo/referência preparados no contexto; classes são categorias de instalações, exemplificadas por água/esgoto/eletricidade. Não exige saber as siglasINHI/INEL.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "O grafo local conferido contém 9.888 serviços, dos quais 3.174 pertencem ao recorte: 2.343 em INHI e 831 em INEL."
+        },
+        {
+          "source": "C6",
+          "quote": "As condições compartilham as descrições, as referências, o recorte das classes INHI e INEL e o limite final $K=3$."
+        },
+        {
+          "source": "M_GRAPH",
+          "quote": "kg:pertenceAGrupoFuncional <https://example.org/sinapi-kg/resource/grupo_funcional/INHI/GAS_COMBUSTIVEL_INCENDIO_E_GASES_MEDICINAIS>"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "The dataset was built from publicly available reference projects for Brazilian public facilities:"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "The evaluated graph covers hydrosanitary installations, including cold-water supply and sanitary sewage systems, and electrical installations, including building electrification and external lighting."
+        }
+      ]
+    },
+    {
+      "unit": "F0077",
+      "criterion": "F13",
+      "status": "PASS",
+      "reason": "Os exemplos explicam o domínio ao público de computação sem exigir conhecimento privado de Engenharia Civil; incluem evita ensinar erroneamente que não há gás no catálogo.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "O grafo local conferido contém 9.888 serviços, dos quais 3.174 pertencem ao recorte: 2.343 em INHI e 831 em INEL."
+        },
+        {
+          "source": "C6",
+          "quote": "As condições compartilham as descrições, as referências, o recorte das classes INHI e INEL e o limite final $K=3$."
+        },
+        {
+          "source": "M_GRAPH",
+          "quote": "kg:pertenceAGrupoFuncional <https://example.org/sinapi-kg/resource/grupo_funcional/INHI/GAS_COMBUSTIVEL_INCENDIO_E_GASES_MEDICINAIS>"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "The dataset was built from publicly available reference projects for Brazilian public facilities:"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "The evaluated graph covers hydrosanitary installations, including cold-water supply and sanitary sewage systems, and electrical installations, including building electrification and external lighting."
+        }
+      ]
+    },
+    {
+      "unit": "F0077",
+      "criterion": "F14",
+      "status": "PASS",
+      "reason": "Orações delimitam avaliação→amostra e uso→catálogo→duasclasses→exemplos; a forma não coordena3174serviços ao verboavaliamos.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "O grafo local conferido contém 9.888 serviços, dos quais 3.174 pertencem ao recorte: 2.343 em INHI e 831 em INEL."
+        },
+        {
+          "source": "C6",
+          "quote": "As condições compartilham as descrições, as referências, o recorte das classes INHI e INEL e o limite final $K=3$."
+        },
+        {
+          "source": "M_GRAPH",
+          "quote": "kg:pertenceAGrupoFuncional <https://example.org/sinapi-kg/resource/grupo_funcional/INHI/GAS_COMBUSTIVEL_INCENDIO_E_GASES_MEDICINAIS>"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "The dataset was built from publicly available reference projects for Brazilian public facilities:"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "The evaluated graph covers hydrosanitary installations, including cold-water supply and sanitary sewage systems, and electrical installations, including building electrification and external lighting."
+        }
+      ]
+    },
+    {
+      "unit": "F0077",
+      "criterion": "F15",
+      "status": "NA",
+      "reason": "Relato autoral de protocolo e dados, não tradução/citação literal ou paráfrase identificável de uma obra externa.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "O grafo local conferido contém 9.888 serviços, dos quais 3.174 pertencem ao recorte: 2.343 em INHI e 831 em INEL."
+        },
+        {
+          "source": "C6",
+          "quote": "As condições compartilham as descrições, as referências, o recorte das classes INHI e INEL e o limite final $K=3$."
+        },
+        {
+          "source": "M_GRAPH",
+          "quote": "kg:pertenceAGrupoFuncional <https://example.org/sinapi-kg/resource/grupo_funcional/INHI/GAS_COMBUSTIVEL_INCENDIO_E_GASES_MEDICINAIS>"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "The dataset was built from publicly available reference projects for Brazilian public facilities:"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "The evaluated graph covers hydrosanitary installations, including cold-water supply and sanitary sewage systems, and electrical installations, including building electrification and external lighting."
+        }
+      ]
+    },
+    {
+      "unit": "F0077",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Contrato experimental recuperável:354entradas positivas consultam catálogo3174; métodos/recuperação são descritos imediatamente antes e fatores são definidos depois. Não promete avaliar todos os serviços individualmente.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "O grafo local conferido contém 9.888 serviços, dos quais 3.174 pertencem ao recorte: 2.343 em INHI e 831 em INEL."
+        },
+        {
+          "source": "C6",
+          "quote": "As condições compartilham as descrições, as referências, o recorte das classes INHI e INEL e o limite final $K=3$."
+        },
+        {
+          "source": "M_GRAPH",
+          "quote": "kg:pertenceAGrupoFuncional <https://example.org/sinapi-kg/resource/grupo_funcional/INHI/GAS_COMBUSTIVEL_INCENDIO_E_GASES_MEDICINAIS>"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "The dataset was built from publicly available reference projects for Brazilian public facilities:"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "The evaluated graph covers hydrosanitary installations, including cold-water supply and sanitary sewage systems, and electrical installations, including building electrification and external lighting."
+        }
+      ]
+    },
+    {
+      "unit": "F0077",
+      "criterion": "F17",
+      "status": "PASS",
+      "reason": "Avaliamos relata o protocolo executado e preservado; não anuncia experimento novo nem garante identidade integral retrospectiva dos servidores.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "O grafo local conferido contém 9.888 serviços, dos quais 3.174 pertencem ao recorte: 2.343 em INHI e 831 em INEL."
+        },
+        {
+          "source": "C6",
+          "quote": "As condições compartilham as descrições, as referências, o recorte das classes INHI e INEL e o limite final $K=3$."
+        },
+        {
+          "source": "M_GRAPH",
+          "quote": "kg:pertenceAGrupoFuncional <https://example.org/sinapi-kg/resource/grupo_funcional/INHI/GAS_COMBUSTIVEL_INCENDIO_E_GASES_MEDICINAIS>"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "The dataset was built from publicly available reference projects for Brazilian public facilities:"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "The evaluated graph covers hydrosanitary installations, including cold-water supply and sanitary sewage systems, and electrical installations, including building electrification and external lighting."
+        }
+      ]
+    },
+    {
+      "unit": "F0077",
+      "criterion": "F18",
+      "status": "PASS",
+      "reason": "Avaliamos354descrições e usando umcatálogo formam construção concordante; queincluem retoma pluralclasses. Acentuação e enumeração preservam os referentes.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "O grafo local conferido contém 9.888 serviços, dos quais 3.174 pertencem ao recorte: 2.343 em INHI e 831 em INEL."
+        },
+        {
+          "source": "C6",
+          "quote": "As condições compartilham as descrições, as referências, o recorte das classes INHI e INEL e o limite final $K=3$."
+        },
+        {
+          "source": "M_GRAPH",
+          "quote": "kg:pertenceAGrupoFuncional <https://example.org/sinapi-kg/resource/grupo_funcional/INHI/GAS_COMBUSTIVEL_INCENDIO_E_GASES_MEDICINAIS>"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "The dataset was built from publicly available reference projects for Brazilian public facilities:"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "The evaluated graph covers hydrosanitary installations, including cold-water supply and sanitary sewage systems, and electrical installations, including building electrification and external lighting."
+        }
+      ]
+    },
+    {
+      "unit": "F0077",
+      "criterion": "F19",
+      "status": "PASS",
+      "reason": "Critério de inclusão é referência com algum código aceitável, não acerto já obtido; Hit@3édefinido emF79. Catálogo3174 não é denominador da taxa de acerto.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "O grafo local conferido contém 9.888 serviços, dos quais 3.174 pertencem ao recorte: 2.343 em INHI e 831 em INEL."
+        },
+        {
+          "source": "C6",
+          "quote": "As condições compartilham as descrições, as referências, o recorte das classes INHI e INEL e o limite final $K=3$."
+        },
+        {
+          "source": "M_GRAPH",
+          "quote": "kg:pertenceAGrupoFuncional <https://example.org/sinapi-kg/resource/grupo_funcional/INHI/GAS_COMBUSTIVEL_INCENDIO_E_GASES_MEDICINAIS>"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "The dataset was built from publicly available reference projects for Brazilian public facilities:"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "The evaluated graph covers hydrosanitary installations, including cold-water supply and sanitary sewage systems, and electrical installations, including building electrification and external lighting."
+        }
+      ]
+    },
+    {
+      "unit": "F0077",
+      "criterion": "F20",
+      "status": "PASS",
+      "reason": "Não vazia delimita seleção de entradas positivas; a frase não chama329excluídas de rejeições corretas nem faz enumeração exaustiva das famílias.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "O grafo local conferido contém 9.888 serviços, dos quais 3.174 pertencem ao recorte: 2.343 em INHI e 831 em INEL."
+        },
+        {
+          "source": "C6",
+          "quote": "As condições compartilham as descrições, as referências, o recorte das classes INHI e INEL e o limite final $K=3$."
+        },
+        {
+          "source": "M_GRAPH",
+          "quote": "kg:pertenceAGrupoFuncional <https://example.org/sinapi-kg/resource/grupo_funcional/INHI/GAS_COMBUSTIVEL_INCENDIO_E_GASES_MEDICINAIS>"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "The dataset was built from publicly available reference projects for Brazilian public facilities:"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "The evaluated graph covers hydrosanitary installations, including cold-water supply and sanitary sewage systems, and electrical installations, including building electrification and external lighting."
+        }
+      ]
+    },
+    {
+      "unit": "F0077",
+      "criterion": "F21",
+      "status": "PASS",
+      "reason": "Parcelas de procedimento e dados próprios classificadas e apoiadas em registros/artigo; exemplos do recorte não são apresentados como definição externa nova. IDsFApreservam354/3/3174e explicitam os dois refinamentos.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "O grafo local conferido contém 9.888 serviços, dos quais 3.174 pertencem ao recorte: 2.343 em INHI e 831 em INEL."
+        },
+        {
+          "source": "C6",
+          "quote": "As condições compartilham as descrições, as referências, o recorte das classes INHI e INEL e o limite final $K=3$."
+        },
+        {
+          "source": "M_GRAPH",
+          "quote": "kg:pertenceAGrupoFuncional <https://example.org/sinapi-kg/resource/grupo_funcional/INHI/GAS_COMBUSTIVEL_INCENDIO_E_GASES_MEDICINAIS>"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "The dataset was built from publicly available reference projects for Brazilian public facilities:"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "The evaluated graph covers hydrosanitary installations, including cold-water supply and sanitary sewage systems, and electrical installations, including building electrification and external lighting."
+        }
+      ]
+    },
+    {
+      "unit": "F0077",
+      "criterion": "F22",
+      "status": "NA",
+      "reason": "Não há proposição de terceiro atribuída nesta frase; o apoio é o protocolo e o catálogo do próprio estudo, não definição ou resultado externo.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "O grafo local conferido contém 9.888 serviços, dos quais 3.174 pertencem ao recorte: 2.343 em INHI e 831 em INEL."
+        },
+        {
+          "source": "C6",
+          "quote": "As condições compartilham as descrições, as referências, o recorte das classes INHI e INEL e o limite final $K=3$."
+        },
+        {
+          "source": "M_GRAPH",
+          "quote": "kg:pertenceAGrupoFuncional <https://example.org/sinapi-kg/resource/grupo_funcional/INHI/GAS_COMBUSTIVEL_INCENDIO_E_GASES_MEDICINAIS>"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "The dataset was built from publicly available reference projects for Brazilian public facilities:"
+        },
+        {
+          "source": "ARTICLE",
+          "quote": "The evaluated graph covers hydrosanitary installations, including cold-water supply and sanitary sewage systems, and electrical installations, including building electrification and external lighting."
+        }
+      ]
+    },
+    {
+      "unit": "P0032",
+      "criterion": "P01",
+      "status": "PASS",
+      "reason": "Função dominante: delimitar amostra e catálogo e identificar fatores da comparação. As duas frases entregam essas condições antes deHit@3.",
+      "anchors": [
+        {
+          "ref": "FA6W-P0032"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "ref": "FA6W-F0078"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "O grafo local conferido contém 9.888 serviços, dos quais 3.174 pertencem ao recorte: 2.343 em INHI e 831 em INEL."
+        }
+      ]
+    },
+    {
+      "unit": "P0032",
+      "criterion": "P02",
+      "status": "PASS",
+      "reason": "354descrições positivas usam3174serviços de duas classes; GPT/Gemini e5/10/15definem seispares. Não deriva desempenho da mera quantidade do catálogo.",
+      "anchors": [
+        {
+          "ref": "FA6W-P0032"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "ref": "FA6W-F0078"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "O grafo local conferido contém 9.888 serviços, dos quais 3.174 pertencem ao recorte: 2.343 em INHI e 831 em INEL."
+        }
+      ]
+    },
+    {
+      "unit": "P0032",
+      "criterion": "P03",
+      "status": "PASS",
+      "reason": "Amostra/catálogo e recorte vêm antes dos resultados; nomes dos modelos vêm antes dos seispares. Exemplospreparam«duasclasses»emS10.",
+      "anchors": [
+        {
+          "ref": "FA6W-P0032"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "ref": "FA6W-F0078"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "O grafo local conferido contém 9.888 serviços, dos quais 3.174 pertencem ao recorte: 2.343 em INHI e 831 em INEL."
+        }
+      ]
+    },
+    {
+      "unit": "P0032",
+      "criterion": "P04",
+      "status": "PASS",
+      "reason": "Retomar descrições/serviços é necessário para distinguir unidades; nomes e limites acrescentam configuração, sem repetir a explicação das buscas.",
+      "anchors": [
+        {
+          "ref": "FA6W-P0032"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "ref": "FA6W-F0078"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "O grafo local conferido contém 9.888 serviços, dos quais 3.174 pertencem ao recorte: 2.343 em INHI e 831 em INEL."
+        }
+      ]
+    },
+    {
+      "unit": "P0032",
+      "criterion": "P05",
+      "status": "PASS",
+      "reason": "Cumpre função de desenho experimental no slide08, sem antecipar observação de superioridade ou reescrever a pergunta.",
+      "anchors": [
+        {
+          "ref": "FA6W-P0032"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "ref": "FA6W-F0078"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "O grafo local conferido contém 9.888 serviços, dos quais 3.174 pertencem ao recorte: 2.343 em INHI e 831 em INEL."
+        }
+      ]
+    },
+    {
+      "unit": "P0032",
+      "criterion": "P06",
+      "status": "PASS",
+      "reason": "Usando limita3174ao catálogo; incluem dá alcance exemplificativo aos domínios. Sem citação de terceiros atribuída genericamente ao parágrafo.",
+      "anchors": [
+        {
+          "ref": "FA6W-P0032"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "ref": "FA6W-F0078"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "O grafo local conferido contém 9.888 serviços, dos quais 3.174 pertencem ao recorte: 2.343 em INHI e 831 em INEL."
+        }
+      ]
+    },
+    {
+      "unit": "P0032",
+      "criterion": "P07",
+      "status": "PASS",
+      "reason": "Mesmo universo354positivos;3174permanececatálogo,não outra amostra; dois modelos de decisão distinguem-se do codificador e três limites continuam candidatos.",
+      "anchors": [
+        {
+          "ref": "FA6W-P0032"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "ref": "FA6W-F0078"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "O grafo local conferido contém 9.888 serviços, dos quais 3.174 pertencem ao recorte: 2.343 em INHI e 831 em INEL."
+        }
+      ]
+    },
+    {
+      "unit": "S0009",
+      "criterion": "S01",
+      "status": "PASS",
+      "reason": "TítuloDuasrotas/umaregradeacerto corresponde a comparador híbrido/proposta anterior, contexto experimental e regra existencial deHit@3.",
+      "anchors": [
+        {
+          "ref": "FA6W-S0009"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "ref": "FA6W-F0078"
+        },
+        {
+          "ref": "FA6W-F0079"
+        },
+        {
+          "ref": "FA6W-F0080"
+        }
+      ]
+    },
+    {
+      "unit": "S0009",
+      "criterion": "S02",
+      "status": "PASS",
+      "reason": "Mecanismos continuam reconstruíveis:codificador→vetores→similaridade;termos→pesos de frequência/comprimento do documento;postos→contribuições;seleção até3. N354éavaliação e3174écatálogo de2classes com exemplos não exaustivos. O exemplo do tubo e o contraste algum/todos permitem interpretarHit@3sem vetor fictício ou fórmula decorativa.",
+      "anchors": [
+        {
+          "ref": "FA6W-S0009"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "ref": "FA6W-F0078"
+        },
+        {
+          "ref": "FA6W-F0079"
+        },
+        {
+          "ref": "FA6W-F0080"
+        }
+      ]
+    },
+    {
+      "unit": "S0009",
+      "criterion": "S03",
+      "status": "PASS",
+      "reason": "Entrega condições necessárias a S9 e S10:354positivos,catálogo3174,classes exemplificadas,GPT/Gemini,ks5/10/15,K3 e regra de acerto. Nenhuma remissão a slide futuro supre definição ausente.",
+      "anchors": [
+        {
+          "ref": "FA6W-S0009"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "ref": "FA6W-F0078"
+        },
+        {
+          "ref": "FA6W-F0079"
+        },
+        {
+          "ref": "FA6W-F0080"
+        }
+      ]
+    },
+    {
+      "unit": "S0009",
+      "criterion": "S04",
+      "status": "NA",
+      "reason": "Slide08 especifica desenho e comparador, sem apresentar resultado ou discussão de achados.",
+      "anchors": [
+        {
+          "ref": "FA6W-S0009"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "ref": "FA6W-F0078"
+        },
+        {
+          "ref": "FA6W-F0079"
+        },
+        {
+          "ref": "FA6W-F0080"
+        }
+      ]
+    },
+    {
+      "unit": "S0009",
+      "criterion": "S05",
+      "status": "NA",
+      "reason": "Não é revisão de literatura nem comparação com estudos anteriores; são implementações do próprio experimento.",
+      "anchors": [
+        {
+          "ref": "FA6W-S0009"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "ref": "FA6W-F0078"
+        },
+        {
+          "ref": "FA6W-F0079"
+        },
+        {
+          "ref": "FA6W-F0080"
+        }
+      ]
+    },
+    {
+      "unit": "S0009",
+      "criterion": "S06",
+      "status": "NA",
+      "reason": "O escopo é roteiro textual, sem objeto/figura atual cuja legibilidade esteja sendo aprovada.",
+      "anchors": [
+        {
+          "ref": "FA6W-S0009"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "ref": "FA6W-F0078"
+        },
+        {
+          "ref": "FA6W-F0079"
+        },
+        {
+          "ref": "FA6W-F0080"
+        }
+      ]
+    },
+    {
+      "unit": "S0009",
+      "criterion": "S07",
+      "status": "NA",
+      "reason": "Não é síntese final; prepara o resultado comparativo.",
+      "anchors": [
+        {
+          "ref": "FA6W-S0009"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "ref": "FA6W-F0078"
+        },
+        {
+          "ref": "FA6W-F0079"
+        },
+        {
+          "ref": "FA6W-F0080"
+        }
+      ]
+    },
+    {
+      "unit": "S0009",
+      "criterion": "S08",
+      "status": "PASS",
+      "reason": "Tempo60s é meta editorial explícita, não ensaio medido; revisão trata só texto e contexto atual, mantendo figuras/aplicativo/exportações fora da certificação.",
+      "anchors": [
+        {
+          "ref": "FA6W-S0009"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "ref": "FA6W-F0078"
+        },
+        {
+          "ref": "FA6W-F0079"
+        },
+        {
+          "ref": "FA6W-F0080"
+        }
+      ]
+    },
+    {
+      "unit": "T0046",
+      "criterion": "T01",
+      "status": "PASS",
+      "reason": "Relaçãoamostra/catálogo→fatoresapoiada nos dois lados: 354descrições/3174serviços→GPT/Gemini e limites5/10/15; não há mudança de unidade avaliada.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "ref": "FA6W-F0078"
+        }
+      ]
+    },
+    {
+      "unit": "T0046",
+      "criterion": "T02",
+      "status": "PASS",
+      "reason": "Justaposição/encadeamento expressaamostra/catálogo→fatores, não causalidade ou equivalência não demonstradas.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "ref": "FA6W-F0078"
+        }
+      ]
+    },
+    {
+      "unit": "T0046",
+      "criterion": "T03",
+      "status": "PASS",
+      "reason": "Referentes conservados nesta fronteira: 354descrições/3174serviços→GPT/Gemini e limites5/10/15; não há mudança de unidade avaliada; catálogo e amostra não se fundem.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "ref": "FA6W-F0078"
+        }
+      ]
+    },
+    {
+      "unit": "T0046",
+      "criterion": "T04",
+      "status": "PASS",
+      "reason": "Condições mantidas: 354descrições/3174serviços→GPT/Gemini e limites5/10/15; não há mudança de unidade avaliada; exemplos de domínios continuam não exaustivos.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "ref": "FA6W-F0078"
+        }
+      ]
+    },
+    {
+      "unit": "T0046",
+      "criterion": "T05",
+      "status": "PASS",
+      "reason": "O destino acrescenta informação necessária emamostra/catálogo→fatores; não repete uma caixa ou desloca ressalva para outra população.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "ref": "FA6W-F0078"
+        }
+      ]
+    },
+    {
+      "unit": "T0091",
+      "criterion": "T01",
+      "status": "PASS",
+      "reason": "Relaçãomecanismo→desenho experimentalapoiada nos dois lados: duas buscas/fusão/modelo→354positivos,catálogo3174 e configurações; mudança de função é pertinente.",
+      "anchors": [
+        {
+          "ref": "FA6W-P0031"
+        },
+        {
+          "ref": "FA6W-P0032"
+        }
+      ]
+    },
+    {
+      "unit": "T0091",
+      "criterion": "T02",
+      "status": "PASS",
+      "reason": "Justaposição/encadeamento expressamecanismo→desenho experimental, não causalidade ou equivalência não demonstradas.",
+      "anchors": [
+        {
+          "ref": "FA6W-P0031"
+        },
+        {
+          "ref": "FA6W-P0032"
+        }
+      ]
+    },
+    {
+      "unit": "T0091",
+      "criterion": "T03",
+      "status": "PASS",
+      "reason": "Referentes conservados nesta fronteira: duas buscas/fusão/modelo→354positivos,catálogo3174 e configurações; mudança de função é pertinente; catálogo e amostra não se fundem.",
+      "anchors": [
+        {
+          "ref": "FA6W-P0031"
+        },
+        {
+          "ref": "FA6W-P0032"
+        }
+      ]
+    },
+    {
+      "unit": "T0091",
+      "criterion": "T04",
+      "status": "PASS",
+      "reason": "Condições mantidas: duas buscas/fusão/modelo→354positivos,catálogo3174 e configurações; mudança de função é pertinente; exemplos de domínios continuam não exaustivos.",
+      "anchors": [
+        {
+          "ref": "FA6W-P0031"
+        },
+        {
+          "ref": "FA6W-P0032"
+        }
+      ]
+    },
+    {
+      "unit": "T0091",
+      "criterion": "T05",
+      "status": "PASS",
+      "reason": "O destino acrescenta informação necessária emmecanismo→desenho experimental; não repete uma caixa ou desloca ressalva para outra população.",
+      "anchors": [
+        {
+          "ref": "FA6W-P0031"
+        },
+        {
+          "ref": "FA6W-P0032"
+        }
+      ]
+    },
+    {
+      "unit": "T0092",
+      "criterion": "T01",
+      "status": "PASS",
+      "reason": "Relaçãodesenho→critério de sucessoapoiada nos dois lados: 354unidades eK3preparamHit@3; referência não vazia significa elegibilidade, não acerto garantido.",
+      "anchors": [
+        {
+          "ref": "FA6W-P0032"
+        },
+        {
+          "ref": "FA6W-P0033"
+        }
+      ]
+    },
+    {
+      "unit": "T0092",
+      "criterion": "T02",
+      "status": "PASS",
+      "reason": "Justaposição/encadeamento expressadesenho→critério de sucesso, não causalidade ou equivalência não demonstradas.",
+      "anchors": [
+        {
+          "ref": "FA6W-P0032"
+        },
+        {
+          "ref": "FA6W-P0033"
+        }
+      ]
+    },
+    {
+      "unit": "T0092",
+      "criterion": "T03",
+      "status": "PASS",
+      "reason": "Referentes conservados nesta fronteira: 354unidades eK3preparamHit@3; referência não vazia significa elegibilidade, não acerto garantido; catálogo e amostra não se fundem.",
+      "anchors": [
+        {
+          "ref": "FA6W-P0032"
+        },
+        {
+          "ref": "FA6W-P0033"
+        }
+      ]
+    },
+    {
+      "unit": "T0092",
+      "criterion": "T04",
+      "status": "PASS",
+      "reason": "Condições mantidas: 354unidades eK3preparamHit@3; referência não vazia significa elegibilidade, não acerto garantido; exemplos de domínios continuam não exaustivos.",
+      "anchors": [
+        {
+          "ref": "FA6W-P0032"
+        },
+        {
+          "ref": "FA6W-P0033"
+        }
+      ]
+    },
+    {
+      "unit": "T0092",
+      "criterion": "T05",
+      "status": "PASS",
+      "reason": "O destino acrescenta informação necessária emdesenho→critério de sucesso; não repete uma caixa ou desloca ressalva para outra população.",
+      "anchors": [
+        {
+          "ref": "FA6W-P0032"
+        },
+        {
+          "ref": "FA6W-P0033"
+        }
+      ]
+    },
+    {
+      "unit": "F0083",
+      "criterion": "F05",
+      "status": "PASS",
+      "reason": "Mesmos354casos retoma descrições deF77,não3174serviços; seispares sãoGPT/Gemini×5/10/15eHit@3usa354como base. A correção do domínio não altera comparadores ou taxas.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0083"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "O grafo local conferido contém 9.888 serviços, dos quais 3.174 pertencem ao recorte: 2.343 em INHI e 831 em INEL."
+        },
+        {
+          "source": "C6",
+          "quote": "não fornece, por esse protocolo, uma medida da identificação correta de casos fora do catálogo ou do tratamento de todas as linhas das planilhas."
+        }
+      ]
+    },
+    {
+      "unit": "F0083",
+      "criterion": "F09",
+      "status": "PASS",
+      "reason": "Mesmos354casos retoma descrições deF77,não3174serviços; seispares sãoGPT/Gemini×5/10/15eHit@3usa354como base. A correção do domínio não altera comparadores ou taxas.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0083"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "O grafo local conferido contém 9.888 serviços, dos quais 3.174 pertencem ao recorte: 2.343 em INHI e 831 em INEL."
+        },
+        {
+          "source": "C6",
+          "quote": "não fornece, por esse protocolo, uma medida da identificação correta de casos fora do catálogo ou do tratamento de todas as linhas das planilhas."
+        }
+      ]
+    },
+    {
+      "unit": "F0083",
+      "criterion": "F10",
+      "status": "PASS",
+      "reason": "Mesmos354casos retoma descrições deF77,não3174serviços; seispares sãoGPT/Gemini×5/10/15eHit@3usa354como base. A correção do domínio não altera comparadores ou taxas.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0083"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "O grafo local conferido contém 9.888 serviços, dos quais 3.174 pertencem ao recorte: 2.343 em INHI e 831 em INEL."
+        },
+        {
+          "source": "C6",
+          "quote": "não fornece, por esse protocolo, uma medida da identificação correta de casos fora do catálogo ou do tratamento de todas as linhas das planilhas."
+        }
+      ]
+    },
+    {
+      "unit": "F0083",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Mesmos354casos retoma descrições deF77,não3174serviços; seispares sãoGPT/Gemini×5/10/15eHit@3usa354como base. A correção do domínio não altera comparadores ou taxas.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0083"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "O grafo local conferido contém 9.888 serviços, dos quais 3.174 pertencem ao recorte: 2.343 em INHI e 831 em INEL."
+        },
+        {
+          "source": "C6",
+          "quote": "não fornece, por esse protocolo, uma medida da identificação correta de casos fora do catálogo ou do tratamento de todas as linhas das planilhas."
+        }
+      ]
+    },
+    {
+      "unit": "F0083",
+      "criterion": "F19",
+      "status": "PASS",
+      "reason": "Mesmos354casos retoma descrições deF77,não3174serviços; seispares sãoGPT/Gemini×5/10/15eHit@3usa354como base. A correção do domínio não altera comparadores ou taxas.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0083"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "O grafo local conferido contém 9.888 serviços, dos quais 3.174 pertencem ao recorte: 2.343 em INHI e 831 em INEL."
+        },
+        {
+          "source": "C6",
+          "quote": "não fornece, por esse protocolo, uma medida da identificação correta de casos fora do catálogo ou do tratamento de todas as linhas das planilhas."
+        }
+      ]
+    },
+    {
+      "unit": "F0088",
+      "criterion": "F05",
+      "status": "PASS",
+      "reason": "Nesse conjunto de casos retoma354descrições positivas, com maior presença de algumalvo na saída; nenhuma extrapolação ao catálogo inteiro ou correção integral.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0088"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "O grafo local conferido contém 9.888 serviços, dos quais 3.174 pertencem ao recorte: 2.343 em INHI e 831 em INEL."
+        },
+        {
+          "source": "C6",
+          "quote": "não fornece, por esse protocolo, uma medida da identificação correta de casos fora do catálogo ou do tratamento de todas as linhas das planilhas."
+        }
+      ]
+    },
+    {
+      "unit": "F0088",
+      "criterion": "F19",
+      "status": "PASS",
+      "reason": "Nesse conjunto de casos retoma354descrições positivas, com maior presença de algumalvo na saída; nenhuma extrapolação ao catálogo inteiro ou correção integral.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0088"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "O grafo local conferido contém 9.888 serviços, dos quais 3.174 pertencem ao recorte: 2.343 em INHI e 831 em INEL."
+        },
+        {
+          "source": "C6",
+          "quote": "não fornece, por esse protocolo, uma medida da identificação correta de casos fora do catálogo ou do tratamento de todas as linhas das planilhas."
+        }
+      ]
+    },
+    {
+      "unit": "F0096",
+      "criterion": "F05",
+      "status": "PASS",
+      "reason": "Não demonstramos rejeição/qualquerdomínio continua delimitado pelo protocolo positivo e duasclasses. Permitir outras famílias no catálogo não converte o estudo em teste do domínio completo nem mede rejeição.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0096"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "O grafo local conferido contém 9.888 serviços, dos quais 3.174 pertencem ao recorte: 2.343 em INHI e 831 em INEL."
+        },
+        {
+          "source": "C6",
+          "quote": "não fornece, por esse protocolo, uma medida da identificação correta de casos fora do catálogo ou do tratamento de todas as linhas das planilhas."
+        }
+      ]
+    },
+    {
+      "unit": "F0096",
+      "criterion": "F20",
+      "status": "PASS",
+      "reason": "Não demonstramos rejeição/qualquerdomínio continua delimitado pelo protocolo positivo e duasclasses. Permitir outras famílias no catálogo não converte o estudo em teste do domínio completo nem mede rejeição.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0096"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "O grafo local conferido contém 9.888 serviços, dos quais 3.174 pertencem ao recorte: 2.343 em INHI e 831 em INEL."
+        },
+        {
+          "source": "C6",
+          "quote": "não fornece, por esse protocolo, uma medida da identificação correta de casos fora do catálogo ou do tratamento de todas as linhas das planilhas."
+        }
+      ]
+    },
+    {
+      "unit": "F0093",
+      "criterion": "F01",
+      "status": "PASS",
+      "reason": "Duas parcelas: resultado restrito a referências positivas e a duas classes; ambas agora têm antecedente explícito emF77.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0093"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "As condições compartilham as descrições, as referências, o recorte das classes INHI e INEL e o limite final $K=3$."
+        },
+        {
+          "source": "C6",
+          "quote": "não fornece, por esse protocolo, uma medida da identificação correta de casos fora do catálogo ou do tratamento de todas as linhas das planilhas."
+        }
+      ]
+    },
+    {
+      "unit": "F0093",
+      "criterion": "F02",
+      "status": "PASS",
+      "reason": "Resultado é o desempenho da vinculação; duasclasses especifica limite do catálogo, não dois modelos ou sóduasfamílias físicas.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0093"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "As condições compartilham as descrições, as referências, o recorte das classes INHI e INEL e o limite final $K=3$."
+        },
+        {
+          "source": "C6",
+          "quote": "não fornece, por esse protocolo, uma medida da identificação correta de casos fora do catálogo ou do tratamento de todas as linhas das planilhas."
+        }
+      ]
+    },
+    {
+      "unit": "F0093",
+      "criterion": "F03",
+      "status": "PASS",
+      "reason": "Restrito refere-se a conjunto positivo e categoriasINHI/INEL; exemplos de água/esgoto/eletricidade não esgotam essas categorias.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0093"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "As condições compartilham as descrições, as referências, o recorte das classes INHI e INEL e o limite final $K=3$."
+        },
+        {
+          "source": "C6",
+          "quote": "não fornece, por esse protocolo, uma medida da identificação correta de casos fora do catálogo ou do tratamento de todas as linhas das planilhas."
+        }
+      ]
+    },
+    {
+      "unit": "F0093",
+      "criterion": "F04",
+      "status": "PASS",
+      "reason": "O resultado retomaHit@3deS9; duasclasses retoma literalmente a delimitação introduzida emF77.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0093"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "As condições compartilham as descrições, as referências, o recorte das classes INHI e INEL e o limite final $K=3$."
+        },
+        {
+          "source": "C6",
+          "quote": "não fornece, por esse protocolo, uma medida da identificação correta de casos fora do catálogo ou do tratamento de todas as linhas das planilhas."
+        }
+      ]
+    },
+    {
+      "unit": "F0093",
+      "criterion": "F05",
+      "status": "PASS",
+      "reason": "Recortepositivo e duasclasses explícitos; não diz que catálogo contém apenas água/esgoto/elétrico nem que329excluídas foram rejeitadas corretamente.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0093"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "As condições compartilham as descrições, as referências, o recorte das classes INHI e INEL e o limite final $K=3$."
+        },
+        {
+          "source": "C6",
+          "quote": "não fornece, por esse protocolo, uma medida da identificação correta de casos fora do catálogo ou do tratamento de todas as linhas das planilhas."
+        }
+      ]
+    },
+    {
+      "unit": "F0093",
+      "criterion": "F06",
+      "status": "PASS",
+      "reason": "Amostra positiva e recorteINHI/INEL confrontados no protocolo e catálogo; atualF77agora exprime essa delimitação sem excluir gás.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0093"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "As condições compartilham as descrições, as referências, o recorte das classes INHI e INEL e o limite final $K=3$."
+        },
+        {
+          "source": "C6",
+          "quote": "não fornece, por esse protocolo, uma medida da identificação correta de casos fora do catálogo ou do tratamento de todas as linhas das planilhas."
+        }
+      ]
+    },
+    {
+      "unit": "F0093",
+      "criterion": "F07",
+      "status": "NA",
+      "reason": "A restrição deS10 descreve dados, seleção e catálogo do próprio estudo; não atribui definição institucional, norma ou resultado de terceiros.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0093"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "As condições compartilham as descrições, as referências, o recorte das classes INHI e INEL e o limite final $K=3$."
+        },
+        {
+          "source": "C6",
+          "quote": "não fornece, por esse protocolo, uma medida da identificação correta de casos fora do catálogo ou do tratamento de todas as linhas das planilhas."
+        }
+      ]
+    },
+    {
+      "unit": "F0093",
+      "criterion": "F08",
+      "status": "NA",
+      "reason": "Não atribui causa, efeito ou isolamento experimental; informa amostra e universo usado.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0093"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "As condições compartilham as descrições, as referências, o recorte das classes INHI e INEL e o limite final $K=3$."
+        },
+        {
+          "source": "C6",
+          "quote": "não fornece, por esse protocolo, uma medida da identificação correta de casos fora do catálogo ou do tratamento de todas as linhas das planilhas."
+        }
+      ]
+    },
+    {
+      "unit": "F0093",
+      "criterion": "F09",
+      "status": "PASS",
+      "reason": "Duas é contagem das classesSINAPI do recorte, não contagem de modelos ou de categorias de instalação citadas como exemplos.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0093"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "As condições compartilham as descrições, as referências, o recorte das classes INHI e INEL e o limite final $K=3$."
+        },
+        {
+          "source": "C6",
+          "quote": "não fornece, por esse protocolo, uma medida da identificação correta de casos fora do catálogo ou do tratamento de todas as linhas das planilhas."
+        }
+      ]
+    },
+    {
+      "unit": "F0093",
+      "criterion": "F10",
+      "status": "NA",
+      "reason": "Não compara desempenho, ranking ou equivalência entre métodos; informa bases de avaliação.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0093"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "As condições compartilham as descrições, as referências, o recorte das classes INHI e INEL e o limite final $K=3$."
+        },
+        {
+          "source": "C6",
+          "quote": "não fornece, por esse protocolo, uma medida da identificação correta de casos fora do catálogo ou do tratamento de todas as linhas das planilhas."
+        }
+      ]
+    },
+    {
+      "unit": "F0093",
+      "criterion": "F11",
+      "status": "NA",
+      "reason": "São contagens descritivas preservadas, sem estimativa populacional, intervalo, significância ou incerteza inferida.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0093"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "As condições compartilham as descrições, as referências, o recorte das classes INHI e INEL e o limite final $K=3$."
+        },
+        {
+          "source": "C6",
+          "quote": "não fornece, por esse protocolo, uma medida da identificação correta de casos fora do catálogo ou do tratamento de todas as linhas das planilhas."
+        }
+      ]
+    },
+    {
+      "unit": "F0093",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Classesdeinstalações já apresentadas emF77com exemplos acessíveis; não exige siglas ou definição institucional adicional.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0093"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "As condições compartilham as descrições, as referências, o recorte das classes INHI e INEL e o limite final $K=3$."
+        },
+        {
+          "source": "C6",
+          "quote": "não fornece, por esse protocolo, uma medida da identificação correta de casos fora do catálogo ou do tratamento de todas as linhas das planilhas."
+        }
+      ]
+    },
+    {
+      "unit": "F0093",
+      "criterion": "F13",
+      "status": "PASS",
+      "reason": "Público semCivil pode reconstruir domínio a partir dos exemplos anteriores; a frase não introduz família técnica nova sem apresentação.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0093"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "As condições compartilham as descrições, as referências, o recorte das classes INHI e INEL e o limite final $K=3$."
+        },
+        {
+          "source": "C6",
+          "quote": "não fornece, por esse protocolo, uma medida da identificação correta de casos fora do catálogo ou do tratamento de todas as linhas das planilhas."
+        }
+      ]
+    },
+    {
+      "unit": "F0093",
+      "criterion": "F14",
+      "status": "PASS",
+      "reason": "Coordenar referênciaspositivas e duasclasses une duas condições distintas do alcance, não dois objetos de avaliação.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0093"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "As condições compartilham as descrições, as referências, o recorte das classes INHI e INEL e o limite final $K=3$."
+        },
+        {
+          "source": "C6",
+          "quote": "não fornece, por esse protocolo, uma medida da identificação correta de casos fora do catálogo ou do tratamento de todas as linhas das planilhas."
+        }
+      ]
+    },
+    {
+      "unit": "F0093",
+      "criterion": "F15",
+      "status": "NA",
+      "reason": "Relato autoral de protocolo e dados, não tradução/citação literal ou paráfrase identificável de uma obra externa.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0093"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "As condições compartilham as descrições, as referências, o recorte das classes INHI e INEL e o limite final $K=3$."
+        },
+        {
+          "source": "C6",
+          "quote": "não fornece, por esse protocolo, uma medida da identificação correta de casos fora do catálogo ou do tratamento de todas as linhas das planilhas."
+        }
+      ]
+    },
+    {
+      "unit": "F0093",
+      "criterion": "F16",
+      "status": "NA",
+      "reason": "A frase apenas delimita alcance do resultado; não descreve algoritmo, ferramenta ou transformação adicional.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0093"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "As condições compartilham as descrições, as referências, o recorte das classes INHI e INEL e o limite final $K=3$."
+        },
+        {
+          "source": "C6",
+          "quote": "não fornece, por esse protocolo, uma medida da identificação correta de casos fora do catálogo ou do tratamento de todas as linhas das planilhas."
+        }
+      ]
+    },
+    {
+      "unit": "F0093",
+      "criterion": "F17",
+      "status": "PASS",
+      "reason": "Está restrito relata fronteiras do estudo já executado, não proposta futura.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0093"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "As condições compartilham as descrições, as referências, o recorte das classes INHI e INEL e o limite final $K=3$."
+        },
+        {
+          "source": "C6",
+          "quote": "não fornece, por esse protocolo, uma medida da identificação correta de casos fora do catálogo ou do tratamento de todas as linhas das planilhas."
+        }
+      ]
+    },
+    {
+      "unit": "F0093",
+      "criterion": "F18",
+      "status": "PASS",
+      "reason": "Singularresultado concorda comestá; restritoa referenciaispositivos eaduasclasses preserva paralelismo das restrições.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0093"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "As condições compartilham as descrições, as referências, o recorte das classes INHI e INEL e o limite final $K=3$."
+        },
+        {
+          "source": "C6",
+          "quote": "não fornece, por esse protocolo, uma medida da identificação correta de casos fora do catálogo ou do tratamento de todas as linhas das planilhas."
+        }
+      ]
+    },
+    {
+      "unit": "F0093",
+      "criterion": "F19",
+      "status": "PASS",
+      "reason": "Resultado éHit@3nas354descrições positivas; não corresponde a taxa de rejeição nem proporção de acerto dos3174serviços.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0093"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "As condições compartilham as descrições, as referências, o recorte das classes INHI e INEL e o limite final $K=3$."
+        },
+        {
+          "source": "C6",
+          "quote": "não fornece, por esse protocolo, uma medida da identificação correta de casos fora do catálogo ou do tratamento de todas as linhas das planilhas."
+        }
+      ]
+    },
+    {
+      "unit": "F0093",
+      "criterion": "F20",
+      "status": "PASS",
+      "reason": "Referência não vazia delimita avaliação positiva; restrição não é ausência de efeito nem incapacidade geral.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0093"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "As condições compartilham as descrições, as referências, o recorte das classes INHI e INEL e o limite final $K=3$."
+        },
+        {
+          "source": "C6",
+          "quote": "não fornece, por esse protocolo, uma medida da identificação correta de casos fora do catálogo ou do tratamento de todas as linhas das planilhas."
+        }
+      ]
+    },
+    {
+      "unit": "F0093",
+      "criterion": "F21",
+      "status": "PASS",
+      "reason": "Limitação autoral sustentada pelo desenho e catálogo do próprio estudo; não incorpora definição de terceiro sem crédito.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0093"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "As condições compartilham as descrições, as referências, o recorte das classes INHI e INEL e o limite final $K=3$."
+        },
+        {
+          "source": "C6",
+          "quote": "não fornece, por esse protocolo, uma medida da identificação correta de casos fora do catálogo ou do tratamento de todas as linhas das planilhas."
+        }
+      ]
+    },
+    {
+      "unit": "F0093",
+      "criterion": "F22",
+      "status": "NA",
+      "reason": "Não há proposição de terceiro atribuída nesta frase; o apoio é o protocolo e o catálogo do próprio estudo, não definição ou resultado externo.",
+      "anchors": [
+        {
+          "ref": "FA6W-F0093"
+        },
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "source": "C6",
+          "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+        },
+        {
+          "source": "C6",
+          "quote": "As condições compartilham as descrições, as referências, o recorte das classes INHI e INEL e o limite final $K=3$."
+        },
+        {
+          "source": "C6",
+          "quote": "não fornece, por esse protocolo, uma medida da identificação correta de casos fora do catálogo ou do tratamento de todas as linhas das planilhas."
+        }
+      ]
+    }
+  ],
+  "attribution_reviews": [
+    {
+      "unit": "F0077",
+      "unit_sha256": "099c580a1c62ab8f6fc32ce1424f6431926f5f2cdd8708d13a294389b6b07f50",
+      "status": "PASS",
+      "reason": "Correção restringe avaliação às354descrições e descreve3174como catálogo de duasclasses com exemplos não exaustivos; cinco parcelas inventariadas e apoiadas.",
+      "claims": [
+        {
+          "id": "FA-F0075-01",
+          "start": 0,
+          "end": 49,
+          "quote": "Avaliamos 354 descrições com referência não vazia",
+          "origin": "own_method",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "354descriçõescomreferêncianãovazia formam as unidades da avaliação, não3174serviços.",
+          "support": [
+            {
+              "source": "C6",
+              "quote": "Dentre as descrições únicas, 354 possuem um item anotado com códigos aceitáveis e integram a avaliação; as outras 329 apresentam a lista de itens de referência vazia."
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "FA-F0075-02",
+          "start": 49,
+          "end": 67,
+          "quote": ", de três projetos",
+          "origin": "own_method",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Trêsprojetos são origens das descrições consolidadas, não354observaçõesporprojeto.",
+          "support": [
+            {
+              "source": "ARTICLE",
+              "quote": "The dataset was built from publicly available reference projects for Brazilian public facilities:"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "FA-F0075-03",
+          "start": 67,
+          "end": 105,
+          "quote": ", usando um catálogo de 3.174 serviços",
+          "origin": "own_method",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Catálogo3174éuniverso de serviços do recorteINHI/INEL:2343+831; não número de descrições avaliadas.",
+          "support": [
+            {
+              "source": "C6",
+              "quote": "O grafo local conferido contém 9.888 serviços, dos quais 3.174 pertencem ao recorte: 2.343 em INHI e 831 em INEL."
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "FA-CATALOGO-CLASSES-01",
+          "start": 105,
+          "end": 136,
+          "quote": " de duas classes de instalações",
+          "origin": "own_method",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Duasclasses é o recorteINHI/INEL, agora explicitado sem pressupor que as três famílias mencionadas sejam as classes ontológicas.",
+          "support": [
+            {
+              "source": "C6",
+              "quote": "As condições compartilham as descrições, as referências, o recorte das classes INHI e INEL e o limite final $K=3$."
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "FA-CATALOGO-EXEMPLOS-01",
+          "start": 136,
+          "end": 178,
+          "quote": ", que incluem água, esgoto e eletricidade.",
+          "origin": "own_method",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Incluem marca exemplos de domínio; gás em100788não contradiz a frase e demonstra por que não trocar incluem por apenas.",
+          "support": [
+            {
+              "source": "ARTICLE",
+              "quote": "The evaluated graph covers hydrosanitary installations, including cold-water supply and sanitary sewage systems, and electrical installations, including building electrification and external lighting."
+            },
+            {
+              "source": "M_GRAPH",
+              "quote": "kg:pertenceAGrupoFuncional <https://example.org/sinapi-kg/resource/grupo_funcional/INHI/GAS_COMBUSTIVEL_INCENDIO_E_GASES_MEDICINAIS>"
+            }
+          ],
+          "citations": []
+        }
+      ]
+    }
+  ],
+  "risk_reviews": [],
+  "risk_scope": "Nenhum alerta lexical do manifesto incide sobreF77/P32outransiçõesalteradas. A forma incluemfoi examinada semânticamenteemF05/F13; alertas de outros trechos permanecem sob regressão do coordenador.",
+  "sources": [
+    {
+      "id": "ARTICLE",
+      "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+      "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d",
+      "role": "evidence"
+    },
+    {
+      "id": "EVAL",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/evaluation_kg/evaluator.py",
+      "sha256": "f3f70757b1292190bc03bb7ad42a3dedfd9f3102ba113cf10092f01c09135a59",
+      "role": "evidence"
+    },
+    {
+      "id": "C6",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/textos/avaliacao-experimental.tex",
+      "sha256": "3947b887444d753c7beefae2430dfd317c09d83f850fdcff2e3a2b812a7b5672",
+      "role": "evidence"
+    },
+    {
+      "id": "C7",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/textos/resultados-discussao.tex",
+      "sha256": "540a1baf6e345ee4fdf36edae38b9de95a9c734d1cc3c9a2b2e6081ee05dcaa9",
+      "role": "evidence"
+    },
+    {
+      "id": "AUTHOR1",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/avaliacao-experimental-mecanismos/fontes/relato-autor-referencia-v1.txt",
+      "sha256": "b7dd3f19be10e37c0d40ac25e4e5c9ab85b316cae7eb384811881d23124ad9b4",
+      "role": "evidence"
+    },
+    {
+      "id": "AUTHOR2",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/avaliacao-experimental-mecanismos/fontes/relato-autor-referencia-v2.txt",
+      "sha256": "2bf8aa7ec87f45b65cc2e4965736192b1d2321a47fa406bfbe84d4ad86ade922",
+      "role": "evidence"
+    },
+    {
+      "id": "E_QWEN",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/qwen.txt",
+      "sha256": "1b87f8b52b1eb33349530db35db476977f8a4474a85d4b9515fc574a148d91be",
+      "role": "evidence",
+      "reference": "R_QWEN",
+      "url": "https://arxiv.org/html/2506.05176v1",
+      "retrieved_at": "2026-10-14T04:50:30.232137+00:00",
+      "version": "https://arxiv.org/html/2506.05176v1",
+      "extent": "excerpt",
+      "identity_check": {
+        "status": "PASS",
+        "reason": "Identidade reconferida nesta revisão: título Qwen no HTML e registro arXiv v1/autores; módulo FastEmbed pelo URL raw e path da API oficial v0.8.0. Snapshot local primário consultado, sem nova consulta remota nem certificação do ambiente histórico.",
+        "quote": "Qwen3 Embedding: Advancing Text Embedding and Reranking Through Foundation Models"
+      }
+    },
+    {
+      "id": "E_FEM",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/fastembed.txt",
+      "sha256": "2e1b06b64056b5af2156cae8f6d0f2dd5063642e7415d6f8ad9b4a2d2be350c0",
+      "role": "evidence",
+      "reference": "R_FEM",
+      "url": "https://raw.githubusercontent.com/qdrant/fastembed/v0.8.0/fastembed/sparse/bm25.py",
+      "retrieved_at": "2026-10-14T03:26:37.028717+00:00",
+      "version": "https://raw.githubusercontent.com/qdrant/fastembed/v0.8.0/fastembed/sparse/bm25.py",
+      "extent": "excerpt",
+      "identity_check": {
+        "status": "PASS",
+        "reason": "Identidade reconferida nesta revisão: título Qwen no HTML e registro arXiv v1/autores; módulo FastEmbed pelo URL raw e path da API oficial v0.8.0. Snapshot local primário consultado, sem nova consulta remota nem certificação do ambiente histórico.",
+        "quote": "URL: https://raw.githubusercontent.com/qdrant/fastembed/v0.8.0/fastembed/sparse/bm25.py"
+      }
+    },
+    {
+      "id": "E_QHY",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/qdrant-rrf.txt",
+      "sha256": "32c148cf5a492f40d71ded5f6896b4333565ab5827f8e36ccd14f12915ef1ee5",
+      "role": "evidence",
+      "reference": "R_QHY",
+      "url": "https://qdrant.tech/documentation/search/hybrid-queries/",
+      "retrieved_at": "2026-10-14T04:50:33.930150+00:00",
+      "version": "https://qdrant.tech/documentation/search/hybrid-queries/",
+      "extent": "excerpt",
+      "identity_check": {
+        "status": "PASS",
+        "reason": "O h1 publicado é Hybrid and Multi-Stage Queries, distinto do título abreviado da aba. Entrada e identidade usam o h1. Página oficial sem data editorial individual identificável; padrões atuais de RRF não provam os padrões de execuções antigas.",
+        "quote": "Hybrid and Multi-Stage Queries"
+      }
+    },
+    {
+      "id": "M_GRAPH",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/sinapi_graphdb/kg/sinapi_kg.ttl",
+      "sha256": "1b0da61a2bdf553784142da8dfc5cf77dc5fa52e5a2dd809c890f00ea2688db1",
+      "role": "evidence"
+    }
+  ],
+  "references": [],
+  "reference_scope": "Nenhuma nova fraseexterna ou marca bibliográfica na alteração; referências dos mecanismos não mudaram e não são recertificadas aqui.",
+  "claim_reconciliation": [
+    {
+      "id": "FA-F0075-01",
+      "status": "PRESERVED",
+      "reason": "354descriçõescomreferêncianãovazia formam as unidades da avaliação, não3174serviços."
+    },
+    {
+      "id": "FA-F0075-02",
+      "status": "PRESERVED",
+      "reason": "Trêsprojetos são origens das descrições consolidadas, não354observaçõesporprojeto."
+    },
+    {
+      "id": "FA-F0075-03",
+      "status": "PRESERVED",
+      "reason": "Catálogo3174éuniverso de serviços do recorteINHI/INEL:2343+831; não número de descrições avaliadas."
+    },
+    {
+      "id": "FA-CATALOGO-CLASSES-01",
+      "status": "NEW_ATOMIC_SPLIT",
+      "parent_id": "FA-F0075-03",
+      "reason": "Quantidade de classes explicitada separadamente do tamanho do catálogo; refinamento da proposição que já tinha recorte, não dado experimental novo."
+    },
+    {
+      "id": "FA-CATALOGO-EXEMPLOS-01",
+      "status": "NEW_ATOMIC_SPLIT",
+      "parent_id": "FA-F0075-03",
+      "reason": "Enumeração agora não exaustiva separada para auditar a disposição que resolveu o counterexemplo de gás; apoio atual delimitado."
+    }
+  ],
+  "dependency_reviews": [
+    {
+      "from": "F0077",
+      "to": "F0083",
+      "relation": "amostra/fatores→seisparesnas mesmasdescrições",
+      "status": "PASS",
+      "anchors": [
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "ref": "FA6W-F0078"
+        },
+        {
+          "ref": "FA6W-F0083"
+        }
+      ]
+    },
+    {
+      "from": "F0077",
+      "to": "F0093",
+      "relation": "recortede2classes→limitaçãoderesultados",
+      "status": "PASS",
+      "anchors": [
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "ref": "FA6W-F0093"
+        }
+      ]
+    },
+    {
+      "from": "F0077",
+      "to": "F0096",
+      "relation": "catálogo/amostradelimitados→nãoextrapolaçãopararejeição/domíniototal",
+      "status": "PASS",
+      "anchors": [
+        {
+          "ref": "FA6W-F0077"
+        },
+        {
+          "ref": "FA6W-F0096"
+        }
+      ]
+    }
+  ],
+  "findings": [],
+  "source_requests": [],
+  "handoff": "Nenhum bloqueio local restante. Aprovação do roteiro completo depende da integração e gate atual; não foi executada nova inferência ou avaliação, nem alterado qualquer texto/canônico/app/dado/Git."
+}

@@ -1,0 +1,3598 @@
+{
+  "schema_version": 1,
+  "kind": "ARTICLE_TO_45_SLIDES_SPEECH_SOURCE_COVERAGE_DIAGNOSTIC",
+  "state": "COVERAGE_MAPPED_WITH_PARTIAL_ITEMS_NOT_FULL_SCIENTIFIC_APPROVAL",
+  "reviewer": "/root/html_article_coverage",
+  "checked_at": "2026-10-18T02:15:08.763Z",
+  "scope": "ArtigoENIACcompleto277linhas;45telas e falas do roteiro/JSON atual; dados geradores dos gráficos/tabelas e limites. Não é revisão científica integral nem aprovação visual de45telas.",
+  "source_files": [
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+      "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+      "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+      "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/results.json",
+      "sha256": "341df51c713987c1687b6c8395429782971451af9668d652413962b9b70cdd76"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/SlideBodyMore.tsx",
+      "sha256": "6f3d95a3139b3db6eacd7882f8e51f2fa8b06ffb5824c6c5ea7321a8f9063185"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/SlideBody.tsx",
+      "sha256": "4101e2eac184589c402067c15f192386b83063519b97cb96d9746733896e9991"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/bibliografia-conferida.json",
+      "sha256": "2d4f8cbc36c0409299df7fcb3d392e159173f5c454eea20e7b1e99c4a1b2a02d"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/parecer-numeros-publicados.json",
+      "sha256": "34f340d9a5c08cda1289e71eae0a286267927f3393ef23f0ae27a25a7bca7f45"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/pipeline.py",
+      "sha256": "0bae46d982ba579bdf60a548de5b9fd21dd7e6b890965095929f14f3fb0d16f8"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/graphdb_store.py",
+      "sha256": "439d645f6c7559005b26b7586d66953205227a97406669c180f09cff247ba0f1"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/semantic_baseline/pipeline.py",
+      "sha256": "515ccccd36c7e57d5134da788c3ab36e4b91377c145d76f29c3201948c91c2cb"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/sinapi/qdrant_simple.py",
+      "sha256": "afa356c478b29f55a2f7219288f5dee0ca97623c999cb55145185b98af5859cc"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/evaluation_kg/evaluator.py",
+      "sha256": "f3f70757b1292190bc03bb7ad42a3dedfd9f3102ba113cf10092f01c09135a59"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/evaluation_kg/metrics.py",
+      "sha256": "3ad1e210598de0b12a97db003890326468e55e803e70ec36b3d75a21127db8ef"
+    }
+  ],
+  "article_read_extent": "full_text including all3tables,discussion,limitations,conclusionandfuturework;notonlyabstract",
+  "script_read_extent": "all45titles/lines/notes;SlideBodyMore/results for numeric destinations",
+  "g01_diagnostic": {
+    "status": "PARTIAL",
+    "reason": "Os núcleos de método, dados, três tabelas, limites e futuros têm destino. A32 (normalização) não está explícita; A45 (discussão das descrições curtas) está parcial; A30 (falhas e suporte estruturado) está parcial. A07 e A36 são escolhas de síntese/detalhamento cuja necessidade deve ser reconciliada, não apagada."
+  },
+  "g02_diagnostic": {
+    "status": "LOCAL_NARRATIVE_CHAIN_MAPPED_NOT_DECK_GATE",
+    "reason": "Domínio → tarefa → questão/posicionamento → KG → método → comparador → dados/gold → métricas → resultados → limites/futuros → síntese → referências. A definição de híbrida na tela 7 tem remissão a 23–26; F1 vem antes de 34/35; gold vem antes das métricas. Resolver normalização e limites sem atribuir resultados novos."
+  },
+  "counts": {
+    "COVERED": 27,
+    "COVERED_BY_SYNTHESIS": 1,
+    "PARTIAL_OPTIONAL_SYNTHESIS": 1,
+    "COVERED_WITH_ADDITIONAL_EXPLANATION": 1,
+    "COVERED_WITH_IMPLEMENTATION_DETAIL": 1,
+    "COVERED_WITH_IMPLEMENTATION_QUALIFICATION": 6,
+    "COVERED_WITH_IMPLEMENTATION_LIMIT": 1,
+    "COVERED_WITH_ADDITIONAL_THEORY": 1,
+    "COVERED_WITH_AUTHOR_DETAIL": 1,
+    "PARTIAL": 2,
+    "NOT_EXPLICIT": 1,
+    "COVERED_WITH_EVALUATOR_DETAIL": 1,
+    "PARTIAL_OPTIONAL_DETAIL": 1,
+    "COVERED_WITH_CAUSAL_LIMIT": 1,
+    "COVERED_WITH_EVALUATOR_QUALIFICATION": 1,
+    "COVERED_WITH_EXTRA_RECORD_DETAIL": 1,
+    "COVERED_BY_USED_REFERENCE_LIST": 1
+  },
+  "topics": [
+    {
+      "id": "A01",
+      "topic": "Título, autoria e objeto do estudo",
+      "article_locator": "Título/Abstract;14–33",
+      "slide_ids": [
+        1
+      ],
+      "status": "COVERED",
+      "origin": "PUBLISHED_IDENTITY",
+      "reason": "Título e autoria preservados; não promete orçamento completo.",
+      "destinations": [
+        {
+          "slide": 1,
+          "title": "Knowledge Graph-Guided Entity Linking with LLMs for the Identification of Construction Cost Items",
+          "screen_anchors": [
+            "Renato Ramos · Renato Fileto — Universidade Federal de Santa Catarina",
+            "Diego Calvetti — Pontificia Universidad Católica de Chile"
+          ],
+          "speech_anchor": "Olá, sou Renato Ramos. Vou apresentar nosso trabalho sobre a associação de descrições de projetos a serviços de referência da construção, combinando modelos de linguagem e um grafo de conhecimento. Usarei LLM como abrevi",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide01 / Tela eFala;deck.json:id=1"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        }
+      ]
+    },
+    {
+      "id": "A02",
+      "topic": "Contexto projeto–planilha–referência de custos",
+      "article_locator": "Introdução;39–41",
+      "slide_ids": [
+        3,
+        4
+      ],
+      "status": "COVERED",
+      "origin": "PUBLISHED_PROBLEM",
+      "reason": "Descrição→serviço é recorte dentro do orçamento; não se acrescenta validação de orçamento integral.",
+      "destinations": [
+        {
+          "slide": 3,
+          "title": "Do projeto ao orçamento",
+          "screen_anchors": [
+            "Projeto → serviços e quantidades → custos de referência → planilha orçamentária [TCU, 2014].",
+            "Nosso recorte: descrição → serviço de referência."
+          ],
+          "speech_anchor": "O orçamento de uma obra envolve identificar os serviços previstos, medir suas quantidades e avaliar seus custos unitários [TCU, 2014]. A planilha reúne descrições, unidades, quantidades e valores dos itens [TCU, 2014]. N",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide03 / Tela eFala;deck.json:id=3"
+        },
+        {
+          "slide": 4,
+          "title": "O alvo é um serviço, não apenas um material",
+          "screen_anchors": [
+            "SINAPI: Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil [IBGE, 2017].",
+            "Tubo PVC para esgoto · dimensão nominal de 100 mm."
+          ],
+          "speech_anchor": "O SINAPI é o Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil [IBGE, 2017]. Vamos acompanhar um tubo PVC para esgoto, de dimensão nominal de 100 milímetros. No exemplo, o serviço não é o tubo isolado:",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide04 / Tela eFala;deck.json:id=4"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        }
+      ]
+    },
+    {
+      "id": "A03",
+      "topic": "SINAPI como catálogo técnico, variantes e compatibilidade",
+      "article_locator": "Introdução;41–45",
+      "slide_ids": [
+        4,
+        5,
+        6
+      ],
+      "status": "COVERED",
+      "origin": "PUBLISHED_PROBLEM_WITH_DOMAIN_DETAIL",
+      "reason": "Material/serviço e condições ramal/prumada/subcoletor concretizam variações; responsabilidade institucional e legislação não são usadas para alegar conformidade jurídica.",
+      "destinations": [
+        {
+          "slide": 4,
+          "title": "O alvo é um serviço, não apenas um material",
+          "screen_anchors": [
+            "SINAPI: Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil [IBGE, 2017].",
+            "Tubo PVC para esgoto · dimensão nominal de 100 mm."
+          ],
+          "speech_anchor": "O SINAPI é o Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil [IBGE, 2017]. Vamos acompanhar um tubo PVC para esgoto, de dimensão nominal de 100 milímetros. No exemplo, o serviço não é o tubo isolado:",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide04 / Tela eFala;deck.json:id=4"
+        },
+        {
+          "slide": 5,
+          "title": "O mesmo tubo, condições diferentes",
+          "screen_anchors": [
+            "Ramal: trecho horizontal dos pontos de coleta · 89714 [CAIXA, 2023].",
+            "Prumada: encaminhamento vertical · 89800 [CAIXA, 2023]."
+          ],
+          "speech_anchor": "No caderno de esgoto, os ramais recebem horizontalmente os efluentes dos pontos de coleta; as prumadas são encaminhamentos verticais; e os subcoletores aéreos conduzem o esgoto dos tubos de queda até as tubulações enterr",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide05 / Tela eFala;deck.json:id=5"
+        },
+        {
+          "slide": 6,
+          "title": "Da descrição a entidades de um catálogo",
+          "screen_anchors": [
+            "Vinculação de entidades: associar uma menção textual a uma entidade de referência [Sevgili et al., 2022].",
+            "Entrada: descrição do projeto."
+          ],
+          "speech_anchor": "Em vinculação de entidades, uma expressão textual é associada a uma entidade de uma base de referência [Sevgili et al., 2022]. Aqui, a entidade de destino é um serviço SINAPI, não apenas uma categoria como tubulação. A d",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide06 / Tela eFala;deck.json:id=6"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        }
+      ]
+    },
+    {
+      "id": "A04",
+      "topic": "Vinculação de entidades com conjuntos aceitáveis",
+      "article_locator": "Introdução/Formalização;43,72,106",
+      "slide_ids": [
+        6,
+        21,
+        28,
+        30
+      ],
+      "status": "COVERED",
+      "origin": "PUBLISHED_FORMULATION",
+      "reason": "Formulação verbal equivale a descrição→conjunto de serviços do recorte; a saída não implica código único ou todos os códigos corretos.",
+      "destinations": [
+        {
+          "slide": 6,
+          "title": "Da descrição a entidades de um catálogo",
+          "screen_anchors": [
+            "Vinculação de entidades: associar uma menção textual a uma entidade de referência [Sevgili et al., 2022].",
+            "Entrada: descrição do projeto."
+          ],
+          "speech_anchor": "Em vinculação de entidades, uma expressão textual é associada a uma entidade de uma base de referência [Sevgili et al., 2022]. Aqui, a entidade de destino é um serviço SINAPI, não apenas uma categoria como tubulação. A d",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide06 / Tela eFala;deck.json:id=6"
+        },
+        {
+          "slide": 21,
+          "title": "Selecionar da lista: instrução e verificação",
+          "screen_anchors": [
+            "Até k candidatos + descrição + metadados → modelo.",
+            "Pedido: copiar até K = 3 serviços da lista, ou devolver vazio."
+          ],
+          "speech_anchor": "Na desambiguação, o modelo recebe a descrição e a lista de candidatos com seus metadados. A instrução pede copiar até três códigos e descrições dessa lista, ou retornar vazio. Na implementação da proposta, a recepção lim",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide21 / Tela eFala;deck.json:id=21"
+        },
+        {
+          "slide": 28,
+          "title": "A referência é um conjunto de códigos aceitáveis",
+          "screen_anchors": [
+            "Sugestões automáticas → conferência do autor, engenheiro civil.",
+            "Consulta ao grafo e aos documentos SINAPI."
+          ],
+          "speech_anchor": "Aqui, referência anotada significa o conjunto de respostas que usamos para conferir uma descrição, não o catálogo SINAPI inteiro. A anotação teve sugestões automáticas, mas os códigos aceitos foram conferidos por mim, en",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide28 / Tela eFala;deck.json:id=28"
+        },
+        {
+          "slide": 30,
+          "title": "Recuperar um alvo não é o mesmo que selecioná-lo",
+          "screen_anchors": [
+            "Candidate Recall@k: ao menos um código aceitável entre os candidatos.",
+            "Hit@3: ao menos um código aceitável entre as até três saídas finais."
+          ],
+          "speech_anchor": "As duas métricas observam momentos diferentes. Candidate Recall@k registra se a lista candidata contém pelo menos um alvo da referência; Hit@3 verifica essa presença na seleção final. No exemplo didático, a referência é ",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide30 / Tela eFala;deck.json:id=30"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        }
+      ]
+    },
+    {
+      "id": "A05",
+      "topic": "Pergunta e três contribuições",
+      "article_locator": "Introdução;47–51",
+      "slide_ids": [
+        7,
+        10,
+        15,
+        32,
+        41
+      ],
+      "status": "COVERED",
+      "origin": "PUBLISHED_QUESTION_CONTRIBUTIONS",
+      "reason": "Representação,método e avaliação têm destinos distintos; comparação de sistemas completos, não efeito isolado da ontologia.",
+      "destinations": [
+        {
+          "slide": 7,
+          "title": "Pergunta e contribuições",
+          "screen_anchors": [
+            "Quanto a vinculação em etapas, guiada pelo grafo, melhora a associação a serviços SINAPI frente à busca híbrida seguida de seleção pelo modelo?",
+            "Representação: grafo SINAPI."
+          ],
+          "speech_anchor": "Nossa pergunta compara duas estratégias completas para a mesma tarefa: decisões intermediárias guiadas pelo grafo ou recuperação textual híbrida, ambas seguidas de desambiguação pelo modelo. No comparador, híbrida signif",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide07 / Tela eFala;deck.json:id=7"
+        },
+        {
+          "slide": 10,
+          "title": "Duas camadas conectadas",
+          "screen_anchors": [
+            "Documentação SINAPI → representação em grafo.",
+            "Descrição de projeto → decisões intermediárias → candidatos → seleção final."
+          ],
+          "speech_anchor": "A abordagem tem uma camada de construção da representação e outra de vinculação. Primeiro organizamos as informações dos documentos SINAPI como entidades e relações. Durante a vinculação, essas relações fornecem opções d",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide10 / Tela eFala;deck.json:id=10"
+        },
+        {
+          "slide": 15,
+          "title": "O recorte do grafo avaliado",
+          "screen_anchors": [
+            "Instalações hidrossanitárias e elétricas.",
+            "3.174 serviços · 35 unidades de documentação."
+          ],
+          "speech_anchor": "O recorte do estudo cobre instalações hidrossanitárias e elétricas, incluindo água fria, esgoto, eletrificação e iluminação externa. A representação avaliada reúne 3.174 serviços, 35 unidades de documentação, 307 grupos ",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide15 / Tela eFala;deck.json:id=15"
+        },
+        {
+          "slide": 32,
+          "title": "Hit@3 maior nos seis pares observados",
+          "screen_anchors": [
+            "N = 354 descrições por condição · mesma escala de 0 a 100%.",
+            "Proposta com grafo × comparador híbrido."
+          ],
+          "speech_anchor": "A proposta apresentou Hit@3 maior nos seis pares de modelo e limite de candidatos avaliados. Na condição Gemini com k igual a quinze, foram 342 descrições com acerto, contra 292 no comparador: 96,61% e 82,49%, uma difere",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide32 / Tela eFala;deck.json:id=32"
+        },
+        {
+          "slide": 41,
+          "title": "Representação explícita, uso operacional, evidência",
+          "screen_anchors": [
+            "Descrição de projeto → serviços de referência.",
+            "Representação: documentos, componentes, características e serviços conectados."
+          ],
+          "speech_anchor": "Voltando à pergunta inicial, a proposta apresentou Hit@3 maior que o comparador nos seis pares avaliados, com maior uso de chamadas e tokens. A contribuição reúne uma representação técnica do catálogo, um modo de utilizá",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide41 / Tela eFala;deck.json:id=41"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/results.json",
+          "sha256": "341df51c713987c1687b6c8395429782971451af9668d652413962b9b70cdd76"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/SlideBodyMore.tsx",
+          "sha256": "6f3d95a3139b3db6eacd7882f8e51f2fa8b06ffb5824c6c5ea7321a8f9063185"
+        }
+      ]
+    },
+    {
+      "id": "A06",
+      "topic": "NLP/classificação/extração e dados de custos",
+      "article_locator": "RelatedWork;57–59",
+      "slide_ids": [
+        8
+      ],
+      "status": "COVERED_BY_SYNTHESIS",
+      "origin": "PUBLISHED_RELATED_WORK",
+      "reason": "Gatto/Sousa representam tarefas anteriores; não reproduz toda lista de citações nem alega levantamento exaustivo.",
+      "destinations": [
+        {
+          "slide": 8,
+          "title": "Trabalhos com textos de custos",
+          "screen_anchors": [
+            "Descrições de custos → classificação em taxonomia e extração de informações [Gatto et al., 2025].",
+            "Itens de contratação em português → classificação multirrótulo e ampliação sintética do treinamento [Sousa et al., 2025]."
+          ],
+          "speech_anchor": "Gatto e colaboradores tratam classificação de descrições de custos em uma taxonomia de três níveis e extração de informações para uma base de dados [Gatto et al., 2025]. Sousa e colaboradores apresentam tarefas de contra",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide08 / Tela eFala;deck.json:id=8"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        }
+      ]
+    },
+    {
+      "id": "A07",
+      "topic": "KG+LLM em ativos/IFC e product matching",
+      "article_locator": "RelatedWork;61–65",
+      "slide_ids": [
+        9
+      ],
+      "status": "PARTIAL_OPTIONAL_SYNTHESIS",
+      "origin": "PUBLISHED_RELATED_WORK",
+      "reason": "Ativos/IFC estão explícitos. Product matching/Stellmacher não aparece; pode ser seleção legítima de exemplos, mas não declarar reprodução de toda linha da revisão.",
+      "destinations": [
+        {
+          "slide": 9,
+          "title": "Grafos e modelos de linguagem: para qual tarefa?",
+          "screen_anchors": [
+            "Gestão de informações de ativos construídos: proposta com grafos e modelos de linguagem [Boscariol et al., 2024].",
+            "Consulta a propriedades e relações de modelos de edificações [Iranmanesh et al., 2025]."
+          ],
+          "speech_anchor": "Boscariol e colaboradoras propõem combinar modelos de linguagem e grafos para organizar informações e apoiar consultas na gestão de ativos construídos [Boscariol et al., 2024]. Iranmanesh e colaboradoras recuperam propri",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide09 / Tela eFala;deck.json:id=9"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        }
+      ]
+    },
+    {
+      "id": "A08",
+      "topic": "Camadas de construção e vinculação",
+      "article_locator": "Figura1/ProposedApproach;72–80",
+      "slide_ids": [
+        10,
+        14,
+        22
+      ],
+      "status": "COVERED",
+      "origin": "PUBLISHED_ARCHITECTURE",
+      "reason": "Duas interfaces doKG nas escolhas/recuperação; não desenha alimentação direta não sustentada da seleção.",
+      "destinations": [
+        {
+          "slide": 10,
+          "title": "Duas camadas conectadas",
+          "screen_anchors": [
+            "Documentação SINAPI → representação em grafo.",
+            "Descrição de projeto → decisões intermediárias → candidatos → seleção final."
+          ],
+          "speech_anchor": "A abordagem tem uma camada de construção da representação e outra de vinculação. Primeiro organizamos as informações dos documentos SINAPI como entidades e relações. Durante a vinculação, essas relações fornecem opções d",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide10 / Tela eFala;deck.json:id=10"
+        },
+        {
+          "slide": 14,
+          "title": "Do caminho extraído às entidades e relações",
+          "screen_anchors": [
+            "Imagem → caminho com rótulos e classes semânticas.",
+            "Prefixos comuns → árvore estruturada."
+          ],
+          "speech_anchor": "O extrator pede rótulos e papéis semânticos para os níveis do caminho. Caminhos com prefixos textuais comuns são reunidos; o texto da página é usado para associar código e descrição à folha correspondente. Configurações ",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide14 / Tela eFala;deck.json:id=14"
+        },
+        {
+          "slide": 22,
+          "title": "O percurso completo do exemplo",
+          "screen_anchors": [
+            "PVC para esgoto · 100 mm.",
+            "INHI → contexto de esgoto → caderno → família TUBO."
+          ],
+          "speech_anchor": "Agora podemos percorrer o exemplo inteiro sem saltar operações. A descrição orienta escolhas em opções do grafo; o par caderno e família define o contexto dos atributos; a família é expandida; e a consulta produz candida",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide22 / Tela eFala;deck.json:id=22"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        }
+      ]
+    },
+    {
+      "id": "A09",
+      "topic": "Ontologia, RDF, tipos, propriedades e instâncias",
+      "article_locator": "KGConstruction;85–89",
+      "slide_ids": [
+        11,
+        12
+      ],
+      "status": "COVERED_WITH_ADDITIONAL_EXPLANATION",
+      "origin": "PUBLISHED_REPRESENTATION_PLUS_THEORY",
+      "reason": "TBox/ABox e recurso/literal detalham a representação; não são resultado adicional nem axiomatizaçãoOWLcompleta.",
+      "destinations": [
+        {
+          "slide": 11,
+          "title": "A ontologia organiza o que será consultado",
+          "screen_anchors": [
+            "Esquema: tipos de entidade e propriedades.",
+            "Classe · grupo funcional · caderno · componente original · família normalizada · atributo · valor · serviço."
+          ],
+          "speech_anchor": "Nossa representação distingue tipos de entidade e as propriedades usadas para relacioná-los. A distinção entre terminologia e asserções sobre instâncias é expressa pelos termos TBox e ABox [Herman, 2005]. Aqui, isso ajud",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide11 / Tela eFala;deck.json:id=11"
+        },
+        {
+          "slide": 12,
+          "title": "Um serviço concreto no grafo",
+          "screen_anchors": [
+            "Serviço 89714 → COMPONENTE → tubo instalado em ramal.",
+            "Serviço 89714 → pertenceAoCaderno → caderno de esgoto."
+          ],
+          "speech_anchor": "RDF representa relações por triplas de sujeito, predicado e objeto [W3C, 2014]. Neste subgrafo, o serviço 89714 é um recurso ligado ao caderno, ao componente original e ao recurso que representa a dimensão nominal. Seu c",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide12 / Tela eFala;deck.json:id=12"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        }
+      ]
+    },
+    {
+      "id": "A10",
+      "topic": "Reengenharia/NeOn e construção documental",
+      "article_locator": "KGConstruction;87",
+      "slide_ids": [
+        13,
+        14
+      ],
+      "status": "COVERED_WITH_IMPLEMENTATION_DETAIL",
+      "origin": "PUBLISHED_METHOD_PLUS_CODE",
+      "reason": "Árvore ativa→associação de código→curadoria→RDF; não afirma executar integralmenteNeOn nem extração perfeita.",
+      "destinations": [
+        {
+          "slide": 13,
+          "title": "Ler o caminho ativo na documentação",
+          "screen_anchors": [
+            "Composição 89714 · caderno de esgoto · página 20 [CAIXA, 2023].",
+            "Componente: tubo PVC série normal instalado em ramal [CAIXA, 2023]."
+          ],
+          "speech_anchor": "O caderno apresenta composições com código, descrição e árvores de fatores [CAIXA, 2023]. A leitura multimodal solicita a sequência destacada da raiz até a folha e separa essa sequência das alternativas visíveis. Na comp",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide13 / Tela eFala;deck.json:id=13"
+        },
+        {
+          "slide": 14,
+          "title": "Do caminho extraído às entidades e relações",
+          "screen_anchors": [
+            "Imagem → caminho com rótulos e classes semânticas.",
+            "Prefixos comuns → árvore estruturada."
+          ],
+          "speech_anchor": "O extrator pede rótulos e papéis semânticos para os níveis do caminho. Caminhos com prefixos textuais comuns são reunidos; o texto da página é usado para associar código e descrição à folha correspondente. Configurações ",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide14 / Tela eFala;deck.json:id=14"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        }
+      ]
+    },
+    {
+      "id": "A11",
+      "topic": "Escopo e cinco contagens do grafo",
+      "article_locator": "KGConstruction;85",
+      "slide_ids": [
+        15
+      ],
+      "status": "COVERED",
+      "origin": "PUBLISHED_COUNTS",
+      "reason": "3.174serviços/35unidades/307grupos/133tipos/1.227valores; recorte publicado, não todoSINAPI ou censo atual.",
+      "destinations": [
+        {
+          "slide": 15,
+          "title": "O recorte do grafo avaliado",
+          "screen_anchors": [
+            "Instalações hidrossanitárias e elétricas.",
+            "3.174 serviços · 35 unidades de documentação."
+          ],
+          "speech_anchor": "O recorte do estudo cobre instalações hidrossanitárias e elétricas, incluindo água fria, esgoto, eletrificação e iluminação externa. A representação avaliada reúne 3.174 serviços, 35 unidades de documentação, 307 grupos ",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide15 / Tela eFala;deck.json:id=15"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        }
+      ]
+    },
+    {
+      "id": "A12",
+      "topic": "LLM em JSON/opções e operações determinísticas",
+      "article_locator": "StagedPipeline;94",
+      "slide_ids": [
+        17,
+        19,
+        20,
+        21,
+        29
+      ],
+      "status": "COVERED_WITH_IMPLEMENTATION_QUALIFICATION",
+      "origin": "PUBLISHED_METHOD_QUALIFIED_BY_CODE",
+      "reason": "Solicitação e recepção/validação são distinguidas; narrativa não repete garantia irrestrita do artigo.",
+      "destinations": [
+        {
+          "slide": 17,
+          "title": "O grafo oferece opções em cada decisão",
+          "screen_anchors": [
+            "Descrição + opções do grafo → escolha pelo modelo.",
+            "Classe → grupos funcionais → unidades de documentação."
+          ],
+          "speech_anchor": "O modelo recebe a descrição e opções recuperadas do grafo para cada decisão. Primeiro seleciona a classe, depois os grupos funcionais e os cadernos compatíveis com o caminho considerado. No exemplo, seguimos por instalaç",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide17 / Tela eFala;deck.json:id=17"
+        },
+        {
+          "slide": 19,
+          "title": "Atributos: contexto do ramo e saída do modelo",
+          "screen_anchors": [
+            "Descrição + atributos/valores disponíveis no ramo → pares estruturados.",
+            "Exemplo: DIMENSAO_NOMINAL = 100 MM."
+          ],
+          "speech_anchor": "Para cada ramificação, o grafo fornece atributos e valores que aparecem nos serviços daquele contexto. O modelo recebe essas opções junto da descrição e produz pares estruturados; no exemplo, dimensão nominal igual a 100",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide19 / Tela eFala;deck.json:id=19"
+        },
+        {
+          "slide": 20,
+          "title": "Filtros estruturais e coincidências não são a mesma coisa",
+          "screen_anchors": [
+            "Caderno + componentes originais + grupo funcional → serviços do ramo.",
+            "Atributos coincidentes somam pontos; não é obrigatório coincidir com todos."
+          ],
+          "speech_anchor": "A consulta SPARQL delimita os serviços pelo caderno, pelos componentes originais e pelo grupo funcional quando informado. Os pares de atributos funcionam de outro modo: cada predicado com uma coincidência exata contribui",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide20 / Tela eFala;deck.json:id=20"
+        },
+        {
+          "slide": 21,
+          "title": "Selecionar da lista: instrução e verificação",
+          "screen_anchors": [
+            "Até k candidatos + descrição + metadados → modelo.",
+            "Pedido: copiar até K = 3 serviços da lista, ou devolver vazio."
+          ],
+          "speech_anchor": "Na desambiguação, o modelo recebe a descrição e a lista de candidatos com seus metadados. A instrução pede copiar até três códigos e descrições dessa lista, ou retornar vazio. Na implementação da proposta, a recepção lim",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide21 / Tela eFala;deck.json:id=21"
+        },
+        {
+          "slide": 29,
+          "title": "O protocolo distingue k de K",
+          "screen_anchors": [
+            "2 estratégias × 2 modelos × 3 limites de candidatos.",
+            "GPT-5.4 nano · Gemini 3.1 Flash Lite."
+          ],
+          "speech_anchor": "Comparamos as duas estratégias com GPT-5.4 nano e Gemini 3.1 Flash Lite, usando limites de cinco, dez e quinze candidatos. O k minúsculo limita a lista oferecida à decisão; o K maiúsculo limita a resposta final a três se",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide29 / Tela eFala;deck.json:id=29"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        }
+      ]
+    },
+    {
+      "id": "A13",
+      "topic": "Linha de planilha, concatenação e proveniência",
+      "article_locator": "StagedPipeline;96",
+      "slide_ids": [
+        16
+      ],
+      "status": "COVERED",
+      "origin": "PUBLISHED_INPUT",
+      "reason": "Todos os campos do exemplo preservados;quantidade/unidade/origem não viram evidência de vinculação.",
+      "destinations": [
+        {
+          "slide": 16,
+          "title": "Da linha da planilha à descrição de entrada",
+          "screen_anchors": [
+            "Colunas descritivas disponíveis → uma entrada textual.",
+            "Exemplo: PVC ACESSÓRIOS · PVC ESGOTO · TUBO PVC PONTA-BOLSA C/ VIROLA · 100 MM · 4\"."
+          ],
+          "speech_anchor": "Cada instância corresponde a uma linha de uma lista de projeto. Concatenamos as colunas descritivas disponíveis para formar a entrada; quantidade, unidade e origem permanecem como metadados de proveniência. Neste registr",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide16 / Tela eFala;deck.json:id=16"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        }
+      ]
+    },
+    {
+      "id": "A14",
+      "topic": "Classe, grupo e documentação, preservando rotas",
+      "article_locator": "StagedPipeline;98;Configuration140",
+      "slide_ids": [
+        17,
+        29,
+        34
+      ],
+      "status": "COVERED_WITH_IMPLEMENTATION_QUALIFICATION",
+      "origin": "PUBLISHED_ROUTING_QUALIFIED_BY_TRACE",
+      "reason": "Uma classe é solicitação; múltiplas rotas até3nasetapas seguintes. F1 da lista de classe não é acerto top1imposto.",
+      "destinations": [
+        {
+          "slide": 17,
+          "title": "O grafo oferece opções em cada decisão",
+          "screen_anchors": [
+            "Descrição + opções do grafo → escolha pelo modelo.",
+            "Classe → grupos funcionais → unidades de documentação."
+          ],
+          "speech_anchor": "O modelo recebe a descrição e opções recuperadas do grafo para cada decisão. Primeiro seleciona a classe, depois os grupos funcionais e os cadernos compatíveis com o caminho considerado. No exemplo, seguimos por instalaç",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide17 / Tela eFala;deck.json:id=17"
+        },
+        {
+          "slide": 29,
+          "title": "O protocolo distingue k de K",
+          "screen_anchors": [
+            "2 estratégias × 2 modelos × 3 limites de candidatos.",
+            "GPT-5.4 nano · Gemini 3.1 Flash Lite."
+          ],
+          "speech_anchor": "Comparamos as duas estratégias com GPT-5.4 nano e Gemini 3.1 Flash Lite, usando limites de cinco, dez e quinze candidatos. O k minúsculo limita a lista oferecida à decisão; o K maiúsculo limita a resposta final a três se",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide29 / Tela eFala;deck.json:id=29"
+        },
+        {
+          "slide": 34,
+          "title": "Diagnóstico das decisões de roteamento",
+          "screen_anchors": [
+            "Gemini · k = 15 · n = 354.",
+            "Classe SINAPI: F1 = 99,72%."
+          ],
+          "speech_anchor": "Na configuração destacada, a classe teve F1 de 99,72%; os Hits de grupo funcional, documentação e componente foram 98,87%, 97,74% e 98,31%. O F1 da classe avalia a lista produzida e não deve ser chamado de acerto da prim",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide34 / Tela eFala;deck.json:id=34"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        }
+      ]
+    },
+    {
+      "id": "A15",
+      "topic": "Família normalizada→originais e ramificações",
+      "article_locator": "StagedPipeline;100–104",
+      "slide_ids": [
+        12,
+        18,
+        19
+      ],
+      "status": "COVERED",
+      "origin": "PUBLISHED_COMPONENT_METHOD_PLUS_CODE",
+      "reason": "NormalizadoComo armazenado original→família; navegação inversa expande sem declarar identidade.",
+      "destinations": [
+        {
+          "slide": 12,
+          "title": "Um serviço concreto no grafo",
+          "screen_anchors": [
+            "Serviço 89714 → COMPONENTE → tubo instalado em ramal.",
+            "Serviço 89714 → pertenceAoCaderno → caderno de esgoto."
+          ],
+          "speech_anchor": "RDF representa relações por triplas de sujeito, predicado e objeto [W3C, 2014]. Neste subgrafo, o serviço 89714 é um recurso ligado ao caderno, ao componente original e ao recurso que representa a dimensão nominal. Seu c",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide12 / Tela eFala;deck.json:id=12"
+        },
+        {
+          "slide": 18,
+          "title": "Uma família preserva componentes originais distintos",
+          "screen_anchors": [
+            "Família normalizada TUBO.",
+            "Originais: instalado em ramal · em prumada · em subcoletor aéreo."
+          ],
+          "speech_anchor": "O modelo seleciona uma família de componentes no contexto dos cadernos escolhidos. A família TUBO reúne originais que preservam diferenças como ramal, prumada e subcoletor aéreo. Na consulta, percorremos a relação normal",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide18 / Tela eFala;deck.json:id=18"
+        },
+        {
+          "slide": 19,
+          "title": "Atributos: contexto do ramo e saída do modelo",
+          "screen_anchors": [
+            "Descrição + atributos/valores disponíveis no ramo → pares estruturados.",
+            "Exemplo: DIMENSAO_NOMINAL = 100 MM."
+          ],
+          "speech_anchor": "Para cada ramificação, o grafo fornece atributos e valores que aparecem nos serviços daquele contexto. O modelo recebe essas opções junto da descrição e produz pares estruturados; no exemplo, dimensão nominal igual a 100",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide19 / Tela eFala;deck.json:id=19"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        }
+      ]
+    },
+    {
+      "id": "A16",
+      "topic": "Extração de atributos e limites da limpeza",
+      "article_locator": "StagedPipeline;102",
+      "slide_ids": [
+        19
+      ],
+      "status": "COVERED_WITH_IMPLEMENTATION_QUALIFICATION",
+      "origin": "PUBLISHED_ATTRIBUTE_METHOD_QUALIFIED_BY_CODE",
+      "reason": "DIMENSAO_NOMINAL100MM;None/vazio/n/a são limpos, sem fingir verificação integral de vocabulário.",
+      "destinations": [
+        {
+          "slide": 19,
+          "title": "Atributos: contexto do ramo e saída do modelo",
+          "screen_anchors": [
+            "Descrição + atributos/valores disponíveis no ramo → pares estruturados.",
+            "Exemplo: DIMENSAO_NOMINAL = 100 MM."
+          ],
+          "speech_anchor": "Para cada ramificação, o grafo fornece atributos e valores que aparecem nos serviços daquele contexto. O modelo recebe essas opções junto da descrição e produz pares estruturados; no exemplo, dimensão nominal igual a 100",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide19 / Tela eFala;deck.json:id=19"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        }
+      ]
+    },
+    {
+      "id": "A17",
+      "topic": "ConsultaSPARQL/filtros/score/união/dedup/corte",
+      "article_locator": "StagedPipeline;104",
+      "slide_ids": [
+        20
+      ],
+      "status": "COVERED_WITH_IMPLEMENTATION_QUALIFICATION",
+      "origin": "PUBLISHED_RETRIEVAL_PLUS_CODE",
+      "reason": "Filtro estrutural obrigatório versus coincidência opcional; desempates local/global explicitados;1/0/0sintético, não trace observado.",
+      "destinations": [
+        {
+          "slide": 20,
+          "title": "Filtros estruturais e coincidências não são a mesma coisa",
+          "screen_anchors": [
+            "Caderno + componentes originais + grupo funcional → serviços do ramo.",
+            "Atributos coincidentes somam pontos; não é obrigatório coincidir com todos."
+          ],
+          "speech_anchor": "A consulta SPARQL delimita os serviços pelo caderno, pelos componentes originais e pelo grupo funcional quando informado. Os pares de atributos funcionam de outro modo: cada predicado com uma coincidência exata contribui",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide20 / Tela eFala;deck.json:id=20"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        }
+      ]
+    },
+    {
+      "id": "A18",
+      "topic": "Desambiguação atéK, cópia/vazio e pós-controles",
+      "article_locator": "StagedPipeline;106;ComparedMethods135",
+      "slide_ids": [
+        21,
+        29
+      ],
+      "status": "COVERED_WITH_IMPLEMENTATION_QUALIFICATION",
+      "origin": "PUBLISHED_DISAMBIGUATION_QUALIFIED_BY_CODE",
+      "reason": "Proposta instrui e limita; baseline também filtra pertencimento/dedup/restaura descrição. Não prometer inexistência de código arbitrário.",
+      "destinations": [
+        {
+          "slide": 21,
+          "title": "Selecionar da lista: instrução e verificação",
+          "screen_anchors": [
+            "Até k candidatos + descrição + metadados → modelo.",
+            "Pedido: copiar até K = 3 serviços da lista, ou devolver vazio."
+          ],
+          "speech_anchor": "Na desambiguação, o modelo recebe a descrição e a lista de candidatos com seus metadados. A instrução pede copiar até três códigos e descrições dessa lista, ou retornar vazio. Na implementação da proposta, a recepção lim",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide21 / Tela eFala;deck.json:id=21"
+        },
+        {
+          "slide": 29,
+          "title": "O protocolo distingue k de K",
+          "screen_anchors": [
+            "2 estratégias × 2 modelos × 3 limites de candidatos.",
+            "GPT-5.4 nano · Gemini 3.1 Flash Lite."
+          ],
+          "speech_anchor": "Comparamos as duas estratégias com GPT-5.4 nano e Gemini 3.1 Flash Lite, usando limites de cinco, dez e quinze candidatos. O k minúsculo limita a lista oferecida à decisão; o K maiúsculo limita a resposta final a três se",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide29 / Tela eFala;deck.json:id=29"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        }
+      ]
+    },
+    {
+      "id": "A19",
+      "topic": "ExemploPVC completo e códigos89714/89800/89848",
+      "article_locator": "StagedPipeline;96–106",
+      "slide_ids": [
+        4,
+        5,
+        12,
+        13,
+        14,
+        16,
+        18,
+        19,
+        22
+      ],
+      "status": "COVERED",
+      "origin": "PUBLISHED_RUNNING_EXAMPLE_PLUS_DOMAIN_DETAIL",
+      "reason": "Exemplo didático e documental; não é nova execução e não força posição omitida.",
+      "destinations": [
+        {
+          "slide": 4,
+          "title": "O alvo é um serviço, não apenas um material",
+          "screen_anchors": [
+            "SINAPI: Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil [IBGE, 2017].",
+            "Tubo PVC para esgoto · dimensão nominal de 100 mm."
+          ],
+          "speech_anchor": "O SINAPI é o Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil [IBGE, 2017]. Vamos acompanhar um tubo PVC para esgoto, de dimensão nominal de 100 milímetros. No exemplo, o serviço não é o tubo isolado:",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide04 / Tela eFala;deck.json:id=4"
+        },
+        {
+          "slide": 5,
+          "title": "O mesmo tubo, condições diferentes",
+          "screen_anchors": [
+            "Ramal: trecho horizontal dos pontos de coleta · 89714 [CAIXA, 2023].",
+            "Prumada: encaminhamento vertical · 89800 [CAIXA, 2023]."
+          ],
+          "speech_anchor": "No caderno de esgoto, os ramais recebem horizontalmente os efluentes dos pontos de coleta; as prumadas são encaminhamentos verticais; e os subcoletores aéreos conduzem o esgoto dos tubos de queda até as tubulações enterr",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide05 / Tela eFala;deck.json:id=5"
+        },
+        {
+          "slide": 12,
+          "title": "Um serviço concreto no grafo",
+          "screen_anchors": [
+            "Serviço 89714 → COMPONENTE → tubo instalado em ramal.",
+            "Serviço 89714 → pertenceAoCaderno → caderno de esgoto."
+          ],
+          "speech_anchor": "RDF representa relações por triplas de sujeito, predicado e objeto [W3C, 2014]. Neste subgrafo, o serviço 89714 é um recurso ligado ao caderno, ao componente original e ao recurso que representa a dimensão nominal. Seu c",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide12 / Tela eFala;deck.json:id=12"
+        },
+        {
+          "slide": 13,
+          "title": "Ler o caminho ativo na documentação",
+          "screen_anchors": [
+            "Composição 89714 · caderno de esgoto · página 20 [CAIXA, 2023].",
+            "Componente: tubo PVC série normal instalado em ramal [CAIXA, 2023]."
+          ],
+          "speech_anchor": "O caderno apresenta composições com código, descrição e árvores de fatores [CAIXA, 2023]. A leitura multimodal solicita a sequência destacada da raiz até a folha e separa essa sequência das alternativas visíveis. Na comp",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide13 / Tela eFala;deck.json:id=13"
+        },
+        {
+          "slide": 14,
+          "title": "Do caminho extraído às entidades e relações",
+          "screen_anchors": [
+            "Imagem → caminho com rótulos e classes semânticas.",
+            "Prefixos comuns → árvore estruturada."
+          ],
+          "speech_anchor": "O extrator pede rótulos e papéis semânticos para os níveis do caminho. Caminhos com prefixos textuais comuns são reunidos; o texto da página é usado para associar código e descrição à folha correspondente. Configurações ",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide14 / Tela eFala;deck.json:id=14"
+        },
+        {
+          "slide": 16,
+          "title": "Da linha da planilha à descrição de entrada",
+          "screen_anchors": [
+            "Colunas descritivas disponíveis → uma entrada textual.",
+            "Exemplo: PVC ACESSÓRIOS · PVC ESGOTO · TUBO PVC PONTA-BOLSA C/ VIROLA · 100 MM · 4\"."
+          ],
+          "speech_anchor": "Cada instância corresponde a uma linha de uma lista de projeto. Concatenamos as colunas descritivas disponíveis para formar a entrada; quantidade, unidade e origem permanecem como metadados de proveniência. Neste registr",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide16 / Tela eFala;deck.json:id=16"
+        },
+        {
+          "slide": 18,
+          "title": "Uma família preserva componentes originais distintos",
+          "screen_anchors": [
+            "Família normalizada TUBO.",
+            "Originais: instalado em ramal · em prumada · em subcoletor aéreo."
+          ],
+          "speech_anchor": "O modelo seleciona uma família de componentes no contexto dos cadernos escolhidos. A família TUBO reúne originais que preservam diferenças como ramal, prumada e subcoletor aéreo. Na consulta, percorremos a relação normal",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide18 / Tela eFala;deck.json:id=18"
+        },
+        {
+          "slide": 19,
+          "title": "Atributos: contexto do ramo e saída do modelo",
+          "screen_anchors": [
+            "Descrição + atributos/valores disponíveis no ramo → pares estruturados.",
+            "Exemplo: DIMENSAO_NOMINAL = 100 MM."
+          ],
+          "speech_anchor": "Para cada ramificação, o grafo fornece atributos e valores que aparecem nos serviços daquele contexto. O modelo recebe essas opções junto da descrição e produz pares estruturados; no exemplo, dimensão nominal igual a 100",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide19 / Tela eFala;deck.json:id=19"
+        },
+        {
+          "slide": 22,
+          "title": "O percurso completo do exemplo",
+          "screen_anchors": [
+            "PVC para esgoto · 100 mm.",
+            "INHI → contexto de esgoto → caderno → família TUBO."
+          ],
+          "speech_anchor": "Agora podemos percorrer o exemplo inteiro sem saltar operações. A descrição orienta escolhas em opções do grafo; o par caderno e família define o contexto dos atributos; a família é expandida; e a consulta produz candida",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide22 / Tela eFala;deck.json:id=22"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        }
+      ]
+    },
+    {
+      "id": "A20",
+      "topic": "Trace e primeiro descarte de alvos",
+      "article_locator": "StagedPipeline106;Conclusion269",
+      "slide_ids": [
+        38
+      ],
+      "status": "COVERED_WITH_IMPLEMENTATION_LIMIT",
+      "origin": "PUBLISHED_AUDITABILITY_PLUS_CODE_LIMIT",
+      "reason": "Saídas auditáveis não são raciocínio interno; diagrama hipotético; registro deconsulta porramo conserva última expansão.",
+      "destinations": [
+        {
+          "slide": 38,
+          "title": "O trace ajuda a localizar onde o alvo se perde",
+          "screen_anchors": [
+            "Rótulos escolhidos · atributos · candidatos · seleção.",
+            "Procurar o primeiro descarte de todas as alternativas compatíveis."
+          ],
+          "speech_anchor": "O método preserva hipóteses intermediárias, atributos, candidatos e serviços selecionados. Podemos confrontar esse percurso com as alternativas da referência e procurar o primeiro estágio em que nenhuma opção compatível ",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide38 / Tela eFala;deck.json:id=38"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        }
+      ]
+    },
+    {
+      "id": "A21",
+      "topic": "Comparador: indexação descrição/metadados",
+      "article_locator": "ComparedMethods;129–133",
+      "slide_ids": [
+        23
+      ],
+      "status": "COVERED",
+      "origin": "PUBLISHED_BASELINE",
+      "reason": "Grafo é origem offline; comparar não significa baseline sem dados técnicos.",
+      "destinations": [
+        {
+          "slide": 23,
+          "title": "O comparador indexa descrições e metadados",
+          "screen_anchors": [
+            "Um serviço SINAPI → um documento indexado.",
+            "Descrição oficial → representação textual para busca."
+          ],
+          "speech_anchor": "O comparador não é uma busca sem informação técnica. Na indexação offline, cada serviço vira um documento: sua descrição oficial é o texto de busca, e os campos do catálogo ficam como metadados para o modelo na seleção f",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide23 / Tela eFala;deck.json:id=23"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        }
+      ]
+    },
+    {
+      "id": "A22",
+      "topic": "Comparador: dense/sparse e modelos declarados",
+      "article_locator": "ComparedMethods;133–135",
+      "slide_ids": [
+        24,
+        25,
+        26,
+        45
+      ],
+      "status": "COVERED_WITH_ADDITIONAL_THEORY",
+      "origin": "PUBLISHED_BASELINE_PLUS_THEORY_CODE",
+      "reason": "Qwen0.6b/cosseno eBM25/FastEmbed; fórmulas e exemplos são explicação adicional, não resultados publicados.",
+      "destinations": [
+        {
+          "slide": 24,
+          "title": "Texto, embeddings e similaridade",
+          "screen_anchors": [
+            "Embedding: representação numérica do texto produzida pelo codificador [Qwen3-Embedding].",
+            "No comparador: qwen3-embedding:0.6b e similaridade de cosseno."
+          ],
+          "speech_anchor": "Um embedding é uma representação numérica produzida pelo codificador a partir do texto [Qwen3-Embedding]. No comparador, usamos qwen3-embedding:0.6b para representar a entrada e as descrições dos serviços. A similaridade",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide24 / Tela eFala;deck.json:id=24"
+        },
+        {
+          "slide": 25,
+          "title": "Busca lexical: dos termos aos pesos",
+          "screen_anchors": [
+            "Termos preparados → índices e pesos de ocorrências [FastEmbed 0.8.0].",
+            "Parcela documental: w = f(a + 1) / [f + a(1 − b + bL/L₀)] [FastEmbed 0.8.0]."
+          ],
+          "speech_anchor": "Na dependência FastEmbed 0.8.0 inspecionada, o texto é preparado em termos, cujos índices são calculados por uma função de hash; o documento associa cada índice a um peso de ocorrências [FastEmbed 0.8.0]. Para explicar a",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide25 / Tela eFala;deck.json:id=25"
+        },
+        {
+          "slide": 26,
+          "title": "Combinar posições, depois desambiguar",
+          "screen_anchors": [
+            "Lista densa + lista lexical → fusão RRF → candidatos.",
+            "RRF soma contribuições inversamente relacionadas à posição em cada lista [Cormack et al., 2009]."
+          ],
+          "speech_anchor": "A fusão por posições recíprocas, ou RRF, soma contribuições que diminuem quando um item aparece mais abaixo em cada ordenação [Cormack et al., 2009]. Esse procedimento usa posições, não exige somar pontuações brutas de e",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide26 / Tela eFala;deck.json:id=26"
+        },
+        {
+          "slide": 45,
+          "title": "Referências: recuperação e código",
+          "screen_anchors": [
+            "ZHANG, Yanzhao; LI, Mingxin; LONG, Dingkun; ZHANG, Xin; LIN, Huan; YANG, Baosong; XIE, Pengjun; YANG, An; LIU, Dayiheng; LIN, Junyang; HUANG, Fei; ZHOU, Jingren. Qwen3 Embedding: Advancing Text Embedding and Reranking Through Foundation Models. [arXiv:2506.05176v1](https://arxiv.org/abs/2506.05176v1), 2025. Versão v1 consultada; o registro informa versão posterior.",
+            "QDRANT. [fastembed/sparse/bm25.py](https://github.com/qdrant/fastembed/blob/v0.8.0/fastembed/sparse/bm25.py). FastEmbed, tag v0.8.0, s.d. Código-fonte versionado; não é prova do ambiente histórico completo."
+          ],
+          "speech_anchor": "Estas são as referências de recuperação, das dependências técnicas e dos materiais autorais do estudo. As versões de Qwen e FastEmbed identificam o material consultado; não substituem o registro do ambiente histórico dos",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide45 / Tela eFala;deck.json:id=45"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        }
+      ]
+    },
+    {
+      "id": "A23",
+      "topic": "Mesmas entradas/universo/k/K, mas estratégias completas",
+      "article_locator": "Experiments114;ComparedMethods129–142",
+      "slide_ids": [
+        23,
+        29,
+        39
+      ],
+      "status": "COVERED_WITH_IMPLEMENTATION_QUALIFICATION",
+      "origin": "PUBLISHED_COMPARISON_QUALIFIED_BY_CODE",
+      "reason": "Núcleo de instruções comum, pós-controles diferentes; não ablação causal da ontologia.",
+      "destinations": [
+        {
+          "slide": 23,
+          "title": "O comparador indexa descrições e metadados",
+          "screen_anchors": [
+            "Um serviço SINAPI → um documento indexado.",
+            "Descrição oficial → representação textual para busca."
+          ],
+          "speech_anchor": "O comparador não é uma busca sem informação técnica. Na indexação offline, cada serviço vira um documento: sua descrição oficial é o texto de busca, e os campos do catálogo ficam como metadados para o modelo na seleção f",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide23 / Tela eFala;deck.json:id=23"
+        },
+        {
+          "slide": 29,
+          "title": "O protocolo distingue k de K",
+          "screen_anchors": [
+            "2 estratégias × 2 modelos × 3 limites de candidatos.",
+            "GPT-5.4 nano · Gemini 3.1 Flash Lite."
+          ],
+          "speech_anchor": "Comparamos as duas estratégias com GPT-5.4 nano e Gemini 3.1 Flash Lite, usando limites de cinco, dez e quinze candidatos. O k minúsculo limita a lista oferecida à decisão; o K maiúsculo limita a resposta final a três se",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide29 / Tela eFala;deck.json:id=29"
+        },
+        {
+          "slide": 39,
+          "title": "O que esta avaliação não demonstra",
+          "screen_anchors": [
+            "Duas classes de instalações e três projetos.",
+            "Referência assistida, sem segunda anotação independente documentada."
+          ],
+          "speech_anchor": "O alcance está limitado ao recorte representado e às descrições dos três projetos. A referência depende da conferência do autor e admite alternativas quando faltam distinções técnicas. Não avaliamos aqui um orçamento com",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide39 / Tela eFala;deck.json:id=39"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        }
+      ]
+    },
+    {
+      "id": "A24",
+      "topic": "Origem dos três projetos e7→813→683→354/332",
+      "article_locator": "Dataset;116–118",
+      "slide_ids": [
+        27
+      ],
+      "status": "COVERED",
+      "origin": "PUBLISHED_DATASET",
+      "reason": "Três projetos, sete fontes, duplicatas exatas consolidadas com proveniência;354entradas/332códigos.",
+      "destinations": [
+        {
+          "slide": 27,
+          "title": "Das planilhas ao benchmark",
+          "screen_anchors": [
+            "UBS Porte I · Creche Pré-Escola Tipo 1 · CEU da Cultura — Núcleo Básico.",
+            "7 fontes de planilhas → 813 descrições extraídas."
+          ],
+          "speech_anchor": "O conjunto foi formado a partir de três projetos públicos: uma UBS Porte I, uma creche pré-escola Tipo 1 e um CEU da Cultura. Sete fontes de planilhas produziram 813 descrições; a consolidação de duplicatas exatas, prese",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide27 / Tela eFala;deck.json:id=27"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        }
+      ]
+    },
+    {
+      "id": "A25",
+      "topic": "Exclusões e universo de referência não vazia",
+      "article_locator": "Dataset;118",
+      "slide_ids": [
+        27,
+        37,
+        39
+      ],
+      "status": "COVERED",
+      "origin": "PUBLISHED_SELECTION_LIMIT",
+      "reason": "Fora do recorte,genéricas,administrativas,insuficientes/incompatíveis excluídas; não mede rejeição fora do benchmark.",
+      "destinations": [
+        {
+          "slide": 27,
+          "title": "Das planilhas ao benchmark",
+          "screen_anchors": [
+            "UBS Porte I · Creche Pré-Escola Tipo 1 · CEU da Cultura — Núcleo Básico.",
+            "7 fontes de planilhas → 813 descrições extraídas."
+          ],
+          "speech_anchor": "O conjunto foi formado a partir de três projetos públicos: uma UBS Porte I, uma creche pré-escola Tipo 1 e um CEU da Cultura. Sete fontes de planilhas produziram 813 descrições; a consolidação de duplicatas exatas, prese",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide27 / Tela eFala;deck.json:id=27"
+        },
+        {
+          "slide": 37,
+          "title": "Menos saídas vazias não significa rejeição correta",
+          "screen_anchors": [
+            "Sem resposta final · k = 5 → 10 → 15.",
+            "Proposta/GPT: 27 → 23 → 24; proposta/Gemini: 7 → 5 → 6."
+          ],
+          "speech_anchor": "Os registros mostram menos descrições sem código final na proposta em todas as condições comparadas. O artigo explicita as três contagens da proposta e os extremos do comparador; os valores intermediários do comparador a",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide37 / Tela eFala;deck.json:id=37"
+        },
+        {
+          "slide": 39,
+          "title": "O que esta avaliação não demonstra",
+          "screen_anchors": [
+            "Duas classes de instalações e três projetos.",
+            "Referência assistida, sem segunda anotação independente documentada."
+          ],
+          "speech_anchor": "O alcance está limitado ao recorte representado e às descrições dos três projetos. A referência depende da conferência do autor e admite alternativas quando faltam distinções técnicas. Não avaliamos aqui um orçamento com",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide39 / Tela eFala;deck.json:id=39"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        }
+      ]
+    },
+    {
+      "id": "A26",
+      "topic": "Curadoria e sugestões como auxílio, não gold automático",
+      "article_locator": "Dataset;120",
+      "slide_ids": [
+        28,
+        39
+      ],
+      "status": "COVERED_WITH_AUTHOR_DETAIL",
+      "origin": "PUBLISHED_ANNOTATION_PLUS_AUTHOR_CONTEXT",
+      "reason": "Conferência pelo autor/engenheiro civil e documentos+grafo vêm de esclarecimento autoral; sem segundoanotador documentado.",
+      "destinations": [
+        {
+          "slide": 28,
+          "title": "A referência é um conjunto de códigos aceitáveis",
+          "screen_anchors": [
+            "Sugestões automáticas → conferência do autor, engenheiro civil.",
+            "Consulta ao grafo e aos documentos SINAPI."
+          ],
+          "speech_anchor": "Aqui, referência anotada significa o conjunto de respostas que usamos para conferir uma descrição, não o catálogo SINAPI inteiro. A anotação teve sugestões automáticas, mas os códigos aceitos foram conferidos por mim, en",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide28 / Tela eFala;deck.json:id=28"
+        },
+        {
+          "slide": 39,
+          "title": "O que esta avaliação não demonstra",
+          "screen_anchors": [
+            "Duas classes de instalações e três projetos.",
+            "Referência assistida, sem segunda anotação independente documentada."
+          ],
+          "speech_anchor": "O alcance está limitado ao recorte representado e às descrições dos três projetos. A referência depende da conferência do autor e admite alternativas quando faltam distinções técnicas. Não avaliamos aqui um orçamento com",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide39 / Tela eFala;deck.json:id=39"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        }
+      ]
+    },
+    {
+      "id": "A27",
+      "topic": "Múltiplos caminhos/códigos aceitáveis",
+      "article_locator": "Dataset;120–122",
+      "slide_ids": [
+        6,
+        28,
+        30,
+        35
+      ],
+      "status": "COVERED",
+      "origin": "PUBLISHED_GOLD_POLICY",
+      "reason": "Referência preserva alternativas; Hit mede presença de ao menos um código aceitável.",
+      "destinations": [
+        {
+          "slide": 6,
+          "title": "Da descrição a entidades de um catálogo",
+          "screen_anchors": [
+            "Vinculação de entidades: associar uma menção textual a uma entidade de referência [Sevgili et al., 2022].",
+            "Entrada: descrição do projeto."
+          ],
+          "speech_anchor": "Em vinculação de entidades, uma expressão textual é associada a uma entidade de uma base de referência [Sevgili et al., 2022]. Aqui, a entidade de destino é um serviço SINAPI, não apenas uma categoria como tubulação. A d",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide06 / Tela eFala;deck.json:id=6"
+        },
+        {
+          "slide": 28,
+          "title": "A referência é um conjunto de códigos aceitáveis",
+          "screen_anchors": [
+            "Sugestões automáticas → conferência do autor, engenheiro civil.",
+            "Consulta ao grafo e aos documentos SINAPI."
+          ],
+          "speech_anchor": "Aqui, referência anotada significa o conjunto de respostas que usamos para conferir uma descrição, não o catálogo SINAPI inteiro. A anotação teve sugestões automáticas, mas os códigos aceitos foram conferidos por mim, en",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide28 / Tela eFala;deck.json:id=28"
+        },
+        {
+          "slide": 30,
+          "title": "Recuperar um alvo não é o mesmo que selecioná-lo",
+          "screen_anchors": [
+            "Candidate Recall@k: ao menos um código aceitável entre os candidatos.",
+            "Hit@3: ao menos um código aceitável entre as até três saídas finais."
+          ],
+          "speech_anchor": "As duas métricas observam momentos diferentes. Candidate Recall@k registra se a lista candidata contém pelo menos um alvo da referência; Hit@3 verifica essa presença na seleção final. No exemplo didático, a referência é ",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide30 / Tela eFala;deck.json:id=30"
+        },
+        {
+          "slide": 35,
+          "title": "Atributos: medida e subconjuntos diferentes",
+          "screen_anchors": [
+            "F1 de atributos: 91,32% · n = 348.",
+            "Referência com ao menos um atributo; média de F1 por descrição."
+          ],
+          "speech_anchor": "O F1 de atributos é calculado por descrição e depois recebe média entre os casos elegíveis. Os 91,32% consideram 348 descrições com atributos na referência. Neste diagnóstico, top-1 designa a primeira opção de componente",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide35 / Tela eFala;deck.json:id=35"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        }
+      ]
+    },
+    {
+      "id": "A28",
+      "topic": "2estratégias×2modelos×3k;K3;temperatura0",
+      "article_locator": "Configuration;140–146",
+      "slide_ids": [
+        29
+      ],
+      "status": "COVERED",
+      "origin": "PUBLISHED_CONFIGURATION",
+      "reason": "Modelos e limites explícitos;temperatura0não é garantia de correção. IDs técnicos completos localizados no artigo/código, sem acrescentar preço.",
+      "destinations": [
+        {
+          "slide": 29,
+          "title": "O protocolo distingue k de K",
+          "screen_anchors": [
+            "2 estratégias × 2 modelos × 3 limites de candidatos.",
+            "GPT-5.4 nano · Gemini 3.1 Flash Lite."
+          ],
+          "speech_anchor": "Comparamos as duas estratégias com GPT-5.4 nano e Gemini 3.1 Flash Lite, usando limites de cinco, dez e quinze candidatos. O k minúsculo limita a lista oferecida à decisão; o K maiúsculo limita a resposta final a três se",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide29 / Tela eFala;deck.json:id=29"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        }
+      ]
+    },
+    {
+      "id": "A29",
+      "topic": "Reúso pré-recuperação entrek e caminho completo",
+      "article_locator": "Configuration;142",
+      "slide_ids": [
+        29,
+        36
+      ],
+      "status": "COVERED",
+      "origin": "PUBLISHED_EXECUTION_PROTOCOL",
+      "reason": "Etapas independentes dek são reaproveitadas; contadores por condição não autorizam somar trabalho compartilhado repetidamente.",
+      "destinations": [
+        {
+          "slide": 29,
+          "title": "O protocolo distingue k de K",
+          "screen_anchors": [
+            "2 estratégias × 2 modelos × 3 limites de candidatos.",
+            "GPT-5.4 nano · Gemini 3.1 Flash Lite."
+          ],
+          "speech_anchor": "Comparamos as duas estratégias com GPT-5.4 nano e Gemini 3.1 Flash Lite, usando limites de cinco, dez e quinze candidatos. O k minúsculo limita a lista oferecida à decisão; o K maiúsculo limita a resposta final a três se",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide29 / Tela eFala;deck.json:id=29"
+        },
+        {
+          "slide": 36,
+          "title": "Mais chamadas e tokens no caminho completo",
+          "screen_anchors": [
+            "Comparador: uma chamada de LLM por descrição.",
+            "Proposta: médias de 6,31 chamadas com GPT e 6,35 com Gemini."
+          ],
+          "speech_anchor": "A proposta usa várias decisões de modelo antes da seleção final, enquanto o comparador usa uma chamada por descrição. As médias atribuídas ao caminho completo foram 6,31 chamadas com GPT e 6,35 com Gemini. Nas seis condi",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide36 / Tela eFala;deck.json:id=36"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/results.json",
+          "sha256": "341df51c713987c1687b6c8395429782971451af9668d652413962b9b70cdd76"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/SlideBodyMore.tsx",
+          "sha256": "6f3d95a3139b3db6eacd7882f8e51f2fa8b06ffb5824c6c5ea7321a8f9063185"
+        }
+      ]
+    },
+    {
+      "id": "A30",
+      "topic": "JSON quando suportado e classes de falha não resolvida",
+      "article_locator": "Configuration;144",
+      "slide_ids": [
+        21,
+        29
+      ],
+      "status": "PARTIAL",
+      "origin": "PUBLISHED_FAILURE_PROTOCOL_QUALIFIED_BY_CODE",
+      "reason": "Saídas vazias/nãoresolvidas contam comoerro está explícito, mas notas não enumeram JSONinválido,resposta indisponível/rótulo intermediário inválido ou distinção de suporte porprovedor. A parte de código fora da lista deve permanecer qualificada pela implementação, não repetida como controle garantido.",
+      "destinations": [
+        {
+          "slide": 21,
+          "title": "Selecionar da lista: instrução e verificação",
+          "screen_anchors": [
+            "Até k candidatos + descrição + metadados → modelo.",
+            "Pedido: copiar até K = 3 serviços da lista, ou devolver vazio."
+          ],
+          "speech_anchor": "Na desambiguação, o modelo recebe a descrição e a lista de candidatos com seus metadados. A instrução pede copiar até três códigos e descrições dessa lista, ou retornar vazio. Na implementação da proposta, a recepção lim",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide21 / Tela eFala;deck.json:id=21"
+        },
+        {
+          "slide": 29,
+          "title": "O protocolo distingue k de K",
+          "screen_anchors": [
+            "2 estratégias × 2 modelos × 3 limites de candidatos.",
+            "GPT-5.4 nano · Gemini 3.1 Flash Lite."
+          ],
+          "speech_anchor": "Comparamos as duas estratégias com GPT-5.4 nano e Gemini 3.1 Flash Lite, usando limites de cinco, dez e quinze candidatos. O k minúsculo limita a lista oferecida à decisão; o K maiúsculo limita a resposta final a três se",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide29 / Tela eFala;deck.json:id=29"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        }
+      ]
+    },
+    {
+      "id": "A31",
+      "topic": "Disponibilidade do código/artefatos/dados curados",
+      "article_locator": "Configuration146",
+      "slide_ids": [
+        45
+      ],
+      "status": "COVERED",
+      "origin": "PUBLISHED_AVAILABILITY",
+      "reason": "Link do repositório do artigo e autoria do código presentes; disponibilidade não vira execução reproduzida.",
+      "destinations": [
+        {
+          "slide": 45,
+          "title": "Referências: recuperação e código",
+          "screen_anchors": [
+            "ZHANG, Yanzhao; LI, Mingxin; LONG, Dingkun; ZHANG, Xin; LIN, Huan; YANG, Baosong; XIE, Pengjun; YANG, An; LIU, Dayiheng; LIN, Junyang; HUANG, Fei; ZHOU, Jingren. Qwen3 Embedding: Advancing Text Embedding and Reranking Through Foundation Models. [arXiv:2506.05176v1](https://arxiv.org/abs/2506.05176v1), 2025. Versão v1 consultada; o registro informa versão posterior.",
+            "QDRANT. [fastembed/sparse/bm25.py](https://github.com/qdrant/fastembed/blob/v0.8.0/fastembed/sparse/bm25.py). FastEmbed, tag v0.8.0, s.d. Código-fonte versionado; não é prova do ambiente histórico completo."
+          ],
+          "speech_anchor": "Estas são as referências de recuperação, das dependências técnicas e dos materiais autorais do estudo. As versões de Qwen e FastEmbed identificam o material consultado; não substituem o registro do ambiente histórico dos",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide45 / Tela eFala;deck.json:id=45"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        }
+      ]
+    },
+    {
+      "id": "A32",
+      "topic": "Normalização textual antes de comparar métricas",
+      "article_locator": "EvaluationMetrics151",
+      "slide_ids": [
+        29,
+        31,
+        34,
+        35
+      ],
+      "status": "NOT_EXPLICIT",
+      "origin": "PUBLISHED_EVALUATION_PROCEDURE",
+      "reason": "Falas atuais não dizem maiúsculas,remoção de diacríticos,colapso de espaços e remoção de espaços internos dos valores de atributo. Código metrics.py18–32 confirma a operação; falta destino oral explícito.",
+      "destinations": [
+        {
+          "slide": 29,
+          "title": "O protocolo distingue k de K",
+          "screen_anchors": [
+            "2 estratégias × 2 modelos × 3 limites de candidatos.",
+            "GPT-5.4 nano · Gemini 3.1 Flash Lite."
+          ],
+          "speech_anchor": "Comparamos as duas estratégias com GPT-5.4 nano e Gemini 3.1 Flash Lite, usando limites de cinco, dez e quinze candidatos. O k minúsculo limita a lista oferecida à decisão; o K maiúsculo limita a resposta final a três se",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide29 / Tela eFala;deck.json:id=29"
+        },
+        {
+          "slide": 31,
+          "title": "Precisão, revocação e F1 medem conjuntos de decisões",
+          "screen_anchors": [
+            "Precisão = acertos previstos / total previsto; revocação = acertos previstos / total esperado [Manning et al., 2008].",
+            "F1 = 2 × precisão × revocação / (precisão + revocação) [Manning et al., 2008]."
+          ],
+          "speech_anchor": "Precisão mede a fração aceitável do que foi previsto, enquanto revocação mede a fração recuperada do conjunto esperado [Manning et al., 2008]. F1 combina as duas pela média harmônica, que é duas vezes seu produto dividid",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide31 / Tela eFala;deck.json:id=31"
+        },
+        {
+          "slide": 34,
+          "title": "Diagnóstico das decisões de roteamento",
+          "screen_anchors": [
+            "Gemini · k = 15 · n = 354.",
+            "Classe SINAPI: F1 = 99,72%."
+          ],
+          "speech_anchor": "Na configuração destacada, a classe teve F1 de 99,72%; os Hits de grupo funcional, documentação e componente foram 98,87%, 97,74% e 98,31%. O F1 da classe avalia a lista produzida e não deve ser chamado de acerto da prim",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide34 / Tela eFala;deck.json:id=34"
+        },
+        {
+          "slide": 35,
+          "title": "Atributos: medida e subconjuntos diferentes",
+          "screen_anchors": [
+            "F1 de atributos: 91,32% · n = 348.",
+            "Referência com ao menos um atributo; média de F1 por descrição."
+          ],
+          "speech_anchor": "O F1 de atributos é calculado por descrição e depois recebe média entre os casos elegíveis. Os 91,32% consideram 348 descrições com atributos na referência. Neste diagnóstico, top-1 designa a primeira opção de componente",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide35 / Tela eFala;deck.json:id=35"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        }
+      ]
+    },
+    {
+      "id": "A33",
+      "topic": "Hit@3:interseção/vazios/erros eK3",
+      "article_locator": "EvaluationMetrics153",
+      "slide_ids": [
+        30,
+        31,
+        32
+      ],
+      "status": "COVERED",
+      "origin": "PUBLISHED_METRIC",
+      "reason": "Exemplo distingue um acerto entre saídas de todas aceitáveis; vazios sãoerros no universo comgold não vazio.",
+      "destinations": [
+        {
+          "slide": 30,
+          "title": "Recuperar um alvo não é o mesmo que selecioná-lo",
+          "screen_anchors": [
+            "Candidate Recall@k: ao menos um código aceitável entre os candidatos.",
+            "Hit@3: ao menos um código aceitável entre as até três saídas finais."
+          ],
+          "speech_anchor": "As duas métricas observam momentos diferentes. Candidate Recall@k registra se a lista candidata contém pelo menos um alvo da referência; Hit@3 verifica essa presença na seleção final. No exemplo didático, a referência é ",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide30 / Tela eFala;deck.json:id=30"
+        },
+        {
+          "slide": 31,
+          "title": "Precisão, revocação e F1 medem conjuntos de decisões",
+          "screen_anchors": [
+            "Precisão = acertos previstos / total previsto; revocação = acertos previstos / total esperado [Manning et al., 2008].",
+            "F1 = 2 × precisão × revocação / (precisão + revocação) [Manning et al., 2008]."
+          ],
+          "speech_anchor": "Precisão mede a fração aceitável do que foi previsto, enquanto revocação mede a fração recuperada do conjunto esperado [Manning et al., 2008]. F1 combina as duas pela média harmônica, que é duas vezes seu produto dividid",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide31 / Tela eFala;deck.json:id=31"
+        },
+        {
+          "slide": 32,
+          "title": "Hit@3 maior nos seis pares observados",
+          "screen_anchors": [
+            "N = 354 descrições por condição · mesma escala de 0 a 100%.",
+            "Proposta com grafo × comparador híbrido."
+          ],
+          "speech_anchor": "A proposta apresentou Hit@3 maior nos seis pares de modelo e limite de candidatos avaliados. Na condição Gemini com k igual a quinze, foram 342 descrições com acerto, contra 292 no comparador: 96,61% e 82,49%, uma difere",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide32 / Tela eFala;deck.json:id=32"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/results.json",
+          "sha256": "341df51c713987c1687b6c8395429782971451af9668d652413962b9b70cdd76"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/SlideBodyMore.tsx",
+          "sha256": "6f3d95a3139b3db6eacd7882f8e51f2fa8b06ffb5824c6c5ea7321a8f9063185"
+        }
+      ]
+    },
+    {
+      "id": "A34",
+      "topic": "CandidateRecall@k: ao menos um alvo",
+      "article_locator": "EvaluationMetrics155",
+      "slide_ids": [
+        30,
+        33
+      ],
+      "status": "COVERED",
+      "origin": "PUBLISHED_METRIC",
+      "reason": "Presença nos candidatos, não recuperação de todos os códigos; separa recuperação/seleção com fronteira de pertencimento.",
+      "destinations": [
+        {
+          "slide": 30,
+          "title": "Recuperar um alvo não é o mesmo que selecioná-lo",
+          "screen_anchors": [
+            "Candidate Recall@k: ao menos um código aceitável entre os candidatos.",
+            "Hit@3: ao menos um código aceitável entre as até três saídas finais."
+          ],
+          "speech_anchor": "As duas métricas observam momentos diferentes. Candidate Recall@k registra se a lista candidata contém pelo menos um alvo da referência; Hit@3 verifica essa presença na seleção final. No exemplo didático, a referência é ",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide30 / Tela eFala;deck.json:id=30"
+        },
+        {
+          "slide": 33,
+          "title": "Alvos disponíveis na lista candidata",
+          "screen_anchors": [
+            "Candidate Recall@k nos mesmos seis pares e 354 casos.",
+            "Gemini · k = 15: 97,46% × 83,05%."
+          ],
+          "speech_anchor": "A tabela de recuperação pergunta se um código aceitável estava disponível antes da seleção final. Com Gemini e k igual a quinze, isso ocorreu em 345 descrições na proposta, ou 97,46%, contra 294, ou 83,05%, no comparador",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide33 / Tela eFala;deck.json:id=33"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/results.json",
+          "sha256": "341df51c713987c1687b6c8395429782971451af9668d652413962b9b70cdd76"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/SlideBodyMore.tsx",
+          "sha256": "6f3d95a3139b3db6eacd7882f8e51f2fa8b06ffb5824c6c5ea7321a8f9063185"
+        }
+      ]
+    },
+    {
+      "id": "A35",
+      "topic": "Métricas por etapa eF1 de atributos",
+      "article_locator": "EvaluationMetrics157",
+      "slide_ids": [
+        31,
+        34,
+        35
+      ],
+      "status": "COVERED_WITH_EVALUATOR_DETAIL",
+      "origin": "PUBLISHED_STAGE_METRICS_PLUS_CODE",
+      "reason": "F1/Hit antes dos resultados; média deF1por descrição e zero-denominador detalham o avaliador, não nova métrica publicada.",
+      "destinations": [
+        {
+          "slide": 31,
+          "title": "Precisão, revocação e F1 medem conjuntos de decisões",
+          "screen_anchors": [
+            "Precisão = acertos previstos / total previsto; revocação = acertos previstos / total esperado [Manning et al., 2008].",
+            "F1 = 2 × precisão × revocação / (precisão + revocação) [Manning et al., 2008]."
+          ],
+          "speech_anchor": "Precisão mede a fração aceitável do que foi previsto, enquanto revocação mede a fração recuperada do conjunto esperado [Manning et al., 2008]. F1 combina as duas pela média harmônica, que é duas vezes seu produto dividid",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide31 / Tela eFala;deck.json:id=31"
+        },
+        {
+          "slide": 34,
+          "title": "Diagnóstico das decisões de roteamento",
+          "screen_anchors": [
+            "Gemini · k = 15 · n = 354.",
+            "Classe SINAPI: F1 = 99,72%."
+          ],
+          "speech_anchor": "Na configuração destacada, a classe teve F1 de 99,72%; os Hits de grupo funcional, documentação e componente foram 98,87%, 97,74% e 98,31%. O F1 da classe avalia a lista produzida e não deve ser chamado de acerto da prim",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide34 / Tela eFala;deck.json:id=34"
+        },
+        {
+          "slide": 35,
+          "title": "Atributos: medida e subconjuntos diferentes",
+          "screen_anchors": [
+            "F1 de atributos: 91,32% · n = 348.",
+            "Referência com ao menos um atributo; média de F1 por descrição."
+          ],
+          "speech_anchor": "O F1 de atributos é calculado por descrição e depois recebe média entre os casos elegíveis. Os 91,32% consideram 348 descrições com atributos na referência. Neste diagnóstico, top-1 designa a primeira opção de componente",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide35 / Tela eFala;deck.json:id=35"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        }
+      ]
+    },
+    {
+      "id": "A36",
+      "topic": "Diagnósticos operacionais adicionais coletados",
+      "article_locator": "EvaluationMetrics159;Configuration140",
+      "slide_ids": [
+        29,
+        36,
+        37,
+        38
+      ],
+      "status": "PARTIAL_OPTIONAL_DETAIL",
+      "origin": "PUBLISHED_DIAGNOSTIC_FIELDS",
+      "reason": "Chamadas/tokens/vazios/trace cobertos. Lista completa de campos(tamanho de candidatos,taxas de resolução/recuperação,tempo) não é enumerada; não inventar resultados para campos apenas mencionados como diagnósticos.",
+      "destinations": [
+        {
+          "slide": 29,
+          "title": "O protocolo distingue k de K",
+          "screen_anchors": [
+            "2 estratégias × 2 modelos × 3 limites de candidatos.",
+            "GPT-5.4 nano · Gemini 3.1 Flash Lite."
+          ],
+          "speech_anchor": "Comparamos as duas estratégias com GPT-5.4 nano e Gemini 3.1 Flash Lite, usando limites de cinco, dez e quinze candidatos. O k minúsculo limita a lista oferecida à decisão; o K maiúsculo limita a resposta final a três se",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide29 / Tela eFala;deck.json:id=29"
+        },
+        {
+          "slide": 36,
+          "title": "Mais chamadas e tokens no caminho completo",
+          "screen_anchors": [
+            "Comparador: uma chamada de LLM por descrição.",
+            "Proposta: médias de 6,31 chamadas com GPT e 6,35 com Gemini."
+          ],
+          "speech_anchor": "A proposta usa várias decisões de modelo antes da seleção final, enquanto o comparador usa uma chamada por descrição. As médias atribuídas ao caminho completo foram 6,31 chamadas com GPT e 6,35 com Gemini. Nas seis condi",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide36 / Tela eFala;deck.json:id=36"
+        },
+        {
+          "slide": 37,
+          "title": "Menos saídas vazias não significa rejeição correta",
+          "screen_anchors": [
+            "Sem resposta final · k = 5 → 10 → 15.",
+            "Proposta/GPT: 27 → 23 → 24; proposta/Gemini: 7 → 5 → 6."
+          ],
+          "speech_anchor": "Os registros mostram menos descrições sem código final na proposta em todas as condições comparadas. O artigo explicita as três contagens da proposta e os extremos do comparador; os valores intermediários do comparador a",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide37 / Tela eFala;deck.json:id=37"
+        },
+        {
+          "slide": 38,
+          "title": "O trace ajuda a localizar onde o alvo se perde",
+          "screen_anchors": [
+            "Rótulos escolhidos · atributos · candidatos · seleção.",
+            "Procurar o primeiro descarte de todas as alternativas compatíveis."
+          ],
+          "speech_anchor": "O método preserva hipóteses intermediárias, atributos, candidatos e serviços selecionados. Podemos confrontar esse percurso com as alternativas da referência e procurar o primeiro estágio em que nenhuma opção compatível ",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide38 / Tela eFala;deck.json:id=38"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/results.json",
+          "sha256": "341df51c713987c1687b6c8395429782971451af9668d652413962b9b70cdd76"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/SlideBodyMore.tsx",
+          "sha256": "6f3d95a3139b3db6eacd7882f8e51f2fa8b06ffb5824c6c5ea7321a8f9063185"
+        }
+      ]
+    },
+    {
+      "id": "A37",
+      "topic": "Tabela1: todos6paresHit/Recall/deltas",
+      "article_locator": "Table1;171–190",
+      "slide_ids": [
+        32,
+        33,
+        36
+      ],
+      "status": "COVERED",
+      "origin": "PUBLISHED_RESULTS",
+      "reason": "Hit/Recall6linhas emresults.json/gráficos; seis deltas também aparecem na tabela36. Mesmos354por condição, escala0–100.",
+      "destinations": [
+        {
+          "slide": 32,
+          "title": "Hit@3 maior nos seis pares observados",
+          "screen_anchors": [
+            "N = 354 descrições por condição · mesma escala de 0 a 100%.",
+            "Proposta com grafo × comparador híbrido."
+          ],
+          "speech_anchor": "A proposta apresentou Hit@3 maior nos seis pares de modelo e limite de candidatos avaliados. Na condição Gemini com k igual a quinze, foram 342 descrições com acerto, contra 292 no comparador: 96,61% e 82,49%, uma difere",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide32 / Tela eFala;deck.json:id=32"
+        },
+        {
+          "slide": 33,
+          "title": "Alvos disponíveis na lista candidata",
+          "screen_anchors": [
+            "Candidate Recall@k nos mesmos seis pares e 354 casos.",
+            "Gemini · k = 15: 97,46% × 83,05%."
+          ],
+          "speech_anchor": "A tabela de recuperação pergunta se um código aceitável estava disponível antes da seleção final. Com Gemini e k igual a quinze, isso ocorreu em 345 descrições na proposta, ou 97,46%, contra 294, ou 83,05%, no comparador",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide33 / Tela eFala;deck.json:id=33"
+        },
+        {
+          "slide": 36,
+          "title": "Mais chamadas e tokens no caminho completo",
+          "screen_anchors": [
+            "Comparador: uma chamada de LLM por descrição.",
+            "Proposta: médias de 6,31 chamadas com GPT e 6,35 com Gemini."
+          ],
+          "speech_anchor": "A proposta usa várias decisões de modelo antes da seleção final, enquanto o comparador usa uma chamada por descrição. As médias atribuídas ao caminho completo foram 6,31 chamadas com GPT e 6,35 com Gemini. Nas seis condi",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide36 / Tela eFala;deck.json:id=36"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/results.json",
+          "sha256": "341df51c713987c1687b6c8395429782971451af9668d652413962b9b70cdd76"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/SlideBodyMore.tsx",
+          "sha256": "6f3d95a3139b3db6eacd7882f8e51f2fa8b06ffb5824c6c5ea7321a8f9063185"
+        }
+      ]
+    },
+    {
+      "id": "A38",
+      "topic": "Discussão daTabela1: maiorganho, k e poucos erros finais",
+      "article_locator": "Results192",
+      "slide_ids": [
+        32,
+        33,
+        38
+      ],
+      "status": "COVERED_WITH_CAUSAL_LIMIT",
+      "origin": "PUBLISHED_INTERPRETATION_QUALIFIED",
+      "reason": "MaiorHit≠maiorganho; baseline melhora comk; diferença345recuperados/342acertos é diagnóstico, não prova de causa interna.",
+      "destinations": [
+        {
+          "slide": 32,
+          "title": "Hit@3 maior nos seis pares observados",
+          "screen_anchors": [
+            "N = 354 descrições por condição · mesma escala de 0 a 100%.",
+            "Proposta com grafo × comparador híbrido."
+          ],
+          "speech_anchor": "A proposta apresentou Hit@3 maior nos seis pares de modelo e limite de candidatos avaliados. Na condição Gemini com k igual a quinze, foram 342 descrições com acerto, contra 292 no comparador: 96,61% e 82,49%, uma difere",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide32 / Tela eFala;deck.json:id=32"
+        },
+        {
+          "slide": 33,
+          "title": "Alvos disponíveis na lista candidata",
+          "screen_anchors": [
+            "Candidate Recall@k nos mesmos seis pares e 354 casos.",
+            "Gemini · k = 15: 97,46% × 83,05%."
+          ],
+          "speech_anchor": "A tabela de recuperação pergunta se um código aceitável estava disponível antes da seleção final. Com Gemini e k igual a quinze, isso ocorreu em 345 descrições na proposta, ou 97,46%, contra 294, ou 83,05%, no comparador",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide33 / Tela eFala;deck.json:id=33"
+        },
+        {
+          "slide": 38,
+          "title": "O trace ajuda a localizar onde o alvo se perde",
+          "screen_anchors": [
+            "Rótulos escolhidos · atributos · candidatos · seleção.",
+            "Procurar o primeiro descarte de todas as alternativas compatíveis."
+          ],
+          "speech_anchor": "O método preserva hipóteses intermediárias, atributos, candidatos e serviços selecionados. Podemos confrontar esse percurso com as alternativas da referência e procurar o primeiro estágio em que nenhuma opção compatível ",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide38 / Tela eFala;deck.json:id=38"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/results.json",
+          "sha256": "341df51c713987c1687b6c8395429782971451af9668d652413962b9b70cdd76"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/SlideBodyMore.tsx",
+          "sha256": "6f3d95a3139b3db6eacd7882f8e51f2fa8b06ffb5824c6c5ea7321a8f9063185"
+        }
+      ]
+    },
+    {
+      "id": "A39",
+      "topic": "Tabela2:8linhas/denominadores/configuração",
+      "article_locator": "Table2;197–219",
+      "slide_ids": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "status": "COVERED",
+      "origin": "PUBLISHED_STAGE_RESULTS",
+      "reason": "4roteamentos em34;2atributos em35;Recall/Hit finais em33/32. Gemini k15 e denominadores explícitos.",
+      "destinations": [
+        {
+          "slide": 32,
+          "title": "Hit@3 maior nos seis pares observados",
+          "screen_anchors": [
+            "N = 354 descrições por condição · mesma escala de 0 a 100%.",
+            "Proposta com grafo × comparador híbrido."
+          ],
+          "speech_anchor": "A proposta apresentou Hit@3 maior nos seis pares de modelo e limite de candidatos avaliados. Na condição Gemini com k igual a quinze, foram 342 descrições com acerto, contra 292 no comparador: 96,61% e 82,49%, uma difere",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide32 / Tela eFala;deck.json:id=32"
+        },
+        {
+          "slide": 33,
+          "title": "Alvos disponíveis na lista candidata",
+          "screen_anchors": [
+            "Candidate Recall@k nos mesmos seis pares e 354 casos.",
+            "Gemini · k = 15: 97,46% × 83,05%."
+          ],
+          "speech_anchor": "A tabela de recuperação pergunta se um código aceitável estava disponível antes da seleção final. Com Gemini e k igual a quinze, isso ocorreu em 345 descrições na proposta, ou 97,46%, contra 294, ou 83,05%, no comparador",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide33 / Tela eFala;deck.json:id=33"
+        },
+        {
+          "slide": 34,
+          "title": "Diagnóstico das decisões de roteamento",
+          "screen_anchors": [
+            "Gemini · k = 15 · n = 354.",
+            "Classe SINAPI: F1 = 99,72%."
+          ],
+          "speech_anchor": "Na configuração destacada, a classe teve F1 de 99,72%; os Hits de grupo funcional, documentação e componente foram 98,87%, 97,74% e 98,31%. O F1 da classe avalia a lista produzida e não deve ser chamado de acerto da prim",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide34 / Tela eFala;deck.json:id=34"
+        },
+        {
+          "slide": 35,
+          "title": "Atributos: medida e subconjuntos diferentes",
+          "screen_anchors": [
+            "F1 de atributos: 91,32% · n = 348.",
+            "Referência com ao menos um atributo; média de F1 por descrição."
+          ],
+          "speech_anchor": "O F1 de atributos é calculado por descrição e depois recebe média entre os casos elegíveis. Os 91,32% consideram 348 descrições com atributos na referência. Neste diagnóstico, top-1 designa a primeira opção de componente",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide35 / Tela eFala;deck.json:id=35"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/results.json",
+          "sha256": "341df51c713987c1687b6c8395429782971451af9668d652413962b9b70cdd76"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/SlideBodyMore.tsx",
+          "sha256": "6f3d95a3139b3db6eacd7882f8e51f2fa8b06ffb5824c6c5ea7321a8f9063185"
+        }
+      ]
+    },
+    {
+      "id": "A40",
+      "topic": "n348/n325 e interpretação dos atributos",
+      "article_locator": "Results197,221",
+      "slide_ids": [
+        35
+      ],
+      "status": "COVERED_WITH_EVALUATOR_QUALIFICATION",
+      "origin": "PUBLISHED_VALUES_QUALIFIED_BY_RECOUNT",
+      "reason": "348=goldcomatributos;325=isso+componente top1estritamente correto; não apenas ramos aplicáveis ou qualquerHit. Subconjuntos nãoefeito causal.",
+      "destinations": [
+        {
+          "slide": 35,
+          "title": "Atributos: medida e subconjuntos diferentes",
+          "screen_anchors": [
+            "F1 de atributos: 91,32% · n = 348.",
+            "Referência com ao menos um atributo; média de F1 por descrição."
+          ],
+          "speech_anchor": "O F1 de atributos é calculado por descrição e depois recebe média entre os casos elegíveis. Os 91,32% consideram 348 descrições com atributos na referência. Neste diagnóstico, top-1 designa a primeira opção de componente",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide35 / Tela eFala;deck.json:id=35"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        }
+      ]
+    },
+    {
+      "id": "A41",
+      "topic": "Tabela3:6linhas tokens/razões/deltas e chamadas",
+      "article_locator": "OperationalCost226–250",
+      "slide_ids": [
+        36
+      ],
+      "status": "COVERED",
+      "origin": "PUBLISHED_OPERATIONAL_RESULTS",
+      "reason": "Seis linhas completas emresults.json/tabela36;chamadas1/6.31/6.35;razões de totais não arredondados, não preços/latência.",
+      "destinations": [
+        {
+          "slide": 36,
+          "title": "Mais chamadas e tokens no caminho completo",
+          "screen_anchors": [
+            "Comparador: uma chamada de LLM por descrição.",
+            "Proposta: médias de 6,31 chamadas com GPT e 6,35 com Gemini."
+          ],
+          "speech_anchor": "A proposta usa várias decisões de modelo antes da seleção final, enquanto o comparador usa uma chamada por descrição. As médias atribuídas ao caminho completo foram 6,31 chamadas com GPT e 6,35 com Gemini. Nas seis condi",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide36 / Tela eFala;deck.json:id=36"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/results.json",
+          "sha256": "341df51c713987c1687b6c8395429782971451af9668d652413962b9b70cdd76"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/SlideBodyMore.tsx",
+          "sha256": "6f3d95a3139b3db6eacd7882f8e51f2fa8b06ffb5824c6c5ea7321a8f9063185"
+        }
+      ]
+    },
+    {
+      "id": "A42",
+      "topic": "Trade-off:qualidade versus tokens; k5/15",
+      "article_locator": "OperationalCost250",
+      "slide_ids": [
+        32,
+        36,
+        41
+      ],
+      "status": "COVERED",
+      "origin": "PUBLISHED_INTERPRETATION",
+      "reason": "Mais tokens por ganhos observados; não transforma tokens em preço ou eficiência universal.",
+      "destinations": [
+        {
+          "slide": 32,
+          "title": "Hit@3 maior nos seis pares observados",
+          "screen_anchors": [
+            "N = 354 descrições por condição · mesma escala de 0 a 100%.",
+            "Proposta com grafo × comparador híbrido."
+          ],
+          "speech_anchor": "A proposta apresentou Hit@3 maior nos seis pares de modelo e limite de candidatos avaliados. Na condição Gemini com k igual a quinze, foram 342 descrições com acerto, contra 292 no comparador: 96,61% e 82,49%, uma difere",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide32 / Tela eFala;deck.json:id=32"
+        },
+        {
+          "slide": 36,
+          "title": "Mais chamadas e tokens no caminho completo",
+          "screen_anchors": [
+            "Comparador: uma chamada de LLM por descrição.",
+            "Proposta: médias de 6,31 chamadas com GPT e 6,35 com Gemini."
+          ],
+          "speech_anchor": "A proposta usa várias decisões de modelo antes da seleção final, enquanto o comparador usa uma chamada por descrição. As médias atribuídas ao caminho completo foram 6,31 chamadas com GPT e 6,35 com Gemini. Nas seis condi",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide36 / Tela eFala;deck.json:id=36"
+        },
+        {
+          "slide": 41,
+          "title": "Representação explícita, uso operacional, evidência",
+          "screen_anchors": [
+            "Descrição de projeto → serviços de referência.",
+            "Representação: documentos, componentes, características e serviços conectados."
+          ],
+          "speech_anchor": "Voltando à pergunta inicial, a proposta apresentou Hit@3 maior que o comparador nos seis pares avaliados, com maior uso de chamadas e tokens. A contribuição reúne uma representação técnica do catálogo, um modo de utilizá",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide41 / Tela eFala;deck.json:id=41"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/results.json",
+          "sha256": "341df51c713987c1687b6c8395429782971451af9668d652413962b9b70cdd76"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/SlideBodyMore.tsx",
+          "sha256": "6f3d95a3139b3db6eacd7882f8e51f2fa8b06ffb5824c6c5ea7321a8f9063185"
+        }
+      ]
+    },
+    {
+      "id": "A43",
+      "topic": "No-answer publicado e intermediários dos registros",
+      "article_locator": "ErrorPatterns255",
+      "slide_ids": [
+        37
+      ],
+      "status": "COVERED_WITH_EXTRA_RECORD_DETAIL",
+      "origin": "PUBLISHED_COUNTS_PLUS_PRESERVED_RECORD_DETAIL",
+      "reason": "Proposta27/23/24e7/5/6 eextremosbase53→40,67→25;valoresbasek10=40/40 identificados como detalhe dos registros, não números novos do artigo.",
+      "destinations": [
+        {
+          "slide": 37,
+          "title": "Menos saídas vazias não significa rejeição correta",
+          "screen_anchors": [
+            "Sem resposta final · k = 5 → 10 → 15.",
+            "Proposta/GPT: 27 → 23 → 24; proposta/Gemini: 7 → 5 → 6."
+          ],
+          "speech_anchor": "Os registros mostram menos descrições sem código final na proposta em todas as condições comparadas. O artigo explicita as três contagens da proposta e os extremos do comparador; os valores intermediários do comparador a",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide37 / Tela eFala;deck.json:id=37"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        }
+      ]
+    },
+    {
+      "id": "A44",
+      "topic": "Erros:subespecificação/atributos/documento/componente/ambiguidade",
+      "article_locator": "ErrorPatterns257",
+      "slide_ids": [
+        38,
+        39
+      ],
+      "status": "COVERED",
+      "origin": "PUBLISHED_ERROR_ANALYSIS",
+      "reason": "Diagrama hipotético não é erro realinventado; não atribui causa interna comprovada aos casos.",
+      "destinations": [
+        {
+          "slide": 38,
+          "title": "O trace ajuda a localizar onde o alvo se perde",
+          "screen_anchors": [
+            "Rótulos escolhidos · atributos · candidatos · seleção.",
+            "Procurar o primeiro descarte de todas as alternativas compatíveis."
+          ],
+          "speech_anchor": "O método preserva hipóteses intermediárias, atributos, candidatos e serviços selecionados. Podemos confrontar esse percurso com as alternativas da referência e procurar o primeiro estágio em que nenhuma opção compatível ",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide38 / Tela eFala;deck.json:id=38"
+        },
+        {
+          "slide": 39,
+          "title": "O que esta avaliação não demonstra",
+          "screen_anchors": [
+            "Duas classes de instalações e três projetos.",
+            "Referência assistida, sem segunda anotação independente documentada."
+          ],
+          "speech_anchor": "O alcance está limitado ao recorte representado e às descrições dos três projetos. A referência depende da conferência do autor e admite alternativas quando faltam distinções técnicas. Não avaliamos aqui um orçamento com",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide39 / Tela eFala;deck.json:id=39"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        }
+      ]
+    },
+    {
+      "id": "A45",
+      "topic": "Descrições curtas podem favorecer recuperação híbrida",
+      "article_locator": "ErrorPatterns259",
+      "slide_ids": [
+        39,
+        40
+      ],
+      "status": "PARTIAL",
+      "origin": "PUBLISHED_VALIDITY_DISCUSSION",
+      "reason": "Longos documentos distribuírem evidências aparece em40;falta explicitar que descrições curtas comtermos explícitos e kmaior podem favorecer baseline neste desenho.",
+      "destinations": [
+        {
+          "slide": 39,
+          "title": "O que esta avaliação não demonstra",
+          "screen_anchors": [
+            "Duas classes de instalações e três projetos.",
+            "Referência assistida, sem segunda anotação independente documentada."
+          ],
+          "speech_anchor": "O alcance está limitado ao recorte representado e às descrições dos três projetos. A referência depende da conferência do autor e admite alternativas quando faltam distinções técnicas. Não avaliamos aqui um orçamento com",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide39 / Tela eFala;deck.json:id=39"
+        },
+        {
+          "slide": 40,
+          "title": "Próximas investigações",
+          "screen_anchors": [
+            "Ampliar classes SINAPI representadas.",
+            "Aperfeiçoar normalização e mapeamentos."
+          ],
+          "speech_anchor": "O artigo propõe ampliar o grafo, melhorar a normalização, avaliar documentos narrativos e investigar pós-validação simbólica. Documentos mais longos podem distribuir informação por várias frases ou seções; verificar uma ",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide40 / Tela eFala;deck.json:id=40"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        }
+      ]
+    },
+    {
+      "id": "A46",
+      "topic": "Ameaças:escopo/goldmúltiplo/grafo/metadados/modelos",
+      "article_locator": "Limitations261",
+      "slide_ids": [
+        21,
+        28,
+        29,
+        30,
+        39
+      ],
+      "status": "COVERED",
+      "origin": "PUBLISHED_VALIDITY_LIMITS",
+      "reason": "Não orçamento completo; Hit compatível comconjunto;recortehidro/elétrico/trêsprojetos; dependência da representação/metadados/saídas; sistemas completos.",
+      "destinations": [
+        {
+          "slide": 21,
+          "title": "Selecionar da lista: instrução e verificação",
+          "screen_anchors": [
+            "Até k candidatos + descrição + metadados → modelo.",
+            "Pedido: copiar até K = 3 serviços da lista, ou devolver vazio."
+          ],
+          "speech_anchor": "Na desambiguação, o modelo recebe a descrição e a lista de candidatos com seus metadados. A instrução pede copiar até três códigos e descrições dessa lista, ou retornar vazio. Na implementação da proposta, a recepção lim",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide21 / Tela eFala;deck.json:id=21"
+        },
+        {
+          "slide": 28,
+          "title": "A referência é um conjunto de códigos aceitáveis",
+          "screen_anchors": [
+            "Sugestões automáticas → conferência do autor, engenheiro civil.",
+            "Consulta ao grafo e aos documentos SINAPI."
+          ],
+          "speech_anchor": "Aqui, referência anotada significa o conjunto de respostas que usamos para conferir uma descrição, não o catálogo SINAPI inteiro. A anotação teve sugestões automáticas, mas os códigos aceitos foram conferidos por mim, en",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide28 / Tela eFala;deck.json:id=28"
+        },
+        {
+          "slide": 29,
+          "title": "O protocolo distingue k de K",
+          "screen_anchors": [
+            "2 estratégias × 2 modelos × 3 limites de candidatos.",
+            "GPT-5.4 nano · Gemini 3.1 Flash Lite."
+          ],
+          "speech_anchor": "Comparamos as duas estratégias com GPT-5.4 nano e Gemini 3.1 Flash Lite, usando limites de cinco, dez e quinze candidatos. O k minúsculo limita a lista oferecida à decisão; o K maiúsculo limita a resposta final a três se",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide29 / Tela eFala;deck.json:id=29"
+        },
+        {
+          "slide": 30,
+          "title": "Recuperar um alvo não é o mesmo que selecioná-lo",
+          "screen_anchors": [
+            "Candidate Recall@k: ao menos um código aceitável entre os candidatos.",
+            "Hit@3: ao menos um código aceitável entre as até três saídas finais."
+          ],
+          "speech_anchor": "As duas métricas observam momentos diferentes. Candidate Recall@k registra se a lista candidata contém pelo menos um alvo da referência; Hit@3 verifica essa presença na seleção final. No exemplo didático, a referência é ",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide30 / Tela eFala;deck.json:id=30"
+        },
+        {
+          "slide": 39,
+          "title": "O que esta avaliação não demonstra",
+          "screen_anchors": [
+            "Duas classes de instalações e três projetos.",
+            "Referência assistida, sem segunda anotação independente documentada."
+          ],
+          "speech_anchor": "O alcance está limitado ao recorte representado e às descrições dos três projetos. A referência depende da conferência do autor e admite alternativas quando faltam distinções técnicas. Não avaliamos aqui um orçamento com",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide39 / Tela eFala;deck.json:id=39"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        }
+      ]
+    },
+    {
+      "id": "A47",
+      "topic": "Conclusão do artigo e resposta àpergunta",
+      "article_locator": "Conclusion267–269",
+      "slide_ids": [
+        41
+      ],
+      "status": "COVERED",
+      "origin": "PUBLISHED_SYNTHESIS",
+      "reason": "Representação+uso+evidência, Hitmaior6pares/custo, semnovaevidência nem promessa de orçamento integral.",
+      "destinations": [
+        {
+          "slide": 41,
+          "title": "Representação explícita, uso operacional, evidência",
+          "screen_anchors": [
+            "Descrição de projeto → serviços de referência.",
+            "Representação: documentos, componentes, características e serviços conectados."
+          ],
+          "speech_anchor": "Voltando à pergunta inicial, a proposta apresentou Hit@3 maior que o comparador nos seis pares avaliados, com maior uso de chamadas e tokens. A contribuição reúne uma representação técnica do catálogo, um modo de utilizá",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide41 / Tela eFala;deck.json:id=41"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        }
+      ]
+    },
+    {
+      "id": "A48",
+      "topic": "Futuros:classes/normalização/narrativas/pós-validação",
+      "article_locator": "Conclusion269",
+      "slide_ids": [
+        40
+      ],
+      "status": "COVERED",
+      "origin": "PUBLISHED_FUTURE_WORK",
+      "reason": "Quatro agendas explícitas, narradas comopropostas, não capacidades jáexecutadas.",
+      "destinations": [
+        {
+          "slide": 40,
+          "title": "Próximas investigações",
+          "screen_anchors": [
+            "Ampliar classes SINAPI representadas.",
+            "Aperfeiçoar normalização e mapeamentos."
+          ],
+          "speech_anchor": "O artigo propõe ampliar o grafo, melhorar a normalização, avaliar documentos narrativos e investigar pós-validação simbólica. Documentos mais longos podem distribuir informação por várias frases ou seções; verificar uma ",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide40 / Tela eFala;deck.json:id=40"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        }
+      ]
+    },
+    {
+      "id": "A49",
+      "topic": "Referências e fontes adicionais da apresentação",
+      "article_locator": "Bibliography273–274",
+      "slide_ids": [
+        42,
+        43,
+        44,
+        45
+      ],
+      "status": "COVERED_BY_USED_REFERENCE_LIST",
+      "origin": "REFERENCE_SUPPORT",
+      "reason": "15obras externas usadas e2materiais autorais completos; não é reprodução de todas as referências do artigo. Estado de consulta/limites não viraaprovação científica.",
+      "destinations": [
+        {
+          "slide": 42,
+          "title": "Referências: domínio e vinculação",
+          "screen_anchors": [
+            "TRIBUNAL DE CONTAS DA UNIÃO. [Orientações para elaboração de planilhas orçamentárias de obras públicas](https://portal.tcu.gov.br/publicacoes-institucionais/cartilha-manual-ou-tutorial/orientacoes-para-elaboracao-de-planilhas-orcamentarias-de-obras-publicas). Brasília: TCU, 2014.",
+            "IBGE. [Sistema nacional de pesquisa de custos e índices da construção civil: métodos de cálculo](https://biblioteca.ibge.gov.br/visualizacao/livros/liv99992.pdf). Rio de Janeiro: IBGE, 2017. Relatórios metodológicos, v. 43. ISBN 978-85-240-4408-3."
+          ],
+          "speech_anchor": "Estas são as fontes de contexto, do catálogo SINAPI, de vinculação de entidades e das medidas de avaliação usadas na apresentação. A entrada de Sevgili distingue a publicação da versão do manuscrito efetivamente consulta",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide42 / Tela eFala;deck.json:id=42"
+        },
+        {
+          "slide": 43,
+          "title": "Referências: trabalhos relacionados",
+          "screen_anchors": [
+            "GATTO, Chiara; MIRARCHI, Claudio; PAVAN, Alberto. Towards Automation in Cost Estimation: LLM-based Methodology for Classifying and Extracting Cost Data from Tender Documents. European Conference on Computing in Construction, 2025. [DOI: 10.35490/EC3.2025.370](https://doi.org/10.35490/EC3.2025.370).",
+            "SOUSA, Luís Jacques de; MARTINS, João Poças; SANHUDO, Luís; SILVA, João Miguel. Portuguese Construction Dataset for AI: BOQ Text Extraction and Synthetic Data Augmentation Using LLMs. European Conference on Computing in Construction, 2025. [DOI: 10.35490/EC3.2025.454](https://doi.org/10.35490/EC3.2025.454)."
+          ],
+          "speech_anchor": "Aqui estão os quatro trabalhos relacionados efetivamente usados. A consulta de cada obra tem o alcance registrado na bibliografia de apoio; apresentar a referência completa não significa que tenhamos consultado integralm",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide43 / Tela eFala;deck.json:id=43"
+        },
+        {
+          "slide": 44,
+          "title": "Referências: representação",
+          "screen_anchors": [
+            "HERMAN, Ivan. [Tutorial on Semantic Web Technologies](https://www.w3.org/2005/Talks/1214-Trento-IH/Overview.pdf). W3C, Trento, 14 dez. 2005. Página 49 do PDF: distinção TBox/ABox.",
+            "W3C. [RDF 1.1 Concepts and Abstract Syntax](https://www.w3.org/TR/2014/REC-rdf11-concepts-20140225/). Editores: Richard Cyganiak, David Wood e Markus Lanthaler. W3C Recommendation, 25 fev. 2014."
+          ],
+          "speech_anchor": "Aqui estão as referências da representação: a distinção entre terminologia e instâncias, o modelo RDF e a metodologia NeOn. A extensão do conteúdo consultado permanece indicada na bibliografia de apoio.",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide44 / Tela eFala;deck.json:id=44"
+        },
+        {
+          "slide": 45,
+          "title": "Referências: recuperação e código",
+          "screen_anchors": [
+            "ZHANG, Yanzhao; LI, Mingxin; LONG, Dingkun; ZHANG, Xin; LIN, Huan; YANG, Baosong; XIE, Pengjun; YANG, An; LIU, Dayiheng; LIN, Junyang; HUANG, Fei; ZHOU, Jingren. Qwen3 Embedding: Advancing Text Embedding and Reranking Through Foundation Models. [arXiv:2506.05176v1](https://arxiv.org/abs/2506.05176v1), 2025. Versão v1 consultada; o registro informa versão posterior.",
+            "QDRANT. [fastembed/sparse/bm25.py](https://github.com/qdrant/fastembed/blob/v0.8.0/fastembed/sparse/bm25.py). FastEmbed, tag v0.8.0, s.d. Código-fonte versionado; não é prova do ambiente histórico completo."
+          ],
+          "speech_anchor": "Estas são as referências de recuperação, das dependências técnicas e dos materiais autorais do estudo. As versões de Qwen e FastEmbed identificam o material consultado; não substituem o registro do ambiente histórico dos",
+          "source_locator": "ROTEIRO-MESTRE.md:Slide45 / Tela eFala;deck.json:id=45"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+          "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+        }
+      ]
+    }
+  ],
+  "slide_map": [
+    {
+      "slide": 1,
+      "title": "Knowledge Graph-Guided Entity Linking with LLMs for the Identification of Construction Cost Items",
+      "section": "ARTIGO · ENIAC",
+      "article_topics": [
+        "A01"
+      ],
+      "extra_role": null
+    },
+    {
+      "slide": 2,
+      "title": "Renato Ramos",
+      "section": "ARTIGO · ENIAC",
+      "article_topics": [],
+      "extra_role": "Autoria/bolsa autorizadas, fora dos resultados publicados."
+    },
+    {
+      "slide": 3,
+      "title": "Do projeto ao orçamento",
+      "section": "CONTEXTO E PROBLEMA",
+      "article_topics": [
+        "A02"
+      ],
+      "extra_role": null
+    },
+    {
+      "slide": 4,
+      "title": "O alvo é um serviço, não apenas um material",
+      "section": "CONTEXTO E PROBLEMA",
+      "article_topics": [
+        "A02",
+        "A03",
+        "A19"
+      ],
+      "extra_role": null
+    },
+    {
+      "slide": 5,
+      "title": "O mesmo tubo, condições diferentes",
+      "section": "CONTEXTO E PROBLEMA",
+      "article_topics": [
+        "A03",
+        "A19"
+      ],
+      "extra_role": null
+    },
+    {
+      "slide": 6,
+      "title": "Da descrição a entidades de um catálogo",
+      "section": "CONTEXTO E PROBLEMA",
+      "article_topics": [
+        "A03",
+        "A04",
+        "A27"
+      ],
+      "extra_role": null
+    },
+    {
+      "slide": 7,
+      "title": "Pergunta e contribuições",
+      "section": "CONTEXTO E PROBLEMA",
+      "article_topics": [
+        "A05"
+      ],
+      "extra_role": null
+    },
+    {
+      "slide": 8,
+      "title": "Trabalhos com textos de custos",
+      "section": "TRABALHOS RELACIONADOS",
+      "article_topics": [
+        "A06"
+      ],
+      "extra_role": null
+    },
+    {
+      "slide": 9,
+      "title": "Grafos e modelos de linguagem: para qual tarefa?",
+      "section": "TRABALHOS RELACIONADOS",
+      "article_topics": [
+        "A07"
+      ],
+      "extra_role": null
+    },
+    {
+      "slide": 10,
+      "title": "Duas camadas conectadas",
+      "section": "REPRESENTAÇÃO SINAPI",
+      "article_topics": [
+        "A05",
+        "A08"
+      ],
+      "extra_role": null
+    },
+    {
+      "slide": 11,
+      "title": "A ontologia organiza o que será consultado",
+      "section": "REPRESENTAÇÃO SINAPI",
+      "article_topics": [
+        "A09"
+      ],
+      "extra_role": null
+    },
+    {
+      "slide": 12,
+      "title": "Um serviço concreto no grafo",
+      "section": "REPRESENTAÇÃO SINAPI",
+      "article_topics": [
+        "A09",
+        "A15",
+        "A19"
+      ],
+      "extra_role": null
+    },
+    {
+      "slide": 13,
+      "title": "Ler o caminho ativo na documentação",
+      "section": "REPRESENTAÇÃO SINAPI",
+      "article_topics": [
+        "A10",
+        "A19"
+      ],
+      "extra_role": null
+    },
+    {
+      "slide": 14,
+      "title": "Do caminho extraído às entidades e relações",
+      "section": "REPRESENTAÇÃO SINAPI",
+      "article_topics": [
+        "A08",
+        "A10",
+        "A19"
+      ],
+      "extra_role": null
+    },
+    {
+      "slide": 15,
+      "title": "O recorte do grafo avaliado",
+      "section": "REPRESENTAÇÃO SINAPI",
+      "article_topics": [
+        "A05",
+        "A11"
+      ],
+      "extra_role": null
+    },
+    {
+      "slide": 16,
+      "title": "Da linha da planilha à descrição de entrada",
+      "section": "VINCULAÇÃO GUIADA PELO GRAFO",
+      "article_topics": [
+        "A13",
+        "A19"
+      ],
+      "extra_role": null
+    },
+    {
+      "slide": 17,
+      "title": "O grafo oferece opções em cada decisão",
+      "section": "VINCULAÇÃO GUIADA PELO GRAFO",
+      "article_topics": [
+        "A12",
+        "A14"
+      ],
+      "extra_role": null
+    },
+    {
+      "slide": 18,
+      "title": "Uma família preserva componentes originais distintos",
+      "section": "VINCULAÇÃO GUIADA PELO GRAFO",
+      "article_topics": [
+        "A15",
+        "A19"
+      ],
+      "extra_role": null
+    },
+    {
+      "slide": 19,
+      "title": "Atributos: contexto do ramo e saída do modelo",
+      "section": "VINCULAÇÃO GUIADA PELO GRAFO",
+      "article_topics": [
+        "A12",
+        "A15",
+        "A16",
+        "A19"
+      ],
+      "extra_role": null
+    },
+    {
+      "slide": 20,
+      "title": "Filtros estruturais e coincidências não são a mesma coisa",
+      "section": "VINCULAÇÃO GUIADA PELO GRAFO",
+      "article_topics": [
+        "A12",
+        "A17"
+      ],
+      "extra_role": null
+    },
+    {
+      "slide": 21,
+      "title": "Selecionar da lista: instrução e verificação",
+      "section": "VINCULAÇÃO GUIADA PELO GRAFO",
+      "article_topics": [
+        "A04",
+        "A12",
+        "A18",
+        "A30",
+        "A46"
+      ],
+      "extra_role": null
+    },
+    {
+      "slide": 22,
+      "title": "O percurso completo do exemplo",
+      "section": "VINCULAÇÃO GUIADA PELO GRAFO",
+      "article_topics": [
+        "A08",
+        "A19"
+      ],
+      "extra_role": null
+    },
+    {
+      "slide": 23,
+      "title": "O comparador indexa descrições e metadados",
+      "section": "COMPARADOR HÍBRIDO",
+      "article_topics": [
+        "A21",
+        "A23"
+      ],
+      "extra_role": null
+    },
+    {
+      "slide": 24,
+      "title": "Texto, embeddings e similaridade",
+      "section": "COMPARADOR HÍBRIDO",
+      "article_topics": [
+        "A22"
+      ],
+      "extra_role": null
+    },
+    {
+      "slide": 25,
+      "title": "Busca lexical: dos termos aos pesos",
+      "section": "COMPARADOR HÍBRIDO",
+      "article_topics": [
+        "A22"
+      ],
+      "extra_role": null
+    },
+    {
+      "slide": 26,
+      "title": "Combinar posições, depois desambiguar",
+      "section": "COMPARADOR HÍBRIDO",
+      "article_topics": [
+        "A22"
+      ],
+      "extra_role": null
+    },
+    {
+      "slide": 27,
+      "title": "Das planilhas ao benchmark",
+      "section": "AVALIAÇÃO EXPERIMENTAL",
+      "article_topics": [
+        "A24",
+        "A25"
+      ],
+      "extra_role": null
+    },
+    {
+      "slide": 28,
+      "title": "A referência é um conjunto de códigos aceitáveis",
+      "section": "AVALIAÇÃO EXPERIMENTAL",
+      "article_topics": [
+        "A04",
+        "A26",
+        "A27",
+        "A46"
+      ],
+      "extra_role": null
+    },
+    {
+      "slide": 29,
+      "title": "O protocolo distingue k de K",
+      "section": "AVALIAÇÃO EXPERIMENTAL",
+      "article_topics": [
+        "A12",
+        "A14",
+        "A18",
+        "A23",
+        "A28",
+        "A29",
+        "A30",
+        "A32",
+        "A36",
+        "A46"
+      ],
+      "extra_role": null
+    },
+    {
+      "slide": 30,
+      "title": "Recuperar um alvo não é o mesmo que selecioná-lo",
+      "section": "AVALIAÇÃO EXPERIMENTAL",
+      "article_topics": [
+        "A04",
+        "A27",
+        "A33",
+        "A34",
+        "A46"
+      ],
+      "extra_role": null
+    },
+    {
+      "slide": 31,
+      "title": "Precisão, revocação e F1 medem conjuntos de decisões",
+      "section": "AVALIAÇÃO EXPERIMENTAL",
+      "article_topics": [
+        "A32",
+        "A33",
+        "A35"
+      ],
+      "extra_role": null
+    },
+    {
+      "slide": 32,
+      "title": "Hit@3 maior nos seis pares observados",
+      "section": "RESULTADOS E DIAGNÓSTICOS",
+      "article_topics": [
+        "A05",
+        "A33",
+        "A37",
+        "A38",
+        "A39",
+        "A42"
+      ],
+      "extra_role": null
+    },
+    {
+      "slide": 33,
+      "title": "Alvos disponíveis na lista candidata",
+      "section": "RESULTADOS E DIAGNÓSTICOS",
+      "article_topics": [
+        "A34",
+        "A37",
+        "A38",
+        "A39"
+      ],
+      "extra_role": null
+    },
+    {
+      "slide": 34,
+      "title": "Diagnóstico das decisões de roteamento",
+      "section": "RESULTADOS E DIAGNÓSTICOS",
+      "article_topics": [
+        "A14",
+        "A32",
+        "A35",
+        "A39"
+      ],
+      "extra_role": null
+    },
+    {
+      "slide": 35,
+      "title": "Atributos: medida e subconjuntos diferentes",
+      "section": "RESULTADOS E DIAGNÓSTICOS",
+      "article_topics": [
+        "A27",
+        "A32",
+        "A35",
+        "A39",
+        "A40"
+      ],
+      "extra_role": null
+    },
+    {
+      "slide": 36,
+      "title": "Mais chamadas e tokens no caminho completo",
+      "section": "RESULTADOS E DIAGNÓSTICOS",
+      "article_topics": [
+        "A29",
+        "A36",
+        "A37",
+        "A41",
+        "A42"
+      ],
+      "extra_role": null
+    },
+    {
+      "slide": 37,
+      "title": "Menos saídas vazias não significa rejeição correta",
+      "section": "RESULTADOS E DIAGNÓSTICOS",
+      "article_topics": [
+        "A25",
+        "A36",
+        "A43"
+      ],
+      "extra_role": null
+    },
+    {
+      "slide": 38,
+      "title": "O trace ajuda a localizar onde o alvo se perde",
+      "section": "RESULTADOS E DIAGNÓSTICOS",
+      "article_topics": [
+        "A20",
+        "A36",
+        "A38",
+        "A44"
+      ],
+      "extra_role": null
+    },
+    {
+      "slide": 39,
+      "title": "O que esta avaliação não demonstra",
+      "section": "SÍNTESE E ALCANCE",
+      "article_topics": [
+        "A23",
+        "A25",
+        "A26",
+        "A44",
+        "A45",
+        "A46"
+      ],
+      "extra_role": null
+    },
+    {
+      "slide": 40,
+      "title": "Próximas investigações",
+      "section": "SÍNTESE E ALCANCE",
+      "article_topics": [
+        "A45",
+        "A48"
+      ],
+      "extra_role": null
+    },
+    {
+      "slide": 41,
+      "title": "Representação explícita, uso operacional, evidência",
+      "section": "SÍNTESE E ALCANCE",
+      "article_topics": [
+        "A05",
+        "A42",
+        "A47"
+      ],
+      "extra_role": null
+    },
+    {
+      "slide": 42,
+      "title": "Referências: domínio e vinculação",
+      "section": "REFERÊNCIAS",
+      "article_topics": [
+        "A49"
+      ],
+      "extra_role": "Referências das obras efetivamente usadas e materiais autorais."
+    },
+    {
+      "slide": 43,
+      "title": "Referências: trabalhos relacionados",
+      "section": "REFERÊNCIAS",
+      "article_topics": [
+        "A49"
+      ],
+      "extra_role": "Referências das obras efetivamente usadas e materiais autorais."
+    },
+    {
+      "slide": 44,
+      "title": "Referências: representação",
+      "section": "REFERÊNCIAS",
+      "article_topics": [
+        "A49"
+      ],
+      "extra_role": "Referências das obras efetivamente usadas e materiais autorais."
+    },
+    {
+      "slide": 45,
+      "title": "Referências: recuperação e código",
+      "section": "REFERÊNCIAS",
+      "article_topics": [
+        "A22",
+        "A31",
+        "A49"
+      ],
+      "extra_role": "Referências das obras efetivamente usadas e materiais autorais."
+    }
+  ],
+  "extensions": [
+    {
+      "id": "X01",
+      "slides": [
+        2
+      ],
+      "kind": "AUTHOR_CONTEXT",
+      "detail": "Foto,PPGCC/UFSC ebolsaFAPESC autorizados pelo usuário; não evidência de resultados."
+    },
+    {
+      "id": "X02",
+      "slides": [
+        3,
+        4,
+        5
+      ],
+      "kind": "DOMAIN_EXPLANATION",
+      "detail": "Ciclo deorçamento, material/serviço e corte explicativo viaTCU/IBGE/CAIXA; não são experimentos adicionais."
+    },
+    {
+      "id": "X03",
+      "slides": [
+        11,
+        12
+      ],
+      "kind": "THEORY_ADDITION",
+      "detail": "TBox/ABox e RDF/sujeito-predicado-objeto complementam artigo; não provaraxiomatização ou inferênciaOWL."
+    },
+    {
+      "id": "X04",
+      "slides": [
+        13,
+        14
+      ],
+      "kind": "CODE_DOCUMENT_EXPLANATION",
+      "detail": "Extração/curadoria e ponte89714 sãoexplicações localizadas emcódigo/documento/TTL, não novaexecução doextrator."
+    },
+    {
+      "id": "X05",
+      "slides": [
+        19,
+        20,
+        21,
+        29,
+        38
+      ],
+      "kind": "IMPLEMENTATION_QUALIFICATION",
+      "detail": "Prompt≠validação;filtros≠score;postcontroles distintos;últimaqueryporramo. Corrigem formulações fortes doartigo, semalterar retrospectivamente resultados."
+    },
+    {
+      "id": "X06",
+      "slides": [
+        24,
+        25,
+        26
+      ],
+      "kind": "THEORY_CODE_ADDITION_AND_SYNTHETIC_EXAMPLES",
+      "detail": "Cosseno/norma, parcelaBM25/FastEmbed,RRFc60 e vetores/índicesestipulados; nenhuma constante/vetor sintéticoéconfiguração histórica observada."
+    },
+    {
+      "id": "X07",
+      "slides": [
+        28,
+        39
+      ],
+      "kind": "AUTHOR_ANNOTATION_CONTEXT",
+      "detail": "Engenheiro civil,sugestões conferidas,grafo+documentos eausênciadesegundoanotador documentado; esclarecimentos doautor,não novo benchmark."
+    },
+    {
+      "id": "X08",
+      "slides": [
+        31,
+        34,
+        35
+      ],
+      "kind": "EVALUATOR_DETAIL",
+      "detail": "MacroF1por descrição,classe sobrelista,n348goldattrs,n325top1estrito; valorespublicadosmantidos, definiçõesreconciliadascomavaliador."
+    },
+    {
+      "id": "X09",
+      "slides": [
+        37
+      ],
+      "kind": "PRESERVED_RECORD_DETAIL",
+      "detail": "Basek10=40/40explicita valores nãoescritos noartigo, mas dosmesmos4248registros preservados; nãoresultadodenovaamostra."
+    }
+  ],
+  "published_tables": {
+    "table1": {
+      "slides": [
+        32,
+        33,
+        36
+      ],
+      "rows": [
+        {
+          "model": "GPT-5.4 nano",
+          "k": 5,
+          "graphHit": 86.72,
+          "hybridHit": 61.86,
+          "delta": 24.86,
+          "graphRecall": 87.01,
+          "hybridRecall": 62.71
+        },
+        {
+          "model": "GPT-5.4 nano",
+          "k": 10,
+          "graphHit": 87.85,
+          "hybridHit": 71.47,
+          "delta": 16.38,
+          "graphRecall": 88.42,
+          "hybridRecall": 74.01
+        },
+        {
+          "model": "GPT-5.4 nano",
+          "k": 15,
+          "graphHit": 87.85,
+          "hybridHit": 77.12,
+          "delta": 10.73,
+          "graphRecall": 88.42,
+          "hybridRecall": 82.77
+        },
+        {
+          "model": "Gemini 3.1 Flash Lite",
+          "k": 5,
+          "graphHit": 95.2,
+          "hybridHit": 62.43,
+          "delta": 32.77,
+          "graphRecall": 96.05,
+          "hybridRecall": 62.99
+        },
+        {
+          "model": "Gemini 3.1 Flash Lite",
+          "k": 10,
+          "graphHit": 96.33,
+          "hybridHit": 72.6,
+          "delta": 23.73,
+          "graphRecall": 96.89,
+          "hybridRecall": 73.73
+        },
+        {
+          "model": "Gemini 3.1 Flash Lite",
+          "k": 15,
+          "graphHit": 96.61,
+          "hybridHit": 82.49,
+          "delta": 14.12,
+          "graphRecall": 97.46,
+          "hybridRecall": 83.05
+        }
+      ],
+      "check": "Todas6linhas deHit/Recall/deltas comparadas diretamente com tabela doartigo;semnovo recálculodos4248registrosnesta matriz."
+    },
+    "table2": {
+      "mapping": [
+        {
+          "stage": "Classe/Grupo/Documentação/Componente",
+          "slide": 34,
+          "n": 354,
+          "values": [
+            99.72,
+            98.87,
+            97.74,
+            98.31
+          ]
+        },
+        {
+          "stage": "Atributos",
+          "slide": 35,
+          "n": 348,
+          "value": 91.32
+        },
+        {
+          "stage": "Atributos apóscomponente",
+          "slide": 35,
+          "n": 325,
+          "value": 93.22
+        },
+        {
+          "stage": "CandidateRecall@15",
+          "slide": 33,
+          "n": 354,
+          "value": 97.46
+        },
+        {
+          "stage": "Hit@3",
+          "slide": 32,
+          "n": 354,
+          "value": 96.61
+        }
+      ],
+      "qualification": "n348/325eclassF1seguemavaliador, não interpretaçãomaisforte do artigo."
+    },
+    "table3": {
+      "slide": 36,
+      "rows": [
+        {
+          "model": "GPT-5.4 nano",
+          "k": 5,
+          "hybridTokens": "2.9k",
+          "graphTokens": "14.6k",
+          "ratio": 4.99,
+          "delta": 24.86
+        },
+        {
+          "model": "GPT-5.4 nano",
+          "k": 10,
+          "hybridTokens": "5.0k",
+          "graphTokens": "16.2k",
+          "ratio": 3.25,
+          "delta": 16.38
+        },
+        {
+          "model": "GPT-5.4 nano",
+          "k": 15,
+          "hybridTokens": "7.0k",
+          "graphTokens": "17.4k",
+          "ratio": 2.49,
+          "delta": 10.73
+        },
+        {
+          "model": "Gemini 3.1 Flash Lite",
+          "k": 5,
+          "hybridTokens": "2.8k",
+          "graphTokens": "16.1k",
+          "ratio": 5.66,
+          "delta": 32.77
+        },
+        {
+          "model": "Gemini 3.1 Flash Lite",
+          "k": 10,
+          "hybridTokens": "5.1k",
+          "graphTokens": "17.8k",
+          "ratio": 3.5,
+          "delta": 23.73
+        },
+        {
+          "model": "Gemini 3.1 Flash Lite",
+          "k": 15,
+          "hybridTokens": "7.4k",
+          "graphTokens": "19.4k",
+          "ratio": 2.64,
+          "delta": 14.12
+        }
+      ],
+      "calls": {
+        "hybrid": 1,
+        "graph_gpt": 6.31,
+        "graph_gemini": 6.35
+      },
+      "check": "Seislinhas exibidas porSlideBodyMore:data.tokens;razõesnão recalculadas dosnúmerosabreviados."
+    }
+  },
+  "pending_items": [
+    {
+      "id": "A07",
+      "status": "PARTIAL_OPTIONAL_SYNTHESIS",
+      "need": "Ativos/IFC estão explícitos. Product matching/Stellmacher não aparece; pode ser seleção legítima de exemplos, mas não declarar reprodução de toda linha da revisão.",
+      "owner": "coordinator",
+      "evidence_for_diagnosis": [
+        "Artigo local completo",
+        "Roteiro e falas atuais"
+      ],
+      "optional_external_expansion_access": "NOT_REASSESSED",
+      "requires_user_download_now": false
+    },
+    {
+      "id": "A30",
+      "status": "PARTIAL",
+      "need": "Saídas vazias/nãoresolvidas contam comoerro está explícito, mas notas não enumeram JSONinválido,resposta indisponível/rótulo intermediário inválido ou distinção de suporte porprovedor. A parte de código fora da lista deve permanecer qualificada pela implementação, não repetida como controle garantido.",
+      "owner": "coordinator",
+      "evidence_for_diagnosis": [
+        "Artigo local completo",
+        "Roteiro e falas atuais"
+      ],
+      "optional_external_expansion_access": "NOT_REQUIRED_FOR_CURRENT_DIAGNOSIS",
+      "requires_user_download_now": false
+    },
+    {
+      "id": "A32",
+      "status": "NOT_EXPLICIT",
+      "need": "Falas atuais não dizem maiúsculas,remoção de diacríticos,colapso de espaços e remoção de espaços internos dos valores de atributo. Código metrics.py18–32 confirma a operação; falta destino oral explícito.",
+      "owner": "coordinator",
+      "evidence_for_diagnosis": [
+        "Artigo local completo",
+        "Roteiro e falas atuais"
+      ],
+      "optional_external_expansion_access": "NOT_REQUIRED_FOR_CURRENT_DIAGNOSIS",
+      "requires_user_download_now": false
+    },
+    {
+      "id": "A36",
+      "status": "PARTIAL_OPTIONAL_DETAIL",
+      "need": "Chamadas/tokens/vazios/trace cobertos. Lista completa de campos(tamanho de candidatos,taxas de resolução/recuperação,tempo) não é enumerada; não inventar resultados para campos apenas mencionados como diagnósticos.",
+      "owner": "coordinator",
+      "evidence_for_diagnosis": [
+        "Artigo local completo",
+        "Roteiro e falas atuais"
+      ],
+      "optional_external_expansion_access": "NOT_REQUIRED_FOR_CURRENT_DIAGNOSIS",
+      "requires_user_download_now": false
+    },
+    {
+      "id": "A45",
+      "status": "PARTIAL",
+      "need": "Longos documentos distribuírem evidências aparece em40;falta explicitar que descrições curtas comtermos explícitos e kmaior podem favorecer baseline neste desenho.",
+      "owner": "coordinator",
+      "evidence_for_diagnosis": [
+        "Artigo local completo",
+        "Roteiro e falas atuais"
+      ],
+      "optional_external_expansion_access": "NOT_REQUIRED_FOR_CURRENT_DIAGNOSIS",
+      "requires_user_download_now": false
+    }
+  ],
+  "limits": [
+    "Matrizde cobertura, não gate científico integral ou novaexperiência. COVEREDnão significa todasproposições aprovadas.",
+    "Artigo foi relido diretamente;matriz anterior usada apenas comopista, não aprovação porrenumeração.",
+    "Não exige cada citação doartigo nomesarquivo nafala; seleção de trabalhosdeve ser síntese honesta, não exclusão de linha material semjustificação.",
+    "Explicações extras não podem ser atribuídas comoresultados publicados;constantes sintéticas e limitações deimplementação estão separadas.",
+    "Novamudança de roteiro/dados/renderexige atualizar matriz porconteúdo, não apenas hashes. Fontes externasseguem registrodeconsulta jáexistente, semnova certificação editorial.",
+    "Nenhumconteúdo/código/registrocanônico/Gitfoi alterado."
+  ]
+}

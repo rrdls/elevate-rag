@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "module": 0,
+    "kind": "cover",
+    "section": "",
+    "title": "Retrieval-Augmented Generation",
+    "lead": "RAG, da preparação dos dados à recuperação de evidências",
+    "notes": "Apresente a aula do Elevate e explique que a turma vai acompanhar um assistente para documentação técnica, da motivação às estratégias de recuperação."
+  },
+  {
+    "id": 2,
+    "module": 0,
+    "kind": "profile",
+    "section": "",
+    "title": "Renato Ramos",
+    "lead": "Pesquisador de Inteligência Artificial",
+    "notes": "Apresente sua formação na UFSC, sua atuação em PLN e LLMs e sua participação no grupo de IA da Tech Leads Club. O LinkedIn está disponível na tela."
+  },
+  {
+    "id": 3,
+    "module": 0,
+    "kind": "agenda",
+    "section": "",
+    "title": "O percurso da aula",
+    "lead": "Quatro módulos · 80 minutos previstos",
+    "notes": "Mostre o mapa da aula e a distribuição de tempo do material. Abra G se precisar saltar para a capa de um módulo."
+  },
+  {
+    "id": 4,
+    "module": 1,
+    "kind": "divider",
+    "section": "",
+    "title": "Limitações e desafios dos LLMs",
+    "lead": "Como responder sobre conhecimento que está fora do modelo?",
+    "notes": "Abra com o problema do assistente para documentação interna. A definição de RAG vem no próximo módulo."
+  },
+  {
+    "id": 16,
+    "module": 2,
+    "kind": "divider",
+    "section": "",
+    "title": "Introdução ao RAG e arquitetura",
+    "lead": "Como a evidência chega ao modelo no momento da pergunta?",
+    "notes": "Conecte a necessidade de seleção ao padrão arquitetural. O tempo indicado é o previsto no material."
+  },
+  {
+    "id": 27,
+    "module": 3,
+    "kind": "divider",
+    "section": "",
+    "title": "Preparação e indexação dos dados",
+    "lead": "Como transformar documentos em evidências recuperáveis?",
+    "notes": "Retome a faixa de indexação do módulo anterior. O trabalho aqui é preparar unidades recuperáveis, com origem e conteúdo preservados."
+  },
+  {
+    "id": 44,
+    "module": 4,
+    "kind": "divider",
+    "section": "",
+    "title": "Estratégias de recuperação de informações",
+    "lead": "Como encontrar, ranquear e selecionar a evidência certa?",
+    "notes": "Retome o acervo de chunks e os atributos de versão. A recuperação seleciona o que pode chegar à geração."
+  }
+]

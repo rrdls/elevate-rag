@@ -1,0 +1,4237 @@
+{
+  "schema_version": 1,
+  "document_sha256": "ad4e0093038624c86167cf1bf32b8cf4984851e9d177d016a66c94a8d032ce27",
+  "catalog_sha256": "516a705a154bd207268f16d67149109cdd23bd9a7a0ff23c1243662d70f6f856",
+  "protocol_sha256": "6e88e0ee0de1d16a3e99f31aaccd71e5efe6611a0cf0604cea2f3322cff09571",
+  "manifest_sha256": "e30c413a261be3e6999e42e42713a41b0db4f6bf71601d4514bec87e81120555",
+  "contract": {
+    "operation": "draft",
+    "scope": "fragment",
+    "language": "pt-BR",
+    "audience": "Banca de mestrado e pesquisadores de Ciência da Computação",
+    "discipline": "Ciência da Computação aplicada à construção civil",
+    "purpose": "",
+    "position": "standalone",
+    "before_is_boundary": null,
+    "after_is_boundary": null,
+    "citation_policy": {
+      "external_sentence_citation": true,
+      "consulted_support_required": true,
+      "verified_reference_required": true,
+      "common_knowledge_exemption": false
+    },
+    "reader_context": {
+      "assumed_knowledge": [
+        "Fundamentos de Ciência da Computação"
+      ],
+      "not_assumed": [
+        "Engenharia Civil",
+        "Orçamentação de obras",
+        "SINAPI e seus catálogos e cadernos técnicos"
+      ],
+      "explanation_policy": "Definir os conceitos da construção civil antes de depender deles; explicar objeto, função, relações e consequência para a pesquisa. Não tratar familiaridade com Computação como domínio automático de toda técnica especializada."
+    }
+  },
+  "reviewer": {
+    "id": "",
+    "kind": "agent",
+    "independent": false
+  },
+  "sources": [],
+  "witnesses": {},
+  "coverage": {
+    "status": "UNKNOWN",
+    "reason": "",
+    "anchors": []
+  },
+  "checks": [
+    {
+      "unit": "H0001",
+      "criterion": "F01",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F03",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F04",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F05",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F06",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F07",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F08",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F09",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F10",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F11",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F13",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F14",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F15",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F17",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F18",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F19",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F20",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F21",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F22",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "O0001",
+      "criterion": "O01",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "O0001",
+      "criterion": "O02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "O0001",
+      "criterion": "O03",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "O0001",
+      "criterion": "O04",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "O0001",
+      "criterion": "O05",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "O0001",
+      "criterion": "O06",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "O0001",
+      "criterion": "O07",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P01",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P03",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P04",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P05",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P06",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P07",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F01",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F03",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F04",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F05",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F06",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F07",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F08",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F09",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F10",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F11",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F13",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F14",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F15",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F17",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F18",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F19",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F20",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F21",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F22",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F01",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F03",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F04",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F05",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F06",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F07",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F08",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F09",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F10",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F11",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F13",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F14",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F15",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F17",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F18",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F19",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F20",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F21",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F22",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F01",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F03",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F04",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F05",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F06",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F07",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F08",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F09",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F10",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F11",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F13",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F14",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F15",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F17",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F18",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F19",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F20",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F21",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F22",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F01",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F03",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F04",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F05",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F06",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F07",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F08",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F09",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F10",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F11",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F13",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F14",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F15",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F17",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F18",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F19",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F20",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F21",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F22",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F01",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F03",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F04",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F05",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F06",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F07",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F08",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F09",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F10",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F11",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F13",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F14",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F15",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F17",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F18",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F19",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F20",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F21",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0005",
+      "criterion": "F22",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0006",
+      "criterion": "F01",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0006",
+      "criterion": "F02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0006",
+      "criterion": "F03",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0006",
+      "criterion": "F04",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0006",
+      "criterion": "F05",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0006",
+      "criterion": "F06",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0006",
+      "criterion": "F07",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0006",
+      "criterion": "F08",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0006",
+      "criterion": "F09",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0006",
+      "criterion": "F10",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0006",
+      "criterion": "F11",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0006",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0006",
+      "criterion": "F13",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0006",
+      "criterion": "F14",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0006",
+      "criterion": "F15",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0006",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0006",
+      "criterion": "F17",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0006",
+      "criterion": "F18",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0006",
+      "criterion": "F19",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0006",
+      "criterion": "F20",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0006",
+      "criterion": "F21",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0006",
+      "criterion": "F22",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0007",
+      "criterion": "F01",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0007",
+      "criterion": "F02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0007",
+      "criterion": "F03",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0007",
+      "criterion": "F04",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0007",
+      "criterion": "F05",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0007",
+      "criterion": "F06",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0007",
+      "criterion": "F07",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0007",
+      "criterion": "F08",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0007",
+      "criterion": "F09",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0007",
+      "criterion": "F10",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0007",
+      "criterion": "F11",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0007",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0007",
+      "criterion": "F13",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0007",
+      "criterion": "F14",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0007",
+      "criterion": "F15",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0007",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0007",
+      "criterion": "F17",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0007",
+      "criterion": "F18",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0007",
+      "criterion": "F19",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0007",
+      "criterion": "F20",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0007",
+      "criterion": "F21",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0007",
+      "criterion": "F22",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0008",
+      "criterion": "F01",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0008",
+      "criterion": "F02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0008",
+      "criterion": "F03",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0008",
+      "criterion": "F04",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0008",
+      "criterion": "F05",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0008",
+      "criterion": "F06",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0008",
+      "criterion": "F07",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0008",
+      "criterion": "F08",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0008",
+      "criterion": "F09",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0008",
+      "criterion": "F10",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0008",
+      "criterion": "F11",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0008",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0008",
+      "criterion": "F13",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0008",
+      "criterion": "F14",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0008",
+      "criterion": "F15",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0008",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0008",
+      "criterion": "F17",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0008",
+      "criterion": "F18",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0008",
+      "criterion": "F19",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0008",
+      "criterion": "F20",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0008",
+      "criterion": "F21",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0008",
+      "criterion": "F22",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0001",
+      "criterion": "T01",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0001",
+      "criterion": "T02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0001",
+      "criterion": "T03",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0001",
+      "criterion": "T04",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0001",
+      "criterion": "T05",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0002",
+      "criterion": "T01",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0002",
+      "criterion": "T02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0002",
+      "criterion": "T03",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0002",
+      "criterion": "T04",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0002",
+      "criterion": "T05",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0003",
+      "criterion": "T01",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0003",
+      "criterion": "T02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0003",
+      "criterion": "T03",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0003",
+      "criterion": "T04",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0003",
+      "criterion": "T05",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0004",
+      "criterion": "T01",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0004",
+      "criterion": "T02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0004",
+      "criterion": "T03",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0004",
+      "criterion": "T04",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0004",
+      "criterion": "T05",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0005",
+      "criterion": "T01",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0005",
+      "criterion": "T02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0005",
+      "criterion": "T03",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0005",
+      "criterion": "T04",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0005",
+      "criterion": "T05",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0006",
+      "criterion": "T01",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0006",
+      "criterion": "T02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0006",
+      "criterion": "T03",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0006",
+      "criterion": "T04",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0006",
+      "criterion": "T05",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0007",
+      "criterion": "T01",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0007",
+      "criterion": "T02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0007",
+      "criterion": "T03",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0007",
+      "criterion": "T04",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0007",
+      "criterion": "T05",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "H0002",
+      "criterion": "F01",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "H0002",
+      "criterion": "F02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "H0002",
+      "criterion": "F03",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "H0002",
+      "criterion": "F04",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "H0002",
+      "criterion": "F05",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "H0002",
+      "criterion": "F06",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "H0002",
+      "criterion": "F07",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "H0002",
+      "criterion": "F08",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "H0002",
+      "criterion": "F09",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "H0002",
+      "criterion": "F10",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "H0002",
+      "criterion": "F11",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "H0002",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "H0002",
+      "criterion": "F13",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "H0002",
+      "criterion": "F14",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "H0002",
+      "criterion": "F15",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "H0002",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "H0002",
+      "criterion": "F17",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "H0002",
+      "criterion": "F18",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "H0002",
+      "criterion": "F19",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "H0002",
+      "criterion": "F20",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "H0002",
+      "criterion": "F21",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "H0002",
+      "criterion": "F22",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "O0002",
+      "criterion": "O01",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "O0002",
+      "criterion": "O02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "O0002",
+      "criterion": "O03",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "O0002",
+      "criterion": "O04",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "O0002",
+      "criterion": "O05",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "O0002",
+      "criterion": "O06",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "O0002",
+      "criterion": "O07",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "P0002",
+      "criterion": "P01",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "P0002",
+      "criterion": "P02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "P0002",
+      "criterion": "P03",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "P0002",
+      "criterion": "P04",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "P0002",
+      "criterion": "P05",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "P0002",
+      "criterion": "P06",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "P0002",
+      "criterion": "P07",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0009",
+      "criterion": "F01",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0009",
+      "criterion": "F02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0009",
+      "criterion": "F03",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0009",
+      "criterion": "F04",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0009",
+      "criterion": "F05",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0009",
+      "criterion": "F06",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0009",
+      "criterion": "F07",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0009",
+      "criterion": "F08",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0009",
+      "criterion": "F09",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0009",
+      "criterion": "F10",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0009",
+      "criterion": "F11",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0009",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0009",
+      "criterion": "F13",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0009",
+      "criterion": "F14",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0009",
+      "criterion": "F15",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0009",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0009",
+      "criterion": "F17",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0009",
+      "criterion": "F18",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0009",
+      "criterion": "F19",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0009",
+      "criterion": "F20",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0009",
+      "criterion": "F21",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0009",
+      "criterion": "F22",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0010",
+      "criterion": "F01",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0010",
+      "criterion": "F02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0010",
+      "criterion": "F03",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0010",
+      "criterion": "F04",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0010",
+      "criterion": "F05",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0010",
+      "criterion": "F06",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0010",
+      "criterion": "F07",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0010",
+      "criterion": "F08",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0010",
+      "criterion": "F09",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0010",
+      "criterion": "F10",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0010",
+      "criterion": "F11",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0010",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0010",
+      "criterion": "F13",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0010",
+      "criterion": "F14",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0010",
+      "criterion": "F15",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0010",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0010",
+      "criterion": "F17",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0010",
+      "criterion": "F18",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0010",
+      "criterion": "F19",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0010",
+      "criterion": "F20",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0010",
+      "criterion": "F21",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0010",
+      "criterion": "F22",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0011",
+      "criterion": "F01",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0011",
+      "criterion": "F02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0011",
+      "criterion": "F03",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0011",
+      "criterion": "F04",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0011",
+      "criterion": "F05",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0011",
+      "criterion": "F06",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0011",
+      "criterion": "F07",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0011",
+      "criterion": "F08",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0011",
+      "criterion": "F09",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0011",
+      "criterion": "F10",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0011",
+      "criterion": "F11",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0011",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0011",
+      "criterion": "F13",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0011",
+      "criterion": "F14",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0011",
+      "criterion": "F15",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0011",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0011",
+      "criterion": "F17",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0011",
+      "criterion": "F18",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0011",
+      "criterion": "F19",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0011",
+      "criterion": "F20",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0011",
+      "criterion": "F21",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0011",
+      "criterion": "F22",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0012",
+      "criterion": "F01",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0012",
+      "criterion": "F02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0012",
+      "criterion": "F03",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0012",
+      "criterion": "F04",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0012",
+      "criterion": "F05",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0012",
+      "criterion": "F06",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0012",
+      "criterion": "F07",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0012",
+      "criterion": "F08",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0012",
+      "criterion": "F09",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0012",
+      "criterion": "F10",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0012",
+      "criterion": "F11",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0012",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0012",
+      "criterion": "F13",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0012",
+      "criterion": "F14",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0012",
+      "criterion": "F15",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0012",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0012",
+      "criterion": "F17",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0012",
+      "criterion": "F18",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0012",
+      "criterion": "F19",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0012",
+      "criterion": "F20",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0012",
+      "criterion": "F21",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0012",
+      "criterion": "F22",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0013",
+      "criterion": "F01",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0013",
+      "criterion": "F02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0013",
+      "criterion": "F03",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0013",
+      "criterion": "F04",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0013",
+      "criterion": "F05",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0013",
+      "criterion": "F06",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0013",
+      "criterion": "F07",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0013",
+      "criterion": "F08",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0013",
+      "criterion": "F09",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0013",
+      "criterion": "F10",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0013",
+      "criterion": "F11",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0013",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0013",
+      "criterion": "F13",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0013",
+      "criterion": "F14",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0013",
+      "criterion": "F15",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0013",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0013",
+      "criterion": "F17",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0013",
+      "criterion": "F18",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0013",
+      "criterion": "F19",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0013",
+      "criterion": "F20",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0013",
+      "criterion": "F21",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0013",
+      "criterion": "F22",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0014",
+      "criterion": "F01",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0014",
+      "criterion": "F02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0014",
+      "criterion": "F03",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0014",
+      "criterion": "F04",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0014",
+      "criterion": "F05",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0014",
+      "criterion": "F06",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0014",
+      "criterion": "F07",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0014",
+      "criterion": "F08",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0014",
+      "criterion": "F09",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0014",
+      "criterion": "F10",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0014",
+      "criterion": "F11",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0014",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0014",
+      "criterion": "F13",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0014",
+      "criterion": "F14",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0014",
+      "criterion": "F15",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0014",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0014",
+      "criterion": "F17",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0014",
+      "criterion": "F18",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0014",
+      "criterion": "F19",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0014",
+      "criterion": "F20",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0014",
+      "criterion": "F21",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0014",
+      "criterion": "F22",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0015",
+      "criterion": "F01",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0015",
+      "criterion": "F02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0015",
+      "criterion": "F03",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0015",
+      "criterion": "F04",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0015",
+      "criterion": "F05",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0015",
+      "criterion": "F06",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0015",
+      "criterion": "F07",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0015",
+      "criterion": "F08",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0015",
+      "criterion": "F09",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0015",
+      "criterion": "F10",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0015",
+      "criterion": "F11",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0015",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0015",
+      "criterion": "F13",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0015",
+      "criterion": "F14",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0015",
+      "criterion": "F15",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0015",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0015",
+      "criterion": "F17",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0015",
+      "criterion": "F18",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0015",
+      "criterion": "F19",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0015",
+      "criterion": "F20",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0015",
+      "criterion": "F21",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0015",
+      "criterion": "F22",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0016",
+      "criterion": "F01",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0016",
+      "criterion": "F02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0016",
+      "criterion": "F03",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0016",
+      "criterion": "F04",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0016",
+      "criterion": "F05",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0016",
+      "criterion": "F06",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0016",
+      "criterion": "F07",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0016",
+      "criterion": "F08",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0016",
+      "criterion": "F09",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0016",
+      "criterion": "F10",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0016",
+      "criterion": "F11",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0016",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0016",
+      "criterion": "F13",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0016",
+      "criterion": "F14",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0016",
+      "criterion": "F15",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0016",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0016",
+      "criterion": "F17",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0016",
+      "criterion": "F18",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0016",
+      "criterion": "F19",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0016",
+      "criterion": "F20",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0016",
+      "criterion": "F21",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0016",
+      "criterion": "F22",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0017",
+      "criterion": "F01",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0017",
+      "criterion": "F02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0017",
+      "criterion": "F03",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0017",
+      "criterion": "F04",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0017",
+      "criterion": "F05",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0017",
+      "criterion": "F06",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0017",
+      "criterion": "F07",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0017",
+      "criterion": "F08",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0017",
+      "criterion": "F09",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0017",
+      "criterion": "F10",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0017",
+      "criterion": "F11",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0017",
+      "criterion": "F12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0017",
+      "criterion": "F13",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0017",
+      "criterion": "F14",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0017",
+      "criterion": "F15",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0017",
+      "criterion": "F16",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0017",
+      "criterion": "F17",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0017",
+      "criterion": "F18",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0017",
+      "criterion": "F19",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0017",
+      "criterion": "F20",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0017",
+      "criterion": "F21",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "F0017",
+      "criterion": "F22",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0008",
+      "criterion": "T01",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0008",
+      "criterion": "T02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0008",
+      "criterion": "T03",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0008",
+      "criterion": "T04",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0008",
+      "criterion": "T05",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0009",
+      "criterion": "T01",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0009",
+      "criterion": "T02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0009",
+      "criterion": "T03",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0009",
+      "criterion": "T04",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0009",
+      "criterion": "T05",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0010",
+      "criterion": "T01",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0010",
+      "criterion": "T02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0010",
+      "criterion": "T03",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0010",
+      "criterion": "T04",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0010",
+      "criterion": "T05",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0011",
+      "criterion": "T01",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0011",
+      "criterion": "T02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0011",
+      "criterion": "T03",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0011",
+      "criterion": "T04",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0011",
+      "criterion": "T05",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0012",
+      "criterion": "T01",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0012",
+      "criterion": "T02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0012",
+      "criterion": "T03",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0012",
+      "criterion": "T04",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0012",
+      "criterion": "T05",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0013",
+      "criterion": "T01",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0013",
+      "criterion": "T02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0013",
+      "criterion": "T03",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0013",
+      "criterion": "T04",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0013",
+      "criterion": "T05",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0014",
+      "criterion": "T01",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0014",
+      "criterion": "T02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0014",
+      "criterion": "T03",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0014",
+      "criterion": "T04",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0014",
+      "criterion": "T05",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0015",
+      "criterion": "T01",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0015",
+      "criterion": "T02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0015",
+      "criterion": "T03",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0015",
+      "criterion": "T04",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0015",
+      "criterion": "T05",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "O0003",
+      "criterion": "O01",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "O0003",
+      "criterion": "O02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "O0003",
+      "criterion": "O03",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "O0003",
+      "criterion": "O04",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "O0003",
+      "criterion": "O05",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "O0003",
+      "criterion": "O06",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "O0003",
+      "criterion": "O07",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "S0001",
+      "criterion": "S01",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "S0001",
+      "criterion": "S02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "S0001",
+      "criterion": "S03",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "S0001",
+      "criterion": "S04",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "S0001",
+      "criterion": "S05",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "S0001",
+      "criterion": "S06",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "S0001",
+      "criterion": "S07",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "S0001",
+      "criterion": "S08",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "S0002",
+      "criterion": "S01",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "S0002",
+      "criterion": "S02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "S0002",
+      "criterion": "S03",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "S0002",
+      "criterion": "S04",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "S0002",
+      "criterion": "S05",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "S0002",
+      "criterion": "S06",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "S0002",
+      "criterion": "S07",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "S0002",
+      "criterion": "S08",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0016",
+      "criterion": "T01",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0016",
+      "criterion": "T02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0016",
+      "criterion": "T03",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0016",
+      "criterion": "T04",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "T0016",
+      "criterion": "T05",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D01",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D03",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D04",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D05",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D06",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D07",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D08",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D09",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D10",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D11",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D12",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D13",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "G0001",
+      "criterion": "G01",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "G0001",
+      "criterion": "G02",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "unit": "G0001",
+      "criterion": "G03",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    }
+  ],
+  "risk_reviews": [
+    {
+      "id": "R0001",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    },
+    {
+      "id": "R0002",
+      "status": "UNKNOWN",
+      "reason": "",
+      "anchors": []
+    }
+  ],
+  "profile_overrides": {},
+  "references": [],
+  "source_requests": [],
+  "workflow": {
+    "steps": [
+      {
+        "id": "contract",
+        "status": "UNKNOWN",
+        "reason": "",
+        "anchors": [],
+        "basis_sha256": "",
+        "recorded_at": "",
+        "reviewer": ""
+      },
+      {
+        "id": "draft",
+        "status": "UNKNOWN",
+        "reason": "",
+        "anchors": [],
+        "basis_sha256": "",
+        "recorded_at": "",
+        "reviewer": ""
+      },
+      {
+        "id": "initial_review",
+        "status": "UNKNOWN",
+        "reason": "",
+        "anchors": [],
+        "basis_sha256": "",
+        "recorded_at": "",
+        "reviewer": ""
+      },
+      {
+        "id": "source_search",
+        "status": "UNKNOWN",
+        "reason": "",
+        "anchors": [],
+        "basis_sha256": "",
+        "recorded_at": "",
+        "reviewer": ""
+      },
+      {
+        "id": "source_validation",
+        "status": "UNKNOWN",
+        "reason": "",
+        "anchors": [],
+        "basis_sha256": "",
+        "recorded_at": "",
+        "reviewer": ""
+      },
+      {
+        "id": "final_review",
+        "status": "UNKNOWN",
+        "reason": "",
+        "anchors": [],
+        "basis_sha256": "",
+        "recorded_at": "",
+        "reviewer": ""
+      }
+    ],
+    "history": [],
+    "reconciliation": null
+  },
+  "attribution_reviews": [
+    {
+      "unit": "H0001",
+      "unit_sha256": "7496fe8aa7acd77e51287bc51a3bf7433bd0538193cecaaa50f656f9b11836ed",
+      "status": "UNKNOWN",
+      "reason": "",
+      "claims": []
+    },
+    {
+      "unit": "O0001",
+      "unit_sha256": "b246b5a7f5261c1ecdbca659940a05c3367797562d35056f5e916094e8b746bf",
+      "status": "UNKNOWN",
+      "reason": "",
+      "claims": []
+    },
+    {
+      "unit": "F0001",
+      "unit_sha256": "652962c732a5b4b82898e759d4270f6429e0177e7ea369f0db20069023c73bd0",
+      "status": "UNKNOWN",
+      "reason": "",
+      "claims": []
+    },
+    {
+      "unit": "F0002",
+      "unit_sha256": "bba49a1a36e9fbd0215f1ec03213af13e101dfdbb9e74b69286dd693fdfb92ed",
+      "status": "UNKNOWN",
+      "reason": "",
+      "claims": []
+    },
+    {
+      "unit": "F0003",
+      "unit_sha256": "3288baf0a693e97d2c2293baa233c14be2c4e6236f0183d98b38dadea2bd01f3",
+      "status": "UNKNOWN",
+      "reason": "",
+      "claims": []
+    },
+    {
+      "unit": "F0004",
+      "unit_sha256": "61d9b2392dbbfe956d446d6ffb121e9a5d5834eeb599bc4cd53a6398749dd7d4",
+      "status": "UNKNOWN",
+      "reason": "",
+      "claims": []
+    },
+    {
+      "unit": "F0005",
+      "unit_sha256": "cc0bec69d2358a22e8fba525f724b0bc1bfc6bd13cedd06b00f088053f189d9b",
+      "status": "UNKNOWN",
+      "reason": "",
+      "claims": []
+    },
+    {
+      "unit": "F0006",
+      "unit_sha256": "3249262fd4adfabb6c96ad9e9cf28ec1f5eff654b3e3b6bbbd2e9175c70eb7f4",
+      "status": "UNKNOWN",
+      "reason": "",
+      "claims": []
+    },
+    {
+      "unit": "F0007",
+      "unit_sha256": "8bf11ae17993d93e4ede053922f3bc1cf902839041ccfb895b31b9b9ce711e70",
+      "status": "UNKNOWN",
+      "reason": "",
+      "claims": []
+    },
+    {
+      "unit": "F0008",
+      "unit_sha256": "7c9b1c4d2d178412d6b3c29f734be7e56f797fd2f33efc01208b8216b7db22c7",
+      "status": "UNKNOWN",
+      "reason": "",
+      "claims": []
+    },
+    {
+      "unit": "H0002",
+      "unit_sha256": "b56b6b964d04a7b419684feb6e32d6335090f37289d6d1adad629317d5a8b8e8",
+      "status": "UNKNOWN",
+      "reason": "",
+      "claims": []
+    },
+    {
+      "unit": "O0002",
+      "unit_sha256": "c1c1b719b933cb6d8d8b5a62fcde49493c446d4cbb278bcd6c1552b5680f82d6",
+      "status": "UNKNOWN",
+      "reason": "",
+      "claims": []
+    },
+    {
+      "unit": "F0009",
+      "unit_sha256": "c6f4ae2beea857214277790927a0f5047f42895cbcfa741e64633bd8fa4d4fae",
+      "status": "UNKNOWN",
+      "reason": "",
+      "claims": []
+    },
+    {
+      "unit": "F0010",
+      "unit_sha256": "3939f3fd538b85910601f1b9cad867b63ced380958c53db53062dc0246ec6f3d",
+      "status": "UNKNOWN",
+      "reason": "",
+      "claims": []
+    },
+    {
+      "unit": "F0011",
+      "unit_sha256": "f0f8e85d023735aab7f32d9f123e04231ab67b238c8db7df17fc54c71d86b44e",
+      "status": "UNKNOWN",
+      "reason": "",
+      "claims": []
+    },
+    {
+      "unit": "F0012",
+      "unit_sha256": "2a0f9e4c24749c9f5c620728edcc3e34913a8050868fe8710e07a1bea3eaf4dc",
+      "status": "UNKNOWN",
+      "reason": "",
+      "claims": []
+    },
+    {
+      "unit": "F0013",
+      "unit_sha256": "9b62f98851941603d8de4a3ff7133271ecf38ffec61830d646f73fd892487dc9",
+      "status": "UNKNOWN",
+      "reason": "",
+      "claims": []
+    },
+    {
+      "unit": "F0014",
+      "unit_sha256": "7331a75e22da4b2a54436e850c9c7b24a1228226c9ae1add7647e8943b052776",
+      "status": "UNKNOWN",
+      "reason": "",
+      "claims": []
+    },
+    {
+      "unit": "F0015",
+      "unit_sha256": "cf1e20697f74a2e54d018f0992b4c920fe28f95da0452ada5545b050ba147553",
+      "status": "UNKNOWN",
+      "reason": "",
+      "claims": []
+    },
+    {
+      "unit": "F0016",
+      "unit_sha256": "417d747adb3c31c9c1376dcc6fcabfd334a4da84662545c2cb72695ac02d789b",
+      "status": "UNKNOWN",
+      "reason": "",
+      "claims": []
+    },
+    {
+      "unit": "F0017",
+      "unit_sha256": "1772882b42c76b9bfbd058f5e5939d6a54c463a496ca0de47b1b68da2c32b1d2",
+      "status": "UNKNOWN",
+      "reason": "",
+      "claims": []
+    },
+    {
+      "unit": "O0003",
+      "unit_sha256": "68b6c221c0b2bcf1747e6507fba3f91c9378713d9559768086428f6f3c30a9a9",
+      "status": "UNKNOWN",
+      "reason": "",
+      "claims": []
+    }
+  ]
+}

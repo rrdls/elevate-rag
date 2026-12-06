@@ -1,0 +1,839 @@
+[
+  {
+    "id": 1,
+    "kind": "cover",
+    "section": "ARTIGO · ENIAC",
+    "title": "Knowledge Graph-Guided Entity Linking with LLMs for the Identification of Construction Cost Items",
+    "accent": "Construction Cost Items",
+    "lines": [
+      "Renato Ramos · Renato Fileto — Universidade Federal de Santa Catarina",
+      "Diego Calvetti — Pontificia Universidad Católica de Chile",
+      "ENIAC 2026 · Encontro Nacional de Inteligência Artificial e Computacional.",
+      "BRACIS 2026 · marca do evento fornecida pelo autor."
+    ],
+    "notes": "Olá, sou Renato Ramos. Apresento nosso trabalho de vinculação de descrições a serviços da construção, com modelos de linguagem e grafo de conhecimento.\n\nTítulo em português (alternativa de fala): “Vinculação de entidades guiada por um grafo de conhecimento com grandes modelos de linguagem para a identificação de itens de custo da construção civil”.",
+    "sourceId": 1,
+    "sourceIds": [
+      1
+    ],
+    "seconds": 8
+  },
+  {
+    "id": 2,
+    "kind": "profile",
+    "section": "ARTIGO · ENIAC",
+    "title": "Renato Ramos",
+    "accent": "Ramos",
+    "lines": [
+      "Mestrando no PPGCC/UFSC",
+      "Bolsista FAPESC",
+      "LinkedIn: [linkedin.com/in/rrdls](https://www.linkedin.com/in/rrdls/)."
+    ],
+    "notes": "Sou mestrando no PPGCC da UFSC e bolsista da FAPESC. Também sou pesquisador de Engenharia e Tecnologia na Fundação CERTI. Vou começar pelo problema na construção civil.",
+    "sourceId": 2,
+    "sourceIds": [
+      2
+    ],
+    "seconds": 8
+  },
+  {
+    "id": 3,
+    "kind": "budget",
+    "section": "CONTEXTO E PROBLEMA",
+    "title": "Do projeto ao orçamento",
+    "accent": "orçamento",
+    "lines": [
+      "Projeto → serviços e quantidades → custos de referência → planilha orçamentária [TCU, 2014].",
+      "Nosso recorte: descrição → serviço de referência.",
+      "Não calculamos o orçamento completo.",
+      "SINAPI — Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil [IBGE, 2017]."
+    ],
+    "notes": "Orçar uma obra envolve identificar serviços, quantidades e custos unitários [TCU, 2014]. Nosso recorte é associar a descrição de um projeto ao serviço de referência. Usamos o SINAPI, Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil [IBGE, 2017]. Não geramos o orçamento completo.",
+    "sourceId": 3,
+    "sourceIds": [
+      3
+    ],
+    "seconds": 22
+  },
+  {
+    "id": 4,
+    "kind": "faucet-context",
+    "section": "CONTEXTO E PROBLEMA",
+    "title": "Uma torneira, serviços diferentes",
+    "accent": "serviços diferentes",
+    "lines": [
+      "Torneira cromada, de mesa, para lavatório, com sensor de presença.",
+      "Serviços e acionamentos: [CAIXA, 2026]. Ilustrações por IA, sem escala; lavatório apenas como contexto."
+    ],
+    "notes": "O alvo é o serviço SINAPI, não apenas o objeto. A descrição informa torneira cromada, de mesa, para lavatório e com sensor de presença. Há opções com sensor, botão de pressão e alavanca [CAIXA, 2026]. São exemplos, não uma saída observada do modelo.",
+    "sourceId": 5,
+    "sourceIds": [
+      5
+    ],
+    "seconds": 22
+  },
+  {
+    "id": 5,
+    "kind": "linking-rationale",
+    "section": "MOTIVAÇÃO DA ABORDAGEM",
+    "title": "Da linguagem ao conhecimento técnico",
+    "accent": "conhecimento técnico",
+    "lines": [
+      "Vinculação de entidades (Entity Linking): descrição → serviço do catálogo [Sevgili et al., 2022].",
+      "Grandes modelos de linguagem (LLMs)",
+      "Interpretar descrições e extrair informações [Gatto et al., 2025].",
+      "Potencial para a tarefa",
+      "Limites nesta tarefa",
+      "Podem gerar informação incorreta: alucinações [Pan et al., 2024].",
+      "Interpretar o texto não assegura compatibilidade técnica com o catálogo.",
+      "Grafo de conhecimento SINAPI",
+      "Serviços, componentes, atributos e valores relacionados.",
+      "Opções explícitas do catálogo para orientar escolhas e consultas.",
+      "Conhecimento técnico organizado",
+      "Investigar a vinculação com interpretação orientada pelo catálogo."
+    ],
+    "notes": "O exemplo mostra por que reconhecer o objeto não basta. Grandes modelos de linguagem, ou LLMs, já foram aplicados à classificação de descrições de serviços de construção e à extração de informações [Gatto et al., 2025]. Mas podem gerar informação incorreta, problema conhecido como alucinação [Pan et al., 2024]. Nesta tarefa, interpretar o texto não assegura compatibilidade com o catálogo. Por isso, estruturamos o conhecimento SINAPI em um grafo: serviços, componentes, atributos, valores e relações. Na proposta, fornecemos opções do grafo para orientar escolhas e consultas. Investigamos essa combinação na vinculação de entidades; a pergunta vem a seguir.",
+    "sourceId": 6,
+    "sourceIds": [
+      6
+    ],
+    "seconds": 30
+  },
+  {
+    "id": 6,
+    "kind": "question",
+    "section": "CONTEXTO E PROBLEMA",
+    "title": "Pergunta e contribuições",
+    "accent": "contribuições",
+    "lines": [
+      "em que medida um método em etapas, combinando modelos de linguagem e um grafo de conhecimento, melhora a vinculação de descrições de serviços a itens do catálogo SINAPI, em comparação com recuperação híbrida (busca semântica e por termos) seguida de desambiguação por modelo de linguagem?",
+      "Representação: grafo SINAPI.",
+      "Método: interpretação em etapas e recuperação no grafo.",
+      "Evidência: comparação e diagnóstico de erros."
+    ],
+    "notes": "Comparamos duas estratégias completas: decisões intermediárias guiadas pelo grafo e recuperação híbrida, que combina similaridade semântica e correspondência de termos; ambas são seguidas de seleção pelo modelo. As contribuições são a representação SINAPI, seu uso na vinculação e a avaliação com diagnóstico das perdas.",
+    "sourceId": 7,
+    "sourceIds": [
+      7
+    ],
+    "seconds": 15
+  },
+  {
+    "id": 7,
+    "kind": "related-overview",
+    "section": "TRABALHOS RELACIONADOS",
+    "title": "Trabalhos relacionados",
+    "accent": "relacionados",
+    "lines": [
+      "Classificação de descrições de serviços e extração de informações [Gatto et al., 2025].",
+      "Dados em português para classificação multirrótulo [Sousa et al., 2025].",
+      "Gestão de ativos e consulta a dados de edificações [Boscariol et al., 2024; Iranmanesh et al., 2025].",
+      "Seleção de produtos com requisitos de sustentabilidade [Stellmacher et al., 2025].",
+      "Lacuna abordada no recorte do artigo",
+      "Vinculação de entidades a códigos de serviços SINAPI, para além da extração de campos ou classificação, usando restrições do catálogo nas decisões e na recuperação.",
+      "Resposta proposta: grafo SINAPI como camada de restrições da vinculação em etapas."
+    ],
+    "notes": "Os trabalhos de custos destacados tratam de extração e classificação [Gatto et al., 2025; Sousa et al., 2025]. Outras linhas combinam grafos e LLMs para ativos, consultas e produtos [Boscariol et al., 2024; Iranmanesh et al., 2025; Stellmacher et al., 2025]. Nossa lacuna é vincular descrições a códigos SINAPI usando o conhecimento do catálogo nas decisões e na recuperação. Não alegamos ausência universal de Entity Linking.",
+    "sourceId": 8,
+    "sourceIds": [
+      8,
+      9
+    ],
+    "seconds": 25
+  },
+  {
+    "id": 8,
+    "kind": "pipeline-overview",
+    "section": "PROPOSTA · VISÃO GERAL",
+    "title": "Do grafo à vinculação: o fluxo completo",
+    "accent": "fluxo completo",
+    "lines": [
+      "Construção do grafo",
+      "Documentação SINAPI",
+      "Extração e integração",
+      "Grafo SINAPI (RDF) · GraphDB",
+      "Vinculação de serviços",
+      "Descrição",
+      "Classe SINAPI",
+      "Grupo funcional",
+      "Caderno técnico",
+      "Componente",
+      "Atributos",
+      "Recuperar candidatos",
+      "Selecionar serviços",
+      "Serviços SINAPI",
+      "Opções e contexto do grafo",
+      "LLM: interpretação e seleção.",
+      "Grafo: expansão e recuperação via SPARQL.",
+      "Redesenho da visão geral do artigo ENIAC · detalhes e limites nas próximas telas."
+    ],
+    "notes": "Aqui está o fluxo geral. O grafo fornece opções ao modelo nas decisões de classe, grupo, caderno, componente e atributos. Famílias são expandidas em componentes originais para recuperar serviços. No backend GraphDB, o programa constrói consultas SPARQL; não pede ao LLM que escreva a consulta. Os candidatos são reunidos, ordenados e limitados antes da seleção final. As setas tracejadas representam opções e contexto. O artigo descreve classe de rótulo único; o código inspecionado admite múltiplas classes. Essa inspeção não certifica a configuração histórica da avaliação. RDF representa as relações por triplas de sujeito, predicado e objeto [W3C, 2014].",
+    "sourceId": 17,
+    "sourceIds": [
+      17
+    ],
+    "seconds": 30
+  },
+  {
+    "id": 9,
+    "kind": "ontology",
+    "section": "PROPOSTA · 01 CONSTRUÇÃO DO GRAFO",
+    "title": "A ontologia organiza o que será consultado",
+    "accent": "o que será consultado",
+    "lines": [
+      "Esquema: tipos de entidade e propriedades.",
+      "Classe · grupo funcional · caderno · componente original · família normalizada · atributo · valor · serviço.",
+      "TBox: terminologia; ABox: asserções sobre instâncias [Herman, 2005].",
+      "Entrega: documentação técnica convertida em relações consultáveis para identificar serviços da construção civil."
+    ],
+    "notes": "Começamos pelo fluxo 01: a construção do grafo. O esquema conecta serviço, caderno técnico, componente original e valores dos atributos. A família normalizada reúne componentes originais para as consultas. Classe SINAPI e grupo funcional organizam o roteamento. TBox designa a terminologia; ABox, as asserções sobre instâncias [Herman, 2005]. Consultamos relações registradas; não alegamos uma prova automática de compatibilidade. A entrega transforma documentação técnica em relações consultáveis, permitindo buscar serviços e suas características sem limitar a base a uma classificação de textos.",
+    "sourceId": 11,
+    "sourceIds": [
+      11
+    ],
+    "seconds": 25
+  },
+  {
+    "id": 10,
+    "kind": "faucet-tbox-abox",
+    "section": "PROPOSTA · 01 CONSTRUÇÃO DO GRAFO",
+    "title": "TBox e ABox no exemplo da torneira",
+    "accent": "exemplo da torneira",
+    "lines": [
+      "TBox: terminologia; ABox: asserções sobre instâncias [Herman, 2005].",
+      "Tipos: ServicoSinapi, Componente e ValorAtributo; propriedades: COMPONENTE e ACIONAMENTO.",
+      "Serviço 100854: tipo ServicoSinapi, componente TORNEIRA e acionamento SENSOR DE PRESENÇA.",
+      "TORNEIRA é instância de Componente; SENSOR DE PRESENÇA é instância de ValorAtributo.",
+      "INHI é uma categoria do catálogo, instância de ClasseSinapi, não o tipo ontológico do serviço."
+    ],
+    "notes": "Exemplo opcional. TBox declara a terminologia e ABox afirma dados sobre instâncias [Herman, 2005]. No nosso esquema há os tipos ServicoSinapi, Componente e ValorAtributo e os predicados COMPONENTE e ACIONAMENTO. No grafo,100854 é um serviço concreto: liga-se ao componente TORNEIRA e ao valor SENSOR DE PRESENÇA. TORNEIRA é instância de Componente, não subclasse OWL de serviço. INHI é categoria do catálogo, instância de ClasseSinapi. As ligações mostram dados armazenados, sem demonstrar uma validação automática de compatibilidade.",
+    "supplemental": true,
+    "sourceId": 11,
+    "sourceIds": [
+      11
+    ],
+    "seconds": 0
+  },
+  {
+    "id": 11,
+    "kind": "scope",
+    "section": "PROPOSTA · 01 CONSTRUÇÃO DO GRAFO",
+    "title": "O recorte do grafo avaliado",
+    "accent": "avaliado",
+    "lines": [
+      "Recorte INHI/INEL: 2 classes SINAPI, 12 grupos funcionais e 500 componentes originais.",
+      "3.174 serviços · 35 cadernos técnicos · 307 grupos normalizados de componentes.",
+      "133 tipos de atributos · 1.227 valores de atributos: contagens publicadas.",
+      "Classes, grupos e componentes originais conferidos nos artefatos do estudo.",
+      "Caracterização do estudo, não recontagem do RDF atual nem de todo o SINAPI."
+    ],
+    "notes": "O recorte tem duas classes SINAPI, doze grupos funcionais, 35 cadernos, 500 componentes originais e 3.174 serviços. O artigo publica 307 grupos normalizados, 133 tipos de atributos e 1.227 valores. São unidades diferentes e contagens do estudo, não de todo o SINAPI nem uma recontagem do arquivo atual.",
+    "sourceId": 16,
+    "sourceIds": [
+      16
+    ],
+    "seconds": 16
+  },
+  {
+    "id": 12,
+    "kind": "faucet-worked-example",
+    "section": "PROPOSTA · EXEMPLO OPCIONAL",
+    "title": "Fluxo de vinculação no exemplo da torneira",
+    "accent": "exemplo da torneira",
+    "lines": [
+      "Dados reais do grafo; escolhas do LLM ilustradas.",
+      "Torneira cromada, de mesa, para lavatório, com sensor de presença.",
+      "INHI · APARELHOS_SANITARIOS_METAIS_VALVULAS_E_REGISTROS · SINAPI-CT-LOUCAS-E-METAIS · TORNEIRA.",
+      "ACABAMENTO=CROMADA; INSTALACAO=MESA; TIPO=LAVATORIO; ACIONAMENTO=SENSOR DE PRESENÇA.",
+      "Consulta local conferida: 12 candidatos; o serviço 100854 recebe quatro coincidências.",
+      "Saída ilustrada 100854, não resposta histórica observada do LLM.",
+      "Atributos pontuam; não exigem coincidência integral para um serviço ser candidato."
+    ],
+    "notes": "Exemplo opcional, fora do orçamento de fala anterior. Mantemos a descrição da torneira com sensor. Os valores de classe, grupo, caderno, família e atributos estão no grafo, mas as escolhas do LLM e a seleção 100854 são ilustradas, não uma execução histórica observada. A consulta local ao ramo TORNEIRA com os quatro pares retornou 12 candidatos, com quatro coincidências para 100854. A presença dos outros candidatos mostra que coincidências pontuam, sem exigir compatibilidade integral.",
+    "supplemental": true,
+    "sourceId": 17,
+    "sourceIds": [
+      17
+    ],
+    "seconds": 0
+  },
+  {
+    "id": 13,
+    "kind": "document-tree",
+    "section": "PROPOSTA · 01 CONSTRUÇÃO DO GRAFO",
+    "title": "Ler o caminho ativo na documentação",
+    "accent": "documentação",
+    "lines": [
+      "Composição 100854 · Louças e metais · página 176 [CAIXA, 2026].",
+      "Árvore adaptada do caderno; ramificações selecionadas [CAIXA, 2026]. Ilustração gerada por IA, sem escala.",
+      "Caminho documental: TORNEIRA → LAVATÓRIO → CROMADA → MESA → SENSOR DE PRESENÇA [CAIXA, 2026].",
+      "Aqui: ler o caderno para construir o grafo. Depois: interpretar a descrição para consultá-lo."
+    ],
+    "notes": "Na árvore, seguimos torneira, lavatório, cromada, mesa e sensor [CAIXA, 2026]. Aqui construímos o grafo a partir do caderno; depois interpretamos a descrição para consultá-lo. A instrução não garante extração correta.",
+    "hiddenInPdf": true,
+    "sourceId": 13,
+    "sourceIds": [
+      13
+    ],
+    "seconds": 16
+  },
+  {
+    "id": 14,
+    "kind": "construction",
+    "section": "PROPOSTA · 01 CONSTRUÇÃO DO GRAFO",
+    "title": "Do caminho extraído às entidades e relações",
+    "accent": "entidades e relações",
+    "lines": [
+      "Imagem → caminho com rótulos e classes semânticas.",
+      "Prefixos comuns → árvore estruturada.",
+      "Página e texto → código, descrição e origem.",
+      "Curadoria e mapeamentos → componentes, atributos e famílias.",
+      "RDF materializado; proveniência preservada quando disponível."
+    ],
+    "notes": "A construção passa por leitura da imagem, consolidação dos caminhos, associação do código e da descrição pela página, curadoria e materialização das relações em RDF. Configurações explícitas ajustam papéis semânticos e mapeiam originais para famílias. A proveniência localiza a origem, mas não comprova fidelidade. NeOn situa o reúso de recursos não ontológicos [Suárez-Figueroa et al., 2015].",
+    "hiddenInPdf": true,
+    "sourceId": 14,
+    "sourceIds": [
+      14
+    ],
+    "seconds": 22
+  },
+  {
+    "id": 15,
+    "kind": "attributes",
+    "section": "PROPOSTA · 02 ENTITY LINKING",
+    "title": "Extração de atributos da descrição",
+    "accent": "da descrição",
+    "lines": [
+      "Entrada didática",
+      "Torneira cromada de mesa para lavatório, com sensor de presença.",
+      "Ramo do grafo: INHI · Louças e metais · TORNEIRA.",
+      "“cromada” → ACABAMENTO = CROMADA.",
+      "“de mesa” → INSTALACAO = MESA; opções ilustradas: MESA / PAREDE.",
+      "“lavatório” → TIPO = LAVATORIO; opções ilustradas: LAVATORIO / TANQUE.",
+      "“sensor de presença” → ACIONAMENTO = SENSOR DE PRESENÇA; alternativa ilustrada: COM ALAVANCA.",
+      "As combinações vêm dos serviços do ramo, não do produto livre das opções.",
+      "Aplicação não informada: não preencher.",
+      "Dados do grafo derivados de [CAIXA, 2026]; ilustração didática gerada por IA, não saída observada do modelo de vinculação."
+    ],
+    "notes": "Retomamos a descrição com sensor de presença. Temos quatro atributos da torneira: acabamento cromado, instalação de mesa, tipo lavatório e acionamento por sensor [CAIXA, 2026]. Interpretamos a descrição para consultar o grafo, não para reconstruir o caderno. As combinações vêm dos serviços cadastrados; não preenchemos aplicação PCD ausente. É uma ilustração, não resposta observada do modelo.",
+    "hiddenInPdf": true,
+    "sourceId": 21,
+    "sourceIds": [
+      21
+    ],
+    "seconds": 26
+  },
+  {
+    "id": 16,
+    "kind": "retrieval",
+    "section": "PROPOSTA · 02 ENTITY LINKING",
+    "title": "Filtrar o ramo; pontuar coincidências",
+    "accent": "pontuar coincidências",
+    "lines": [
+      "Mesmo ramo: Louças e metais · componente original TORNEIRA · grupo funcional informado.",
+      "Pedido ilustrativo: CROMADA · MESA · LAVATORIO · SENSOR DE PRESENÇA.",
+      "100854: CROMADA · MESA · LAVATORIO · SENSOR DE PRESENÇA → 4 pontos.",
+      "106779: CROMADA · MESA · LAVATORIO · FECHAMENTO AUTOMÁTICO → 3 pontos.",
+      "106778: CROMADA · MESA · LAVATORIO · COM ALAVANCA → 3 pontos.",
+      "Um predicado com valor coincidente soma um ponto; zero também é permitido.",
+      "Pontuar não é exigir todos os pares nem certificar compatibilidade técnica.",
+      "Corte estrito em k. Desempate global: coincidências, ordem do ramo, código textual e descrição.",
+      "106778: PCD (pessoa com deficiência) [CAIXA, 2026]. Cálculo didático, não ranking integral."
+    ],
+    "notes": "Cada predicado coincidente soma um ponto: quatro para sensor, três para as alternativas do exemplo [CAIXA, 2026]. Divergências não excluem automaticamente. Unimos ramos, deduplicamos, ordenamos e cortamos em k. O LLM recebe descrição, candidatos e metadados para escolher até três serviços ou retornar vazio; essa instrução não certifica compatibilidade técnica. Na fronteira de k, o empate não amplia a lista. A ordem global usa pontuação, quantidade de coincidências, ordem do ramo, código textual e descrição; os últimos critérios não medem compatibilidade.",
+    "sourceId": 22,
+    "sourceIds": [
+      22
+    ],
+    "seconds": 22
+  },
+  {
+    "id": 17,
+    "kind": "baseline-overview",
+    "section": "ABORDAGEM DE COMPARAÇÃO",
+    "title": "Baseline: da busca híbrida à seleção",
+    "accent": "busca híbrida à seleção",
+    "lines": [
+      "Indexação offline",
+      "Serviços do grafo",
+      "Descrição e metadados",
+      "Representações",
+      "Densa + esparsa",
+      "Índice Qdrant",
+      "Vetores e metadados",
+      "Consulta da descrição",
+      "Descrição",
+      "Busca densa",
+      "Vetores do texto",
+      "Busca lexical",
+      "Termos e pesos",
+      "Fusão RRF",
+      "Posições nas listas",
+      "Candidatos",
+      "Deduplicar · até k",
+      "Seleção LLM",
+      "Até K = 3",
+      "Conferir códigos",
+      "Serviços SINAPI",
+      "Dados do índice",
+      "Pertencimento à lista não certifica compatibilidade técnica.",
+      "Esquema da implementação do comparador · RRF (Reciprocal Rank Fusion): [Cormack et al., 2009]."
+    ],
+    "notes": "O comparador indexa as descrições dos mesmos serviços e conserva os metadados. A consulta percorre buscas densa e lexical. A RRF, Reciprocal Rank Fusion, combina posições nas duas listas [Cormack et al., 2009]. Depois há deduplicação, corte em k e seleção pelo modelo, limitada a três serviços. O comparador confere os códigos recebidos e mantém as descrições oficiais. Esse controle de pertencimento também não certifica compatibilidade técnica. A representação densa usa qwen3-embedding:0.6b [Qwen3-Embedding]. A representação lexical usa Qdrant/bm25 por meio do FastEmbed [FastEmbed 0.8.0].",
+    "sourceId": 26,
+    "sourceIds": [
+      26
+    ],
+    "seconds": 35
+  },
+  {
+    "id": 18,
+    "kind": "dataset",
+    "section": "AVALIAÇÃO EXPERIMENTAL",
+    "title": "Dados de projetos públicos",
+    "accent": "projetos públicos",
+    "lines": [
+      "UBS Porte I · Creche Pré-Escola Tipo 1 · CEU da Cultura — Núcleo Básico.",
+      "7 fontes de planilhas → 813 descrições extraídas.",
+      "Consolidação de duplicatas exatas → 683 descrições únicas.",
+      "Recorte de avaliação → 354 descrições com referência não vazia.",
+      "332 códigos-alvo distintos."
+    ],
+    "notes": "Três projetos públicos e sete fontes de planilhas produziram 813 descrições, consolidadas em 683 únicas. O benchmark contém 354 entradas com referência não vazia e 332 códigos-alvo. A entrada concatena campos descritivos; quantidade e origem ficam como metadados. Itens fora do recorte ou sem serviço compatível foram excluídos, portanto não avaliamos sua rejeição correta.",
+    "sourceId": 34,
+    "sourceIds": [
+      34
+    ],
+    "seconds": 24
+  },
+  {
+    "id": 19,
+    "kind": "spreadsheet-examples",
+    "section": "AVALIAÇÃO · DADOS DE ENTRADA",
+    "title": "Exemplos reais das planilhas",
+    "accent": "reais das planilhas",
+    "lines": [
+      "UBS Porte I: recortes reais de listas de materiais hidrossanitárias e elétricas.",
+      "Vista preparada: Nº, Descrição + item, Quantidade e Unidade; origens e linhas identificadas.",
+      "Seção, subseção, descrição e item compõem o texto; quantidade e unidade são metadados.",
+      "Não são códigos SINAPI já vinculados."
+    ],
+    "notes": "As tabelas mostram linhas reais das listas de materiais da UBS com descrição e item já concatenados. Mantivemos número, quantidade, unidade e origem. O contexto de seção e subseção também compõe a entrada do método; quantidade e unidade permanecem nos metadados. Não são códigos SINAPI já vinculados.",
+    "supplemental": true,
+    "sourceId": 34,
+    "sourceIds": [
+      34
+    ],
+    "seconds": 15
+  },
+  {
+    "id": 20,
+    "kind": "gold",
+    "section": "AVALIAÇÃO EXPERIMENTAL",
+    "title": "A referência é um conjunto de códigos aceitáveis",
+    "accent": "códigos aceitáveis",
+    "lines": [
+      "Sugestões automáticas → conferência do autor, engenheiro civil.",
+      "Consulta ao grafo e aos documentos SINAPI.",
+      "Uma descrição pode admitir vários caminhos e códigos compatíveis.",
+      "Referência anotada ≠ catálogo de custos ≠ resposta do modelo avaliado.",
+      "Sem segundo anotador independente documentado.",
+      "354 descrições avaliadas com códigos conferidos pelo autor, engenheiro civil."
+    ],
+    "notes": "São 354 descrições avaliadas com códigos de referência. A referência admite conjuntos de códigos aceitáveis. Houve sugestões automáticas, conferidas por mim, engenheiro civil, consultando o grafo e os documentos SINAPI. Preservamos alternativas quando faltam distinções na descrição. Não há segunda anotação independente documentada. A saída do modelo não se torna automaticamente a referência.",
+    "sourceId": 35,
+    "sourceIds": [
+      35
+    ],
+    "seconds": 24
+  },
+  {
+    "id": 21,
+    "kind": "gold-record-example",
+    "section": "AVALIAÇÃO · GOLD STANDARD",
+    "title": "Exemplo do padrão de referência",
+    "accent": "padrão de referência",
+    "lines": [
+      "Registro anotado real: consolidated-spreadsheet-chunk-0523.",
+      "PVC ACESSÓRIOS - PVC ESGOTO - TUBO PVC PONTA-BOLSA C/ VIROLA - 100 MM - 4\"",
+      "gold_classification: INHI, grupo funcional de esgoto, caderno de instalações prediais de esgoto, componente TUBO.",
+      "gold_extraction: DIMENSAO_NOMINAL = 100 MM.",
+      "gold_disambiguation: 89714, 89800 e 89848; um item com três alternativas.",
+      "As aplicações dos serviços diferem na posição de instalação [CAIXA, 2023]; o texto não especifica essa posição."
+    ],
+    "notes": "Este é o registro real 0523: tubo PVC de 100 mm. A referência reúne classificação, atributo e códigos aceitáveis. O texto não define a posição de instalação; a anotação aceita 89714, 89800 e 89848, cujos serviços diferem nessa aplicação [CAIXA, 2023]. É uma descrição com um item de referência e três alternativas, não três acertos exigidos. A referência é usada na avaliação posterior, não enviada como entrada ao modelo.",
+    "supplemental": true,
+    "sourceId": 35,
+    "sourceIds": [
+      35
+    ],
+    "seconds": 25
+  },
+  {
+    "id": 22,
+    "kind": "model-configuration",
+    "section": "AVALIAÇÃO EXPERIMENTAL",
+    "title": "Modelos e configuração experimental",
+    "accent": "configuração experimental",
+    "lines": [
+      "LLMs orientados a custo de provedores distintos: openai/gpt-5.4-nano e google/gemini-3.1-flash-lite.",
+      "Artigo: temperatura 0 e saídas estruturadas quando suportadas.",
+      "Registros preservados: reasoning_effort=low; denso via Ollama com dimensão configurada 1.024.",
+      "Busca densa qwen3-embedding:0.6b; busca lexical Qdrant/bm25 via FastEmbed; coleção densa configurada com cosseno.",
+      "Janela de contexto e limite de saída em tokens não informados no artigo; nenhum limite específico identificado nos registros consultados.",
+      "Não se atribui uma versão histórica ao FastEmbed a partir da documentação consultada."
+    ],
+    "notes": "O artigo escolhe dois LLMs orientados a custo, de provedores distintos. Usa temperatura zero e saída estruturada quando suportada. O comparador combina Qwen na busca densa e BM25 na lexical. Os registros acrescentam raciocínio low e dimensão densa configurada de 1.024. O artigo não informa janela de contexto ou limite de saída; não inventamos esses valores.",
+    "supplemental": true,
+    "sourceId": 36,
+    "sourceIds": [
+      36
+    ],
+    "seconds": 20
+  },
+  {
+    "id": 23,
+    "kind": "protocol",
+    "section": "AVALIAÇÃO EXPERIMENTAL",
+    "title": "Configuração da avaliação experimental",
+    "accent": "avaliação experimental",
+    "lines": [
+      "2 estratégias × 2 modelos × 3 limites de candidatos.",
+      "GPT-5.4 nano · Gemini 3.1 Flash Lite.",
+      "k = 5, 10 ou 15 candidatos; K = 3 saídas finais.",
+      "Temperatura 0; saídas não resolvidas contam como erro final.",
+      "Etapas anteriores à recuperação são reutilizadas entre valores de k.",
+      "Mesmas entradas, universo e limite final; núcleo de instruções comum, com pós-controles diferentes.",
+      "Entity Linking: descrição → códigos SINAPI; recuperação, seleção final e decisões intermediárias."
+    ],
+    "notes": "São duas estratégias e três limites de candidatos: cinco, dez e quinze, mantendo até três serviços finais. Usamos as mesmas entradas e universo. Na proposta, decisões anteriores à recuperação são reutilizadas entre valores de k; as condições não são repetições físicas independentes do prefixo.",
+    "sourceId": 36,
+    "sourceIds": [
+      36
+    ],
+    "seconds": 15
+  },
+  {
+    "id": 24,
+    "kind": "metrics",
+    "section": "AVALIAÇÃO EXPERIMENTAL",
+    "title": "Métricas da avaliação",
+    "accent": "avaliação",
+    "lines": [
+      "Candidate Recall@k: ao menos um código aceitável entre até k candidatos.",
+      "Hit@3: ao menos um código aceitável entre até três serviços finais.",
+      "Exemplo didático: referência {A}; candidatos {A, B, C}; saída {B}.",
+      "No exemplo: recuperação acerta; vinculação final erra.",
+      "Hit@3 não exige que todas as saídas sejam aceitáveis.",
+      "Hit de roteamento: grupo, caderno e componente: ao menos um rótulo compatível em cada etapa.",
+      "F1 de classes e pares de atributos: média harmônica de precisão e revocação [Manning et al., 2008].",
+      "Saídas vazias: descrições sem código final.",
+      "Chamadas: média por descrição.",
+      "Tokens: média por descrição, em milhares.",
+      "Razão: tokens da proposta ÷ tokens do híbrido."
+    ],
+    "notes": "Candidate Recall verifica se há algum código aceitável entre até k candidatos; Hit@3, entre até três serviços finais. No exemplo, recuperar A e selecionar só B dá acerto na recuperação e erro final. O gabarito só entra na avaliação. Na proposta, Hits diagnosticam grupo, caderno e componente; F1 combina precisão e revocação [Manning et al., 2008]. Também reportamos saídas sem código final, médias de chamadas e tokens por descrição e razão de tokens proposta/híbrido.",
+    "sourceId": 38,
+    "sourceIds": [
+      38
+    ],
+    "seconds": 35
+  },
+  {
+    "id": 25,
+    "kind": "hit-chart",
+    "section": "RESULTADOS E DIAGNÓSTICOS",
+    "title": "Hit@3 maior nos seis pares observados",
+    "accent": "seis pares observados",
+    "lines": [
+      "N = 354 descrições por condição · mesma escala de 0 a 100%.",
+      "Proposta com grafo × comparador híbrido.",
+      "Gemini · k = 15: 96,61% × 82,49%.",
+      "342 × 292 descrições com acerto · diferença de 14,12 pontos percentuais.",
+      "Diferenças nos seis pares: 10,73 a 32,77 pontos percentuais."
+    ],
+    "notes": "A proposta teve Hit@3 maior nos seis pares. Com Gemini e quinze candidatos, acertou 342 das 354 descrições: 96,61%, contra 82,49% do comparador, diferença de 14,12 pontos percentuais. O maior ganho foi de 32,77 pontos, com Gemini e cinco candidatos. São comparações descritivas de sistemas completos; não isolam o efeito da ontologia.",
+    "sourceId": 40,
+    "sourceIds": [
+      40
+    ],
+    "seconds": 34
+  },
+  {
+    "id": 26,
+    "kind": "recall-chart",
+    "section": "RESULTADOS E DIAGNÓSTICOS",
+    "title": "Recuperação: Candidate Recall@k",
+    "accent": "Candidate Recall@k",
+    "lines": [
+      "Candidate Recall@k nos mesmos seis pares e 354 casos.",
+      "Gemini · k = 15: 97,46% × 83,05%.",
+      "Proposta: 345 descrições com alvo nos candidatos; 342 com acerto final.",
+      "A ausência do alvo e a seleção final inadequada são falhas distintas."
+    ],
+    "notes": "Na recuperação, Gemini com quinze candidatos disponibilizou um alvo em 345 descrições na proposta: 97,46%, contra 83,05% no comparador. A seleção final acertou 342. A diferença entre as contagens separa disponibilidade e escolha, mas não identifica os casos de erro. Essa interpretação continua sujeita à fronteira de pertencimento da saída à lista.",
+    "sourceId": 41,
+    "sourceIds": [
+      41
+    ],
+    "seconds": 24
+  },
+  {
+    "id": 27,
+    "kind": "stage-table",
+    "section": "RESULTADOS E DIAGNÓSTICOS",
+    "title": "Resultados por etapa",
+    "accent": "por etapa",
+    "lines": [
+      "n = 354 descrições por modelo · k = 5, 10 e 15.",
+      "Os quatro indicadores são iguais nos três valores de k de cada modelo.",
+      "Hit: ao menos uma alternativa compatível. F1 de classes: lista de rótulos, não primeira opção."
+    ],
+    "notes": "Agora comparamos as quatro etapas nos dois modelos. Esses resultados são iguais em k cinco, dez e quinze, com 354 descrições por modelo. A classe usa F1; os Hits de grupo, documentação e componente verificam ao menos uma alternativa compatível. São medidas das saídas de cada etapa, não percentuais cumulativos de um único funil.",
+    "omitNotice": true,
+    "sourceId": 42,
+    "sourceIds": [
+      42
+    ],
+    "seconds": 22
+  },
+  {
+    "id": 28,
+    "kind": "attribute-table",
+    "section": "RESULTADOS E DIAGNÓSTICOS",
+    "title": "Extração de atributos: F1",
+    "accent": "atributos: F1",
+    "lines": [
+      "Geral: atributos na referência · Condicional: primeira opção de componente correta.",
+      "F1 médio por descrição. Os subconjuntos condicionais diferem entre modelos; não demonstram efeito causal.",
+      "Resultados preservados da proposta: dois modelos × três valores de k."
+    ],
+    "notes": "A tabela reúne os dois modelos nos três valores de k. O F1 geral considera 348 descrições com atributos na referência. A condição de primeira opção de componente correta seleciona 277 casos para GPT e 325 para Gemini. Os F1 são médias por descrição; os subconjuntos diferem entre modelos. Isso não demonstra o efeito causal de corrigir o componente.",
+    "omitNotice": true,
+    "sourceId": 43,
+    "sourceIds": [
+      43
+    ],
+    "seconds": 23
+  },
+  {
+    "id": 29,
+    "kind": "noanswers",
+    "section": "RESULTADOS E DIAGNÓSTICOS",
+    "title": "Saídas finais vazias",
+    "accent": "finais vazias",
+    "lines": [
+      "Sem resposta final · k = 5 → 10 → 15.",
+      "Proposta/GPT: 27 → 23 → 24; proposta/Gemini: 7 → 5 → 6.",
+      "Híbrido/GPT: 53 → 40 → 40; híbrido/Gemini: 67 → 40 → 25.",
+      "Valores centrais do híbrido: detalhe dos registros preservados.",
+      "Todos os 354 casos têm referência não vazia."
+    ],
+    "notes": "A tabela preserva todas as contagens de saídas vazias. A proposta teve menos vazios em todas as condições. Os valores intermediários do comparador detalham os registros preservados da mesma avaliação. Como os 354 casos têm referência não vazia, isso não mede rejeição correta de entradas incompatíveis.",
+    "sourceId": 44,
+    "sourceIds": [
+      44
+    ],
+    "seconds": 20
+  },
+  {
+    "id": 30,
+    "kind": "trace",
+    "section": "RESULTADOS E DIAGNÓSTICOS",
+    "title": "Diagnóstico: dificuldades e local da perda",
+    "accent": "local da perda",
+    "lines": [
+      "O registro intermediário ajuda a localizar onde a alternativa aceitável deixa de estar disponível.",
+      "Dificuldades relatadas: descrição pouco específica, atributos ausentes ou divergentes e confusões de contexto ou serviços semelhantes.",
+      "Confrontar ramos, candidatos e seleção com as alternativas da referência.",
+      "Local da perda não é causa comprovada; esta síntese não apresenta frequências por motivo."
+    ],
+    "notes": "Aqui o objetivo não é repetir a pipeline, mas interpretar as falhas. O artigo relata descrições pouco específicas, atributos ausentes ou divergentes e confusões entre contextos ou serviços semelhantes. Confrontamos o registro com a referência: o alvo se perdeu no ramo, na recuperação e no corte ou na seleção? Isso localiza a perda, mas não comprova sua causa nem mostra frequências por motivo.",
+    "sourceId": 45,
+    "sourceIds": [
+      45
+    ],
+    "seconds": 24
+  },
+  {
+    "id": 31,
+    "kind": "tokens",
+    "section": "RESULTADOS E DIAGNÓSTICOS",
+    "title": "Consumo: chamadas e tokens",
+    "accent": "chamadas e tokens",
+    "lines": [
+      "Comparador: uma chamada de LLM por descrição.",
+      "Proposta: médias de 6,31 chamadas com GPT e 6,35 com Gemini.",
+      "Tokens médios por descrição nas seis condições.",
+      "Razão proposta/híbrido: 2,49× a 5,66×.",
+      "Tokens não são preço nem latência."
+    ],
+    "notes": "O ganho veio com mais uso de modelo: uma chamada por descrição no comparador, contra médias de 6,31 com GPT e 6,35 com Gemini na proposta. As razões de tokens variaram de 2,49 a 5,66; com Gemini e quinze candidatos, 2,64. Etapas compartilhadas são atribuídas ao caminho. Tokens não medem preço, latência nem custo integral de implantação.",
+    "omitNotice": true,
+    "sourceId": 46,
+    "sourceIds": [
+      46
+    ],
+    "seconds": 30
+  },
+  {
+    "id": 32,
+    "kind": "study-conclusions",
+    "section": "CONCLUSÕES",
+    "title": "Conclusões do trabalho",
+    "accent": "Conclusões",
+    "lines": [
+      "Entity Linking a serviços SINAPI com interpretação por LLM, opções do grafo e registro das decisões intermediárias.",
+      "Maior Hit@3 nos seis pares modelo × k avaliados, no recorte INHI/INEL.",
+      "Gemini 3.1 Flash Lite, k = 15, N = 354: 96,61% contra 82,49%; +14,12 pontos percentuais.",
+      "Mais chamadas e tokens: razão de tokens proposta/híbrido de 2,49 a 5,66 nos seis pares.",
+      "O registro permite localizar perdas; a comparação de sistemas completos não isola o efeito causal da ontologia."
+    ],
+    "notes": "O trabalho formula a identificação de serviços SINAPI como Entity Linking com decisões intermediárias registradas. A proposta teve maior Hit@3 nos seis pares avaliados. No destaque, 96,61% contra 82,49%, com Gemini e quinze candidatos. Essa vantagem veio com mais chamadas e tokens. São resultados do recorte estudado e de sistemas completos, não efeito causal isolado da ontologia.",
+    "supplemental": true,
+    "sourceId": 49,
+    "sourceIds": [
+      49
+    ],
+    "seconds": 20
+  },
+  {
+    "id": 33,
+    "kind": "future",
+    "section": "TRABALHOS FUTUROS",
+    "title": "Próximas investigações",
+    "accent": "investigações",
+    "lines": [
+      "Ampliar classes SINAPI representadas.",
+      "Avaliar descrições narrativas mais longas.",
+      "Avaliar outros LLMs, comparando qualidade e consumo.",
+      "Propostas de continuidade, não capacidades já demonstradas."
+    ],
+    "notes": "Os próximos passos são ampliar classes SINAPI, avaliar descrições narrativas mais longas e experimentar outros LLMs, comparando qualidade da vinculação e consumo nas mesmas condições. São propostas de continuidade, ainda dependentes de avaliação.",
+    "omitNotice": true,
+    "sourceId": 48,
+    "sourceIds": [
+      48
+    ],
+    "seconds": 14
+  },
+  {
+    "id": 34,
+    "kind": "thanks",
+    "section": "AGRADECIMENTO",
+    "title": "Obrigado!",
+    "accent": "Obrigado!",
+    "lines": [
+      "Renato Ramos · Renato Fileto — UFSC",
+      "Diego Calvetti — UC Chile",
+      "Código e dados"
+    ],
+    "notes": "Código e dados estão disponíveis no endereço e no QR. Muito obrigado! Fico à disposição para perguntas.",
+    "sourceId": 49,
+    "sourceIds": [
+      49
+    ],
+    "seconds": 8
+  },
+  {
+    "id": 35,
+    "kind": "cover",
+    "section": "ARTIGO · ENIAC",
+    "title": "Knowledge Graph-Guided Entity Linking with LLMs for the Identification of Construction Cost Items",
+    "accent": "Construction Cost Items",
+    "lines": [
+      "Renato Ramos · Renato Fileto — Universidade Federal de Santa Catarina",
+      "Diego Calvetti — Pontificia Universidad Católica de Chile",
+      "ENIAC 2026 · Encontro Nacional de Inteligência Artificial e Computacional.",
+      "BRACIS 2026 · marca do evento fornecida pelo autor."
+    ],
+    "notes": "Fico à disposição para perguntas.",
+    "sourceId": 50,
+    "sourceIds": [
+      50
+    ],
+    "seconds": 1
+  },
+  {
+    "id": 36,
+    "kind": "references",
+    "section": "REFERÊNCIAS",
+    "title": "Referências: domínio e vinculação",
+    "accent": "",
+    "lines": [
+      "TRIBUNAL DE CONTAS DA UNIÃO. [Orientações para elaboração de planilhas orçamentárias de obras públicas](https://portal.tcu.gov.br/publicacoes-institucionais/cartilha-manual-ou-tutorial/orientacoes-para-elaboracao-de-planilhas-orcamentarias-de-obras-publicas). Brasília: TCU, 2014.",
+      "IBGE. [Sistema nacional de pesquisa de custos e índices da construção civil: métodos de cálculo](https://biblioteca.ibge.gov.br/visualizacao/livros/liv99992.pdf). Rio de Janeiro: IBGE, 2017. Relatórios metodológicos, v. 43. ISBN 978-85-240-4408-3.",
+      "CAIXA ECONÔMICA FEDERAL. [SINAPI: caderno técnico de composições — instalações prediais de esgoto: tubos e conexões](https://www.caixa.gov.br/sinapi). Última atualização: ago. 2023; aferição: ago. 2022. Versão documental preservada localmente.",
+      "SEVGILI, Özge; SHELMANOV, Artem; ARKHIPOV, Mikhail; PANCHENKO, Alexander; BIEMANN, Chris. Neural Entity Linking: A Survey of Models Based on Deep Learning. Semantic Web, v. 13, n. 3, p. 527–570, 2022. [DOI: 10.3233/SW-222986](https://doi.org/10.3233/SW-222986). Conteúdo consultado: [arXiv:2006.00575v4](https://arxiv.org/abs/2006.00575v4), 7 abr. 2022.",
+      "MANNING, Christopher D.; RAGHAVAN, Prabhakar; SCHÜTZE, Hinrich. [Introduction to Information Retrieval](https://nlp.stanford.edu/IR-book/). Cambridge University Press, 2008. Edição HTML dos autores; seções [Dot products](https://nlp.stanford.edu/IR-book/html/htmledition/dot-products-1.html) e [Evaluation of unranked retrieval sets](https://nlp.stanford.edu/IR-book/html/htmledition/evaluation-of-unranked-retrieval-sets-1.html).",
+      "CAIXA ECONÔMICA FEDERAL. [SINAPI: caderno técnico de composições — louças e metais](https://www.caixa.gov.br/sinapi). AF_02/2026; atualização das composições consultadas: 2 mar. 2026. Versão local consultada: p.176, 230 e 256; árvore da composição 100854."
+    ],
+    "notes": "Referências preservadas para consulta; sem leitura na exposição.",
+    "sourceId": 51,
+    "sourceIds": [
+      51
+    ],
+    "seconds": 0
+  },
+  {
+    "id": 37,
+    "kind": "references",
+    "section": "REFERÊNCIAS",
+    "title": "Referências: trabalhos relacionados",
+    "accent": "",
+    "lines": [
+      "GATTO, Chiara; MIRARCHI, Claudio; PAVAN, Alberto. Towards Automation in Cost Estimation: LLM-based Methodology for Classifying and Extracting Cost Data from Tender Documents. European Conference on Computing in Construction, 2025. [DOI: 10.35490/EC3.2025.370](https://doi.org/10.35490/EC3.2025.370).",
+      "SOUSA, Luís Jacques de; MARTINS, João Poças; SANHUDO, Luís; SILVA, João Miguel. Portuguese Construction Dataset for AI: BOQ Text Extraction and Synthetic Data Augmentation Using LLMs. European Conference on Computing in Construction, 2025. [DOI: 10.35490/EC3.2025.454](https://doi.org/10.35490/EC3.2025.454).",
+      "BOSCARIOL, Marta; MESCHINI, Silvia; TAGLIABUE, Lavinia Chiara. A Methodological Approach to Asset Information Management via Knowledge Graphs and Large Language Models. European Conference on Computing in Construction, 2024. [DOI: 10.35490/EC3.2024.286](https://doi.org/10.35490/EC3.2024.286).",
+      "IRANMANESH, Sima; SAADANY, Hadeel; VAKAJ, Edlira. LLM-assisted Graph-RAG Information Extraction from IFC Data. European Conference on Computing in Construction, 2025. [DOI: 10.35490/EC3.2025.366](https://doi.org/10.35490/EC3.2025.366).",
+      "STELLMACHER, Dominik; GROSSE LÖGTEN, Karina; THEISSEN, Sebastian; KELM, Agnes; MEINS-BECKER, Anica. Digital Decision Support in Construction: Analysis of Information Requirements and Data Provision for AI-based Selection of Sustainable Building Products. European Conference on Computing in Construction, 2025. [DOI: 10.35490/EC3.2025.236](https://doi.org/10.35490/EC3.2025.236)."
+    ],
+    "notes": "Referências preservadas para consulta; sem leitura na exposição.",
+    "sourceId": 52,
+    "sourceIds": [
+      52
+    ],
+    "seconds": 0
+  },
+  {
+    "id": 38,
+    "kind": "references",
+    "section": "REFERÊNCIAS",
+    "title": "Referências: representação",
+    "accent": "",
+    "lines": [
+      "HERMAN, Ivan. [Tutorial on Semantic Web Technologies](https://www.w3.org/2005/Talks/1214-Trento-IH/Overview.pdf). W3C, Trento, 14 dez. 2005. Página 49 do PDF: distinção TBox/ABox.",
+      "W3C. [RDF 1.1 Concepts and Abstract Syntax](https://www.w3.org/TR/2014/REC-rdf11-concepts-20140225/). Editores: Richard Cyganiak, David Wood e Markus Lanthaler. W3C Recommendation, 25 fev. 2014.",
+      "SUÁREZ-FIGUEROA, Mari Carmen; GÓMEZ-PÉREZ, Asunción; FERNÁNDEZ-LÓPEZ, Mariano. The NeOn Methodology framework: A scenario-based methodology for ontology development. Applied Ontology, v. 10, n. 2, 2015. [DOI: 10.3233/AO-150145](https://doi.org/10.3233/AO-150145).",
+      "PAN, S.; LUO, L.; WANG, Y.; CHEN, C.; WANG, J.; WU, X. Unifying Large Language Models and Knowledge Graphs: A Roadmap. 2024. Versão consultada: arXiv:2306.08302v3. https://arxiv.org/abs/2306.08302v3."
+    ],
+    "notes": "Referências preservadas para consulta; sem leitura na exposição.",
+    "sourceId": 53,
+    "sourceIds": [
+      53
+    ],
+    "seconds": 0
+  },
+  {
+    "id": 39,
+    "kind": "references",
+    "section": "REFERÊNCIAS",
+    "title": "Referências: recuperação e código",
+    "accent": "",
+    "lines": [
+      "ZHANG, Yanzhao; LI, Mingxin; LONG, Dingkun; ZHANG, Xin; LIN, Huan; YANG, Baosong; XIE, Pengjun; YANG, An; LIU, Dayiheng; LIN, Junyang; HUANG, Fei; ZHOU, Jingren. Qwen3 Embedding: Advancing Text Embedding and Reranking Through Foundation Models. [arXiv:2506.05176v1](https://arxiv.org/abs/2506.05176v1), 2025. Versão v1 consultada; o registro informa versão posterior.",
+      "QDRANT. [fastembed/sparse/bm25.py](https://github.com/qdrant/fastembed/blob/v0.8.0/fastembed/sparse/bm25.py). FastEmbed, tag v0.8.0, 2026; release de 23 mar. 2026. Código-fonte versionado; não é prova do ambiente histórico completo.",
+      "CORMACK, Gordon V.; CLARKE, Charles L. A.; BÜTTCHER, Stefan. Reciprocal Rank Fusion outperforms Condorcet and individual Rank Learning Methods. SIGIR, 2009, p. 758–759. [DOI: 10.1145/1571941.1572114](https://doi.org/10.1145/1571941.1572114).",
+      "RAMOS, Renato; FILETO, Renato; CALVETTI, Diego. [Knowledge Graph-Guided Entity Linking with LLMs for the Identification of Construction Cost Items](../../../artefatos-artigo/template-latex/sbc-template.tex). Artigo apresentado no ENIAC; fonte autoral local preservada.",
+      "AUTORES DO ESTUDO. Implementação da vinculação guiada pelo grafo, comparador híbrido e avaliador. Código-fonte autoral preservado no projeto; arquivos consultados identificados por hashes no inventário. [Repositório declarado no artigo](https://github.com/rrdls/sinapi-kg-entity-linking).",
+      "GOOGLE. [Understand and count tokens](https://ai.google.dev/gemini-api/docs/tokens). Gemini API — Google AI for Developers, s.d. Acesso em: 18 out. 2026. Fonte conceitual; não comprova o tokenizador histórico do experimento."
+    ],
+    "notes": "Referências preservadas para consulta; sem leitura na exposição.",
+    "sourceId": 54,
+    "sourceIds": [
+      54
+    ],
+    "seconds": 0
+  }
+]

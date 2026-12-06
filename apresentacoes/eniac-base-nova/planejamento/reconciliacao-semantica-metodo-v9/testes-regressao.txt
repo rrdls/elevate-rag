@@ -1,0 +1,100 @@
+TAP version 13
+# Subtest: 45 pares, 15 confrontos e 34 fontes atuais; vínculos íntegros
+ok 1 - 45 pares, 15 confrontos e 34 fontes atuais; vínculos íntegros
+  ---
+  duration_ms: 72.096673
+  type: 'test'
+  ...
+# Subtest: omissão, duplicação, par fora do escopo e evidência removida bloqueiam
+ok 2 - omissão, duplicação, par fora do escopo e evidência removida bloqueiam
+  ---
+  duration_ms: 8.134064
+  type: 'test'
+  ...
+# Subtest: FAIL só é substituído pelos três reexames exatos; C02/17 tem parecer próprio
+ok 3 - FAIL só é substituído pelos três reexames exatos; C02/17 tem parecer próprio
+  ---
+  duration_ms: 3.125623
+  type: 'test'
+  ...
+# Subtest: NA exige a condição literal do catálogo
+ok 4 - NA exige a condição literal do catálogo
+  ---
+  duration_ms: 0.594765
+  type: 'test'
+  ...
+# Subtest: mudança de valor, fala, seta, rótulo ou geometria não autorizada é detectada
+ok 5 - mudança de valor, fala, seta, rótulo ou geometria não autorizada é detectada
+  ---
+  duration_ms: 5.008327
+  type: 'test'
+  ...
+# Subtest: renomeação SVG preserva definições/destinos; referência trocada ou faltante não passa
+ok 6 - renomeação SVG preserva definições/destinos; referência trocada ou faltante não passa
+  ---
+  duration_ms: 0.272217
+  type: 'test'
+  ...
+# Subtest: crédito 28 e título/realocação 31 são delimitados; outras mudanças falham
+ok 7 - crédito 28 e título/realocação 31 são delimitados; outras mudanças falham
+  ---
+  duration_ms: 1.805281
+  type: 'test'
+  ...
+# Subtest: aplicação preserva literalmente os outros 512 objetos e os metadados
+ok 8 - aplicação preserva literalmente os outros 512 objetos e os metadados
+  ---
+  duration_ms: 343.754226
+  type: 'test'
+  ...
+# Subtest: 39 pares e 13 correspondências reais; fontes e evidências conservam bytes
+ok 9 - 39 pares e 13 correspondências reais; fontes e evidências conservam bytes
+  ---
+  duration_ms: 360.844554
+  type: 'test'
+  ...
+# Subtest: omissão, duplicação e mapeamento por ID incorreto são rejeitados
+ok 10 - omissão, duplicação e mapeamento por ID incorreto são rejeitados
+  ---
+  duration_ms: 2.125607
+  type: 'test'
+  ...
+# Subtest: mudança de texto, rótulo, SVG, fala ou objeto exige reexame
+ok 11 - mudança de texto, rótulo, SVG, fala ou objeto exige reexame
+  ---
+  duration_ms: 11.872073
+  type: 'test'
+  ...
+# Subtest: preparações compartilhadas e correções delimitadas conferem; novo salto é rejeitado
+ok 12 - preparações compartilhadas e correções delimitadas conferem; novo salto é rejeitado
+  ---
+  duration_ms: 7.996903
+  type: 'test'
+  ...
+# Subtest: NA literal e promoção de FAIL exigem a rechecagem exata
+ok 13 - NA literal e promoção de FAIL exigem a rechecagem exata
+  ---
+  duration_ms: 2.181884
+  type: 'test'
+  ...
+# Subtest: aplicação altera somente 39 pares; preserva literalmente os outros 518
+ok 14 - aplicação altera somente 39 pares; preserva literalmente os outros 518
+  ---
+  duration_ms: 430.376135
+  type: 'test'
+  ...
+# Subtest: delta não pode aprovar critério científico/global fora do escopo nem perder evidência
+ok 15 - delta não pode aprovar critério científico/global fora do escopo nem perder evidência
+  ---
+  duration_ms: 2.902171
+  type: 'test'
+  ...
+1..15
+# tests 15
+# suites 0
+# pass 15
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1155.094711

@@ -1,0 +1,91 @@
+{
+  "created_at": "2026-10-18T02:33:27.410388+00:00",
+  "status": "INITIALIZED_UNKNOWN_GATE_REJECTED_AS_EXPECTED",
+  "generator": {
+    "path": "../planejamento/ferramentas/iniciar-revisao-slides-v1.py",
+    "sha256": "1de2aa653c3a7d169881cae09a4c0bdf7c89007a0158a4294280343ff1bbe188"
+  },
+  "commands": [
+    {
+      "command": [
+        "/home/rrdls/.local/bin/python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "/home/rrdls/eqm-code-renato-ramos/.agents/skills/create-html-slides/tests",
+        "-v"
+      ],
+      "cwd": "/home/rrdls/eqm-code-renato-ramos",
+      "exit_code": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "test_absolute_refs_and_review_relative_evidence_paths_work (test_review_slides.ReviewSlidesTests.test_absolute_refs_and_review_relative_evidence_paths_work) ... ok\ntest_catalog_change_invalidates_existing_review (test_review_slides.ReviewSlidesTests.test_catalog_change_invalidates_existing_review) ... ok\ntest_cli_never_overwrites_inputs_with_report (test_review_slides.ReviewSlidesTests.test_cli_never_overwrites_inputs_with_report) ... ok\ntest_conditional_na_requires_exact_condition_and_evidence (test_review_slides.ReviewSlidesTests.test_conditional_na_requires_exact_condition_and_evidence) ... ok\ntest_current_sources_screens_pdf_and_evidence_all_rehashed (test_review_slides.ReviewSlidesTests.test_current_sources_screens_pdf_and_evidence_all_rehashed) ... ok\ntest_duplicate_pair_blocks (test_review_slides.ReviewSlidesTests.test_duplicate_pair_blocks) ... ok\ntest_duplicate_slide_and_shared_screenshot_block (test_review_slides.ReviewSlidesTests.test_duplicate_slide_and_shared_screenshot_block) ... ok\ntest_evidence_missing_or_unlocalized_blocks (test_review_slides.ReviewSlidesTests.test_evidence_missing_or_unlocalized_blocks) ... ok\ntest_failure_blocks (test_review_slides.ReviewSlidesTests.test_failure_blocks) ... ok\ntest_init_produces_unknown_only_and_refuses_overwrite (test_review_slides.ReviewSlidesTests.test_init_produces_unknown_only_and_refuses_overwrite) ... ok\ntest_integral_synthetic_record_accepted_and_cli_emits_report (test_review_slides.ReviewSlidesTests.test_integral_synthetic_record_accepted_and_cli_emits_report) ... ok\ntest_inventory_change_invalidates_existing_review (test_review_slides.ReviewSlidesTests.test_inventory_change_invalidates_existing_review) ... ok\ntest_malformed_input_fails_closed_and_cli_reports_failure (test_review_slides.ReviewSlidesTests.test_malformed_input_fails_closed_and_cli_reports_failure) ... ok\ntest_malformed_path_fails_closed (test_review_slides.ReviewSlidesTests.test_malformed_path_fails_closed) ... ok\ntest_missing_pair_blocks (test_review_slides.ReviewSlidesTests.test_missing_pair_blocks) ... ok\ntest_na_on_unconditional_criterion_blocks (test_review_slides.ReviewSlidesTests.test_na_on_unconditional_criterion_blocks) ... ok\ntest_removed_slide_or_wrong_page_count_blocks (test_review_slides.ReviewSlidesTests.test_removed_slide_or_wrong_page_count_blocks) ... ok\ntest_stored_screenshot_hash_tamper_blocks_even_rebound_review (test_review_slides.ReviewSlidesTests.test_stored_screenshot_hash_tamper_blocks_even_rebound_review) ... ok\ntest_unexpected_pair_blocks (test_review_slides.ReviewSlidesTests.test_unexpected_pair_blocks) ... ok\ntest_unknown_blocks (test_review_slides.ReviewSlidesTests.test_unknown_blocks) ... ok\n\n----------------------------------------------------------------------\nRan 20 tests in 0.299s\n\nOK\n",
+      "stdout": ""
+    },
+    {
+      "command": [
+        "/home/rrdls/.local/bin/python3",
+        "/home/rrdls/eqm-code-renato-ramos/.agents/skills/create-html-slides/scripts/review_slides.py",
+        "init",
+        "--inventory",
+        "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v1.json",
+        "--review",
+        "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-review-v1.json"
+      ],
+      "cwd": "/home/rrdls/eqm-code-renato-ramos",
+      "exit_code": 0,
+      "stdout_sha256": "5a6479e207f9a854158326cfc2a5aec1dd0f054d97691e669ee0d89587aacae8",
+      "stderr": "",
+      "stdout": "{\n  \"initialized\": true,\n  \"review\": \"/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-review-v1.json\",\n  \"judgments\": 545,\n  \"status\": \"UNKNOWN\",\n  \"errors\": [],\n  \"limits\": [\n    \"O gate verifica integridade, cobertura e declarações registradas; não julga beleza, clareza, plágio ou verdade científica.\",\n    \"Hashes vinculam os arquivos atuais; não demonstram que o revisor realmente examinou o conteúdo ou que a evidência sustenta o julgamento.\",\n    \"Localizadores e razões são exigidos, mas sua especificidade e pertinência semântica exigem conferência responsável.\",\n    \"A contagem PDF é metadado do inventário confrontado com a cobertura; este script não interpreta páginas, pixels, fontes ou geometria PDF.\",\n    \"O gate científico independente continua obrigatório no escopo de prosa científica alterada.\"\n  ]\n}\n"
+    },
+    {
+      "command": [
+        "/home/rrdls/.local/bin/python3",
+        "/home/rrdls/eqm-code-renato-ramos/.agents/skills/create-html-slides/scripts/review_slides.py",
+        "gate",
+        "--inventory",
+        "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v1.json",
+        "--review",
+        "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-review-v1.json",
+        "--report",
+        "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-gate-v1.json"
+      ],
+      "cwd": "/home/rrdls/eqm-code-renato-ramos",
+      "exit_code": 1,
+      "stdout_sha256": "5881bb4fef65a08351a69a68701a3d541ba39c63e916b97222a21d0cc8eb3e5b",
+      "stderr": ""
+    }
+  ],
+  "outputs": {
+    "inventory": {
+      "path": "slides-inventory-v1.json",
+      "sha256": "4ef64600b22fe3378634376465bc9c431df479b030dbb4e3d12d53ff9a6613f1"
+    },
+    "review": {
+      "path": "slides-review-v1.json",
+      "sha256": "5823c698ab018b1c806421093c7a22efb29b18589505180964b9d49c20d0d407"
+    },
+    "gate": {
+      "path": "slides-gate-v1.json",
+      "sha256": "5881bb4fef65a08351a69a68701a3d541ba39c63e916b97222a21d0cc8eb3e5b"
+    }
+  },
+  "coverage": {
+    "slides": 45,
+    "expected_pairs": 545,
+    "recorded_judgments": 545,
+    "unique_expected_pairs": 545,
+    "statuses": {
+      "UNKNOWN": 545
+    },
+    "evidence_references": 0,
+    "source_files": 210
+  },
+  "gate_errors": 1635,
+  "limits": [
+    "Inventário mecânico; não contém PASS, FAIL ou NA sem julgamento responsável. init oficial criará todos os 545 pares como UNKNOWN.",
+    "Títulos, falas, campos narrativos, menções e objetos são copiados das entradas vinculadas; não há descrição científica ou aprovação nova.",
+    "O registro inicial ainda não tem razões/evidências de julgamento: o gate deve reprovar. Imagens/recibos disponíveis não equivalem a inspeção ou pertinência de evidência.",
+    "Snapshot limitado à união dos recibos declarados e arquivos explícitos do gerador/skill; não realiza varredura geral fora da apresentação."
+  ]
+}

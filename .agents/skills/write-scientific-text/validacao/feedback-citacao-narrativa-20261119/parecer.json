@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "review_type": "delegated_ai",
+  "delegated_by_user": true,
+  "human_review_performed": false,
+  "delegation": {
+    "policy": ".agents/skills/AVAL-DELEGADO.md",
+    "assigned_by": "/root"
+  },
+  "reviewer": {
+    "agent": "/root/aval_skill_identificadores",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "independent_from_editor": true
+  },
+  "reviewed_at": "2026-11-20T02:38:16.002617+00:00",
+  "scope": "Somente o parágrafo novo sobre citação narrativa após a regra de citação por frase externa em references/attribution-and-references.md. Não aprova prosa da dissertação, fontes científicas, PDF ou capítulo.",
+  "sources": [
+    {
+      "path": ".agents/skills/AVAL-DELEGADO.md",
+      "sha256": "376ea8caa13b8be0c83903ec9248a3fb233db696554e30f9db798c76df8e3aaa"
+    },
+    {
+      "path": ".agents/skills/write-scientific-text/SKILL.md",
+      "sha256": "4a09c03cf56191043a9ccf2bd55c313039fd4b35dd81f71240b5d6940c65ab86"
+    },
+    {
+      "path": ".agents/skills/write-scientific-text/references/attribution-and-references.md",
+      "sha256": "e9e2673791afe85d3995f1a9b98fc105a738427ddc7800aa243279ab17404996"
+    },
+    {
+      "path": ".agents/skills/write-scientific-text/references/criteria.json",
+      "sha256": "708f797d786587a56437233364aa7377af029e0afb7a423caf05b4d57e518496"
+    },
+    {
+      "path": "dissertacao-nova-versao-template-ufsc/Arquivos/pacotes.tex",
+      "sha256": "186827376606f0c819eb351bce4d498619f3e11e07a08910838ece0d5afe2a40"
+    },
+    {
+      "path": "/usr/share/texlive/texmf-dist/tex/latex/abntex2/abntex2cite.sty",
+      "sha256": "f358a7e17ee9fac6db762969d720f0d4a5f16b3e498349a80cc9ae4470c62adf"
+    }
+  ],
+  "reviewed_change": {
+    "git_head": "870c608f0b94443afa51912e6057c72647e5d429",
+    "path": ".agents/skills/write-scientific-text/references/attribution-and-references.md",
+    "head_file_sha256": "c9949a6bd38f83c32357caf82556ab0f1636cadce502b5182785ca931469988a",
+    "diff_sha256": "6b0be21f3a0e2bbb150bae7efa2202aa3a95445013795888c495285c7c6c49bd"
+  },
+  "decision": "approved",
+  "recommendation": "Integrar a orientação localizada de citação narrativa. A última oração remete ao controle de suporte/amplitude já vigente; não é um segundo critério de diversidade de fontes.",
+  "mandatory_corrections": [],
+  "localized_decisions": [
+    {
+      "id": "V01",
+      "anchor": "Quando os autores forem sujeitos da oração, integrar autoria e data em uma citação narrativa compatível com a norma adotada",
+      "decision": "approve",
+      "reason": "Acrescenta a integração sintática da chamada bibliográfica quando a autoria funciona como sujeito. A condição e a compatibilidade com a norma evitam impor uma forma única a todos os estilos ou obrigar que toda frase comece por autores."
+    },
+    {
+      "id": "V02",
+      "anchor": "evitando repetir a mesma autoria em uma chamada parentética ao final",
+      "decision": "approve",
+      "reason": "Corrige duplicação na mesma atribuição sem dispensar a citação explícita da frase. A data pode integrar a chamada narrativa; não autoriza deixar a autoria manual sem data e chave rastreável."
+    },
+    {
+      "id": "V03",
+      "anchor": "Em LaTeX com o estilo autor-data deste projeto, conferir a renderização de `\\citeonline{chave}`",
+      "decision": "approve",
+      "reason": "A recomendação é condicionada ao estilo local. Arquivos/pacotes.tex seleciona abntex2cite com opção alf; os comentários da implementação instalada, linhas 65–68, identificam citeonline como forma de autoria e ano no sistema alf. O comando aparece com uma barra no Markdown. A regra exige conferir renderização, sem garantir resultado pelo nome do comando."
+    },
+    {
+      "id": "V04",
+      "anchor": "não concatenar nomes escritos manualmente a uma chamada que volta a imprimi-los",
+      "decision": "approve",
+      "reason": "Transforma a crítica de autoria duplicada em teste concreto de composição. Não proíbe citar autores manualmente em contextos distintos; rejeita a concatenação que repete esses nomes na própria atribuição."
+    },
+    {
+      "id": "V05",
+      "anchor": "Essa integração não dispensa o suporte de cada proposição nem autoriza ampliar um exemplo para uma caracterização geral da literatura",
+      "decision": "approve",
+      "reason": "Preserva a distinção entre forma narrativa e suporte científico. A seção D13 já controla amplitude; esta oração apenas impede interpretar a melhoria de forma como autorização de generalização. Não cria quota de referências, nova revisão ou duplicação de checklist."
+    }
+  ],
+  "verification": [
+    {
+      "kind": "diff_inspection",
+      "result": "PASS",
+      "evidence": "Diff inspecionado: acréscimo de um parágrafo na seção Origem de cada proposição; sem alteração do catálogo ou auditor."
+    },
+    {
+      "kind": "quick_validate",
+      "command": "/home/rrdls/miniconda3/bin/python3 /home/rrdls/.codex/skills/.system/skill-creator/scripts/quick_validate.py .agents/skills/write-scientific-text",
+      "result": "PASS",
+      "exit_code": 0,
+      "evidence": "Skill is valid!"
+    },
+    {
+      "kind": "existing_tests",
+      "result": "reported_previous_pass",
+      "evidence": "Coordenador informa 206 testes aprovados; saída anterior de 206 testes OK foi inspecionada pelo revisor no pacote precedente. Não houve mudança de código; não se executou nova suíte nem foram criados testes neste aval."
+    }
+  ],
+  "limitations": [
+    "Julgamento técnico delegado por IA distinto do editor, sem participação humana atribuída.",
+    "A renderização de uma ocorrência concreta de citeonline pertence à revisão do respectivo texto; não foi certificada por este parecer sobre a orientação."
+  ]
+}

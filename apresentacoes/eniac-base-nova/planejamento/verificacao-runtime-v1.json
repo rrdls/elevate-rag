@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "verifier": "/root/html_runtime_verifier",
+  "checkpoint": "6ddaa2c4bcde9b6a28400db83a30dd9ebe19ef30",
+  "date_utc": "2026-10-18",
+  "status": "TECHNICAL_SCOPE_PASS_NOT_FULL_FEATURE_APPROVAL",
+  "scope": ["R02", "R08", "R09_MECHANICAL_ONLY", "R10", "R12", "R13_CHECKPOINT_ONLY"],
+  "report": "../../../.specs/features/eniac-html-slides/validation-runtime-v1.md",
+  "scratch": "/tmp/eniac-runtime-v1.SyGfit",
+  "clean_install_scratch": "/tmp/eniac-clean-v1.EBeE9f",
+  "environment": {"node": "v22.17.0", "npm": "10.9.2", "chromium": "153.0.8010.12", "poppler": "AVAILABLE_HOST_INSTALLATION"},
+  "gates": {
+    "initial_tests": {"exit_code": 0, "passed": 42, "failed": 0, "skipped": 0},
+    "initial_build": {"exit_code": 0},
+    "strict_browser": {"exit_code": 0, "slides": 45, "notes": 45, "pending": [], "overflow": [], "overlaps": [], "external_requests": [], "failed_requests": []},
+    "export": {"exit_code": 0, "pages": 45, "rasters": 45, "all_media_boxes": [0, 0, 960, 540], "minimum_text_objects_per_page": 13, "minimum_vector_paths_per_page": 41, "notes_present": 0, "interface_hidden": true},
+    "screen_print": {"exit_code": 0, "slides": 45, "issues": 0, "localized_diagnostics": 1195, "pdf_fonts_checked": true},
+    "clean_npm_ci": {"exit_code": 0, "added_packages": 53, "initial_node_modules": "ABSENT", "symlink": false},
+    "clean_tests": {"exit_code": 0, "passed": 42, "failed": 0, "skipped": 0},
+    "clean_build": {"exit_code": 0},
+    "restored_targeted_tests": {"exit_code": 0, "passed": 23, "failed": 0, "skipped": 0}
+  },
+  "independent_probes": {"html_articles": 45, "full_slide_bitmaps_found": 0, "direct_url_edges": "PASS", "editable_key_guard": "PASS", "actual_fullscreen": true, "navigation_after_fullscreen_refusal": "PASS", "frozen_sources_match_export_receipt": 68, "frozen_sources_match_print_receipt": 68, "regenerated_build_files_match_print_receipt": 42, "equal_browser_screenshots": 45, "equal_pdf_rasters": 45, "identical_extracted_pdf_text": true},
+  "sensor": [
+    {"id": "M1", "mutation": "remove last-slide clamp", "command_exit": 1, "result": "KILLED"},
+    {"id": "M2", "mutation": "wx to w in capture writer", "command_exit": 1, "result": "KILLED"},
+    {"id": "M3", "mutation": "disable MediaBox rejection", "command_exit": 1, "result": "KILLED"}
+  ],
+  "mutated_sources_restored": true,
+  "frozen_pdf_sha256": "526a27ff2023727d27142d16bcdd08d3497b3e0a00ac698bcc8678829b8e50cf",
+  "scratch_pdf_sha256": "73abb77649434ac82b16099a459074cf1e8e0b7f8f9b4156258c6b9d43dd957c",
+  "service_probe": {"url": "http://127.0.0.1:4312/", "http_status": 200, "process_id": 2882650, "checked_at_utc": "2026-10-18T02:53:09Z"},
+  "remote_checkpoint": "6ddaa2c4bcde9b6a28400db83a30dd9ebe19ef30",
+  "limits": ["Scientific review and full visual catalogue excluded", "R09 human visual comparison remains pending", "npm dependencies installed cleanly on existing host with Chromium, Poppler and npm cache", "No binary determinism claim for regenerated PDF", "No edits to real code, tests, canonical receipts or global lessons; no commit/push by verifier"]
+}

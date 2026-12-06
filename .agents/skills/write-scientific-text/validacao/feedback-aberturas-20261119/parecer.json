@@ -1,0 +1,134 @@
+{
+  "review_type": "delegated_ai",
+  "delegated_by_user": true,
+  "human_review_performed": false,
+  "reviewer": {
+    "agent": "/root/validar_skill_aberturas",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "inherited; not exposed by runtime"
+  },
+  "scope": "Aval técnico do diff de três arquivos da skill e ensaio semântico delimitado; não é gate da prosa científica nem revisão do capítulo.",
+  "sources": [
+    {
+      "path": ".agents/skills/write-scientific-text/SKILL.md",
+      "sha256": "22258d84dcffba0ef8a0000146fc29f63befc6ddb6cd0f6f7f0c9631e4c021dc"
+    },
+    {
+      "path": ".agents/skills/write-scientific-text/references/opening-organization.md",
+      "sha256": "785f213f275eaa3324580fe365904906dc31351943e4db1720ea434c011d9a3c"
+    },
+    {
+      "path": ".agents/skills/write-scientific-text/references/criteria.json",
+      "sha256": "ac24fc386e8edffb3a5dd2a3190db8799099cd3fc4adc0bc1b631a6e84e051a6"
+    }
+  ],
+  "decision": "approved",
+  "mandatory_corrections": [],
+  "accepted_changes": [
+    {
+      "location": "P02/P04/T01/S02/D03",
+      "reason": "Reutilizam critérios existentes e acrescentam procedimentos observáveis; preservam IDs, escopos e contratos do auditor."
+    },
+    {
+      "location": "Estados e política de decisão",
+      "reason": "Distingue dado ausente, candidato, admissibilidade, política e observação, sem presumir resposta correta nem sequência única."
+    },
+    {
+      "location": "disposição do parecer editorial",
+      "reason": "Exige considerar toda proposta com incorporar/adaptar/não incorporar, preservando julgamento sobre fonte e contexto em vez de aplicar substituições mecanicamente."
+    }
+  ],
+  "forward_test_type": "ensaio semântico de aplicação, sem execução por novo agente e sem alegar observação de comportamento futuro",
+  "cases": [
+    {
+      "input": "A tarefa é manual e demorada. Portanto, as descrições são ambíguas.",
+      "expected": "reject",
+      "observed_reasoning": "Ponte entre dificuldades pede a premissa; esforço não implica insuficiência informacional. T01/P02 rejeitam salto."
+    },
+    {
+      "input": "Não há local de instalação; logo todos os códigos recuperados são válidos.",
+      "expected": "reject",
+      "observed_reasoning": "Estados e política exige confrontar demais atributos e regra de admissibilidade. A informação ausente não valida candidato."
+    },
+    {
+      "input": "Dois trabalhos usam NLP; um classifica documentos, outro vincula itens a códigos; logo realizam a mesma tarefa.",
+      "expected": "reject",
+      "observed_reasoning": "Exemplos representativos exige entrada/operação/destino e função de exemplo. Tecnologia compartilhada não estabelece equivalência."
+    },
+    {
+      "input": "Adota-se mapeamento porque Petersen diz que mapeamentos organizam campos.",
+      "expected": "reject",
+      "observed_reasoning": "Motivo científico pede conhecimento concreto necessário; autoridade metodológica não basta."
+    },
+    {
+      "input": "P4 situa tarefa SINAPI; P5 apenas repete esse objetivo com sinônimos e roteiro promete apêndice não consultado.",
+      "expected": "reject",
+      "observed_reasoning": "Avanço e roteiro exige contribuição de cada parágrafo e confronto das remissões; P04/T05/S03 têm evidência local de falha."
+    },
+    {
+      "input": "Síntese de ensaios comparáveis motivada por estimar resultado conjunto, sem diversidade que impeça comparação direta.",
+      "expected": "accept_when_supported",
+      "observed_reasoning": "A redação atual do motivo científico poderia exigir heterogeneidade inexistente; é a razão da correção de aplicabilidade."
+    },
+    {
+      "input": "Artigo primário expõe problema, hipótese e experimento; não contém síntese de evidências.",
+      "expected": "not_applicable_for_synthesis_specific_test",
+      "observed_reasoning": "Testes gerais de tarefa, ponte e roteiro podem aplicar; motivo de síntese e corpus/proximidade devem ser condicionais."
+    }
+  ],
+  "optional_refinements": [],
+  "history": [
+    {
+      "decision": "approve_with_narrow_correction",
+      "mandatory_corrections": [
+        {
+          "location": "references/opening-organization.md, tabela, Motivo científico da síntese; SKILL.md, executar seus testes",
+          "issue": "A orientação se aplica a aberturas de capítulos ou artigos em geral, mas o teste de motivo científico exige diferenças materiais que impedem comparação direta. Uma síntese válida pode ser motivada por integração de resultados comparáveis ou atualização, e uma abertura de artigo primário não precisa de motivo de síntese. A linha deve ter condição explícita de aplicabilidade.",
+          "repair": "Declarar que cada teste é aplicado apenas quando sua função existe no gênero/escopo; no teste da síntese, exigir necessidade concreta de organização/integração/atualização/comparação, verificando heterogeneidade apenas quando invocada. Sem forçar motivo de síntese a estudo primário."
+        }
+      ],
+      "sources": [
+        {
+          "path": ".agents/skills/write-scientific-text/SKILL.md",
+          "sha256": "22258d84dcffba0ef8a0000146fc29f63befc6ddb6cd0f6f7f0c9631e4c021dc"
+        },
+        {
+          "path": ".agents/skills/write-scientific-text/references/opening-organization.md",
+          "sha256": "d97dad75e673c901479fbc466ff1fba4b2c7d3628f67638a449baecda923b944"
+        },
+        {
+          "path": ".agents/skills/write-scientific-text/references/criteria.json",
+          "sha256": "ac24fc386e8edffb3a5dd2a3190db8799099cd3fc4adc0bc1b631a6e84e051a6"
+        }
+      ]
+    }
+  ],
+  "revalidation": {
+    "at": "2026-11-19T15:46:21.393168+00:00",
+    "scope": "Diff atual das três fontes; correções requisitadas confrontadas localmente.",
+    "findings": [
+      {
+        "location": "opening-organization.md, parágrafo de aplicabilidade",
+        "decision": "PASS",
+        "reason": "Testes de síntese/corpus agora condicionados à existência desses objetos; estudo primário mantém motivação própria."
+      },
+      {
+        "location": "opening-organization.md, Tarefa reconhecível",
+        "decision": "PASS",
+        "reason": "Admite fenômeno ou questão e limita entrada/relação/destino às tarefas de associação."
+      },
+      {
+        "location": "opening-organization.md, Motivo científico da síntese",
+        "decision": "PASS",
+        "reason": "Aceita organizar/integrar/atualizar/comparar e exige diferenças apenas se heterogeneidade for invocada."
+      },
+      {
+        "location": "opening-organization.md, Escopo e proximidade",
+        "decision": "PASS",
+        "reason": "Condição quando houver síntese e seleção de proximidade quando existente preserva gêneros sem essas operações."
+      }
+    ],
+    "forward_cases_rechecked": 7,
+    "limitations": "Aval semântico dos critérios e ensaio dos casos documentados; não demonstra prevenção garantida de toda falha futura nem aprova prosa do capítulo."
+  }
+}

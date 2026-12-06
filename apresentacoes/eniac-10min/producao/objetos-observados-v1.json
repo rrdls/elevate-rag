@@ -1,0 +1,92 @@
+[
+  {
+    "index": 1,
+    "additional_visible_text": [],
+    "structure": "Motivo editorial: documento → rede → lista. Não é subgrafo RDF nem evidência de uma execução. Título e autoria ocupam a hierarquia principal; não há código ou taxa neste motivo.",
+    "png_sha256": "bbc77c8662a5bfa3e2c25a1d4c2413e488ede5c2ee4e9380bc6a9e92985cd394"
+  },
+  {
+    "index": 2,
+    "additional_visible_text": [
+      "MATERIAL",
+      "SERVIÇO DE REFERÊNCIA · Fornecimento + instalação"
+    ],
+    "structure": "Contraste ilustrativo: tubo isolado grande à esquerda → catálogo SINAPI → contexto de instalação ligado a ponto de coleta à direita. Não há abraçadeiras, bases ou suportes no cartão do serviço. Dimensão nominal de 100 mm escrita, sem cota de comprimento. O alvo é fornecimento e instalação, não a lista de todos os objetos contextuais desenhados [CAIXA, 2023].",
+    "png_sha256": "f0916ae083abbbd5eca2bd2a9e329d5d0886762394910947bec65f44d8198830"
+  },
+  {
+    "index": 3,
+    "additional_visible_text": [
+      "Solo · Tubulação enterrada"
+    ],
+    "structure": "Corte didático sem escala: coleta → ramal horizontal (89714) → queda vertical/prumada (89800) → subcoletor aéreo (89848) → tubulação enterrada. Subcoletor permanece acima do solo. Chamadas estão ligadas aos trechos correspondentes; setas acompanham esgoto, sem linha de ventilação desenhada. São códigos de serviços de fornecimento e instalação [CAIXA, 2023].",
+    "png_sha256": "036e47b6d06d43c4cff6f48601244d9e6fce2a62f6e98e3890adc4a47681de2d"
+  },
+  {
+    "index": 4,
+    "additional_visible_text": [],
+    "structure": "Projeção esquemática de relações implementadas: Serviço SINAPI —COMPONENTE→ Componente original; Serviço SINAPI —pertenceAoCaderno→ Caderno técnico; Serviço SINAPI —predicado do atributo→ Valor de atributo; Componente original —normalizadoComo→ Família normalizada. Não são arestas entre classes OWL nem axiomas de domínio/alcance/cardinalidade. Distinção terminológica TBox/ABox explicitada no crédito local [Herman, 2005].",
+    "png_sha256": "2ef5fcfc318049de5118a9c7e6dcaa96511246ae0c24d870164de662a2c09162"
+  },
+  {
+    "index": 5,
+    "additional_visible_text": [
+      "Árvore adaptada de CAIXA, 2023 · p.20",
+      "Resumo do registro · Relações conceituais; rótulos abreviados"
+    ],
+    "structure": "Painéis em sequência: Documento → Caminho estruturado → Código e origem → Resumo do registro. Árvore adaptada, não fac-símile: TUBO PVC SÉRIE NORMAL INSTALADO EM RAMAL com alternativas 40 MM, 50 MM, 75 MM e 100 MM; somente 100 MM é caminho ativo preto. Registro intermediário conserva componente original → 100 MM, código 89714, caderno de esgoto, página 20 e fonte CAIXA 2023. A rede final resume serviço 89714 → componente/dimensão nominal/código/origem; os rótulos são conceituais e origem agrega documento/página/fonte, sem declarar um predicado RDF implementado. Não existe nó extra MATERIAL extraído [CAIXA, 2023].",
+    "png_sha256": "a54c7d93bbea24d30d3c621ed1dd7dea327c3032ceed02eaf20754bbae0172f3"
+  },
+  {
+    "index": 6,
+    "additional_visible_text": [
+      "INSTÂNCIA · ServicoSinapi",
+      "código literal: “89714”",
+      "relação · navegação"
+    ],
+    "structure": "O recurso do serviço 89714 é instância de ServicoSinapi, distinto do código literal 89714. Arestas sólidas: serviço —COMPONENTE→ componente original tubo instalado em ramal; serviço —pertenceAoCaderno→ caderno de esgoto; serviço —DIMENSAO_NOMINAL→ recurso 100 MM; original —normalizadoComo→ família TUBO. A curva azul tracejada retorna de TUBO ao original como navegação inversa, não como propriedade RDF nova. A legenda diferencia relação sólida de navegação tracejada. RDF é sujeito/predicado/objeto [W3C, 2014].",
+    "png_sha256": "bd10594dc62209417630f382cfaf0fe4e1b57aac1f822047984a0e567f7309d8"
+  },
+  {
+    "index": 7,
+    "additional_visible_text": [
+      "Categoria: instalações hidrossanitárias",
+      "Grupo funcional: esgoto",
+      "Caderno: caderno de esgoto",
+      "Componente normalizado: TUBO",
+      "Dimensão nominal: 100 MM",
+      "Descrição: tubo para esgoto, dimensão nominal 100 mm",
+      "Excerto didático, não retorno observado [CAIXA, 2023].",
+      "89714 (ramal) · 89800 (prumada) · 89848 (subcoletor aéreo) [CAIXA, 2023]."
+    ],
+    "structure": "Três macrozonas ligadas: INTERPRETAR → CONSULTAR → SELECIONAR. A interpretação fornece cinco campos; o exemplo está marcado como didático. Pequeno fluxo sob Operações: família TUBO → navegação inversa → componentes originais → consulta de serviços. Não é rede RDF nem aresta família → dimensão. A lista com 89714/89800/89848 é excerto didático explicitamente não observado, com crédito CAIXA local. A pontuação por coincidências não exige todas; há deduplicação, ordem decrescente e corte até k. A saída mostrada é PEDIDO: ATÉ 3 CÓDIGOS DA LISTA, não código selecionado ou garantia. Sem escores ou confiança inventados [CAIXA, 2023].",
+    "png_sha256": "d363827ddbf61ca18c929596dabf063dca9e2a319a4de40ab6b3a80cc5fdeec7"
+  },
+  {
+    "index": 8,
+    "additional_visible_text": [
+      "Categoria → Grupo funcional → Caderno → Componente → Atributos",
+      "EXEMPLO DIDÁTICO · Alvo: A · Saídas: A, B, C · A aceitável"
+    ],
+    "structure": "A entrada Descrição alimenta duas pistas. Proposta: decisões categoria → grupo funcional → caderno → componente → atributos, depois consulta ao grafo e seleção pelo modelo. Comparador: vetores por similaridade [Qwen3-Embedding] e termos ponderados [FastEmbed 0.8.0] convergem à fusão POR posições [Qdrant, s.d.], depois seleção pelo modelo. As pistas terminam em até 3 códigos; ícones de rede e listas são esquemáticos, não dados observados. O contrato distingue 354 descrições de 3.174 serviços. Exemplo explicitamente didático: referência A, saídas A/B/C, apenas A marcado aceitável; ilustra um acerto existencial, não correção de todas as saídas.",
+    "png_sha256": "e16137d611851da949b97fcff5633ee08ffc9e5cc5e2e656803280572dcf40d6"
+  },
+  {
+    "index": 9,
+    "additional_visible_text": [],
+    "structure": "Gráfico de barras horizontais pareadas: Hit@3 em %, eixo comum 0–100; teal = proposta com grafo, azul = comparador híbrido. N = 354 por condição, até 3 saídas. Valores grafo/híbrido: GPT-5.4 nano, k5 = 86,72/61,86; k10 = 87,85/71,47; k15 = 87,85/77,12. Gemini 3.1 Flash Lite, k5 = 95,20/62,43; k10 = 96,33/72,60; k15 = 96,61/82,49. Origem x = 240; largura de 100% = 870 pixels; cada barra = 870 × taxa / 100. Destaque Gemini k15: 342/354 contra 292/354, com 14,12 pontos percentuais. Doze valores e seis pares preservados, sem intervalo, significância ou efeito causal inventados. O PNG nativo é idêntico ao PNG determinístico verificado.",
+    "png_sha256": "171f2cbd005d2e38306e52e253da11034da4e5273ee6ea7f10fb005d5ba11474"
+  },
+  {
+    "index": 10,
+    "additional_visible_text": [],
+    "structure": "Destaque textual 2,64× com denominador explícito proposta/híbrido: tokens médios atribuídos por descrição. Mesma condição Gemini 3.1 Flash Lite, k = 15 e N = 354. Duas filas de blocos removidas; não há barras ou pictogramas contáveis sugerindo outra proporção. Ícones de documento, duas classes e anotação são contextuais, não preços, relógios, chamadas ou certificação independente. Limites legíveis: referências não vazias, duas classes, anotação assistida conferida por engenheiro civil sem segundo anotador independente documentado, rejeição não avaliada.",
+    "png_sha256": "218b04434882818262da11ff75613adcf39ff6aa40e2b0acca51683793fffc7c"
+  },
+  {
+    "index": 11,
+    "additional_visible_text": [],
+    "structure": "Síntese em três zonas: representação documental e relações; documento → grafo → lista para o método; seis pares simbólicos para os seis pares avaliados, sem escala quantitativa. Ícones são motivos editoriais, não afirmação de armazenamento em nuvem, execução observada ou taxa adicional. O texto limita Hit@3 e consumo ao recorte e à condição já apresentados. Fecho Obrigado. Perguntas? e afiliações UFSC/PUC Chile preservados.",
+    "png_sha256": "67dc90f83eb0075eb4230b38da76743ea76a9b604cf35e3c43723aaf44adf463"
+  }
+]

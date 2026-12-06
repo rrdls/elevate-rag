@@ -1,0 +1,3152 @@
+{
+  "schema_version": 1,
+  "document_sha256": "4484023ac31ca879d6e381476e144ca65161bfaccf20d4cfdfd25f7d01a45a56",
+  "catalog_sha256": "516a705a154bd207268f16d67149109cdd23bd9a7a0ff23c1243662d70f6f856",
+  "protocol_sha256": "6e88e0ee0de1d16a3e99f31aaccd71e5efe6611a0cf0604cea2f3322cff09571",
+  "manifest_sha256": "e3372053787336f177e79700bda6424be49cbc8964a01ce973eb877fd23323c2",
+  "contract": {
+    "operation": "review",
+    "scope": "fragment",
+    "language": "pt-BR",
+    "audience": "Cientistas da Computação no ENIAC, sem formação prévia em Engenharia Civil nem leitura prévia do artigo",
+    "discipline": "Ciência da Computação aplicada à construção civil",
+    "purpose": "Auditar os dois objetos efetivamente renderizados nas novas telas 4–5 e suas conexões de inserção3→4→5→6, sem reaprovar a prosa ou as onze telas antigas. Separar síntese autoral, tarefa externa e proposta/execução; confrontar pixels, fontes e recibos.",
+    "position": "embedded",
+    "before_is_boundary": false,
+    "after_is_boundary": false,
+    "citation_policy": {
+      "external_sentence_citation": true,
+      "consulted_support_required": true,
+      "verified_reference_required": true,
+      "common_knowledge_exemption": false
+    },
+    "reader_context": {
+      "assumed_knowledge": [
+        "Fundamentos de Ciência da Computação; noções de classificação, modelos de linguagem e grafos"
+      ],
+      "not_assumed": [
+        "Engenharia Civil",
+        "Orçamentação de obras",
+        "Conhecimento prévio do SINAPI",
+        "Leitura prévia do artigo ou da dissertação"
+      ],
+      "explanation_policy": "Apresentação oral de artigo no ENIAC: preparar conceitos civis antes do uso, usar o exemplo do tubo já apresentado nas telas 2–3 e explicar tarefas em entradas/saídas; o bloco não substitui metodologia completa nem revisão sistemática."
+    },
+    "permitted_sources": [
+      "NOVAS-TELAS.md, PLANEJAMENTO-12MIN.md e artefatos desta revisão na expansão autorizada",
+      "ROTEIRO-FALA.md de replanejamento somente como contexto das fronteiras e definições já apresentadas",
+      "artefatos-artigo/template-latex/sbc-template.tex",
+      "src/chain_kg/pipeline.py e src/chain_kg/graphdb_store.py",
+      "Quatro obras EC3: Gatto 2025 .370, Sousa 2025 .454, Boscariol 2024 .286 e Iranmanesh 2025 .366, suas páginas oficiais e originais",
+      "AGENTS.md, perfil-escrita.json e recursos da skill científica local",
+      "OBJETOS-NOVOS.md, ESTADO-NATIVO.json, parecer-visual-independente.json e recibos textuais reais navegador-verificado.json/play-verificado.json; PNGs novos somente para inspeção, não como fontes UTF-8."
+    ],
+    "excluded_sources": [
+      "Dissertação e seu capítulo de trabalhos relacionados",
+      "Planejamento ou fontes de planejamento/cap3",
+      "Outros artigos ou fontes externas além das quatro obras EC3 autorizadas",
+      "README como substituto da inspeção do código",
+      "Mutação de aplicativo, imagens, notas e registros textuais; fontes de dissertação/planejamento de cap3 e quaisquer credenciais."
+    ]
+  },
+  "reviewer": {
+    "id": "/root/conferir_numeros_eniac",
+    "kind": "agent",
+    "independent": true
+  },
+  "sources": [
+    {
+      "id": "ART",
+      "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+      "role": "evidence",
+      "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+    },
+    {
+      "id": "PIPE",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/pipeline.py",
+      "role": "evidence",
+      "sha256": "0bae46d982ba579bdf60a548de5b9fd21dd7e6b890965095929f14f3fb0d16f8"
+    },
+    {
+      "id": "STORE",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/graphdb_store.py",
+      "role": "evidence",
+      "sha256": "439d645f6c7559005b26b7586d66953205227a97406669c180f09cff247ba0f1"
+    },
+    {
+      "id": "PLAN",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/PLANEJAMENTO-12MIN.md",
+      "role": "original",
+      "sha256": "61df0925d3315e1289c9e95969b51c5015a65b608b2c1dc775005f59a87a6c0a"
+    },
+    {
+      "id": "BEFORE",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/replanejamento/ROTEIRO-FALA.md",
+      "role": "context_before",
+      "sha256": "2a138b9fb0db2edc02e3414e6fbbc2f87f4e6fba79f56609451566edaca383ca"
+    },
+    {
+      "id": "AFTER",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/replanejamento/ROTEIRO-FALA.md",
+      "role": "context_after",
+      "sha256": "2a138b9fb0db2edc02e3414e6fbbc2f87f4e6fba79f56609451566edaca383ca"
+    },
+    {
+      "id": "ORIGINAL",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/NOVAS-TELAS.md",
+      "role": "original",
+      "sha256": "bcb6828fd8709101e08c80d32982a02671c91b3b99400961155f297a164d23b3"
+    },
+    {
+      "id": "BIB",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/BIBLIOGRAFIA-TEXTO.md",
+      "role": "bibliography",
+      "sha256": "3f24f3c2bcb8a101b2c8bc77ce7b01660f3c534ff649fe16cc3d701e0006ae2e"
+    },
+    {
+      "id": "MG",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/fonte-ec32025_370.txt",
+      "role": "metadata",
+      "sha256": "8281eb89b6102510511aadd4ad103d846daa02361930cb3bc27b26dea1eac3c3",
+      "authority": "publisher",
+      "url": "https://ec-3.org/publication/ec32025_370/",
+      "retrieved_at": "2026-10-17T20:02:09.369772+00:00"
+    },
+    {
+      "id": "EG",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/fonte-ec32025_370.txt",
+      "role": "evidence",
+      "sha256": "8281eb89b6102510511aadd4ad103d846daa02361930cb3bc27b26dea1eac3c3",
+      "reference": "G",
+      "version": "Resumo oficial do registro EC3 consultado em 17/10/2026",
+      "extent": "abstract",
+      "identity_check": {
+        "status": "PASS",
+        "reason": "Título e autoria do registro oficial correspondem à obra e ao DOI citados; a extensão consultada é o resumo.",
+        "quote": "Towards Automation in Cost Estimation: LLM-based Methodology for Classifying and Extracting Cost Data from Tender Documents\nChiara Gatto, Claudio Mirarchi, Alberto Pavan\nDOI: 10.35490/EC3.2025.370"
+      },
+      "url": "https://ec-3.org/publication/ec32025_370/",
+      "retrieved_at": "2026-10-17T20:02:09.369772+00:00"
+    },
+    {
+      "id": "MS",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/fonte-ec32025_454.txt",
+      "role": "metadata",
+      "sha256": "292bd0a1da8a150a9d79a65431ba795fa3f2b0f1e7aedbe1b6d6794ed4be231b",
+      "authority": "publisher",
+      "url": "https://ec-3.org/publication/ec32025_454/",
+      "retrieved_at": "2026-10-17T20:02:11.604739+00:00"
+    },
+    {
+      "id": "ES",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/fonte-ec32025_454.txt",
+      "role": "evidence",
+      "sha256": "292bd0a1da8a150a9d79a65431ba795fa3f2b0f1e7aedbe1b6d6794ed4be231b",
+      "reference": "S",
+      "version": "Resumo oficial do registro EC3 consultado em 17/10/2026",
+      "extent": "abstract",
+      "identity_check": {
+        "status": "PASS",
+        "reason": "Título e autoria do registro oficial correspondem à obra e ao DOI citados; a extensão consultada é o resumo.",
+        "quote": "Portuguese Construction Dataset for AI BOQ Text Extraction and Synthetic Data Augmentation Using LLMs\nLuís Jacques de Sousa1,2, João Poças Martins2, Luís Sanhudo1, João Miguel Silva1\n1 BUILT CoLAB—The Collaborative Laboratory for the Built Environment of the Future, Portugal\n2 CONSTRUCT-GEQUALTEC, Department of Civil and Georesources Engineering, Faculty of Engineering (FEUP), University of Porto\nDOI: 10.35490/EC3.2025.454"
+      },
+      "url": "https://ec-3.org/publication/ec32025_454/",
+      "retrieved_at": "2026-10-17T20:02:11.604739+00:00"
+    },
+    {
+      "id": "MB",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/fonte-ec32024_286.txt",
+      "role": "metadata",
+      "sha256": "2c10e70ab8c25174d2abeb2d74955afb65c813b475b20ec25bf5b399c0b5056a",
+      "authority": "publisher",
+      "url": "https://ec-3.org/publication/ec32024_286/",
+      "retrieved_at": "2026-10-17T20:02:13.617755+00:00"
+    },
+    {
+      "id": "EB",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/fonte-ec32024_286.txt",
+      "role": "evidence",
+      "sha256": "2c10e70ab8c25174d2abeb2d74955afb65c813b475b20ec25bf5b399c0b5056a",
+      "reference": "B",
+      "version": "Resumo oficial do registro EC3 consultado em 17/10/2026",
+      "extent": "abstract",
+      "identity_check": {
+        "status": "PASS",
+        "reason": "Título e autoria do registro oficial correspondem à obra e ao DOI citados; a extensão consultada é o resumo.",
+        "quote": "A Methodological Approach to Asset Information Management via Knowledge Graphs and Large Language Models\nMarta Boscariol1, Silvia Meschini2, Lavinia Chiara Tagliabue2\n1 Department of Management, Università degli Studi di Torino, 10134 Turin, IT\n2 Department of Computer Science, Università degli Studi di Torino, 10134 Turin, IT\nDOI: 10.35490/EC3.2024.286"
+      },
+      "url": "https://ec-3.org/publication/ec32024_286/",
+      "retrieved_at": "2026-10-17T20:02:13.617755+00:00"
+    },
+    {
+      "id": "MI",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/fonte-ec32025_366.txt",
+      "role": "metadata",
+      "sha256": "5a5725607f587fbe212ed7e1afd9ab0cb05ecce243abef138e8196e3b4d1b9f4",
+      "authority": "publisher",
+      "url": "https://ec-3.org/publication/ec32025_366/",
+      "retrieved_at": "2026-10-17T20:02:15.217928+00:00"
+    },
+    {
+      "id": "EI",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/fonte-ec32025_366.txt",
+      "role": "evidence",
+      "sha256": "5a5725607f587fbe212ed7e1afd9ab0cb05ecce243abef138e8196e3b4d1b9f4",
+      "reference": "I",
+      "version": "Resumo oficial do registro EC3 consultado em 17/10/2026",
+      "extent": "abstract",
+      "identity_check": {
+        "status": "PASS",
+        "reason": "Título e autoria do registro oficial correspondem à obra e ao DOI citados; a extensão consultada é o resumo.",
+        "quote": "LLM-assisted Graph-RAG Information Extraction from IFC Data\nSima Iranmanesh, Hadeel Saadany, Edlira Vakaj\nDOI: 10.35490/EC3.2025.366"
+      },
+      "url": "https://ec-3.org/publication/ec32025_366/",
+      "retrieved_at": "2026-10-17T20:02:15.217928+00:00"
+    },
+    {
+      "id": "BG",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/trecho-boscariol-grafo.txt",
+      "role": "evidence",
+      "sha256": "90830e1751a451c9ae5ad8d7819441ce030b7fd9737d7043575f246965f67794",
+      "reference": "B",
+      "url": "https://ec-3.org/wp-content/uploads/2025/10/EC32024_286.pdf",
+      "retrieved_at": "2026-10-17T20:07:43.302674+00:00",
+      "version": "PDF final EC3 2024; passagens das páginas 3–4",
+      "extent": "excerpt",
+      "identity_check": {
+        "status": "PASS",
+        "reason": "Confrontei título, três autoras e ano da primeira página do PDF oficial com o registro EC3 e o DOI 2024.286; o trecho de nós/arestas é da página 4.",
+        "quote": "A METHODOLOGICAL APPROACH TO ASSET INFORMATION MANAGEMENT\nVIA KNOWLEDGE GRAPHS AND LARGE LANGUAGE MODELS"
+      }
+    },
+    {
+      "id": "NATIVE",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/ESTADO-NATIVO.json",
+      "sha256": "cfc0c822d244f0996b355d91ad8e9e5a4092361101aef4501e386f9a5c98847a",
+      "role": "rendered"
+    },
+    {
+      "id": "VISUAL",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/parecer-visual-independente.json",
+      "sha256": "5c14506ba45a0f56582fcfb9c31db59a8eb9f8ef10369127ae20f6f4a9b10375",
+      "role": "evidence"
+    },
+    {
+      "id": "BROWSER",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/navegador-verificado.json",
+      "sha256": "e997c45a4e759b884a28e864fcdf6b42fd74ae9e1df194fb0a34ce72d96d6a0c",
+      "role": "rendered"
+    },
+    {
+      "id": "PLAY",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/play-verificado.json",
+      "sha256": "9085fe60ea33f2ae07bf59a1ecaf905d0ad2ba0e6cced97daf690852165d8d3b",
+      "role": "rendered"
+    }
+  ],
+  "witnesses": {
+    "OW-H0001": {
+      "unit": "H0001",
+      "quote": "Objetos novos — apresentação ENIAC"
+    },
+    "OW-H0002": {
+      "unit": "H0002",
+      "quote": "Objeto A"
+    },
+    "OW-O0001": {
+      "unit": "O0001",
+      "quote": "```text\nImagem: slides/slide-4.png\nSHA256: 74f2017c69cbb3d04e3cd00a0b9c25e300805109bed7cf8fa5a43a89d67b3706\nTexto visível confrontado com a imagem:\nENIAC\nTextos de custos: classificar e estruturar\nTrabalhos relacionados · 1/2\nDescrições de custos → taxonomia de três níveis e extração de informações [Gatto et al., 2025].\nItens de contratação em português → conjunto rotulado para classificação multirrótulo [Sousa et al., 2025].\nAmpliação do treinamento com dados sintéticos [Sousa et al., 2025].\nNosso alvo: descrição de projeto → códigos de serviços SINAPI.\nSíntese visual autoral dos trabalhos citados; não reproduz amostras dos estudos.\nObservação visual localizada:\nFaixa superior ENIAC e marcador Trabalhos relacionados1/2. Título navy/teal em duas linhas. Duas faixas horizontais: Gatto associa documentos a árvore de três níveis e campos; Sousa associa documentos e uma ramificação sintética a linhas com múltiplos rótulos. Nós, campos e rótulos não têm valores de amostras publicadas. A faixa inferior explicita nosso alvo, descrição para códigos SINAPI. Citações Gatto/Sousa ficam junto às afirmações. Rodapé identifica síntese autoral, não amostras reproduzidas. Nenhuma métrica ou garantia de superioridade é desenhada.\n```"
+    },
+    "OW-H0003": {
+      "unit": "H0003",
+      "quote": "Objeto B"
+    },
+    "OW-O0002": {
+      "unit": "O0002",
+      "quote": "```text\nImagem: slides/slide-5.png\nSHA256: 38d4ee4b4fc7aec97db867f8df6ec33c9acd039ca6fcbfde15dc63cd4908f560\nTexto visível confrontado com a imagem:\nENIAC\nGrafos com modelos de linguagem: qual tarefa?\nTrabalhos relacionados · 2/2\nGestão de informações de ativos construídos: proposta com grafos e modelos de linguagem [Boscariol et al., 2024].\nConsulta a propriedades e relações de modelos de edificações [Iranmanesh et al., 2025].\nNosso recorte: descrição → decisões intermediárias e consultas ao grafo → candidatos → códigos SINAPI.\nComparação de tarefas, não de desempenho entre estudos.\nSíntese visual autoral dos trabalhos citados; não reproduz seus diagramas.\nObservação visual localizada:\nFaixa superior ENIAC e marcador Trabalhos relacionados2/2. Título navy/teal. Duas zonas de antecedentes: Boscariol tem edificação, documentos e rede, com proposta destacada; Iranmanesh tem pergunta, edificação e entidades relacionadas. A faixa inferior mais ampla mostra descrição, decisões intermediárias/consultas, candidatos e códigos SINAPI. Não há nomes de propriedades, dados observados ou restrições exclusivas inventados. Citações Boscariol/Iranmanesh acompanham as afirmações. Rodapé delimita comparação de tarefas, não desempenho, e identifica síntese autoral.\n```"
+    },
+    "OW-S0001": {
+      "unit": "S0001",
+      "quote": "# Objetos novos — apresentação ENIAC\n\n## Objeto A\n\n```text\nImagem: slides/slide-4.png\nSHA256: 74f2017c69cbb3d04e3cd00a0b9c25e300805109bed7cf8fa5a43a89d67b3706\nTexto visível confrontado com a imagem:\nENIAC\nTextos de custos: classificar e estruturar\nTrabalhos relacionados · 1/2\nDescrições de custos → taxonomia de três níveis e extração de informações [Gatto et al., 2025].\nItens de contratação em português → conjunto rotulado para classificação multirrótulo [Sousa et al., 2025].\nAmpliação do treinamento com dados sintéticos [Sousa et al., 2025].\nNosso alvo: descrição de projeto → códigos de serviços SINAPI.\nSíntese visual autoral dos trabalhos citados; não reproduz amostras dos estudos.\nObservação visual localizada:\nFaixa superior ENIAC e marcador Trabalhos relacionados1/2. Título navy/teal em duas linhas. Duas faixas horizontais: Gatto associa documentos a árvore de três níveis e campos; Sousa associa documentos e uma ramificação sintética a linhas com múltiplos rótulos. Nós, campos e rótulos não têm valores de amostras publicadas. A faixa inferior explicita nosso alvo, descrição para códigos SINAPI. Citações Gatto/Sousa ficam junto às afirmações. Rodapé identifica síntese autoral, não amostras reproduzidas. Nenhuma métrica ou garantia de superioridade é desenhada.\n```\n\n## Objeto B\n\n```text\nImagem: slides/slide-5.png\nSHA256: 38d4ee4b4fc7aec97db867f8df6ec33c9acd039ca6fcbfde15dc63cd4908f560\nTexto visível confrontado com a imagem:\nENIAC\nGrafos com modelos de linguagem: qual tarefa?\nTrabalhos relacionados · 2/2\nGestão de informações de ativos construídos: proposta com grafos e modelos de linguagem [Boscariol et al., 2024].\nConsulta a propriedades e relações de modelos de edificações [Iranmanesh et al., 2025].\nNosso recorte: descrição → decisões intermediárias e consultas ao grafo → candidatos → códigos SINAPI.\nComparação de tarefas, não de desempenho entre estudos.\nSíntese visual autoral dos trabalhos citados; não reproduz seus diagramas.\nObservação visual localizada:\nFaixa superior ENIAC e marcador Trabalhos relacionados2/2. Título navy/teal. Duas zonas de antecedentes: Boscariol tem edificação, documentos e rede, com proposta destacada; Iranmanesh tem pergunta, edificação e entidades relacionadas. A faixa inferior mais ampla mostra descrição, decisões intermediárias/consultas, candidatos e códigos SINAPI. Não há nomes de propriedades, dados observados ou restrições exclusivas inventados. Citações Boscariol/Iranmanesh acompanham as afirmações. Rodapé delimita comparação de tarefas, não desempenho, e identifica síntese autoral.\n```"
+    },
+    "OW-S0002": {
+      "unit": "S0002",
+      "quote": "## Objeto A\n\n```text\nImagem: slides/slide-4.png\nSHA256: 74f2017c69cbb3d04e3cd00a0b9c25e300805109bed7cf8fa5a43a89d67b3706\nTexto visível confrontado com a imagem:\nENIAC\nTextos de custos: classificar e estruturar\nTrabalhos relacionados · 1/2\nDescrições de custos → taxonomia de três níveis e extração de informações [Gatto et al., 2025].\nItens de contratação em português → conjunto rotulado para classificação multirrótulo [Sousa et al., 2025].\nAmpliação do treinamento com dados sintéticos [Sousa et al., 2025].\nNosso alvo: descrição de projeto → códigos de serviços SINAPI.\nSíntese visual autoral dos trabalhos citados; não reproduz amostras dos estudos.\nObservação visual localizada:\nFaixa superior ENIAC e marcador Trabalhos relacionados1/2. Título navy/teal em duas linhas. Duas faixas horizontais: Gatto associa documentos a árvore de três níveis e campos; Sousa associa documentos e uma ramificação sintética a linhas com múltiplos rótulos. Nós, campos e rótulos não têm valores de amostras publicadas. A faixa inferior explicita nosso alvo, descrição para códigos SINAPI. Citações Gatto/Sousa ficam junto às afirmações. Rodapé identifica síntese autoral, não amostras reproduzidas. Nenhuma métrica ou garantia de superioridade é desenhada.\n```"
+    },
+    "OW-S0003": {
+      "unit": "S0003",
+      "quote": "## Objeto B\n\n```text\nImagem: slides/slide-5.png\nSHA256: 38d4ee4b4fc7aec97db867f8df6ec33c9acd039ca6fcbfde15dc63cd4908f560\nTexto visível confrontado com a imagem:\nENIAC\nGrafos com modelos de linguagem: qual tarefa?\nTrabalhos relacionados · 2/2\nGestão de informações de ativos construídos: proposta com grafos e modelos de linguagem [Boscariol et al., 2024].\nConsulta a propriedades e relações de modelos de edificações [Iranmanesh et al., 2025].\nNosso recorte: descrição → decisões intermediárias e consultas ao grafo → candidatos → códigos SINAPI.\nComparação de tarefas, não de desempenho entre estudos.\nSíntese visual autoral dos trabalhos citados; não reproduz seus diagramas.\nObservação visual localizada:\nFaixa superior ENIAC e marcador Trabalhos relacionados2/2. Título navy/teal. Duas zonas de antecedentes: Boscariol tem edificação, documentos e rede, com proposta destacada; Iranmanesh tem pergunta, edificação e entidades relacionadas. A faixa inferior mais ampla mostra descrição, decisões intermediárias/consultas, candidatos e códigos SINAPI. Não há nomes de propriedades, dados observados ou restrições exclusivas inventados. Citações Boscariol/Iranmanesh acompanham as afirmações. Rodapé delimita comparação de tarefas, não desempenho, e identifica síntese autoral.\n```"
+    },
+    "OW-D0001": {
+      "unit": "D0001",
+      "quote": "# Objetos novos — apresentação ENIAC\n\n## Objeto A\n\n```text\nImagem: slides/slide-4.png\nSHA256: 74f2017c69cbb3d04e3cd00a0b9c25e300805109bed7cf8fa5a43a89d67b3706\nTexto visível confrontado com a imagem:\nENIAC\nTextos de custos: classificar e estruturar\nTrabalhos relacionados · 1/2\nDescrições de custos → taxonomia de três níveis e extração de informações [Gatto et al., 2025].\nItens de contratação em português → conjunto rotulado para classificação multirrótulo [Sousa et al., 2025].\nAmpliação do treinamento com dados sintéticos [Sousa et al., 2025].\nNosso alvo: descrição de projeto → códigos de serviços SINAPI.\nSíntese visual autoral dos trabalhos citados; não reproduz amostras dos estudos.\nObservação visual localizada:\nFaixa superior ENIAC e marcador Trabalhos relacionados1/2. Título navy/teal em duas linhas. Duas faixas horizontais: Gatto associa documentos a árvore de três níveis e campos; Sousa associa documentos e uma ramificação sintética a linhas com múltiplos rótulos. Nós, campos e rótulos não têm valores de amostras publicadas. A faixa inferior explicita nosso alvo, descrição para códigos SINAPI. Citações Gatto/Sousa ficam junto às afirmações. Rodapé identifica síntese autoral, não amostras reproduzidas. Nenhuma métrica ou garantia de superioridade é desenhada.\n```\n\n## Objeto B\n\n```text\nImagem: slides/slide-5.png\nSHA256: 38d4ee4b4fc7aec97db867f8df6ec33c9acd039ca6fcbfde15dc63cd4908f560\nTexto visível confrontado com a imagem:\nENIAC\nGrafos com modelos de linguagem: qual tarefa?\nTrabalhos relacionados · 2/2\nGestão de informações de ativos construídos: proposta com grafos e modelos de linguagem [Boscariol et al., 2024].\nConsulta a propriedades e relações de modelos de edificações [Iranmanesh et al., 2025].\nNosso recorte: descrição → decisões intermediárias e consultas ao grafo → candidatos → códigos SINAPI.\nComparação de tarefas, não de desempenho entre estudos.\nSíntese visual autoral dos trabalhos citados; não reproduz seus diagramas.\nObservação visual localizada:\nFaixa superior ENIAC e marcador Trabalhos relacionados2/2. Título navy/teal. Duas zonas de antecedentes: Boscariol tem edificação, documentos e rede, com proposta destacada; Iranmanesh tem pergunta, edificação e entidades relacionadas. A faixa inferior mais ampla mostra descrição, decisões intermediárias/consultas, candidatos e códigos SINAPI. Não há nomes de propriedades, dados observados ou restrições exclusivas inventados. Citações Boscariol/Iranmanesh acompanham as afirmações. Rodapé delimita comparação de tarefas, não desempenho, e identifica síntese autoral.\n```"
+    },
+    "OW-G0001": {
+      "unit": "G0001",
+      "quote": "# Objetos novos — apresentação ENIAC\n\n## Objeto A\n\n```text\nImagem: slides/slide-4.png\nSHA256: 74f2017c69cbb3d04e3cd00a0b9c25e300805109bed7cf8fa5a43a89d67b3706\nTexto visível confrontado com a imagem:\nENIAC\nTextos de custos: classificar e estruturar\nTrabalhos relacionados · 1/2\nDescrições de custos → taxonomia de três níveis e extração de informações [Gatto et al., 2025].\nItens de contratação em português → conjunto rotulado para classificação multirrótulo [Sousa et al., 2025].\nAmpliação do treinamento com dados sintéticos [Sousa et al., 2025].\nNosso alvo: descrição de projeto → códigos de serviços SINAPI.\nSíntese visual autoral dos trabalhos citados; não reproduz amostras dos estudos.\nObservação visual localizada:\nFaixa superior ENIAC e marcador Trabalhos relacionados1/2. Título navy/teal em duas linhas. Duas faixas horizontais: Gatto associa documentos a árvore de três níveis e campos; Sousa associa documentos e uma ramificação sintética a linhas com múltiplos rótulos. Nós, campos e rótulos não têm valores de amostras publicadas. A faixa inferior explicita nosso alvo, descrição para códigos SINAPI. Citações Gatto/Sousa ficam junto às afirmações. Rodapé identifica síntese autoral, não amostras reproduzidas. Nenhuma métrica ou garantia de superioridade é desenhada.\n```\n\n## Objeto B\n\n```text\nImagem: slides/slide-5.png\nSHA256: 38d4ee4b4fc7aec97db867f8df6ec33c9acd039ca6fcbfde15dc63cd4908f560\nTexto visível confrontado com a imagem:\nENIAC\nGrafos com modelos de linguagem: qual tarefa?\nTrabalhos relacionados · 2/2\nGestão de informações de ativos construídos: proposta com grafos e modelos de linguagem [Boscariol et al., 2024].\nConsulta a propriedades e relações de modelos de edificações [Iranmanesh et al., 2025].\nNosso recorte: descrição → decisões intermediárias e consultas ao grafo → candidatos → códigos SINAPI.\nComparação de tarefas, não de desempenho entre estudos.\nSíntese visual autoral dos trabalhos citados; não reproduz seus diagramas.\nObservação visual localizada:\nFaixa superior ENIAC e marcador Trabalhos relacionados2/2. Título navy/teal. Duas zonas de antecedentes: Boscariol tem edificação, documentos e rede, com proposta destacada; Iranmanesh tem pergunta, edificação e entidades relacionadas. A faixa inferior mais ampla mostra descrição, decisões intermediárias/consultas, candidatos e códigos SINAPI. Não há nomes de propriedades, dados observados ou restrições exclusivas inventados. Citações Boscariol/Iranmanesh acompanham as afirmações. Rodapé delimita comparação de tarefas, não desempenho, e identifica síntese autoral.\n```"
+    }
+  },
+  "coverage": {
+    "status": "PASS",
+    "reason": "Conferi as10 unidades do inventário e os dois blocos completos. Os blocos text contêm a transcrição visível, hashes e observações dos PNGs que abri; não são código executado nem exclusões do parser. Cabeçalhos são índices editoriais. Todo o conteúdo publicado dos dois objetos e as fronteiras com o exemplo/ontologia foram examinados; não reaprovo as 11telas antigas.",
+    "anchors": [
+      {
+        "ref": "OW-O0001"
+      },
+      {
+        "ref": "OW-O0002"
+      },
+      {
+        "source": "BEFORE",
+        "quote": "A descrição que usamos como exemplo não informa essa posição."
+      },
+      {
+        "source": "AFTER",
+        "quote": "Começamos pelo modelo de representação."
+      }
+    ]
+  },
+  "checks": [
+    {
+      "unit": "H0001",
+      "criterion": "F01",
+      "status": "PASS",
+      "reason": "H0001: Identifica este registro de dois objetos da apresentação, não um novo título científico ou nova contribuição; trata-se de um rótulo próprio, sem proposição externa oculta.",
+      "anchors": [
+        {
+          "ref": "OW-H0001"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F02",
+      "status": "PASS",
+      "reason": "H0001: Objetos novos — apresentação ENIAC é o referente completo do índice editorial; não se exige verbo finito de um cabeçalho.",
+      "anchors": [
+        {
+          "ref": "OW-H0001"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F03",
+      "status": "PASS",
+      "reason": "H0001: ENIAC é nome próprio do evento confirmado no cabeçalho das duas imagens. Não há adjetivo de qualidade ou eficácia sem critério.",
+      "anchors": [
+        {
+          "ref": "OW-H0001"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F04",
+      "status": "PASS",
+      "reason": "H0001: Identifica este registro de dois objetos da apresentação, não um novo título científico ou nova contribuição; não contém pronome ou elipse que possa apontar para outro estudo.",
+      "anchors": [
+        {
+          "ref": "OW-H0001"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F05",
+      "status": "PASS",
+      "reason": "H0001: Identifica este registro de dois objetos da apresentação, não um novo título científico ou nova contribuição; não faz quantificação universal nem exclui capacidades dos estudos.",
+      "anchors": [
+        {
+          "ref": "OW-H0001"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F06",
+      "status": "PASS",
+      "reason": "H0001: A base é a organização deste próprio artefato: ENIAC é nome próprio do evento confirmado no cabeçalho das duas imagens.",
+      "anchors": [
+        {
+          "ref": "OW-H0001"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F07",
+      "status": "NA",
+      "reason": "H0001: Não há citação, atribuição ou fato externo em 'Objetos novos — apresentação ENIAC'; o nome apenas identifica registro/objeto.",
+      "anchors": [
+        {
+          "ref": "OW-H0001"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F08",
+      "status": "NA",
+      "reason": "H0001: 'Objetos novos — apresentação ENIAC' não atribui causa, efeito ou mecanismo causal.",
+      "anchors": [
+        {
+          "ref": "OW-H0001"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F09",
+      "status": "NA",
+      "reason": "H0001: A/B e ENIAC são identificadores editoriais, não quantidades, medidas ou denominadores.",
+      "anchors": [
+        {
+          "ref": "OW-H0001"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F10",
+      "status": "NA",
+      "reason": "H0001: 'Objetos novos — apresentação ENIAC' não contém comparação, ranking ou equivalência de desempenho.",
+      "anchors": [
+        {
+          "ref": "OW-H0001"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F11",
+      "status": "NA",
+      "reason": "H0001: 'Objetos novos — apresentação ENIAC' não contém inferência estatística, estimativa ou certeza sobre observações.",
+      "anchors": [
+        {
+          "ref": "OW-H0001"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "H0001: ENIAC é nome próprio do evento confirmado no cabeçalho das duas imagens. O identificador está ligado ao bloco imediatamente seguinte, sem conceito civil ou notação técnica indispensável não definida.",
+      "anchors": [
+        {
+          "ref": "OW-H0001"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F13",
+      "status": "NA",
+      "reason": "H0001: Este índice editorial não requer conceito de Engenharia Civil; as dependências estão nos objetos e no contexto conferidos separadamente.",
+      "anchors": [
+        {
+          "ref": "OW-H0001"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F14",
+      "status": "PASS",
+      "reason": "H0001: O rótulo 'Objetos novos — apresentação ENIAC' tem função de cabeçalho e é sintaticamente suficiente para ela; não há oração factual truncada.",
+      "anchors": [
+        {
+          "ref": "OW-H0001"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F15",
+      "status": "NA",
+      "reason": "H0001: O título editorial não é citação literal, tradução ou paráfrase de um estudo externo.",
+      "anchors": [
+        {
+          "ref": "OW-H0001"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F16",
+      "status": "NA",
+      "reason": "H0001: 'Objetos novos — apresentação ENIAC' não descreve método, transformação, ferramenta ou procedimento.",
+      "anchors": [
+        {
+          "ref": "OW-H0001"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F17",
+      "status": "PASS",
+      "reason": "H0001: Identifica este registro de dois objetos da apresentação, não um novo título científico ou nova contribuição; não narra planejamento como execução nem propõe resultado.",
+      "anchors": [
+        {
+          "ref": "OW-H0001"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F18",
+      "status": "PASS",
+      "reason": "H0001: Conferi 'Objetos novos — apresentação ENIAC': ortografia, acentuação e travessão preservam a identificação editorial.",
+      "anchors": [
+        {
+          "ref": "OW-H0001"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F19",
+      "status": "NA",
+      "reason": "H0001: O índice não introduz desfecho, métrica, categoria de análise ou critério de sucesso científico.",
+      "anchors": [
+        {
+          "ref": "OW-H0001"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F20",
+      "status": "NA",
+      "reason": "H0001: O cabeçalho não afirma inexistência, ausência, nulidade ou exaustividade de busca.",
+      "anchors": [
+        {
+          "ref": "OW-H0001"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F21",
+      "status": "PASS",
+      "reason": "H0001: Identifica este registro de dois objetos da apresentação, não um novo título científico ou nova contribuição; o inventário de autoria classifica o cabeçalho como organizational/label e não usa esse estatuto para dispensar crédito de fatos externos nos blocos.",
+      "anchors": [
+        {
+          "ref": "OW-H0001"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F22",
+      "status": "NA",
+      "reason": "H0001: Nenhuma proposição ou material de terceiro foi identificado neste cabeçalho organizacional.",
+      "anchors": [
+        {
+          "ref": "OW-H0001"
+        }
+      ]
+    },
+    {
+      "unit": "H0002",
+      "criterion": "F01",
+      "status": "PASS",
+      "reason": "H0002: Nomeia editorialmente a imagem4 de textos de custos e o bloco de observação que se segue; trata-se de um rótulo próprio, sem proposição externa oculta.",
+      "anchors": [
+        {
+          "ref": "OW-H0002"
+        }
+      ]
+    },
+    {
+      "unit": "H0002",
+      "criterion": "F02",
+      "status": "PASS",
+      "reason": "H0002: Objeto A é o referente completo do índice editorial; não se exige verbo finito de um cabeçalho.",
+      "anchors": [
+        {
+          "ref": "OW-H0002"
+        }
+      ]
+    },
+    {
+      "unit": "H0002",
+      "criterion": "F03",
+      "status": "PASS",
+      "reason": "H0002: A corresponde ao arquivo slides/slide-4.png e seu hash no próprio bloco. Não há adjetivo de qualidade ou eficácia sem critério.",
+      "anchors": [
+        {
+          "ref": "OW-H0002"
+        }
+      ]
+    },
+    {
+      "unit": "H0002",
+      "criterion": "F04",
+      "status": "PASS",
+      "reason": "H0002: Nomeia editorialmente a imagem4 de textos de custos e o bloco de observação que se segue; não contém pronome ou elipse que possa apontar para outro estudo.",
+      "anchors": [
+        {
+          "ref": "OW-H0002"
+        }
+      ]
+    },
+    {
+      "unit": "H0002",
+      "criterion": "F05",
+      "status": "PASS",
+      "reason": "H0002: Nomeia editorialmente a imagem4 de textos de custos e o bloco de observação que se segue; não faz quantificação universal nem exclui capacidades dos estudos.",
+      "anchors": [
+        {
+          "ref": "OW-H0002"
+        }
+      ]
+    },
+    {
+      "unit": "H0002",
+      "criterion": "F06",
+      "status": "PASS",
+      "reason": "H0002: A base é a organização deste próprio artefato: A corresponde ao arquivo slides/slide-4.png e seu hash no próprio bloco.",
+      "anchors": [
+        {
+          "ref": "OW-H0002"
+        }
+      ]
+    },
+    {
+      "unit": "H0002",
+      "criterion": "F07",
+      "status": "NA",
+      "reason": "H0002: Não há citação, atribuição ou fato externo em 'Objeto A'; o nome apenas identifica registro/objeto.",
+      "anchors": [
+        {
+          "ref": "OW-H0002"
+        }
+      ]
+    },
+    {
+      "unit": "H0002",
+      "criterion": "F08",
+      "status": "NA",
+      "reason": "H0002: 'Objeto A' não atribui causa, efeito ou mecanismo causal.",
+      "anchors": [
+        {
+          "ref": "OW-H0002"
+        }
+      ]
+    },
+    {
+      "unit": "H0002",
+      "criterion": "F09",
+      "status": "NA",
+      "reason": "H0002: A/B e ENIAC são identificadores editoriais, não quantidades, medidas ou denominadores.",
+      "anchors": [
+        {
+          "ref": "OW-H0002"
+        }
+      ]
+    },
+    {
+      "unit": "H0002",
+      "criterion": "F10",
+      "status": "NA",
+      "reason": "H0002: 'Objeto A' não contém comparação, ranking ou equivalência de desempenho.",
+      "anchors": [
+        {
+          "ref": "OW-H0002"
+        }
+      ]
+    },
+    {
+      "unit": "H0002",
+      "criterion": "F11",
+      "status": "NA",
+      "reason": "H0002: 'Objeto A' não contém inferência estatística, estimativa ou certeza sobre observações.",
+      "anchors": [
+        {
+          "ref": "OW-H0002"
+        }
+      ]
+    },
+    {
+      "unit": "H0002",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "H0002: A corresponde ao arquivo slides/slide-4.png e seu hash no próprio bloco. O identificador está ligado ao bloco imediatamente seguinte, sem conceito civil ou notação técnica indispensável não definida.",
+      "anchors": [
+        {
+          "ref": "OW-H0002"
+        }
+      ]
+    },
+    {
+      "unit": "H0002",
+      "criterion": "F13",
+      "status": "NA",
+      "reason": "H0002: Este índice editorial não requer conceito de Engenharia Civil; as dependências estão nos objetos e no contexto conferidos separadamente.",
+      "anchors": [
+        {
+          "ref": "OW-H0002"
+        }
+      ]
+    },
+    {
+      "unit": "H0002",
+      "criterion": "F14",
+      "status": "PASS",
+      "reason": "H0002: O rótulo 'Objeto A' tem função de cabeçalho e é sintaticamente suficiente para ela; não há oração factual truncada.",
+      "anchors": [
+        {
+          "ref": "OW-H0002"
+        }
+      ]
+    },
+    {
+      "unit": "H0002",
+      "criterion": "F15",
+      "status": "NA",
+      "reason": "H0002: O título editorial não é citação literal, tradução ou paráfrase de um estudo externo.",
+      "anchors": [
+        {
+          "ref": "OW-H0002"
+        }
+      ]
+    },
+    {
+      "unit": "H0002",
+      "criterion": "F16",
+      "status": "NA",
+      "reason": "H0002: 'Objeto A' não descreve método, transformação, ferramenta ou procedimento.",
+      "anchors": [
+        {
+          "ref": "OW-H0002"
+        }
+      ]
+    },
+    {
+      "unit": "H0002",
+      "criterion": "F17",
+      "status": "PASS",
+      "reason": "H0002: Nomeia editorialmente a imagem4 de textos de custos e o bloco de observação que se segue; não narra planejamento como execução nem propõe resultado.",
+      "anchors": [
+        {
+          "ref": "OW-H0002"
+        }
+      ]
+    },
+    {
+      "unit": "H0002",
+      "criterion": "F18",
+      "status": "PASS",
+      "reason": "H0002: Conferi 'Objeto A': ortografia, acentuação e travessão preservam a identificação editorial.",
+      "anchors": [
+        {
+          "ref": "OW-H0002"
+        }
+      ]
+    },
+    {
+      "unit": "H0002",
+      "criterion": "F19",
+      "status": "NA",
+      "reason": "H0002: O índice não introduz desfecho, métrica, categoria de análise ou critério de sucesso científico.",
+      "anchors": [
+        {
+          "ref": "OW-H0002"
+        }
+      ]
+    },
+    {
+      "unit": "H0002",
+      "criterion": "F20",
+      "status": "NA",
+      "reason": "H0002: O cabeçalho não afirma inexistência, ausência, nulidade ou exaustividade de busca.",
+      "anchors": [
+        {
+          "ref": "OW-H0002"
+        }
+      ]
+    },
+    {
+      "unit": "H0002",
+      "criterion": "F21",
+      "status": "PASS",
+      "reason": "H0002: Nomeia editorialmente a imagem4 de textos de custos e o bloco de observação que se segue; o inventário de autoria classifica o cabeçalho como organizational/label e não usa esse estatuto para dispensar crédito de fatos externos nos blocos.",
+      "anchors": [
+        {
+          "ref": "OW-H0002"
+        }
+      ]
+    },
+    {
+      "unit": "H0002",
+      "criterion": "F22",
+      "status": "NA",
+      "reason": "H0002: Nenhuma proposição ou material de terceiro foi identificado neste cabeçalho organizacional.",
+      "anchors": [
+        {
+          "ref": "OW-H0002"
+        }
+      ]
+    },
+    {
+      "unit": "O0001",
+      "criterion": "O01",
+      "status": "PASS",
+      "reason": "O0001: O documento→árvore/campos e os itens→conjunto multirrótulo situam duas tarefas de custos; a faixa própria recupera a saída códigos SINAPI. As representações têm função comparativa definida, não apenas ornamento.",
+      "anchors": [
+        {
+          "ref": "OW-O0001"
+        }
+      ]
+    },
+    {
+      "unit": "O0001",
+      "criterion": "O02",
+      "status": "PASS",
+      "reason": "O0001: Três níveis escritos correspondem a raiz/intermediários/folhas. Etiquetas por linha dão sentido a multirrótulo, e a ramificação inferior está nomeada sintética. Não há categorias reais, números de amostra ou eixos sem definição.",
+      "anchors": [
+        {
+          "ref": "OW-O0001"
+        }
+      ]
+    },
+    {
+      "unit": "O0001",
+      "criterion": "O03",
+      "status": "PASS",
+      "reason": "O0001: EG sustenta hierarquia/extração; ES sustenta conjunto rotulado e ampliação sintética. Confrontei os pixels do arquivo congelado com o hash e o parecer VISUAL; documentos/cartões não são amostras publicadas nem retorno experimental.",
+      "anchors": [
+        {
+          "ref": "OW-O0001"
+        }
+      ]
+    },
+    {
+      "unit": "O0001",
+      "criterion": "O04",
+      "status": "PASS",
+      "reason": "O0001: A árvore desenhada tem três níveis, como a afirmação local. Quantidade de ramos/linhas/etiquetas não representa volume de treino ou resultado; não há conversão deF1 em Hit@3 ou escala enganosa.",
+      "anchors": [
+        {
+          "ref": "OW-O0001"
+        }
+      ]
+    },
+    {
+      "unit": "O0001",
+      "criterion": "O05",
+      "status": "PASS",
+      "reason": "O0001: Abri slide4 congelado/nativo: título, referências Gatto/Sousa e ressalva autoral estão legíveis. Documento, árvore, campos e linha sintética não se sobrepõem ao texto; nenhum valor experimental depende de ler traços decorativos.",
+      "anchors": [
+        {
+          "ref": "OW-O0001"
+        }
+      ]
+    },
+    {
+      "unit": "O0001",
+      "criterion": "O06",
+      "status": "PASS",
+      "reason": "O0001: As setas resumem classificação/extração e preparação/ampliação de conjunto, não transcrevem os algoritmos completos. A faixa própria indica alvo descrição→códigos, que o método existente detalha adiante; não afirma execução observada ou ausência de outras etapas nos estudos.",
+      "anchors": [
+        {
+          "ref": "OW-O0001"
+        }
+      ]
+    },
+    {
+      "unit": "O0001",
+      "criterion": "O07",
+      "status": "PASS",
+      "reason": "O0001: As três frases externas possuem crédito visível local (Gatto e duas Sousa), sustentado por fontes consultadas e referências verificadas. O rodapé declara desenho autoral e não reprodução de amostras; o alvo próprio está identificado por 'Nosso'.",
+      "anchors": [
+        {
+          "ref": "OW-O0001"
+        }
+      ]
+    },
+    {
+      "unit": "H0003",
+      "criterion": "F01",
+      "status": "PASS",
+      "reason": "H0003: Nomeia editorialmente a imagem5 de grafos/modelos e o bloco de observação que se segue; trata-se de um rótulo próprio, sem proposição externa oculta.",
+      "anchors": [
+        {
+          "ref": "OW-H0003"
+        }
+      ]
+    },
+    {
+      "unit": "H0003",
+      "criterion": "F02",
+      "status": "PASS",
+      "reason": "H0003: Objeto B é o referente completo do índice editorial; não se exige verbo finito de um cabeçalho.",
+      "anchors": [
+        {
+          "ref": "OW-H0003"
+        }
+      ]
+    },
+    {
+      "unit": "H0003",
+      "criterion": "F03",
+      "status": "PASS",
+      "reason": "H0003: B corresponde ao arquivo slides/slide-5.png e seu hash no próprio bloco. Não há adjetivo de qualidade ou eficácia sem critério.",
+      "anchors": [
+        {
+          "ref": "OW-H0003"
+        }
+      ]
+    },
+    {
+      "unit": "H0003",
+      "criterion": "F04",
+      "status": "PASS",
+      "reason": "H0003: Nomeia editorialmente a imagem5 de grafos/modelos e o bloco de observação que se segue; não contém pronome ou elipse que possa apontar para outro estudo.",
+      "anchors": [
+        {
+          "ref": "OW-H0003"
+        }
+      ]
+    },
+    {
+      "unit": "H0003",
+      "criterion": "F05",
+      "status": "PASS",
+      "reason": "H0003: Nomeia editorialmente a imagem5 de grafos/modelos e o bloco de observação que se segue; não faz quantificação universal nem exclui capacidades dos estudos.",
+      "anchors": [
+        {
+          "ref": "OW-H0003"
+        }
+      ]
+    },
+    {
+      "unit": "H0003",
+      "criterion": "F06",
+      "status": "PASS",
+      "reason": "H0003: A base é a organização deste próprio artefato: B corresponde ao arquivo slides/slide-5.png e seu hash no próprio bloco.",
+      "anchors": [
+        {
+          "ref": "OW-H0003"
+        }
+      ]
+    },
+    {
+      "unit": "H0003",
+      "criterion": "F07",
+      "status": "NA",
+      "reason": "H0003: Não há citação, atribuição ou fato externo em 'Objeto B'; o nome apenas identifica registro/objeto.",
+      "anchors": [
+        {
+          "ref": "OW-H0003"
+        }
+      ]
+    },
+    {
+      "unit": "H0003",
+      "criterion": "F08",
+      "status": "NA",
+      "reason": "H0003: 'Objeto B' não atribui causa, efeito ou mecanismo causal.",
+      "anchors": [
+        {
+          "ref": "OW-H0003"
+        }
+      ]
+    },
+    {
+      "unit": "H0003",
+      "criterion": "F09",
+      "status": "NA",
+      "reason": "H0003: A/B e ENIAC são identificadores editoriais, não quantidades, medidas ou denominadores.",
+      "anchors": [
+        {
+          "ref": "OW-H0003"
+        }
+      ]
+    },
+    {
+      "unit": "H0003",
+      "criterion": "F10",
+      "status": "NA",
+      "reason": "H0003: 'Objeto B' não contém comparação, ranking ou equivalência de desempenho.",
+      "anchors": [
+        {
+          "ref": "OW-H0003"
+        }
+      ]
+    },
+    {
+      "unit": "H0003",
+      "criterion": "F11",
+      "status": "NA",
+      "reason": "H0003: 'Objeto B' não contém inferência estatística, estimativa ou certeza sobre observações.",
+      "anchors": [
+        {
+          "ref": "OW-H0003"
+        }
+      ]
+    },
+    {
+      "unit": "H0003",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "H0003: B corresponde ao arquivo slides/slide-5.png e seu hash no próprio bloco. O identificador está ligado ao bloco imediatamente seguinte, sem conceito civil ou notação técnica indispensável não definida.",
+      "anchors": [
+        {
+          "ref": "OW-H0003"
+        }
+      ]
+    },
+    {
+      "unit": "H0003",
+      "criterion": "F13",
+      "status": "NA",
+      "reason": "H0003: Este índice editorial não requer conceito de Engenharia Civil; as dependências estão nos objetos e no contexto conferidos separadamente.",
+      "anchors": [
+        {
+          "ref": "OW-H0003"
+        }
+      ]
+    },
+    {
+      "unit": "H0003",
+      "criterion": "F14",
+      "status": "PASS",
+      "reason": "H0003: O rótulo 'Objeto B' tem função de cabeçalho e é sintaticamente suficiente para ela; não há oração factual truncada.",
+      "anchors": [
+        {
+          "ref": "OW-H0003"
+        }
+      ]
+    },
+    {
+      "unit": "H0003",
+      "criterion": "F15",
+      "status": "NA",
+      "reason": "H0003: O título editorial não é citação literal, tradução ou paráfrase de um estudo externo.",
+      "anchors": [
+        {
+          "ref": "OW-H0003"
+        }
+      ]
+    },
+    {
+      "unit": "H0003",
+      "criterion": "F16",
+      "status": "NA",
+      "reason": "H0003: 'Objeto B' não descreve método, transformação, ferramenta ou procedimento.",
+      "anchors": [
+        {
+          "ref": "OW-H0003"
+        }
+      ]
+    },
+    {
+      "unit": "H0003",
+      "criterion": "F17",
+      "status": "PASS",
+      "reason": "H0003: Nomeia editorialmente a imagem5 de grafos/modelos e o bloco de observação que se segue; não narra planejamento como execução nem propõe resultado.",
+      "anchors": [
+        {
+          "ref": "OW-H0003"
+        }
+      ]
+    },
+    {
+      "unit": "H0003",
+      "criterion": "F18",
+      "status": "PASS",
+      "reason": "H0003: Conferi 'Objeto B': ortografia, acentuação e travessão preservam a identificação editorial.",
+      "anchors": [
+        {
+          "ref": "OW-H0003"
+        }
+      ]
+    },
+    {
+      "unit": "H0003",
+      "criterion": "F19",
+      "status": "NA",
+      "reason": "H0003: O índice não introduz desfecho, métrica, categoria de análise ou critério de sucesso científico.",
+      "anchors": [
+        {
+          "ref": "OW-H0003"
+        }
+      ]
+    },
+    {
+      "unit": "H0003",
+      "criterion": "F20",
+      "status": "NA",
+      "reason": "H0003: O cabeçalho não afirma inexistência, ausência, nulidade ou exaustividade de busca.",
+      "anchors": [
+        {
+          "ref": "OW-H0003"
+        }
+      ]
+    },
+    {
+      "unit": "H0003",
+      "criterion": "F21",
+      "status": "PASS",
+      "reason": "H0003: Nomeia editorialmente a imagem5 de grafos/modelos e o bloco de observação que se segue; o inventário de autoria classifica o cabeçalho como organizational/label e não usa esse estatuto para dispensar crédito de fatos externos nos blocos.",
+      "anchors": [
+        {
+          "ref": "OW-H0003"
+        }
+      ]
+    },
+    {
+      "unit": "H0003",
+      "criterion": "F22",
+      "status": "NA",
+      "reason": "H0003: Nenhuma proposição ou material de terceiro foi identificado neste cabeçalho organizacional.",
+      "anchors": [
+        {
+          "ref": "OW-H0003"
+        }
+      ]
+    },
+    {
+      "unit": "O0002",
+      "criterion": "O01",
+      "status": "PASS",
+      "reason": "O0002: Duas zonas situam tarefas de gestão de ativos e consulta a edificações; a faixa inferior maior torna explícito o nosso percurso e prepara a ontologia seguinte. A composição responde 'qual tarefa?', sem ranking.",
+      "anchors": [
+        {
+          "ref": "OW-O0002"
+        }
+      ]
+    },
+    {
+      "unit": "O0002",
+      "criterion": "O02",
+      "status": "PASS",
+      "reason": "O0002: A palavra proposta delimita Boscariol. Ícones de edificação/documentos/rede e pergunta/modelo são genéricos; os quatro rótulos próprios explicitam entrada, decisões/consultas, candidatos e códigos. Nenhum predicado RDF ou esquema IFC é fingido nesses pictogramas.",
+      "anchors": [
+        {
+          "ref": "OW-O0002"
+        }
+      ]
+    },
+    {
+      "unit": "O0002",
+      "criterion": "O03",
+      "status": "PASS",
+      "reason": "O0002: EB/EI sustentam domínios e tarefas; o conteúdo próprio foi confrontado em ART/PIPE/STORE. O hash do arquivo congelado coincide com o nativo efetivamente aberto. Não há código, escore, consulta ou nó experimental inventado.",
+      "anchors": [
+        {
+          "ref": "OW-O0002"
+        }
+      ]
+    },
+    {
+      "unit": "O0002",
+      "criterion": "O04",
+      "status": "PASS",
+      "reason": "O0002: A sequência é conceitual e não quantitativa; a quantidade de ícones/arestas/cartões não mede amostra, acurácia ou candidatos. A ressalva de comparação de tarefas impede usar o tamanho das zonas como evidência de superioridade.",
+      "anchors": [
+        {
+          "ref": "OW-O0002"
+        }
+      ]
+    },
+    {
+      "unit": "O0002",
+      "criterion": "O05",
+      "status": "PASS",
+      "reason": "O0002: Abri slide5: proposta está destacada, citações completas visíveis nas próprias zonas e rótulos da sequência inferior legíveis. Os dois rodapés cabem sem corte. A legibilidade constatada é do raster, não certificação em projetor.",
+      "anchors": [
+        {
+          "ref": "OW-O0002"
+        }
+      ]
+    },
+    {
+      "unit": "O0002",
+      "criterion": "O06",
+      "status": "PASS",
+      "reason": "O0002: Documentos→rede representa a proposta de Boscariol, sem alegar avaliação integral de chatbot; pergunta→modelo/entidades corresponde à consulta de Iranmanesh. O percurso próprio consulta/ordena candidatos antes da seleção e não promete validade automática de códigos.",
+      "anchors": [
+        {
+          "ref": "OW-O0002"
+        }
+      ]
+    },
+    {
+      "unit": "O0002",
+      "criterion": "O07",
+      "status": "PASS",
+      "reason": "O0002: Boscariol e Iranmanesh recebem crédito local e a figura diz ser síntese autoral, sem reproduzir seus diagramas. 'Nosso recorte' separa o método próprio. Não se apropria de dados externos nem se alega que somente nossa proposta use esquema/restrições.",
+      "anchors": [
+        {
+          "ref": "OW-O0002"
+        }
+      ]
+    },
+    {
+      "unit": "S0001",
+      "criterion": "S01",
+      "status": "PASS",
+      "reason": "S0001: O título identifica a representação revisada de dois objetos; Objeto A eB correspondem exatamente às novas telas 4/5, não a uma revisão de toda a apresentação.",
+      "anchors": [
+        {
+          "ref": "OW-S0001"
+        }
+      ]
+    },
+    {
+      "unit": "S0001",
+      "criterion": "S02",
+      "status": "PASS",
+      "reason": "S0001: O bloco de cada objeto contém texto realmente visível, hash e observação localizada. Exemplificação visual é necessária ao posicionamento e está presente; não há cálculo ou algoritmo completo apenas nomeado que esta seção prometa ensinar.",
+      "anchors": [
+        {
+          "ref": "OW-S0001"
+        }
+      ]
+    },
+    {
+      "unit": "S0001",
+      "criterion": "S03",
+      "status": "PASS",
+      "reason": "S0001: Examinei antes/depois: o exemplo termina na falta de posição; as novas telas situam tarefas e retomam códigos SINAPI; a antiga tela 4, agora 6, explica entidades/relações da ontologia. As remissões e o papel de inserção não são circulares.",
+      "anchors": [
+        {
+          "ref": "OW-S0001"
+        },
+        {
+          "source": "BEFORE",
+          "quote": "A descrição que usamos como exemplo não informa essa posição."
+        },
+        {
+          "source": "AFTER",
+          "quote": "Começamos pelo modelo de representação."
+        }
+      ]
+    },
+    {
+      "unit": "S0001",
+      "criterion": "S04",
+      "status": "PASS",
+      "reason": "S0001: Os objetos são sínteses e objetivos, não resultados experimentais. Boscariol é explicitamente proposta; a constatação visual sobre ausência de números está limitada aos dois PNGs, não a ausência de avaliação nos estudos.",
+      "anchors": [
+        {
+          "ref": "OW-S0001"
+        }
+      ]
+    },
+    {
+      "unit": "S0001",
+      "criterion": "S05",
+      "status": "PASS",
+      "reason": "S0001: A seleção de quatro trabalhos compara tarefa, entrada e saída: classificação/corpus versus gestão/consulta. Não se transformam F1, Hit@3 ou confiança em desempenho comum; fontes só sustentam o alcance local consultado.",
+      "anchors": [
+        {
+          "ref": "OW-S0001"
+        }
+      ]
+    },
+    {
+      "unit": "S0001",
+      "criterion": "S06",
+      "status": "PASS",
+      "reason": "S0001: Confrontei O0001/O0002 com pixels, sources textuais de integridade e recibos Chromium. Ilustrações, textos e créditos coincidem; o gate textual não foi usado como aprovação de figura.",
+      "anchors": [
+        {
+          "ref": "OW-S0001"
+        }
+      ]
+    },
+    {
+      "unit": "S0001",
+      "criterion": "S07",
+      "status": "NA",
+      "reason": "S0001: Este bloco se insere antes da ontologia; não exerce função de conclusão final nem introduz resultados para fechar o trabalho.",
+      "anchors": [
+        {
+          "ref": "OW-S0001"
+        }
+      ]
+    },
+    {
+      "unit": "S0001",
+      "criterion": "S08",
+      "status": "PASS",
+      "reason": "S0001: Cumpre o contrato de duas novas imagens no estilo navy/teal, português e créditos locais, sem mudar as antigas. Os marcadores 1/2 e 2/2 identificam o bloco, não renumeram os contadores históricos preservados.",
+      "anchors": [
+        {
+          "ref": "OW-S0001"
+        }
+      ]
+    },
+    {
+      "unit": "S0002",
+      "criterion": "S01",
+      "status": "PASS",
+      "reason": "S0002: Objeto A corresponde à tela de textos de custos e contém hierarquia/extração, conjunto multirrótulo, ampliação e alvo SINAPI, exatamente o conteúdo observado.",
+      "anchors": [
+        {
+          "ref": "OW-S0002"
+        }
+      ]
+    },
+    {
+      "unit": "S0002",
+      "criterion": "S02",
+      "status": "PASS",
+      "reason": "S0002: O exemplo de documentos→estrutura permite ao público reconstruir a diferença entre classificação/corpus e entidade-alvo; as figuras são suficientes para este posicionamento, sem fingir exemplo publicado ou explicar todos os prompts.",
+      "anchors": [
+        {
+          "ref": "OW-S0002"
+        }
+      ]
+    },
+    {
+      "unit": "S0002",
+      "criterion": "S03",
+      "status": "PASS",
+      "reason": "S0002: A tela 4 retoma o problema da tela 3 e prepara a segunda linha dos antecedentes. A faixa própria mantém o alvo de serviços enquanto as duas contribuições externas são situadas, sem equivalência silenciosa de tarefas.",
+      "anchors": [
+        {
+          "ref": "OW-S0002"
+        },
+        {
+          "source": "BEFORE",
+          "quote": "A descrição que usamos como exemplo não informa essa posição."
+        },
+        {
+          "source": "AFTER",
+          "quote": "Começamos pelo modelo de representação."
+        }
+      ]
+    },
+    {
+      "unit": "S0002",
+      "criterion": "S04",
+      "status": "PASS",
+      "reason": "S0002: O desenho é declarado síntese autoral, não amostra ou resultado; não há desempenho novo inferido dos cartões ou da árvore.",
+      "anchors": [
+        {
+          "ref": "OW-S0002"
+        }
+      ]
+    },
+    {
+      "unit": "S0002",
+      "criterion": "S05",
+      "status": "PASS",
+      "reason": "S0002: Gatto e Sousa são distinguidos pelo que produzem — classificação/extração versus conjunto rotulado/ampliação. O resumo primário apoia essas afirmações locais, sem usar silêncio para declarar capacidade ausente.",
+      "anchors": [
+        {
+          "ref": "OW-S0002"
+        }
+      ]
+    },
+    {
+      "unit": "S0002",
+      "criterion": "S06",
+      "status": "PASS",
+      "reason": "S0002: O0001 foi aberto e observado: árvore de três níveis, campos/etiquetas, citações e ressalva autoral correspondem ao texto; as imagens não recebem aprovação por JSON de conteúdo.",
+      "anchors": [
+        {
+          "ref": "OW-S0002"
+        }
+      ]
+    },
+    {
+      "unit": "S0002",
+      "criterion": "S07",
+      "status": "NA",
+      "reason": "S0002: Objeto A integra a contextualização inicial, não é síntese final da pesquisa.",
+      "anchors": [
+        {
+          "ref": "OW-S0002"
+        }
+      ]
+    },
+    {
+      "unit": "S0002",
+      "criterion": "S08",
+      "status": "PASS",
+      "reason": "S0002: A tela 4 tem os dois estudos previstos e crédito em cada frase externa, incluindo ampliação. Preserva idioma e paleta e não acrescenta nomes de categorias/amostras que o plano proíbe atribuir aos estudos.",
+      "anchors": [
+        {
+          "ref": "OW-S0002"
+        }
+      ]
+    },
+    {
+      "unit": "S0003",
+      "criterion": "S01",
+      "status": "PASS",
+      "reason": "S0003: Objeto B corresponde ao título sobre grafos/modelos e tarefas: proposta de gestão, consulta a modelos de edificações e recorte próprio description→códigos, sem alegar equivalência de produtos.",
+      "anchors": [
+        {
+          "ref": "OW-S0003"
+        }
+      ]
+    },
+    {
+      "unit": "S0003",
+      "criterion": "S02",
+      "status": "PASS",
+      "reason": "S0003: Os exemplos visuais de documento/rede e pergunta/edificação dão a função do grafo para o leitor; o próprio fluxo nomeia as transformações centrais e remete ao detalhamento existente. Não há obrigação de reproduzir algoritmos completos dos terceiros nesta prévia.",
+      "anchors": [
+        {
+          "ref": "OW-S0003"
+        }
+      ]
+    },
+    {
+      "unit": "S0003",
+      "criterion": "S03",
+      "status": "PASS",
+      "reason": "S0003: A segunda linha de trabalhos relacionados termina preparando a ontologia. A fala antiga seguinte começa pelo modelo de representação e entrega entidades/relações, conforme a promessa; o contexto foi realmente lido.",
+      "anchors": [
+        {
+          "ref": "OW-S0003"
+        },
+        {
+          "source": "BEFORE",
+          "quote": "A descrição que usamos como exemplo não informa essa posição."
+        },
+        {
+          "source": "AFTER",
+          "quote": "Começamos pelo modelo de representação."
+        }
+      ]
+    },
+    {
+      "unit": "S0003",
+      "criterion": "S04",
+      "status": "PASS",
+      "reason": "S0003: Proposta continua proposta no rótuloBoscariol; Iranmanesh é descrito por sua tarefa sem números de eficácia; a faixa própria não introduz resultado ou garantia de seleção correta.",
+      "anchors": [
+        {
+          "ref": "OW-S0003"
+        }
+      ]
+    },
+    {
+      "unit": "S0003",
+      "criterion": "S05",
+      "status": "PASS",
+      "reason": "S0003: Boscariol e Iranmanesh são comparados por objetivo e papel da representação; o aviso 'não de desempenho' é visível. Não se deduz ausência de restrições nos estudos nem prioridade de modelos/grafos.",
+      "anchors": [
+        {
+          "ref": "OW-S0003"
+        }
+      ]
+    },
+    {
+      "unit": "S0003",
+      "criterion": "S06",
+      "status": "PASS",
+      "reason": "S0003: O0002 foi confrontado com slide5: créditos, proposta, duas zonas e fluxo próprio são legíveis. Nenhuma das redes sem predicados é declarada esquema RDF ou grafo observado dos estudos.",
+      "anchors": [
+        {
+          "ref": "OW-S0003"
+        }
+      ]
+    },
+    {
+      "unit": "S0003",
+      "criterion": "S07",
+      "status": "NA",
+      "reason": "S0003: Objeto B prepara metodologia; não é conclusão final ou nova prova experimental.",
+      "anchors": [
+        {
+          "ref": "OW-S0003"
+        }
+      ]
+    },
+    {
+      "unit": "S0003",
+      "criterion": "S08",
+      "status": "PASS",
+      "reason": "S0003: A tela 5 conserva exatamente as duas contribuições previstas, com proposta destacada e síntese autoral delimitada; não introduz IFC, TBox/ABox ou taxa sem preparação nos objetos novos.",
+      "anchors": [
+        {
+          "ref": "OW-S0003"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D01",
+      "status": "NA",
+      "reason": "D0001: Fragmento de dois objetos e suas fronteiras: não certifica título integral, resumo, resultados ou conclusão externos da apresentação.",
+      "anchors": [
+        {
+          "ref": "OW-D0001"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D02",
+      "status": "PASS",
+      "reason": "D0001: Autores/anos, quatro tarefas, dimensão de três níveis e saída códigos SINAPI são consistentes entre transcrição, PNGs e NOVAS-TELAS. A/B são rótulos locais, e os contadores históricos das vizinhas não foram reinterpretados.",
+      "anchors": [
+        {
+          "ref": "OW-D0001"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D03",
+      "status": "PASS",
+      "reason": "D0001: O objetivo próprio é descrição→códigos de serviços; ART define esse alvo, PIPE consulta candidatos e mantém códigos de saída. As redes genéricas não acrescentam contribuição reivindicada ou prioridade absoluta.",
+      "anchors": [
+        {
+          "ref": "OW-D0001"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D04",
+      "status": "PASS",
+      "reason": "D0001: Material externo recebe crédito, e os desenhos são declarados autorais sem dados/amostras copiados. Não há aprovação ética, licença, contribuição individual ou certificação inventada; o revisor não alterou imagens ou pesquisa.",
+      "anchors": [
+        {
+          "ref": "OW-D0001"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D05",
+      "status": "PASS",
+      "reason": "D0001: O recorte não relata nova avaliação: a ressalva proíbe comparação de desempenho. Não se apagam falhas dos estudos nem se usa uma imagem de síntese para afirmar eficácia ou superioridade.",
+      "anchors": [
+        {
+          "ref": "OW-D0001"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D06",
+      "status": "PASS",
+      "reason": "D0001: A prévia própria é compatível com consulta e seleção no código lido, sem alegar reprodução do ambiente ou execução experimental. O06 delimita por que as figuras são sínteses e não descrição integral das implementações externas.",
+      "anchors": [
+        {
+          "ref": "OW-D0001"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D07",
+      "status": "PASS",
+      "reason": "D0001: As quatro obras têm entradas BIB e identidade primária consultada. EG/ES/EB/EI são resumos, BG é trecho; as relações e limites representados não exigem detalhes não lidos. O registro não chama metadados de texto integral.",
+      "anchors": [
+        {
+          "ref": "OW-D0001"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D08",
+      "status": "PASS",
+      "reason": "D0001: Usei somente fontes autorizadas, artefatos da expansão, o artigo, dois arquivos de código e contexto antigo permitido. Não li dissertação/levantamento novo, credenciais ou dados experimentais; edito apenas o registro de objetos e auxiliares.",
+      "anchors": [
+        {
+          "ref": "OW-D0001"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D09",
+      "status": "PASS",
+      "reason": "D0001: O público de Computação encontra o problema SINAPI no contexto anterior e lê entradas/saídas nas novas figuras. Termos civis não são necessários para decifrar categorias inventadas: não há tais rótulos; a ontologia vem em seguida.",
+      "anchors": [
+        {
+          "ref": "OW-D0001"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D10",
+      "status": "PASS",
+      "reason": "D0001: As10 unidades e120 pares foram examinados, inclusive ambos os objetos integrais e as3 fronteiras. Hashes nativos/congelados conferem; transcrição e observações foram confrontadas com pixels, sem amostragem declarada revisão integral.",
+      "anchors": [
+        {
+          "ref": "OW-D0001"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D11",
+      "status": "PASS",
+      "reason": "D0001: Reexaminei os quatro registros EC3, entradas BIB, apoios de conteúdo e citações legíveis nos PNGs. Identidades de ano/autor/título/DOI coincidem; avisos são limitados ao registro consultado e não há referência sem uso no fragmento.",
+      "anchors": [
+        {
+          "ref": "OW-D0001"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D12",
+      "status": "PASS",
+      "reason": "D0001: Contrato, material recebido, critérios, fila e fontes foram examinados nesta versão. Nenhum pedido de download é necessário: as comparações locais têm apoio acessível consultado. Checkpoints específicos e gate atual registram essas ações, sem importar aprovação do texto.",
+      "anchors": [
+        {
+          "ref": "OW-D0001"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D13",
+      "status": "PASS",
+      "reason": "D0001: Cada tarefa externa depende de sua fonte primária própria, adequada para descrever aquele estudo, não consenso da área. Não conto resumo e metadado do mesmo artigo como corroboração independente; não imponho obra adicional só para diversificar nem alego exaustividade.",
+      "anchors": [
+        {
+          "ref": "OW-D0001"
+        }
+      ]
+    },
+    {
+      "unit": "G0001",
+      "criterion": "G01",
+      "status": "PASS",
+      "reason": "G0001: Os objetos formam movimento único: após a ambiguidade concreta do tubo, situam tarefas próximas e restabelecem o alvo próprio antes da ontologia. Não há contradição entre classificação, corpus, gestão, consulta e códigos.",
+      "anchors": [
+        {
+          "ref": "OW-G0001"
+        }
+      ]
+    },
+    {
+      "unit": "G0001",
+      "criterion": "G02",
+      "status": "PASS",
+      "reason": "G0001: Comparei a transcrição e as observações com os dois PNGs reais, NOVAS-TELAS e o plano: não mudam tarefa, autoria, proposta/execução ou ressalvas. As figuras são novas sínteses autorizadas, não revisão silenciosa dos métodos dos estudos.",
+      "anchors": [
+        {
+          "ref": "OW-G0001"
+        }
+      ]
+    },
+    {
+      "unit": "G0001",
+      "criterion": "G03",
+      "status": "PASS",
+      "reason": "G0001: A inserção é3→nova4→nova5→antiga4(atual6). Li BEFORE/AFTER: o exemplo sem posição leva à contextualização; a fala nova promete explicitar entidades/relações, e a antiga começa pela representação. O parecer VISUAL e o recibo PLAY confirmam a sequência, sem certificar toda a fala antiga.",
+      "anchors": [
+        {
+          "ref": "OW-G0001"
+        },
+        {
+          "source": "BEFORE",
+          "quote": "A descrição que usamos como exemplo não informa essa posição."
+        },
+        {
+          "source": "AFTER",
+          "quote": "Começamos pelo modelo de representação."
+        }
+      ]
+    }
+  ],
+  "risk_reviews": [],
+  "profile_overrides": {
+    "audience": "Cientistas da Computação no ENIAC, sem formação prévia em Engenharia Civil nem leitura prévia do artigo",
+    "reader_context": {
+      "assumed_knowledge": [
+        "Fundamentos de Ciência da Computação; noções de classificação, modelos de linguagem e grafos"
+      ],
+      "not_assumed": [
+        "Engenharia Civil",
+        "Orçamentação de obras",
+        "Conhecimento prévio do SINAPI",
+        "Leitura prévia do artigo ou da dissertação"
+      ],
+      "explanation_policy": "Apresentação oral de artigo no ENIAC: preparar conceitos civis antes do uso, usar o exemplo do tubo já apresentado nas telas 2–3 e explicar tarefas em entradas/saídas; o bloco não substitui metodologia completa nem revisão sistemática."
+    }
+  },
+  "references": [
+    {
+      "id": "G",
+      "citation_key": "Gatto et al.",
+      "identity": {
+        "title": "Towards Automation in Cost Estimation: LLM-based Methodology for Classifying and Extracting Cost Data from Tender Documents",
+        "author": "Chiara Gatto",
+        "year": "2025",
+        "identifier": "10.35490/EC3.2025.370"
+      },
+      "entry": {
+        "source": "BIB",
+        "quote": "Chiara Gatto; Claudio Mirarchi; Alberto Pavan. Towards Automation in Cost Estimation: LLM-based Methodology for Classifying and Extracting Cost Data from Tender Documents. European Conference on Computing in Construction, 2025. DOI: 10.35490/EC3.2025.370."
+      },
+      "verification": {
+        "status": "PASS",
+        "reason": "Reexaminei a identidade no snapshot primário oficial EC3 e na entrada BIB: título, autoria integral, ano da edição e DOI coincidem. A consulta primária anterior deste revisor também abriu o PDF; os apoios registrados aqui permanecem limitados ao resumo/trecho especificados.",
+        "anchor": {
+          "source": "MG",
+          "quote": "Towards Automation in Cost Estimation: LLM-based Methodology for Classifying and Extracting Cost Data from Tender Documents\nChiara Gatto, Claudio Mirarchi, Alberto Pavan\nDOI: 10.35490/EC3.2025.370"
+        }
+      },
+      "publication_status": {
+        "status": "PASS",
+        "state": "checked_no_notice",
+        "reason": "No registro primário EC3 consultado não identifiquei aviso invalidante. Uso circunscrito à edição identificada e à página preservada; não é busca global por avisos nem garantia de estado futuro.",
+        "anchor": {
+          "source": "MG",
+          "quote": "Towards Automation in Cost Estimation: LLM-based Methodology for Classifying and Extracting Cost Data from Tender Documents\nChiara Gatto, Claudio Mirarchi, Alberto Pavan\nDOI: 10.35490/EC3.2025.370"
+        }
+      },
+      "consulted_sources": [
+        "EG"
+      ]
+    },
+    {
+      "id": "S",
+      "citation_key": "Sousa et al.",
+      "identity": {
+        "title": "Portuguese Construction Dataset for AI BOQ Text Extraction and Synthetic Data Augmentation Using LLMs",
+        "author": "Luís Jacques de Sousa",
+        "year": "2025",
+        "identifier": "10.35490/EC3.2025.454"
+      },
+      "entry": {
+        "source": "BIB",
+        "quote": "Luís Jacques de Sousa; João Poças Martins; Luís Sanhudo; João Miguel Silva. Portuguese Construction Dataset for AI BOQ Text Extraction and Synthetic Data Augmentation Using LLMs. European Conference on Computing in Construction, 2025. DOI: 10.35490/EC3.2025.454."
+      },
+      "verification": {
+        "status": "PASS",
+        "reason": "Reexaminei a identidade no snapshot primário oficial EC3 e na entrada BIB: título, autoria integral, ano da edição e DOI coincidem. A consulta primária anterior deste revisor também abriu o PDF; os apoios registrados aqui permanecem limitados ao resumo/trecho especificados.",
+        "anchor": {
+          "source": "MS",
+          "quote": "Portuguese Construction Dataset for AI BOQ Text Extraction and Synthetic Data Augmentation Using LLMs\nLuís Jacques de Sousa1,2, João Poças Martins2, Luís Sanhudo1, João Miguel Silva1\n1 BUILT CoLAB—The Collaborative Laboratory for the Built Environment of the Future, Portugal\n2 CONSTRUCT-GEQUALTEC, Department of Civil and Georesources Engineering, Faculty of Engineering (FEUP), University of Porto\nDOI: 10.35490/EC3.2025.454"
+        }
+      },
+      "publication_status": {
+        "status": "PASS",
+        "state": "checked_no_notice",
+        "reason": "No registro primário EC3 consultado não identifiquei aviso invalidante. Uso circunscrito à edição identificada e à página preservada; não é busca global por avisos nem garantia de estado futuro.",
+        "anchor": {
+          "source": "MS",
+          "quote": "Portuguese Construction Dataset for AI BOQ Text Extraction and Synthetic Data Augmentation Using LLMs\nLuís Jacques de Sousa1,2, João Poças Martins2, Luís Sanhudo1, João Miguel Silva1\n1 BUILT CoLAB—The Collaborative Laboratory for the Built Environment of the Future, Portugal\n2 CONSTRUCT-GEQUALTEC, Department of Civil and Georesources Engineering, Faculty of Engineering (FEUP), University of Porto\nDOI: 10.35490/EC3.2025.454"
+        }
+      },
+      "consulted_sources": [
+        "ES"
+      ]
+    },
+    {
+      "id": "B",
+      "citation_key": "Boscariol et al.",
+      "identity": {
+        "title": "A Methodological Approach to Asset Information Management via Knowledge Graphs and Large Language Models",
+        "author": "Marta Boscariol",
+        "year": "2024",
+        "identifier": "10.35490/EC3.2024.286"
+      },
+      "entry": {
+        "source": "BIB",
+        "quote": "Marta Boscariol; Silvia Meschini; Lavinia Chiara Tagliabue. A Methodological Approach to Asset Information Management via Knowledge Graphs and Large Language Models. European Conference on Computing in Construction, 2024. DOI: 10.35490/EC3.2024.286."
+      },
+      "verification": {
+        "status": "PASS",
+        "reason": "Reexaminei a identidade no snapshot primário oficial EC3 e na entrada BIB: título, autoria integral, ano da edição e DOI coincidem. A consulta primária anterior deste revisor também abriu o PDF; os apoios registrados aqui permanecem limitados ao resumo/trecho especificados.",
+        "anchor": {
+          "source": "MB",
+          "quote": "A Methodological Approach to Asset Information Management via Knowledge Graphs and Large Language Models\nMarta Boscariol1, Silvia Meschini2, Lavinia Chiara Tagliabue2\n1 Department of Management, Università degli Studi di Torino, 10134 Turin, IT\n2 Department of Computer Science, Università degli Studi di Torino, 10134 Turin, IT\nDOI: 10.35490/EC3.2024.286"
+        }
+      },
+      "publication_status": {
+        "status": "PASS",
+        "state": "checked_no_notice",
+        "reason": "No registro primário EC3 consultado não identifiquei aviso invalidante. Uso circunscrito à edição identificada e à página preservada; não é busca global por avisos nem garantia de estado futuro.",
+        "anchor": {
+          "source": "MB",
+          "quote": "A Methodological Approach to Asset Information Management via Knowledge Graphs and Large Language Models\nMarta Boscariol1, Silvia Meschini2, Lavinia Chiara Tagliabue2\n1 Department of Management, Università degli Studi di Torino, 10134 Turin, IT\n2 Department of Computer Science, Università degli Studi di Torino, 10134 Turin, IT\nDOI: 10.35490/EC3.2024.286"
+        }
+      },
+      "consulted_sources": [
+        "EB",
+        "BG"
+      ]
+    },
+    {
+      "id": "I",
+      "citation_key": "Iranmanesh et al.",
+      "identity": {
+        "title": "LLM-assisted Graph-RAG Information Extraction from IFC Data",
+        "author": "Sima Iranmanesh",
+        "year": "2025",
+        "identifier": "10.35490/EC3.2025.366"
+      },
+      "entry": {
+        "source": "BIB",
+        "quote": "Sima Iranmanesh; Hadeel Saadany; Edlira Vakaj. LLM-assisted Graph-RAG Information Extraction from IFC Data. European Conference on Computing in Construction, 2025. DOI: 10.35490/EC3.2025.366.\n"
+      },
+      "verification": {
+        "status": "PASS",
+        "reason": "Reexaminei a identidade no snapshot primário oficial EC3 e na entrada BIB: título, autoria integral, ano da edição e DOI coincidem. A consulta primária anterior deste revisor também abriu o PDF; os apoios registrados aqui permanecem limitados ao resumo/trecho especificados.",
+        "anchor": {
+          "source": "MI",
+          "quote": "LLM-assisted Graph-RAG Information Extraction from IFC Data\nSima Iranmanesh, Hadeel Saadany, Edlira Vakaj\nDOI: 10.35490/EC3.2025.366"
+        }
+      },
+      "publication_status": {
+        "status": "PASS",
+        "state": "checked_no_notice",
+        "reason": "No registro primário EC3 consultado não identifiquei aviso invalidante. Uso circunscrito à edição identificada e à página preservada; não é busca global por avisos nem garantia de estado futuro.",
+        "anchor": {
+          "source": "MI",
+          "quote": "LLM-assisted Graph-RAG Information Extraction from IFC Data\nSima Iranmanesh, Hadeel Saadany, Edlira Vakaj\nDOI: 10.35490/EC3.2025.366"
+        }
+      },
+      "consulted_sources": [
+        "EI"
+      ]
+    }
+  ],
+  "source_requests": [],
+  "workflow": {
+    "steps": [
+      {
+        "id": "contract",
+        "status": "DONE",
+        "reason": "Contrato de público e inserção revisto após corrigir o papel de VISUAL: parecer autoral é evidência das observações e hashes; PNGs continuam fora das fontes textuais e não houve alteração de texto, fonte primária ou imagem.",
+        "anchors": [
+          {
+            "unit": "O0001",
+            "quote": "Descrições de custos → taxonomia de três níveis e extração de informações [Gatto et al., 2025]."
+          },
+          {
+            "unit": "O0002",
+            "quote": "Gestão de informações de ativos construídos: proposta com grafos e modelos de linguagem [Boscariol et al., 2024]."
+          },
+          {
+            "source": "BEFORE",
+            "quote": "A descrição que usamos como exemplo não informa essa posição."
+          },
+          {
+            "source": "AFTER",
+            "quote": "Começamos pelo modelo de representação."
+          },
+          {
+            "source": "VISUAL",
+            "quote": "74f2017c69cbb3d04e3cd00a0b9c25e300805109bed7cf8fa5a43a89d67b3706"
+          },
+          {
+            "source": "VISUAL",
+            "quote": "38d4ee4b4fc7aec97db867f8df6ec33c9acd039ca6fcbfde15dc63cd4908f560"
+          },
+          {
+            "source": "EG",
+            "quote": "three-level hierarchical taxonomy"
+          },
+          {
+            "source": "ES",
+            "quote": "structured for multilabel classification"
+          },
+          {
+            "source": "EB",
+            "quote": "In the theorized pipeline"
+          },
+          {
+            "source": "EI",
+            "quote": "retrieve building object properties and their relations."
+          }
+        ],
+        "basis_sha256": "f707fe8330d466def417ac5d09cecc4effc95e12a2cae105ca3ec8551db6515c",
+        "recorded_at": "2026-10-17T20:18:55.920081+00:00",
+        "reviewer": "/root/conferir_numeros_eniac"
+      },
+      {
+        "id": "draft",
+        "status": "DONE",
+        "reason": "Representação atual e dez unidades reexaminadas após o ajuste de papel documental; transcrição e hashes permanecem iguais aos PNGs efetivamente abertos.",
+        "anchors": [
+          {
+            "unit": "O0001",
+            "quote": "Descrições de custos → taxonomia de três níveis e extração de informações [Gatto et al., 2025]."
+          },
+          {
+            "unit": "O0002",
+            "quote": "Gestão de informações de ativos construídos: proposta com grafos e modelos de linguagem [Boscariol et al., 2024]."
+          },
+          {
+            "source": "BEFORE",
+            "quote": "A descrição que usamos como exemplo não informa essa posição."
+          },
+          {
+            "source": "AFTER",
+            "quote": "Começamos pelo modelo de representação."
+          },
+          {
+            "source": "VISUAL",
+            "quote": "74f2017c69cbb3d04e3cd00a0b9c25e300805109bed7cf8fa5a43a89d67b3706"
+          },
+          {
+            "source": "VISUAL",
+            "quote": "38d4ee4b4fc7aec97db867f8df6ec33c9acd039ca6fcbfde15dc63cd4908f560"
+          },
+          {
+            "source": "EG",
+            "quote": "three-level hierarchical taxonomy"
+          },
+          {
+            "source": "ES",
+            "quote": "structured for multilabel classification"
+          },
+          {
+            "source": "EB",
+            "quote": "In the theorized pipeline"
+          },
+          {
+            "source": "EI",
+            "quote": "retrieve building object properties and their relations."
+          }
+        ],
+        "basis_sha256": "f707fe8330d466def417ac5d09cecc4effc95e12a2cae105ca3ec8551db6515c",
+        "recorded_at": "2026-10-17T20:18:56.005237+00:00",
+        "reviewer": "/root/conferir_numeros_eniac"
+      },
+      {
+        "id": "initial_review",
+        "status": "DONE",
+        "reason": "Reavaliados os120pares e49proposições: os apoios de fatos externos são primários; as observações próprias usam o parecer real como evidence, sem tratar uma imagem como texto ou importar aprovação do texto.",
+        "anchors": [
+          {
+            "unit": "O0001",
+            "quote": "Descrições de custos → taxonomia de três níveis e extração de informações [Gatto et al., 2025]."
+          },
+          {
+            "unit": "O0002",
+            "quote": "Gestão de informações de ativos construídos: proposta com grafos e modelos de linguagem [Boscariol et al., 2024]."
+          },
+          {
+            "source": "BEFORE",
+            "quote": "A descrição que usamos como exemplo não informa essa posição."
+          },
+          {
+            "source": "AFTER",
+            "quote": "Começamos pelo modelo de representação."
+          },
+          {
+            "source": "VISUAL",
+            "quote": "74f2017c69cbb3d04e3cd00a0b9c25e300805109bed7cf8fa5a43a89d67b3706"
+          },
+          {
+            "source": "VISUAL",
+            "quote": "38d4ee4b4fc7aec97db867f8df6ec33c9acd039ca6fcbfde15dc63cd4908f560"
+          },
+          {
+            "source": "EG",
+            "quote": "three-level hierarchical taxonomy"
+          },
+          {
+            "source": "ES",
+            "quote": "structured for multilabel classification"
+          },
+          {
+            "source": "EB",
+            "quote": "In the theorized pipeline"
+          },
+          {
+            "source": "EI",
+            "quote": "retrieve building object properties and their relations."
+          }
+        ],
+        "basis_sha256": "21b1945519154bb843a2e3b24a9082d75f633d172472360018c2004d48c382a1",
+        "recorded_at": "2026-10-17T20:18:56.086598+00:00",
+        "reviewer": "/root/conferir_numeros_eniac"
+      },
+      {
+        "id": "source_search",
+        "status": "DONE",
+        "reason": "As quatro obras e as evidências próprias já estão acessíveis e consultadas. A fila continua vazia por suficiência dos apoios locais e não por exclusão de obra ou ausência inferida.",
+        "anchors": [
+          {
+            "unit": "O0001",
+            "quote": "Descrições de custos → taxonomia de três níveis e extração de informações [Gatto et al., 2025]."
+          },
+          {
+            "unit": "O0002",
+            "quote": "Gestão de informações de ativos construídos: proposta com grafos e modelos de linguagem [Boscariol et al., 2024]."
+          },
+          {
+            "source": "BEFORE",
+            "quote": "A descrição que usamos como exemplo não informa essa posição."
+          },
+          {
+            "source": "AFTER",
+            "quote": "Começamos pelo modelo de representação."
+          },
+          {
+            "source": "VISUAL",
+            "quote": "74f2017c69cbb3d04e3cd00a0b9c25e300805109bed7cf8fa5a43a89d67b3706"
+          },
+          {
+            "source": "VISUAL",
+            "quote": "38d4ee4b4fc7aec97db867f8df6ec33c9acd039ca6fcbfde15dc63cd4908f560"
+          },
+          {
+            "source": "EG",
+            "quote": "three-level hierarchical taxonomy"
+          },
+          {
+            "source": "ES",
+            "quote": "structured for multilabel classification"
+          },
+          {
+            "source": "EB",
+            "quote": "In the theorized pipeline"
+          },
+          {
+            "source": "EI",
+            "quote": "retrieve building object properties and their relations."
+          }
+        ],
+        "basis_sha256": "37686ef6c963ad51cc927911df1466916633f764f873f3b0c90dee3e760c1b65",
+        "recorded_at": "2026-10-17T20:18:56.166955+00:00",
+        "reviewer": "/root/conferir_numeros_eniac"
+      },
+      {
+        "id": "source_validation",
+        "status": "DONE",
+        "reason": "Reabertos/confrontados os apoios e verificados papéis, identidade, integridade e localizadores. VISUAL é evidência autoral da inspeção realmente executada, não fonte primária sobre os estudos; créditos externos permanecem próprios por linha.",
+        "anchors": [
+          {
+            "unit": "O0001",
+            "quote": "Descrições de custos → taxonomia de três níveis e extração de informações [Gatto et al., 2025]."
+          },
+          {
+            "unit": "O0002",
+            "quote": "Gestão de informações de ativos construídos: proposta com grafos e modelos de linguagem [Boscariol et al., 2024]."
+          },
+          {
+            "source": "BEFORE",
+            "quote": "A descrição que usamos como exemplo não informa essa posição."
+          },
+          {
+            "source": "AFTER",
+            "quote": "Começamos pelo modelo de representação."
+          },
+          {
+            "source": "VISUAL",
+            "quote": "74f2017c69cbb3d04e3cd00a0b9c25e300805109bed7cf8fa5a43a89d67b3706"
+          },
+          {
+            "source": "VISUAL",
+            "quote": "38d4ee4b4fc7aec97db867f8df6ec33c9acd039ca6fcbfde15dc63cd4908f560"
+          },
+          {
+            "source": "EG",
+            "quote": "three-level hierarchical taxonomy"
+          },
+          {
+            "source": "ES",
+            "quote": "structured for multilabel classification"
+          },
+          {
+            "source": "EB",
+            "quote": "In the theorized pipeline"
+          },
+          {
+            "source": "EI",
+            "quote": "retrieve building object properties and their relations."
+          }
+        ],
+        "basis_sha256": "37686ef6c963ad51cc927911df1466916633f764f873f3b0c90dee3e760c1b65",
+        "recorded_at": "2026-10-17T20:18:56.254959+00:00",
+        "reviewer": "/root/conferir_numeros_eniac"
+      },
+      {
+        "id": "final_review",
+        "status": "DONE",
+        "reason": "Regressão atual concluída dos objetos e conexões, sem alteração de pixels/prosa/fontes primárias; todos os120julgamentos e49claims possuem justificativas/localização atuais, e as etapas anteriores foram refeitas em ordem. Gate atual será executado agora.",
+        "anchors": [
+          {
+            "unit": "O0001",
+            "quote": "Descrições de custos → taxonomia de três níveis e extração de informações [Gatto et al., 2025]."
+          },
+          {
+            "unit": "O0002",
+            "quote": "Gestão de informações de ativos construídos: proposta com grafos e modelos de linguagem [Boscariol et al., 2024]."
+          },
+          {
+            "source": "BEFORE",
+            "quote": "A descrição que usamos como exemplo não informa essa posição."
+          },
+          {
+            "source": "AFTER",
+            "quote": "Começamos pelo modelo de representação."
+          },
+          {
+            "source": "VISUAL",
+            "quote": "74f2017c69cbb3d04e3cd00a0b9c25e300805109bed7cf8fa5a43a89d67b3706"
+          },
+          {
+            "source": "VISUAL",
+            "quote": "38d4ee4b4fc7aec97db867f8df6ec33c9acd039ca6fcbfde15dc63cd4908f560"
+          },
+          {
+            "source": "EG",
+            "quote": "three-level hierarchical taxonomy"
+          },
+          {
+            "source": "ES",
+            "quote": "structured for multilabel classification"
+          },
+          {
+            "source": "EB",
+            "quote": "In the theorized pipeline"
+          },
+          {
+            "source": "EI",
+            "quote": "retrieve building object properties and their relations."
+          }
+        ],
+        "basis_sha256": "10b23eecc1163e30b14f9b10152fdce7c9c426f2f66269d051ccf502d3e4aa06",
+        "recorded_at": "2026-10-17T20:18:56.341975+00:00",
+        "reviewer": "/root/conferir_numeros_eniac"
+      }
+    ],
+    "history": [],
+    "reconciliation": null
+  },
+  "attribution_reviews": [
+    {
+      "unit": "H0001",
+      "unit_sha256": "5551fa98acae2c33caadc9c1dccb101fbaedb7c6d507a47d31d3f87c5252fe25",
+      "status": "PASS",
+      "reason": "Exame próprio da origem integral, com offsets e vínculo aos pixels, fontes ou função editorial; nenhuma aprovação importada do registro textual.",
+      "claims": [
+        {
+          "id": "OV-H0001-LABEL",
+          "start": 0,
+          "end": 34,
+          "quote": "Objetos novos — apresentação ENIAC",
+          "origin": "organizational",
+          "mode": "label",
+          "status": "PASS",
+          "reason": "Cabeçalho organizacional deste registro; não é título científico emprestado ou proposição externa.",
+          "support": [],
+          "citations": []
+        }
+      ]
+    },
+    {
+      "unit": "H0002",
+      "unit_sha256": "6aefaf9cb8ff2d28e18b444787d57da75eb29b99105009100fffda8d65dcbebb",
+      "status": "PASS",
+      "reason": "Exame próprio da origem integral, com offsets e vínculo aos pixels, fontes ou função editorial; nenhuma aprovação importada do registro textual.",
+      "claims": [
+        {
+          "id": "OV-H0002-LABEL",
+          "start": 0,
+          "end": 8,
+          "quote": "Objeto A",
+          "origin": "organizational",
+          "mode": "label",
+          "status": "PASS",
+          "reason": "Cabeçalho organizacional deste registro; não é título científico emprestado ou proposição externa.",
+          "support": [],
+          "citations": []
+        }
+      ]
+    },
+    {
+      "unit": "O0001",
+      "unit_sha256": "fe8489132def44940896a81b840d034f01b84fd053cd6a4307214e842ba0f6c6",
+      "status": "PASS",
+      "reason": "Exame próprio da origem integral, com offsets e vínculo aos pixels, fontes ou função editorial; nenhuma aprovação importada do registro textual.",
+      "claims": [
+        {
+          "id": "OV-A-L01",
+          "start": 0,
+          "end": 7,
+          "quote": "```text",
+          "origin": "organizational",
+          "mode": "label",
+          "status": "PASS",
+          "reason": "Nome do arquivo, marcador, título ou rótulo estrutural do registro/slide, inclusive as cercas text; sem fato externo novo.",
+          "support": [],
+          "citations": []
+        },
+        {
+          "id": "OV-A-L02",
+          "start": 8,
+          "end": 34,
+          "quote": "Imagem: slides/slide-4.png",
+          "origin": "organizational",
+          "mode": "label",
+          "status": "PASS",
+          "reason": "Nome do arquivo, marcador, título ou rótulo estrutural do registro/slide, inclusive as cercas text; sem fato externo novo.",
+          "support": [],
+          "citations": []
+        },
+        {
+          "id": "OV-A-L03",
+          "start": 35,
+          "end": 107,
+          "quote": "SHA256: 74f2017c69cbb3d04e3cd00a0b9c25e300805109bed7cf8fa5a43a89d67b3706",
+          "origin": "own_result",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Hash calculado/conferido entre nativo e congelado, não evidência de eficácia científica.",
+          "support": [
+            {
+              "source": "VISUAL",
+              "quote": "74f2017c69cbb3d04e3cd00a0b9c25e300805109bed7cf8fa5a43a89d67b3706",
+              "locator": "observed_images, hash efetivamente conferido"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "OV-A-L04",
+          "start": 108,
+          "end": 147,
+          "quote": "Texto visível confrontado com a imagem:",
+          "origin": "organizational",
+          "mode": "label",
+          "status": "PASS",
+          "reason": "Nome do arquivo, marcador, título ou rótulo estrutural do registro/slide, inclusive as cercas text; sem fato externo novo.",
+          "support": [],
+          "citations": []
+        },
+        {
+          "id": "OV-A-L05",
+          "start": 148,
+          "end": 153,
+          "quote": "ENIAC",
+          "origin": "organizational",
+          "mode": "label",
+          "status": "PASS",
+          "reason": "Nome do arquivo, marcador, título ou rótulo estrutural do registro/slide, inclusive as cercas text; sem fato externo novo.",
+          "support": [],
+          "citations": []
+        },
+        {
+          "id": "OV-A-L06",
+          "start": 154,
+          "end": 196,
+          "quote": "Textos de custos: classificar e estruturar",
+          "origin": "organizational",
+          "mode": "label",
+          "status": "PASS",
+          "reason": "Nome do arquivo, marcador, título ou rótulo estrutural do registro/slide, inclusive as cercas text; sem fato externo novo.",
+          "support": [],
+          "citations": []
+        },
+        {
+          "id": "OV-A-L07",
+          "start": 197,
+          "end": 225,
+          "quote": "Trabalhos relacionados · 1/2",
+          "origin": "organizational",
+          "mode": "label",
+          "status": "PASS",
+          "reason": "Nome do arquivo, marcador, título ou rótulo estrutural do registro/slide, inclusive as cercas text; sem fato externo novo.",
+          "support": [],
+          "citations": []
+        },
+        {
+          "id": "OV-A-L08-CLASS",
+          "start": 226,
+          "end": 273,
+          "quote": "Descrições de custos → taxonomia de três níveis",
+          "origin": "external",
+          "mode": "paraphrase",
+          "status": "PASS",
+          "reason": "Classificação em taxonomia de três níveis tem suporte real e crédito na própria linha, sem atribuir as categorias anônimas do desenho à amostra.",
+          "support": [
+            {
+              "source": "EG",
+              "quote": "three-level hierarchical taxonomy",
+              "locator": "ResumoEC3, saída de classificação"
+            }
+          ],
+          "citations": [
+            {
+              "reference": "G",
+              "quote": "[Gatto et al., 2025]"
+            }
+          ]
+        },
+        {
+          "id": "OV-A-L08-EXTRACT",
+          "start": 273,
+          "end": 321,
+          "quote": " e extração de informações [Gatto et al., 2025].",
+          "origin": "external",
+          "mode": "paraphrase",
+          "status": "PASS",
+          "reason": "A parcela de extração é distinta da classificação; o resumo a sustenta e o crédito está nesta linha renderizada.",
+          "support": [
+            {
+              "source": "EG",
+              "quote": "extracts relevant information",
+              "locator": "ResumoEC3, saída de extração"
+            }
+          ],
+          "citations": [
+            {
+              "reference": "G",
+              "quote": "[Gatto et al., 2025]"
+            }
+          ]
+        },
+        {
+          "id": "OV-A-L09",
+          "start": 322,
+          "end": 429,
+          "quote": "Itens de contratação em português → conjunto rotulado para classificação multirrótulo [Sousa et al., 2025].",
+          "origin": "external",
+          "mode": "paraphrase",
+          "status": "PASS",
+          "reason": "A fonte descreve tarefas de contratos portugueses e conjunto multirrótulo; o crédito está nesta própria linha.",
+          "support": [
+            {
+              "source": "ES",
+              "quote": "a labeled dataset of BOQ tasks from Portuguese public procurement contracts, structured for multilabel classification.",
+              "locator": "ResumoEC3, origem/finalidade do corpus"
+            }
+          ],
+          "citations": [
+            {
+              "reference": "S",
+              "quote": "[Sousa et al., 2025]"
+            }
+          ]
+        },
+        {
+          "id": "OV-A-L10",
+          "start": 430,
+          "end": 497,
+          "quote": "Ampliação do treinamento com dados sintéticos [Sousa et al., 2025].",
+          "origin": "external",
+          "mode": "paraphrase",
+          "status": "PASS",
+          "reason": "A ampliação sintética é separada do corpus real e tem crédito próprio; não é validação automática ou amostra observada do novo desenho.",
+          "support": [
+            {
+              "source": "ES",
+              "quote": "Synthetic augmentation using GPT-4o Mini",
+              "locator": "ResumoEC3, ampliação sintética"
+            }
+          ],
+          "citations": [
+            {
+              "reference": "S",
+              "quote": "[Sousa et al., 2025]"
+            }
+          ]
+        },
+        {
+          "id": "OV-A-L11",
+          "start": 498,
+          "end": 560,
+          "quote": "Nosso alvo: descrição de projeto → códigos de serviços SINAPI.",
+          "origin": "own_proposal",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Objetivo próprio de vinculação a serviços, não classe ou resultado atribuído aos antecedentes.",
+          "support": [
+            {
+              "source": "ART",
+              "quote": "The proposed approach links construction service descriptions to standardized SINAPI service items through a staged LLM+KG pipeline.",
+              "locator": "Proposed Approach, Overview"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "OV-A-L12",
+          "start": 561,
+          "end": 641,
+          "quote": "Síntese visual autoral dos trabalhos citados; não reproduz amostras dos estudos.",
+          "origin": "own_definition",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Ressalva editorial de origem/limite do desenho, confrontada com os pixels; não são amostras ou diagramas reproduzidos.",
+          "support": [],
+          "citations": []
+        },
+        {
+          "id": "OV-A-L13",
+          "start": 642,
+          "end": 671,
+          "quote": "Observação visual localizada:",
+          "origin": "organizational",
+          "mode": "label",
+          "status": "PASS",
+          "reason": "Nome do arquivo, marcador, título ou rótulo estrutural do registro/slide, inclusive as cercas text; sem fato externo novo.",
+          "support": [],
+          "citations": []
+        },
+        {
+          "id": "OV-A-L14-P01",
+          "start": 672,
+          "end": 730,
+          "quote": "Faixa superior ENIAC e marcador Trabalhos relacionados1/2.",
+          "origin": "own_result",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Observação do novo PNG, realmente inspecionado; o suporte localiza as zonas do mesmo objeto no parecer visual independente. Descreve a representação autoral, não propriedade adicional dos estudos.",
+          "support": [
+            {
+              "source": "VISUAL",
+              "quote": "À esquerda, a síntese textual creditada a Gatto; ao centro, documentos com campos destacados e seta para árvore com três níveis; à direita, três cartões de campos sem conteúdo de amostra.",
+              "locator": "MacroobjetoRV-A-GATTO, confrontado porview_image"
+            },
+            {
+              "source": "VISUAL",
+              "quote": "A afirmação sobre tarefas em português e conjunto multirrótulo está à esquerda; documentos entram por seta teal em linhas de conjunto com várias etiquetas. Folhas pequenas tracejadas entram por outra seta azul, junto à legenda de ampliação sintética creditada a Sousa.",
+              "locator": "MacroobjetoRV-A-SOUSA, confrontado porview_image"
+            },
+            {
+              "source": "VISUAL",
+              "quote": "Faixa textual: 'Nosso alvo: descrição de projeto → códigos de serviços SINAPI.'",
+              "locator": "MacroobjetoRV-A-ALVO, confrontado porview_image"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "OV-A-L14-P02",
+          "start": 731,
+          "end": 763,
+          "quote": "Título navy/teal em duas linhas.",
+          "origin": "own_result",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Observação do novo PNG, realmente inspecionado; o suporte localiza as zonas do mesmo objeto no parecer visual independente. Descreve a representação autoral, não propriedade adicional dos estudos.",
+          "support": [
+            {
+              "source": "VISUAL",
+              "quote": "À esquerda, a síntese textual creditada a Gatto; ao centro, documentos com campos destacados e seta para árvore com três níveis; à direita, três cartões de campos sem conteúdo de amostra.",
+              "locator": "MacroobjetoRV-A-GATTO, confrontado porview_image"
+            },
+            {
+              "source": "VISUAL",
+              "quote": "A afirmação sobre tarefas em português e conjunto multirrótulo está à esquerda; documentos entram por seta teal em linhas de conjunto com várias etiquetas. Folhas pequenas tracejadas entram por outra seta azul, junto à legenda de ampliação sintética creditada a Sousa.",
+              "locator": "MacroobjetoRV-A-SOUSA, confrontado porview_image"
+            },
+            {
+              "source": "VISUAL",
+              "quote": "Faixa textual: 'Nosso alvo: descrição de projeto → códigos de serviços SINAPI.'",
+              "locator": "MacroobjetoRV-A-ALVO, confrontado porview_image"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "OV-A-L14-P03",
+          "start": 764,
+          "end": 847,
+          "quote": "Duas faixas horizontais: Gatto associa documentos a árvore de três níveis e campos;",
+          "origin": "own_result",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Observação do novo PNG, realmente inspecionado; o suporte localiza as zonas do mesmo objeto no parecer visual independente. Descreve a representação autoral, não propriedade adicional dos estudos.",
+          "support": [
+            {
+              "source": "VISUAL",
+              "quote": "À esquerda, a síntese textual creditada a Gatto; ao centro, documentos com campos destacados e seta para árvore com três níveis; à direita, três cartões de campos sem conteúdo de amostra.",
+              "locator": "MacroobjetoRV-A-GATTO, confrontado porview_image"
+            },
+            {
+              "source": "VISUAL",
+              "quote": "A afirmação sobre tarefas em português e conjunto multirrótulo está à esquerda; documentos entram por seta teal em linhas de conjunto com várias etiquetas. Folhas pequenas tracejadas entram por outra seta azul, junto à legenda de ampliação sintética creditada a Sousa.",
+              "locator": "MacroobjetoRV-A-SOUSA, confrontado porview_image"
+            },
+            {
+              "source": "VISUAL",
+              "quote": "Faixa textual: 'Nosso alvo: descrição de projeto → códigos de serviços SINAPI.'",
+              "locator": "MacroobjetoRV-A-ALVO, confrontado porview_image"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "OV-A-L14-P04",
+          "start": 848,
+          "end": 932,
+          "quote": "Sousa associa documentos e uma ramificação sintética a linhas com múltiplos rótulos.",
+          "origin": "own_result",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Observação do novo PNG, realmente inspecionado; o suporte localiza as zonas do mesmo objeto no parecer visual independente. Descreve a representação autoral, não propriedade adicional dos estudos.",
+          "support": [
+            {
+              "source": "VISUAL",
+              "quote": "À esquerda, a síntese textual creditada a Gatto; ao centro, documentos com campos destacados e seta para árvore com três níveis; à direita, três cartões de campos sem conteúdo de amostra.",
+              "locator": "MacroobjetoRV-A-GATTO, confrontado porview_image"
+            },
+            {
+              "source": "VISUAL",
+              "quote": "A afirmação sobre tarefas em português e conjunto multirrótulo está à esquerda; documentos entram por seta teal em linhas de conjunto com várias etiquetas. Folhas pequenas tracejadas entram por outra seta azul, junto à legenda de ampliação sintética creditada a Sousa.",
+              "locator": "MacroobjetoRV-A-SOUSA, confrontado porview_image"
+            },
+            {
+              "source": "VISUAL",
+              "quote": "Faixa textual: 'Nosso alvo: descrição de projeto → códigos de serviços SINAPI.'",
+              "locator": "MacroobjetoRV-A-ALVO, confrontado porview_image"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "OV-A-L14-P05",
+          "start": 933,
+          "end": 994,
+          "quote": "Nós, campos e rótulos não têm valores de amostras publicadas.",
+          "origin": "own_result",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Observação do novo PNG, realmente inspecionado; o suporte localiza as zonas do mesmo objeto no parecer visual independente. Descreve a representação autoral, não propriedade adicional dos estudos.",
+          "support": [
+            {
+              "source": "VISUAL",
+              "quote": "À esquerda, a síntese textual creditada a Gatto; ao centro, documentos com campos destacados e seta para árvore com três níveis; à direita, três cartões de campos sem conteúdo de amostra.",
+              "locator": "MacroobjetoRV-A-GATTO, confrontado porview_image"
+            },
+            {
+              "source": "VISUAL",
+              "quote": "A afirmação sobre tarefas em português e conjunto multirrótulo está à esquerda; documentos entram por seta teal em linhas de conjunto com várias etiquetas. Folhas pequenas tracejadas entram por outra seta azul, junto à legenda de ampliação sintética creditada a Sousa.",
+              "locator": "MacroobjetoRV-A-SOUSA, confrontado porview_image"
+            },
+            {
+              "source": "VISUAL",
+              "quote": "Faixa textual: 'Nosso alvo: descrição de projeto → códigos de serviços SINAPI.'",
+              "locator": "MacroobjetoRV-A-ALVO, confrontado porview_image"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "OV-A-L14-P06",
+          "start": 995,
+          "end": 1064,
+          "quote": "A faixa inferior explicita nosso alvo, descrição para códigos SINAPI.",
+          "origin": "own_result",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Observação do novo PNG, realmente inspecionado; o suporte localiza as zonas do mesmo objeto no parecer visual independente. Descreve a representação autoral, não propriedade adicional dos estudos.",
+          "support": [
+            {
+              "source": "VISUAL",
+              "quote": "À esquerda, a síntese textual creditada a Gatto; ao centro, documentos com campos destacados e seta para árvore com três níveis; à direita, três cartões de campos sem conteúdo de amostra.",
+              "locator": "MacroobjetoRV-A-GATTO, confrontado porview_image"
+            },
+            {
+              "source": "VISUAL",
+              "quote": "A afirmação sobre tarefas em português e conjunto multirrótulo está à esquerda; documentos entram por seta teal em linhas de conjunto com várias etiquetas. Folhas pequenas tracejadas entram por outra seta azul, junto à legenda de ampliação sintética creditada a Sousa.",
+              "locator": "MacroobjetoRV-A-SOUSA, confrontado porview_image"
+            },
+            {
+              "source": "VISUAL",
+              "quote": "Faixa textual: 'Nosso alvo: descrição de projeto → códigos de serviços SINAPI.'",
+              "locator": "MacroobjetoRV-A-ALVO, confrontado porview_image"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "OV-A-L14-P07",
+          "start": 1065,
+          "end": 1112,
+          "quote": "Citações Gatto/Sousa ficam junto às afirmações.",
+          "origin": "own_result",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Observação do novo PNG, realmente inspecionado; o suporte localiza as zonas do mesmo objeto no parecer visual independente. Descreve a representação autoral, não propriedade adicional dos estudos.",
+          "support": [
+            {
+              "source": "VISUAL",
+              "quote": "À esquerda, a síntese textual creditada a Gatto; ao centro, documentos com campos destacados e seta para árvore com três níveis; à direita, três cartões de campos sem conteúdo de amostra.",
+              "locator": "MacroobjetoRV-A-GATTO, confrontado porview_image"
+            },
+            {
+              "source": "VISUAL",
+              "quote": "A afirmação sobre tarefas em português e conjunto multirrótulo está à esquerda; documentos entram por seta teal em linhas de conjunto com várias etiquetas. Folhas pequenas tracejadas entram por outra seta azul, junto à legenda de ampliação sintética creditada a Sousa.",
+              "locator": "MacroobjetoRV-A-SOUSA, confrontado porview_image"
+            },
+            {
+              "source": "VISUAL",
+              "quote": "Faixa textual: 'Nosso alvo: descrição de projeto → códigos de serviços SINAPI.'",
+              "locator": "MacroobjetoRV-A-ALVO, confrontado porview_image"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "OV-A-L14-P08",
+          "start": 1113,
+          "end": 1174,
+          "quote": "Rodapé identifica síntese autoral, não amostras reproduzidas.",
+          "origin": "own_result",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Observação do novo PNG, realmente inspecionado; o suporte localiza as zonas do mesmo objeto no parecer visual independente. Descreve a representação autoral, não propriedade adicional dos estudos.",
+          "support": [
+            {
+              "source": "VISUAL",
+              "quote": "À esquerda, a síntese textual creditada a Gatto; ao centro, documentos com campos destacados e seta para árvore com três níveis; à direita, três cartões de campos sem conteúdo de amostra.",
+              "locator": "MacroobjetoRV-A-GATTO, confrontado porview_image"
+            },
+            {
+              "source": "VISUAL",
+              "quote": "A afirmação sobre tarefas em português e conjunto multirrótulo está à esquerda; documentos entram por seta teal em linhas de conjunto com várias etiquetas. Folhas pequenas tracejadas entram por outra seta azul, junto à legenda de ampliação sintética creditada a Sousa.",
+              "locator": "MacroobjetoRV-A-SOUSA, confrontado porview_image"
+            },
+            {
+              "source": "VISUAL",
+              "quote": "Faixa textual: 'Nosso alvo: descrição de projeto → códigos de serviços SINAPI.'",
+              "locator": "MacroobjetoRV-A-ALVO, confrontado porview_image"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "OV-A-L14-P09",
+          "start": 1175,
+          "end": 1232,
+          "quote": "Nenhuma métrica ou garantia de superioridade é desenhada.",
+          "origin": "own_result",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Observação do novo PNG, realmente inspecionado; o suporte localiza as zonas do mesmo objeto no parecer visual independente. Descreve a representação autoral, não propriedade adicional dos estudos.",
+          "support": [
+            {
+              "source": "VISUAL",
+              "quote": "À esquerda, a síntese textual creditada a Gatto; ao centro, documentos com campos destacados e seta para árvore com três níveis; à direita, três cartões de campos sem conteúdo de amostra.",
+              "locator": "MacroobjetoRV-A-GATTO, confrontado porview_image"
+            },
+            {
+              "source": "VISUAL",
+              "quote": "A afirmação sobre tarefas em português e conjunto multirrótulo está à esquerda; documentos entram por seta teal em linhas de conjunto com várias etiquetas. Folhas pequenas tracejadas entram por outra seta azul, junto à legenda de ampliação sintética creditada a Sousa.",
+              "locator": "MacroobjetoRV-A-SOUSA, confrontado porview_image"
+            },
+            {
+              "source": "VISUAL",
+              "quote": "Faixa textual: 'Nosso alvo: descrição de projeto → códigos de serviços SINAPI.'",
+              "locator": "MacroobjetoRV-A-ALVO, confrontado porview_image"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "OV-A-L15",
+          "start": 1233,
+          "end": 1236,
+          "quote": "```",
+          "origin": "organizational",
+          "mode": "label",
+          "status": "PASS",
+          "reason": "Nome do arquivo, marcador, título ou rótulo estrutural do registro/slide, inclusive as cercas text; sem fato externo novo.",
+          "support": [],
+          "citations": []
+        }
+      ]
+    },
+    {
+      "unit": "H0003",
+      "unit_sha256": "2c84da1cc9de18e87a9df4ecfcaedbbea746eeee6ad6407ff1f756336992a75e",
+      "status": "PASS",
+      "reason": "Exame próprio da origem integral, com offsets e vínculo aos pixels, fontes ou função editorial; nenhuma aprovação importada do registro textual.",
+      "claims": [
+        {
+          "id": "OV-H0003-LABEL",
+          "start": 0,
+          "end": 8,
+          "quote": "Objeto B",
+          "origin": "organizational",
+          "mode": "label",
+          "status": "PASS",
+          "reason": "Cabeçalho organizacional deste registro; não é título científico emprestado ou proposição externa.",
+          "support": [],
+          "citations": []
+        }
+      ]
+    },
+    {
+      "unit": "O0002",
+      "unit_sha256": "3664e48a37ebc49036fb77b11b2d330bdde285da7ee8859f73e74e04f36b0cc0",
+      "status": "PASS",
+      "reason": "Exame próprio da origem integral, com offsets e vínculo aos pixels, fontes ou função editorial; nenhuma aprovação importada do registro textual.",
+      "claims": [
+        {
+          "id": "OV-B-L01",
+          "start": 0,
+          "end": 7,
+          "quote": "```text",
+          "origin": "organizational",
+          "mode": "label",
+          "status": "PASS",
+          "reason": "Nome do arquivo, marcador, título ou rótulo estrutural do registro/slide, inclusive as cercas text; sem fato externo novo.",
+          "support": [],
+          "citations": []
+        },
+        {
+          "id": "OV-B-L02",
+          "start": 8,
+          "end": 34,
+          "quote": "Imagem: slides/slide-5.png",
+          "origin": "organizational",
+          "mode": "label",
+          "status": "PASS",
+          "reason": "Nome do arquivo, marcador, título ou rótulo estrutural do registro/slide, inclusive as cercas text; sem fato externo novo.",
+          "support": [],
+          "citations": []
+        },
+        {
+          "id": "OV-B-L03",
+          "start": 35,
+          "end": 107,
+          "quote": "SHA256: 38d4ee4b4fc7aec97db867f8df6ec33c9acd039ca6fcbfde15dc63cd4908f560",
+          "origin": "own_result",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Hash calculado/conferido entre nativo e congelado, não evidência de eficácia científica.",
+          "support": [
+            {
+              "source": "VISUAL",
+              "quote": "38d4ee4b4fc7aec97db867f8df6ec33c9acd039ca6fcbfde15dc63cd4908f560",
+              "locator": "observed_images, hash efetivamente conferido"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "OV-B-L04",
+          "start": 108,
+          "end": 147,
+          "quote": "Texto visível confrontado com a imagem:",
+          "origin": "organizational",
+          "mode": "label",
+          "status": "PASS",
+          "reason": "Nome do arquivo, marcador, título ou rótulo estrutural do registro/slide, inclusive as cercas text; sem fato externo novo.",
+          "support": [],
+          "citations": []
+        },
+        {
+          "id": "OV-B-L05",
+          "start": 148,
+          "end": 153,
+          "quote": "ENIAC",
+          "origin": "organizational",
+          "mode": "label",
+          "status": "PASS",
+          "reason": "Nome do arquivo, marcador, título ou rótulo estrutural do registro/slide, inclusive as cercas text; sem fato externo novo.",
+          "support": [],
+          "citations": []
+        },
+        {
+          "id": "OV-B-L06",
+          "start": 154,
+          "end": 199,
+          "quote": "Grafos com modelos de linguagem: qual tarefa?",
+          "origin": "organizational",
+          "mode": "label",
+          "status": "PASS",
+          "reason": "Nome do arquivo, marcador, título ou rótulo estrutural do registro/slide, inclusive as cercas text; sem fato externo novo.",
+          "support": [],
+          "citations": []
+        },
+        {
+          "id": "OV-B-L07",
+          "start": 200,
+          "end": 228,
+          "quote": "Trabalhos relacionados · 2/2",
+          "origin": "organizational",
+          "mode": "label",
+          "status": "PASS",
+          "reason": "Nome do arquivo, marcador, título ou rótulo estrutural do registro/slide, inclusive as cercas text; sem fato externo novo.",
+          "support": [],
+          "citations": []
+        },
+        {
+          "id": "OV-B-L08",
+          "start": 229,
+          "end": 342,
+          "quote": "Gestão de informações de ativos construídos: proposta com grafos e modelos de linguagem [Boscariol et al., 2024].",
+          "origin": "external",
+          "mode": "paraphrase",
+          "status": "PASS",
+          "reason": "O conteúdo permanece proposta no domínio de ativos; 'proposta' explícito impede narrar arquitetura completa como execução avaliada.",
+          "support": [
+            {
+              "source": "EB",
+              "quote": "knowledge management applied to built assets portfolios is proposed.",
+              "locator": "ResumoEC3, domínio/proposta"
+            },
+            {
+              "source": "EB",
+              "quote": "In the theorized pipeline",
+              "locator": "ResumoEC3, estatuto da arquitetura"
+            }
+          ],
+          "citations": [
+            {
+              "reference": "B",
+              "quote": "[Boscariol et al., 2024]"
+            }
+          ]
+        },
+        {
+          "id": "OV-B-L09",
+          "start": 343,
+          "end": 430,
+          "quote": "Consulta a propriedades e relações de modelos de edificações [Iranmanesh et al., 2025].",
+          "origin": "external",
+          "mode": "paraphrase",
+          "status": "PASS",
+          "reason": "A tarefa primária é recuperar propriedades/relações de modelos; não se inventa esquema ou consulta experimental na nova ilustração.",
+          "support": [
+            {
+              "source": "EI",
+              "quote": "retrieve building object properties and their relations.",
+              "locator": "ResumoEC3, tarefa de consulta"
+            }
+          ],
+          "citations": [
+            {
+              "reference": "I",
+              "quote": "[Iranmanesh et al., 2025]"
+            }
+          ]
+        },
+        {
+          "id": "OV-B-L10",
+          "start": 431,
+          "end": 533,
+          "quote": "Nosso recorte: descrição → decisões intermediárias e consultas ao grafo → candidatos → códigos SINAPI.",
+          "origin": "own_method",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Prévia do método próprio conferida em artigo/código; não trace experimental ou garantia de validade.",
+          "support": [
+            {
+              "source": "ART",
+              "quote": "The proposed approach links construction service descriptions to standardized SINAPI service items through a staged LLM+KG pipeline.",
+              "locator": "Proposed Approach, Overview"
+            },
+            {
+              "source": "PIPE",
+              "quote": "kg_store.search_services(",
+              "locator": "_retrieve_class_component_branches"
+            },
+            {
+              "source": "PIPE",
+              "quote": "return disambiguate_global_kg(",
+              "locator": "_disambiguate_class_component_candidates"
+            },
+            {
+              "source": "STORE",
+              "quote": "candidates.sort(key=lambda item: (-item.score, item.codigo_sinapi, item.descricao))",
+              "locator": "search_services, ordenação"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "OV-B-L11",
+          "start": 534,
+          "end": 589,
+          "quote": "Comparação de tarefas, não de desempenho entre estudos.",
+          "origin": "own_definition",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Limita a comparação à tarefa e exclui ranking de desempenho; nenhuma métrica ou ausência de capacidade é atribuída.",
+          "support": [],
+          "citations": []
+        },
+        {
+          "id": "OV-B-L12",
+          "start": 590,
+          "end": 664,
+          "quote": "Síntese visual autoral dos trabalhos citados; não reproduz seus diagramas.",
+          "origin": "own_definition",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Ressalva editorial de origem/limite do desenho, confrontada com os pixels; não são amostras ou diagramas reproduzidos.",
+          "support": [],
+          "citations": []
+        },
+        {
+          "id": "OV-B-L13",
+          "start": 665,
+          "end": 694,
+          "quote": "Observação visual localizada:",
+          "origin": "organizational",
+          "mode": "label",
+          "status": "PASS",
+          "reason": "Nome do arquivo, marcador, título ou rótulo estrutural do registro/slide, inclusive as cercas text; sem fato externo novo.",
+          "support": [],
+          "citations": []
+        },
+        {
+          "id": "OV-B-L14-P01",
+          "start": 695,
+          "end": 753,
+          "quote": "Faixa superior ENIAC e marcador Trabalhos relacionados2/2.",
+          "origin": "own_result",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Observação do novo PNG, realmente inspecionado; o suporte localiza as zonas do mesmo objeto no parecer visual independente. Descreve a representação autoral, não propriedade adicional dos estudos.",
+          "support": [
+            {
+              "source": "VISUAL",
+              "quote": "Texto sobre gestão de informações de ativos construídos com 'proposta' destacado e citaçãoBoscariol. Uma edificação e documentos conduzem por seta a uma pequena rede de ícones conectados, sem nomes de propriedades ou dados.",
+              "locator": "MacroobjetoRV-B-BOSCARIOL, confrontado porview_image"
+            },
+            {
+              "source": "VISUAL",
+              "quote": "Texto creditado sobre consultar propriedades e relações de modelos de edificações; um balão de pergunta leva por seta a corte de edificação cercado por ícones de janela, porta, escada, parede e componentes conectados.",
+              "locator": "MacroobjetoRV-B-IRANMANESH, confrontado porview_image"
+            },
+            {
+              "source": "VISUAL",
+              "quote": "Percurso próprio: ícone de descrição → bloco de decisões intermediárias e consultas ao grafo → cartões de candidatos → lista de códigos SINAPI; rótulos completos sob cada zona.",
+              "locator": "MacroobjetoRV-B-RECORTE, confrontado porview_image"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "OV-B-L14-P02",
+          "start": 754,
+          "end": 771,
+          "quote": "Título navy/teal.",
+          "origin": "own_result",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Observação do novo PNG, realmente inspecionado; o suporte localiza as zonas do mesmo objeto no parecer visual independente. Descreve a representação autoral, não propriedade adicional dos estudos.",
+          "support": [
+            {
+              "source": "VISUAL",
+              "quote": "Texto sobre gestão de informações de ativos construídos com 'proposta' destacado e citaçãoBoscariol. Uma edificação e documentos conduzem por seta a uma pequena rede de ícones conectados, sem nomes de propriedades ou dados.",
+              "locator": "MacroobjetoRV-B-BOSCARIOL, confrontado porview_image"
+            },
+            {
+              "source": "VISUAL",
+              "quote": "Texto creditado sobre consultar propriedades e relações de modelos de edificações; um balão de pergunta leva por seta a corte de edificação cercado por ícones de janela, porta, escada, parede e componentes conectados.",
+              "locator": "MacroobjetoRV-B-IRANMANESH, confrontado porview_image"
+            },
+            {
+              "source": "VISUAL",
+              "quote": "Percurso próprio: ícone de descrição → bloco de decisões intermediárias e consultas ao grafo → cartões de candidatos → lista de códigos SINAPI; rótulos completos sob cada zona.",
+              "locator": "MacroobjetoRV-B-RECORTE, confrontado porview_image"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "OV-B-L14-P03",
+          "start": 772,
+          "end": 868,
+          "quote": "Duas zonas de antecedentes: Boscariol tem edificação, documentos e rede, com proposta destacada;",
+          "origin": "own_result",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Observação do novo PNG, realmente inspecionado; o suporte localiza as zonas do mesmo objeto no parecer visual independente. Descreve a representação autoral, não propriedade adicional dos estudos.",
+          "support": [
+            {
+              "source": "VISUAL",
+              "quote": "Texto sobre gestão de informações de ativos construídos com 'proposta' destacado e citaçãoBoscariol. Uma edificação e documentos conduzem por seta a uma pequena rede de ícones conectados, sem nomes de propriedades ou dados.",
+              "locator": "MacroobjetoRV-B-BOSCARIOL, confrontado porview_image"
+            },
+            {
+              "source": "VISUAL",
+              "quote": "Texto creditado sobre consultar propriedades e relações de modelos de edificações; um balão de pergunta leva por seta a corte de edificação cercado por ícones de janela, porta, escada, parede e componentes conectados.",
+              "locator": "MacroobjetoRV-B-IRANMANESH, confrontado porview_image"
+            },
+            {
+              "source": "VISUAL",
+              "quote": "Percurso próprio: ícone de descrição → bloco de decisões intermediárias e consultas ao grafo → cartões de candidatos → lista de códigos SINAPI; rótulos completos sob cada zona.",
+              "locator": "MacroobjetoRV-B-RECORTE, confrontado porview_image"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "OV-B-L14-P04",
+          "start": 869,
+          "end": 930,
+          "quote": "Iranmanesh tem pergunta, edificação e entidades relacionadas.",
+          "origin": "own_result",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Observação do novo PNG, realmente inspecionado; o suporte localiza as zonas do mesmo objeto no parecer visual independente. Descreve a representação autoral, não propriedade adicional dos estudos.",
+          "support": [
+            {
+              "source": "VISUAL",
+              "quote": "Texto sobre gestão de informações de ativos construídos com 'proposta' destacado e citaçãoBoscariol. Uma edificação e documentos conduzem por seta a uma pequena rede de ícones conectados, sem nomes de propriedades ou dados.",
+              "locator": "MacroobjetoRV-B-BOSCARIOL, confrontado porview_image"
+            },
+            {
+              "source": "VISUAL",
+              "quote": "Texto creditado sobre consultar propriedades e relações de modelos de edificações; um balão de pergunta leva por seta a corte de edificação cercado por ícones de janela, porta, escada, parede e componentes conectados.",
+              "locator": "MacroobjetoRV-B-IRANMANESH, confrontado porview_image"
+            },
+            {
+              "source": "VISUAL",
+              "quote": "Percurso próprio: ícone de descrição → bloco de decisões intermediárias e consultas ao grafo → cartões de candidatos → lista de códigos SINAPI; rótulos completos sob cada zona.",
+              "locator": "MacroobjetoRV-B-RECORTE, confrontado porview_image"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "OV-B-L14-P05",
+          "start": 931,
+          "end": 1040,
+          "quote": "A faixa inferior mais ampla mostra descrição, decisões intermediárias/consultas, candidatos e códigos SINAPI.",
+          "origin": "own_result",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Observação do novo PNG, realmente inspecionado; o suporte localiza as zonas do mesmo objeto no parecer visual independente. Descreve a representação autoral, não propriedade adicional dos estudos.",
+          "support": [
+            {
+              "source": "VISUAL",
+              "quote": "Texto sobre gestão de informações de ativos construídos com 'proposta' destacado e citaçãoBoscariol. Uma edificação e documentos conduzem por seta a uma pequena rede de ícones conectados, sem nomes de propriedades ou dados.",
+              "locator": "MacroobjetoRV-B-BOSCARIOL, confrontado porview_image"
+            },
+            {
+              "source": "VISUAL",
+              "quote": "Texto creditado sobre consultar propriedades e relações de modelos de edificações; um balão de pergunta leva por seta a corte de edificação cercado por ícones de janela, porta, escada, parede e componentes conectados.",
+              "locator": "MacroobjetoRV-B-IRANMANESH, confrontado porview_image"
+            },
+            {
+              "source": "VISUAL",
+              "quote": "Percurso próprio: ícone de descrição → bloco de decisões intermediárias e consultas ao grafo → cartões de candidatos → lista de códigos SINAPI; rótulos completos sob cada zona.",
+              "locator": "MacroobjetoRV-B-RECORTE, confrontado porview_image"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "OV-B-L14-P06",
+          "start": 1041,
+          "end": 1124,
+          "quote": "Não há nomes de propriedades, dados observados ou restrições exclusivas inventados.",
+          "origin": "own_result",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Observação do novo PNG, realmente inspecionado; o suporte localiza as zonas do mesmo objeto no parecer visual independente. Descreve a representação autoral, não propriedade adicional dos estudos.",
+          "support": [
+            {
+              "source": "VISUAL",
+              "quote": "Texto sobre gestão de informações de ativos construídos com 'proposta' destacado e citaçãoBoscariol. Uma edificação e documentos conduzem por seta a uma pequena rede de ícones conectados, sem nomes de propriedades ou dados.",
+              "locator": "MacroobjetoRV-B-BOSCARIOL, confrontado porview_image"
+            },
+            {
+              "source": "VISUAL",
+              "quote": "Texto creditado sobre consultar propriedades e relações de modelos de edificações; um balão de pergunta leva por seta a corte de edificação cercado por ícones de janela, porta, escada, parede e componentes conectados.",
+              "locator": "MacroobjetoRV-B-IRANMANESH, confrontado porview_image"
+            },
+            {
+              "source": "VISUAL",
+              "quote": "Percurso próprio: ícone de descrição → bloco de decisões intermediárias e consultas ao grafo → cartões de candidatos → lista de códigos SINAPI; rótulos completos sob cada zona.",
+              "locator": "MacroobjetoRV-B-RECORTE, confrontado porview_image"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "OV-B-L14-P07",
+          "start": 1125,
+          "end": 1180,
+          "quote": "Citações Boscariol/Iranmanesh acompanham as afirmações.",
+          "origin": "own_result",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Observação do novo PNG, realmente inspecionado; o suporte localiza as zonas do mesmo objeto no parecer visual independente. Descreve a representação autoral, não propriedade adicional dos estudos.",
+          "support": [
+            {
+              "source": "VISUAL",
+              "quote": "Texto sobre gestão de informações de ativos construídos com 'proposta' destacado e citaçãoBoscariol. Uma edificação e documentos conduzem por seta a uma pequena rede de ícones conectados, sem nomes de propriedades ou dados.",
+              "locator": "MacroobjetoRV-B-BOSCARIOL, confrontado porview_image"
+            },
+            {
+              "source": "VISUAL",
+              "quote": "Texto creditado sobre consultar propriedades e relações de modelos de edificações; um balão de pergunta leva por seta a corte de edificação cercado por ícones de janela, porta, escada, parede e componentes conectados.",
+              "locator": "MacroobjetoRV-B-IRANMANESH, confrontado porview_image"
+            },
+            {
+              "source": "VISUAL",
+              "quote": "Percurso próprio: ícone de descrição → bloco de decisões intermediárias e consultas ao grafo → cartões de candidatos → lista de códigos SINAPI; rótulos completos sob cada zona.",
+              "locator": "MacroobjetoRV-B-RECORTE, confrontado porview_image"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "OV-B-L14-P08",
+          "start": 1181,
+          "end": 1265,
+          "quote": "Rodapé delimita comparação de tarefas, não desempenho, e identifica síntese autoral.",
+          "origin": "own_result",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Observação do novo PNG, realmente inspecionado; o suporte localiza as zonas do mesmo objeto no parecer visual independente. Descreve a representação autoral, não propriedade adicional dos estudos.",
+          "support": [
+            {
+              "source": "VISUAL",
+              "quote": "Texto sobre gestão de informações de ativos construídos com 'proposta' destacado e citaçãoBoscariol. Uma edificação e documentos conduzem por seta a uma pequena rede de ícones conectados, sem nomes de propriedades ou dados.",
+              "locator": "MacroobjetoRV-B-BOSCARIOL, confrontado porview_image"
+            },
+            {
+              "source": "VISUAL",
+              "quote": "Texto creditado sobre consultar propriedades e relações de modelos de edificações; um balão de pergunta leva por seta a corte de edificação cercado por ícones de janela, porta, escada, parede e componentes conectados.",
+              "locator": "MacroobjetoRV-B-IRANMANESH, confrontado porview_image"
+            },
+            {
+              "source": "VISUAL",
+              "quote": "Percurso próprio: ícone de descrição → bloco de decisões intermediárias e consultas ao grafo → cartões de candidatos → lista de códigos SINAPI; rótulos completos sob cada zona.",
+              "locator": "MacroobjetoRV-B-RECORTE, confrontado porview_image"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "OV-B-L15",
+          "start": 1266,
+          "end": 1269,
+          "quote": "```",
+          "origin": "organizational",
+          "mode": "label",
+          "status": "PASS",
+          "reason": "Nome do arquivo, marcador, título ou rótulo estrutural do registro/slide, inclusive as cercas text; sem fato externo novo.",
+          "support": [],
+          "citations": []
+        }
+      ]
+    }
+  ],
+  "visual_review": {
+    "source": "VISUAL",
+    "observed_images": [
+      {
+        "file": "slides/slide-4.png",
+        "sha256": "74f2017c69cbb3d04e3cd00a0b9c25e300805109bed7cf8fa5a43a89d67b3706"
+      },
+      {
+        "file": "slides/slide-5.png",
+        "sha256": "38d4ee4b4fc7aec97db867f8df6ec33c9acd039ca6fcbfde15dc63cd4908f560"
+      }
+    ],
+    "method": "view_image sobre os dois PNGs reais e vizinhos3/6; comparação byte a byte entre congelado e nativo; fontes textuais de estado/inspeção/Chromium em sources, nunca PNG binário.",
+    "limits": "Não é Browser interno, projetor, ensaio humano ou gate herdado da prosa. Navegador/Play documentam a conferência Chromium independente da coordenação."
+  }
+}

@@ -1,0 +1,2745 @@
+{
+  "schema_version": 1,
+  "document_sha256": "be0568cce318e0c5a360e784c3876c77fe70db57cf6485a5c9d00c5d7bf14e69",
+  "catalog_sha256": "516a705a154bd207268f16d67149109cdd23bd9a7a0ff23c1243662d70f6f856",
+  "protocol_sha256": "6e88e0ee0de1d16a3e99f31aaccd71e5efe6611a0cf0604cea2f3322cff09571",
+  "format": "markdown",
+  "scope": "document",
+  "profile": {
+    "path": "/home/rrdls/eqm-code-renato-ramos/perfil-escrita.json",
+    "sha256": "115e7ff7e58d6cd0eed4578bdc927176d3d340bfca70e80b40c7f1ead89e700d",
+    "data": {
+      "schema_version": 1,
+      "language": "pt-BR",
+      "audience": "Banca de mestrado e pesquisadores de Ciência da Computação",
+      "discipline": "Ciência da Computação aplicada à construção civil",
+      "reader_context": {
+        "assumed_knowledge": [
+          "Fundamentos de Ciência da Computação"
+        ],
+        "not_assumed": [
+          "Engenharia Civil",
+          "Orçamentação de obras",
+          "SINAPI e seus catálogos e cadernos técnicos"
+        ],
+        "explanation_policy": "Definir os conceitos da construção civil antes de depender deles; explicar objeto, função, relações e consequência para a pesquisa. Não tratar familiaridade com Computação como domínio automático de toda técnica especializada."
+      },
+      "citation_policy": {
+        "external_sentence_citation": true,
+        "consulted_support_required": true,
+        "verified_reference_required": true,
+        "common_knowledge_exemption": false
+      }
+    },
+    "selection": "explicit"
+  },
+  "units": [
+    {
+      "id": "H0001",
+      "kind": "heading",
+      "start": 2,
+      "end": 46,
+      "line": 1,
+      "text": "Apresentação ENIAC — texto visível e objetos",
+      "level": 1
+    },
+    {
+      "id": "P0001",
+      "kind": "paragraph",
+      "start": 48,
+      "end": 312,
+      "line": 3,
+      "text": "Representação para revisão da versão congelada. O texto de fala é examinado separadamente no roteiro aceito e conferido literalmente nas onze notas. As descrições de objetos abaixo documentam o que foi visto nas imagens, não são conteúdo adicional para pronunciar."
+    },
+    {
+      "id": "F0001",
+      "kind": "sentence",
+      "start": 48,
+      "end": 95,
+      "line": 3,
+      "text": "Representação para revisão da versão congelada.",
+      "parent": "P0001"
+    },
+    {
+      "id": "F0002",
+      "kind": "sentence",
+      "start": 96,
+      "end": 196,
+      "line": 3,
+      "text": "O texto de fala é examinado separadamente no roteiro aceito e conferido literalmente nas onze notas.",
+      "parent": "P0001"
+    },
+    {
+      "id": "F0003",
+      "kind": "sentence",
+      "start": 197,
+      "end": 312,
+      "line": 3,
+      "text": "As descrições de objetos abaixo documentam o que foi visto nas imagens, não são conteúdo adicional para pronunciar.",
+      "parent": "P0001"
+    },
+    {
+      "id": "T0001",
+      "kind": "transition",
+      "start": 48,
+      "end": 196,
+      "line": 3,
+      "text": "Representação para revisão da versão congelada. O texto de fala é examinado separadamente no roteiro aceito e conferido literalmente nas onze notas.",
+      "source": "F0001",
+      "target": "F0002",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0002",
+      "kind": "transition",
+      "start": 96,
+      "end": 312,
+      "line": 3,
+      "text": "O texto de fala é examinado separadamente no roteiro aceito e conferido literalmente nas onze notas. As descrições de objetos abaixo documentam o que foi visto nas imagens, não são conteúdo adicional para pronunciar.",
+      "source": "F0002",
+      "target": "F0003",
+      "boundary": "sentence"
+    },
+    {
+      "id": "H0002",
+      "kind": "heading",
+      "start": 317,
+      "end": 424,
+      "line": 5,
+      "text": "Tela 01 — Knowledge Graph-Guided Entity Linking with LLMs for the Identification of Construction Cost Items",
+      "level": 2
+    },
+    {
+      "id": "P0002",
+      "kind": "paragraph",
+      "start": 426,
+      "end": 431,
+      "line": 7,
+      "text": "ENIAC"
+    },
+    {
+      "id": "F0004",
+      "kind": "sentence",
+      "start": 426,
+      "end": 431,
+      "line": 7,
+      "text": "ENIAC",
+      "parent": "P0002"
+    },
+    {
+      "id": "P0003",
+      "kind": "paragraph",
+      "start": 433,
+      "end": 509,
+      "line": 9,
+      "text": "Renato Ramos · Renato Fileto — Universidade Federal de Santa Catarina (UFSC)"
+    },
+    {
+      "id": "F0005",
+      "kind": "sentence",
+      "start": 433,
+      "end": 509,
+      "line": 9,
+      "text": "Renato Ramos · Renato Fileto — Universidade Federal de Santa Catarina (UFSC)",
+      "parent": "P0003"
+    },
+    {
+      "id": "P0004",
+      "kind": "paragraph",
+      "start": 511,
+      "end": 568,
+      "line": 11,
+      "text": "Diego Calvetti — Pontificia Universidad Católica de Chile"
+    },
+    {
+      "id": "F0006",
+      "kind": "sentence",
+      "start": 511,
+      "end": 568,
+      "line": 11,
+      "text": "Diego Calvetti — Pontificia Universidad Católica de Chile",
+      "parent": "P0004"
+    },
+    {
+      "id": "O0001",
+      "kind": "object",
+      "start": 570,
+      "end": 759,
+      "line": 13,
+      "text": "```text\nMotivo editorial: documento → rede → lista. Não é subgrafo RDF nem evidência de uma execução. Título e autoria ocupam a hierarquia principal; não há código ou taxa neste motivo.\n```",
+      "object_type": "code"
+    },
+    {
+      "id": "H0003",
+      "kind": "heading",
+      "start": 764,
+      "end": 811,
+      "line": 17,
+      "text": "Tela 02 — Da descrição ao serviço de referência",
+      "level": 2
+    },
+    {
+      "id": "P0005",
+      "kind": "paragraph",
+      "start": 813,
+      "end": 862,
+      "line": 19,
+      "text": "Descrição do projeto → serviço do catálogo SINAPI"
+    },
+    {
+      "id": "F0007",
+      "kind": "sentence",
+      "start": 813,
+      "end": 862,
+      "line": 19,
+      "text": "Descrição do projeto → serviço do catálogo SINAPI",
+      "parent": "P0005"
+    },
+    {
+      "id": "P0006",
+      "kind": "paragraph",
+      "start": 864,
+      "end": 915,
+      "line": 21,
+      "text": "Exemplo: tubo para esgoto · dimensão nominal 100 mm"
+    },
+    {
+      "id": "F0008",
+      "kind": "sentence",
+      "start": 864,
+      "end": 915,
+      "line": 21,
+      "text": "Exemplo: tubo para esgoto · dimensão nominal 100 mm",
+      "parent": "P0006"
+    },
+    {
+      "id": "P0007",
+      "kind": "paragraph",
+      "start": 917,
+      "end": 999,
+      "line": 23,
+      "text": "O alvo é um serviço de fornecimento e instalação, não só o material [CAIXA, 2023]."
+    },
+    {
+      "id": "F0009",
+      "kind": "sentence",
+      "start": 917,
+      "end": 999,
+      "line": 23,
+      "text": "O alvo é um serviço de fornecimento e instalação, não só o material [CAIXA, 2023].",
+      "parent": "P0007"
+    },
+    {
+      "id": "P0008",
+      "kind": "paragraph",
+      "start": 1001,
+      "end": 1091,
+      "line": 25,
+      "text": "SINAPI: Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil [IBGE, 2017]."
+    },
+    {
+      "id": "F0010",
+      "kind": "sentence",
+      "start": 1001,
+      "end": 1091,
+      "line": 25,
+      "text": "SINAPI: Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil [IBGE, 2017].",
+      "parent": "P0008"
+    },
+    {
+      "id": "P0009",
+      "kind": "paragraph",
+      "start": 1093,
+      "end": 1101,
+      "line": 27,
+      "text": "MATERIAL"
+    },
+    {
+      "id": "F0011",
+      "kind": "sentence",
+      "start": 1093,
+      "end": 1101,
+      "line": 27,
+      "text": "MATERIAL",
+      "parent": "P0009"
+    },
+    {
+      "id": "P0010",
+      "kind": "paragraph",
+      "start": 1103,
+      "end": 1152,
+      "line": 29,
+      "text": "SERVIÇO DE REFERÊNCIA · Fornecimento + instalação"
+    },
+    {
+      "id": "F0012",
+      "kind": "sentence",
+      "start": 1103,
+      "end": 1152,
+      "line": 29,
+      "text": "SERVIÇO DE REFERÊNCIA · Fornecimento + instalação",
+      "parent": "P0010"
+    },
+    {
+      "id": "O0002",
+      "kind": "object",
+      "start": 1154,
+      "end": 1526,
+      "line": 31,
+      "text": "```text\nContraste ilustrativo: tubo isolado grande à esquerda → catálogo SINAPI → contexto de instalação ligado a ponto de coleta à direita. Não há abraçadeiras, bases ou suportes no cartão do serviço. Dimensão nominal de 100 mm escrita, sem cota de comprimento. O alvo é fornecimento e instalação, não a lista de todos os objetos contextuais desenhados [CAIXA, 2023].\n```",
+      "object_type": "code"
+    },
+    {
+      "id": "H0004",
+      "kind": "heading",
+      "start": 1531,
+      "end": 1575,
+      "line": 35,
+      "text": "Tela 03 — O mesmo tubo, condições diferentes",
+      "level": 2
+    },
+    {
+      "id": "P0011",
+      "kind": "paragraph",
+      "start": 1577,
+      "end": 1653,
+      "line": 37,
+      "text": "Ramal: trecho horizontal dos pontos de coleta · serviço 89714 [CAIXA, 2023]."
+    },
+    {
+      "id": "F0013",
+      "kind": "sentence",
+      "start": 1577,
+      "end": 1653,
+      "line": 37,
+      "text": "Ramal: trecho horizontal dos pontos de coleta · serviço 89714 [CAIXA, 2023].",
+      "parent": "P0011"
+    },
+    {
+      "id": "P0012",
+      "kind": "paragraph",
+      "start": 1655,
+      "end": 1718,
+      "line": 39,
+      "text": "Prumada: encaminhamento vertical · serviço 89800 [CAIXA, 2023]."
+    },
+    {
+      "id": "F0014",
+      "kind": "sentence",
+      "start": 1655,
+      "end": 1718,
+      "line": 39,
+      "text": "Prumada: encaminhamento vertical · serviço 89800 [CAIXA, 2023].",
+      "parent": "P0012"
+    },
+    {
+      "id": "P0013",
+      "kind": "paragraph",
+      "start": 1720,
+      "end": 1832,
+      "line": 41,
+      "text": "Subcoletor aéreo: recebe o esgoto dos tubos de queda antes da tubulação enterrada · serviço 89848 [CAIXA, 2023]."
+    },
+    {
+      "id": "F0015",
+      "kind": "sentence",
+      "start": 1720,
+      "end": 1832,
+      "line": 41,
+      "text": "Subcoletor aéreo: recebe o esgoto dos tubos de queda antes da tubulação enterrada · serviço 89848 [CAIXA, 2023].",
+      "parent": "P0013"
+    },
+    {
+      "id": "P0014",
+      "kind": "paragraph",
+      "start": 1834,
+      "end": 1882,
+      "line": 43,
+      "text": "A descrição não informa a posição de instalação."
+    },
+    {
+      "id": "F0016",
+      "kind": "sentence",
+      "start": 1834,
+      "end": 1882,
+      "line": 43,
+      "text": "A descrição não informa a posição de instalação.",
+      "parent": "P0014"
+    },
+    {
+      "id": "P0015",
+      "kind": "paragraph",
+      "start": 1884,
+      "end": 1998,
+      "line": 45,
+      "text": "Esquema didático, sem escala; códigos de serviços de fornecimento e instalação, não do tubo isolado [CAIXA, 2023]."
+    },
+    {
+      "id": "F0017",
+      "kind": "sentence",
+      "start": 1884,
+      "end": 1998,
+      "line": 45,
+      "text": "Esquema didático, sem escala; códigos de serviços de fornecimento e instalação, não do tubo isolado [CAIXA, 2023].",
+      "parent": "P0015"
+    },
+    {
+      "id": "P0016",
+      "kind": "paragraph",
+      "start": 2000,
+      "end": 2026,
+      "line": 47,
+      "text": "Solo · Tubulação enterrada"
+    },
+    {
+      "id": "F0018",
+      "kind": "sentence",
+      "start": 2000,
+      "end": 2026,
+      "line": 47,
+      "text": "Solo · Tubulação enterrada",
+      "parent": "P0016"
+    },
+    {
+      "id": "O0003",
+      "kind": "object",
+      "start": 2028,
+      "end": 2399,
+      "line": 49,
+      "text": "```text\nCorte didático sem escala: coleta → ramal horizontal (89714) → queda vertical/prumada (89800) → subcoletor aéreo (89848) → tubulação enterrada. Subcoletor permanece acima do solo. Chamadas estão ligadas aos trechos correspondentes; setas acompanham esgoto, sem linha de ventilação desenhada. São códigos de serviços de fornecimento e instalação [CAIXA, 2023].\n```",
+      "object_type": "code"
+    },
+    {
+      "id": "H0005",
+      "kind": "heading",
+      "start": 2404,
+      "end": 2456,
+      "line": 53,
+      "text": "Tela 04 — A ontologia organiza o que será consultado",
+      "level": 2
+    },
+    {
+      "id": "P0017",
+      "kind": "paragraph",
+      "start": 2458,
+      "end": 2499,
+      "line": 55,
+      "text": "Esquema: tipos de entidade e propriedades"
+    },
+    {
+      "id": "F0019",
+      "kind": "sentence",
+      "start": 2458,
+      "end": 2499,
+      "line": 55,
+      "text": "Esquema: tipos de entidade e propriedades",
+      "parent": "P0017"
+    },
+    {
+      "id": "P0018",
+      "kind": "paragraph",
+      "start": 2501,
+      "end": 2550,
+      "line": 57,
+      "text": "Serviço SINAPI → COMPONENTE → Componente original"
+    },
+    {
+      "id": "F0020",
+      "kind": "sentence",
+      "start": 2501,
+      "end": 2550,
+      "line": 57,
+      "text": "Serviço SINAPI → COMPONENTE → Componente original",
+      "parent": "P0018"
+    },
+    {
+      "id": "P0019",
+      "kind": "paragraph",
+      "start": 2552,
+      "end": 2604,
+      "line": 59,
+      "text": "Serviço SINAPI → pertenceAoCaderno → Caderno técnico"
+    },
+    {
+      "id": "F0021",
+      "kind": "sentence",
+      "start": 2552,
+      "end": 2604,
+      "line": 59,
+      "text": "Serviço SINAPI → pertenceAoCaderno → Caderno técnico",
+      "parent": "P0019"
+    },
+    {
+      "id": "P0020",
+      "kind": "paragraph",
+      "start": 2606,
+      "end": 2664,
+      "line": 61,
+      "text": "Serviço SINAPI → predicado do atributo → Valor de atributo"
+    },
+    {
+      "id": "F0022",
+      "kind": "sentence",
+      "start": 2606,
+      "end": 2664,
+      "line": 61,
+      "text": "Serviço SINAPI → predicado do atributo → Valor de atributo",
+      "parent": "P0020"
+    },
+    {
+      "id": "P0021",
+      "kind": "paragraph",
+      "start": 2666,
+      "end": 2725,
+      "line": 63,
+      "text": "Componente original → normalizadoComo → Família normalizada"
+    },
+    {
+      "id": "F0023",
+      "kind": "sentence",
+      "start": 2666,
+      "end": 2725,
+      "line": 63,
+      "text": "Componente original → normalizadoComo → Família normalizada",
+      "parent": "P0021"
+    },
+    {
+      "id": "P0022",
+      "kind": "paragraph",
+      "start": 2727,
+      "end": 2796,
+      "line": 65,
+      "text": "TBox: terminologia · ABox: asserções sobre instâncias [Herman, 2005]."
+    },
+    {
+      "id": "F0024",
+      "kind": "sentence",
+      "start": 2727,
+      "end": 2796,
+      "line": 65,
+      "text": "TBox: terminologia · ABox: asserções sobre instâncias [Herman, 2005].",
+      "parent": "P0022"
+    },
+    {
+      "id": "P0023",
+      "kind": "paragraph",
+      "start": 2798,
+      "end": 2895,
+      "line": 67,
+      "text": "Projeção das relações implementadas; não representa axiomas de domínio, alcance ou cardinalidade."
+    },
+    {
+      "id": "F0025",
+      "kind": "sentence",
+      "start": 2798,
+      "end": 2895,
+      "line": 67,
+      "text": "Projeção das relações implementadas; não representa axiomas de domínio, alcance ou cardinalidade.",
+      "parent": "P0023"
+    },
+    {
+      "id": "O0004",
+      "kind": "object",
+      "start": 2897,
+      "end": 3333,
+      "line": 69,
+      "text": "```text\nProjeção esquemática de relações implementadas: Serviço SINAPI —COMPONENTE→ Componente original; Serviço SINAPI —pertenceAoCaderno→ Caderno técnico; Serviço SINAPI —predicado do atributo→ Valor de atributo; Componente original —normalizadoComo→ Família normalizada. Não são arestas entre classes OWL nem axiomas de domínio/alcance/cardinalidade. Distinção terminológica TBox/ABox explicitada no crédito local [Herman, 2005].\n```",
+      "object_type": "code"
+    },
+    {
+      "id": "H0006",
+      "kind": "heading",
+      "start": 3338,
+      "end": 3372,
+      "line": 73,
+      "text": "Tela 05 — Da documentação ao grafo",
+      "level": 2
+    },
+    {
+      "id": "P0024",
+      "kind": "paragraph",
+      "start": 3374,
+      "end": 3437,
+      "line": 75,
+      "text": "Composição 89714 · caderno de esgoto · página 20 [CAIXA, 2023]."
+    },
+    {
+      "id": "F0026",
+      "kind": "sentence",
+      "start": 3374,
+      "end": 3437,
+      "line": 75,
+      "text": "Composição 89714 · caderno de esgoto · página 20 [CAIXA, 2023].",
+      "parent": "P0024"
+    },
+    {
+      "id": "P0025",
+      "kind": "paragraph",
+      "start": 3439,
+      "end": 3507,
+      "line": 77,
+      "text": "Caminho ativo: componente instalado em ramal → 100 MM [CAIXA, 2023]."
+    },
+    {
+      "id": "F0027",
+      "kind": "sentence",
+      "start": 3439,
+      "end": 3507,
+      "line": 77,
+      "text": "Caminho ativo: componente instalado em ramal → 100 MM [CAIXA, 2023].",
+      "parent": "P0025"
+    },
+    {
+      "id": "P0026",
+      "kind": "paragraph",
+      "start": 3509,
+      "end": 3579,
+      "line": 79,
+      "text": "Leitura multimodal → caminhos reunidos → associação de código e origem"
+    },
+    {
+      "id": "F0028",
+      "kind": "sentence",
+      "start": 3509,
+      "end": 3579,
+      "line": 79,
+      "text": "Leitura multimodal → caminhos reunidos → associação de código e origem",
+      "parent": "P0026"
+    },
+    {
+      "id": "P0027",
+      "kind": "paragraph",
+      "start": 3581,
+      "end": 3630,
+      "line": 81,
+      "text": "Organização e normalização → entidades e relações"
+    },
+    {
+      "id": "F0029",
+      "kind": "sentence",
+      "start": 3581,
+      "end": 3630,
+      "line": 81,
+      "text": "Organização e normalização → entidades e relações",
+      "parent": "P0027"
+    },
+    {
+      "id": "P0028",
+      "kind": "paragraph",
+      "start": 3632,
+      "end": 3686,
+      "line": 83,
+      "text": "Proveniência não garante extração documental perfeita."
+    },
+    {
+      "id": "F0030",
+      "kind": "sentence",
+      "start": 3632,
+      "end": 3686,
+      "line": 83,
+      "text": "Proveniência não garante extração documental perfeita.",
+      "parent": "P0028"
+    },
+    {
+      "id": "P0029",
+      "kind": "paragraph",
+      "start": 3688,
+      "end": 3725,
+      "line": 85,
+      "text": "Árvore adaptada de CAIXA, 2023 · p.20"
+    },
+    {
+      "id": "F0031",
+      "kind": "sentence",
+      "start": 3688,
+      "end": 3725,
+      "line": 85,
+      "text": "Árvore adaptada de CAIXA, 2023 · p.20",
+      "parent": "P0029"
+    },
+    {
+      "id": "P0030",
+      "kind": "paragraph",
+      "start": 3727,
+      "end": 3788,
+      "line": 87,
+      "text": "Resumo do registro · Relações conceituais; rótulos abreviados"
+    },
+    {
+      "id": "F0032",
+      "kind": "sentence",
+      "start": 3727,
+      "end": 3788,
+      "line": 87,
+      "text": "Resumo do registro · Relações conceituais; rótulos abreviados",
+      "parent": "P0030"
+    },
+    {
+      "id": "O0005",
+      "kind": "object",
+      "start": 3790,
+      "end": 4422,
+      "line": 89,
+      "text": "```text\nPainéis em sequência: Documento → Caminho estruturado → Código e origem → Resumo do registro. Árvore adaptada, não fac-símile: TUBO PVC SÉRIE NORMAL INSTALADO EM RAMAL com alternativas 40 MM, 50 MM, 75 MM e 100 MM; somente 100 MM é caminho ativo preto. Registro intermediário conserva componente original → 100 MM, código 89714, caderno de esgoto, página 20 e fonte CAIXA 2023. A rede final resume serviço 89714 → componente/dimensão nominal/código/origem; os rótulos são conceituais e origem agrega documento/página/fonte, sem declarar um predicado RDF implementado. Não existe nó extra MATERIAL extraído [CAIXA, 2023].\n```",
+      "object_type": "code"
+    },
+    {
+      "id": "H0007",
+      "kind": "heading",
+      "start": 4427,
+      "end": 4465,
+      "line": 93,
+      "text": "Tela 06 — Um serviço concreto no grafo",
+      "level": 2
+    },
+    {
+      "id": "P0031",
+      "kind": "paragraph",
+      "start": 4467,
+      "end": 4519,
+      "line": 95,
+      "text": "Serviço 89714 → COMPONENTE → tubo instalado em ramal"
+    },
+    {
+      "id": "F0033",
+      "kind": "sentence",
+      "start": 4467,
+      "end": 4519,
+      "line": 95,
+      "text": "Serviço 89714 → COMPONENTE → tubo instalado em ramal",
+      "parent": "P0031"
+    },
+    {
+      "id": "P0032",
+      "kind": "paragraph",
+      "start": 4521,
+      "end": 4574,
+      "line": 97,
+      "text": "Serviço 89714 → pertenceAoCaderno → caderno de esgoto"
+    },
+    {
+      "id": "F0034",
+      "kind": "sentence",
+      "start": 4521,
+      "end": 4574,
+      "line": 97,
+      "text": "Serviço 89714 → pertenceAoCaderno → caderno de esgoto",
+      "parent": "P0032"
+    },
+    {
+      "id": "P0033",
+      "kind": "paragraph",
+      "start": 4576,
+      "end": 4625,
+      "line": 99,
+      "text": "Serviço 89714 → DIMENSAO_NOMINAL → recurso 100 MM"
+    },
+    {
+      "id": "F0035",
+      "kind": "sentence",
+      "start": 4576,
+      "end": 4625,
+      "line": 99,
+      "text": "Serviço 89714 → DIMENSAO_NOMINAL → recurso 100 MM",
+      "parent": "P0033"
+    },
+    {
+      "id": "P0034",
+      "kind": "paragraph",
+      "start": 4627,
+      "end": 4679,
+      "line": 101,
+      "text": "Componente original → normalizadoComo → família TUBO"
+    },
+    {
+      "id": "F0036",
+      "kind": "sentence",
+      "start": 4627,
+      "end": 4679,
+      "line": 101,
+      "text": "Componente original → normalizadoComo → família TUBO",
+      "parent": "P0034"
+    },
+    {
+      "id": "P0035",
+      "kind": "paragraph",
+      "start": 4681,
+      "end": 4727,
+      "line": 103,
+      "text": "RDF: sujeito · predicado · objeto [W3C, 2014]."
+    },
+    {
+      "id": "F0037",
+      "kind": "sentence",
+      "start": 4681,
+      "end": 4727,
+      "line": 103,
+      "text": "RDF: sujeito · predicado · objeto [W3C, 2014].",
+      "parent": "P0035"
+    },
+    {
+      "id": "P0036",
+      "kind": "paragraph",
+      "start": 4729,
+      "end": 4796,
+      "line": 105,
+      "text": "Expansão da família: navegação inversa até os componentes originais"
+    },
+    {
+      "id": "F0038",
+      "kind": "sentence",
+      "start": 4729,
+      "end": 4796,
+      "line": 105,
+      "text": "Expansão da família: navegação inversa até os componentes originais",
+      "parent": "P0036"
+    },
+    {
+      "id": "P0037",
+      "kind": "paragraph",
+      "start": 4798,
+      "end": 4875,
+      "line": 107,
+      "text": "Subgrafo selecionado; identificadores e rótulos abreviados para apresentação."
+    },
+    {
+      "id": "F0039",
+      "kind": "sentence",
+      "start": 4798,
+      "end": 4875,
+      "line": 107,
+      "text": "Subgrafo selecionado; identificadores e rótulos abreviados para apresentação.",
+      "parent": "P0037"
+    },
+    {
+      "id": "P0038",
+      "kind": "paragraph",
+      "start": 4877,
+      "end": 4902,
+      "line": 109,
+      "text": "INSTÂNCIA · ServicoSinapi"
+    },
+    {
+      "id": "F0040",
+      "kind": "sentence",
+      "start": 4877,
+      "end": 4902,
+      "line": 109,
+      "text": "INSTÂNCIA · ServicoSinapi",
+      "parent": "P0038"
+    },
+    {
+      "id": "P0039",
+      "kind": "paragraph",
+      "start": 4904,
+      "end": 4927,
+      "line": 111,
+      "text": "código literal: “89714”"
+    },
+    {
+      "id": "F0041",
+      "kind": "sentence",
+      "start": 4904,
+      "end": 4927,
+      "line": 111,
+      "text": "código literal: “89714”",
+      "parent": "P0039"
+    },
+    {
+      "id": "P0040",
+      "kind": "paragraph",
+      "start": 4929,
+      "end": 4948,
+      "line": 113,
+      "text": "relação · navegação"
+    },
+    {
+      "id": "F0042",
+      "kind": "sentence",
+      "start": 4929,
+      "end": 4948,
+      "line": 113,
+      "text": "relação · navegação",
+      "parent": "P0040"
+    },
+    {
+      "id": "O0006",
+      "kind": "object",
+      "start": 4950,
+      "end": 5476,
+      "line": 115,
+      "text": "```text\nO recurso do serviço 89714 é instância de ServicoSinapi, distinto do código literal 89714. Arestas sólidas: serviço —COMPONENTE→ componente original tubo instalado em ramal; serviço —pertenceAoCaderno→ caderno de esgoto; serviço —DIMENSAO_NOMINAL→ recurso 100 MM; original —normalizadoComo→ família TUBO. A curva azul tracejada retorna de TUBO ao original como navegação inversa, não como propriedade RDF nova. A legenda diferencia relação sólida de navegação tracejada. RDF é sujeito/predicado/objeto [W3C, 2014].\n```",
+      "object_type": "code"
+    },
+    {
+      "id": "H0008",
+      "kind": "heading",
+      "start": 5481,
+      "end": 5525,
+      "line": 119,
+      "text": "Tela 07 — Interpretar, consultar, selecionar",
+      "level": 2
+    },
+    {
+      "id": "P0041",
+      "kind": "paragraph",
+      "start": 5527,
+      "end": 5603,
+      "line": 121,
+      "text": "INTERPRETAR · categoria → grupo funcional → caderno → componente → atributos"
+    },
+    {
+      "id": "F0043",
+      "kind": "sentence",
+      "start": 5527,
+      "end": 5603,
+      "line": 121,
+      "text": "INTERPRETAR · categoria → grupo funcional → caderno → componente → atributos",
+      "parent": "P0041"
+    },
+    {
+      "id": "P0042",
+      "kind": "paragraph",
+      "start": 5605,
+      "end": 5621,
+      "line": 123,
+      "text": "Exemplo didático"
+    },
+    {
+      "id": "F0044",
+      "kind": "sentence",
+      "start": 5605,
+      "end": 5621,
+      "line": 123,
+      "text": "Exemplo didático",
+      "parent": "P0042"
+    },
+    {
+      "id": "P0043",
+      "kind": "paragraph",
+      "start": 5623,
+      "end": 5662,
+      "line": 125,
+      "text": "Categoria: instalações hidrossanitárias"
+    },
+    {
+      "id": "F0045",
+      "kind": "sentence",
+      "start": 5623,
+      "end": 5662,
+      "line": 125,
+      "text": "Categoria: instalações hidrossanitárias",
+      "parent": "P0043"
+    },
+    {
+      "id": "P0044",
+      "kind": "paragraph",
+      "start": 5664,
+      "end": 5687,
+      "line": 127,
+      "text": "Grupo funcional: esgoto"
+    },
+    {
+      "id": "F0046",
+      "kind": "sentence",
+      "start": 5664,
+      "end": 5687,
+      "line": 127,
+      "text": "Grupo funcional: esgoto",
+      "parent": "P0044"
+    },
+    {
+      "id": "P0045",
+      "kind": "paragraph",
+      "start": 5689,
+      "end": 5715,
+      "line": 129,
+      "text": "Caderno: caderno de esgoto"
+    },
+    {
+      "id": "F0047",
+      "kind": "sentence",
+      "start": 5689,
+      "end": 5715,
+      "line": 129,
+      "text": "Caderno: caderno de esgoto",
+      "parent": "P0045"
+    },
+    {
+      "id": "P0046",
+      "kind": "paragraph",
+      "start": 5717,
+      "end": 5745,
+      "line": 131,
+      "text": "Componente normalizado: TUBO"
+    },
+    {
+      "id": "F0048",
+      "kind": "sentence",
+      "start": 5717,
+      "end": 5745,
+      "line": 131,
+      "text": "Componente normalizado: TUBO",
+      "parent": "P0046"
+    },
+    {
+      "id": "P0047",
+      "kind": "paragraph",
+      "start": 5747,
+      "end": 5771,
+      "line": 133,
+      "text": "Dimensão nominal: 100 MM"
+    },
+    {
+      "id": "F0049",
+      "kind": "sentence",
+      "start": 5747,
+      "end": 5771,
+      "line": 133,
+      "text": "Dimensão nominal: 100 MM",
+      "parent": "P0047"
+    },
+    {
+      "id": "P0048",
+      "kind": "paragraph",
+      "start": 5773,
+      "end": 5842,
+      "line": 135,
+      "text": "CONSULTAR · expandir originais → filtrar ramo → pontuar coincidências"
+    },
+    {
+      "id": "F0050",
+      "kind": "sentence",
+      "start": 5773,
+      "end": 5842,
+      "line": 135,
+      "text": "CONSULTAR · expandir originais → filtrar ramo → pontuar coincidências",
+      "parent": "P0048"
+    },
+    {
+      "id": "P0049",
+      "kind": "paragraph",
+      "start": 5844,
+      "end": 5934,
+      "line": 137,
+      "text": "Reunir → remover códigos duplicados → ordenar por pontuação decrescente → até k candidatos"
+    },
+    {
+      "id": "F0051",
+      "kind": "sentence",
+      "start": 5844,
+      "end": 5934,
+      "line": 137,
+      "text": "Reunir → remover códigos duplicados → ordenar por pontuação decrescente → até k candidatos",
+      "parent": "P0049"
+    },
+    {
+      "id": "P0050",
+      "kind": "paragraph",
+      "start": 5936,
+      "end": 6010,
+      "line": 139,
+      "text": "Coincidências de atributos somam pontos; não exigimos que todos coincidam."
+    },
+    {
+      "id": "F0052",
+      "kind": "sentence",
+      "start": 5936,
+      "end": 6010,
+      "line": 139,
+      "text": "Coincidências de atributos somam pontos; não exigimos que todos coincidam.",
+      "parent": "P0050"
+    },
+    {
+      "id": "P0051",
+      "kind": "paragraph",
+      "start": 6012,
+      "end": 6022,
+      "line": 141,
+      "text": "SELECIONAR"
+    },
+    {
+      "id": "F0053",
+      "kind": "sentence",
+      "start": 6012,
+      "end": 6022,
+      "line": 141,
+      "text": "SELECIONAR",
+      "parent": "P0051"
+    },
+    {
+      "id": "P0052",
+      "kind": "paragraph",
+      "start": 6024,
+      "end": 6054,
+      "line": 143,
+      "text": "PEDIDO: ATÉ 3 CÓDIGOS DA LISTA"
+    },
+    {
+      "id": "F0054",
+      "kind": "sentence",
+      "start": 6024,
+      "end": 6054,
+      "line": 143,
+      "text": "PEDIDO: ATÉ 3 CÓDIGOS DA LISTA",
+      "parent": "P0052"
+    },
+    {
+      "id": "P0053",
+      "kind": "paragraph",
+      "start": 6056,
+      "end": 6117,
+      "line": 145,
+      "text": "Instruir a copiar códigos não garante, sozinho, sua validade."
+    },
+    {
+      "id": "F0055",
+      "kind": "sentence",
+      "start": 6056,
+      "end": 6117,
+      "line": 145,
+      "text": "Instruir a copiar códigos não garante, sozinho, sua validade.",
+      "parent": "P0053"
+    },
+    {
+      "id": "P0054",
+      "kind": "paragraph",
+      "start": 6119,
+      "end": 6171,
+      "line": 147,
+      "text": "Descrição: tubo para esgoto, dimensão nominal 100 mm"
+    },
+    {
+      "id": "F0056",
+      "kind": "sentence",
+      "start": 6119,
+      "end": 6171,
+      "line": 147,
+      "text": "Descrição: tubo para esgoto, dimensão nominal 100 mm",
+      "parent": "P0054"
+    },
+    {
+      "id": "P0055",
+      "kind": "paragraph",
+      "start": 6173,
+      "end": 6227,
+      "line": 149,
+      "text": "Excerto didático, não retorno observado [CAIXA, 2023]."
+    },
+    {
+      "id": "F0057",
+      "kind": "sentence",
+      "start": 6173,
+      "end": 6227,
+      "line": 149,
+      "text": "Excerto didático, não retorno observado [CAIXA, 2023].",
+      "parent": "P0055"
+    },
+    {
+      "id": "P0056",
+      "kind": "paragraph",
+      "start": 6229,
+      "end": 6302,
+      "line": 151,
+      "text": "89714 (ramal) · 89800 (prumada) · 89848 (subcoletor aéreo) [CAIXA, 2023]."
+    },
+    {
+      "id": "F0058",
+      "kind": "sentence",
+      "start": 6229,
+      "end": 6302,
+      "line": 151,
+      "text": "89714 (ramal) · 89800 (prumada) · 89848 (subcoletor aéreo) [CAIXA, 2023].",
+      "parent": "P0056"
+    },
+    {
+      "id": "O0007",
+      "kind": "object",
+      "start": 6304,
+      "end": 6949,
+      "line": 153,
+      "text": "```text\nTrês macrozonas ligadas: INTERPRETAR → CONSULTAR → SELECIONAR. A interpretação fornece cinco campos; o exemplo está marcado como didático. Pequeno fluxo sob Operações: família TUBO → navegação inversa → componentes originais → consulta de serviços. Não é rede RDF nem aresta família → dimensão. A lista com 89714/89800/89848 é excerto didático explicitamente não observado, com crédito CAIXA local. A pontuação por coincidências não exige todas; há deduplicação, ordem decrescente e corte até k. A saída mostrada é PEDIDO: ATÉ 3 CÓDIGOS DA LISTA, não código selecionado ou garantia. Sem escores ou confiança inventados [CAIXA, 2023].\n```",
+      "object_type": "code"
+    },
+    {
+      "id": "H0009",
+      "kind": "heading",
+      "start": 6954,
+      "end": 6995,
+      "line": 157,
+      "text": "Tela 08 — Duas rotas, uma regra de acerto",
+      "level": 2
+    },
+    {
+      "id": "P0057",
+      "kind": "paragraph",
+      "start": 6997,
+      "end": 7072,
+      "line": 159,
+      "text": "Proposta: interpretação em etapas → consulta ao grafo → seleção pelo modelo"
+    },
+    {
+      "id": "F0059",
+      "kind": "sentence",
+      "start": 6997,
+      "end": 7072,
+      "line": 159,
+      "text": "Proposta: interpretação em etapas → consulta ao grafo → seleção pelo modelo",
+      "parent": "P0057"
+    },
+    {
+      "id": "P0058",
+      "kind": "paragraph",
+      "start": 7074,
+      "end": 7232,
+      "line": 161,
+      "text": "Comparador híbrido: vetores por similaridade [Qwen3-Embedding] + termos ponderados [FastEmbed 0.8.0] → fusão POR posições [Qdrant, s.d.] → seleção pelo modelo"
+    },
+    {
+      "id": "F0060",
+      "kind": "sentence",
+      "start": 7074,
+      "end": 7210,
+      "line": 161,
+      "text": "Comparador híbrido: vetores por similaridade [Qwen3-Embedding] + termos ponderados [FastEmbed 0.8.0] → fusão POR posições [Qdrant, s.d.]",
+      "parent": "P0058"
+    },
+    {
+      "id": "F0061",
+      "kind": "sentence",
+      "start": 7211,
+      "end": 7232,
+      "line": 161,
+      "text": "→ seleção pelo modelo",
+      "parent": "P0058"
+    },
+    {
+      "id": "T0003",
+      "kind": "transition",
+      "start": 7074,
+      "end": 7232,
+      "line": 161,
+      "text": "Comparador híbrido: vetores por similaridade [Qwen3-Embedding] + termos ponderados [FastEmbed 0.8.0] → fusão POR posições [Qdrant, s.d.] → seleção pelo modelo",
+      "source": "F0060",
+      "target": "F0061",
+      "boundary": "sentence"
+    },
+    {
+      "id": "P0059",
+      "kind": "paragraph",
+      "start": 7234,
+      "end": 7324,
+      "line": 163,
+      "text": "354 descrições com referência não vazia · 3 projetos · catálogo do recorte: 3.174 serviços"
+    },
+    {
+      "id": "F0062",
+      "kind": "sentence",
+      "start": 7234,
+      "end": 7324,
+      "line": 163,
+      "text": "354 descrições com referência não vazia · 3 projetos · catálogo do recorte: 3.174 serviços",
+      "parent": "P0059"
+    },
+    {
+      "id": "P0060",
+      "kind": "paragraph",
+      "start": 7326,
+      "end": 7391,
+      "line": 165,
+      "text": "GPT-5.4 nano · Gemini 3.1 Flash Lite · k = 5, 10 ou 15 candidatos"
+    },
+    {
+      "id": "F0063",
+      "kind": "sentence",
+      "start": 7326,
+      "end": 7391,
+      "line": 165,
+      "text": "GPT-5.4 nano · Gemini 3.1 Flash Lite · k = 5, 10 ou 15 candidatos",
+      "parent": "P0060"
+    },
+    {
+      "id": "P0061",
+      "kind": "paragraph",
+      "start": 7393,
+      "end": 7447,
+      "line": 167,
+      "text": "Hit@3: ao menos um código aceitável entre até 3 saídas"
+    },
+    {
+      "id": "F0064",
+      "kind": "sentence",
+      "start": 7393,
+      "end": 7447,
+      "line": 167,
+      "text": "Hit@3: ao menos um código aceitável entre até 3 saídas",
+      "parent": "P0061"
+    },
+    {
+      "id": "P0062",
+      "kind": "paragraph",
+      "start": 7449,
+      "end": 7516,
+      "line": 169,
+      "text": "Métrica de presença de um alvo, não de correção de todas as saídas."
+    },
+    {
+      "id": "F0065",
+      "kind": "sentence",
+      "start": 7449,
+      "end": 7516,
+      "line": 169,
+      "text": "Métrica de presença de um alvo, não de correção de todas as saídas.",
+      "parent": "P0062"
+    },
+    {
+      "id": "P0063",
+      "kind": "paragraph",
+      "start": 7518,
+      "end": 7580,
+      "line": 171,
+      "text": "Categoria → Grupo funcional → Caderno → Componente → Atributos"
+    },
+    {
+      "id": "F0066",
+      "kind": "sentence",
+      "start": 7518,
+      "end": 7580,
+      "line": 171,
+      "text": "Categoria → Grupo funcional → Caderno → Componente → Atributos",
+      "parent": "P0063"
+    },
+    {
+      "id": "P0064",
+      "kind": "paragraph",
+      "start": 7582,
+      "end": 7640,
+      "line": 173,
+      "text": "EXEMPLO DIDÁTICO · Alvo: A · Saídas: A, B, C · A aceitável"
+    },
+    {
+      "id": "F0067",
+      "kind": "sentence",
+      "start": 7582,
+      "end": 7640,
+      "line": 173,
+      "text": "EXEMPLO DIDÁTICO · Alvo: A · Saídas: A, B, C · A aceitável",
+      "parent": "P0064"
+    },
+    {
+      "id": "O0008",
+      "kind": "object",
+      "start": 7642,
+      "end": 8303,
+      "line": 175,
+      "text": "```text\nA entrada Descrição alimenta duas pistas. Proposta: decisões categoria → grupo funcional → caderno → componente → atributos, depois consulta ao grafo e seleção pelo modelo. Comparador: vetores por similaridade [Qwen3-Embedding] e termos ponderados [FastEmbed 0.8.0] convergem à fusão POR posições [Qdrant, s.d.], depois seleção pelo modelo. As pistas terminam em até 3 códigos; ícones de rede e listas são esquemáticos, não dados observados. O contrato distingue 354 descrições de 3.174 serviços. Exemplo explicitamente didático: referência A, saídas A/B/C, apenas A marcado aceitável; ilustra um acerto existencial, não correção de todas as saídas.\n```",
+      "object_type": "code"
+    },
+    {
+      "id": "H0010",
+      "kind": "heading",
+      "start": 8308,
+      "end": 8355,
+      "line": 179,
+      "text": "Tela 09 — Hit@3 maior nos seis pares observados",
+      "level": 2
+    },
+    {
+      "id": "P0065",
+      "kind": "paragraph",
+      "start": 8357,
+      "end": 8411,
+      "line": 181,
+      "text": "N = 354 descrições por condição · até 3 códigos finais"
+    },
+    {
+      "id": "F0068",
+      "kind": "sentence",
+      "start": 8357,
+      "end": 8411,
+      "line": 181,
+      "text": "N = 354 descrições por condição · até 3 códigos finais",
+      "parent": "P0065"
+    },
+    {
+      "id": "P0066",
+      "kind": "paragraph",
+      "start": 8413,
+      "end": 8452,
+      "line": 183,
+      "text": "Proposta com grafo · Comparador híbrido"
+    },
+    {
+      "id": "F0069",
+      "kind": "sentence",
+      "start": 8413,
+      "end": 8452,
+      "line": 183,
+      "text": "Proposta com grafo · Comparador híbrido",
+      "parent": "P0066"
+    },
+    {
+      "id": "P0067",
+      "kind": "paragraph",
+      "start": 8454,
+      "end": 8540,
+      "line": 185,
+      "text": "Gemini · k = 15: 96,61% e 342/354 na proposta; 82,49% e 292/354 no comparador híbrido."
+    },
+    {
+      "id": "F0070",
+      "kind": "sentence",
+      "start": 8454,
+      "end": 8540,
+      "line": 185,
+      "text": "Gemini · k = 15: 96,61% e 342/354 na proposta; 82,49% e 292/354 no comparador híbrido.",
+      "parent": "P0067"
+    },
+    {
+      "id": "P0068",
+      "kind": "paragraph",
+      "start": 8542,
+      "end": 8598,
+      "line": 187,
+      "text": "+14,12 pontos percentuais · Mesmos modelo, k e conjunto."
+    },
+    {
+      "id": "F0071",
+      "kind": "sentence",
+      "start": 8542,
+      "end": 8598,
+      "line": 187,
+      "text": "+14,12 pontos percentuais · Mesmos modelo, k e conjunto.",
+      "parent": "P0068"
+    },
+    {
+      "id": "P0069",
+      "kind": "paragraph",
+      "start": 8600,
+      "end": 8684,
+      "line": 189,
+      "text": "Comparação descritiva de sistemas completos; não isola o efeito causal da ontologia."
+    },
+    {
+      "id": "F0072",
+      "kind": "sentence",
+      "start": 8600,
+      "end": 8684,
+      "line": 189,
+      "text": "Comparação descritiva de sistemas completos; não isola o efeito causal da ontologia.",
+      "parent": "P0069"
+    },
+    {
+      "id": "O0009",
+      "kind": "object",
+      "start": 8686,
+      "end": 9336,
+      "line": 191,
+      "text": "```text\nGráfico de barras horizontais pareadas: Hit@3 em %, eixo comum 0–100; teal = proposta com grafo, azul = comparador híbrido. N = 354 por condição, até 3 saídas. Valores grafo/híbrido: GPT-5.4 nano, k5 = 86,72/61,86; k10 = 87,85/71,47; k15 = 87,85/77,12. Gemini 3.1 Flash Lite, k5 = 95,20/62,43; k10 = 96,33/72,60; k15 = 96,61/82,49. Origem x = 240; largura de 100% = 870 pixels; cada barra = 870 × taxa / 100. Destaque Gemini k15: 342/354 contra 292/354, com 14,12 pontos percentuais. Doze valores e seis pares preservados, sem intervalo, significância ou efeito causal inventados. O PNG nativo é idêntico ao PNG determinístico verificado.\n```",
+      "object_type": "code"
+    },
+    {
+      "id": "H0011",
+      "kind": "heading",
+      "start": 9341,
+      "end": 9374,
+      "line": 195,
+      "text": "Tela 10 — Contrapartida e alcance",
+      "level": 2
+    },
+    {
+      "id": "P0070",
+      "kind": "paragraph",
+      "start": 9376,
+      "end": 9442,
+      "line": 197,
+      "text": "2,64× · tokens médios atribuídos por descrição: proposta / híbrido"
+    },
+    {
+      "id": "F0073",
+      "kind": "sentence",
+      "start": 9376,
+      "end": 9442,
+      "line": 197,
+      "text": "2,64× · tokens médios atribuídos por descrição: proposta / híbrido",
+      "parent": "P0070"
+    },
+    {
+      "id": "P0071",
+      "kind": "paragraph",
+      "start": 9444,
+      "end": 9500,
+      "line": 199,
+      "text": "Mesma condição: Gemini 3.1 Flash Lite · k = 15 · N = 354"
+    },
+    {
+      "id": "F0074",
+      "kind": "sentence",
+      "start": 9444,
+      "end": 9500,
+      "line": 199,
+      "text": "Mesma condição: Gemini 3.1 Flash Lite · k = 15 · N = 354",
+      "parent": "P0071"
+    },
+    {
+      "id": "P0072",
+      "kind": "paragraph",
+      "start": 9502,
+      "end": 9540,
+      "line": 201,
+      "text": "Não é medida de preço nem de latência."
+    },
+    {
+      "id": "F0075",
+      "kind": "sentence",
+      "start": 9502,
+      "end": 9540,
+      "line": 201,
+      "text": "Não é medida de preço nem de latência.",
+      "parent": "P0072"
+    },
+    {
+      "id": "P0073",
+      "kind": "paragraph",
+      "start": 9542,
+      "end": 9594,
+      "line": 203,
+      "text": "Referências não vazias · duas classes de instalações"
+    },
+    {
+      "id": "F0076",
+      "kind": "sentence",
+      "start": 9542,
+      "end": 9594,
+      "line": 203,
+      "text": "Referências não vazias · duas classes de instalações",
+      "parent": "P0073"
+    },
+    {
+      "id": "P0074",
+      "kind": "paragraph",
+      "start": 9596,
+      "end": 9693,
+      "line": 205,
+      "text": "Anotação assistida, conferida por engenheiro civil; sem segundo anotador independente documentado"
+    },
+    {
+      "id": "F0077",
+      "kind": "sentence",
+      "start": 9596,
+      "end": 9693,
+      "line": 205,
+      "text": "Anotação assistida, conferida por engenheiro civil; sem segundo anotador independente documentado",
+      "parent": "P0074"
+    },
+    {
+      "id": "P0075",
+      "kind": "paragraph",
+      "start": 9695,
+      "end": 9750,
+      "line": 207,
+      "text": "Não avaliamos aqui a rejeição dos casos sem referência."
+    },
+    {
+      "id": "F0078",
+      "kind": "sentence",
+      "start": 9695,
+      "end": 9750,
+      "line": 207,
+      "text": "Não avaliamos aqui a rejeição dos casos sem referência.",
+      "parent": "P0075"
+    },
+    {
+      "id": "O0010",
+      "kind": "object",
+      "start": 9752,
+      "end": 10323,
+      "line": 209,
+      "text": "```text\nDestaque textual 2,64× com denominador explícito proposta/híbrido: tokens médios atribuídos por descrição. Mesma condição Gemini 3.1 Flash Lite, k = 15 e N = 354. Duas filas de blocos removidas; não há barras ou pictogramas contáveis sugerindo outra proporção. Ícones de documento, duas classes e anotação são contextuais, não preços, relógios, chamadas ou certificação independente. Limites legíveis: referências não vazias, duas classes, anotação assistida conferida por engenheiro civil sem segundo anotador independente documentado, rejeição não avaliada.\n```",
+      "object_type": "code"
+    },
+    {
+      "id": "H0012",
+      "kind": "heading",
+      "start": 10328,
+      "end": 10389,
+      "line": 213,
+      "text": "Tela 11 — Representação explícita, uso operacional, evidência",
+      "level": 2
+    },
+    {
+      "id": "P0076",
+      "kind": "paragraph",
+      "start": 10391,
+      "end": 10468,
+      "line": 215,
+      "text": "Representação: serviços, documentos, componentes e características conectados"
+    },
+    {
+      "id": "F0079",
+      "kind": "sentence",
+      "start": 10391,
+      "end": 10468,
+      "line": 215,
+      "text": "Representação: serviços, documentos, componentes e características conectados",
+      "parent": "P0076"
+    },
+    {
+      "id": "P0077",
+      "kind": "paragraph",
+      "start": 10470,
+      "end": 10514,
+      "line": 217,
+      "text": "Método: interpretar → consultar → selecionar"
+    },
+    {
+      "id": "F0080",
+      "kind": "sentence",
+      "start": 10470,
+      "end": 10514,
+      "line": 217,
+      "text": "Método: interpretar → consultar → selecionar",
+      "parent": "P0077"
+    },
+    {
+      "id": "P0078",
+      "kind": "paragraph",
+      "start": 10516,
+      "end": 10602,
+      "line": 219,
+      "text": "No recorte avaliado: Hit@3 maior nos seis pares, com mais tokens na condição destacada"
+    },
+    {
+      "id": "F0081",
+      "kind": "sentence",
+      "start": 10516,
+      "end": 10602,
+      "line": 219,
+      "text": "No recorte avaliado: Hit@3 maior nos seis pares, com mais tokens na condição destacada",
+      "parent": "P0078"
+    },
+    {
+      "id": "P0079",
+      "kind": "paragraph",
+      "start": 10604,
+      "end": 10624,
+      "line": 221,
+      "text": "Obrigado. Perguntas?"
+    },
+    {
+      "id": "F0082",
+      "kind": "sentence",
+      "start": 10604,
+      "end": 10613,
+      "line": 221,
+      "text": "Obrigado.",
+      "parent": "P0079"
+    },
+    {
+      "id": "F0083",
+      "kind": "sentence",
+      "start": 10614,
+      "end": 10624,
+      "line": 221,
+      "text": "Perguntas?",
+      "parent": "P0079"
+    },
+    {
+      "id": "T0004",
+      "kind": "transition",
+      "start": 10604,
+      "end": 10624,
+      "line": 221,
+      "text": "Obrigado. Perguntas?",
+      "source": "F0082",
+      "target": "F0083",
+      "boundary": "sentence"
+    },
+    {
+      "id": "P0080",
+      "kind": "paragraph",
+      "start": 10626,
+      "end": 10661,
+      "line": 223,
+      "text": "Renato Ramos · Renato Fileto — UFSC"
+    },
+    {
+      "id": "F0084",
+      "kind": "sentence",
+      "start": 10626,
+      "end": 10661,
+      "line": 223,
+      "text": "Renato Ramos · Renato Fileto — UFSC",
+      "parent": "P0080"
+    },
+    {
+      "id": "P0081",
+      "kind": "paragraph",
+      "start": 10663,
+      "end": 10720,
+      "line": 225,
+      "text": "Diego Calvetti — Pontificia Universidad Católica de Chile"
+    },
+    {
+      "id": "F0085",
+      "kind": "sentence",
+      "start": 10663,
+      "end": 10720,
+      "line": 225,
+      "text": "Diego Calvetti — Pontificia Universidad Católica de Chile",
+      "parent": "P0081"
+    },
+    {
+      "id": "O0011",
+      "kind": "object",
+      "start": 10722,
+      "end": 11161,
+      "line": 227,
+      "text": "```text\nSíntese em três zonas: representação documental e relações; documento → grafo → lista para o método; seis pares simbólicos para os seis pares avaliados, sem escala quantitativa. Ícones são motivos editoriais, não afirmação de armazenamento em nuvem, execução observada ou taxa adicional. O texto limita Hit@3 e consumo ao recorte e à condição já apresentados. Fecho Obrigado. Perguntas? e afiliações UFSC/PUC Chile preservados.\n```",
+      "object_type": "code"
+    },
+    {
+      "id": "S0001",
+      "kind": "section",
+      "start": 0,
+      "end": 11161,
+      "line": 1,
+      "text": "# Apresentação ENIAC — texto visível e objetos\n\nRepresentação para revisão da versão congelada. O texto de fala é examinado separadamente no roteiro aceito e conferido literalmente nas onze notas. As descrições de objetos abaixo documentam o que foi visto nas imagens, não são conteúdo adicional para pronunciar.\n\n## Tela 01 — Knowledge Graph-Guided Entity Linking with LLMs for the Identification of Construction Cost Items\n\nENIAC\n\nRenato Ramos · Renato Fileto — Universidade Federal de Santa Catarina (UFSC)\n\nDiego Calvetti — Pontificia Universidad Católica de Chile\n\n```text\nMotivo editorial: documento → rede → lista. Não é subgrafo RDF nem evidência de uma execução. Título e autoria ocupam a hierarquia principal; não há código ou taxa neste motivo.\n```\n\n## Tela 02 — Da descrição ao serviço de referência\n\nDescrição do projeto → serviço do catálogo SINAPI\n\nExemplo: tubo para esgoto · dimensão nominal 100 mm\n\nO alvo é um serviço de fornecimento e instalação, não só o material [CAIXA, 2023].\n\nSINAPI: Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil [IBGE, 2017].\n\nMATERIAL\n\nSERVIÇO DE REFERÊNCIA · Fornecimento + instalação\n\n```text\nContraste ilustrativo: tubo isolado grande à esquerda → catálogo SINAPI → contexto de instalação ligado a ponto de coleta à direita. Não há abraçadeiras, bases ou suportes no cartão do serviço. Dimensão nominal de 100 mm escrita, sem cota de comprimento. O alvo é fornecimento e instalação, não a lista de todos os objetos contextuais desenhados [CAIXA, 2023].\n```\n\n## Tela 03 — O mesmo tubo, condições diferentes\n\nRamal: trecho horizontal dos pontos de coleta · serviço 89714 [CAIXA, 2023].\n\nPrumada: encaminhamento vertical · serviço 89800 [CAIXA, 2023].\n\nSubcoletor aéreo: recebe o esgoto dos tubos de queda antes da tubulação enterrada · serviço 89848 [CAIXA, 2023].\n\nA descrição não informa a posição de instalação.\n\nEsquema didático, sem escala; códigos de serviços de fornecimento e instalação, não do tubo isolado [CAIXA, 2023].\n\nSolo · Tubulação enterrada\n\n```text\nCorte didático sem escala: coleta → ramal horizontal (89714) → queda vertical/prumada (89800) → subcoletor aéreo (89848) → tubulação enterrada. Subcoletor permanece acima do solo. Chamadas estão ligadas aos trechos correspondentes; setas acompanham esgoto, sem linha de ventilação desenhada. São códigos de serviços de fornecimento e instalação [CAIXA, 2023].\n```\n\n## Tela 04 — A ontologia organiza o que será consultado\n\nEsquema: tipos de entidade e propriedades\n\nServiço SINAPI → COMPONENTE → Componente original\n\nServiço SINAPI → pertenceAoCaderno → Caderno técnico\n\nServiço SINAPI → predicado do atributo → Valor de atributo\n\nComponente original → normalizadoComo → Família normalizada\n\nTBox: terminologia · ABox: asserções sobre instâncias [Herman, 2005].\n\nProjeção das relações implementadas; não representa axiomas de domínio, alcance ou cardinalidade.\n\n```text\nProjeção esquemática de relações implementadas: Serviço SINAPI —COMPONENTE→ Componente original; Serviço SINAPI —pertenceAoCaderno→ Caderno técnico; Serviço SINAPI —predicado do atributo→ Valor de atributo; Componente original —normalizadoComo→ Família normalizada. Não são arestas entre classes OWL nem axiomas de domínio/alcance/cardinalidade. Distinção terminológica TBox/ABox explicitada no crédito local [Herman, 2005].\n```\n\n## Tela 05 — Da documentação ao grafo\n\nComposição 89714 · caderno de esgoto · página 20 [CAIXA, 2023].\n\nCaminho ativo: componente instalado em ramal → 100 MM [CAIXA, 2023].\n\nLeitura multimodal → caminhos reunidos → associação de código e origem\n\nOrganização e normalização → entidades e relações\n\nProveniência não garante extração documental perfeita.\n\nÁrvore adaptada de CAIXA, 2023 · p.20\n\nResumo do registro · Relações conceituais; rótulos abreviados\n\n```text\nPainéis em sequência: Documento → Caminho estruturado → Código e origem → Resumo do registro. Árvore adaptada, não fac-símile: TUBO PVC SÉRIE NORMAL INSTALADO EM RAMAL com alternativas 40 MM, 50 MM, 75 MM e 100 MM; somente 100 MM é caminho ativo preto. Registro intermediário conserva componente original → 100 MM, código 89714, caderno de esgoto, página 20 e fonte CAIXA 2023. A rede final resume serviço 89714 → componente/dimensão nominal/código/origem; os rótulos são conceituais e origem agrega documento/página/fonte, sem declarar um predicado RDF implementado. Não existe nó extra MATERIAL extraído [CAIXA, 2023].\n```\n\n## Tela 06 — Um serviço concreto no grafo\n\nServiço 89714 → COMPONENTE → tubo instalado em ramal\n\nServiço 89714 → pertenceAoCaderno → caderno de esgoto\n\nServiço 89714 → DIMENSAO_NOMINAL → recurso 100 MM\n\nComponente original → normalizadoComo → família TUBO\n\nRDF: sujeito · predicado · objeto [W3C, 2014].\n\nExpansão da família: navegação inversa até os componentes originais\n\nSubgrafo selecionado; identificadores e rótulos abreviados para apresentação.\n\nINSTÂNCIA · ServicoSinapi\n\ncódigo literal: “89714”\n\nrelação · navegação\n\n```text\nO recurso do serviço 89714 é instância de ServicoSinapi, distinto do código literal 89714. Arestas sólidas: serviço —COMPONENTE→ componente original tubo instalado em ramal; serviço —pertenceAoCaderno→ caderno de esgoto; serviço —DIMENSAO_NOMINAL→ recurso 100 MM; original —normalizadoComo→ família TUBO. A curva azul tracejada retorna de TUBO ao original como navegação inversa, não como propriedade RDF nova. A legenda diferencia relação sólida de navegação tracejada. RDF é sujeito/predicado/objeto [W3C, 2014].\n```\n\n## Tela 07 — Interpretar, consultar, selecionar\n\nINTERPRETAR · categoria → grupo funcional → caderno → componente → atributos\n\nExemplo didático\n\nCategoria: instalações hidrossanitárias\n\nGrupo funcional: esgoto\n\nCaderno: caderno de esgoto\n\nComponente normalizado: TUBO\n\nDimensão nominal: 100 MM\n\nCONSULTAR · expandir originais → filtrar ramo → pontuar coincidências\n\nReunir → remover códigos duplicados → ordenar por pontuação decrescente → até k candidatos\n\nCoincidências de atributos somam pontos; não exigimos que todos coincidam.\n\nSELECIONAR\n\nPEDIDO: ATÉ 3 CÓDIGOS DA LISTA\n\nInstruir a copiar códigos não garante, sozinho, sua validade.\n\nDescrição: tubo para esgoto, dimensão nominal 100 mm\n\nExcerto didático, não retorno observado [CAIXA, 2023].\n\n89714 (ramal) · 89800 (prumada) · 89848 (subcoletor aéreo) [CAIXA, 2023].\n\n```text\nTrês macrozonas ligadas: INTERPRETAR → CONSULTAR → SELECIONAR. A interpretação fornece cinco campos; o exemplo está marcado como didático. Pequeno fluxo sob Operações: família TUBO → navegação inversa → componentes originais → consulta de serviços. Não é rede RDF nem aresta família → dimensão. A lista com 89714/89800/89848 é excerto didático explicitamente não observado, com crédito CAIXA local. A pontuação por coincidências não exige todas; há deduplicação, ordem decrescente e corte até k. A saída mostrada é PEDIDO: ATÉ 3 CÓDIGOS DA LISTA, não código selecionado ou garantia. Sem escores ou confiança inventados [CAIXA, 2023].\n```\n\n## Tela 08 — Duas rotas, uma regra de acerto\n\nProposta: interpretação em etapas → consulta ao grafo → seleção pelo modelo\n\nComparador híbrido: vetores por similaridade [Qwen3-Embedding] + termos ponderados [FastEmbed 0.8.0] → fusão POR posições [Qdrant, s.d.] → seleção pelo modelo\n\n354 descrições com referência não vazia · 3 projetos · catálogo do recorte: 3.174 serviços\n\nGPT-5.4 nano · Gemini 3.1 Flash Lite · k = 5, 10 ou 15 candidatos\n\nHit@3: ao menos um código aceitável entre até 3 saídas\n\nMétrica de presença de um alvo, não de correção de todas as saídas.\n\nCategoria → Grupo funcional → Caderno → Componente → Atributos\n\nEXEMPLO DIDÁTICO · Alvo: A · Saídas: A, B, C · A aceitável\n\n```text\nA entrada Descrição alimenta duas pistas. Proposta: decisões categoria → grupo funcional → caderno → componente → atributos, depois consulta ao grafo e seleção pelo modelo. Comparador: vetores por similaridade [Qwen3-Embedding] e termos ponderados [FastEmbed 0.8.0] convergem à fusão POR posições [Qdrant, s.d.], depois seleção pelo modelo. As pistas terminam em até 3 códigos; ícones de rede e listas são esquemáticos, não dados observados. O contrato distingue 354 descrições de 3.174 serviços. Exemplo explicitamente didático: referência A, saídas A/B/C, apenas A marcado aceitável; ilustra um acerto existencial, não correção de todas as saídas.\n```\n\n## Tela 09 — Hit@3 maior nos seis pares observados\n\nN = 354 descrições por condição · até 3 códigos finais\n\nProposta com grafo · Comparador híbrido\n\nGemini · k = 15: 96,61% e 342/354 na proposta; 82,49% e 292/354 no comparador híbrido.\n\n+14,12 pontos percentuais · Mesmos modelo, k e conjunto.\n\nComparação descritiva de sistemas completos; não isola o efeito causal da ontologia.\n\n```text\nGráfico de barras horizontais pareadas: Hit@3 em %, eixo comum 0–100; teal = proposta com grafo, azul = comparador híbrido. N = 354 por condição, até 3 saídas. Valores grafo/híbrido: GPT-5.4 nano, k5 = 86,72/61,86; k10 = 87,85/71,47; k15 = 87,85/77,12. Gemini 3.1 Flash Lite, k5 = 95,20/62,43; k10 = 96,33/72,60; k15 = 96,61/82,49. Origem x = 240; largura de 100% = 870 pixels; cada barra = 870 × taxa / 100. Destaque Gemini k15: 342/354 contra 292/354, com 14,12 pontos percentuais. Doze valores e seis pares preservados, sem intervalo, significância ou efeito causal inventados. O PNG nativo é idêntico ao PNG determinístico verificado.\n```\n\n## Tela 10 — Contrapartida e alcance\n\n2,64× · tokens médios atribuídos por descrição: proposta / híbrido\n\nMesma condição: Gemini 3.1 Flash Lite · k = 15 · N = 354\n\nNão é medida de preço nem de latência.\n\nReferências não vazias · duas classes de instalações\n\nAnotação assistida, conferida por engenheiro civil; sem segundo anotador independente documentado\n\nNão avaliamos aqui a rejeição dos casos sem referência.\n\n```text\nDestaque textual 2,64× com denominador explícito proposta/híbrido: tokens médios atribuídos por descrição. Mesma condição Gemini 3.1 Flash Lite, k = 15 e N = 354. Duas filas de blocos removidas; não há barras ou pictogramas contáveis sugerindo outra proporção. Ícones de documento, duas classes e anotação são contextuais, não preços, relógios, chamadas ou certificação independente. Limites legíveis: referências não vazias, duas classes, anotação assistida conferida por engenheiro civil sem segundo anotador independente documentado, rejeição não avaliada.\n```\n\n## Tela 11 — Representação explícita, uso operacional, evidência\n\nRepresentação: serviços, documentos, componentes e características conectados\n\nMétodo: interpretar → consultar → selecionar\n\nNo recorte avaliado: Hit@3 maior nos seis pares, com mais tokens na condição destacada\n\nObrigado. Perguntas?\n\nRenato Ramos · Renato Fileto — UFSC\n\nDiego Calvetti — Pontificia Universidad Católica de Chile\n\n```text\nSíntese em três zonas: representação documental e relações; documento → grafo → lista para o método; seis pares simbólicos para os seis pares avaliados, sem escala quantitativa. Ícones são motivos editoriais, não afirmação de armazenamento em nuvem, execução observada ou taxa adicional. O texto limita Hit@3 e consumo ao recorte e à condição já apresentados. Fecho Obrigado. Perguntas? e afiliações UFSC/PUC Chile preservados.\n```",
+      "heading": "H0001",
+      "level": 1
+    },
+    {
+      "id": "S0002",
+      "kind": "section",
+      "start": 314,
+      "end": 759,
+      "line": 5,
+      "text": "## Tela 01 — Knowledge Graph-Guided Entity Linking with LLMs for the Identification of Construction Cost Items\n\nENIAC\n\nRenato Ramos · Renato Fileto — Universidade Federal de Santa Catarina (UFSC)\n\nDiego Calvetti — Pontificia Universidad Católica de Chile\n\n```text\nMotivo editorial: documento → rede → lista. Não é subgrafo RDF nem evidência de uma execução. Título e autoria ocupam a hierarquia principal; não há código ou taxa neste motivo.\n```",
+      "heading": "H0002",
+      "level": 2
+    },
+    {
+      "id": "S0003",
+      "kind": "section",
+      "start": 761,
+      "end": 1526,
+      "line": 17,
+      "text": "## Tela 02 — Da descrição ao serviço de referência\n\nDescrição do projeto → serviço do catálogo SINAPI\n\nExemplo: tubo para esgoto · dimensão nominal 100 mm\n\nO alvo é um serviço de fornecimento e instalação, não só o material [CAIXA, 2023].\n\nSINAPI: Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil [IBGE, 2017].\n\nMATERIAL\n\nSERVIÇO DE REFERÊNCIA · Fornecimento + instalação\n\n```text\nContraste ilustrativo: tubo isolado grande à esquerda → catálogo SINAPI → contexto de instalação ligado a ponto de coleta à direita. Não há abraçadeiras, bases ou suportes no cartão do serviço. Dimensão nominal de 100 mm escrita, sem cota de comprimento. O alvo é fornecimento e instalação, não a lista de todos os objetos contextuais desenhados [CAIXA, 2023].\n```",
+      "heading": "H0003",
+      "level": 2
+    },
+    {
+      "id": "S0004",
+      "kind": "section",
+      "start": 1528,
+      "end": 2399,
+      "line": 35,
+      "text": "## Tela 03 — O mesmo tubo, condições diferentes\n\nRamal: trecho horizontal dos pontos de coleta · serviço 89714 [CAIXA, 2023].\n\nPrumada: encaminhamento vertical · serviço 89800 [CAIXA, 2023].\n\nSubcoletor aéreo: recebe o esgoto dos tubos de queda antes da tubulação enterrada · serviço 89848 [CAIXA, 2023].\n\nA descrição não informa a posição de instalação.\n\nEsquema didático, sem escala; códigos de serviços de fornecimento e instalação, não do tubo isolado [CAIXA, 2023].\n\nSolo · Tubulação enterrada\n\n```text\nCorte didático sem escala: coleta → ramal horizontal (89714) → queda vertical/prumada (89800) → subcoletor aéreo (89848) → tubulação enterrada. Subcoletor permanece acima do solo. Chamadas estão ligadas aos trechos correspondentes; setas acompanham esgoto, sem linha de ventilação desenhada. São códigos de serviços de fornecimento e instalação [CAIXA, 2023].\n```",
+      "heading": "H0004",
+      "level": 2
+    },
+    {
+      "id": "S0005",
+      "kind": "section",
+      "start": 2401,
+      "end": 3333,
+      "line": 53,
+      "text": "## Tela 04 — A ontologia organiza o que será consultado\n\nEsquema: tipos de entidade e propriedades\n\nServiço SINAPI → COMPONENTE → Componente original\n\nServiço SINAPI → pertenceAoCaderno → Caderno técnico\n\nServiço SINAPI → predicado do atributo → Valor de atributo\n\nComponente original → normalizadoComo → Família normalizada\n\nTBox: terminologia · ABox: asserções sobre instâncias [Herman, 2005].\n\nProjeção das relações implementadas; não representa axiomas de domínio, alcance ou cardinalidade.\n\n```text\nProjeção esquemática de relações implementadas: Serviço SINAPI —COMPONENTE→ Componente original; Serviço SINAPI —pertenceAoCaderno→ Caderno técnico; Serviço SINAPI —predicado do atributo→ Valor de atributo; Componente original —normalizadoComo→ Família normalizada. Não são arestas entre classes OWL nem axiomas de domínio/alcance/cardinalidade. Distinção terminológica TBox/ABox explicitada no crédito local [Herman, 2005].\n```",
+      "heading": "H0005",
+      "level": 2
+    },
+    {
+      "id": "S0006",
+      "kind": "section",
+      "start": 3335,
+      "end": 4422,
+      "line": 73,
+      "text": "## Tela 05 — Da documentação ao grafo\n\nComposição 89714 · caderno de esgoto · página 20 [CAIXA, 2023].\n\nCaminho ativo: componente instalado em ramal → 100 MM [CAIXA, 2023].\n\nLeitura multimodal → caminhos reunidos → associação de código e origem\n\nOrganização e normalização → entidades e relações\n\nProveniência não garante extração documental perfeita.\n\nÁrvore adaptada de CAIXA, 2023 · p.20\n\nResumo do registro · Relações conceituais; rótulos abreviados\n\n```text\nPainéis em sequência: Documento → Caminho estruturado → Código e origem → Resumo do registro. Árvore adaptada, não fac-símile: TUBO PVC SÉRIE NORMAL INSTALADO EM RAMAL com alternativas 40 MM, 50 MM, 75 MM e 100 MM; somente 100 MM é caminho ativo preto. Registro intermediário conserva componente original → 100 MM, código 89714, caderno de esgoto, página 20 e fonte CAIXA 2023. A rede final resume serviço 89714 → componente/dimensão nominal/código/origem; os rótulos são conceituais e origem agrega documento/página/fonte, sem declarar um predicado RDF implementado. Não existe nó extra MATERIAL extraído [CAIXA, 2023].\n```",
+      "heading": "H0006",
+      "level": 2
+    },
+    {
+      "id": "S0007",
+      "kind": "section",
+      "start": 4424,
+      "end": 5476,
+      "line": 93,
+      "text": "## Tela 06 — Um serviço concreto no grafo\n\nServiço 89714 → COMPONENTE → tubo instalado em ramal\n\nServiço 89714 → pertenceAoCaderno → caderno de esgoto\n\nServiço 89714 → DIMENSAO_NOMINAL → recurso 100 MM\n\nComponente original → normalizadoComo → família TUBO\n\nRDF: sujeito · predicado · objeto [W3C, 2014].\n\nExpansão da família: navegação inversa até os componentes originais\n\nSubgrafo selecionado; identificadores e rótulos abreviados para apresentação.\n\nINSTÂNCIA · ServicoSinapi\n\ncódigo literal: “89714”\n\nrelação · navegação\n\n```text\nO recurso do serviço 89714 é instância de ServicoSinapi, distinto do código literal 89714. Arestas sólidas: serviço —COMPONENTE→ componente original tubo instalado em ramal; serviço —pertenceAoCaderno→ caderno de esgoto; serviço —DIMENSAO_NOMINAL→ recurso 100 MM; original —normalizadoComo→ família TUBO. A curva azul tracejada retorna de TUBO ao original como navegação inversa, não como propriedade RDF nova. A legenda diferencia relação sólida de navegação tracejada. RDF é sujeito/predicado/objeto [W3C, 2014].\n```",
+      "heading": "H0007",
+      "level": 2
+    },
+    {
+      "id": "S0008",
+      "kind": "section",
+      "start": 5478,
+      "end": 6949,
+      "line": 119,
+      "text": "## Tela 07 — Interpretar, consultar, selecionar\n\nINTERPRETAR · categoria → grupo funcional → caderno → componente → atributos\n\nExemplo didático\n\nCategoria: instalações hidrossanitárias\n\nGrupo funcional: esgoto\n\nCaderno: caderno de esgoto\n\nComponente normalizado: TUBO\n\nDimensão nominal: 100 MM\n\nCONSULTAR · expandir originais → filtrar ramo → pontuar coincidências\n\nReunir → remover códigos duplicados → ordenar por pontuação decrescente → até k candidatos\n\nCoincidências de atributos somam pontos; não exigimos que todos coincidam.\n\nSELECIONAR\n\nPEDIDO: ATÉ 3 CÓDIGOS DA LISTA\n\nInstruir a copiar códigos não garante, sozinho, sua validade.\n\nDescrição: tubo para esgoto, dimensão nominal 100 mm\n\nExcerto didático, não retorno observado [CAIXA, 2023].\n\n89714 (ramal) · 89800 (prumada) · 89848 (subcoletor aéreo) [CAIXA, 2023].\n\n```text\nTrês macrozonas ligadas: INTERPRETAR → CONSULTAR → SELECIONAR. A interpretação fornece cinco campos; o exemplo está marcado como didático. Pequeno fluxo sob Operações: família TUBO → navegação inversa → componentes originais → consulta de serviços. Não é rede RDF nem aresta família → dimensão. A lista com 89714/89800/89848 é excerto didático explicitamente não observado, com crédito CAIXA local. A pontuação por coincidências não exige todas; há deduplicação, ordem decrescente e corte até k. A saída mostrada é PEDIDO: ATÉ 3 CÓDIGOS DA LISTA, não código selecionado ou garantia. Sem escores ou confiança inventados [CAIXA, 2023].\n```",
+      "heading": "H0008",
+      "level": 2
+    },
+    {
+      "id": "S0009",
+      "kind": "section",
+      "start": 6951,
+      "end": 8303,
+      "line": 157,
+      "text": "## Tela 08 — Duas rotas, uma regra de acerto\n\nProposta: interpretação em etapas → consulta ao grafo → seleção pelo modelo\n\nComparador híbrido: vetores por similaridade [Qwen3-Embedding] + termos ponderados [FastEmbed 0.8.0] → fusão POR posições [Qdrant, s.d.] → seleção pelo modelo\n\n354 descrições com referência não vazia · 3 projetos · catálogo do recorte: 3.174 serviços\n\nGPT-5.4 nano · Gemini 3.1 Flash Lite · k = 5, 10 ou 15 candidatos\n\nHit@3: ao menos um código aceitável entre até 3 saídas\n\nMétrica de presença de um alvo, não de correção de todas as saídas.\n\nCategoria → Grupo funcional → Caderno → Componente → Atributos\n\nEXEMPLO DIDÁTICO · Alvo: A · Saídas: A, B, C · A aceitável\n\n```text\nA entrada Descrição alimenta duas pistas. Proposta: decisões categoria → grupo funcional → caderno → componente → atributos, depois consulta ao grafo e seleção pelo modelo. Comparador: vetores por similaridade [Qwen3-Embedding] e termos ponderados [FastEmbed 0.8.0] convergem à fusão POR posições [Qdrant, s.d.], depois seleção pelo modelo. As pistas terminam em até 3 códigos; ícones de rede e listas são esquemáticos, não dados observados. O contrato distingue 354 descrições de 3.174 serviços. Exemplo explicitamente didático: referência A, saídas A/B/C, apenas A marcado aceitável; ilustra um acerto existencial, não correção de todas as saídas.\n```",
+      "heading": "H0009",
+      "level": 2
+    },
+    {
+      "id": "S0010",
+      "kind": "section",
+      "start": 8305,
+      "end": 9336,
+      "line": 179,
+      "text": "## Tela 09 — Hit@3 maior nos seis pares observados\n\nN = 354 descrições por condição · até 3 códigos finais\n\nProposta com grafo · Comparador híbrido\n\nGemini · k = 15: 96,61% e 342/354 na proposta; 82,49% e 292/354 no comparador híbrido.\n\n+14,12 pontos percentuais · Mesmos modelo, k e conjunto.\n\nComparação descritiva de sistemas completos; não isola o efeito causal da ontologia.\n\n```text\nGráfico de barras horizontais pareadas: Hit@3 em %, eixo comum 0–100; teal = proposta com grafo, azul = comparador híbrido. N = 354 por condição, até 3 saídas. Valores grafo/híbrido: GPT-5.4 nano, k5 = 86,72/61,86; k10 = 87,85/71,47; k15 = 87,85/77,12. Gemini 3.1 Flash Lite, k5 = 95,20/62,43; k10 = 96,33/72,60; k15 = 96,61/82,49. Origem x = 240; largura de 100% = 870 pixels; cada barra = 870 × taxa / 100. Destaque Gemini k15: 342/354 contra 292/354, com 14,12 pontos percentuais. Doze valores e seis pares preservados, sem intervalo, significância ou efeito causal inventados. O PNG nativo é idêntico ao PNG determinístico verificado.\n```",
+      "heading": "H0010",
+      "level": 2
+    },
+    {
+      "id": "S0011",
+      "kind": "section",
+      "start": 9338,
+      "end": 10323,
+      "line": 195,
+      "text": "## Tela 10 — Contrapartida e alcance\n\n2,64× · tokens médios atribuídos por descrição: proposta / híbrido\n\nMesma condição: Gemini 3.1 Flash Lite · k = 15 · N = 354\n\nNão é medida de preço nem de latência.\n\nReferências não vazias · duas classes de instalações\n\nAnotação assistida, conferida por engenheiro civil; sem segundo anotador independente documentado\n\nNão avaliamos aqui a rejeição dos casos sem referência.\n\n```text\nDestaque textual 2,64× com denominador explícito proposta/híbrido: tokens médios atribuídos por descrição. Mesma condição Gemini 3.1 Flash Lite, k = 15 e N = 354. Duas filas de blocos removidas; não há barras ou pictogramas contáveis sugerindo outra proporção. Ícones de documento, duas classes e anotação são contextuais, não preços, relógios, chamadas ou certificação independente. Limites legíveis: referências não vazias, duas classes, anotação assistida conferida por engenheiro civil sem segundo anotador independente documentado, rejeição não avaliada.\n```",
+      "heading": "H0011",
+      "level": 2
+    },
+    {
+      "id": "S0012",
+      "kind": "section",
+      "start": 10325,
+      "end": 11161,
+      "line": 213,
+      "text": "## Tela 11 — Representação explícita, uso operacional, evidência\n\nRepresentação: serviços, documentos, componentes e características conectados\n\nMétodo: interpretar → consultar → selecionar\n\nNo recorte avaliado: Hit@3 maior nos seis pares, com mais tokens na condição destacada\n\nObrigado. Perguntas?\n\nRenato Ramos · Renato Fileto — UFSC\n\nDiego Calvetti — Pontificia Universidad Católica de Chile\n\n```text\nSíntese em três zonas: representação documental e relações; documento → grafo → lista para o método; seis pares simbólicos para os seis pares avaliados, sem escala quantitativa. Ícones são motivos editoriais, não afirmação de armazenamento em nuvem, execução observada ou taxa adicional. O texto limita Hit@3 e consumo ao recorte e à condição já apresentados. Fecho Obrigado. Perguntas? e afiliações UFSC/PUC Chile preservados.\n```",
+      "heading": "H0012",
+      "level": 2
+    },
+    {
+      "id": "T0005",
+      "kind": "transition",
+      "start": 48,
+      "end": 431,
+      "line": 3,
+      "text": "Representação para revisão da versão congelada. O texto de fala é examinado separadamente no roteiro aceito e conferido literalmente nas onze notas. As descrições de objetos abaixo documentam o que foi visto nas imagens, não são conteúdo adicional para pronunciar.\n\n## Tela 01 — Knowledge Graph-Guided Entity Linking with LLMs for the Identification of Construction Cost Items\n\nENIAC",
+      "source": "P0001",
+      "target": "P0002",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0006",
+      "kind": "transition",
+      "start": 426,
+      "end": 509,
+      "line": 7,
+      "text": "ENIAC\n\nRenato Ramos · Renato Fileto — Universidade Federal de Santa Catarina (UFSC)",
+      "source": "P0002",
+      "target": "P0003",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0007",
+      "kind": "transition",
+      "start": 433,
+      "end": 568,
+      "line": 9,
+      "text": "Renato Ramos · Renato Fileto — Universidade Federal de Santa Catarina (UFSC)\n\nDiego Calvetti — Pontificia Universidad Católica de Chile",
+      "source": "P0003",
+      "target": "P0004",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0008",
+      "kind": "transition",
+      "start": 511,
+      "end": 862,
+      "line": 11,
+      "text": "Diego Calvetti — Pontificia Universidad Católica de Chile\n\n```text\nMotivo editorial: documento → rede → lista. Não é subgrafo RDF nem evidência de uma execução. Título e autoria ocupam a hierarquia principal; não há código ou taxa neste motivo.\n```\n\n## Tela 02 — Da descrição ao serviço de referência\n\nDescrição do projeto → serviço do catálogo SINAPI",
+      "source": "P0004",
+      "target": "P0005",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0009",
+      "kind": "transition",
+      "start": 813,
+      "end": 915,
+      "line": 19,
+      "text": "Descrição do projeto → serviço do catálogo SINAPI\n\nExemplo: tubo para esgoto · dimensão nominal 100 mm",
+      "source": "P0005",
+      "target": "P0006",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0010",
+      "kind": "transition",
+      "start": 864,
+      "end": 999,
+      "line": 21,
+      "text": "Exemplo: tubo para esgoto · dimensão nominal 100 mm\n\nO alvo é um serviço de fornecimento e instalação, não só o material [CAIXA, 2023].",
+      "source": "P0006",
+      "target": "P0007",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0011",
+      "kind": "transition",
+      "start": 917,
+      "end": 1091,
+      "line": 23,
+      "text": "O alvo é um serviço de fornecimento e instalação, não só o material [CAIXA, 2023].\n\nSINAPI: Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil [IBGE, 2017].",
+      "source": "P0007",
+      "target": "P0008",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0012",
+      "kind": "transition",
+      "start": 1001,
+      "end": 1101,
+      "line": 25,
+      "text": "SINAPI: Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil [IBGE, 2017].\n\nMATERIAL",
+      "source": "P0008",
+      "target": "P0009",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0013",
+      "kind": "transition",
+      "start": 1093,
+      "end": 1152,
+      "line": 27,
+      "text": "MATERIAL\n\nSERVIÇO DE REFERÊNCIA · Fornecimento + instalação",
+      "source": "P0009",
+      "target": "P0010",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0014",
+      "kind": "transition",
+      "start": 1103,
+      "end": 1653,
+      "line": 29,
+      "text": "SERVIÇO DE REFERÊNCIA · Fornecimento + instalação\n\n```text\nContraste ilustrativo: tubo isolado grande à esquerda → catálogo SINAPI → contexto de instalação ligado a ponto de coleta à direita. Não há abraçadeiras, bases ou suportes no cartão do serviço. Dimensão nominal de 100 mm escrita, sem cota de comprimento. O alvo é fornecimento e instalação, não a lista de todos os objetos contextuais desenhados [CAIXA, 2023].\n```\n\n## Tela 03 — O mesmo tubo, condições diferentes\n\nRamal: trecho horizontal dos pontos de coleta · serviço 89714 [CAIXA, 2023].",
+      "source": "P0010",
+      "target": "P0011",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0015",
+      "kind": "transition",
+      "start": 1577,
+      "end": 1718,
+      "line": 37,
+      "text": "Ramal: trecho horizontal dos pontos de coleta · serviço 89714 [CAIXA, 2023].\n\nPrumada: encaminhamento vertical · serviço 89800 [CAIXA, 2023].",
+      "source": "P0011",
+      "target": "P0012",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0016",
+      "kind": "transition",
+      "start": 1655,
+      "end": 1832,
+      "line": 39,
+      "text": "Prumada: encaminhamento vertical · serviço 89800 [CAIXA, 2023].\n\nSubcoletor aéreo: recebe o esgoto dos tubos de queda antes da tubulação enterrada · serviço 89848 [CAIXA, 2023].",
+      "source": "P0012",
+      "target": "P0013",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0017",
+      "kind": "transition",
+      "start": 1720,
+      "end": 1882,
+      "line": 41,
+      "text": "Subcoletor aéreo: recebe o esgoto dos tubos de queda antes da tubulação enterrada · serviço 89848 [CAIXA, 2023].\n\nA descrição não informa a posição de instalação.",
+      "source": "P0013",
+      "target": "P0014",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0018",
+      "kind": "transition",
+      "start": 1834,
+      "end": 1998,
+      "line": 43,
+      "text": "A descrição não informa a posição de instalação.\n\nEsquema didático, sem escala; códigos de serviços de fornecimento e instalação, não do tubo isolado [CAIXA, 2023].",
+      "source": "P0014",
+      "target": "P0015",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0019",
+      "kind": "transition",
+      "start": 1884,
+      "end": 2026,
+      "line": 45,
+      "text": "Esquema didático, sem escala; códigos de serviços de fornecimento e instalação, não do tubo isolado [CAIXA, 2023].\n\nSolo · Tubulação enterrada",
+      "source": "P0015",
+      "target": "P0016",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0020",
+      "kind": "transition",
+      "start": 2000,
+      "end": 2499,
+      "line": 47,
+      "text": "Solo · Tubulação enterrada\n\n```text\nCorte didático sem escala: coleta → ramal horizontal (89714) → queda vertical/prumada (89800) → subcoletor aéreo (89848) → tubulação enterrada. Subcoletor permanece acima do solo. Chamadas estão ligadas aos trechos correspondentes; setas acompanham esgoto, sem linha de ventilação desenhada. São códigos de serviços de fornecimento e instalação [CAIXA, 2023].\n```\n\n## Tela 04 — A ontologia organiza o que será consultado\n\nEsquema: tipos de entidade e propriedades",
+      "source": "P0016",
+      "target": "P0017",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0021",
+      "kind": "transition",
+      "start": 2458,
+      "end": 2550,
+      "line": 55,
+      "text": "Esquema: tipos de entidade e propriedades\n\nServiço SINAPI → COMPONENTE → Componente original",
+      "source": "P0017",
+      "target": "P0018",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0022",
+      "kind": "transition",
+      "start": 2501,
+      "end": 2604,
+      "line": 57,
+      "text": "Serviço SINAPI → COMPONENTE → Componente original\n\nServiço SINAPI → pertenceAoCaderno → Caderno técnico",
+      "source": "P0018",
+      "target": "P0019",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0023",
+      "kind": "transition",
+      "start": 2552,
+      "end": 2664,
+      "line": 59,
+      "text": "Serviço SINAPI → pertenceAoCaderno → Caderno técnico\n\nServiço SINAPI → predicado do atributo → Valor de atributo",
+      "source": "P0019",
+      "target": "P0020",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0024",
+      "kind": "transition",
+      "start": 2606,
+      "end": 2725,
+      "line": 61,
+      "text": "Serviço SINAPI → predicado do atributo → Valor de atributo\n\nComponente original → normalizadoComo → Família normalizada",
+      "source": "P0020",
+      "target": "P0021",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0025",
+      "kind": "transition",
+      "start": 2666,
+      "end": 2796,
+      "line": 63,
+      "text": "Componente original → normalizadoComo → Família normalizada\n\nTBox: terminologia · ABox: asserções sobre instâncias [Herman, 2005].",
+      "source": "P0021",
+      "target": "P0022",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0026",
+      "kind": "transition",
+      "start": 2727,
+      "end": 2895,
+      "line": 65,
+      "text": "TBox: terminologia · ABox: asserções sobre instâncias [Herman, 2005].\n\nProjeção das relações implementadas; não representa axiomas de domínio, alcance ou cardinalidade.",
+      "source": "P0022",
+      "target": "P0023",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0027",
+      "kind": "transition",
+      "start": 2798,
+      "end": 3437,
+      "line": 67,
+      "text": "Projeção das relações implementadas; não representa axiomas de domínio, alcance ou cardinalidade.\n\n```text\nProjeção esquemática de relações implementadas: Serviço SINAPI —COMPONENTE→ Componente original; Serviço SINAPI —pertenceAoCaderno→ Caderno técnico; Serviço SINAPI —predicado do atributo→ Valor de atributo; Componente original —normalizadoComo→ Família normalizada. Não são arestas entre classes OWL nem axiomas de domínio/alcance/cardinalidade. Distinção terminológica TBox/ABox explicitada no crédito local [Herman, 2005].\n```\n\n## Tela 05 — Da documentação ao grafo\n\nComposição 89714 · caderno de esgoto · página 20 [CAIXA, 2023].",
+      "source": "P0023",
+      "target": "P0024",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0028",
+      "kind": "transition",
+      "start": 3374,
+      "end": 3507,
+      "line": 75,
+      "text": "Composição 89714 · caderno de esgoto · página 20 [CAIXA, 2023].\n\nCaminho ativo: componente instalado em ramal → 100 MM [CAIXA, 2023].",
+      "source": "P0024",
+      "target": "P0025",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0029",
+      "kind": "transition",
+      "start": 3439,
+      "end": 3579,
+      "line": 77,
+      "text": "Caminho ativo: componente instalado em ramal → 100 MM [CAIXA, 2023].\n\nLeitura multimodal → caminhos reunidos → associação de código e origem",
+      "source": "P0025",
+      "target": "P0026",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0030",
+      "kind": "transition",
+      "start": 3509,
+      "end": 3630,
+      "line": 79,
+      "text": "Leitura multimodal → caminhos reunidos → associação de código e origem\n\nOrganização e normalização → entidades e relações",
+      "source": "P0026",
+      "target": "P0027",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0031",
+      "kind": "transition",
+      "start": 3581,
+      "end": 3686,
+      "line": 81,
+      "text": "Organização e normalização → entidades e relações\n\nProveniência não garante extração documental perfeita.",
+      "source": "P0027",
+      "target": "P0028",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0032",
+      "kind": "transition",
+      "start": 3632,
+      "end": 3725,
+      "line": 83,
+      "text": "Proveniência não garante extração documental perfeita.\n\nÁrvore adaptada de CAIXA, 2023 · p.20",
+      "source": "P0028",
+      "target": "P0029",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0033",
+      "kind": "transition",
+      "start": 3688,
+      "end": 3788,
+      "line": 85,
+      "text": "Árvore adaptada de CAIXA, 2023 · p.20\n\nResumo do registro · Relações conceituais; rótulos abreviados",
+      "source": "P0029",
+      "target": "P0030",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0034",
+      "kind": "transition",
+      "start": 3727,
+      "end": 4519,
+      "line": 87,
+      "text": "Resumo do registro · Relações conceituais; rótulos abreviados\n\n```text\nPainéis em sequência: Documento → Caminho estruturado → Código e origem → Resumo do registro. Árvore adaptada, não fac-símile: TUBO PVC SÉRIE NORMAL INSTALADO EM RAMAL com alternativas 40 MM, 50 MM, 75 MM e 100 MM; somente 100 MM é caminho ativo preto. Registro intermediário conserva componente original → 100 MM, código 89714, caderno de esgoto, página 20 e fonte CAIXA 2023. A rede final resume serviço 89714 → componente/dimensão nominal/código/origem; os rótulos são conceituais e origem agrega documento/página/fonte, sem declarar um predicado RDF implementado. Não existe nó extra MATERIAL extraído [CAIXA, 2023].\n```\n\n## Tela 06 — Um serviço concreto no grafo\n\nServiço 89714 → COMPONENTE → tubo instalado em ramal",
+      "source": "P0030",
+      "target": "P0031",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0035",
+      "kind": "transition",
+      "start": 4467,
+      "end": 4574,
+      "line": 95,
+      "text": "Serviço 89714 → COMPONENTE → tubo instalado em ramal\n\nServiço 89714 → pertenceAoCaderno → caderno de esgoto",
+      "source": "P0031",
+      "target": "P0032",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0036",
+      "kind": "transition",
+      "start": 4521,
+      "end": 4625,
+      "line": 97,
+      "text": "Serviço 89714 → pertenceAoCaderno → caderno de esgoto\n\nServiço 89714 → DIMENSAO_NOMINAL → recurso 100 MM",
+      "source": "P0032",
+      "target": "P0033",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0037",
+      "kind": "transition",
+      "start": 4576,
+      "end": 4679,
+      "line": 99,
+      "text": "Serviço 89714 → DIMENSAO_NOMINAL → recurso 100 MM\n\nComponente original → normalizadoComo → família TUBO",
+      "source": "P0033",
+      "target": "P0034",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0038",
+      "kind": "transition",
+      "start": 4627,
+      "end": 4727,
+      "line": 101,
+      "text": "Componente original → normalizadoComo → família TUBO\n\nRDF: sujeito · predicado · objeto [W3C, 2014].",
+      "source": "P0034",
+      "target": "P0035",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0039",
+      "kind": "transition",
+      "start": 4681,
+      "end": 4796,
+      "line": 103,
+      "text": "RDF: sujeito · predicado · objeto [W3C, 2014].\n\nExpansão da família: navegação inversa até os componentes originais",
+      "source": "P0035",
+      "target": "P0036",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0040",
+      "kind": "transition",
+      "start": 4729,
+      "end": 4875,
+      "line": 105,
+      "text": "Expansão da família: navegação inversa até os componentes originais\n\nSubgrafo selecionado; identificadores e rótulos abreviados para apresentação.",
+      "source": "P0036",
+      "target": "P0037",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0041",
+      "kind": "transition",
+      "start": 4798,
+      "end": 4902,
+      "line": 107,
+      "text": "Subgrafo selecionado; identificadores e rótulos abreviados para apresentação.\n\nINSTÂNCIA · ServicoSinapi",
+      "source": "P0037",
+      "target": "P0038",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0042",
+      "kind": "transition",
+      "start": 4877,
+      "end": 4927,
+      "line": 109,
+      "text": "INSTÂNCIA · ServicoSinapi\n\ncódigo literal: “89714”",
+      "source": "P0038",
+      "target": "P0039",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0043",
+      "kind": "transition",
+      "start": 4904,
+      "end": 4948,
+      "line": 111,
+      "text": "código literal: “89714”\n\nrelação · navegação",
+      "source": "P0039",
+      "target": "P0040",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0044",
+      "kind": "transition",
+      "start": 4929,
+      "end": 5603,
+      "line": 113,
+      "text": "relação · navegação\n\n```text\nO recurso do serviço 89714 é instância de ServicoSinapi, distinto do código literal 89714. Arestas sólidas: serviço —COMPONENTE→ componente original tubo instalado em ramal; serviço —pertenceAoCaderno→ caderno de esgoto; serviço —DIMENSAO_NOMINAL→ recurso 100 MM; original —normalizadoComo→ família TUBO. A curva azul tracejada retorna de TUBO ao original como navegação inversa, não como propriedade RDF nova. A legenda diferencia relação sólida de navegação tracejada. RDF é sujeito/predicado/objeto [W3C, 2014].\n```\n\n## Tela 07 — Interpretar, consultar, selecionar\n\nINTERPRETAR · categoria → grupo funcional → caderno → componente → atributos",
+      "source": "P0040",
+      "target": "P0041",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0045",
+      "kind": "transition",
+      "start": 5527,
+      "end": 5621,
+      "line": 121,
+      "text": "INTERPRETAR · categoria → grupo funcional → caderno → componente → atributos\n\nExemplo didático",
+      "source": "P0041",
+      "target": "P0042",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0046",
+      "kind": "transition",
+      "start": 5605,
+      "end": 5662,
+      "line": 123,
+      "text": "Exemplo didático\n\nCategoria: instalações hidrossanitárias",
+      "source": "P0042",
+      "target": "P0043",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0047",
+      "kind": "transition",
+      "start": 5623,
+      "end": 5687,
+      "line": 125,
+      "text": "Categoria: instalações hidrossanitárias\n\nGrupo funcional: esgoto",
+      "source": "P0043",
+      "target": "P0044",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0048",
+      "kind": "transition",
+      "start": 5664,
+      "end": 5715,
+      "line": 127,
+      "text": "Grupo funcional: esgoto\n\nCaderno: caderno de esgoto",
+      "source": "P0044",
+      "target": "P0045",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0049",
+      "kind": "transition",
+      "start": 5689,
+      "end": 5745,
+      "line": 129,
+      "text": "Caderno: caderno de esgoto\n\nComponente normalizado: TUBO",
+      "source": "P0045",
+      "target": "P0046",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0050",
+      "kind": "transition",
+      "start": 5717,
+      "end": 5771,
+      "line": 131,
+      "text": "Componente normalizado: TUBO\n\nDimensão nominal: 100 MM",
+      "source": "P0046",
+      "target": "P0047",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0051",
+      "kind": "transition",
+      "start": 5747,
+      "end": 5842,
+      "line": 133,
+      "text": "Dimensão nominal: 100 MM\n\nCONSULTAR · expandir originais → filtrar ramo → pontuar coincidências",
+      "source": "P0047",
+      "target": "P0048",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0052",
+      "kind": "transition",
+      "start": 5773,
+      "end": 5934,
+      "line": 135,
+      "text": "CONSULTAR · expandir originais → filtrar ramo → pontuar coincidências\n\nReunir → remover códigos duplicados → ordenar por pontuação decrescente → até k candidatos",
+      "source": "P0048",
+      "target": "P0049",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0053",
+      "kind": "transition",
+      "start": 5844,
+      "end": 6010,
+      "line": 137,
+      "text": "Reunir → remover códigos duplicados → ordenar por pontuação decrescente → até k candidatos\n\nCoincidências de atributos somam pontos; não exigimos que todos coincidam.",
+      "source": "P0049",
+      "target": "P0050",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0054",
+      "kind": "transition",
+      "start": 5936,
+      "end": 6022,
+      "line": 139,
+      "text": "Coincidências de atributos somam pontos; não exigimos que todos coincidam.\n\nSELECIONAR",
+      "source": "P0050",
+      "target": "P0051",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0055",
+      "kind": "transition",
+      "start": 6012,
+      "end": 6054,
+      "line": 141,
+      "text": "SELECIONAR\n\nPEDIDO: ATÉ 3 CÓDIGOS DA LISTA",
+      "source": "P0051",
+      "target": "P0052",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0056",
+      "kind": "transition",
+      "start": 6024,
+      "end": 6117,
+      "line": 143,
+      "text": "PEDIDO: ATÉ 3 CÓDIGOS DA LISTA\n\nInstruir a copiar códigos não garante, sozinho, sua validade.",
+      "source": "P0052",
+      "target": "P0053",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0057",
+      "kind": "transition",
+      "start": 6056,
+      "end": 6171,
+      "line": 145,
+      "text": "Instruir a copiar códigos não garante, sozinho, sua validade.\n\nDescrição: tubo para esgoto, dimensão nominal 100 mm",
+      "source": "P0053",
+      "target": "P0054",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0058",
+      "kind": "transition",
+      "start": 6119,
+      "end": 6227,
+      "line": 147,
+      "text": "Descrição: tubo para esgoto, dimensão nominal 100 mm\n\nExcerto didático, não retorno observado [CAIXA, 2023].",
+      "source": "P0054",
+      "target": "P0055",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0059",
+      "kind": "transition",
+      "start": 6173,
+      "end": 6302,
+      "line": 149,
+      "text": "Excerto didático, não retorno observado [CAIXA, 2023].\n\n89714 (ramal) · 89800 (prumada) · 89848 (subcoletor aéreo) [CAIXA, 2023].",
+      "source": "P0055",
+      "target": "P0056",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0060",
+      "kind": "transition",
+      "start": 6229,
+      "end": 7072,
+      "line": 151,
+      "text": "89714 (ramal) · 89800 (prumada) · 89848 (subcoletor aéreo) [CAIXA, 2023].\n\n```text\nTrês macrozonas ligadas: INTERPRETAR → CONSULTAR → SELECIONAR. A interpretação fornece cinco campos; o exemplo está marcado como didático. Pequeno fluxo sob Operações: família TUBO → navegação inversa → componentes originais → consulta de serviços. Não é rede RDF nem aresta família → dimensão. A lista com 89714/89800/89848 é excerto didático explicitamente não observado, com crédito CAIXA local. A pontuação por coincidências não exige todas; há deduplicação, ordem decrescente e corte até k. A saída mostrada é PEDIDO: ATÉ 3 CÓDIGOS DA LISTA, não código selecionado ou garantia. Sem escores ou confiança inventados [CAIXA, 2023].\n```\n\n## Tela 08 — Duas rotas, uma regra de acerto\n\nProposta: interpretação em etapas → consulta ao grafo → seleção pelo modelo",
+      "source": "P0056",
+      "target": "P0057",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0061",
+      "kind": "transition",
+      "start": 6997,
+      "end": 7232,
+      "line": 159,
+      "text": "Proposta: interpretação em etapas → consulta ao grafo → seleção pelo modelo\n\nComparador híbrido: vetores por similaridade [Qwen3-Embedding] + termos ponderados [FastEmbed 0.8.0] → fusão POR posições [Qdrant, s.d.] → seleção pelo modelo",
+      "source": "P0057",
+      "target": "P0058",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0062",
+      "kind": "transition",
+      "start": 7074,
+      "end": 7324,
+      "line": 161,
+      "text": "Comparador híbrido: vetores por similaridade [Qwen3-Embedding] + termos ponderados [FastEmbed 0.8.0] → fusão POR posições [Qdrant, s.d.] → seleção pelo modelo\n\n354 descrições com referência não vazia · 3 projetos · catálogo do recorte: 3.174 serviços",
+      "source": "P0058",
+      "target": "P0059",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0063",
+      "kind": "transition",
+      "start": 7234,
+      "end": 7391,
+      "line": 163,
+      "text": "354 descrições com referência não vazia · 3 projetos · catálogo do recorte: 3.174 serviços\n\nGPT-5.4 nano · Gemini 3.1 Flash Lite · k = 5, 10 ou 15 candidatos",
+      "source": "P0059",
+      "target": "P0060",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0064",
+      "kind": "transition",
+      "start": 7326,
+      "end": 7447,
+      "line": 165,
+      "text": "GPT-5.4 nano · Gemini 3.1 Flash Lite · k = 5, 10 ou 15 candidatos\n\nHit@3: ao menos um código aceitável entre até 3 saídas",
+      "source": "P0060",
+      "target": "P0061",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0065",
+      "kind": "transition",
+      "start": 7393,
+      "end": 7516,
+      "line": 167,
+      "text": "Hit@3: ao menos um código aceitável entre até 3 saídas\n\nMétrica de presença de um alvo, não de correção de todas as saídas.",
+      "source": "P0061",
+      "target": "P0062",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0066",
+      "kind": "transition",
+      "start": 7449,
+      "end": 7580,
+      "line": 169,
+      "text": "Métrica de presença de um alvo, não de correção de todas as saídas.\n\nCategoria → Grupo funcional → Caderno → Componente → Atributos",
+      "source": "P0062",
+      "target": "P0063",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0067",
+      "kind": "transition",
+      "start": 7518,
+      "end": 7640,
+      "line": 171,
+      "text": "Categoria → Grupo funcional → Caderno → Componente → Atributos\n\nEXEMPLO DIDÁTICO · Alvo: A · Saídas: A, B, C · A aceitável",
+      "source": "P0063",
+      "target": "P0064",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0068",
+      "kind": "transition",
+      "start": 7582,
+      "end": 8411,
+      "line": 173,
+      "text": "EXEMPLO DIDÁTICO · Alvo: A · Saídas: A, B, C · A aceitável\n\n```text\nA entrada Descrição alimenta duas pistas. Proposta: decisões categoria → grupo funcional → caderno → componente → atributos, depois consulta ao grafo e seleção pelo modelo. Comparador: vetores por similaridade [Qwen3-Embedding] e termos ponderados [FastEmbed 0.8.0] convergem à fusão POR posições [Qdrant, s.d.], depois seleção pelo modelo. As pistas terminam em até 3 códigos; ícones de rede e listas são esquemáticos, não dados observados. O contrato distingue 354 descrições de 3.174 serviços. Exemplo explicitamente didático: referência A, saídas A/B/C, apenas A marcado aceitável; ilustra um acerto existencial, não correção de todas as saídas.\n```\n\n## Tela 09 — Hit@3 maior nos seis pares observados\n\nN = 354 descrições por condição · até 3 códigos finais",
+      "source": "P0064",
+      "target": "P0065",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0069",
+      "kind": "transition",
+      "start": 8357,
+      "end": 8452,
+      "line": 181,
+      "text": "N = 354 descrições por condição · até 3 códigos finais\n\nProposta com grafo · Comparador híbrido",
+      "source": "P0065",
+      "target": "P0066",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0070",
+      "kind": "transition",
+      "start": 8413,
+      "end": 8540,
+      "line": 183,
+      "text": "Proposta com grafo · Comparador híbrido\n\nGemini · k = 15: 96,61% e 342/354 na proposta; 82,49% e 292/354 no comparador híbrido.",
+      "source": "P0066",
+      "target": "P0067",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0071",
+      "kind": "transition",
+      "start": 8454,
+      "end": 8598,
+      "line": 185,
+      "text": "Gemini · k = 15: 96,61% e 342/354 na proposta; 82,49% e 292/354 no comparador híbrido.\n\n+14,12 pontos percentuais · Mesmos modelo, k e conjunto.",
+      "source": "P0067",
+      "target": "P0068",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0072",
+      "kind": "transition",
+      "start": 8542,
+      "end": 8684,
+      "line": 187,
+      "text": "+14,12 pontos percentuais · Mesmos modelo, k e conjunto.\n\nComparação descritiva de sistemas completos; não isola o efeito causal da ontologia.",
+      "source": "P0068",
+      "target": "P0069",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0073",
+      "kind": "transition",
+      "start": 8600,
+      "end": 9442,
+      "line": 189,
+      "text": "Comparação descritiva de sistemas completos; não isola o efeito causal da ontologia.\n\n```text\nGráfico de barras horizontais pareadas: Hit@3 em %, eixo comum 0–100; teal = proposta com grafo, azul = comparador híbrido. N = 354 por condição, até 3 saídas. Valores grafo/híbrido: GPT-5.4 nano, k5 = 86,72/61,86; k10 = 87,85/71,47; k15 = 87,85/77,12. Gemini 3.1 Flash Lite, k5 = 95,20/62,43; k10 = 96,33/72,60; k15 = 96,61/82,49. Origem x = 240; largura de 100% = 870 pixels; cada barra = 870 × taxa / 100. Destaque Gemini k15: 342/354 contra 292/354, com 14,12 pontos percentuais. Doze valores e seis pares preservados, sem intervalo, significância ou efeito causal inventados. O PNG nativo é idêntico ao PNG determinístico verificado.\n```\n\n## Tela 10 — Contrapartida e alcance\n\n2,64× · tokens médios atribuídos por descrição: proposta / híbrido",
+      "source": "P0069",
+      "target": "P0070",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0074",
+      "kind": "transition",
+      "start": 9376,
+      "end": 9500,
+      "line": 197,
+      "text": "2,64× · tokens médios atribuídos por descrição: proposta / híbrido\n\nMesma condição: Gemini 3.1 Flash Lite · k = 15 · N = 354",
+      "source": "P0070",
+      "target": "P0071",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0075",
+      "kind": "transition",
+      "start": 9444,
+      "end": 9540,
+      "line": 199,
+      "text": "Mesma condição: Gemini 3.1 Flash Lite · k = 15 · N = 354\n\nNão é medida de preço nem de latência.",
+      "source": "P0071",
+      "target": "P0072",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0076",
+      "kind": "transition",
+      "start": 9502,
+      "end": 9594,
+      "line": 201,
+      "text": "Não é medida de preço nem de latência.\n\nReferências não vazias · duas classes de instalações",
+      "source": "P0072",
+      "target": "P0073",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0077",
+      "kind": "transition",
+      "start": 9542,
+      "end": 9693,
+      "line": 203,
+      "text": "Referências não vazias · duas classes de instalações\n\nAnotação assistida, conferida por engenheiro civil; sem segundo anotador independente documentado",
+      "source": "P0073",
+      "target": "P0074",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0078",
+      "kind": "transition",
+      "start": 9596,
+      "end": 9750,
+      "line": 205,
+      "text": "Anotação assistida, conferida por engenheiro civil; sem segundo anotador independente documentado\n\nNão avaliamos aqui a rejeição dos casos sem referência.",
+      "source": "P0074",
+      "target": "P0075",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0079",
+      "kind": "transition",
+      "start": 9695,
+      "end": 10468,
+      "line": 207,
+      "text": "Não avaliamos aqui a rejeição dos casos sem referência.\n\n```text\nDestaque textual 2,64× com denominador explícito proposta/híbrido: tokens médios atribuídos por descrição. Mesma condição Gemini 3.1 Flash Lite, k = 15 e N = 354. Duas filas de blocos removidas; não há barras ou pictogramas contáveis sugerindo outra proporção. Ícones de documento, duas classes e anotação são contextuais, não preços, relógios, chamadas ou certificação independente. Limites legíveis: referências não vazias, duas classes, anotação assistida conferida por engenheiro civil sem segundo anotador independente documentado, rejeição não avaliada.\n```\n\n## Tela 11 — Representação explícita, uso operacional, evidência\n\nRepresentação: serviços, documentos, componentes e características conectados",
+      "source": "P0075",
+      "target": "P0076",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0080",
+      "kind": "transition",
+      "start": 10391,
+      "end": 10514,
+      "line": 215,
+      "text": "Representação: serviços, documentos, componentes e características conectados\n\nMétodo: interpretar → consultar → selecionar",
+      "source": "P0076",
+      "target": "P0077",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0081",
+      "kind": "transition",
+      "start": 10470,
+      "end": 10602,
+      "line": 217,
+      "text": "Método: interpretar → consultar → selecionar\n\nNo recorte avaliado: Hit@3 maior nos seis pares, com mais tokens na condição destacada",
+      "source": "P0077",
+      "target": "P0078",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0082",
+      "kind": "transition",
+      "start": 10516,
+      "end": 10624,
+      "line": 219,
+      "text": "No recorte avaliado: Hit@3 maior nos seis pares, com mais tokens na condição destacada\n\nObrigado. Perguntas?",
+      "source": "P0078",
+      "target": "P0079",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0083",
+      "kind": "transition",
+      "start": 10604,
+      "end": 10661,
+      "line": 221,
+      "text": "Obrigado. Perguntas?\n\nRenato Ramos · Renato Fileto — UFSC",
+      "source": "P0079",
+      "target": "P0080",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0084",
+      "kind": "transition",
+      "start": 10626,
+      "end": 10720,
+      "line": 223,
+      "text": "Renato Ramos · Renato Fileto — UFSC\n\nDiego Calvetti — Pontificia Universidad Católica de Chile",
+      "source": "P0080",
+      "target": "P0081",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "D0001",
+      "kind": "document",
+      "start": 0,
+      "end": 11161,
+      "line": 1,
+      "text": "# Apresentação ENIAC — texto visível e objetos\n\nRepresentação para revisão da versão congelada. O texto de fala é examinado separadamente no roteiro aceito e conferido literalmente nas onze notas. As descrições de objetos abaixo documentam o que foi visto nas imagens, não são conteúdo adicional para pronunciar.\n\n## Tela 01 — Knowledge Graph-Guided Entity Linking with LLMs for the Identification of Construction Cost Items\n\nENIAC\n\nRenato Ramos · Renato Fileto — Universidade Federal de Santa Catarina (UFSC)\n\nDiego Calvetti — Pontificia Universidad Católica de Chile\n\n```text\nMotivo editorial: documento → rede → lista. Não é subgrafo RDF nem evidência de uma execução. Título e autoria ocupam a hierarquia principal; não há código ou taxa neste motivo.\n```\n\n## Tela 02 — Da descrição ao serviço de referência\n\nDescrição do projeto → serviço do catálogo SINAPI\n\nExemplo: tubo para esgoto · dimensão nominal 100 mm\n\nO alvo é um serviço de fornecimento e instalação, não só o material [CAIXA, 2023].\n\nSINAPI: Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil [IBGE, 2017].\n\nMATERIAL\n\nSERVIÇO DE REFERÊNCIA · Fornecimento + instalação\n\n```text\nContraste ilustrativo: tubo isolado grande à esquerda → catálogo SINAPI → contexto de instalação ligado a ponto de coleta à direita. Não há abraçadeiras, bases ou suportes no cartão do serviço. Dimensão nominal de 100 mm escrita, sem cota de comprimento. O alvo é fornecimento e instalação, não a lista de todos os objetos contextuais desenhados [CAIXA, 2023].\n```\n\n## Tela 03 — O mesmo tubo, condições diferentes\n\nRamal: trecho horizontal dos pontos de coleta · serviço 89714 [CAIXA, 2023].\n\nPrumada: encaminhamento vertical · serviço 89800 [CAIXA, 2023].\n\nSubcoletor aéreo: recebe o esgoto dos tubos de queda antes da tubulação enterrada · serviço 89848 [CAIXA, 2023].\n\nA descrição não informa a posição de instalação.\n\nEsquema didático, sem escala; códigos de serviços de fornecimento e instalação, não do tubo isolado [CAIXA, 2023].\n\nSolo · Tubulação enterrada\n\n```text\nCorte didático sem escala: coleta → ramal horizontal (89714) → queda vertical/prumada (89800) → subcoletor aéreo (89848) → tubulação enterrada. Subcoletor permanece acima do solo. Chamadas estão ligadas aos trechos correspondentes; setas acompanham esgoto, sem linha de ventilação desenhada. São códigos de serviços de fornecimento e instalação [CAIXA, 2023].\n```\n\n## Tela 04 — A ontologia organiza o que será consultado\n\nEsquema: tipos de entidade e propriedades\n\nServiço SINAPI → COMPONENTE → Componente original\n\nServiço SINAPI → pertenceAoCaderno → Caderno técnico\n\nServiço SINAPI → predicado do atributo → Valor de atributo\n\nComponente original → normalizadoComo → Família normalizada\n\nTBox: terminologia · ABox: asserções sobre instâncias [Herman, 2005].\n\nProjeção das relações implementadas; não representa axiomas de domínio, alcance ou cardinalidade.\n\n```text\nProjeção esquemática de relações implementadas: Serviço SINAPI —COMPONENTE→ Componente original; Serviço SINAPI —pertenceAoCaderno→ Caderno técnico; Serviço SINAPI —predicado do atributo→ Valor de atributo; Componente original —normalizadoComo→ Família normalizada. Não são arestas entre classes OWL nem axiomas de domínio/alcance/cardinalidade. Distinção terminológica TBox/ABox explicitada no crédito local [Herman, 2005].\n```\n\n## Tela 05 — Da documentação ao grafo\n\nComposição 89714 · caderno de esgoto · página 20 [CAIXA, 2023].\n\nCaminho ativo: componente instalado em ramal → 100 MM [CAIXA, 2023].\n\nLeitura multimodal → caminhos reunidos → associação de código e origem\n\nOrganização e normalização → entidades e relações\n\nProveniência não garante extração documental perfeita.\n\nÁrvore adaptada de CAIXA, 2023 · p.20\n\nResumo do registro · Relações conceituais; rótulos abreviados\n\n```text\nPainéis em sequência: Documento → Caminho estruturado → Código e origem → Resumo do registro. Árvore adaptada, não fac-símile: TUBO PVC SÉRIE NORMAL INSTALADO EM RAMAL com alternativas 40 MM, 50 MM, 75 MM e 100 MM; somente 100 MM é caminho ativo preto. Registro intermediário conserva componente original → 100 MM, código 89714, caderno de esgoto, página 20 e fonte CAIXA 2023. A rede final resume serviço 89714 → componente/dimensão nominal/código/origem; os rótulos são conceituais e origem agrega documento/página/fonte, sem declarar um predicado RDF implementado. Não existe nó extra MATERIAL extraído [CAIXA, 2023].\n```\n\n## Tela 06 — Um serviço concreto no grafo\n\nServiço 89714 → COMPONENTE → tubo instalado em ramal\n\nServiço 89714 → pertenceAoCaderno → caderno de esgoto\n\nServiço 89714 → DIMENSAO_NOMINAL → recurso 100 MM\n\nComponente original → normalizadoComo → família TUBO\n\nRDF: sujeito · predicado · objeto [W3C, 2014].\n\nExpansão da família: navegação inversa até os componentes originais\n\nSubgrafo selecionado; identificadores e rótulos abreviados para apresentação.\n\nINSTÂNCIA · ServicoSinapi\n\ncódigo literal: “89714”\n\nrelação · navegação\n\n```text\nO recurso do serviço 89714 é instância de ServicoSinapi, distinto do código literal 89714. Arestas sólidas: serviço —COMPONENTE→ componente original tubo instalado em ramal; serviço —pertenceAoCaderno→ caderno de esgoto; serviço —DIMENSAO_NOMINAL→ recurso 100 MM; original —normalizadoComo→ família TUBO. A curva azul tracejada retorna de TUBO ao original como navegação inversa, não como propriedade RDF nova. A legenda diferencia relação sólida de navegação tracejada. RDF é sujeito/predicado/objeto [W3C, 2014].\n```\n\n## Tela 07 — Interpretar, consultar, selecionar\n\nINTERPRETAR · categoria → grupo funcional → caderno → componente → atributos\n\nExemplo didático\n\nCategoria: instalações hidrossanitárias\n\nGrupo funcional: esgoto\n\nCaderno: caderno de esgoto\n\nComponente normalizado: TUBO\n\nDimensão nominal: 100 MM\n\nCONSULTAR · expandir originais → filtrar ramo → pontuar coincidências\n\nReunir → remover códigos duplicados → ordenar por pontuação decrescente → até k candidatos\n\nCoincidências de atributos somam pontos; não exigimos que todos coincidam.\n\nSELECIONAR\n\nPEDIDO: ATÉ 3 CÓDIGOS DA LISTA\n\nInstruir a copiar códigos não garante, sozinho, sua validade.\n\nDescrição: tubo para esgoto, dimensão nominal 100 mm\n\nExcerto didático, não retorno observado [CAIXA, 2023].\n\n89714 (ramal) · 89800 (prumada) · 89848 (subcoletor aéreo) [CAIXA, 2023].\n\n```text\nTrês macrozonas ligadas: INTERPRETAR → CONSULTAR → SELECIONAR. A interpretação fornece cinco campos; o exemplo está marcado como didático. Pequeno fluxo sob Operações: família TUBO → navegação inversa → componentes originais → consulta de serviços. Não é rede RDF nem aresta família → dimensão. A lista com 89714/89800/89848 é excerto didático explicitamente não observado, com crédito CAIXA local. A pontuação por coincidências não exige todas; há deduplicação, ordem decrescente e corte até k. A saída mostrada é PEDIDO: ATÉ 3 CÓDIGOS DA LISTA, não código selecionado ou garantia. Sem escores ou confiança inventados [CAIXA, 2023].\n```\n\n## Tela 08 — Duas rotas, uma regra de acerto\n\nProposta: interpretação em etapas → consulta ao grafo → seleção pelo modelo\n\nComparador híbrido: vetores por similaridade [Qwen3-Embedding] + termos ponderados [FastEmbed 0.8.0] → fusão POR posições [Qdrant, s.d.] → seleção pelo modelo\n\n354 descrições com referência não vazia · 3 projetos · catálogo do recorte: 3.174 serviços\n\nGPT-5.4 nano · Gemini 3.1 Flash Lite · k = 5, 10 ou 15 candidatos\n\nHit@3: ao menos um código aceitável entre até 3 saídas\n\nMétrica de presença de um alvo, não de correção de todas as saídas.\n\nCategoria → Grupo funcional → Caderno → Componente → Atributos\n\nEXEMPLO DIDÁTICO · Alvo: A · Saídas: A, B, C · A aceitável\n\n```text\nA entrada Descrição alimenta duas pistas. Proposta: decisões categoria → grupo funcional → caderno → componente → atributos, depois consulta ao grafo e seleção pelo modelo. Comparador: vetores por similaridade [Qwen3-Embedding] e termos ponderados [FastEmbed 0.8.0] convergem à fusão POR posições [Qdrant, s.d.], depois seleção pelo modelo. As pistas terminam em até 3 códigos; ícones de rede e listas são esquemáticos, não dados observados. O contrato distingue 354 descrições de 3.174 serviços. Exemplo explicitamente didático: referência A, saídas A/B/C, apenas A marcado aceitável; ilustra um acerto existencial, não correção de todas as saídas.\n```\n\n## Tela 09 — Hit@3 maior nos seis pares observados\n\nN = 354 descrições por condição · até 3 códigos finais\n\nProposta com grafo · Comparador híbrido\n\nGemini · k = 15: 96,61% e 342/354 na proposta; 82,49% e 292/354 no comparador híbrido.\n\n+14,12 pontos percentuais · Mesmos modelo, k e conjunto.\n\nComparação descritiva de sistemas completos; não isola o efeito causal da ontologia.\n\n```text\nGráfico de barras horizontais pareadas: Hit@3 em %, eixo comum 0–100; teal = proposta com grafo, azul = comparador híbrido. N = 354 por condição, até 3 saídas. Valores grafo/híbrido: GPT-5.4 nano, k5 = 86,72/61,86; k10 = 87,85/71,47; k15 = 87,85/77,12. Gemini 3.1 Flash Lite, k5 = 95,20/62,43; k10 = 96,33/72,60; k15 = 96,61/82,49. Origem x = 240; largura de 100% = 870 pixels; cada barra = 870 × taxa / 100. Destaque Gemini k15: 342/354 contra 292/354, com 14,12 pontos percentuais. Doze valores e seis pares preservados, sem intervalo, significância ou efeito causal inventados. O PNG nativo é idêntico ao PNG determinístico verificado.\n```\n\n## Tela 10 — Contrapartida e alcance\n\n2,64× · tokens médios atribuídos por descrição: proposta / híbrido\n\nMesma condição: Gemini 3.1 Flash Lite · k = 15 · N = 354\n\nNão é medida de preço nem de latência.\n\nReferências não vazias · duas classes de instalações\n\nAnotação assistida, conferida por engenheiro civil; sem segundo anotador independente documentado\n\nNão avaliamos aqui a rejeição dos casos sem referência.\n\n```text\nDestaque textual 2,64× com denominador explícito proposta/híbrido: tokens médios atribuídos por descrição. Mesma condição Gemini 3.1 Flash Lite, k = 15 e N = 354. Duas filas de blocos removidas; não há barras ou pictogramas contáveis sugerindo outra proporção. Ícones de documento, duas classes e anotação são contextuais, não preços, relógios, chamadas ou certificação independente. Limites legíveis: referências não vazias, duas classes, anotação assistida conferida por engenheiro civil sem segundo anotador independente documentado, rejeição não avaliada.\n```\n\n## Tela 11 — Representação explícita, uso operacional, evidência\n\nRepresentação: serviços, documentos, componentes e características conectados\n\nMétodo: interpretar → consultar → selecionar\n\nNo recorte avaliado: Hit@3 maior nos seis pares, com mais tokens na condição destacada\n\nObrigado. Perguntas?\n\nRenato Ramos · Renato Fileto — UFSC\n\nDiego Calvetti — Pontificia Universidad Católica de Chile\n\n```text\nSíntese em três zonas: representação documental e relações; documento → grafo → lista para o método; seis pares simbólicos para os seis pares avaliados, sem escala quantitativa. Ícones são motivos editoriais, não afirmação de armazenamento em nuvem, execução observada ou taxa adicional. O texto limita Hit@3 e consumo ao recorte e à condição já apresentados. Fecho Obrigado. Perguntas? e afiliações UFSC/PUC Chile preservados.\n```",
+      "scope": "document"
+    }
+  ],
+  "exclusions": [],
+  "risks": [
+    {
+      "id": "R0001",
+      "unit": "F0030",
+      "category": "scope",
+      "quote": "garante"
+    },
+    {
+      "id": "R0002",
+      "unit": "F0052",
+      "category": "scope",
+      "quote": "todos"
+    },
+    {
+      "id": "R0003",
+      "unit": "F0055",
+      "category": "scope",
+      "quote": "garante"
+    },
+    {
+      "id": "R0004",
+      "unit": "F0070",
+      "category": "quantity",
+      "quote": "96,61%"
+    },
+    {
+      "id": "R0005",
+      "unit": "F0070",
+      "category": "quantity",
+      "quote": "82,49%"
+    }
+  ],
+  "automatic_failures": []
+}

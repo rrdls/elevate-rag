@@ -1,0 +1,7 @@
+{
+  "models": [
+    { "label": "Denso", "model": "qwen3-embedding:0.6b", "credit": "[Qwen3-Embedding]" },
+    { "label": "Lexical", "model": "Qdrant/bm25 · FastEmbed", "credit": "[FastEmbed 0.8.0]" }
+  ],
+  "notes": "A representação densa usa qwen3-embedding:0.6b [Qwen3-Embedding]. A representação lexical usa Qdrant/bm25 por meio do FastEmbed [FastEmbed 0.8.0]."
+}

@@ -1,0 +1,58 @@
+TAP version 13
+# Subtest: 45 pares, 15 confrontos e 34 fontes atuais; vínculos íntegros
+ok 1 - 45 pares, 15 confrontos e 34 fontes atuais; vínculos íntegros
+  ---
+  duration_ms: 64.273318
+  type: 'test'
+  ...
+# Subtest: omissão, duplicação, par fora do escopo e evidência removida bloqueiam
+ok 2 - omissão, duplicação, par fora do escopo e evidência removida bloqueiam
+  ---
+  duration_ms: 8.430981
+  type: 'test'
+  ...
+# Subtest: FAIL só é substituído pelos três reexames exatos; C02/17 tem parecer próprio
+ok 3 - FAIL só é substituído pelos três reexames exatos; C02/17 tem parecer próprio
+  ---
+  duration_ms: 2.86095
+  type: 'test'
+  ...
+# Subtest: NA exige a condição literal do catálogo
+ok 4 - NA exige a condição literal do catálogo
+  ---
+  duration_ms: 0.505459
+  type: 'test'
+  ...
+# Subtest: mudança de valor, fala, seta, rótulo ou geometria não autorizada é detectada
+ok 5 - mudança de valor, fala, seta, rótulo ou geometria não autorizada é detectada
+  ---
+  duration_ms: 5.503169
+  type: 'test'
+  ...
+# Subtest: renomeação SVG preserva definições/destinos; referência trocada ou faltante não passa
+ok 6 - renomeação SVG preserva definições/destinos; referência trocada ou faltante não passa
+  ---
+  duration_ms: 0.301798
+  type: 'test'
+  ...
+# Subtest: crédito 28 e título/realocação 31 são delimitados; outras mudanças falham
+ok 7 - crédito 28 e título/realocação 31 são delimitados; outras mudanças falham
+  ---
+  duration_ms: 1.479513
+  type: 'test'
+  ...
+# Subtest: aplicação preserva literalmente os outros 512 objetos e os metadados
+ok 8 - aplicação preserva literalmente os outros 512 objetos e os metadados
+  ---
+  duration_ms: 333.798747
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 745.997007

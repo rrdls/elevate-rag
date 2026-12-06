@@ -1,0 +1,758 @@
+{
+  "schema_version": 1,
+  "version": "v1",
+  "status": "FOUR_LOCALIZED_CHECKS_PASSED_NOT_GLOBAL_APPROVAL",
+  "stable": true,
+  "reviewer": {
+    "id": "/root/html_article_coverage",
+    "role": "Revisor independente das composições 1/17/19; não editor do reparo."
+  },
+  "recorded_at": "2026-10-18T04:07:53.043349+00:00",
+  "contract": {
+    "operation": "review",
+    "language": "pt-BR",
+    "profile": "perfil-escrita.json",
+    "audience": "Cientistas da Computação sem Engenharia Civil pressuposta",
+    "scope": [
+      "S001/C03",
+      "S017/C03",
+      "S019/C03",
+      "S019/C04"
+    ],
+    "connections_examined": [
+      29,
+      31,
+      34
+    ],
+    "permitted_sources": [
+      "Versão atual congelada de roteiro/deck/composto/PNG/PDF",
+      "Artigo e código real autorizados",
+      "JSON-LD canônico somente para verificar os valores locais do exemplo"
+    ],
+    "excluded_sources": [
+      "README como prova",
+      "Busca adicional dos quantitativos da tela15",
+      "Alteração de produção, dados, artigo, histórico Git ou revisões canônicas"
+    ],
+    "authorized_outputs": [
+      "apresentacoes/eniac-html/planejamento/rechecagem-semantica-reparos-1-17-19-v1.md",
+      "apresentacoes/eniac-html/planejamento/rechecagem-semantica-reparos-1-17-19-v1.json"
+    ]
+  },
+  "skills": {
+    "html_catalog": {
+      "path": ".agents/skills/create-html-slides/references/review-criteria.json",
+      "sha256": "7bd23eed9972cd2f6ea601a49b005474aee532562fafef6e222c04194a3bafac"
+    },
+    "scientific_criteria": {
+      "path": ".agents/skills/write-scientific-text/references/criteria.json",
+      "sha256": "516a705a154bd207268f16d67149109cdd23bd9a7a0ff23c1243662d70f6f856"
+    },
+    "mandatory_instructions": "Skills e recursos obrigatórios científicos lidos nesta cadeia de revisão; reabertos os SKILL.md e o catálogo/protocolo HTML nesta retomada. Perfil e critérios seguem os hashes registrados; a aprovação local não substitui o gate científico."
+  },
+  "freeze": {
+    "pdf_sha256": "bd95efaa3ba019b286b6354d3090a5448309a8f4e01607906e38b1ccea34ae88",
+    "composed_sha256": "e36182004d9705554465b77a5a561045c610952c2a01d1c1c7bf1e8663c35c31",
+    "inventory_sha256": "12e486092d04465250b6378bc10681d92827b2d0ff1a51e6f0c692aaac4089fc",
+    "master_sha256": "9cf1ca2965d9ef680d451ffe10e2f8ad6d8b47aca75fcb604df40b89217ff972",
+    "all_four_requested_freeze_hashes_match": true,
+    "selected": [
+      {
+        "id": 1,
+        "title": "Knowledge Graph-Guided Entity Linking with LLMs for the Identification of Construction Cost Items",
+        "speech": {
+          "text": "Olá, sou Renato Ramos. Vou apresentar nosso trabalho sobre a associação de descrições de projetos a serviços de referência da construção, combinando modelos de linguagem e um grafo de conhecimento. Usarei LLM como abreviação de modelo de linguagem de grande porte. Renato Fileto e Diego Calvetti são coautores deste trabalho.",
+          "sha256": "515382a790aaa628ee6e6e0c3141b97ee34dc95437899305f9555c3d510292fb",
+          "master_script": {
+            "path": "../planejamento/ROTEIRO-MESTRE.md",
+            "sha256": "9cf1ca2965d9ef680d451ffe10e2f8ad6d8b47aca75fcb604df40b89217ff972",
+            "locator": "linhas 15–15"
+          },
+          "deck_locator": "/0/notes"
+        },
+        "image": {
+          "path": "render/slide-01.png",
+          "sha256": "3a99be3e4db89af90ffa2c6732cb1fe7a5b3a45aa18cf803a9ba1b2f438b2361"
+        },
+        "pdf_image": {
+          "path": "pdf-render/slide-01.png",
+          "sha256": "8d1302d9ccb9dd2fae84681d9cd26be9475862396fa023baecdd8fb597ef43d5"
+        },
+        "pdf_page": 1,
+        "pdf_media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "visible_lines_from_deck": [
+          "Renato Ramos · Renato Fileto — Universidade Federal de Santa Catarina",
+          "Diego Calvetti — Pontificia Universidad Católica de Chile",
+          "Síntese da tarefa: descrição → LLM + grafo → serviços SINAPI."
+        ]
+      },
+      {
+        "id": 17,
+        "title": "O grafo oferece opções em cada decisão",
+        "speech": {
+          "text": "O modelo recebe a descrição e opções recuperadas do grafo para cada decisão. Primeiro decide sobre as classes, depois sobre os grupos funcionais e os cadernos compatíveis com o caminho considerado. No exemplo, seguimos por instalações hidrossanitárias, contexto de esgoto e o caderno de tubos e conexões. O artigo descreve a seleção de classe como uma decisão de rótulo único. A implementação inspecionada admite múltiplas classes conhecidas, sem corte para a primeira; sua inspeção não certifica a configuração histórica da avaliação. Para grupos funcionais, cadernos e famílias de componentes, o artigo relata até três opções. Uma escolha inicial inadequada pode retirar o caminho necessário antes da recuperação.",
+          "sha256": "3fe00973b4baffd7058fe0773033a0d9d773407e57466c8e1ac522a928e8fd58",
+          "master_script": {
+            "path": "../planejamento/ROTEIRO-MESTRE.md",
+            "sha256": "9cf1ca2965d9ef680d451ffe10e2f8ad6d8b47aca75fcb604df40b89217ff972",
+            "locator": "linhas 222–222"
+          },
+          "deck_locator": "/16/notes"
+        },
+        "image": {
+          "path": "render/slide-17.png",
+          "sha256": "76287b1734e98d816802fa63fe50451f4a41b1fb7a2ba445b50569b43af21f83"
+        },
+        "pdf_image": {
+          "path": "pdf-render/slide-17.png",
+          "sha256": "628f4245f529f31f3c466f3ff002cfbe824e1a4daaa23c75e3ede67db8401cc2"
+        },
+        "pdf_page": 17,
+        "pdf_media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "visible_lines_from_deck": [
+          "Descrição + opções do grafo → escolha pelo modelo.",
+          "Classe → grupos funcionais → unidades de documentação.",
+          "Exemplo: INHI → contexto de esgoto → caderno de tubos e conexões.",
+          "Roteamento preserva alternativas; escolhas anteriores condicionam as seguintes."
+        ]
+      },
+      {
+        "id": 19,
+        "title": "Atributos: contexto do ramo e saída do modelo",
+        "speech": {
+          "text": "Para cada ramificação, o grafo fornece atributos e valores que aparecem nos serviços daquele contexto. A figura mostra apenas uma amostra dessas opções, não o conjunto completo. O modelo recebe as opções do ramo junto da descrição e produz pares estruturados; no exemplo, dimensão nominal igual a 100 milímetros. É importante separar a intenção do protocolo da garantia do programa: o prompt pede valores das opções, enquanto a rotina consultada remove nulos, vazios e n/a, sem verificar integralmente o pertencimento de cada valor ao vocabulário permitido. Não acrescentamos material ou posição que a descrição não permita sustentar.",
+          "sha256": "21da7a951472ce4c6befae6f8bd8409027203215c7b36b4ed53d6ae29c3ae989",
+          "master_script": {
+            "path": "../planejamento/ROTEIRO-MESTRE.md",
+            "sha256": "9cf1ca2965d9ef680d451ffe10e2f8ad6d8b47aca75fcb604df40b89217ff972",
+            "locator": "linhas 248–248"
+          },
+          "deck_locator": "/18/notes"
+        },
+        "image": {
+          "path": "render/slide-19.png",
+          "sha256": "f08801ebcb7917ab533373897a01ff1fd2e648e088c1f54b03e13c8fcd323abe"
+        },
+        "pdf_image": {
+          "path": "pdf-render/slide-19.png",
+          "sha256": "e8d20024693f02f3d64aa79f8ca887c0e145341fb70bfe3b0a0300aaed5f63be"
+        },
+        "pdf_page": 19,
+        "pdf_media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "visible_lines_from_deck": [
+          "Descrição + atributos/valores disponíveis no ramo → pares estruturados.",
+          "Exemplo: DIMENSAO_NOMINAL = 100 MM; o quadro mostra uma amostra das opções.",
+          "A instrução pede valores das opções fornecidas.",
+          "A limpeza remove nulos, vazios e n/a; não equivale a conferir todo o vocabulário."
+        ]
+      },
+      {
+        "id": 29,
+        "title": "O protocolo distingue k de K",
+        "speech": {
+          "text": "Comparamos as duas estratégias com GPT-5.4 nano e Gemini 3.1 Flash Lite, usando limites de cinco, dez e quinze candidatos. O k minúsculo limita a lista oferecida à decisão; o K maiúsculo limita a resposta final a três serviços. As chamadas usam temperatura zero, e o protocolo considera saídas finais vazias ou não resolvidas como erros de Hit@3. Solicitamos saídas estruturadas quando o modelo e o provedor oferecem suporte. No protocolo relatado, falhas de estrutura, respostas indisponíveis e rótulos inválidos são condições não resolvidas; isso não significa que todas as recepções executem os mesmos controles de validade. Antes da comparação, normalizamos rótulos textuais para maiúsculas, removemos diacríticos e reduzimos sequências de espaços a um; nos valores de atributos, também retiramos os espaços internos. Assim, os valores 100 MM e 100MM têm a mesma forma normalizada. Na proposta, as etapas anteriores à recuperação são executadas por modelo e descrição e reaproveitadas ao variar k. Os contadores de cada condição representam o caminho completo atribuído a ela, não autorização para somar repetidamente o trabalho compartilhado. Mesmas entradas e limite final não significam pós-controles idênticos: como vimos na tela 21, o híbrido também confere pertencimento à lista, deduplica códigos e recupera as descrições oficiais, enquanto a recepção da proposta limita a quantidade. Comparamos implementações completas.",
+          "sha256": "a3ce1a682ce3a22de88dc57855d969cda0a6a6d61560a120c25bb6dcd90d5e5e",
+          "master_script": {
+            "path": "../planejamento/ROTEIRO-MESTRE.md",
+            "sha256": "9cf1ca2965d9ef680d451ffe10e2f8ad6d8b47aca75fcb604df40b89217ff972",
+            "locator": "linhas 395–395"
+          },
+          "deck_locator": "/28/notes"
+        },
+        "image": {
+          "path": "render/slide-29.png",
+          "sha256": "b825cb7aec38369f2bd9f6469aba2eebe03c772ef51330118ad52178d8fb2aa0"
+        },
+        "pdf_image": {
+          "path": "pdf-render/slide-29.png",
+          "sha256": "cb1971cb0390013032f7f40102ea463ad8c8e1ee519d8ad9a2b91a2f57090842"
+        },
+        "pdf_page": 29,
+        "pdf_media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "visible_lines_from_deck": [
+          "2 estratégias × 2 modelos × 3 limites de candidatos.",
+          "GPT-5.4 nano · Gemini 3.1 Flash Lite.",
+          "k = 5, 10 ou 15 candidatos; K = 3 saídas finais.",
+          "Temperatura 0; saídas não resolvidas contam como erro final.",
+          "Etapas anteriores à recuperação são reutilizadas entre valores de k.",
+          "Mesmas entradas, universo e limite final; núcleo de instruções comum, com pós-controles diferentes."
+        ]
+      },
+      {
+        "id": 31,
+        "title": "Precisão, revocação e F1 medem conjuntos de decisões",
+        "speech": {
+          "text": "Precisão mede a fração aceitável do que foi previsto, enquanto revocação mede a fração recuperada do conjunto esperado [Manning et al., 2008]. F1 combina as duas pela média harmônica, que é duas vezes seu produto dividido por sua soma quando essa soma é positiva [Manning et al., 2008]. No avaliador de atributos, frações com denominador zero e F1 com soma zero recebem o valor zero. Neste exemplo sintético, material PVC coincide, mas dimensão 75 milímetros não coincide com dimensão 100 milímetros: temos um par correto, um falso positivo e um falso negativo. As duas frações e o F1 valem cinquenta por cento. Nos resultados de atributos, calculamos o F1 de cada descrição e depois a média entre os casos elegíveis; não somamos todos os pares do benchmark para produzir um único F1 micro.",
+          "sha256": "b28cd8013226d0a265f853461ec1f5e786e769945f0683b613a15a84422ffc91",
+          "master_script": {
+            "path": "../planejamento/ROTEIRO-MESTRE.md",
+            "sha256": "9cf1ca2965d9ef680d451ffe10e2f8ad6d8b47aca75fcb604df40b89217ff972",
+            "locator": "linhas 423–423"
+          },
+          "deck_locator": "/30/notes"
+        },
+        "image": {
+          "path": "render/slide-31.png",
+          "sha256": "09d69f10a259147a463b3b08980518573871b331582c2116a9c0404e072a1abd"
+        },
+        "pdf_image": {
+          "path": "pdf-render/slide-31.png",
+          "sha256": "79e5c74f9a4a7447857715d4c644c1985a5b5998d4d1d6d08f97d65d6c898cc6"
+        },
+        "pdf_page": 31,
+        "pdf_media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "visible_lines_from_deck": [
+          "Precisão = acertos previstos / total previsto; revocação = acertos previstos / total esperado [Manning et al., 2008].",
+          "F1 = 2 × precisão × revocação / (precisão + revocação) [Manning et al., 2008].",
+          "Exemplo sintético: esperado {dimensão = 100 mm, material = PVC}; previsto {dimensão = 75 mm, material = PVC}.",
+          "Um acerto, um par indevido, um par ausente: precisão = revocação = F1 = 50%.",
+          "Na avaliação de atributos: calcular por descrição, depois tirar a média dos casos elegíveis."
+        ]
+      },
+      {
+        "id": 34,
+        "title": "Diagnóstico das decisões de roteamento",
+        "speech": {
+          "text": "Na configuração destacada, a classe teve F1 de 99,72%; os Hits de grupo funcional, documentação e componente foram 98,87%, 97,74% e 98,31%. O F1 da classe avalia a lista produzida e não deve ser chamado de acerto da primeira opção prevista. O Hit das etapas de roteamento verifica se ao menos um rótulo compatível permaneceu na saída. Esses resultados não formam uma sequência de percentuais cumulativos: métricas e conjuntos de saída têm significados próprios. O diagnóstico localiza etapas a examinar, sem garantir que uma etapa correta preserve todas as combinações necessárias.",
+          "sha256": "c8fe0494d31a5dd4abe51209414ef0a5bc3666ca6d7450aada8eba18d2ee5993",
+          "master_script": {
+            "path": "../planejamento/ROTEIRO-MESTRE.md",
+            "sha256": "9cf1ca2965d9ef680d451ffe10e2f8ad6d8b47aca75fcb604df40b89217ff972",
+            "locator": "linhas 465–465"
+          },
+          "deck_locator": "/33/notes"
+        },
+        "image": {
+          "path": "render/slide-34.png",
+          "sha256": "ecc378623f25764eeb8c200931c524a08dc8822b41065e09bd2c6d5c27fb594d"
+        },
+        "pdf_image": {
+          "path": "pdf-render/slide-34.png",
+          "sha256": "995fe8ec646f1ac3dba37f850967abf0fc3292a507f005f281c91439f462a256"
+        },
+        "pdf_page": 34,
+        "pdf_media_box": {
+          "x": 0,
+          "y": 0,
+          "width": 960,
+          "height": 540
+        },
+        "visible_lines_from_deck": [
+          "Gemini · k = 15 · n = 354.",
+          "Classe SINAPI: F1 = 99,72%.",
+          "Grupo funcional: Hit = 98,87%.",
+          "Documentação: Hit = 97,74%.",
+          "Componente: Hit = 98,31%.",
+          "Métricas de etapas, não um funil cumulativo homogêneo."
+        ]
+      }
+    ]
+  },
+  "inspection": {
+    "browser_images_opened_individually": [
+      1,
+      17,
+      19,
+      29,
+      31,
+      34
+    ],
+    "pdf_rasters_opened_individually": [
+      1,
+      17,
+      19
+    ],
+    "pdf_rasters29_31_34": "Hashes conferidos no inventário; não reabertos visualmente nesta frente.",
+    "rendering_checks_not_reissued": [
+      "T01",
+      "T02",
+      "T03",
+      "V01",
+      "V02",
+      "V03",
+      "V04",
+      "V05"
+    ],
+    "limited_visual_use": "Pixels usados para confirmar papéis, rótulos e relações dos reparos; não é revisão visual integral."
+  },
+  "judgments": [
+    {
+      "unit": "S001",
+      "criterion": "C03",
+      "status": "PASS",
+      "reason": "A relação de síntese tem agora três papéis visíveis e nomeados: Descrição → LLM + grafo → Serviços SINAPI. As duas setas se leem da entrada ao método combinado e à saída; o livro não fica mais com função indeterminada. A classificação como síntese não depende só do aria-label: os rótulos visíveis resolvem a ambiguidade anterior. O aria-label e o roteiro delimitam que não é o fluxo detalhado, e não se inventa etapa técnica ou predicado RDF.",
+      "na_condition": null,
+      "evidence": [
+        {
+          "path": "apresentacoes/eniac-html/validacao/render/slide-01.png",
+          "sha256": "3a99be3e4db89af90ffa2c6732cb1fe7a5b3a45aa18cf803a9ba1b2f438b2361",
+          "locator": "Motivo no quadrante inferior direito; três rótulos e duas setas"
+        },
+        {
+          "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-01.png",
+          "sha256": "8d1302d9ccb9dd2fae84681d9cd26be9475862396fa023baecdd8fb597ef43d5",
+          "locator": "Mesmo motivo na página 1 do PDF congelado"
+        },
+        {
+          "path": "apresentacoes/eniac-html/src/SlideView.tsx",
+          "sha256": "a4de93a5c9c7d10325ce55c4bd669716ef8d673cb677a0cbcf5d18aa57f787f2",
+          "locator": "linha 18: cover-motif; aria-label Síntese da tarefa, não o fluxo detalhado do método"
+        },
+        {
+          "path": "apresentacoes/eniac-html/validacao/cientifica/material-composto-v6.md",
+          "sha256": "e36182004d9705554465b77a5a561045c610952c2a01d1c1c7bf1e8663c35c31",
+          "locator": "Slide 001: Texto HTML/labels/fala"
+        },
+        {
+          "path": "artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d",
+          "locator": "linhas 70–71 e 94–106, entrada descrição e saída de serviços selecionados"
+        }
+      ],
+      "repair_of": "FAIL S001/C03 no parecer revisao-semantica-01-16-v1; parecer anterior preservado."
+    },
+    {
+      "unit": "S017",
+      "criterion": "C03",
+      "status": "PASS",
+      "reason": "A fala separa expressamente o que o artigo relata (classe single-label; até três opções nas etapas seguintes) do que o código atual permite (lista de classes conhecidas, sem truncamento à primeira), e declara que essa inspeção não certifica a configuração histórica. O código define lista em SinapiClassClassificationResult, filtra classes conhecidas/deduplica e transmite todas à escolha de grupos. As setas visuais são sequência de decisões condicionadas, com menus vindos do grafo, não axiomas RDF nem garantia de preservar todos os caminhos. A dependência 34 fala em F1 da lista, não top-1; 29 distingue protocolo relatado e controles reais.",
+      "na_condition": null,
+      "evidence": [
+        {
+          "path": "apresentacoes/eniac-html/validacao/render/slide-17.png",
+          "sha256": "76287b1734e98d816802fa63fe50451f4a41b1fb7a2ba445b50569b43af21f83",
+          "locator": "Três caixas de decisão, duas setas horizontais e três entradas de opções do grafo"
+        },
+        {
+          "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-17.png",
+          "sha256": "628f4245f529f31f3c466f3ff002cfbe824e1a4daaa23c75e3ede67db8401cc2",
+          "locator": "Página 17; mesmos papéis do esquema"
+        },
+        {
+          "path": "apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "9cf1ca2965d9ef680d451ffe10e2f8ad6d8b47aca75fcb604df40b89217ff972",
+          "locator": "linha 222: artigo versus implementação e limite de certificação histórica"
+        },
+        {
+          "path": "artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d",
+          "locator": "linha 98: Class Selection is single-label; linha 157: stage output sets até três labels"
+        },
+        {
+          "path": "src/chain_kg/pipeline.py",
+          "sha256": "0bae46d982ba579bdf60a548de5b9fd21dd7e6b890965095929f14f3fb0d16f8",
+          "locator": "474–477; 1072–1092; 1616–1667; 3098–3117"
+        },
+        {
+          "path": "src/evaluation_kg/evaluator.py",
+          "sha256": "f3f70757b1292190bc03bb7ad42a3dedfd9f3102ba113cf10092f01c09135a59",
+          "locator": "111–120, 218–245 e 605–610: lista completa versus top1 separado"
+        },
+        {
+          "path": "apresentacoes/eniac-html/validacao/cientifica/material-composto-v6.md",
+          "sha256": "e36182004d9705554465b77a5a561045c610952c2a01d1c1c7bf1e8663c35c31",
+          "locator": "Slides 029 e 034: falas e ressalvas localizadas"
+        }
+      ],
+      "historical_limit": "Não foi provado nesta rechecagem que a execução histórica impunha ou não single-label. O PASS recai sobre a distinção fiel e explicitamente limitada, não sobre a resolução histórica."
+    },
+    {
+      "unit": "S019",
+      "criterion": "C03",
+      "status": "PASS",
+      "reason": "A transformação nomeia descrição + amostra de opções → par estruturado, sem confundir a pequena amostra visual com todo o contexto recebido. A fala e a faixa inferior distinguem a instrução de usar vocabulário das combinações e a limpeza efetivamente inspecionada, que só descarta None, vazio e n/a nesse ponto. O código busca combinações por caderno/família, fornece o contexto ao prompt e não executa ali teste integral de pertencimento dos valores. O quadro não afirma validação perfeita nem acrescenta posição não sustentada. A conexão com 29 conserva a distinção entre instrução/protocolo e controles; a 31 admite par previsto incorreto e o trata como exemplo sintético de avaliação.",
+      "na_condition": null,
+      "evidence": [
+        {
+          "path": "apresentacoes/eniac-html/validacao/render/slide-19.png",
+          "sha256": "f08801ebcb7917ab533373897a01ff1fd2e648e088c1f54b03e13c8fcd323abe",
+          "locator": "Centro Amostra de opções; sinal + à esquerda, seta à direita e saída DIMENSAO_NOMINAL = 100 MM"
+        },
+        {
+          "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-19.png",
+          "sha256": "e8d20024693f02f3d64aa79f8ca887c0e145341fb70bfe3b0a0300aaed5f63be",
+          "locator": "Página 19 com amostra e ressalva legíveis"
+        },
+        {
+          "path": "apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "9cf1ca2965d9ef680d451ffe10e2f8ad6d8b47aca75fcb604df40b89217ff972",
+          "locator": "248: apenas uma amostra; intenção versus garantia"
+        },
+        {
+          "path": "src/chain_kg/pipeline.py",
+          "sha256": "0bae46d982ba579bdf60a548de5b9fd21dd7e6b890965095929f14f3fb0d16f8",
+          "locator": "788–820: instruções; 1886–1952: preparação/prompt; 3306–3309: limpeza"
+        },
+        {
+          "path": "src/chain_kg/graphdb_store.py",
+          "sha256": "439d645f6c7559005b26b7586d66953205227a97406669c180f09cff247ba0f1",
+          "locator": "441–516: combinações dos serviços dos componentes expandidos pela família"
+        },
+        {
+          "path": "apresentacoes/eniac-html/validacao/cientifica/material-composto-v6.md",
+          "sha256": "e36182004d9705554465b77a5a561045c610952c2a01d1c1c7bf1e8663c35c31",
+          "locator": "Slides 029 e 031: limites de controle e par sintético errado"
+        }
+      ],
+      "not_claimed": "Não certifica que o modelo obedece ao prompt, que a lista é exaustiva ou que todas as recepções têm o mesmo validador."
+    },
+    {
+      "unit": "S019",
+      "criterion": "C04",
+      "status": "PASS",
+      "reason": "Os números são dimensões nominais categorizadas com unidade MM, não frequências ou valores codificados pela área dos cartões. Os quatro valores mostrados existem no ramo: 40/50/75/100 MM, exemplificados pelos serviços 89711/89712/89713/89714 e seus recursos de valor. O código do par mantém 100 MM, sem conversão ou arredondamento. Há ainda 150 MM no contexto inspecionado; sua omissão é coerente com Amostra de opções na tela e apenas uma amostra, não o conjunto completo na fala. Não se alega que quatro opções constituem o universo ou um denominador de desempenho.",
+      "na_condition": null,
+      "evidence": [
+        {
+          "path": "apresentacoes/eniac-html/validacao/render/slide-19.png",
+          "sha256": "f08801ebcb7917ab533373897a01ff1fd2e648e088c1f54b03e13c8fcd323abe",
+          "locator": "40 MM, 50 MM, 75 MM, 100 MM e saída 100 MM; disposição sem eixo ou escala quantitativa"
+        },
+        {
+          "path": "apresentacoes/eniac-html/validacao/cientifica/material-composto-v6.md",
+          "sha256": "e36182004d9705554465b77a5a561045c610952c2a01d1c1c7bf1e8663c35c31",
+          "locator": "Slide 019, texto HTML e fala da amostra"
+        },
+        {
+          "path": "src/sinapi_graphdb/data/sinapi_kg.jsonld",
+          "sha256": "98fb99ac47c3b3935163a4d72f9996bd85f9e2763acbb5c1a9fa3258d594e964",
+          "locator": "Família COMP_NORM_TUBO no caderno de esgoto; testemunhos no campo branch_option_probe"
+        },
+        {
+          "path": "artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d",
+          "locator": "linha 102: exemplo DIMENSAO_NOMINAL=100 MM"
+        }
+      ],
+      "scope_limit": "Somente valores/unidade/escopo da amostra da tela 19. Não reconta nem aprova os quantitativos do grafo na tela 15."
+    }
+  ],
+  "summary": {
+    "total_pairs": 4,
+    "PASS": 4,
+    "FAIL": 0,
+    "UNKNOWN": 0,
+    "NA": 0,
+    "interpretation": "Somente esses quatro pares e suas conexões específicas na versão congelada."
+  },
+  "diagram_inventory": {
+    "S001": {
+      "nodes": [
+        "Descrição (documento)",
+        "LLM + grafo (motivo de grafo)",
+        "Serviços SINAPI (livro)"
+      ],
+      "edges": [
+        {
+          "from": "Descrição",
+          "to": "LLM + grafo",
+          "role": "entrada da tarefa ao método combinado"
+        },
+        {
+          "from": "LLM + grafo",
+          "to": "Serviços SINAPI",
+          "role": "saída de vinculação, síntese"
+        }
+      ],
+      "is_RDF": false,
+      "is_detailed_pipeline": false,
+      "aria_label": "Síntese da tarefa, não o fluxo detalhado do método"
+    },
+    "S017": {
+      "decision_nodes": [
+        "Classe/INHI",
+        "Grupo funcional/Contexto de esgoto",
+        "Documentação/Tubos e conexões"
+      ],
+      "option_sources": 3,
+      "horizontal_edges": [
+        [
+          "Classe",
+          "Grupo funcional"
+        ],
+        [
+          "Grupo funcional",
+          "Documentação"
+        ]
+      ],
+      "vertical_edges": "Fonte de opções do grafo para cada uma das três decisões.",
+      "edge_semantics": "Sequência/condicionamento operacional, não três predicados RDF nem garantia de único resultado."
+    },
+    "S019": {
+      "nodes": [
+        "Descrição: tubo PVC para esgoto, 100 mm",
+        "Amostra de opções: 40/50/75/100 MM",
+        "Par estruturado: DIMENSAO_NOMINAL=100 MM"
+      ],
+      "relations": [
+        "Descrição + contexto de opções como entradas combinadas",
+        "Seta das entradas ao par selecionado"
+      ],
+      "restrictions": "Instrução de seleção contextual não equivale a teste universal de vocabulário."
+    }
+  },
+  "dependencies": [
+    {
+      "from": "S017",
+      "to": "S029",
+      "relation": "Mesmos campos de decisão e protocolo; opções do prompt não se tornam validação universal.",
+      "observation": "Fala 29 mantém saídas estruturadas condicionais e diferencia pós-controles; não transforma código atual em certificação histórica.",
+      "locator": "master linha 395; material composto Slide 029"
+    },
+    {
+      "from": "S019",
+      "to": "S029",
+      "relation": "Seleção de atributos versus normalização de comparação.",
+      "observation": "A distinção da tela 19 continua compatível com 100 MM/100MM na normalização do avaliador e com as fronteiras de recepção descritas em 29; normalizar para comparar não prova conferir todo o vocabulário na extração.",
+      "locator": "master linhas 248 e 395"
+    },
+    {
+      "from": "S019",
+      "to": "S031",
+      "relation": "Da produção de pares à avaliação de pares.",
+      "observation": "O par DIMENSAO_NOMINAL=100 MM é seguido por um exemplo explicitamente sintético que usa 75 mm como valor incorreto. Não o apresenta como uma segunda saída real do 0523, nem como garantia de acerto.",
+      "locator": "master linhas 248 e 423; browser31 inspecionado"
+    },
+    {
+      "from": "S017",
+      "to": "S034",
+      "relation": "Saída de classes listada versus métrica usada.",
+      "observation": "F1 da classe é descrito como avaliação da lista produzida; o código distingue _pred_sinapi_class_codes de _pred_sinapi_class_top1. A tela não o chama de acerto da primeira opção e não representa os Hits como funil cumulativo.",
+      "locator": "master linha 465; evaluator111–120/605–610; browser34 inspecionado",
+      "limit": "Não houve nova recontagem dos percentuais da tabela34 nesta frente; o exame é da interpretação dependente."
+    }
+  ],
+  "branch_option_probe": {
+    "source": "src/sinapi_graphdb/data/sinapi_kg.jsonld",
+    "sha256": "98fb99ac47c3b3935163a4d72f9996bd85f9e2763acbb5c1a9fa3258d594e964",
+    "normalized_uris": [
+      "https://example.org/sinapi-kg/resource/normalized_component/INHI/SINAPI_CT_INSTALACOES_PREDIAIS_DE_ESGOTO_TUBOS_E_CONEXOES/COMP_NORM_TUBO"
+    ],
+    "sample_displayed": [
+      "40 MM",
+      "50 MM",
+      "75 MM",
+      "100 MM"
+    ],
+    "all_displayed_supported": true,
+    "branch_nominal_dimension_labels": [
+      "100 MM",
+      "150 MM",
+      "40 MM",
+      "50 MM",
+      "75 MM"
+    ],
+    "witnesses": {
+      "40 MM": {
+        "service_uri": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_INSTALACOES_PREDIAIS_DE_ESGOTO_TUBOS_E_CONEXOES/89711",
+        "codigo": [
+          "89711"
+        ],
+        "value_uri": "https://example.org/sinapi-kg/resource/valor/DIMENSAO_NOMINAL/40_MM"
+      },
+      "50 MM": {
+        "service_uri": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_INSTALACOES_PREDIAIS_DE_ESGOTO_TUBOS_E_CONEXOES/89712",
+        "codigo": [
+          "89712"
+        ],
+        "value_uri": "https://example.org/sinapi-kg/resource/valor/DIMENSAO_NOMINAL/50_MM"
+      },
+      "75 MM": {
+        "service_uri": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_INSTALACOES_PREDIAIS_DE_ESGOTO_TUBOS_E_CONEXOES/89713",
+        "codigo": [
+          "89713"
+        ],
+        "value_uri": "https://example.org/sinapi-kg/resource/valor/DIMENSAO_NOMINAL/75_MM"
+      },
+      "100 MM": {
+        "service_uri": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_INSTALACOES_PREDIAIS_DE_ESGOTO_TUBOS_E_CONEXOES/89714",
+        "codigo": [
+          "89714"
+        ],
+        "value_uri": "https://example.org/sinapi-kg/resource/valor/DIMENSAO_NOMINAL/100_MM"
+      }
+    },
+    "command_executed": ".venv/bin/python - <<'PY'\nimport json,hashlib\nfrom pathlib import Path\np=Path('src/sinapi_graphdb/data/sinapi_kg.jsonld');raw=p.read_bytes();nodes=json.loads(raw);idx={n['@id']:n for n in nodes};KG='https://example.org/sinapi-kg/ontology/';RDFS='http://www.w3.org/2000/01/rdf-schema#';caderno='SINAPI_CT_INSTALACOES_PREDIAIS_DE_ESGOTO_TUBOS_E_CONEXOES'\ndef terms(n,p):return [v.get('@id',v.get('@value'))for v in n.get(p,[])]\nnorm=[n['@id']for n in nodes if KG+'NormalizedComponent'in terms(n,'http://www.w3.org/1999/02/22-rdf-syntax-ns#type')and'TUBO'in terms(n,RDFS+'label')and any(caderno in v for v in terms(n,KG+'pertenceAoCaderno'))]\norig=[n['@id']for n in nodes if any(v in norm for v in terms(n,KG+'normalizadoComo'))]\noptions={}\nfor n in nodes:\n if not any(v in orig for v in terms(n,KG+'COMPONENTE')):continue\n for v in terms(n,KG+'DIMENSAO_NOMINAL'):\n  for label in terms(idx[v],RDFS+'label'):\n   options.setdefault(label,{'service_uri':n['@id'],'codigo':terms(n,KG+'codigoSinapi'),'value_uri':v})\nprint(json.dumps({'source':str(p),'sha256':hashlib.sha256(raw).hexdigest(),'normalized_uris':norm,'sample_displayed':['40 MM','50 MM','75 MM','100 MM'],'all_displayed_supported':all(v in options for v in ['40 MM','50 MM','75 MM','100 MM']),'branch_nominal_dimension_labels':sorted(options),'witnesses':{v:options[v]for v in ['40 MM','50 MM','75 MM','100 MM']if v in options}},ensure_ascii=False))\nPY",
+    "exit_code": 0,
+    "scope": "Somente membros da família TUBO do caderno mostrado; não é novo censo de quantitativos globais.",
+    "discarded_probe": "Uma primeira leitura procurou @type; o formato preservado usa a propriedade expandida rdf:type. O probe foi corrigido e os resultados vazios preliminares não foram usados como julgamento."
+  },
+  "sources": [
+    {
+      "path": "apresentacoes/eniac-html/validacao/exportacao-draft.pdf",
+      "sha256": "bd95efaa3ba019b286b6354d3090a5448309a8f4e01607906e38b1ccea34ae88"
+    },
+    {
+      "path": "apresentacoes/eniac-html/validacao/cientifica/material-composto-v6.md",
+      "sha256": "e36182004d9705554465b77a5a561045c610952c2a01d1c1c7bf1e8663c35c31"
+    },
+    {
+      "path": "apresentacoes/eniac-html/validacao/cientifica/extracao-material-v6.json",
+      "sha256": "df3ed3b1c58d7a5fa1f9519ba7dbd4d4375b1224c4ba4f57829c4d530b22c9b1"
+    },
+    {
+      "path": "apresentacoes/eniac-html/validacao/slides-inventory-v4.json",
+      "sha256": "12e486092d04465250b6378bc10681d92827b2d0ff1a51e6f0c692aaac4089fc"
+    },
+    {
+      "path": "apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+      "sha256": "9cf1ca2965d9ef680d451ffe10e2f8ad6d8b47aca75fcb604df40b89217ff972"
+    },
+    {
+      "path": "apresentacoes/eniac-html/src/SlideView.tsx",
+      "sha256": "a4de93a5c9c7d10325ce55c4bd669716ef8d673cb677a0cbcf5d18aa57f787f2"
+    },
+    {
+      "path": "apresentacoes/eniac-html/src/SlideBody.tsx",
+      "sha256": "75b6312f23fa62e3081587794bb83d61b6dde44204417ae4df07856aac1cedcf"
+    },
+    {
+      "path": "apresentacoes/eniac-html/src/content/deck.json",
+      "sha256": "aa7a00998e8d35db8262704db0706257c047ecd3d071a947d8c06575f4ac092e"
+    },
+    {
+      "path": "src/chain_kg/pipeline.py",
+      "sha256": "0bae46d982ba579bdf60a548de5b9fd21dd7e6b890965095929f14f3fb0d16f8"
+    },
+    {
+      "path": "src/chain_kg/graphdb_store.py",
+      "sha256": "439d645f6c7559005b26b7586d66953205227a97406669c180f09cff247ba0f1"
+    },
+    {
+      "path": "src/evaluation_kg/evaluator.py",
+      "sha256": "f3f70757b1292190bc03bb7ad42a3dedfd9f3102ba113cf10092f01c09135a59"
+    },
+    {
+      "path": "src/sinapi_graphdb/data/sinapi_kg.jsonld",
+      "sha256": "98fb99ac47c3b3935163a4d72f9996bd85f9e2763acbb5c1a9fa3258d594e964"
+    },
+    {
+      "path": "artefatos-artigo/template-latex/sbc-template.tex",
+      "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+    },
+    {
+      "path": "perfil-escrita.json",
+      "sha256": "115e7ff7e58d6cd0eed4578bdc927176d3d340bfca70e80b40c7f1ead89e700d"
+    },
+    {
+      "path": ".agents/skills/create-html-slides/references/review-criteria.json",
+      "sha256": "7bd23eed9972cd2f6ea601a49b005474aee532562fafef6e222c04194a3bafac"
+    },
+    {
+      "path": ".agents/skills/write-scientific-text/references/criteria.json",
+      "sha256": "516a705a154bd207268f16d67149109cdd23bd9a7a0ff23c1243662d70f6f856"
+    },
+    {
+      "path": "apresentacoes/eniac-html/planejamento/revisao-semantica-01-16-v1.json",
+      "sha256": "f955039f714acd181f1029d3c51c1e86e54d5c36cff524b1645f47aa7217ef33"
+    },
+    {
+      "path": "apresentacoes/eniac-html/planejamento/reconciliacao-quantitativos-grafo-v1.json",
+      "sha256": "e729f55f1ec357caad1f137ddf767b07364b875881cd814362b940483489a34e"
+    },
+    {
+      "path": "apresentacoes/eniac-html/validacao/render/slide-01.png",
+      "sha256": "3a99be3e4db89af90ffa2c6732cb1fe7a5b3a45aa18cf803a9ba1b2f438b2361"
+    },
+    {
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-01.png",
+      "sha256": "8d1302d9ccb9dd2fae84681d9cd26be9475862396fa023baecdd8fb597ef43d5"
+    },
+    {
+      "path": "apresentacoes/eniac-html/validacao/render/slide-17.png",
+      "sha256": "76287b1734e98d816802fa63fe50451f4a41b1fb7a2ba445b50569b43af21f83"
+    },
+    {
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-17.png",
+      "sha256": "628f4245f529f31f3c466f3ff002cfbe824e1a4daaa23c75e3ede67db8401cc2"
+    },
+    {
+      "path": "apresentacoes/eniac-html/validacao/render/slide-19.png",
+      "sha256": "f08801ebcb7917ab533373897a01ff1fd2e648e088c1f54b03e13c8fcd323abe"
+    },
+    {
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-19.png",
+      "sha256": "e8d20024693f02f3d64aa79f8ca887c0e145341fb70bfe3b0a0300aaed5f63be"
+    },
+    {
+      "path": "apresentacoes/eniac-html/validacao/render/slide-29.png",
+      "sha256": "b825cb7aec38369f2bd9f6469aba2eebe03c772ef51330118ad52178d8fb2aa0"
+    },
+    {
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-29.png",
+      "sha256": "cb1971cb0390013032f7f40102ea463ad8c8e1ee519d8ad9a2b91a2f57090842"
+    },
+    {
+      "path": "apresentacoes/eniac-html/validacao/render/slide-31.png",
+      "sha256": "09d69f10a259147a463b3b08980518573871b331582c2116a9c0404e072a1abd"
+    },
+    {
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-31.png",
+      "sha256": "79e5c74f9a4a7447857715d4c644c1985a5b5998d4d1d6d08f97d65d6c898cc6"
+    },
+    {
+      "path": "apresentacoes/eniac-html/validacao/render/slide-34.png",
+      "sha256": "ecc378623f25764eeb8c200931c524a08dc8822b41065e09bd2c6d5c27fb594d"
+    },
+    {
+      "path": "apresentacoes/eniac-html/validacao/pdf-render/slide-34.png",
+      "sha256": "995fe8ec646f1ac3dba37f850967abf0fc3292a507f005f281c91439f462a256"
+    }
+  ],
+  "prior_reports_preserved": [
+    {
+      "path": "apresentacoes/eniac-html/planejamento/revisao-semantica-01-16-v1.json",
+      "sha256": "f955039f714acd181f1029d3c51c1e86e54d5c36cff524b1645f47aa7217ef33"
+    },
+    {
+      "path": "apresentacoes/eniac-html/planejamento/reconciliacao-quantitativos-grafo-v1.json",
+      "sha256": "e729f55f1ec357caad1f137ddf767b07364b875881cd814362b940483489a34e"
+    }
+  ],
+  "limits": [
+    "S015/C04 e origem histórica dos totais133/1227 permanecem em parecer separado, sem reabertura ou promoção automática.",
+    "Não certifica configuração experimental histórica single-label/multiclasses; certifica somente a distinção honesta no texto atual.",
+    "Não aprova C01/F21 ou a prosa integral por consequência destes quatro critérios.",
+    "Não aprova todas as telas ou todas as páginas PDF; não reexecuta build/export/testes.",
+    "Não é revisão bibliográfica, validação do gold, revisão por pares nem garantia de ausência de crítica."
+  ],
+  "workflow": {
+    "contract": "DONE",
+    "received_material": "Quatro hashes pedidos conferidos; imagens/falas atuais lidas.",
+    "initial_and_final_local_review": "DONE para os quatro pares explícitos.",
+    "source_search": "Limitada a fontes acessíveis e código real já em escopo, sem nova busca de quantitativos.",
+    "global_gate": "NOT_RUN_NOT_CLAIMED"
+  },
+  "no_changes": {
+    "production": true,
+    "canonical": true,
+    "data": true,
+    "article": true,
+    "git": true
+  }
+}

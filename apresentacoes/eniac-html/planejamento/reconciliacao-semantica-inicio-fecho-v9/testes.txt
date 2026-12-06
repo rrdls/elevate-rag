@@ -1,0 +1,58 @@
+TAP version 13
+# Subtest: 54 pares, 33 correspondências e 21 novos exames; fontes atuais íntegras
+ok 1 - 54 pares, 33 correspondências e 21 novos exames; fontes atuais íntegras
+  ---
+  duration_ms: 144.734144
+  type: 'test'
+  ...
+# Subtest: pendência 15 não pode desaparecer, virar PASS ou NA
+ok 2 - pendência 15 não pode desaparecer, virar PASS ou NA
+  ---
+  duration_ms: 6.773873
+  type: 'test'
+  ...
+# Subtest: omissão, duplicação, troca de slide e critério fora do escopo bloqueiam
+ok 3 - omissão, duplicação, troca de slide e critério fora do escopo bloqueiam
+  ---
+  duration_ms: 2.068057
+  type: 'test'
+  ...
+# Subtest: os 21 novos juízos não são promoção automática ou motivo genérico
+ok 4 - os 21 novos juízos não são promoção automática ou motivo genérico
+  ---
+  duration_ms: 1.73148
+  type: 'test'
+  ...
+# Subtest: alteração de conteúdo estável, fala ou seta exige novo exame
+ok 5 - alteração de conteúdo estável, fala ou seta exige novo exame
+  ---
+  duration_ms: 4.730186
+  type: 'test'
+  ...
+# Subtest: NA literal e evidências são obrigatórios, inclusive na tela institucional
+ok 6 - NA literal e evidências são obrigatórios, inclusive na tela institucional
+  ---
+  duration_ms: 1.630107
+  type: 'test'
+  ...
+# Subtest: capas atuais iguais por bytes nas duas mídias; QR conserva vínculo primário
+ok 7 - capas atuais iguais por bytes nas duas mídias; QR conserva vínculo primário
+  ---
+  duration_ms: 0.734002
+  type: 'test'
+  ...
+# Subtest: aplicação preserva literalmente 503 objetos, não aprova C01/deck e conserva UNKNOWN informado
+ok 8 - aplicação preserva literalmente 503 objetos, não aprova C01/deck e conserva UNKNOWN informado
+  ---
+  duration_ms: 348.618807
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 840.742041

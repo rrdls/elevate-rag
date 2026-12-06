@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prévias de exemplos do KG — sem alteração dos slides</title>
+  <style>
+    @font-face { font-family: Inter; src: url('../assets/InterVariable.woff2') format('woff2'); font-display: swap; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f8fafc; color: #0f172a; font: 17px/1.55 Inter, sans-serif; }
+    main { max-width: 1320px; margin: auto; padding: 36px 24px 72px; }
+    h1 { line-height: 1.15; font-size: clamp(28px, 4vw, 44px); margin: 12px 0 18px; }
+    h2 { margin: 0 0 10px; font-size: 26px; }
+    .tag { color: #0f766e; font-size: 14px; font-weight: 700; letter-spacing: .08em; }
+    .notice { padding: 18px 22px; background: #e7f1f1; border-left: 4px solid #0f766e; border-radius: 8px; }
+    nav { display: flex; flex-wrap: wrap; gap: 12px; margin: 24px 0 32px; }
+    a { color: #0f766e; text-underline-offset: 3px; }
+    nav a { border: 1px solid #cbd5e1; border-radius: 8px; padding: 9px 15px; background: white; text-decoration: none; }
+    section { margin-top: 32px; padding: 24px; border: 1px solid #cbd5e1; border-radius: 16px; background: white; scroll-margin-top: 20px; }
+    figure { margin: 16px 0; }
+    img { display: block; width: 100%; height: auto; border-radius: 8px; }
+    .meta { color: #475569; margin: 8px 0; }
+    .keys { font-size: 14px; color: #475569; overflow-wrap: anywhere; }
+    footer { margin-top: 28px; color: #475569; font-size: 14px; }
+    @media (max-width: 600px) { main { padding: 24px 12px; } section { padding: 14px; } }
+  </style>
+</head>
+<body>
+<main>
+  <span class="tag">EXPLORAÇÃO VISUAL · 3 OPÇÕES</span>
+  <h1>Qual exemplo fica mais fácil de entender?</h1>
+  <p class="notice">Galeria das prévias de escolha. A torneira com setas foi aprovada para a apresentação; cuba e caixa elétrica permanecem alternativas não aplicadas. As imagens foram geradas por IA, são esquemáticas e não representam produtos comerciais específicos.</p>
+  <nav aria-label="Opções"><a href="#torneira">01 · Torneira</a><a href="#cuba">02 · Cuba e sifão</a><a href="#eletrica">03 · Caixa elétrica</a></nav>
+  <section id="torneira">
+    <h2>01 · Torneira de lavatório</h2>
+    <p class="meta">Quatro atributos do exemplo 100854: acabamento cromado, instalação de mesa, uso em lavatório e acionamento por sensor de presença. Alternativas ilustradas: 106779 e 106778.</p>
+    <figure><a href="01-torneira-v2-setas.png"><img src="01-torneira-v2-setas.png" width="1672" height="941" alt="Prévia atualizada: setas curvas apontam para o sensor de presença, o botão de pressão e a alavanca das três torneiras"></a></figure>
+    <p class="meta">Versão v2 aprovada: chamadas com setas curvas, seguindo a estratégia visual da cuba. <a href="01-torneira.png">Ver imagem anterior</a> · <a href="prompt-torneira-v2.json">Prompt do ajuste</a> · <a href="PLANO-TROCA-TORNEIRA.md">Plano da troca</a>. A ilustração é reutilizada nos slides, com tabelas e legendas em HTML.</p>
+    <p class="keys">Chaves do KG: ACABAMENTO · INSTALACAO · TIPO · ACIONAMENTO. O registro 106778 também possui APLICACAO = PCD, além das quatro chaves mostradas. Fonte local: CAIXA, Louças e metais, AF_02/2026, páginas 176, 230 e 256.</p>
+  </section>
+  <section id="cuba">
+    <h2>02 · Cuba de pia com sifão</h2>
+    <p class="meta">Quatro atributos do exemplo 86935: cuba, aço inox, válvula metálica e sifão flexível em PVC. Alternativas ilustradas: 86936 e 86938. A bancada é apenas contexto visual, não um componente adicional atribuído ao serviço.</p>
+    <figure><a href="02-cuba-sifao.png"><img src="02-cuba-sifao.png" width="1672" height="941" alt="Cuba de aço inox com sifão flexível comparada a cuba com sifão metálico e cuba de louça"></a></figure>
+    <p class="keys">Chaves do KG: TIPO · MATERIAL · ACESSORIO · SUBTIPO. Neste ramo, ACESSORIO identifica a válvula e SUBTIPO identifica o sifão; não são novas chaves inventadas. Fonte local: CAIXA, Louças e metais, AF_02/2026, páginas 124, 126 e 130.</p>
+  </section>
+  <section id="eletrica">
+    <h2>03 · Caixa elétrica de parede</h2>
+    <p class="meta">Quatro atributos do exemplo 91940: formato retangular 4 × 2 polegadas, PVC, altura média de 1,30 m e fixação com argamassa. Alternativas ilustradas: 91943, quadrada 4 × 4; e 92868, metálica 4 × 2. A cor do PVC é ilustrativa.</p>
+    <figure><a href="03-caixa-eletrica.png"><img src="03-caixa-eletrica.png" width="1672" height="941" alt="Caixa elétrica retangular de PVC comparada a caixa quadrada de PVC e caixa retangular metálica"></a></figure>
+    <p class="keys">Chaves do KG: FORMATO · MATERIAL · ALTURA_DE_INSTALACAO · TIPO_DE_FIXACAO. Os três serviços têm a mesma altura média e fixação com argamassa; não incluem a tomada ou o interruptor. Fonte local: CAIXA, Instalações elétricas — eletrodutos embutidos, cabos, caixas, tomadas e interruptores, AF_03/2023, páginas 203, 209 e 399.</p>
+  </section>
+  <footer>Prévias consultadas no KG local do projeto; torneira aprovada, demais opções preservadas para comparação. <a href="evidencias-kg.json">Registros e atributos consultados</a> · <a href="prompts.json">Prompts das imagens</a>. Clique em qualquer imagem para abrir o PNG original.</footer>
+</main>
+</body>
+</html>

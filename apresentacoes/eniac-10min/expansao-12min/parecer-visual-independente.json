@@ -1,0 +1,1135 @@
+{
+  "schema_version": 1,
+  "reviewer": {
+    "id": "/root/conferir_numeros_eniac",
+    "kind": "agent",
+    "independent": true,
+    "independence_limit": "Revisor distinto de quem produziu as novas telas. Já conferiu fontes dos estudos selecionados; não representa revisão por pares ou aprovação institucional."
+  },
+  "reviewed_at_utc": "2026-10-17 20:06:57 UTC",
+  "scope": {
+    "operation": "Auditoria visual/científica localizada",
+    "slides": [
+      4,
+      5
+    ],
+    "context_slides": [
+      3,
+      6
+    ],
+    "connections": [
+      "3→4",
+      "4→5",
+      "5→6"
+    ],
+    "scientific_criteria": [
+      "O01",
+      "O02",
+      "O03",
+      "O04",
+      "O05",
+      "O06",
+      "O07"
+    ],
+    "excluded": [
+      "Gate integral da prosa ou dos objetos",
+      "Revisão dos 1042pares do registro textual",
+      "Comparação de desempenho entre estudos",
+      "Novas métricas ou experimentos",
+      "Browser e exportações",
+      "Edição de imagens, falas, plano, aplicativo ou registro canônico"
+    ]
+  },
+  "document": {
+    "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/NOVAS-TELAS.md",
+    "sha256": "bcb6828fd8709101e08c80d32982a02671c91b3b99400961155f297a164d23b3"
+  },
+  "planning": {
+    "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/PLANEJAMENTO-12MIN.md",
+    "sha256": "61df0925d3315e1289c9e95969b51c5015a65b608b2c1dc775005f59a87a6c0a"
+  },
+  "native_snapshot": {
+    "projectId": "20261015231124-eniac-sinapi-vers-o-replanejada-h53x",
+    "page_count": 13,
+    "snapshot_sha256": "b3e5bd66f017ebd252ca6781b0a7b5b81e284f8baf6059a75f796b19c12cef83"
+  },
+  "observed_images": [
+    {
+      "index": 3,
+      "path": "/home/rrdls/codex-slides-eniac-piloto/data/projects/20261015231124-eniac-sinapi-vers-o-replanejada-h53x/03.png",
+      "sha256": "204f46b80e521da4e825a152a37a50c42dbd4738ba3c67b8d1f4578d071b2890",
+      "title": "O mesmo tubo, condições diferentes",
+      "description_sha256": "96a1b1acd16faacf5d08a79b692bd2b86945e44c7dd5ea4a225ec0ef7d7439c5",
+      "notes_sha256": "773dfd62b9d3f0e99d2bc5b1163342fad2ece3d0829985abd99f5856d9244f6c",
+      "status": "rendered",
+      "opened_with": "view_image",
+      "basis": "Pixels reais abertos individualmente, não aprovação por description ou status rendered."
+    },
+    {
+      "index": 4,
+      "path": "/home/rrdls/codex-slides-eniac-piloto/data/projects/20261015231124-eniac-sinapi-vers-o-replanejada-h53x/04.png",
+      "sha256": "74f2017c69cbb3d04e3cd00a0b9c25e300805109bed7cf8fa5a43a89d67b3706",
+      "title": "Textos de custos: classificar e estruturar",
+      "description_sha256": "fc1f170497015f0a1f81d959a6df80bb121f86e6989c8ba0e886867f9b7e3ab7",
+      "notes_sha256": "76ac7d3ae09c8d7b155c127753963ff1f291d9d5e7eaa0265af4050b22124510",
+      "status": "rendered",
+      "opened_with": "view_image",
+      "basis": "Pixels reais abertos individualmente, não aprovação por description ou status rendered."
+    },
+    {
+      "index": 5,
+      "path": "/home/rrdls/codex-slides-eniac-piloto/data/projects/20261015231124-eniac-sinapi-vers-o-replanejada-h53x/05.png",
+      "sha256": "38d4ee4b4fc7aec97db867f8df6ec33c9acd039ca6fcbfde15dc63cd4908f560",
+      "title": "Grafos com modelos de linguagem: qual tarefa?",
+      "description_sha256": "b302ba89e8aff9d853472650ebd55886085f4ae8260ce2dd2f658d42c8be9347",
+      "notes_sha256": "d1f78fbbe932ccbdda809ffa78a49e22b88b57b25cd8afffde6d2a5e8b8f6c6a",
+      "status": "rendered",
+      "opened_with": "view_image",
+      "basis": "Pixels reais abertos individualmente, não aprovação por description ou status rendered."
+    },
+    {
+      "index": 6,
+      "path": "/home/rrdls/codex-slides-eniac-piloto/data/projects/20261015231124-eniac-sinapi-vers-o-replanejada-h53x/06.png",
+      "sha256": "2ef5fcfc318049de5118a9c7e6dcaa96511246ae0c24d870164de662a2c09162",
+      "title": "A ontologia organiza o que será consultado",
+      "description_sha256": "3dbd319b1be5e764f87aede6e95ab2d01a373b08a8e795ce32d3b2f9b9902718",
+      "notes_sha256": "1a2482a912f6aa798458eb906f53494d8808b75f59755d4641a8bd6e59b0dad8",
+      "status": "rendered",
+      "opened_with": "view_image",
+      "basis": "Pixels reais abertos individualmente, não aprovação por description ou status rendered."
+    }
+  ],
+  "decision": {
+    "status": "NO_MATERIAL_DEFECT_IDENTIFIED_IN_OBSERVED_SCOPE",
+    "reason": "Nas imagens identificadas, os seis macroobjetos são legíveis, conservam as sínteses textuais e estão explicitamente delimitados como autorais. As três conexões são reconstruíveis. Isso não é gate científico global, certificado de fidelidade integral dos estudos ou verificação em Browser/projetor.",
+    "required_repairs": []
+  },
+  "sources": [
+    {
+      "id": "RV-S01",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/NOVAS-TELAS.md",
+      "sha256": "bcb6828fd8709101e08c80d32982a02671c91b3b99400961155f297a164d23b3",
+      "role": "original",
+      "extent": "Trechos pertinentes lidos diretamente"
+    },
+    {
+      "id": "RV-S02",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/PLANEJAMENTO-12MIN.md",
+      "sha256": "61df0925d3315e1289c9e95969b51c5015a65b608b2c1dc775005f59a87a6c0a",
+      "role": "original",
+      "extent": "Trechos pertinentes lidos diretamente"
+    },
+    {
+      "id": "RV-S03",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/OBJETOS-NOVOS.md",
+      "sha256": "4484023ac31ca879d6e381476e144ca65161bfaccf20d4cfdfd25f7d01a45a56",
+      "role": "rendered",
+      "extent": "Trechos pertinentes lidos diretamente"
+    },
+    {
+      "id": "RV-S04",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/consultas-fontes-texto.json",
+      "sha256": "8b3a16fe22d7852ee559080d9bfd820cb1871aa3a8d699bebf802313d310d64c",
+      "role": "metadata",
+      "extent": "Trechos pertinentes lidos diretamente"
+    },
+    {
+      "id": "RV-S05",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/trecho-boscariol-grafo.txt",
+      "sha256": "90830e1751a451c9ae5ad8d7819441ce030b7fd9737d7043575f246965f67794",
+      "role": "evidence",
+      "extent": "Trecho do corpo primário Boscariol, p. 4 do PDF, com proveniência declarada"
+    },
+    {
+      "id": "RV-S06",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/fonte-ec32025_370.txt",
+      "sha256": "8281eb89b6102510511aadd4ad103d846daa02361930cb3bc27b26dea1eac3c3",
+      "role": "evidence",
+      "extent": "Página institucional EC3: identificação, resumo e acesso ao original, não texto integral do PDF"
+    },
+    {
+      "id": "RV-S07",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/fonte-ec32025_454.txt",
+      "sha256": "292bd0a1da8a150a9d79a65431ba795fa3f2b0f1e7aedbe1b6d6794ed4be231b",
+      "role": "evidence",
+      "extent": "Página institucional EC3: identificação, resumo e acesso ao original, não texto integral do PDF"
+    },
+    {
+      "id": "RV-S08",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/fonte-ec32024_286.txt",
+      "sha256": "2c10e70ab8c25174d2abeb2d74955afb65c813b475b20ec25bf5b399c0b5056a",
+      "role": "evidence",
+      "extent": "Página institucional EC3: identificação, resumo e acesso ao original, não texto integral do PDF"
+    },
+    {
+      "id": "RV-S09",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/fonte-ec32025_366.txt",
+      "sha256": "5a5725607f587fbe212ed7e1afd9ab0cb05ecce243abef138e8196e3b4d1b9f4",
+      "role": "evidence",
+      "extent": "Página institucional EC3: identificação, resumo e acesso ao original, não texto integral do PDF"
+    },
+    {
+      "id": "RV-S10",
+      "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+      "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d",
+      "role": "evidence",
+      "extent": "Trechos pertinentes lidos diretamente"
+    },
+    {
+      "id": "RV-S11",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/pipeline.py",
+      "sha256": "0bae46d982ba579bdf60a548de5b9fd21dd7e6b890965095929f14f3fb0d16f8",
+      "role": "evidence",
+      "extent": "Somente funções pertinentes ao percurso descrição/decisões/consulta/candidatos/códigos, sem executar código"
+    },
+    {
+      "id": "RV-S12",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/graphdb_store.py",
+      "sha256": "439d645f6c7559005b26b7586d66953205227a97406669c180f09cff247ba0f1",
+      "role": "evidence",
+      "extent": "Somente funções pertinentes ao percurso descrição/decisões/consulta/candidatos/códigos, sem executar código"
+    }
+  ],
+  "source_limits": [
+    {
+      "id": "GATTO2025",
+      "citation_visible": "[Gatto et al., 2025]",
+      "primary_url": "https://ec-3.org/publication/ec32025_370/",
+      "pdf_url": "https://ec-3.org/wp-content/uploads/2025/10/EC32025_370.pdf",
+      "body_consulted": "PDF pp. 3–4, metodologia/Figura1, lido visualmente por renderização em memória na conferência das fontes; extração textual tinha defeito de codificação.",
+      "support": [
+        {
+          "source": "RV-S06",
+          "quote": "three-level hierarchical taxonomy",
+          "locator": "Resumo institucional, descrição da saída de classificação"
+        },
+        {
+          "source": "RV-S06",
+          "quote": "extracts relevant information",
+          "locator": "Mesmo parágrafo, saída de extração"
+        }
+      ],
+      "limit": "A árvore e os campos novos são síntese autoral. Não reproduzem categorias, quantidades de amostras, dados ou registros experimentais de Gatto."
+    },
+    {
+      "id": "SOUSA2025",
+      "citation_visible": "[Sousa et al., 2025]",
+      "primary_url": "https://ec-3.org/publication/ec32025_454/",
+      "pdf_url": "https://ec-3.org/wp-content/uploads/2025/10/EC32025_454.pdf",
+      "body_consulted": "PDF pp. 1–3, método e geração sintética; p. 7, limitações, na conferência das fontes. Não leitura integral certificada.",
+      "support": [
+        {
+          "source": "RV-S07",
+          "quote": "structured for multilabel classification",
+          "locator": "Resumo institucional, finalidade do conjunto rotulado"
+        },
+        {
+          "source": "RV-S07",
+          "quote": "Synthetic augmentation using GPT-4o Mini",
+          "locator": "Resumo institucional, ampliação sintética"
+        }
+      ],
+      "limit": "As linhas/etiquetas e folhas tracejadas da nova tela não são exemplos do dataset, classes reais, fold, proporção ou quantidade de descrições sintéticas."
+    },
+    {
+      "id": "BOSCARIOL2024",
+      "citation_visible": "[Boscariol et al., 2024]",
+      "primary_url": "https://ec-3.org/publication/ec32024_286/",
+      "pdf_url": "https://ec-3.org/wp-content/uploads/2025/10/EC32024_286.pdf",
+      "body_consulted": "PDF pp. 3–5: orientação por ontologia, texto→KG e ensaio exploratório; p. 6: desenvolvimentos futuros. Não certifica leitura integral.",
+      "support": [
+        {
+          "source": "RV-S08",
+          "quote": "In the theorized pipeline",
+          "locator": "Resumo institucional, estatuto da arquitetura"
+        },
+        {
+          "source": "RV-S05",
+          "quote": "each node corresponds to an entity, and the interconnecting edges depict the relationships linking them",
+          "locator": "p. 4 do PDF, LLMs for Knowledge Graph generation from text"
+        }
+      ],
+      "limit": "Há experimento exploratório de extração, mas a arquitetura completa/chatbot não deve ser convertida em execução integral avaliada. 'proposta' cobre explicitamente a síntese superior esquerda. Ícones não transcrevem RealEstateCore ou entidades de seu exemplo."
+    },
+    {
+      "id": "IRANMANESH2025",
+      "citation_visible": "[Iranmanesh et al., 2025]",
+      "primary_url": "https://ec-3.org/publication/ec32025_366/",
+      "pdf_url": "https://ec-3.org/wp-content/uploads/2025/10/EC32025_366.pdf",
+      "body_consulted": "PDF pp. 3–4, etapas de geração do grafo e interpretação de perguntas/consultas Cypher, lido visualmente por renderização em memória após defeito de extração.",
+      "support": [
+        {
+          "source": "RV-S09",
+          "quote": "retrieve building object properties and their relations.",
+          "locator": "Resumo institucional, finalidade do método"
+        }
+      ],
+      "limit": "O corte da edificação, os componentes e as setas novas são síntese autoral, não entidades/arestas do IFC experimental, esquema completo ou representação de consulta observada. O estudo utiliza restrições de esquema; a tela não afirma exclusividade de restrições na nossa proposta."
+    }
+  ],
+  "overall_observations": [
+    {
+      "slide": 4,
+      "region": "Cabeçalho e título",
+      "observation": "ENIAC à esquerda e Trabalhos relacionados·1/2 à direita. Título de duas linhas, navy na primeira e teal na segunda, integral e sem corte. Não há contador13/13 concorrente com as imagens antigas."
+    },
+    {
+      "slide": 4,
+      "region": "Rodapé",
+      "observation": "A frase 'Síntese visual autoral dos trabalhos citados; não reproduz amostras dos estudos.' está legível na largura inferior. Trata os símbolos como ilustração, sem dar licença a inventar resultados."
+    },
+    {
+      "slide": 5,
+      "region": "Cabeçalho e título",
+      "observation": "Marcador Trabalhos relacionados·2/2, título em duas linhas e pergunta 'qual tarefa?'. Não há medalha, ranking ou selo de superioridade."
+    },
+    {
+      "slide": 5,
+      "region": "Rodapés",
+      "observation": "'Comparação de tarefas, não de desempenho entre estudos.' e 'Síntese visual autoral dos trabalhos citados; não reproduz seus diagramas.' estão presentes e legíveis; não exigem atribuir os desenhos aos autores externos."
+    }
+  ],
+  "objects": [
+    {
+      "id": "RV-A-GATTO",
+      "slide": 4,
+      "region": "faixa superior: documento, árvore e campos",
+      "description": "À esquerda, a síntese textual creditada a Gatto; ao centro, documentos com campos destacados e seta para árvore com três níveis; à direita, três cartões de campos sem conteúdo de amostra.",
+      "origin": "Síntese visual autoral de contribuição externa, não diagrama reproduzido.",
+      "checks": [
+        {
+          "criterion": "O01",
+          "status": "PASS",
+          "reason": "Mostra entrada textual e as duas saídas descritas — classificação hierárquica e informação estruturada —, necessárias ao contraste de tarefas com nosso alvo na faixa inferior.",
+          "anchors": [
+            {
+              "image": 4,
+              "region": "faixa superior: documento, árvore e campos",
+              "observed": "À esquerda, a síntese textual creditada a Gatto; ao centro, documentos com campos destacados e seta para árvore com três níveis; à direita, três cartões de campos sem conteúdo de amostra."
+            }
+          ]
+        },
+        {
+          "criterion": "O02",
+          "status": "PASS",
+          "reason": "O texto define taxonomia de três níveis; a árvore mostra raiz/intermediários/folhas, e os cartões finais representam campos. As cores não são apresentadas como classes identificadas nem variáveis quantitativas.",
+          "anchors": [
+            {
+              "image": 4,
+              "region": "faixa superior: documento, árvore e campos",
+              "observed": "À esquerda, a síntese textual creditada a Gatto; ao centro, documentos com campos destacados e seta para árvore com três níveis; à direita, três cartões de campos sem conteúdo de amostra."
+            }
+          ]
+        },
+        {
+          "criterion": "O03",
+          "status": "PASS",
+          "reason": "Resumo e corpo primários confirmam classificação em três níveis e extração. Não há rótulos de categorias ou valores atribuídos à amostra de Gatto; o rodapé declara a síntese autoral.",
+          "anchors": [
+            {
+              "image": 4,
+              "region": "faixa superior: documento, árvore e campos",
+              "observed": "À esquerda, a síntese textual creditada a Gatto; ao centro, documentos com campos destacados e seta para árvore com três níveis; à direita, três cartões de campos sem conteúdo de amostra."
+            }
+          ]
+        },
+        {
+          "criterion": "O04",
+          "status": "PASS",
+          "reason": "Contei três níveis na árvore: raiz, nós intermediários e folhas. O número de ramos/cartões não é uma medida ou contagem experimental; nenhuma escala, taxaF1 ou equivalência com Hit@3é desenhada.",
+          "anchors": [
+            {
+              "image": 4,
+              "region": "faixa superior: documento, árvore e campos",
+              "observed": "À esquerda, a síntese textual creditada a Gatto; ao centro, documentos com campos destacados e seta para árvore com três níveis; à direita, três cartões de campos sem conteúdo de amostra."
+            }
+          ]
+        },
+        {
+          "criterion": "O05",
+          "status": "PASS",
+          "reason": "Texto e crédito Gatto estão legíveis, sem corte. Documentos, seta, árvore e campos ocupam zonas separadas e podem ser seguidos da esquerda para a direita, sem linha atravessando palavras.",
+          "anchors": [
+            {
+              "image": 4,
+              "region": "faixa superior: documento, árvore e campos",
+              "observed": "À esquerda, a síntese textual creditada a Gatto; ao centro, documentos com campos destacados e seta para árvore com três níveis; à direita, três cartões de campos sem conteúdo de amostra."
+            }
+          ]
+        },
+        {
+          "criterion": "O06",
+          "status": "PASS",
+          "reason": "A síntese corresponde à classificação e extração do estudo, mas não pretende transcrever os módulos/prompts exatos. Não representa grafo de candidatosSINAPI ou operação observada como sendo de Gatto.",
+          "anchors": [
+            {
+              "image": 4,
+              "region": "faixa superior: documento, árvore e campos",
+              "observed": "À esquerda, a síntese textual creditada a Gatto; ao centro, documentos com campos destacados e seta para árvore com três níveis; à direita, três cartões de campos sem conteúdo de amostra."
+            }
+          ]
+        },
+        {
+          "criterion": "O07",
+          "status": "PASS",
+          "reason": "O crédito[Gatto et al., 2025] aparece na própria afirmação acima do desenho, e o rodapé explicita origem autoral da representação. Não é cópia de figura ou reprodução de dados externos.",
+          "anchors": [
+            {
+              "image": 4,
+              "region": "faixa superior: documento, árvore e campos",
+              "observed": "À esquerda, a síntese textual creditada a Gatto; ao centro, documentos com campos destacados e seta para árvore com três níveis; à direita, três cartões de campos sem conteúdo de amostra."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RV-A-SOUSA",
+      "slide": 4,
+      "region": "faixa intermediária: documentos, folhas tracejadas e conjunto rotulado",
+      "description": "A afirmação sobre tarefas em português e conjunto multirrótulo está à esquerda; documentos entram por seta teal em linhas de conjunto com várias etiquetas. Folhas pequenas tracejadas entram por outra seta azul, junto à legenda de ampliação sintética creditada a Sousa.",
+      "origin": "Síntese visual autoral de corpus/rotulagem e ampliação descritos em fonte externa.",
+      "checks": [
+        {
+          "criterion": "O01",
+          "status": "PASS",
+          "reason": "Torna distinguíveis o conjunto rotulado e a ampliação sintética do treinamento; prepara a comparação por produto científico sem dizer que corpus e vinculaçãoSINAPI são a mesma tarefa.",
+          "anchors": [
+            {
+              "image": 4,
+              "region": "faixa intermediária: documentos, folhas tracejadas e conjunto rotulado",
+              "observed": "A afirmação sobre tarefas em português e conjunto multirrótulo está à esquerda; documentos entram por seta teal em linhas de conjunto com várias etiquetas. Folhas pequenas tracejadas entram por outra seta azul, junto à legenda de ampliação sintética creditada a Sousa."
+            }
+          ]
+        },
+        {
+          "criterion": "O02",
+          "status": "PASS",
+          "reason": "As várias etiquetas por linha dão sentido visual a multirrótulo. A legenda identifica a origem sintética da ramificação inferior; linhas e folhas são símbolos, não classes ou descrições reais do corpus.",
+          "anchors": [
+            {
+              "image": 4,
+              "region": "faixa intermediária: documentos, folhas tracejadas e conjunto rotulado",
+              "observed": "A afirmação sobre tarefas em português e conjunto multirrótulo está à esquerda; documentos entram por seta teal em linhas de conjunto com várias etiquetas. Folhas pequenas tracejadas entram por outra seta azul, junto à legenda de ampliação sintética creditada a Sousa."
+            }
+          ]
+        },
+        {
+          "criterion": "O03",
+          "status": "PASS",
+          "reason": "Sousa descreve tarefas rotuladas para classificação e ampliação sintética. A tela não inventa exemplos, nomes de classes, quantidade de folds, volume de treino ou resultado de um classificador.",
+          "anchors": [
+            {
+              "image": 4,
+              "region": "faixa intermediária: documentos, folhas tracejadas e conjunto rotulado",
+              "observed": "A afirmação sobre tarefas em português e conjunto multirrótulo está à esquerda; documentos entram por seta teal em linhas de conjunto com várias etiquetas. Folhas pequenas tracejadas entram por outra seta azul, junto à legenda de ampliação sintética creditada a Sousa."
+            }
+          ]
+        },
+        {
+          "criterion": "O04",
+          "status": "NA",
+          "reason": "Não há transformação matemática, escala quantitativa ou conclusão numérica baseada no objeto. A quantidade de ícones/etiquetas é esquemática, explicitamente não uma amostra publicada.",
+          "anchors": [
+            {
+              "image": 4,
+              "region": "faixa intermediária: documentos, folhas tracejadas e conjunto rotulado",
+              "observed": "A afirmação sobre tarefas em português e conjunto multirrótulo está à esquerda; documentos entram por seta teal em linhas de conjunto com várias etiquetas. Folhas pequenas tracejadas entram por outra seta azul, junto à legenda de ampliação sintética creditada a Sousa."
+            }
+          ]
+        },
+        {
+          "criterion": "O05",
+          "status": "PASS",
+          "reason": "A frase de classificação e seu crédito ficam na esquerda; a legenda de ampliação e o segundo crédito estão na borda inferior direita, legíveis e sem colisão com a seta. Os pequenos traços internos são pictogramas, não texto que o público precise decifrar.",
+          "anchors": [
+            {
+              "image": 4,
+              "region": "faixa intermediária: documentos, folhas tracejadas e conjunto rotulado",
+              "observed": "A afirmação sobre tarefas em português e conjunto multirrótulo está à esquerda; documentos entram por seta teal em linhas de conjunto com várias etiquetas. Folhas pequenas tracejadas entram por outra seta azul, junto à legenda de ampliação sintética creditada a Sousa."
+            }
+          ]
+        },
+        {
+          "criterion": "O06",
+          "status": "PASS",
+          "reason": "O fluxo indica preparação de conjunto e adição de material sintético, não uma inferência de que os dados de validação foram ampliados ou que os exemplos gerados são automaticamente corretos.",
+          "anchors": [
+            {
+              "image": 4,
+              "region": "faixa intermediária: documentos, folhas tracejadas e conjunto rotulado",
+              "observed": "A afirmação sobre tarefas em português e conjunto multirrótulo está à esquerda; documentos entram por seta teal em linhas de conjunto com várias etiquetas. Folhas pequenas tracejadas entram por outra seta azul, junto à legenda de ampliação sintética creditada a Sousa."
+            }
+          ]
+        },
+        {
+          "criterion": "O07",
+          "status": "PASS",
+          "reason": "As duas proposições têm[Sousa et al., 2025] junto ao texto correspondente, inclusive a ampliação sintética. A ressalva autoral impede confundir linhas e documentos genéricos com exemplos extraídos do estudo.",
+          "anchors": [
+            {
+              "image": 4,
+              "region": "faixa intermediária: documentos, folhas tracejadas e conjunto rotulado",
+              "observed": "A afirmação sobre tarefas em português e conjunto multirrótulo está à esquerda; documentos entram por seta teal em linhas de conjunto com várias etiquetas. Folhas pequenas tracejadas entram por outra seta azul, junto à legenda de ampliação sintética creditada a Sousa."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RV-A-ALVO",
+      "slide": 4,
+      "region": "faixa inferior teal",
+      "description": "Faixa textual: 'Nosso alvo: descrição de projeto → códigos de serviços SINAPI.'",
+      "origin": "Objetivo próprio anunciado, sem dado ou figura emprestados.",
+      "checks": [
+        {
+          "criterion": "O01",
+          "status": "PASS",
+          "reason": "Retoma a questão concreta do tubo e diferencia a entidade-alvo serviço do produto classificação/corpus apresentado nas duas faixas anteriores.",
+          "anchors": [
+            {
+              "image": 4,
+              "region": "faixa inferior teal",
+              "observed": "Faixa textual: 'Nosso alvo: descrição de projeto → códigos de serviços SINAPI.'"
+            }
+          ]
+        },
+        {
+          "criterion": "O02",
+          "status": "PASS",
+          "reason": "Descrição de projeto e serviços SINAPI foram preparados nas telas 2–3; o plural 'códigos' não promete uma única resposta obrigatória. A seta indica objetivo de vinculação.",
+          "anchors": [
+            {
+              "image": 4,
+              "region": "faixa inferior teal",
+              "observed": "Faixa textual: 'Nosso alvo: descrição de projeto → códigos de serviços SINAPI.'"
+            }
+          ]
+        },
+        {
+          "criterion": "O03",
+          "status": "PASS",
+          "reason": "O alvo corresponde ao artigo e à representação dos candidatos/saída no pipeline. Nenhum código concreto ou execução aparece nesta faixa, nem se usa terceiro como suporte de um resultado próprio.",
+          "anchors": [
+            {
+              "image": 4,
+              "region": "faixa inferior teal",
+              "observed": "Faixa textual: 'Nosso alvo: descrição de projeto → códigos de serviços SINAPI.'"
+            }
+          ]
+        },
+        {
+          "criterion": "O04",
+          "status": "NA",
+          "reason": "A faixa não contém cálculo, escala, resultado numérico ou inferência quantitativa; é declaração de objetivo.",
+          "anchors": [
+            {
+              "image": 4,
+              "region": "faixa inferior teal",
+              "observed": "Faixa textual: 'Nosso alvo: descrição de projeto → códigos de serviços SINAPI.'"
+            }
+          ]
+        },
+        {
+          "criterion": "O05",
+          "status": "PASS",
+          "reason": "Texto grande e integral, com 'Nosso alvo' teal e o percurso navy, legível acima do rodapé; nenhuma palavra está cortada ou coberta.",
+          "anchors": [
+            {
+              "image": 4,
+              "region": "faixa inferior teal",
+              "observed": "Faixa textual: 'Nosso alvo: descrição de projeto → códigos de serviços SINAPI.'"
+            }
+          ]
+        },
+        {
+          "criterion": "O06",
+          "status": "NA",
+          "reason": "A seta define entrada e entidade de saída pretendida, não descreve algoritmo/procedimento. As operações não são substituídas por marca de ferramenta e serão detalhadas nas telas seguintes.",
+          "anchors": [
+            {
+              "image": 4,
+              "region": "faixa inferior teal",
+              "observed": "Faixa textual: 'Nosso alvo: descrição de projeto → códigos de serviços SINAPI.'"
+            }
+          ]
+        },
+        {
+          "criterion": "O07",
+          "status": "PASS",
+          "reason": "É objetivo do próprio trabalho, não definição externa omitida nem alegação de originalidade absoluta. A expressão 'nosso' identifica a origem, sem apropriar a contribuição dos dois estudos.",
+          "anchors": [
+            {
+              "image": 4,
+              "region": "faixa inferior teal",
+              "observed": "Faixa textual: 'Nosso alvo: descrição de projeto → códigos de serviços SINAPI.'"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RV-B-BOSCARIOL",
+      "slide": 5,
+      "region": "zona superior esquerda",
+      "description": "Texto sobre gestão de informações de ativos construídos com 'proposta' destacado e citaçãoBoscariol. Uma edificação e documentos conduzem por seta a uma pequena rede de ícones conectados, sem nomes de propriedades ou dados.",
+      "origin": "Ilustração autoral de proposta metodológica externa, não execução integral do estudo.",
+      "checks": [
+        {
+          "criterion": "O01",
+          "status": "PASS",
+          "reason": "Associa explicitamente o domínio ativos construídos à organização documental em grafo, situando o antecedente antes da nossa representação.",
+          "anchors": [
+            {
+              "image": 5,
+              "region": "zona superior esquerda",
+              "observed": "Texto sobre gestão de informações de ativos construídos com 'proposta' destacado e citaçãoBoscariol. Uma edificação e documentos conduzem por seta a uma pequena rede de ícones conectados, sem nomes de propriedades ou dados."
+            }
+          ]
+        },
+        {
+          "criterion": "O02",
+          "status": "PASS",
+          "reason": "Edificação/documentos contextualizam ativos e fontes; nós e conexões representam entidades/relações genericamente. Não há predicados ontológicos, códigos ou identificadores a interpretar como esquema RealEstateCore.",
+          "anchors": [
+            {
+              "image": 5,
+              "region": "zona superior esquerda",
+              "observed": "Texto sobre gestão de informações de ativos construídos com 'proposta' destacado e citaçãoBoscariol. Uma edificação e documentos conduzem por seta a uma pequena rede de ícones conectados, sem nomes de propriedades ou dados."
+            }
+          ]
+        },
+        {
+          "criterion": "O03",
+          "status": "PASS",
+          "reason": "A fonte primária descreve proposta e experimento exploratório de texto→KG. O texto destaca 'proposta', sem alegar avaliação integral de toda a arquitetura/chatbot; a rede não pretende ser amostra real.",
+          "anchors": [
+            {
+              "image": 5,
+              "region": "zona superior esquerda",
+              "observed": "Texto sobre gestão de informações de ativos construídos com 'proposta' destacado e citaçãoBoscariol. Uma edificação e documentos conduzem por seta a uma pequena rede de ícones conectados, sem nomes de propriedades ou dados."
+            }
+          ]
+        },
+        {
+          "criterion": "O04",
+          "status": "NA",
+          "reason": "O número de ícones, setas e andares não representa quantidade de ativos, entidades, relações ou resultados. Não há cálculo, escala ou conclusão quantitativa baseada no desenho.",
+          "anchors": [
+            {
+              "image": 5,
+              "region": "zona superior esquerda",
+              "observed": "Texto sobre gestão de informações de ativos construídos com 'proposta' destacado e citaçãoBoscariol. Uma edificação e documentos conduzem por seta a uma pequena rede de ícones conectados, sem nomes de propriedades ou dados."
+            }
+          ]
+        },
+        {
+          "criterion": "O05",
+          "status": "PASS",
+          "reason": "A palavra 'proposta' se destaca em teal; autor/ano ficam na mesma afirmação. Edificação, documentos e rede estão separados visualmente e legíveis, sem corte do crédito.",
+          "anchors": [
+            {
+              "image": 5,
+              "region": "zona superior esquerda",
+              "observed": "Texto sobre gestão de informações de ativos construídos com 'proposta' destacado e citaçãoBoscariol. Uma edificação e documentos conduzem por seta a uma pequena rede de ícones conectados, sem nomes de propriedades ou dados."
+            }
+          ]
+        },
+        {
+          "criterion": "O06",
+          "status": "PASS",
+          "reason": "A seta documentos→rede é compatível com a parte texto→KG da proposta. Não desenha chatbot ou implantação completa como execução comprovada, nem especifica as arestas como operações reais de um programa.",
+          "anchors": [
+            {
+              "image": 5,
+              "region": "zona superior esquerda",
+              "observed": "Texto sobre gestão de informações de ativos construídos com 'proposta' destacado e citaçãoBoscariol. Uma edificação e documentos conduzem por seta a uma pequena rede de ícones conectados, sem nomes de propriedades ou dados."
+            }
+          ]
+        },
+        {
+          "criterion": "O07",
+          "status": "PASS",
+          "reason": "[Boscariol et al., 2024] atribui o conteúdo; o rodapé declara que o desenho é síntese autoral e não reproduz diagramas dos estudos. A edificação/ícones não são identificados como o caso universitário original.",
+          "anchors": [
+            {
+              "image": 5,
+              "region": "zona superior esquerda",
+              "observed": "Texto sobre gestão de informações de ativos construídos com 'proposta' destacado e citaçãoBoscariol. Uma edificação e documentos conduzem por seta a uma pequena rede de ícones conectados, sem nomes de propriedades ou dados."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RV-B-IRANMANESH",
+      "slide": 5,
+      "region": "zona superior direita",
+      "description": "Texto creditado sobre consultar propriedades e relações de modelos de edificações; um balão de pergunta leva por seta a corte de edificação cercado por ícones de janela, porta, escada, parede e componentes conectados.",
+      "origin": "Ilustração autoral da tarefa de consulta descrita no estudo externo.",
+      "checks": [
+        {
+          "criterion": "O01",
+          "status": "PASS",
+          "reason": "A pergunta e os elementos da edificação tornam compreensível a consulta a propriedades/relações e distinguem essa tarefa da saída de códigos SINAPI.",
+          "anchors": [
+            {
+              "image": 5,
+              "region": "zona superior direita",
+              "observed": "Texto creditado sobre consultar propriedades e relações de modelos de edificações; um balão de pergunta leva por seta a corte de edificação cercado por ícones de janela, porta, escada, parede e componentes conectados."
+            }
+          ]
+        },
+        {
+          "criterion": "O02",
+          "status": "PASS",
+          "reason": "Os ícones são tipos visuais genéricos de elementos; as ligações indicam relações ou acesso no contexto da consulta. Não trazem identificadores IFC, predicados Cypher ou valores que exijam legenda formal.",
+          "anchors": [
+            {
+              "image": 5,
+              "region": "zona superior direita",
+              "observed": "Texto creditado sobre consultar propriedades e relações de modelos de edificações; um balão de pergunta leva por seta a corte de edificação cercado por ícones de janela, porta, escada, parede e componentes conectados."
+            }
+          ]
+        },
+        {
+          "criterion": "O03",
+          "status": "PASS",
+          "reason": "Resumo e metodologia primários sustentam perguntas em linguagem natural sobre grafo IFC. A tela não atribui estes objetos/arestas ao modelo experimental e não afirma que os autores deixaram de usar restrições de esquema.",
+          "anchors": [
+            {
+              "image": 5,
+              "region": "zona superior direita",
+              "observed": "Texto creditado sobre consultar propriedades e relações de modelos de edificações; um balão de pergunta leva por seta a corte de edificação cercado por ícones de janela, porta, escada, parede e componentes conectados."
+            }
+          ]
+        },
+        {
+          "criterion": "O04",
+          "status": "NA",
+          "reason": "Não existe escala, cálculo ou resultado quantitativo. O número de componentes ilustrados não representa contagem do grafo ou recuperação experimental.",
+          "anchors": [
+            {
+              "image": 5,
+              "region": "zona superior direita",
+              "observed": "Texto creditado sobre consultar propriedades e relações de modelos de edificações; um balão de pergunta leva por seta a corte de edificação cercado por ícones de janela, porta, escada, parede e componentes conectados."
+            }
+          ]
+        },
+        {
+          "criterion": "O05",
+          "status": "PASS",
+          "reason": "O texto e crédito Iranmanesh estão íntegros, e o balão/seta/corte são reconhecíveis; a ilustração não depende de ler minúsculos textos nos ícones.",
+          "anchors": [
+            {
+              "image": 5,
+              "region": "zona superior direita",
+              "observed": "Texto creditado sobre consultar propriedades e relações de modelos de edificações; um balão de pergunta leva por seta a corte de edificação cercado por ícones de janela, porta, escada, parede e componentes conectados."
+            }
+          ]
+        },
+        {
+          "criterion": "O06",
+          "status": "PASS",
+          "reason": "O percurso pergunta→informação relacionada à edificação corresponde à tarefa. Não substitui o método por rótulo vazio: a fala explica recuperação via representação em grafo, enquanto a síntese não finge reproduzir esquema/consulta executada.",
+          "anchors": [
+            {
+              "image": 5,
+              "region": "zona superior direita",
+              "observed": "Texto creditado sobre consultar propriedades e relações de modelos de edificações; um balão de pergunta leva por seta a corte de edificação cercado por ícones de janela, porta, escada, parede e componentes conectados."
+            }
+          ]
+        },
+        {
+          "criterion": "O07",
+          "status": "PASS",
+          "reason": "A proposição recebe[Iranmanesh et al., 2025] na mesma zona. O rodapé explicita não reproduzir seus diagramas; não há screenshot ou amostra do IFC original apresentados como autorais.",
+          "anchors": [
+            {
+              "image": 5,
+              "region": "zona superior direita",
+              "observed": "Texto creditado sobre consultar propriedades e relações de modelos de edificações; um balão de pergunta leva por seta a corte de edificação cercado por ícones de janela, porta, escada, parede e componentes conectados."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RV-B-RECORTE",
+      "slide": 5,
+      "region": "faixa inferior maior",
+      "description": "Percurso próprio: ícone de descrição → bloco de decisões intermediárias e consultas ao grafo → cartões de candidatos → lista de códigos SINAPI; rótulos completos sob cada zona.",
+      "origin": "Síntese autoral do método próprio, não trace experimental ou esquema RDF literal.",
+      "checks": [
+        {
+          "criterion": "O01",
+          "status": "PASS",
+          "reason": "Dá ao público o ponto de comparação — transformação e entidade-alvo — e prepara a pergunta sobre quais entidades/relações serão representadas na tela 6.",
+          "anchors": [
+            {
+              "image": 5,
+              "region": "faixa inferior maior",
+              "observed": "Percurso próprio: ícone de descrição → bloco de decisões intermediárias e consultas ao grafo → cartões de candidatos → lista de códigos SINAPI; rótulos completos sob cada zona."
+            }
+          ]
+        },
+        {
+          "criterion": "O02",
+          "status": "PASS",
+          "reason": "Os quatro rótulos identificam entrada, operações intermediárias, candidatos e códigos; a pequena rede central não tem predicados e não deve ser lida como a ontologia do estudo, que aparece em seguida.",
+          "anchors": [
+            {
+              "image": 5,
+              "region": "faixa inferior maior",
+              "observed": "Percurso próprio: ícone de descrição → bloco de decisões intermediárias e consultas ao grafo → cartões de candidatos → lista de códigos SINAPI; rótulos completos sob cada zona."
+            }
+          ]
+        },
+        {
+          "criterion": "O03",
+          "status": "PASS",
+          "reason": "Confrontei código pertinente: _retrieve_class_component_branches chama search_services e reúne candidatos; graphdb_store ordena/corta a lista; _disambiguate_class_component_candidates e o item de resultado mantêm candidatos/códigos. Não há escores ou códigos concretos inventados no desenho.",
+          "anchors": [
+            {
+              "image": 5,
+              "region": "faixa inferior maior",
+              "observed": "Percurso próprio: ícone de descrição → bloco de decisões intermediárias e consultas ao grafo → cartões de candidatos → lista de códigos SINAPI; rótulos completos sob cada zona."
+            }
+          ]
+        },
+        {
+          "criterion": "O04",
+          "status": "NA",
+          "reason": "Não há escala, proporção, quantidade de candidatos ou confiança representada. O número de cartões/nós é esquema de etapas, não dado de uma execução.",
+          "anchors": [
+            {
+              "image": 5,
+              "region": "faixa inferior maior",
+              "observed": "Percurso próprio: ícone de descrição → bloco de decisões intermediárias e consultas ao grafo → cartões de candidatos → lista de códigos SINAPI; rótulos completos sob cada zona."
+            }
+          ]
+        },
+        {
+          "criterion": "O05",
+          "status": "PASS",
+          "reason": "As setas grandes e os quatro rótulos são legíveis; o rótulo central cabe em duas linhas sem sobreposição. A lista final permanece genérica e não promete três acertos ou um código único.",
+          "anchors": [
+            {
+              "image": 5,
+              "region": "faixa inferior maior",
+              "observed": "Percurso próprio: ícone de descrição → bloco de decisões intermediárias e consultas ao grafo → cartões de candidatos → lista de códigos SINAPI; rótulos completos sob cada zona."
+            }
+          ]
+        },
+        {
+          "criterion": "O06",
+          "status": "PASS",
+          "reason": "A ordem descrição→decisões/consultas→candidatos→códigos é compatível com a proposta implementada. Trata-se de prévia no posicionamento, não explicação completa de pontuação ou consulta; a apresentação existente fornece o detalhamento metodológico adiante, começando pela ontologia.",
+          "anchors": [
+            {
+              "image": 5,
+              "region": "faixa inferior maior",
+              "observed": "Percurso próprio: ícone de descrição → bloco de decisões intermediárias e consultas ao grafo → cartões de candidatos → lista de códigos SINAPI; rótulos completos sob cada zona."
+            }
+          ]
+        },
+        {
+          "criterion": "O07",
+          "status": "PASS",
+          "reason": "A faixa diz 'Nosso recorte' e não usa a fonte de terceiros como autoria deste pipeline. O rodapé limita a comparação às tarefas e não estabelece prioridade, superioridade ou inexistência de restrições nos antecedentes.",
+          "anchors": [
+            {
+              "image": 5,
+              "region": "faixa inferior maior",
+              "observed": "Percurso próprio: ícone de descrição → bloco de decisões intermediárias e consultas ao grafo → cartões de candidatos → lista de códigos SINAPI; rótulos completos sob cada zona."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "id": "RV-T34",
+      "from": 3,
+      "to": 4,
+      "source": "O mesmo tubo, condições diferentes / A descrição não informa a posição de instalação.",
+      "target": "Textos de custos: classificar e estruturar / Nosso alvo: descrição de projeto → códigos de serviços SINAPI.",
+      "relation": "Mudança anunciada do problema concreto para antecedentes de tratamento de textos, com retorno à entidade-alvo.",
+      "checks": [
+        {
+          "criterion": "T01",
+          "status": "PASS",
+          "reason": "O exemplo da tela 3 mostra ambiguidade de posição; a fala nova anuncia situar trabalhos antes da representação, e a tela 4 mostra tarefas próximas de texto, sem usá-las como causa da ambiguidade.",
+          "anchors": [
+            {
+              "image": 3,
+              "quote": "O mesmo tubo, condições diferentes / A descrição não informa a posição de instalação."
+            },
+            {
+              "image": 4,
+              "quote": "Textos de custos: classificar e estruturar / Nosso alvo: descrição de projeto → códigos de serviços SINAPI."
+            }
+          ]
+        },
+        {
+          "criterion": "T02",
+          "status": "PASS",
+          "reason": "A fala 'Antes de detalhar nossa representação' anuncia a digressão; não há 'portanto' sustentando originalidade ou desempenho a partir dos trabalhos selecionados.",
+          "anchors": [
+            {
+              "image": 3,
+              "quote": "O mesmo tubo, condições diferentes / A descrição não informa a posição de instalação."
+            },
+            {
+              "image": 4,
+              "quote": "Textos de custos: classificar e estruturar / Nosso alvo: descrição de projeto → códigos de serviços SINAPI."
+            }
+          ]
+        },
+        {
+          "criterion": "T03",
+          "status": "PASS",
+          "reason": "O tubo continua um exemplo de serviço SINAPI; categorias/corpus externos são tarefas diferentes, não novos nomes para os códigos 89714/89800/89848.",
+          "anchors": [
+            {
+              "image": 3,
+              "quote": "O mesmo tubo, condições diferentes / A descrição não informa a posição de instalação."
+            },
+            {
+              "image": 4,
+              "quote": "Textos de custos: classificar e estruturar / Nosso alvo: descrição de projeto → códigos de serviços SINAPI."
+            }
+          ]
+        },
+        {
+          "criterion": "T04",
+          "status": "PASS",
+          "reason": "A ausência de posição se limita ao exemplo; a tela 4 não generaliza a deficiência para todo projeto ou para os antecedentes.",
+          "anchors": [
+            {
+              "image": 3,
+              "quote": "O mesmo tubo, condições diferentes / A descrição não informa a posição de instalação."
+            },
+            {
+              "image": 4,
+              "quote": "Textos de custos: classificar e estruturar / Nosso alvo: descrição de projeto → códigos de serviços SINAPI."
+            }
+          ]
+        },
+        {
+          "criterion": "T05",
+          "status": "PASS",
+          "reason": "A passagem tem função de posicionamento no ponto em que o público já conhece o problema. A faixa 'Nosso alvo' recupera a tarefa e evita uma lista bibliográfica desligada do exemplo.",
+          "anchors": [
+            {
+              "image": 3,
+              "quote": "O mesmo tubo, condições diferentes / A descrição não informa a posição de instalação."
+            },
+            {
+              "image": 4,
+              "quote": "Textos de custos: classificar e estruturar / Nosso alvo: descrição de projeto → códigos de serviços SINAPI."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RV-T45",
+      "from": 4,
+      "to": 5,
+      "source": "Textos de custos: classificar e estruturar / Trabalhos relacionados1/2",
+      "target": "Grafos com modelos de linguagem: qual tarefa? / Trabalhos relacionados2/2",
+      "relation": "Continuação do posicionamento, da estruturação/classificação textual ao uso de grafos para outras tarefas.",
+      "checks": [
+        {
+          "criterion": "T01",
+          "status": "PASS",
+          "reason": "As duas telas formam o bloco1/2 → 2/2, organizando quatro contribuições por tarefa: classificação/corpus e gestão/consulta. Isso é recorte editorial, não taxonomia exaustiva da área.",
+          "anchors": [
+            {
+              "image": 4,
+              "quote": "Textos de custos: classificar e estruturar / Trabalhos relacionados1/2"
+            },
+            {
+              "image": 5,
+              "quote": "Grafos com modelos de linguagem: qual tarefa? / Trabalhos relacionados2/2"
+            }
+          ]
+        },
+        {
+          "criterion": "T02",
+          "status": "PASS",
+          "reason": "A fala 'A segunda linha' expressa continuação e mudança temática legítima, não evolução histórica inevitável ou superação de todos os estudos textuais por grafos.",
+          "anchors": [
+            {
+              "image": 4,
+              "quote": "Textos de custos: classificar e estruturar / Trabalhos relacionados1/2"
+            },
+            {
+              "image": 5,
+              "quote": "Grafos com modelos de linguagem: qual tarefa? / Trabalhos relacionados2/2"
+            }
+          ]
+        },
+        {
+          "criterion": "T03",
+          "status": "PASS",
+          "reason": "Descrição/códigos SINAPI são retomados nas duas faixas próprias; 'grafo' não passa a significar a mesma árvore de classificação de Gatto nem o conjunto de Sousa.",
+          "anchors": [
+            {
+              "image": 4,
+              "quote": "Textos de custos: classificar e estruturar / Trabalhos relacionados1/2"
+            },
+            {
+              "image": 5,
+              "quote": "Grafos com modelos de linguagem: qual tarefa? / Trabalhos relacionados2/2"
+            }
+          ]
+        },
+        {
+          "criterion": "T04",
+          "status": "PASS",
+          "reason": "As contribuições externas continuam situadas em seus domínios; não se comparamF1, Hit@3, corpus ou quantidade de entidades. A ressalva explícita da tela 5 conserva essa distinção.",
+          "anchors": [
+            {
+              "image": 4,
+              "quote": "Textos de custos: classificar e estruturar / Trabalhos relacionados1/2"
+            },
+            {
+              "image": 5,
+              "quote": "Grafos com modelos de linguagem: qual tarefa? / Trabalhos relacionados2/2"
+            }
+          ]
+        },
+        {
+          "criterion": "T05",
+          "status": "PASS",
+          "reason": "A segunda tela acrescenta antecedentes de grafos e prepara a ontologia. Não repete as mesmas duas referências nem infere lacuna pela ausência de outro mecanismo nos resumos.",
+          "anchors": [
+            {
+              "image": 4,
+              "quote": "Textos de custos: classificar e estruturar / Trabalhos relacionados1/2"
+            },
+            {
+              "image": 5,
+              "quote": "Grafos com modelos de linguagem: qual tarefa? / Trabalhos relacionados2/2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RV-T56",
+      "from": 5,
+      "to": 6,
+      "source": "Nosso recorte: descrição→decisões intermediárias e consultas ao grafo→candidatos→códigos SINAPI.",
+      "target": "A ontologia organiza o que será consultado / Esquema: tipos de entidade e propriedades.",
+      "relation": "Especificação da representação própria anunciada na prévia do método.",
+      "checks": [
+        {
+          "criterion": "T01",
+          "status": "PASS",
+          "reason": "A fala nova termina propondo explicitar entidades/relações; a tela 6 inicia o modelo de representação e desenha serviço, componente, caderno, atributo e família, satisfazendo a promessa.",
+          "anchors": [
+            {
+              "image": 5,
+              "quote": "Nosso recorte: descrição→decisões intermediárias e consultas ao grafo→candidatos→códigos SINAPI."
+            },
+            {
+              "image": 6,
+              "quote": "A ontologia organiza o que será consultado / Esquema: tipos de entidade e propriedades."
+            }
+          ]
+        },
+        {
+          "criterion": "T02",
+          "status": "PASS",
+          "reason": "'O próximo passo' é sequência expositiva, não alegação causal de que o grafo por si garante acerto ou demonstra superioridade.",
+          "anchors": [
+            {
+              "image": 5,
+              "quote": "Nosso recorte: descrição→decisões intermediárias e consultas ao grafo→candidatos→códigos SINAPI."
+            },
+            {
+              "image": 6,
+              "quote": "A ontologia organiza o que será consultado / Esquema: tipos de entidade e propriedades."
+            }
+          ]
+        },
+        {
+          "criterion": "T03",
+          "status": "PASS",
+          "reason": "O grafo da proposta é agora especificado; as redes genéricas dos antecedentes não são tomadas como nossa ontologia, e a folha de candidatos não vira objeto de esquema.",
+          "anchors": [
+            {
+              "image": 5,
+              "quote": "Nosso recorte: descrição→decisões intermediárias e consultas ao grafo→candidatos→códigos SINAPI."
+            },
+            {
+              "image": 6,
+              "quote": "A ontologia organiza o que será consultado / Esquema: tipos de entidade e propriedades."
+            }
+          ]
+        },
+        {
+          "criterion": "T04",
+          "status": "PASS",
+          "reason": "A própria tela 6 preserva o limite de projeção de relações implementadas, não axiomatização completa. A tela5 não antecipou certificação de domínio, restrições formais exclusivas ou avaliação integral.",
+          "anchors": [
+            {
+              "image": 5,
+              "quote": "Nosso recorte: descrição→decisões intermediárias e consultas ao grafo→candidatos→códigos SINAPI."
+            },
+            {
+              "image": 6,
+              "quote": "A ontologia organiza o que será consultado / Esquema: tipos de entidade e propriedades."
+            }
+          ]
+        },
+        {
+          "criterion": "T05",
+          "status": "PASS",
+          "reason": "Avança do que o método pretende produzir para quais entidades/relações representam a informação; não exige inserir TBox/ABox ou RDF nos slides novos antes da introdução existente.",
+          "anchors": [
+            {
+              "image": 5,
+              "quote": "Nosso recorte: descrição→decisões intermediárias e consultas ao grafo→candidatos→códigos SINAPI."
+            },
+            {
+              "image": 6,
+              "quote": "A ontologia organiza o que será consultado / Esquema: tipos de entidade e propriedades."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "findings": [],
+  "limitations": [
+    "As imagens foram inspecionadas no tamanho nativo 1672×941 com view_image; isso não certifica legibilidade em projetor ou sala real.",
+    "Li as descriptions e as speakerNotes locais 3–6 como contexto, mas não as alterei nem substituí o gate textual por essa leitura.",
+    "Os PNGs são identificados em observed_images, não cadastrados como arquivos de evidência UTF-8 em sources.",
+    "Os contadores históricos 03/11 e 04/11 continuam nas imagens vizinhas conforme o contrato expresso de preservação; os novos marcadores 1/2 e 2/2identificam o bloco e não simulam nova paginação global.",
+    "A análise de seis macroobjetos é localizada; a coordenação ainda integra critérios, confere o estado final e as exportações.",
+    "Nenhuma afirmação de ausência de trabalhos, inexistência de mecanismos ou superioridade entre publicações foi inferida do silêncio das fontes.",
+    "A família tipográfica exata não foi extraída dos rasters. A fidelidade observada é de composição, hierarquia, cores e legibilidade, não uma medição tipográfica.",
+    "O julgamento local não diz que o gate do texto aprova objetos; os pixels foram efetivamente examinados para este parecer."
+  ],
+  "coverage": {
+    "macroobjects": 6,
+    "object_criterion_pairs": 42,
+    "connections": 3,
+    "transition_criterion_pairs": 15,
+    "total_pairs": 57,
+    "segmentation_reason": "Cada faixa/antecedente e cada prévia própria foram examinados separadamente; cabeçalhos e rodapés das duas imagens constam em overall_observations e nos testes de legibilidade/atribuição. Não é inventário de frases do registro textual."
+  },
+  "changes_made": {
+    "only_file": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/expansao-12min/parecer-visual-independente.json",
+    "images": false,
+    "app": false,
+    "canonical_reviews": false,
+    "git": false
+  }
+}

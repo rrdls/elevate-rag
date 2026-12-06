@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "reviewer": {
+    "id": "/root/conferir_numeros_eniac",
+    "kind": "agent",
+    "independent": true,
+    "independence_limit": "Agente distinto do autor; não equivale a revisão por pares ou aprovação institucional."
+  },
+  "scope": "Somente nova tela 2, seu objeto composto e conexões capa → abertura → exemplo; não certifica o restante da apresentação, duração, exportação ou Browser interno.",
+  "inspected_at": "2026-10-17T21:07:29.729Z",
+  "document_sha256": "beb6f5ac658f39dcc84cd0679908976343fb07f5894751387434abdfcdaad851",
+  "protocol_sha256": "6e88e0ee0de1d16a3e99f31aaccd71e5efe6611a0cf0604cea2f3322cff09571",
+  "native_version": "0557356a-881d-406f-aeb0-a0e1babee00b",
+  "images": [
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/abertura-contextualizacao/slides/abertura.png",
+      "sha256": "bc5bbe423759d88a88c2d961fa5947a3a30819f69bba75db720813afcdbc3901",
+      "inspected": "Abertura efetiva com view_image; não apenas descrição textual."
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/abertura-contextualizacao/play-tela-2.png",
+      "sha256": "20f82abf4e81242cfbb0122d3225564f6bd69e5256606043519513f8227d39c3",
+      "inspected": "Abertura efetiva com view_image; não apenas descrição textual."
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/abertura-contextualizacao/workspace-tela-2.png",
+      "sha256": "dd1f7ef21b9fcabbc2a18f7cf7f1ed062e8044944ffe2d6aaf9d62699930bd21",
+      "inspected": "Abertura efetiva com view_image; não apenas descrição textual."
+    }
+  ],
+  "native_receipt": {
+    "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/abertura-contextualizacao/ESTADO-NATIVO.json",
+    "sha256": "47d270350d7de23d2b98901cfbe30ac36f7cdcbde55b3a27e1544dd1fb01ecb5"
+  },
+  "script": {
+    "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-10min/abertura-contextualizacao/NOVA-ABERTURA.md",
+    "sha256": "bfb47e7ee0e3220e92b312abeca150c33860e7bf5c6cb6d7adbbadc82ff9d8b5"
+  },
+  "observations": [
+    {
+      "id": "V01",
+      "location": "Cabeçalho e título",
+      "observation": "Cabeçalho ENIAC/CONTEXTO e título grande navy/teal. O título inteiro 'Do projeto ao orçamento' cabe sem recorte e introduz contexto, não promete execução do orçamento."
+    },
+    {
+      "id": "V02",
+      "location": "Frase superior",
+      "observation": "Orçamentar envolve identificar e quantificar serviços e avaliar seus custos unitários [TCU, 2014]. Texto escuro sobre fundo claro, sem sobreposição; crédito visível na própria frase."
+    },
+    {
+      "id": "V03",
+      "location": "Quatro zonas centrais",
+      "observation": "Quatro zonas conectadas por setas para a direita: prancha de projeto com edificação, relação tabular de serviços e quantidades, documento encadernado de custos de referência e planilha. As tabelas são esquemáticas e não exibem preços, quantidades ou dados de execução."
+    },
+    {
+      "id": "V04",
+      "location": "Rótulos e crédito no fim do percurso",
+      "observation": "Projeto → Serviços e quantidades → Custos de referência → Planilha orçamentária [TCU, 2014]. Os rótulos grandes estão legíveis e a citação está imediatamente abaixo da última zona, não apenas no rodapé geral."
+    },
+    {
+      "id": "V05",
+      "location": "Legenda sob o percurso",
+      "observation": "Esquema simplificado; síntese visual autoral baseada em TCU [2014, páginas 18, 20–21 e 37–38]. O crédito menor permanece legível no PNG e em Play, inclusive as páginas; não declara cópia do fluxograma do manual."
+    },
+    {
+      "id": "V06",
+      "location": "Faixa inferior teal",
+      "observation": "A faixa inferior teal destaca a associação descrição → serviço de referência e a ressalva de que o orçamento completo não é calculado. 'Nosso recorte: descrição → serviço de referência.' e 'Não calculamos o orçamento completo.' têm alto contraste e destaque."
+    },
+    {
+      "id": "V07",
+      "location": "Interpretação das setas",
+      "observation": "As setas do percurso são uma simplificação didática, não um procedimento automatizado executado pelo método; a faixa inferior delimita seu recorte. A ausência de BDI e formação de preço completo não é escondida como automação integral: o esquema está explicitamente simplificado."
+    },
+    {
+      "id": "V08",
+      "location": "Objeto inteiro",
+      "observation": "Não há fórmula, resultado, código de serviço, alegação de acerto, contador ou duração. Ilustrações novas, não reproduções de figuras do manual."
+    },
+    {
+      "id": "V09",
+      "location": "Play e workspace",
+      "observation": "As capturas play-tela-2.png e workspace-tela-2.png apresentam a mesma abertura. No workspace a tela 2 de 14 está selecionada; o contador pertence à interface, não ao PNG. O recibo registra Chromium independente, não Browser interno do Codex."
+    }
+  ],
+  "primary_support": {
+    "source": "TCU 2014, edição Brasília; PDF local conferido, impressão pp.18,20–21,37–38 (físicas23,25–26,42–43)",
+    "limits": "Conteúdo conceitual de orçamentação, não vigência da legislação. O manual inclui custos, ajustes e BDI; a representação autoral seleciona contexto e não substitui o procedimento integral.",
+    "provenance": "Ficha do PDF conferida e snapshot institucional autorizado de 15/10 reaberto; o portal foi consultado novamente hoje para identidade e avisos, sem tratar os bytes antigos como nova captura."
+  },
+  "scientific_checks": [
+    {
+      "criterion": "O01",
+      "status": "PASS",
+      "reason": "As quatro zonas explicam por que uma descrição de serviço importa para orçamentação antes de introduzir SINAPI; faixa inferior separa contexto amplo do alvo da pesquisa.",
+      "observations": [
+        "V02",
+        "V03",
+        "V06"
+      ]
+    },
+    {
+      "criterion": "O02",
+      "status": "PASS",
+      "reason": "Setas indicam percurso simplificado nomeado por projeto, serviços/quantidades, custos de referência e planilha; não há eixo numérico, escala ou unidade encoberta. A fala associada define custo unitário e conteúdo da planilha.",
+      "observations": [
+        "V03",
+        "V04",
+        "V05"
+      ]
+    },
+    {
+      "criterion": "O03",
+      "status": "PASS",
+      "reason": "Relações de domínio foram cotejadas com TCU pp.18,20–21,37–38. As tabelas vazias não simulam amostra nem orçamento observado; o recorte de vinculação corresponde ao artigo e às saídas do pipeline.",
+      "observations": [
+        "V03",
+        "V05",
+        "V06"
+      ]
+    },
+    {
+      "criterion": "O04",
+      "status": "NA",
+      "reason": "Não há transformação matemática, representação quantitativa nem conclusão de resultado derivada das formas: quatro zonas são etapas conceituais sem magnitude codificada.",
+      "observations": [
+        "V03",
+        "V08"
+      ]
+    },
+    {
+      "criterion": "O05",
+      "status": "PASS",
+      "reason": "Inspeção efetiva de PNG, Play e workspace: título/frase/rótulos/faixa e chamadas legíveis, sem cortes ou cruzamento de setas com texto; o crédito local pode ser lido.",
+      "observations": [
+        "V01",
+        "V02",
+        "V04",
+        "V05",
+        "V06",
+        "V09"
+      ]
+    },
+    {
+      "criterion": "O06",
+      "status": "PASS",
+      "reason": "Entrada contextual são projetos, relacionar/quantificar serviços e referenciar custos para uma planilha, conforme TCU. Não representa a execução do método: essa é delimitada como descrição → serviço de referência, coerente com consulta/seleção no código. Não precisa de cálculo exemplificado porque não ensina precificação nem método integral.",
+      "observations": [
+        "V03",
+        "V06",
+        "V07"
+      ]
+    },
+    {
+      "criterion": "O07",
+      "status": "PASS",
+      "reason": "Afirmação superior, percurso e legenda têm crédito TCU local. Fonte primária, autoria/ano e referência foram reconferidos; representação é síntese autoral explícita, não reprodução da figura18. Condições de reprodução da ficha lidas, sem alegar licença de figura reutilizada.",
+      "observations": [
+        "V02",
+        "V04",
+        "V05",
+        "V08"
+      ]
+    }
+  ],
+  "frontiers": [
+    {
+      "from": "Capa",
+      "to": "Nova abertura",
+      "relation": "Contextualização do problema anunciado",
+      "evidence": "Capa anuncia associação de descrições a serviços; abertura situa essa associação no orçamento sem antecipar o método."
+    },
+    {
+      "from": "Nova abertura",
+      "to": "Antiga 2 / atual 3",
+      "relation": "Especificação por exemplo",
+      "evidence": "Faixa inferior isola descrição → serviço de referência; a fala seguinte nomeia SINAPI e apresenta tubo/fornecimento e instalação, em vez de exigir domínio de Engenharia Civil na capa."
+    }
+  ],
+  "findings": [],
+  "limits": [
+    "Somente o novo objeto e duas fronteiras contextuais.",
+    "Nenhuma verificação ou certificação de duração total; notas anteriores preservadas não constituem cronometragem.",
+    "Não é auditoria integral do deck nem certificação experimental.",
+    "Browser interno indisponível no recibo; capturas são de Chromium independente."
+  ]
+}

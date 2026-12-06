@@ -1,0 +1,190 @@
+{
+  "status": "VISUAL_PREVIEWS_ONLY_NOT_IN_PRESENTATION",
+  "consulted_at": "2026-10-18T17:46:19.015028-04:00",
+  "kg_path": "src/sinapi_graphdb/kg/sinapi_kg.ttl",
+  "kg_sha256": "1b0da61a2bdf553784142da8dfc5cf77dc5fa52e5a2dd809c890f00ea2688db1",
+  "code_contract": "src/chain_kg/kg_store.py: STRUCTURAL_PREDICATES, get_component_attribute_combinations, search_services",
+  "options": [
+    {
+      "option": "torneira",
+      "primary_code": "100854",
+      "four_attributes_for_example": {
+        "ACABAMENTO": "CROMADA",
+        "INSTALACAO": "MESA",
+        "TIPO": "LAVATORIO",
+        "ACIONAMENTO": "SENSOR DE PRESENÇA"
+      },
+      "services": [
+        {
+          "code": "100854",
+          "description": "TORNEIRA CROMADA DE MESA PARA LAVATÓRIO COM SENSOR DE PRESENÇA. AF_02/2026",
+          "component": "TORNEIRA",
+          "document": "SINAPI-CT-LOUCAS-E-METAIS",
+          "document_page": "176",
+          "attributes": {
+            "ACABAMENTO": "CROMADA",
+            "ACIONAMENTO": "SENSOR DE PRESENÇA",
+            "INSTALACAO": "MESA",
+            "TIPO": "LAVATORIO"
+          },
+          "service_uri": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_LOUCAS_E_METAIS/100854"
+        },
+        {
+          "code": "106779",
+          "description": "TORNEIRA CROMADA DE MESA COM FECHAMENTO AUTOMÁTICO, PARA LAVATÓRIO - FORNECIMENTO E INSTALAÇÃO. AF_02/2026",
+          "component": "TORNEIRA",
+          "document": "SINAPI-CT-LOUCAS-E-METAIS",
+          "document_page": "230",
+          "attributes": {
+            "ACABAMENTO": "CROMADA",
+            "ACIONAMENTO": "FECHAMENTO AUTOMÁTICO",
+            "INSTALACAO": "MESA",
+            "TIPO": "LAVATORIO"
+          },
+          "service_uri": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_LOUCAS_E_METAIS/106779"
+        },
+        {
+          "code": "106778",
+          "description": "TORNEIRA CROMADA DE MESA COM ALAVANCA, PARA LAVATÓRIO DE SANITÁRIO PCD - FORNECIMENTO E INSTALAÇÃO AF_02/2026",
+          "component": "TORNEIRA",
+          "document": "SINAPI-CT-LOUCAS-E-METAIS",
+          "document_page": "256",
+          "attributes": {
+            "ACABAMENTO": "CROMADA",
+            "ACIONAMENTO": "COM ALAVANCA",
+            "APLICACAO": "PCD",
+            "INSTALACAO": "MESA",
+            "TIPO": "LAVATORIO"
+          },
+          "service_uri": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_LOUCAS_E_METAIS/106778"
+        }
+      ],
+      "didactic_match_counts": [
+        4,
+        3,
+        3
+      ],
+      "not_model_execution": true
+    },
+    {
+      "option": "cuba-sifao",
+      "primary_code": "86935",
+      "four_attributes_for_example": {
+        "TIPO": "CUBA",
+        "MATERIAL": "ACO INOX",
+        "ACESSORIO": "VALVULA METALICA",
+        "SUBTIPO": "SIFÃO FLEXÍVEL PVC"
+      },
+      "services": [
+        {
+          "code": "86935",
+          "description": "CUBA DE EMBUTIR DE AÇO INOXIDÁVEL MÉDIA, INCLUSO VÁLVULA TIPO AMERICANA EM METAL CROMADO E SIFÃO FLEXÍVEL EM PVC - FORNECIMENTO E INSTALAÇÃO. AF_02/2026",
+          "component": "KIT",
+          "document": "SINAPI-CT-LOUCAS-E-METAIS",
+          "document_page": "124",
+          "attributes": {
+            "ACESSORIO": "VALVULA METALICA",
+            "MATERIAL": "ACO INOX",
+            "SUBTIPO": "SIFÃO FLEXÍVEL PVC",
+            "TIPO": "CUBA"
+          },
+          "service_uri": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_LOUCAS_E_METAIS/86935"
+        },
+        {
+          "code": "86936",
+          "description": "CUBA DE EMBUTIR DE AÇO INOXIDÁVEL MÉDIA, INCLUSO VÁLVULA TIPO AMERICANA E SIFÃO TIPO GARRAFA EM METAL CROMADO - FORNECIMENTO E INSTALAÇÃO. AF_02/2026",
+          "component": "KIT",
+          "document": "SINAPI-CT-LOUCAS-E-METAIS",
+          "document_page": "126",
+          "attributes": {
+            "ACESSORIO": "VALVULA METALICA",
+            "MATERIAL": "ACO INOX",
+            "SUBTIPO": "SIFAO GARRAFA EM METAL",
+            "TIPO": "CUBA"
+          },
+          "service_uri": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_LOUCAS_E_METAIS/86936"
+        },
+        {
+          "code": "86938",
+          "description": "CUBA DE EMBUTIR OVAL EM LOUÇA BRANCA, 35 X 50 CM OU EQUIVALENTE, INCLUSO VÁLVULA E SIFÃO TIPO GARRAFA EM METAL CROMADO - FORNECIMENTO E INSTALAÇÃO. AF_02/2026",
+          "component": "KIT",
+          "document": "SINAPI-CT-LOUCAS-E-METAIS",
+          "document_page": "130",
+          "attributes": {
+            "ACESSORIO": "VALVULA METALICA",
+            "MATERIAL": "LOUCA",
+            "SUBTIPO": "SIFAO GARRAFA EM METAL",
+            "TIPO": "CUBA"
+          },
+          "service_uri": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_LOUCAS_E_METAIS/86938"
+        }
+      ],
+      "didactic_match_counts": [
+        4,
+        3,
+        2
+      ],
+      "not_model_execution": true
+    },
+    {
+      "option": "caixa-eletrica",
+      "primary_code": "91940",
+      "four_attributes_for_example": {
+        "FORMATO": "RETANGULAR 4”X2”",
+        "MATERIAL": "PVC",
+        "ALTURA_DE_INSTALACAO": "MÉDIA",
+        "TIPO_DE_FIXACAO": "ARGAMASSA"
+      },
+      "services": [
+        {
+          "code": "91940",
+          "description": "CAIXA RETANGULAR 4\" X 2\" MÉDIA (1,30 M DO PISO), PVC, INSTALADA EM PAREDE - FORNECIMENTO E INSTALAÇÃO AF_03/2023",
+          "component": "CAIXA INSTALADA EM PAREDE",
+          "document": "SINAPI-CT-INSTALACOES-ELETRICAS-ELETRODUTOS-EMBUTIDOS-CABOS-CAIXAS-TOMADAS-E-INTERRUPTORES",
+          "document_page": "203",
+          "attributes": {
+            "ALTURA_DE_INSTALACAO": "MÉDIA",
+            "FORMATO": "RETANGULAR 4”X2”",
+            "MATERIAL": "PVC",
+            "TIPO_DE_FIXACAO": "ARGAMASSA"
+          },
+          "service_uri": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_INSTALACOES_ELETRICAS_ELETRODUTOS_EMBUTIDOS_CABOS_CAIXAS_TOMADAS_E_INTERRUPTORES/91940"
+        },
+        {
+          "code": "91943",
+          "description": "CAIXA RETANGULAR 4\" X 4\" MÉDIA (1,30 M DO PISO), PVC, INSTALADA EM PAREDE - FORNECIMENTO E INSTALAÇÃO AF_03/2023",
+          "component": "CAIXA INSTALADA EM PAREDE",
+          "document": "SINAPI-CT-INSTALACOES-ELETRICAS-ELETRODUTOS-EMBUTIDOS-CABOS-CAIXAS-TOMADAS-E-INTERRUPTORES",
+          "document_page": "209",
+          "attributes": {
+            "ALTURA_DE_INSTALACAO": "MÉDIA",
+            "FORMATO": "QUADRADA 4”X4”",
+            "MATERIAL": "PVC",
+            "TIPO_DE_FIXACAO": "ARGAMASSA"
+          },
+          "service_uri": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_INSTALACOES_ELETRICAS_ELETRODUTOS_EMBUTIDOS_CABOS_CAIXAS_TOMADAS_E_INTERRUPTORES/91943"
+        },
+        {
+          "code": "92868",
+          "description": "CAIXA RETANGULAR 4\" X 2\" MÉDIA (1,30 M DO PISO), METÁLICA, INSTALADA EM PAREDE - FORNECIMENTO E INSTALAÇÃO AF_03/2023",
+          "component": "CAIXA INSTALADA EM PAREDE",
+          "document": "SINAPI-CT-INSTALACOES-ELETRICAS-ELETRODUTOS-EMBUTIDOS-CABOS-CAIXAS-TOMADAS-E-INTERRUPTORES",
+          "document_page": "399",
+          "attributes": {
+            "ALTURA_DE_INSTALACAO": "MÉDIA",
+            "FORMATO": "RETANGULAR 4”X2”",
+            "MATERIAL": "METÁLICA",
+            "TIPO_DE_FIXACAO": "ARGAMASSA"
+          },
+          "service_uri": "https://example.org/sinapi-kg/resource/servico/SINAPI_CT_INSTALACOES_ELETRICAS_ELETRODUTOS_EMBUTIDOS_CABOS_CAIXAS_TOMADAS_E_INTERRUPTORES/92868"
+        }
+      ],
+      "didactic_match_counts": [
+        4,
+        3,
+        3
+      ],
+      "not_model_execution": true
+    }
+  ]
+}

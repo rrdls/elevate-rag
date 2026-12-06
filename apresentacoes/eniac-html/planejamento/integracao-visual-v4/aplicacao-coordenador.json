@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-10-18T04:24:33Z",
+  "reviewer": "/root",
+  "state": "EXACT_INDEPENDENTLY_CHECKED_CANDIDATE_APPLIED_NOT_DECK_APPROVAL",
+  "operation": "Cópia mecânica dos bytes exatos do candidato para o registro canônico, após validação explícita dos hashes, reconstrução e preservação; nenhum texto de julgamento foi redigido durante a aplicação.",
+  "target": "apresentacoes/eniac-html/validacao/slides-review-v4.json",
+  "before_sha256": "7bdfe45d489f3154cdbd9e92c2a8464fab9ab430625820cc91d2e59a5350a7ee",
+  "candidate_and_after_sha256": "e2d81d54b2f1578217f325c8eef374d54b8709536600ffccfb6bd5b24893bb43",
+  "execution_receipt_sha256": "9fcff443fa7ea6b71402b0e5cb26ddd8df7447148840beccd0a9b7a382650020",
+  "independent_verification_sha256": "8aec77e282aa8a7aa6e6b4bd5c894af7beeed76675931b26d40eb02e7e4eb4cd",
+  "inventory_sha256": "12e486092d04465250b6378bc10681d92827b2d0ff1a51e6f0c692aaac4089fc",
+  "source_files_rechecked_immediately_before_copy": 283,
+  "preserved_other_pairs_exact_bytes": 185,
+  "coordinator_actions": [
+    "Leitura integral do helper, dos testes, README, complemento de cinco juízos e parecer técnico independente.",
+    "Execução própria dos seis testes locais, todos aprovados; não confundida com os testes independentes do outro agente.",
+    "Reconstrução spliceCandidate(original, pares) produzindo os mesmos bytes do candidato autorizado.",
+    "Comparação literal dos 185 objetos C*/G* antes/depois, sem mudança de estado ou conteúdo.",
+    "Conferência dos 283 arquivos de source_snapshot, do inventário, PDF e parecer independente antes de copiar.",
+    "Leitura do SHA canônico após a cópia e execução do gate oficial sobre o canônico atual."
+  ],
+  "additional_post_application_checks": {
+    "official_slide_gate_tests_passed": 20,
+    "official_slide_gate_test_command": "python -m unittest discover -s .agents/skills/create-html-slides/tests -v",
+    "all_other_282_snapshot_files_unchanged": true,
+    "only_intentionally_changed_snapshot_file": "apresentacoes/eniac-html/validacao/slides-review-v4.json",
+    "impact_notice_local_source_hashes_verified": 3
+  },
+  "gate_after_application": {
+    "decision": "REJECTED_RECORD",
+    "report_path": "apresentacoes/eniac-html/validacao/slides-gate-v4.json",
+    "report_sha256": "5fc6a33ed68987263814cc22c3dd8ccd2ea502878f5e9854350a4a8d8c3ffc47",
+    "PASS": 360,
+    "UNKNOWN": 185,
+    "errors": 555,
+    "interpretation": "Somente critérios C*/G* ainda abertos; não é aprovação científica nem do conjunto."
+  },
+  "historical_limits": "README, verificação independente e source_snapshot documentam o estado antes da aplicação. O hash antigo do target dentro desses recibos é histórico; o único arquivo intencionalmente substituído nesta operação é o canônico declarado, pelo SHA novo autorizado.",
+  "no_changes": ["Conteúdo dos slides", "Falas", "PDF", "Código de produção", "Dados/artigo/dissertação", "Outras frentes do repositório"],
+  "next": "Confrontar e integrar o mérito científico atual, preservando critérios e pendências; não preencher os 185 pares restantes para fazer o gate passar."
+}

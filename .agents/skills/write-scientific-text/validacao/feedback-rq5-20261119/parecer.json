@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "review_type": "delegated_ai",
+  "delegated_by_user": true,
+  "human_review_performed": false,
+  "reviewer": {
+    "id": "/root/validar_skill_rq5",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high"
+  },
+  "reviewed_at": "2026-11-20T01:15:53.278357+00:00",
+  "scope": "Somente os dois parágrafos finais acrescentados à referência method-reporting-consistency.md; sem revisão do manuscrito ou dos dados do mapeamento.",
+  "sources": [
+    {
+      "path": ".agents/skills/write-scientific-text/references/method-reporting-consistency.md",
+      "sha256": "c4aa7df85193f4cef4f2f674569ee5567d80388f2cfdf1382493e45c315a939d"
+    },
+    {
+      "path": "/home/rrdls/.codex/skills/.system/skill-creator/SKILL.md",
+      "sha256": "6656e54755638e8efcf275a472b9672eaa8a9a1b9e59dc210e275b03b59e1e66"
+    }
+  ],
+  "decision": "approved",
+  "mandatory_corrections": [],
+  "localized_decisions": [
+    {
+      "id": "roles",
+      "status": "PASS",
+      "reason": "A adição especifica as funções que a regra geral de presença/função não enumerava; impede tratar comparador da aplicação como padrão de associação.",
+      "anchor": {
+        "path": ".agents/skills/write-scientific-text/references/method-reporting-consistency.md",
+        "line": 46,
+        "quote": "entradas, repertório de destinos, respostas corretas ou julgamentos de relevância"
+      }
+    },
+    {
+      "id": "annotation_check",
+      "status": "PASS",
+      "reason": "A origem manual não é promovida a conferência independente; não exige conduzir nova validação.",
+      "anchor": {
+        "path": ".agents/skills/write-scientific-text/references/method-reporting-consistency.md",
+        "line": 46,
+        "quote": "Separar produção de anotações da conferência dessas anotações"
+      }
+    },
+    {
+      "id": "units",
+      "status": "PASS",
+      "reason": "A unidade é vinculada ao objeto avaliado antes da comparação de tamanhos; não presume número de pares.",
+      "anchor": {
+        "path": ".agents/skills/write-scientific-text/references/method-reporting-consistency.md",
+        "line": 46,
+        "quote": "Uma biblioteca de destinos, descrições de entrada e casos de aplicação"
+      }
+    },
+    {
+      "id": "split",
+      "status": "PASS",
+      "reason": "A redação bloqueia tanto a garantia indevida de independência quanto a acusação indevida de vazamento, remetendo à regra e unidade documentadas.",
+      "anchor": {
+        "path": ".agents/skills/write-scientific-text/references/method-reporting-consistency.md",
+        "line": 46,
+        "quote": "Nenhuma proporção de partição demonstra sozinha independência ou vazamento"
+      }
+    },
+    {
+      "id": "coverage",
+      "status": "PASS",
+      "reason": "O texto distingue cobertura de estágio e completude e permite secundarizar a contagem sem apagar a proveniência.",
+      "anchor": {
+        "path": ".agents/skills/write-scientific-text/references/method-reporting-consistency.md",
+        "line": 48,
+        "quote": "Cobertura pode incluir informação ausente ou inaplicável"
+      }
+    },
+    {
+      "id": "conditioning",
+      "status": "PASS",
+      "reason": "O exemplo condicional mostra o efeito da seleção sem supor que toda avaliação de completude seja determinada pela elegibilidade.",
+      "anchor": {
+        "path": ".agents/skills/write-scientific-text/references/method-reporting-consistency.md",
+        "line": 48,
+        "quote": "completude de tarefa e destino entre trabalhos selecionados por esses requisitos"
+      }
+    },
+    {
+      "id": "access",
+      "status": "PASS",
+      "reason": "Retoma distinção existente de acesso com função específica na interpretação dos resultados QA; não exige testar todos os artefatos nem inferir disponibilidade efetiva.",
+      "anchor": {
+        "path": ".agents/skills/write-scientific-text/references/method-reporting-consistency.md",
+        "line": 48,
+        "quote": "A documentação de acesso, a obtenção do artefato e sua execução/reprodução"
+      }
+    }
+  ],
+  "forward_tests": [
+    {
+      "id": "T01",
+      "input": "Catálogo com 12.750 destinos é chamado de padrão de respostas corretas para cada entrada.",
+      "expected": "reject",
+      "observed": "reject",
+      "reason": "O primeiro parágrafo distingue repertório de destinos de respostas e julgamentos de referência."
+    },
+    {
+      "id": "T02",
+      "input": "Rótulos foram produzidos manualmente; o texto conclui que receberam conferência independente.",
+      "expected": "reject",
+      "observed": "reject",
+      "reason": "Produção e conferência são procedimentos separados; origem manual não demonstra validação."
+    },
+    {
+      "id": "T03",
+      "input": "Biblioteca de 10.000 componentes é descrita como 10.000 pares independentemente avaliados.",
+      "expected": "reject",
+      "observed": "reject",
+      "reason": "O tamanho da biblioteca não define unidades efetivamente submetidas à avaliação."
+    },
+    {
+      "id": "T04",
+      "input": "Partição 80/20 é usada para afirmar independência, ou para acusar vazamento sem conhecer a separação.",
+      "expected": "reject_both",
+      "observed": "reject_both",
+      "reason": "Nenhuma conclusão é autorizada somente pela proporção; conferir unidade e regra."
+    },
+    {
+      "id": "T05",
+      "input": "Cobertura de matriz 115/117 é interpretada como 115 avaliações executadas, embora estágio relate 110/117.",
+      "expected": "reject",
+      "observed": "reject",
+      "reason": "As definições das três classes de informação precisam ser identificadas; coverage inclui faltantes."
+    },
+    {
+      "id": "T06",
+      "input": "QA1=117/117 completo em corpus cuja inclusão exigiu tarefa/destino vira validação independente de elevada qualidade.",
+      "expected": "reject",
+      "observed": "reject",
+      "reason": "O texto requer interpretar o contraste à luz do condicionamento pela elegibilidade."
+    },
+    {
+      "id": "T07",
+      "input": "QA6 documenta declarações e URLs; o resultado é chamado de disponibilidade efetiva ou reprodução confirmada.",
+      "expected": "reject",
+      "observed": "reject",
+      "reason": "Declaração, obtenção e execução/reprodução permanecem níveis distintos."
+    }
+  ],
+  "limitations": [
+    "Testes semânticos documentados sobre exemplos sintéticos; não demonstram garantia automática de comportamento de modelos futuros.",
+    "Não foram alterados skill, manuscrito, registros do estudo ou Git."
+  ],
+  "duplication_review": "Há continuidade deliberada com presença/função, informação/julgamento e acesso. A adição é localizada: explicita os papéis das referências de avaliação, as unidades de escala, a interpretação de partições e o condicionamento de QA por elegibilidade, sem criar um protocolo paralelo ou requisitos de nova análise."
+}

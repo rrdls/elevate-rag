@@ -1,0 +1,7059 @@
+[
+  {
+    "module": 1,
+    "title": "Abertura do módulo",
+    "section": "Abertura do módulo",
+    "heading": 0,
+    "notes": "Duração: 20 minutos Objetivo: Compreender as limitações dos Large Language Models (LLMs), os benefícios e desafios da utilização de contexto e a necessidade de mecanismos de recuperação de conhecimento externo.\n\nA proposta deste módulo é construir progressivamente a motivação para o RAG, sem apresentar formalmente sua definição até o próximo módulo.",
+    "blocks": [
+      {
+        "index": 1
+      },
+      {
+        "index": 2
+      }
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 1,
+    "title": "Distribuição do tempo",
+    "section": "Distribuição do tempo",
+    "heading": 3,
+    "notes": "Fonte: módulo 1, Distribuição do tempo",
+    "blocks": [
+      {
+        "index": 4
+      }
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 1,
+    "title": "Problematização inicial",
+    "section": "1.1",
+    "heading": 6,
+    "notes": "Peça que a turma diga quais fontes consultaria antes de responder. Payment Service é um microsserviço fictício usado ao longo da aula.",
+    "blocks": [
+      {
+        "index": 7
+      },
+      {
+        "index": 8
+      },
+      {
+        "index": 9
+      },
+      {
+        "index": 10
+      },
+      {
+        "index": 11
+      }
+    ],
+    "columnBreak": 3,
+    "part": 1,
+    "totalParts": 2
+  },
+  {
+    "module": 1,
+    "title": "Problematização inicial",
+    "section": "1.1",
+    "heading": 6,
+    "notes": "Peça que a turma diga quais fontes consultaria antes de responder. Payment Service é um microsserviço fictício usado ao longo da aula.",
+    "blocks": [
+      {
+        "index": 12
+      },
+      {
+        "index": 13
+      },
+      {
+        "index": 14
+      },
+      {
+        "index": 15
+      }
+    ],
+    "part": 2,
+    "totalParts": 2
+  },
+  {
+    "module": 1,
+    "title": "Como um LLM adquire conhecimento",
+    "section": "1.2",
+    "heading": 17,
+    "notes": "Use um prefixo curto de frase. Explique a diferença entre ajustar os pesos no treinamento e gerar tokens a partir de pesos já treinados durante a inferência.",
+    "blocks": [],
+    "subtopics": [
+      "1.2.1. Treinamento de um LLM",
+      "1.2.2. Conhecimento paramétrico",
+      "1.2.3. LLM vs. banco de dados"
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 1,
+    "title": "Treinamento de um LLM",
+    "section": "1.2.1",
+    "heading": 18,
+    "notes": "Use um prefixo curto de frase. Explique a diferença entre ajustar os pesos no treinamento e gerar tokens a partir de pesos já treinados durante a inferência.",
+    "blocks": [
+      {
+        "index": 19
+      }
+    ],
+    "part": 1,
+    "totalParts": 5
+  },
+  {
+    "module": 1,
+    "title": "Treinamento de um LLM",
+    "section": "1.2.1",
+    "heading": 18,
+    "notes": "Use um prefixo curto de frase. Explique a diferença entre ajustar os pesos no treinamento e gerar tokens a partir de pesos já treinados durante a inferência.",
+    "blocks": [
+      {
+        "index": 20,
+        "path": [
+          0
+        ]
+      },
+      {
+        "index": 20,
+        "path": [
+          1
+        ]
+      },
+      {
+        "index": 20,
+        "path": [
+          2
+        ]
+      },
+      {
+        "index": 20,
+        "path": [
+          3
+        ]
+      },
+      {
+        "index": 20,
+        "path": [
+          4
+        ]
+      },
+      {
+        "index": 20,
+        "path": [
+          5
+        ]
+      },
+      {
+        "index": 20,
+        "path": [
+          6
+        ]
+      },
+      {
+        "index": 20,
+        "path": [
+          7
+        ]
+      },
+      {
+        "index": 20,
+        "path": [
+          8
+        ]
+      },
+      {
+        "index": 20,
+        "path": [
+          9
+        ]
+      }
+    ],
+    "part": 2,
+    "totalParts": 5
+  },
+  {
+    "module": 1,
+    "title": "Treinamento de um LLM",
+    "section": "1.2.1",
+    "heading": 18,
+    "notes": "Use um prefixo curto de frase. Explique a diferença entre ajustar os pesos no treinamento e gerar tokens a partir de pesos já treinados durante a inferência.",
+    "blocks": [
+      {
+        "index": 20,
+        "path": [
+          10
+        ]
+      }
+    ],
+    "part": 3,
+    "totalParts": 5
+  },
+  {
+    "module": 1,
+    "title": "Treinamento de um LLM",
+    "section": "1.2.1",
+    "heading": 18,
+    "notes": "Use um prefixo curto de frase. Explique a diferença entre ajustar os pesos no treinamento e gerar tokens a partir de pesos já treinados durante a inferência.",
+    "blocks": [
+      {
+        "index": 21
+      },
+      {
+        "index": 22
+      }
+    ],
+    "part": 4,
+    "totalParts": 5
+  },
+  {
+    "module": 1,
+    "title": "Treinamento de um LLM",
+    "section": "1.2.1",
+    "heading": 18,
+    "notes": "Use um prefixo curto de frase. Explique a diferença entre ajustar os pesos no treinamento e gerar tokens a partir de pesos já treinados durante a inferência.",
+    "blocks": [
+      {
+        "index": 23
+      }
+    ],
+    "part": 5,
+    "totalParts": 5
+  },
+  {
+    "module": 1,
+    "title": "Conhecimento paramétrico",
+    "section": "1.2.2",
+    "heading": 24,
+    "notes": "A comparação é conceitual. O modelo pode memorizar fatos e produzir sequências observadas, mas seus parâmetros não oferecem uma interface de consulta por registro.",
+    "blocks": [
+      {
+        "index": 25
+      },
+      {
+        "index": 26
+      },
+      {
+        "index": 27
+      }
+    ],
+    "columnBreak": 1,
+    "part": 1,
+    "totalParts": 2
+  },
+  {
+    "module": 1,
+    "title": "Conhecimento paramétrico",
+    "section": "1.2.2",
+    "heading": 24,
+    "notes": "A comparação é conceitual. O modelo pode memorizar fatos e produzir sequências observadas, mas seus parâmetros não oferecem uma interface de consulta por registro.",
+    "blocks": [
+      {
+        "index": 28
+      },
+      {
+        "index": 29
+      },
+      {
+        "index": 30
+      }
+    ],
+    "part": 2,
+    "totalParts": 2
+  },
+  {
+    "module": 1,
+    "title": "LLM vs. banco de dados",
+    "section": "1.2.3",
+    "heading": 31,
+    "notes": "Essa comparação é particularmente útil para desenvolvedores de software.\n\nConceito-chave: Um LLM é capaz de gerar respostas utilizando o conhecimento adquirido durante o treinamento, mas não deve ser tratado como uma fonte de verdade.",
+    "blocks": [
+      {
+        "index": 32
+      },
+      {
+        "index": 33
+      },
+      {
+        "index": 34
+      }
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 1,
+    "title": "Limitações dos LLMs",
+    "section": "1.3",
+    "heading": 36,
+    "notes": "Diferencie um dado ausente de uma resposta incorreta. Peça um caso de cada categoria. O limite temporal depende da versão, do treinamento e das fontes acessíveis durante a execução.",
+    "blocks": [
+      {
+        "index": 37
+      },
+      {
+        "index": 38
+      }
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 1,
+    "title": "Limitações temporais do conhecimento",
+    "section": "1.3.1",
+    "heading": 39,
+    "notes": "O conhecimento adquirido durante o treinamento está condicionado aos dados utilizados nesse processo.\n\nInformações publicadas ou alteradas posteriormente podem não estar representadas nos parâmetros do modelo.",
+    "blocks": [
+      {
+        "index": 40
+      },
+      {
+        "index": 41
+      },
+      {
+        "index": 42
+      }
+    ],
+    "part": 1,
+    "totalParts": 2
+  },
+  {
+    "module": 1,
+    "title": "Limitações temporais do conhecimento",
+    "section": "1.3.1",
+    "heading": 39,
+    "notes": "Imagine que uma API corporativa sofreu alterações:\n\nSe o modelo tiver aprendido apenas a documentação antiga, poderá fornecer instruções incompatíveis com a versão atual.\n\nIsso é especialmente problemático em ambientes nos quais o conhecimento muda frequentemente.",
+    "blocks": [
+      {
+        "index": 43
+      },
+      {
+        "index": 44
+      },
+      {
+        "index": 45
+      },
+      {
+        "index": 46
+      },
+      {
+        "index": 47
+      }
+    ],
+    "part": 2,
+    "totalParts": 2
+  },
+  {
+    "module": 1,
+    "title": "Ausência de conhecimento privado",
+    "section": "1.3.2",
+    "heading": 48,
+    "notes": "Um LLM genérico não possui acesso automático às informações internas de uma organização.\n\nConsidere a seguinte pergunta:",
+    "blocks": [
+      {
+        "index": 49
+      },
+      {
+        "index": 50
+      },
+      {
+        "index": 51
+      }
+    ],
+    "part": 1,
+    "totalParts": 2
+  },
+  {
+    "module": 1,
+    "title": "Ausência de conhecimento privado",
+    "section": "1.3.2",
+    "heading": 48,
+    "notes": "Fonte: módulo 1, 1.3.2. Ausência de conhecimento privado",
+    "blocks": [
+      {
+        "index": 52
+      }
+    ],
+    "part": 2,
+    "totalParts": 2
+  },
+  {
+    "module": 1,
+    "title": "Alucinações (Hallucinations)",
+    "section": "1.3.3",
+    "heading": 53,
+    "notes": "Fonte: módulo 1, 1.3.3. Alucinações (Hallucinations)",
+    "blocks": [
+      {
+        "index": 54
+      },
+      {
+        "index": 55
+      },
+      {
+        "index": 56
+      }
+    ],
+    "part": 1,
+    "totalParts": 3
+  },
+  {
+    "module": 1,
+    "title": "Alucinações (Hallucinations)",
+    "section": "1.3.3",
+    "heading": 53,
+    "notes": "O código parece válido. Entretanto, o método enable_automatic_retry() não existe na documentação hipotética da biblioteca.",
+    "blocks": [
+      {
+        "index": 57
+      },
+      {
+        "index": 58
+      }
+    ],
+    "part": 2,
+    "totalParts": 3
+  },
+  {
+    "module": 1,
+    "title": "Alucinações (Hallucinations)",
+    "section": "1.3.3",
+    "heading": 53,
+    "notes": "Plausibilidade não é sinônimo de veracidade.\n\nA fluência de uma resposta, sua estrutura e o nível de confiança transmitido pelo texto não garantem sua precisão factual.",
+    "blocks": [
+      {
+        "index": 59
+      },
+      {
+        "index": 60
+      },
+      {
+        "index": 61
+      }
+    ],
+    "columnBreak": 2,
+    "part": 3,
+    "totalParts": 3
+  },
+  {
+    "module": 1,
+    "title": "Contexto como alternativa",
+    "section": "1.4",
+    "heading": 63,
+    "notes": "Mostre que um documento pode ser atualizado na fonte sem retreinar o modelo. Para influenciar a próxima resposta, a versão correta precisa chegar ao contexto.",
+    "blocks": [
+      {
+        "index": 64
+      }
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 1,
+    "title": "O que é contexto?",
+    "section": "1.4.1",
+    "heading": 65,
+    "notes": "Mostre que um documento pode ser atualizado na fonte sem retreinar o modelo. Para influenciar a próxima resposta, a versão correta precisa chegar ao contexto.",
+    "blocks": [
+      {
+        "index": 66
+      },
+      {
+        "index": 67
+      },
+      {
+        "index": 68
+      }
+    ],
+    "part": 1,
+    "totalParts": 2
+  },
+  {
+    "module": 1,
+    "title": "O que é contexto?",
+    "section": "1.4.1",
+    "heading": 65,
+    "notes": "Mostre que um documento pode ser atualizado na fonte sem retreinar o modelo. Para influenciar a próxima resposta, a versão correta precisa chegar ao contexto.",
+    "blocks": [
+      {
+        "index": 69
+      },
+      {
+        "index": 70
+      }
+    ],
+    "part": 2,
+    "totalParts": 2
+  },
+  {
+    "module": 1,
+    "title": "Conhecimento paramétrico vs. não paramétrico",
+    "section": "1.4.2",
+    "heading": 71,
+    "notes": "Uma fonte externa de conhecimento pode ser utilizada para complementar aquilo que o modelo aprendeu durante o treinamento.",
+    "blocks": [
+      {
+        "index": 72
+      },
+      {
+        "index": 73
+      }
+    ],
+    "part": 1,
+    "totalParts": 2
+  },
+  {
+    "module": 1,
+    "title": "Conhecimento paramétrico vs. não paramétrico",
+    "section": "1.4.2",
+    "heading": 71,
+    "notes": "Quando fornecemos conhecimento externo no prompt, estamos disponibilizando informações não paramétricas ao modelo durante a inferência.",
+    "blocks": [
+      {
+        "index": 74
+      },
+      {
+        "index": 75
+      }
+    ],
+    "part": 2,
+    "totalParts": 2
+  },
+  {
+    "module": 1,
+    "title": "Demonstração prática: com e sem contexto",
+    "section": "1.4.3",
+    "heading": 76,
+    "notes": "Alterne os estados. Sem documento, a resposta ilustrativa inventa timeout e backoff. Com a documentação fictícia v2.1, a resposta usa 5 segundos de timeout, até 3 tentativas em falhas transitórias, intervalo de 2 segundos e a exceção de estorno. Grounding é fundamentar a resposta na evidência. Contexto incorreto ou mal utilizado ainda pode levar a erros.",
+    "blocks": [
+      {
+        "index": 77
+      },
+      {
+        "index": 78
+      }
+    ],
+    "part": 1,
+    "totalParts": 3
+  },
+  {
+    "module": 1,
+    "title": "Com contexto",
+    "section": "1.4.3",
+    "heading": 76,
+    "notes": "Alterne os estados. Sem documento, a resposta ilustrativa inventa timeout e backoff. Com a documentação fictícia v2.1, a resposta usa 5 segundos de timeout, até 3 tentativas em falhas transitórias, intervalo de 2 segundos e a exceção de estorno. Grounding é fundamentar a resposta na evidência. Contexto incorreto ou mal utilizado ainda pode levar a erros.",
+    "blocks": [
+      {
+        "index": 78,
+        "preset": {
+          "withContext": true
+        }
+      }
+    ],
+    "part": 2,
+    "totalParts": 3
+  },
+  {
+    "module": 1,
+    "title": "Demonstração prática: com e sem contexto",
+    "section": "1.4.3",
+    "heading": 76,
+    "notes": "Alterne os estados. Sem documento, a resposta ilustrativa inventa timeout e backoff. Com a documentação fictícia v2.1, a resposta usa 5 segundos de timeout, até 3 tentativas em falhas transitórias, intervalo de 2 segundos e a exceção de estorno. Grounding é fundamentar a resposta na evidência. Contexto incorreto ou mal utilizado ainda pode levar a erros.",
+    "blocks": [
+      {
+        "index": 79
+      }
+    ],
+    "part": 3,
+    "totalParts": 3
+  },
+  {
+    "module": 1,
+    "title": "Grounding",
+    "section": "1.4.4",
+    "heading": 80,
+    "notes": "Fonte: módulo 1, 1.4.4. Grounding",
+    "blocks": [
+      {
+        "index": 81
+      },
+      {
+        "index": 82
+      },
+      {
+        "index": 83
+      }
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 1,
+    "title": "Desafios da utilização de contexto",
+    "section": "1.5",
+    "heading": 85,
+    "notes": "Use o exemplo de um milhão de tokens do material. A escala é linear e as capacidades são hipotéticas. A divisão exata em tokens depende do tokenizador.",
+    "blocks": [
+      {
+        "index": 86
+      },
+      {
+        "index": 87
+      },
+      {
+        "index": 88
+      }
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 1,
+    "title": "Tokens e janela de contexto",
+    "section": "1.5.1",
+    "heading": 89,
+    "notes": "Use o exemplo de um milhão de tokens do material. A escala é linear e as capacidades são hipotéticas. A divisão exata em tokens depende do tokenizador.",
+    "blocks": [
+      {
+        "index": 90
+      },
+      {
+        "index": 91
+      },
+      {
+        "index": 92
+      },
+      {
+        "index": 93
+      }
+    ],
+    "part": 1,
+    "totalParts": 4
+  },
+  {
+    "module": 1,
+    "title": "Tokens e janela de contexto",
+    "section": "1.5.1",
+    "heading": 89,
+    "notes": "Use o exemplo de um milhão de tokens do material. A escala é linear e as capacidades são hipotéticas. A divisão exata em tokens depende do tokenizador.",
+    "blocks": [
+      {
+        "index": 94
+      },
+      {
+        "index": 95
+      },
+      {
+        "index": 96
+      },
+      {
+        "index": 97
+      }
+    ],
+    "part": 2,
+    "totalParts": 4
+  },
+  {
+    "module": 1,
+    "title": "Tokens e janela de contexto",
+    "section": "1.5.1",
+    "heading": 89,
+    "notes": "Use o exemplo de um milhão de tokens do material. A escala é linear e as capacidades são hipotéticas. A divisão exata em tokens depende do tokenizador.",
+    "blocks": [
+      {
+        "index": 98
+      }
+    ],
+    "part": 3,
+    "totalParts": 4
+  },
+  {
+    "module": 1,
+    "title": "Tokens e janela de contexto",
+    "section": "1.5.1",
+    "heading": 89,
+    "notes": "Use o exemplo de um milhão de tokens do material. A escala é linear e as capacidades são hipotéticas. A divisão exata em tokens depende do tokenizador.",
+    "blocks": [
+      {
+        "index": 99
+      },
+      {
+        "index": 100
+      },
+      {
+        "index": 101
+      }
+    ],
+    "part": 4,
+    "totalParts": 4
+  },
+  {
+    "module": 1,
+    "title": "Impacto no custo",
+    "section": "1.5.2",
+    "heading": 102,
+    "notes": "Comece com 110 mil contra 2 mil tokens de documentos por consulta, 1.000 consultas por dia e US$ 2 por milhão. Resultado de US$ 6.600 contra US$ 120. O preço é hipotético e considera que as entradas cabem no limite. O custo total da aplicação inclui outros componentes.",
+    "blocks": [
+      {
+        "index": 103
+      },
+      {
+        "index": 104
+      },
+      {
+        "index": 105
+      },
+      {
+        "index": 106
+      },
+      {
+        "index": 107
+      },
+      {
+        "index": 108
+      }
+    ],
+    "part": 1,
+    "totalParts": 4
+  },
+  {
+    "module": 1,
+    "title": "Impacto no custo",
+    "section": "1.5.2",
+    "heading": 102,
+    "notes": "Comece com 110 mil contra 2 mil tokens de documentos por consulta, 1.000 consultas por dia e US$ 2 por milhão. Resultado de US$ 6.600 contra US$ 120. O preço é hipotético e considera que as entradas cabem no limite. O custo total da aplicação inclui outros componentes.",
+    "blocks": [
+      {
+        "index": 109
+      },
+      {
+        "index": 110
+      }
+    ],
+    "part": 2,
+    "totalParts": 4
+  },
+  {
+    "module": 1,
+    "title": "110.000 tokens na documentação",
+    "section": "1.5.2",
+    "heading": 102,
+    "notes": "Comece com 110 mil contra 2 mil tokens de documentos por consulta, 1.000 consultas por dia e US$ 2 por milhão. Resultado de US$ 6.600 contra US$ 120. O preço é hipotético e considera que as entradas cabem no limite. O custo total da aplicação inclui outros componentes.",
+    "blocks": [
+      {
+        "index": 110,
+        "preset": {
+          "docTokens": 110000
+        }
+      }
+    ],
+    "part": 3,
+    "totalParts": 4
+  },
+  {
+    "module": 1,
+    "title": "Impacto no custo",
+    "section": "1.5.2",
+    "heading": 102,
+    "notes": "Comece com 110 mil contra 2 mil tokens de documentos por consulta, 1.000 consultas por dia e US$ 2 por milhão. Resultado de US$ 6.600 contra US$ 120. O preço é hipotético e considera que as entradas cabem no limite. O custo total da aplicação inclui outros componentes.",
+    "blocks": [
+      {
+        "index": 111
+      }
+    ],
+    "part": 4,
+    "totalParts": 4
+  },
+  {
+    "module": 1,
+    "title": "Impacto na latência",
+    "section": "1.5.3",
+    "heading": 112,
+    "notes": "Diferencie tempo até o primeiro token e tempo total. Na aplicação completa, o tempo de recuperação também entra na latência fim a fim.",
+    "blocks": [
+      {
+        "index": 113
+      },
+      {
+        "index": 114
+      },
+      {
+        "index": 115
+      },
+      {
+        "index": 116
+      }
+    ],
+    "part": 1,
+    "totalParts": 2
+  },
+  {
+    "module": 1,
+    "title": "Impacto na latência",
+    "section": "1.5.3",
+    "heading": 112,
+    "notes": "Diferencie tempo até o primeiro token e tempo total. Na aplicação completa, o tempo de recuperação também entra na latência fim a fim.",
+    "blocks": [
+      {
+        "index": 117
+      },
+      {
+        "index": 118
+      }
+    ],
+    "part": 2,
+    "totalParts": 2
+  },
+  {
+    "module": 1,
+    "title": "Excesso de informações e ruído",
+    "section": "1.5.4",
+    "heading": 119,
+    "notes": "Explique que o desenho representa posições possíveis da mesma evidência. Ele não é um gráfico de desempenho nem implica que todos os modelos falhem do mesmo modo. Janela maior amplia a capacidade, mas não garante uso uniforme nem elimina custo, latência e ruído.",
+    "blocks": [
+      {
+        "index": 120
+      },
+      {
+        "index": 121
+      },
+      {
+        "index": 122
+      },
+      {
+        "index": 123
+      }
+    ],
+    "part": 1,
+    "totalParts": 3
+  },
+  {
+    "module": 1,
+    "title": "Excesso de informações e ruído",
+    "section": "1.5.4",
+    "heading": 119,
+    "notes": "Explique que o desenho representa posições possíveis da mesma evidência. Ele não é um gráfico de desempenho nem implica que todos os modelos falhem do mesmo modo. Janela maior amplia a capacidade, mas não garante uso uniforme nem elimina custo, latência e ruído.",
+    "blocks": [
+      {
+        "index": 124
+      },
+      {
+        "index": 125
+      }
+    ],
+    "part": 2,
+    "totalParts": 3
+  },
+  {
+    "module": 1,
+    "title": "Excesso de informações e ruído",
+    "section": "1.5.4",
+    "heading": 119,
+    "notes": "Explique que o desenho representa posições possíveis da mesma evidência. Ele não é um gráfico de desempenho nem implica que todos os modelos falhem do mesmo modo. Janela maior amplia a capacidade, mas não garante uso uniforme nem elimina custo, latência e ruído.",
+    "blocks": [
+      {
+        "index": 126
+      },
+      {
+        "index": 127
+      }
+    ],
+    "part": 3,
+    "totalParts": 3
+  },
+  {
+    "module": 1,
+    "title": "Lost in the Middle",
+    "section": "1.5.5",
+    "heading": 128,
+    "notes": "Além das limitações de capacidade, custo e latência, existe um fenômeno conhecido como Lost in the Middle.\n\nEsse fenômeno foi estudado por Nelson F. Liu e colaboradores no artigo Lost in the Middle: How Language Models Use Long Contexts, publicado em 2024.\n\nOs pesquisadores analisaram a capacidade de diferentes LLMs de utilizar informações relevantes em contextos extensos.\n\nEm diversos experimentos, observaram que o desempenho tendia a ser melhor quando a informação relevante estava localizada no início ou no final do contexto, e pior quando estava localizada no meio.",
+    "blocks": [
+      {
+        "index": 129
+      },
+      {
+        "index": 130
+      },
+      {
+        "index": 131
+      },
+      {
+        "index": 132
+      }
+    ],
+    "part": 1,
+    "totalParts": 6
+  },
+  {
+    "module": 1,
+    "title": "Lost in the Middle",
+    "section": "1.5.5",
+    "heading": 128,
+    "notes": "Fonte: módulo 1, 1.5.5. Lost in the Middle",
+    "blocks": [
+      {
+        "index": 133
+      }
+    ],
+    "part": 2,
+    "totalParts": 6
+  },
+  {
+    "module": 1,
+    "title": "Lost in the Middle",
+    "section": "1.5.5",
+    "heading": 128,
+    "notes": "Considere três versões de um mesmo contexto, contendo os mesmos documentos, mas com a informação relevante em posições diferentes.",
+    "blocks": [
+      {
+        "index": 134
+      },
+      {
+        "index": 135
+      },
+      {
+        "index": 136
+      }
+    ],
+    "part": 3,
+    "totalParts": 6
+  },
+  {
+    "module": 1,
+    "title": "Evidência no início",
+    "section": "1.5.5",
+    "heading": 128,
+    "notes": "Fonte: módulo 1, 1.5.5. Lost in the Middle",
+    "blocks": [
+      {
+        "index": 136,
+        "preset": {
+          "position": "start"
+        }
+      }
+    ],
+    "part": 4,
+    "totalParts": 6
+  },
+  {
+    "module": 1,
+    "title": "Evidência no final",
+    "section": "1.5.5",
+    "heading": 128,
+    "notes": "Fonte: módulo 1, 1.5.5. Lost in the Middle",
+    "blocks": [
+      {
+        "index": 136,
+        "preset": {
+          "position": "end"
+        }
+      }
+    ],
+    "part": 5,
+    "totalParts": 6
+  },
+  {
+    "module": 1,
+    "title": "Lost in the Middle",
+    "section": "1.5.5",
+    "heading": 128,
+    "notes": "A principal conclusão é que a capacidade nominal de uma janela de contexto não equivale à capacidade efetiva de utilizar todas as informações presentes nela.\n\nModelos mais recentes podem apresentar comportamentos diferentes, portanto o fenômeno não deve ser interpretado como uma regra universal.",
+    "blocks": [
+      {
+        "index": 137
+      },
+      {
+        "index": 138
+      }
+    ],
+    "part": 6,
+    "totalParts": 6
+  },
+  {
+    "module": 1,
+    "title": "Por que uma janela de contexto maior não resolve tudo?",
+    "section": "1.5.6",
+    "heading": 139,
+    "notes": "Uma janela maior permite disponibilizar mais informações, mas não resolve necessariamente todos os problemas associados à utilização dessas informações.",
+    "blocks": [
+      {
+        "index": 140
+      },
+      {
+        "index": 141
+      }
+    ],
+    "part": 1,
+    "totalParts": 2
+  },
+  {
+    "module": 1,
+    "title": "Por que uma janela de contexto maior não resolve tudo?",
+    "section": "1.5.6",
+    "heading": 139,
+    "notes": "Janelas de contexto extensas são recursos úteis e podem ser suficientes para diversas aplicações. Entretanto, quando lidamos com grandes bases de conhecimento e consultas recorrentes, precisamos considerar outras estratégias.\n\nO problema deixa de ser simplesmente disponibilizar informação e passa a ser disponibilizar a informação certa, no momento certo.",
+    "blocks": [
+      {
+        "index": 142
+      },
+      {
+        "index": 143
+      }
+    ],
+    "part": 2,
+    "totalParts": 2
+  },
+  {
+    "module": 1,
+    "title": "A necessidade de recuperação de informações",
+    "section": "1.6",
+    "heading": 145,
+    "notes": "Recapitule a origem dos limites do modelo e por que copiar toda a base para o prompt não é a estratégia central. Deixe a turma formular o papel da seleção antes de nomear RAG.",
+    "blocks": [
+      {
+        "index": 146
+      }
+    ],
+    "part": 1,
+    "totalParts": 5
+  },
+  {
+    "module": 1,
+    "title": "A necessidade de recuperação de informações",
+    "section": "1.6",
+    "heading": 145,
+    "notes": "Recapitule a origem dos limites do modelo e por que copiar toda a base para o prompt não é a estratégia central. Deixe a turma formular o papel da seleção antes de nomear RAG.",
+    "blocks": [
+      {
+        "index": 147,
+        "path": [
+          0
+        ]
+      },
+      {
+        "index": 147,
+        "path": [
+          1
+        ]
+      },
+      {
+        "index": 147,
+        "path": [
+          3
+        ]
+      }
+    ],
+    "part": 2,
+    "totalParts": 5
+  },
+  {
+    "module": 1,
+    "title": "A necessidade de recuperação de informações",
+    "section": "1.6",
+    "heading": 145,
+    "notes": "Recapitule a origem dos limites do modelo e por que copiar toda a base para o prompt não é a estratégia central. Deixe a turma formular o papel da seleção antes de nomear RAG.",
+    "blocks": [
+      {
+        "index": 147,
+        "path": [
+          4
+        ]
+      }
+    ],
+    "part": 3,
+    "totalParts": 5
+  },
+  {
+    "module": 1,
+    "title": "A necessidade de recuperação de informações",
+    "section": "1.6",
+    "heading": 145,
+    "notes": "Recapitule a origem dos limites do modelo e por que copiar toda a base para o prompt não é a estratégia central. Deixe a turma formular o papel da seleção antes de nomear RAG.",
+    "blocks": [
+      {
+        "index": 148
+      },
+      {
+        "index": 149
+      },
+      {
+        "index": 150
+      }
+    ],
+    "part": 4,
+    "totalParts": 5
+  },
+  {
+    "module": 1,
+    "title": "A necessidade de recuperação de informações",
+    "section": "1.6",
+    "heading": 145,
+    "notes": "Recapitule a origem dos limites do modelo e por que copiar toda a base para o prompt não é a estratégia central. Deixe a turma formular o papel da seleção antes de nomear RAG.",
+    "blocks": [
+      {
+        "index": 151
+      },
+      {
+        "index": 152
+      },
+      {
+        "index": 153
+      }
+    ],
+    "part": 5,
+    "totalParts": 5
+  },
+  {
+    "module": 1,
+    "title": "Recapitulação do módulo",
+    "section": "Recapitulação do módulo",
+    "heading": 155,
+    "notes": "Fonte: módulo 1, Recapitulação do módulo",
+    "blocks": [
+      {
+        "index": 156
+      }
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 1,
+    "title": "Transição para o módulo 2",
+    "section": "Transição para o módulo 2",
+    "heading": 157,
+    "notes": "Sugestão de fala para o encerramento:\n\nAté agora, vimos que os LLMs possuem uma excelente capacidade de processamento e geração de linguagem, mas apresentam limitações relacionadas ao conhecimento que possuem. Também vimos que podemos fornecer conhecimento externo durante a inferência, mas que simplesmente enviar toda a informação disponível não é necessariamente uma boa estratégia. E se construíssemos uma arquitetura capaz de recuperar dinamicamente as informações relevantes para uma pergunta e utilizá-las para aumentar a capacidade de geração do modelo? É exatamente essa a proposta do Retrieval-Augmented Generation, ou simplesmente RAG.",
+    "blocks": [
+      {
+        "index": 158
+      },
+      {
+        "index": 159
+      }
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 1,
+    "title": "Referências bibliográficas",
+    "section": "Referências bibliográficas",
+    "heading": 161,
+    "notes": "Fonte: módulo 1, Referências bibliográficas",
+    "blocks": [
+      {
+        "index": 162
+      }
+    ],
+    "part": 1,
+    "totalParts": 2
+  },
+  {
+    "module": 1,
+    "title": "Referências bibliográficas",
+    "section": "Referências bibliográficas",
+    "heading": 161,
+    "notes": "Fonte: módulo 1, Referências bibliográficas",
+    "blocks": [
+      {
+        "index": 164
+      }
+    ],
+    "part": 2,
+    "totalParts": 2
+  },
+  {
+    "module": 1,
+    "title": "Observação sobre a duração",
+    "section": "Observação sobre a duração",
+    "heading": 165,
+    "notes": "O conteúdo acima foi desenvolvido como material de referência para o professor, e não como um roteiro que deve ser integralmente lido em 20 minutos.\n\nPara respeitar a carga horária, priorizaria a demonstração com e sem contexto, o simulador de custos e o diagrama de Lost in the Middle. Os conceitos de treinamento, tokenização, prefill e decode devem ser apresentados brevemente, sem aprofundamento matemático.\n\nAdotei o mesmo caso de uso corporativo ao longo do capítulo para facilitar a continuidade nos próximos módulos. Todos os serviços, configurações e respostas hipotéticas utilizados nos exemplos são fictícios.",
+    "blocks": [
+      {
+        "index": 166
+      },
+      {
+        "index": 167
+      },
+      {
+        "index": 168
+      }
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 2,
+    "title": "Abertura do módulo",
+    "section": "Abertura do módulo",
+    "heading": 0,
+    "notes": "Duração: 15 minutos Objetivo: Compreender o RAG como um padrão arquitetural, identificar seus componentes, entender o fluxo de informações e avaliar em quais cenários sua utilização é adequada.\n\nNo módulo anterior, identificamos as limitações dos LLMs e os desafios de fornecer conhecimento externo diretamente no contexto. Neste módulo, vamos formalizar uma solução para esses problemas e compreender sua arquitetura.",
+    "blocks": [
+      {
+        "index": 1
+      },
+      {
+        "index": 2
+      }
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 2,
+    "title": "Distribuição do tempo",
+    "section": "Distribuição do tempo",
+    "heading": 3,
+    "notes": "Fonte: módulo 2, Distribuição do tempo",
+    "blocks": [
+      {
+        "index": 4
+      }
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 2,
+    "title": "O que é RAG?",
+    "section": "2.1",
+    "heading": 6,
+    "notes": "Diferencie o artigo original, com memória densa e formulações próprias, da arquitetura contemporânea apresentada para a aula. RAG não implica fine-tuning, acesso à web nem uso obrigatório de banco vetorial.",
+    "blocks": [
+      {
+        "index": 7
+      },
+      {
+        "index": 8
+      },
+      {
+        "index": 9
+      },
+      {
+        "index": 10
+      },
+      {
+        "index": 11
+      }
+    ],
+    "part": 1,
+    "totalParts": 2
+  },
+  {
+    "module": 2,
+    "title": "O que é RAG?",
+    "section": "2.1",
+    "heading": 6,
+    "notes": "Diferencie o artigo original, com memória densa e formulações próprias, da arquitetura contemporânea apresentada para a aula. RAG não implica fine-tuning, acesso à web nem uso obrigatório de banco vetorial.",
+    "blocks": [
+      {
+        "index": 12
+      }
+    ],
+    "part": 2,
+    "totalParts": 2
+  },
+  {
+    "module": 2,
+    "title": "O que muda em relação a um LLM convencional?",
+    "section": "2.1.1",
+    "heading": 13,
+    "notes": "Em uma aplicação convencional, a pergunta é enviada ao modelo, que produz uma resposta utilizando seus parâmetros e o contexto já fornecido.\n\nEm uma aplicação RAG, introduzimos uma etapa de recuperação de informações antes da geração.",
+    "blocks": [
+      {
+        "index": 14
+      },
+      {
+        "index": 15
+      },
+      {
+        "index": 16
+      }
+    ],
+    "part": 1,
+    "totalParts": 3
+  },
+  {
+    "module": 2,
+    "title": "O que muda em relação a um LLM convencional?",
+    "section": "2.1.1",
+    "heading": 13,
+    "notes": "A principal diferença é que a aplicação passa a disponibilizar informações específicas para cada consulta.",
+    "blocks": [
+      {
+        "index": 17
+      },
+      {
+        "index": 18
+      }
+    ],
+    "part": 2,
+    "totalParts": 3
+  },
+  {
+    "module": 2,
+    "title": "O que muda em relação a um LLM convencional?",
+    "section": "2.1.1",
+    "heading": 13,
+    "notes": "Fonte: módulo 2, 2.1.1. O que muda em relação a um LLM convencional?",
+    "blocks": [
+      {
+        "index": 19
+      }
+    ],
+    "part": 3,
+    "totalParts": 3
+  },
+  {
+    "module": 2,
+    "title": "O que RAG não é?",
+    "section": "2.1.2",
+    "heading": 20,
+    "notes": "É importante estabelecer algumas distinções desde o início.\n\nRAG não é um modelo de linguagem. RAG não é um banco de dados vetorial. RAG não é um framework como LangChain. RAG não é necessariamente fine-tuning. RAG não depende obrigatoriamente de embeddings. RAG não é uma solução que elimina todas as alucinações.",
+    "blocks": [
+      {
+        "index": 21
+      },
+      {
+        "index": 22
+      },
+      {
+        "index": 23
+      }
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 2,
+    "title": "Retrieval, Augmentation e Generation",
+    "section": "2.2",
+    "heading": 25,
+    "notes": "Use a pergunta sobre retry. D1 informa o limite de tentativas, D2 o intervalo e D3 a exceção de estorno no corpus do módulo 4. Em augmentação, organize e atribua os trechos. Em geração, peça que a resposta explicite os limites do material.",
+    "blocks": [
+      {
+        "index": 26
+      },
+      {
+        "index": 27
+      },
+      {
+        "index": 28
+      }
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 2,
+    "title": "Retrieval — Recuperação",
+    "section": "2.2.1",
+    "heading": 29,
+    "notes": "Use a pergunta sobre retry. D1 informa o limite de tentativas, D2 o intervalo e D3 a exceção de estorno no corpus do módulo 4. Em augmentação, organize e atribua os trechos. Em geração, peça que a resposta explicite os limites do material.",
+    "blocks": [
+      {
+        "index": 30
+      },
+      {
+        "index": 31
+      },
+      {
+        "index": 32
+      },
+      {
+        "index": 33
+      },
+      {
+        "index": 34
+      },
+      {
+        "index": 35
+      },
+      {
+        "index": 36
+      },
+      {
+        "index": 37
+      }
+    ],
+    "part": 1,
+    "totalParts": 3
+  },
+  {
+    "module": 2,
+    "title": "Retrieval — Recuperação",
+    "section": "2.2.1",
+    "heading": 29,
+    "notes": "Use a pergunta sobre retry. D1 informa o limite de tentativas, D2 o intervalo e D3 a exceção de estorno no corpus do módulo 4. Em augmentação, organize e atribua os trechos. Em geração, peça que a resposta explicite os limites do material.",
+    "blocks": [
+      {
+        "index": 38
+      },
+      {
+        "index": 39
+      }
+    ],
+    "part": 2,
+    "totalParts": 3
+  },
+  {
+    "module": 2,
+    "title": "Retrieval — Recuperação",
+    "section": "2.2.1",
+    "heading": 29,
+    "notes": "Use a pergunta sobre retry. D1 informa o limite de tentativas, D2 o intervalo e D3 a exceção de estorno no corpus do módulo 4. Em augmentação, organize e atribua os trechos. Em geração, peça que a resposta explicite os limites do material.",
+    "blocks": [
+      {
+        "index": 40
+      }
+    ],
+    "part": 3,
+    "totalParts": 3
+  },
+  {
+    "module": 2,
+    "title": "Augmentation — Aumento de contexto",
+    "section": "2.2.2",
+    "heading": 41,
+    "notes": "A segunda etapa consiste em utilizar as informações recuperadas para enriquecer a entrada enviada ao modelo de linguagem.\n\nA aplicação combina elementos como instruções, pergunta do usuário, documentos recuperados e identificação das fontes.",
+    "blocks": [
+      {
+        "index": 42
+      },
+      {
+        "index": 43
+      }
+    ],
+    "part": 1,
+    "totalParts": 3
+  },
+  {
+    "module": 2,
+    "title": "Augmentation — Aumento de contexto",
+    "section": "2.2.2",
+    "heading": 41,
+    "notes": "Fonte: módulo 2, 2.2.2. Augmentation — Aumento de contexto",
+    "blocks": [
+      {
+        "index": 44
+      }
+    ],
+    "part": 2,
+    "totalParts": 3
+  },
+  {
+    "module": 2,
+    "title": "Augmentation — Aumento de contexto",
+    "section": "2.2.2",
+    "heading": 41,
+    "notes": "Essa etapa não modifica os parâmetros do modelo.\n\nO que estamos modificando é a informação disponibilizada ao modelo durante a execução da consulta.",
+    "blocks": [
+      {
+        "index": 45
+      },
+      {
+        "index": 46
+      }
+    ],
+    "part": 3,
+    "totalParts": 3
+  },
+  {
+    "module": 2,
+    "title": "Generation — Geração",
+    "section": "2.2.3",
+    "heading": 47,
+    "notes": "Na última etapa, o LLM recebe a entrada contextualizada e produz uma resposta em linguagem natural.\n\nA geração é responsável por interpretar, sintetizar e apresentar as informações recuperadas.",
+    "blocks": [
+      {
+        "index": 48
+      },
+      {
+        "index": 49
+      },
+      {
+        "index": 50
+      }
+    ],
+    "part": 1,
+    "totalParts": 2
+  },
+  {
+    "module": 2,
+    "title": "Generation — Geração",
+    "section": "2.2.3",
+    "heading": 47,
+    "notes": "Esse é um dos principais diferenciais em relação aos mecanismos tradicionais de busca: o usuário não precisa necessariamente abrir e interpretar cada documento para obter uma resposta.",
+    "blocks": [
+      {
+        "index": 51
+      }
+    ],
+    "part": 2,
+    "totalParts": 2
+  },
+  {
+    "module": 2,
+    "title": "Busca tradicional vs. RAG",
+    "section": "2.2.4",
+    "heading": 52,
+    "notes": "No cenário tradicional, a turma lê três entradas da documentação. Em RAG, a aplicação tenta reuni-las numa resposta. Uma síntese fluente não compensa uma fonte ausente ou incorreta.",
+    "blocks": [
+      {
+        "index": 53
+      },
+      {
+        "index": 54
+      }
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 2,
+    "title": "Arquitetura de uma aplicação RAG",
+    "section": "2.3",
+    "heading": 56,
+    "notes": "Percorra as duas faixas. No desenho denso, o embedding da pergunta e o dos chunks precisam ser comparáveis. A comunicação entre pipelines acontece pelo índice e pelos vínculos para texto e metadados. Índices lexicais ou híbridos podem substituir ou complementar a recuperação densa.",
+    "blocks": [
+      {
+        "index": 57
+      },
+      {
+        "index": 58
+      },
+      {
+        "index": 59
+      }
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 2,
+    "title": "Visão geral da arquitetura",
+    "section": "2.3.1",
+    "heading": 60,
+    "notes": "Percorra as duas faixas. No desenho denso, o embedding da pergunta e o dos chunks precisam ser comparáveis. A comunicação entre pipelines acontece pelo índice e pelos vínculos para texto e metadados. Índices lexicais ou híbridos podem substituir ou complementar a recuperação densa.",
+    "blocks": [
+      {
+        "index": 61
+      },
+      {
+        "index": 62
+      }
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 2,
+    "title": "Pipeline de ingestão e indexação",
+    "section": "2.3.2",
+    "heading": 63,
+    "notes": "Também chamado de Indexing Pipeline, é responsável por transformar informações provenientes de diferentes fontes em uma estrutura adequada para recuperação posterior.",
+    "blocks": [
+      {
+        "index": 64
+      },
+      {
+        "index": 65
+      }
+    ],
+    "part": 1,
+    "totalParts": 6
+  },
+  {
+    "module": 2,
+    "title": "Pipeline de ingestão e indexação",
+    "section": "2.3.2",
+    "heading": 63,
+    "notes": "Esse pipeline normalmente é executado previamente às consultas dos usuários, podendo funcionar por meio de processamento em lote, tarefas agendadas ou eventos de atualização.\n\nConsidere o seguinte arquivo Markdown:",
+    "blocks": [
+      {
+        "index": 66
+      },
+      {
+        "index": 67
+      },
+      {
+        "index": 68
+      },
+      {
+        "index": 69
+      }
+    ],
+    "part": 2,
+    "totalParts": 6
+  },
+  {
+    "module": 2,
+    "title": "Pipeline de ingestão e indexação",
+    "section": "2.3.2",
+    "heading": 63,
+    "notes": "Após o processamento, esse documento poderia ser representado no índice como três registros distintos.",
+    "blocks": [
+      {
+        "index": 70
+      },
+      {
+        "index": 71
+      }
+    ],
+    "part": 3,
+    "totalParts": 6
+  },
+  {
+    "module": 2,
+    "title": "Pipeline de ingestão e indexação",
+    "section": "2.3.2",
+    "heading": 63,
+    "notes": "Fonte: módulo 2, 2.3.2. Pipeline de ingestão e indexação",
+    "blocks": [
+      {
+        "index": 72,
+        "path": [
+          0
+        ]
+      },
+      {
+        "index": 72,
+        "path": [
+          1
+        ]
+      },
+      {
+        "index": 72,
+        "path": [
+          2
+        ]
+      },
+      {
+        "index": 72,
+        "path": [
+          3
+        ]
+      }
+    ],
+    "part": 4,
+    "totalParts": 6
+  },
+  {
+    "module": 2,
+    "title": "Pipeline de ingestão e indexação",
+    "section": "2.3.2",
+    "heading": 63,
+    "notes": "Fonte: módulo 2, 2.3.2. Pipeline de ingestão e indexação",
+    "blocks": [
+      {
+        "index": 72,
+        "path": [
+          4
+        ]
+      },
+      {
+        "index": 72,
+        "path": [
+          5
+        ]
+      },
+      {
+        "index": 72,
+        "path": [
+          6
+        ]
+      }
+    ],
+    "part": 5,
+    "totalParts": 6
+  },
+  {
+    "module": 2,
+    "title": "Pipeline de ingestão e indexação",
+    "section": "2.3.2",
+    "heading": 63,
+    "notes": "Um desses registros poderia possuir a seguinte estrutura:",
+    "blocks": [
+      {
+        "index": 73
+      },
+      {
+        "index": 74
+      },
+      {
+        "index": 75
+      }
+    ],
+    "part": 6,
+    "totalParts": 6
+  },
+  {
+    "module": 2,
+    "title": "Pipeline de recuperação e geração",
+    "section": "2.3.3",
+    "heading": 76,
+    "notes": "Também chamado de Query Pipeline, é responsável por processar as solicitações dos usuários em tempo de execução.\n\nOs principais componentes desse pipeline são:",
+    "blocks": [
+      {
+        "index": 77
+      },
+      {
+        "index": 78
+      },
+      {
+        "index": 79
+      }
+    ],
+    "part": 1,
+    "totalParts": 2
+  },
+  {
+    "module": 2,
+    "title": "Pipeline de recuperação e geração",
+    "section": "2.3.3",
+    "heading": 76,
+    "notes": "Fonte: módulo 2, 2.3.3. Pipeline de recuperação e geração",
+    "blocks": [
+      {
+        "index": 80
+      },
+      {
+        "index": 81
+      }
+    ],
+    "part": 2,
+    "totalParts": 2
+  },
+  {
+    "module": 2,
+    "title": "Simulação interativa do Query Pipeline",
+    "section": "2.3.4",
+    "heading": 82,
+    "notes": "Avance os passos e peça que a turma identifique os dados que entram e saem de cada etapa. O painel usa o texto e as evidências fictícias do curso. Não chama um LLM nem um motor de busca.",
+    "blocks": [
+      {
+        "index": 83
+      },
+      {
+        "index": 84
+      }
+    ],
+    "part": 1,
+    "totalParts": 5
+  },
+  {
+    "module": 2,
+    "title": "Recuperação",
+    "section": "2.3.4",
+    "heading": 82,
+    "notes": "Avance os passos e peça que a turma identifique os dados que entram e saem de cada etapa. O painel usa o texto e as evidências fictícias do curso. Não chama um LLM nem um motor de busca.",
+    "blocks": [
+      {
+        "index": 84,
+        "preset": {
+          "stage": 1
+        }
+      }
+    ],
+    "part": 2,
+    "totalParts": 5
+  },
+  {
+    "module": 2,
+    "title": "Aumento de contexto",
+    "section": "2.3.4",
+    "heading": 82,
+    "notes": "Avance os passos e peça que a turma identifique os dados que entram e saem de cada etapa. O painel usa o texto e as evidências fictícias do curso. Não chama um LLM nem um motor de busca.",
+    "blocks": [
+      {
+        "index": 84,
+        "preset": {
+          "stage": 2
+        }
+      }
+    ],
+    "part": 3,
+    "totalParts": 5
+  },
+  {
+    "module": 2,
+    "title": "Geração",
+    "section": "2.3.4",
+    "heading": 82,
+    "notes": "Avance os passos e peça que a turma identifique os dados que entram e saem de cada etapa. O painel usa o texto e as evidências fictícias do curso. Não chama um LLM nem um motor de busca.",
+    "blocks": [
+      {
+        "index": 84,
+        "preset": {
+          "stage": 3
+        }
+      }
+    ],
+    "part": 4,
+    "totalParts": 5
+  },
+  {
+    "module": 2,
+    "title": "Resposta",
+    "section": "2.3.4",
+    "heading": 82,
+    "notes": "Avance os passos e peça que a turma identifique os dados que entram e saem de cada etapa. O painel usa o texto e as evidências fictícias do curso. Não chama um LLM nem um motor de busca.",
+    "blocks": [
+      {
+        "index": 84,
+        "preset": {
+          "stage": 4
+        }
+      }
+    ],
+    "part": 5,
+    "totalParts": 5
+  },
+  {
+    "module": 2,
+    "title": "Representação em código",
+    "section": "2.3.5",
+    "heading": 85,
+    "notes": "Use a mudança de 5 tentativas na v1.0 para 3 na v2.1. Publicar o documento por si só não atualiza o índice. Se as duas versões coexistirem, filtros e metadados podem controlar a política de seleção.",
+    "blocks": [
+      {
+        "index": 86
+      },
+      {
+        "index": 87
+      }
+    ],
+    "part": 1,
+    "totalParts": 2
+  },
+  {
+    "module": 2,
+    "title": "Representação em código",
+    "section": "2.3.5",
+    "heading": 85,
+    "notes": "Use a mudança de 5 tentativas na v1.0 para 3 na v2.1. Publicar o documento por si só não atualiza o índice. Se as duas versões coexistirem, filtros e metadados podem controlar a política de seleção.",
+    "blocks": [
+      {
+        "index": 88
+      },
+      {
+        "index": 89
+      },
+      {
+        "index": 90
+      }
+    ],
+    "part": 2,
+    "totalParts": 2
+  },
+  {
+    "module": 2,
+    "title": "Diferenças entre os dois pipelines",
+    "section": "2.3.6",
+    "heading": 91,
+    "notes": "Imagine que o Payment Service sofreu uma alteração na sua política de retry.",
+    "blocks": [
+      {
+        "index": 92
+      },
+      {
+        "index": 93
+      },
+      {
+        "index": 94
+      }
+    ],
+    "part": 1,
+    "totalParts": 4
+  },
+  {
+    "module": 2,
+    "title": "Diferenças entre os dois pipelines",
+    "section": "2.3.6",
+    "heading": 91,
+    "notes": "Fonte: módulo 2, 2.3.6. Diferenças entre os dois pipelines",
+    "blocks": [
+      {
+        "index": 95,
+        "path": [
+          0
+        ]
+      },
+      {
+        "index": 95,
+        "path": [
+          1
+        ]
+      },
+      {
+        "index": 95,
+        "path": [
+          2
+        ]
+      },
+      {
+        "index": 95,
+        "path": [
+          3
+        ]
+      },
+      {
+        "index": 95,
+        "path": [
+          4
+        ]
+      },
+      {
+        "index": 95,
+        "path": [
+          5
+        ]
+      },
+      {
+        "index": 95,
+        "path": [
+          6
+        ]
+      },
+      {
+        "index": 95,
+        "path": [
+          7
+        ]
+      }
+    ],
+    "part": 2,
+    "totalParts": 4
+  },
+  {
+    "module": 2,
+    "title": "Diferenças entre os dois pipelines",
+    "section": "2.3.6",
+    "heading": 91,
+    "notes": "Fonte: módulo 2, 2.3.6. Diferenças entre os dois pipelines",
+    "blocks": [
+      {
+        "index": 95,
+        "path": [
+          8
+        ]
+      }
+    ],
+    "part": 3,
+    "totalParts": 4
+  },
+  {
+    "module": 2,
+    "title": "Diferenças entre os dois pipelines",
+    "section": "2.3.6",
+    "heading": 91,
+    "notes": "Não foi necessário retreinar o LLM. Foi necessário atualizar o conhecimento externo disponibilizado à aplicação.\n\nEntretanto, também precisamos garantir que registros antigos não sejam indevidamente recuperados como se ainda fossem válidos.",
+    "blocks": [
+      {
+        "index": 96
+      },
+      {
+        "index": 97
+      }
+    ],
+    "part": 4,
+    "totalParts": 4
+  },
+  {
+    "module": 2,
+    "title": "Pontos de falha da arquitetura",
+    "section": "2.3.7",
+    "heading": 98,
+    "notes": "Uma aplicação RAG não depende exclusivamente da qualidade do modelo generativo.\n\nExistem possíveis falhas em diferentes componentes.",
+    "blocks": [
+      {
+        "index": 99
+      },
+      {
+        "index": 100
+      },
+      {
+        "index": 101
+      }
+    ],
+    "part": 1,
+    "totalParts": 2
+  },
+  {
+    "module": 2,
+    "title": "Pontos de falha da arquitetura",
+    "section": "2.3.7",
+    "heading": 98,
+    "notes": "Por exemplo, se o Retriever não encontrar a política de retry correta, utilizar um LLM mais poderoso não garante que a resposta será melhor.\n\nSe a evidência necessária não estiver disponível, o modelo não possui uma base confiável para responder.\n\nA qualidade de um RAG é uma propriedade do sistema completo, não apenas do LLM.",
+    "blocks": [
+      {
+        "index": 102
+      },
+      {
+        "index": 103
+      },
+      {
+        "index": 104
+      }
+    ],
+    "part": 2,
+    "totalParts": 2
+  },
+  {
+    "module": 2,
+    "title": "RAG vs. Fine-tuning vs. Long Context",
+    "section": "2.4",
+    "heading": 106,
+    "notes": "Fine-tuning pode adaptar o comportamento, mas não substitui um mecanismo de atualização de fatos. Uma janela longa pode receber resultados recuperados. RAG pode usar um modelo ajustado para formato ou estilo.",
+    "blocks": [
+      {
+        "index": 107
+      },
+      {
+        "index": 108
+      },
+      {
+        "index": 109
+      }
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 2,
+    "title": "Fine-tuning",
+    "section": "2.4.1",
+    "heading": 110,
+    "notes": "Saída esperada:",
+    "blocks": [
+      {
+        "index": 111
+      },
+      {
+        "index": 112
+      },
+      {
+        "index": 113
+      },
+      {
+        "index": 114
+      },
+      {
+        "index": 115
+      }
+    ],
+    "part": 1,
+    "totalParts": 2
+  },
+  {
+    "module": 2,
+    "title": "Fine-tuning",
+    "section": "2.4.1",
+    "heading": 110,
+    "notes": "Fonte: módulo 2, 2.4.1. Fine-tuning",
+    "blocks": [
+      {
+        "index": 116
+      },
+      {
+        "index": 117
+      }
+    ],
+    "part": 2,
+    "totalParts": 2
+  },
+  {
+    "module": 2,
+    "title": "Long Context",
+    "section": "2.4.2",
+    "heading": 118,
+    "notes": "Fonte: módulo 2, 2.4.2. Long Context",
+    "blocks": [
+      {
+        "index": 119
+      },
+      {
+        "index": 120
+      },
+      {
+        "index": 121
+      },
+      {
+        "index": 122
+      },
+      {
+        "index": 123
+      }
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 2,
+    "title": "RAG",
+    "section": "2.4.3",
+    "heading": 124,
+    "notes": "RAG é especialmente adequado quando precisamos acessar informações externas que variam de acordo com a consulta.",
+    "blocks": [
+      {
+        "index": 125
+      },
+      {
+        "index": 126
+      },
+      {
+        "index": 127
+      }
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 2,
+    "title": "Comparação entre as abordagens",
+    "section": "2.4.4",
+    "heading": 128,
+    "notes": "Fonte: módulo 2, 2.4.4. Comparação entre as abordagens",
+    "blocks": [
+      {
+        "index": 129,
+        "rows": [
+          0,
+          7
+        ]
+      }
+    ],
+    "part": 1,
+    "totalParts": 3
+  },
+  {
+    "module": 2,
+    "title": "Comparação entre as abordagens",
+    "section": "2.4.4",
+    "heading": 128,
+    "notes": "Fonte: módulo 2, 2.4.4. Comparação entre as abordagens",
+    "blocks": [
+      {
+        "index": 129,
+        "rows": [
+          7,
+          8
+        ]
+      }
+    ],
+    "part": 2,
+    "totalParts": 3
+  },
+  {
+    "module": 2,
+    "title": "Comparação entre as abordagens",
+    "section": "2.4.4",
+    "heading": 128,
+    "notes": "Essas abordagens não são mutuamente excludentes. Uma mesma aplicação pode utilizar RAG, um modelo fine-tuned e uma janela de contexto extensa.\n\nNesse exemplo, o RAG disponibiliza o conhecimento e o fine-tuning adapta o comportamento do modelo.",
+    "blocks": [
+      {
+        "index": 130
+      },
+      {
+        "index": 131
+      },
+      {
+        "index": 132
+      },
+      {
+        "index": 133
+      }
+    ],
+    "columnBreak": 1,
+    "part": 3,
+    "totalParts": 3
+  },
+  {
+    "module": 2,
+    "title": "Quando utilizar e quando não utilizar RAG?",
+    "section": "2.5",
+    "heading": 135,
+    "notes": "Peça justificativas pelo mecanismo. Respostas esperadas incluem consulta estruturada para o valor, fine-tuning quando o objetivo for adaptar comportamento de forma recorrente e recuperação de evidência para um acervo textual grande e mutável. Uma aplicação real pode orquestrar as três operações.",
+    "blocks": [
+      {
+        "index": 136
+      }
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 2,
+    "title": "Quando utilizar RAG?",
+    "section": "2.5.1",
+    "heading": 137,
+    "notes": "RAG tende a ser adequado quando:\n\nO conhecimento necessário não está disponível nos parâmetros do modelo. Existem grandes volumes de documentos. A base de conhecimento muda frequentemente. Cada consulta necessita de informações diferentes. É importante apresentar evidências e referências. Existe necessidade de consultar conhecimento corporativo ou especializado.",
+    "blocks": [
+      {
+        "index": 138
+      },
+      {
+        "index": 139
+      }
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 2,
+    "title": "Quando não utilizar RAG?",
+    "section": "2.5.2",
+    "heading": 140,
+    "notes": "RAG pode ser desnecessário quando o conteúdo já está disponível e cabe adequadamente no contexto, quando a tarefa depende principalmente do comportamento do modelo ou quando uma operação determinística consegue resolver o problema de forma mais simples e confiável.\n\nPergunta:\n\nQual é o valor de um pedido de R$ 250,00 com 15% de desconto?\n\nNesse caso, não precisamos de recuperação semântica ou de geração de linguagem para realizar o cálculo.",
+    "blocks": [
+      {
+        "index": 141
+      },
+      {
+        "index": 142
+      },
+      {
+        "index": 143
+      },
+      {
+        "index": 144
+      },
+      {
+        "index": 145
+      },
+      {
+        "index": 146
+      },
+      {
+        "index": 147
+      }
+    ],
+    "part": 1,
+    "totalParts": 3
+  },
+  {
+    "module": 2,
+    "title": "Quando não utilizar RAG?",
+    "section": "2.5.2",
+    "heading": 140,
+    "notes": "Pergunta:\n\nQual é o saldo atual da conta do cliente 123?\n\nSe o objetivo é obter um valor exato, uma consulta autorizada ao sistema transacional pode ser suficiente.\n\nPergunta:",
+    "blocks": [
+      {
+        "index": 148
+      },
+      {
+        "index": 149
+      },
+      {
+        "index": 150
+      },
+      {
+        "index": 151
+      },
+      {
+        "index": 152
+      },
+      {
+        "index": 153
+      },
+      {
+        "index": 154
+      },
+      {
+        "index": 155
+      }
+    ],
+    "part": 2,
+    "totalParts": 3
+  },
+  {
+    "module": 2,
+    "title": "Quando não utilizar RAG?",
+    "section": "2.5.2",
+    "heading": 140,
+    "notes": "Em quais situações um pagamento aprovado pode ser cancelado, considerando as regras de negócio e as políticas de estorno da empresa?\n\nNesse caso, as informações podem estar distribuídas em diferentes documentos.\n\nAqui, RAG pode agregar valor ao recuperar e sintetizar informações provenientes de múltiplas fontes.",
+    "blocks": [
+      {
+        "index": 156
+      },
+      {
+        "index": 157
+      },
+      {
+        "index": 158
+      },
+      {
+        "index": 159
+      }
+    ],
+    "columnBreak": 2,
+    "part": 3,
+    "totalParts": 3
+  },
+  {
+    "module": 2,
+    "title": "Fluxograma de decisão arquitetural",
+    "section": "2.5.3",
+    "heading": 160,
+    "notes": "Fonte: módulo 2, 2.5.3. Fluxograma de decisão arquitetural",
+    "blocks": [
+      {
+        "index": 161
+      }
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 2,
+    "title": "Exercício rápido para a turma",
+    "section": "2.5.4",
+    "heading": 162,
+    "notes": "Qual abordagem você utilizaria para cada um dos seguintes problemas?",
+    "blocks": [
+      {
+        "index": 163
+      }
+    ],
+    "part": 1,
+    "totalParts": 7
+  },
+  {
+    "module": 2,
+    "title": "Exercício rápido para a turma",
+    "section": "2.5.4",
+    "heading": 162,
+    "notes": "Fonte: módulo 2, 2.5.4. Exercício rápido para a turma",
+    "blocks": [
+      {
+        "index": 164,
+        "questions": [
+          0,
+          2
+        ],
+        "reveal": false
+      }
+    ],
+    "part": 2,
+    "totalParts": 7
+  },
+  {
+    "module": 2,
+    "title": "Exercício rápido para a turma",
+    "section": "2.5.4",
+    "heading": 162,
+    "notes": "Fonte: módulo 2, 2.5.4. Exercício rápido para a turma",
+    "blocks": [
+      {
+        "index": 164,
+        "questions": [
+          2,
+          4
+        ],
+        "reveal": false
+      }
+    ],
+    "part": 3,
+    "totalParts": 7
+  },
+  {
+    "module": 2,
+    "title": "Exercício rápido para a turma",
+    "section": "2.5.4",
+    "heading": 162,
+    "notes": "Fonte: módulo 2, 2.5.4. Exercício rápido para a turma",
+    "blocks": [
+      {
+        "index": 164,
+        "questions": [
+          4,
+          5
+        ],
+        "reveal": false
+      }
+    ],
+    "part": 4,
+    "totalParts": 7
+  },
+  {
+    "module": 2,
+    "title": "Gabarito · Exercício rápido para a turma",
+    "section": "2.5.4",
+    "heading": 162,
+    "notes": "Fonte: módulo 2, 2.5.4. Exercício rápido para a turma",
+    "blocks": [
+      {
+        "index": 164,
+        "questions": [
+          0,
+          2
+        ],
+        "reveal": true
+      }
+    ],
+    "part": 5,
+    "totalParts": 7
+  },
+  {
+    "module": 2,
+    "title": "Gabarito · Exercício rápido para a turma",
+    "section": "2.5.4",
+    "heading": 162,
+    "notes": "Fonte: módulo 2, 2.5.4. Exercício rápido para a turma",
+    "blocks": [
+      {
+        "index": 164,
+        "questions": [
+          2,
+          4
+        ],
+        "reveal": true
+      }
+    ],
+    "part": 6,
+    "totalParts": 7
+  },
+  {
+    "module": 2,
+    "title": "Gabarito · Exercício rápido para a turma",
+    "section": "2.5.4",
+    "heading": 162,
+    "notes": "Fonte: módulo 2, 2.5.4. Exercício rápido para a turma",
+    "blocks": [
+      {
+        "index": 164,
+        "questions": [
+          4,
+          5
+        ],
+        "reveal": true
+      }
+    ],
+    "part": 7,
+    "totalParts": 7
+  },
+  {
+    "module": 2,
+    "title": "Casos de uso",
+    "section": "2.6",
+    "heading": 166,
+    "notes": "Escolha um caso da turma. Pergunte quais documentos precisariam entrar na base e qual unidade teria evidência suficiente sem trazer o acervo inteiro.",
+    "blocks": [
+      {
+        "index": 167
+      }
+    ],
+    "part": 1,
+    "totalParts": 4
+  },
+  {
+    "module": 2,
+    "title": "Casos de uso",
+    "section": "2.6",
+    "heading": 166,
+    "notes": "Escolha um caso da turma. Pergunte quais documentos precisariam entrar na base e qual unidade teria evidência suficiente sem trazer o acervo inteiro.",
+    "blocks": [
+      {
+        "index": 168,
+        "path": [
+          0
+        ]
+      },
+      {
+        "index": 168,
+        "path": [
+          2
+        ]
+      },
+      {
+        "index": 168,
+        "path": [
+          4
+        ]
+      },
+      {
+        "index": 168,
+        "path": [
+          6
+        ]
+      },
+      {
+        "index": 168,
+        "path": [
+          8
+        ]
+      }
+    ],
+    "part": 2,
+    "totalParts": 4
+  },
+  {
+    "module": 2,
+    "title": "Casos de uso",
+    "section": "2.6",
+    "heading": 166,
+    "notes": "Escolha um caso da turma. Pergunte quais documentos precisariam entrar na base e qual unidade teria evidência suficiente sem trazer o acervo inteiro.",
+    "blocks": [
+      {
+        "index": 168,
+        "path": [
+          10
+        ]
+      }
+    ],
+    "part": 3,
+    "totalParts": 4
+  },
+  {
+    "module": 2,
+    "title": "Casos de uso",
+    "section": "2.6",
+    "heading": 166,
+    "notes": "Escolha um caso da turma. Pergunte quais documentos precisariam entrar na base e qual unidade teria evidência suficiente sem trazer o acervo inteiro.",
+    "blocks": [
+      {
+        "index": 169
+      }
+    ],
+    "part": 4,
+    "totalParts": 4
+  },
+  {
+    "module": 2,
+    "title": "Recapitulação do módulo",
+    "section": "Recapitulação do módulo",
+    "heading": 171,
+    "notes": "Os principais conceitos que os participantes devem levar deste módulo são:",
+    "blocks": [
+      {
+        "index": 172
+      },
+      {
+        "index": 173
+      }
+    ],
+    "part": 1,
+    "totalParts": 2
+  },
+  {
+    "module": 2,
+    "title": "Recapitulação do módulo",
+    "section": "Recapitulação do módulo",
+    "heading": 171,
+    "notes": "RAG combina recuperação de informações e geração de conteúdo. Retrieval, Augmentation e Generation são suas etapas fundamentais. Uma arquitetura convencional possui pipelines de indexação e consulta. O mecanismo de recuperação não precisa ser necessariamente vetorial. RAG permite disponibilizar conhecimento externo sem exigir novo treinamento do LLM. RAG, Fine-tuning e Long Context resolvem problemas diferentes e podem ser combinados. A qualidade da solução depende de todos os componentes envolvidos.",
+    "blocks": [
+      {
+        "index": 174
+      }
+    ],
+    "part": 2,
+    "totalParts": 2
+  },
+  {
+    "module": 2,
+    "title": "Transição para o módulo 3",
+    "section": "Transição para o módulo 3",
+    "heading": 176,
+    "notes": "Sugestão de fala para o encerramento:\n\nAgora sabemos o que é RAG, por que ele existe e como sua arquitetura funciona. Entretanto, existe uma questão que ainda não respondemos: como transformar milhares de documentos, arquivos PDF, páginas Markdown e manuais técnicos em informações que possam ser recuperadas eficientemente? Será que devemos indexar documentos inteiros? Devemos dividir os textos? Como representar computacionalmente o significado de uma informação? Como preservar a origem de cada trecho? Para responder a essas perguntas, precisamos compreender três conceitos fundamentais: ingestão de dados, chunking e embeddings.\n\nEssa será a proposta do próximo módulo.",
+    "blocks": [
+      {
+        "index": 177
+      },
+      {
+        "index": 178
+      },
+      {
+        "index": 179
+      }
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 2,
+    "title": "Referências bibliográficas",
+    "section": "Referências bibliográficas",
+    "heading": 181,
+    "notes": "Fonte: módulo 2, Referências bibliográficas",
+    "blocks": [
+      {
+        "index": 182
+      }
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 2,
+    "title": "Observações para o professor",
+    "section": "Observações para o professor",
+    "heading": 183,
+    "notes": "Assim como no módulo 1, este conteúdo foi desenvolvido como material de referência completo. Não é necessário apresentar todos os exemplos em sala.\n\nPara respeitar os 15 minutos, sugiro priorizar:",
+    "blocks": [
+      {
+        "index": 184
+      },
+      {
+        "index": 185
+      },
+      {
+        "index": 186
+      }
+    ],
+    "columnBreak": 2,
+    "part": 1,
+    "totalParts": 2
+  },
+  {
+    "module": 2,
+    "title": "Observações para o professor",
+    "section": "Observações para o professor",
+    "heading": 183,
+    "notes": "Mantive a abordagem independente de frameworks e fornecedores, sem aprofundar bancos vetoriais, algoritmos de indexação ou técnicas avançadas de recuperação. Todos os documentos, serviços, configurações e resultados apresentados nos exemplos são fictícios.\n\nO principal objetivo didático deste módulo é fazer com que o desenvolvedor compreenda o RAG como uma arquitetura de software composta por responsabilidades bem definidas, antes de aprender a implementar cada uma delas.",
+    "blocks": [
+      {
+        "index": 187
+      },
+      {
+        "index": 188
+      }
+    ],
+    "part": 2,
+    "totalParts": 2
+  },
+  {
+    "module": 3,
+    "title": "Abertura do módulo",
+    "section": "Abertura do módulo",
+    "heading": 0,
+    "notes": "Duração: 25 minutos Público-alvo: Desenvolvedores de software pleno e sênior Objetivo: Compreender como transformar dados e documentos em unidades de conhecimento que possam ser recuperadas eficientemente por uma aplicação RAG.\n\nNo módulo anterior, estudamos os dois grandes pipelines que compõem uma arquitetura RAG. Neste módulo, vamos aprofundar o primeiro deles: o Indexing Pipeline.\n\nA questão central deste capítulo é:\n\nComo transformar uma base de conhecimento composta por milhares de documentos em informações que possam ser localizadas computacionalmente de acordo com sua relevância para uma pergunta?",
+    "blocks": [
+      {
+        "index": 1
+      },
+      {
+        "index": 2
+      },
+      {
+        "index": 3
+      },
+      {
+        "index": 4
+      }
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 3,
+    "title": "Distribuição do tempo",
+    "section": "Distribuição do tempo",
+    "heading": 5,
+    "notes": "Fonte: módulo 3, Distribuição do tempo",
+    "blocks": [
+      {
+        "index": 6
+      }
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 3,
+    "title": "Visão geral do pipeline de indexação",
+    "section": "3.1",
+    "heading": 8,
+    "notes": "Mostre que o índice pode conter o texto ou uma referência para recuperá-lo. Um índice lexical pode usar termos em vez de embeddings. Os próximos slides abrem os pontos onde erros de preparação surgem.",
+    "blocks": [
+      {
+        "index": 9
+      },
+      {
+        "index": 10
+      },
+      {
+        "index": 11
+      },
+      {
+        "index": 12
+      },
+      {
+        "index": 13
+      }
+    ],
+    "columnBreak": 3,
+    "part": 1,
+    "totalParts": 2
+  },
+  {
+    "module": 3,
+    "title": "Visão geral do pipeline de indexação",
+    "section": "3.1",
+    "heading": 8,
+    "notes": "Mostre que o índice pode conter o texto ou uma referência para recuperá-lo. Um índice lexical pode usar termos em vez de embeddings. Os próximos slides abrem os pontos onde erros de preparação surgem.",
+    "blocks": [
+      {
+        "index": 14
+      },
+      {
+        "index": 15
+      },
+      {
+        "index": 16
+      },
+      {
+        "index": 17
+      }
+    ],
+    "part": 2,
+    "totalParts": 2
+  },
+  {
+    "module": 3,
+    "title": "Ingestão e processamento de documentos",
+    "section": "3.2",
+    "heading": 19,
+    "notes": "Explique que PDF pode exigir OCR ou reconstrução de layout. Remover tudo o que parece formatação pode apagar relações. No próximo exemplo a ordem da extração muda o significado disponível.",
+    "blocks": [],
+    "subtopics": [
+      "3.2.1. Fontes de conhecimento",
+      "3.2.2. Extração de conteúdo — Parsing",
+      "3.2.3. Limpeza e normalização",
+      "3.2.4. Metadados"
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 3,
+    "title": "Fontes de conhecimento",
+    "section": "3.2.1",
+    "heading": 20,
+    "notes": "Explique que PDF pode exigir OCR ou reconstrução de layout. Remover tudo o que parece formatação pode apagar relações. No próximo exemplo a ordem da extração muda o significado disponível.",
+    "blocks": [
+      {
+        "index": 21
+      },
+      {
+        "index": 22
+      },
+      {
+        "index": 23
+      },
+      {
+        "index": 24
+      },
+      {
+        "index": 25
+      }
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 3,
+    "title": "Extração de conteúdo — Parsing",
+    "section": "3.2.2",
+    "heading": 26,
+    "notes": "Mostre como uma tabela mal linearizada deixa de explicitar os pares. O problema surge antes do embedding e pode levar a trechos irrecuperáveis ou a uma interpretação incorreta.",
+    "blocks": [
+      {
+        "index": 27
+      },
+      {
+        "index": 28
+      },
+      {
+        "index": 29
+      },
+      {
+        "index": 30
+      }
+    ],
+    "part": 1,
+    "totalParts": 4
+  },
+  {
+    "module": 3,
+    "title": "Extração de conteúdo — Parsing",
+    "section": "3.2.2",
+    "heading": 26,
+    "notes": "Mostre como uma tabela mal linearizada deixa de explicitar os pares. O problema surge antes do embedding e pode levar a trechos irrecuperáveis ou a uma interpretação incorreta.",
+    "blocks": [
+      {
+        "index": 31,
+        "path": [
+          0
+        ]
+      }
+    ],
+    "part": 2,
+    "totalParts": 4
+  },
+  {
+    "module": 3,
+    "title": "Extração de conteúdo — Parsing",
+    "section": "3.2.2",
+    "heading": 26,
+    "notes": "Mostre como uma tabela mal linearizada deixa de explicitar os pares. O problema surge antes do embedding e pode levar a trechos irrecuperáveis ou a uma interpretação incorreta.",
+    "blocks": [
+      {
+        "index": 31,
+        "path": [
+          1
+        ]
+      }
+    ],
+    "part": 3,
+    "totalParts": 4
+  },
+  {
+    "module": 3,
+    "title": "Extração de conteúdo — Parsing",
+    "section": "3.2.2",
+    "heading": 26,
+    "notes": "Mostre como uma tabela mal linearizada deixa de explicitar os pares. O problema surge antes do embedding e pode levar a trechos irrecuperáveis ou a uma interpretação incorreta.",
+    "blocks": [
+      {
+        "index": 32
+      },
+      {
+        "index": 33
+      },
+      {
+        "index": 34
+      }
+    ],
+    "part": 4,
+    "totalParts": 4
+  },
+  {
+    "module": 3,
+    "title": "Limpeza e normalização",
+    "section": "3.2.3",
+    "heading": 35,
+    "notes": "Após a extração, podemos aplicar operações para melhorar a qualidade dos dados.\n\nExemplos incluem remoção de cabeçalhos e rodapés repetitivos, eliminação de conteúdo duplicado, normalização de espaços, remoção de elementos de navegação e correção de problemas de codificação.",
+    "blocks": [
+      {
+        "index": 36
+      },
+      {
+        "index": 37
+      },
+      {
+        "index": 38
+      },
+      {
+        "index": 39
+      },
+      {
+        "index": 40
+      }
+    ],
+    "part": 1,
+    "totalParts": 2
+  },
+  {
+    "module": 3,
+    "title": "Limpeza e normalização",
+    "section": "3.2.3",
+    "heading": 35,
+    "notes": "em:",
+    "blocks": [
+      {
+        "index": 41
+      },
+      {
+        "index": 42
+      },
+      {
+        "index": 43
+      }
+    ],
+    "part": 2,
+    "totalParts": 2
+  },
+  {
+    "module": 3,
+    "title": "Metadados",
+    "section": "3.2.4",
+    "heading": 44,
+    "notes": "Use o contraste de timeout do módulo 3. Os valores de retry aparecem em outro exemplo. Metadados precisam ser corretos e acompanhar cada chunk. Políticas de acesso são uma responsabilidade da aplicação e da fonte.",
+    "blocks": [
+      {
+        "index": 45
+      },
+      {
+        "index": 46
+      },
+      {
+        "index": 47
+      },
+      {
+        "index": 48
+      }
+    ],
+    "part": 1,
+    "totalParts": 4
+  },
+  {
+    "module": 3,
+    "title": "Metadados",
+    "section": "3.2.4",
+    "heading": 44,
+    "notes": "Use o contraste de timeout do módulo 3. Os valores de retry aparecem em outro exemplo. Metadados precisam ser corretos e acompanhar cada chunk. Políticas de acesso são uma responsabilidade da aplicação e da fonte.",
+    "blocks": [
+      {
+        "index": 49
+      }
+    ],
+    "part": 2,
+    "totalParts": 4
+  },
+  {
+    "module": 3,
+    "title": "Metadados",
+    "section": "3.2.4",
+    "heading": 44,
+    "notes": "Use o contraste de timeout do módulo 3. Os valores de retry aparecem em outro exemplo. Metadados precisam ser corretos e acompanhar cada chunk. Políticas de acesso são uma responsabilidade da aplicação e da fonte.",
+    "blocks": [
+      {
+        "index": 50
+      },
+      {
+        "index": 51
+      },
+      {
+        "index": 52
+      }
+    ],
+    "part": 3,
+    "totalParts": 4
+  },
+  {
+    "module": 3,
+    "title": "Metadados",
+    "section": "3.2.4",
+    "heading": 44,
+    "notes": "Use o contraste de timeout do módulo 3. Os valores de retry aparecem em outro exemplo. Metadados precisam ser corretos e acompanhar cada chunk. Políticas de acesso são uma responsabilidade da aplicação e da fonte.",
+    "blocks": [
+      {
+        "index": 53
+      }
+    ],
+    "part": 4,
+    "totalParts": 4
+  },
+  {
+    "module": 3,
+    "title": "Chunking",
+    "section": "3.3",
+    "heading": 55,
+    "notes": "Mostre o problema da fragmentação. Dois trechos que contêm partes diferentes da regra só são suficientes se o mecanismo recuperar e reunir o que falta. Cabeçalhos ou marcadores de seção podem preservar o referente.",
+    "blocks": [],
+    "subtopics": [
+      "3.3.1. O que é chunking?",
+      "3.3.2. Por que precisamos de chunking?",
+      "3.3.3. O problema da fragmentação",
+      "3.3.4. Fixed-size Chunking",
+      "3.3.5. Chunk Overlap",
+      "3.3.6. Recursive Chunking",
+      "3.3.7. Semantic Chunking",
+      "3.3.8. Chunk Size: pequeno ou grande?",
+      "3.3.9. Comparação entre estratégias"
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 3,
+    "title": "O que é chunking?",
+    "section": "3.3.1",
+    "heading": 56,
+    "notes": "Mostre o problema da fragmentação. Dois trechos que contêm partes diferentes da regra só são suficientes se o mecanismo recuperar e reunir o que falta. Cabeçalhos ou marcadores de seção podem preservar o referente.",
+    "blocks": [
+      {
+        "index": 57
+      },
+      {
+        "index": 58
+      },
+      {
+        "index": 59
+      }
+    ],
+    "columnBreak": 2,
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 3,
+    "title": "Por que precisamos de chunking?",
+    "section": "3.3.2",
+    "heading": 60,
+    "notes": "Imagine um documento de 100 páginas sobre o Payment Service contendo informações sobre autenticação, implantação, timeout, retry, monitoramento, circuit breaker e regras de negócio.\n\nO usuário realiza a seguinte pergunta:\n\nQual é o timeout padrão do Payment Service?\n\nPrecisamos recuperar as 100 páginas para responder a essa pergunta?",
+    "blocks": [
+      {
+        "index": 61
+      },
+      {
+        "index": 62
+      },
+      {
+        "index": 63
+      },
+      {
+        "index": 64
+      },
+      {
+        "index": 65
+      },
+      {
+        "index": 66
+      }
+    ],
+    "columnBreak": 4,
+    "part": 1,
+    "totalParts": 2
+  },
+  {
+    "module": 3,
+    "title": "Por que precisamos de chunking?",
+    "section": "3.3.2",
+    "heading": 60,
+    "notes": "Melhor granularidade na recuperação. Redução do volume de contexto enviado ao LLM. Representações vetoriais mais específicas. Adequação aos limites de entrada dos modelos de embeddings. Redução potencial de custo, latência e ruído.\n\nEntretanto, dividir documentos também introduz um novo problema: podemos separar informações que deveriam permanecer juntas.",
+    "blocks": [
+      {
+        "index": 67
+      },
+      {
+        "index": 68
+      }
+    ],
+    "part": 2,
+    "totalParts": 2
+  },
+  {
+    "module": 3,
+    "title": "O problema da fragmentação",
+    "section": "3.3.3",
+    "heading": 69,
+    "notes": "Considere o seguinte conteúdo:\n\nImagine que o documento seja dividido da seguinte forma:",
+    "blocks": [
+      {
+        "index": 70
+      },
+      {
+        "index": 71
+      },
+      {
+        "index": 72
+      },
+      {
+        "index": 73
+      },
+      {
+        "index": 74
+      }
+    ],
+    "part": 1,
+    "totalParts": 2
+  },
+  {
+    "module": 3,
+    "title": "O problema da fragmentação",
+    "section": "3.3.3",
+    "heading": 69,
+    "notes": "Perda de contexto. Separação de regras e suas respectivas exceções.",
+    "blocks": [
+      {
+        "index": 75
+      },
+      {
+        "index": 76
+      }
+    ],
+    "part": 2,
+    "totalParts": 2
+  },
+  {
+    "module": 3,
+    "title": "Fixed-size Chunking",
+    "section": "3.3.4",
+    "heading": 78,
+    "notes": "A faixa ilustra os três primeiros recortes com avanço de oito palavras. O recorte final termina ao atingir o fim do documento. Em produção, unidades podem ser tokens medidos com o tokenizador apropriado. Mostre como uma frase ainda pode ser interrompida.",
+    "blocks": [
+      {
+        "index": 79
+      },
+      {
+        "index": 80
+      },
+      {
+        "index": 81
+      }
+    ],
+    "part": 1,
+    "totalParts": 5
+  },
+  {
+    "module": 3,
+    "title": "Fixed-size Chunking",
+    "section": "3.3.4",
+    "heading": 78,
+    "notes": "A faixa ilustra os três primeiros recortes com avanço de oito palavras. O recorte final termina ao atingir o fim do documento. Em produção, unidades podem ser tokens medidos com o tokenizador apropriado. Mostre como uma frase ainda pode ser interrompida.",
+    "blocks": [
+      {
+        "index": 82
+      },
+      {
+        "index": 83
+      },
+      {
+        "index": 84
+      }
+    ],
+    "part": 2,
+    "totalParts": 5
+  },
+  {
+    "module": 3,
+    "title": "Fixed-size Chunking",
+    "section": "3.3.4",
+    "heading": 78,
+    "notes": "A faixa ilustra os três primeiros recortes com avanço de oito palavras. O recorte final termina ao atingir o fim do documento. Em produção, unidades podem ser tokens medidos com o tokenizador apropriado. Mostre como uma frase ainda pode ser interrompida.",
+    "blocks": [
+      {
+        "index": 85
+      },
+      {
+        "index": 86
+      },
+      {
+        "index": 87
+      },
+      {
+        "index": 88
+      }
+    ],
+    "part": 3,
+    "totalParts": 5
+  },
+  {
+    "module": 3,
+    "title": "Fixed-size Chunking",
+    "section": "3.3.4",
+    "heading": 78,
+    "notes": "A faixa ilustra os três primeiros recortes com avanço de oito palavras. O recorte final termina ao atingir o fim do documento. Em produção, unidades podem ser tokens medidos com o tokenizador apropriado. Mostre como uma frase ainda pode ser interrompida.",
+    "blocks": [
+      {
+        "index": 89
+      },
+      {
+        "index": 90
+      }
+    ],
+    "part": 4,
+    "totalParts": 5
+  },
+  {
+    "module": 3,
+    "title": "Fixed-size Chunking",
+    "section": "3.3.4",
+    "heading": 78,
+    "notes": "A faixa ilustra os três primeiros recortes com avanço de oito palavras. O recorte final termina ao atingir o fim do documento. Em produção, unidades podem ser tokens medidos com o tokenizador apropriado. Mostre como uma frase ainda pode ser interrompida.",
+    "blocks": [
+      {
+        "index": 91
+      }
+    ],
+    "part": 5,
+    "totalParts": 5
+  },
+  {
+    "module": 3,
+    "title": "Chunk Overlap",
+    "section": "3.3.5",
+    "heading": 93,
+    "notes": "Experimente 12 palavras com overlap de 3, depois diminua tamanho e aumente overlap. Compare o número de trechos e o volume total de palavras indexadas. A demonstração separa por espaços, não por um tokenizador de modelo.",
+    "blocks": [
+      {
+        "index": 94
+      },
+      {
+        "index": 95
+      },
+      {
+        "index": 96
+      }
+    ],
+    "part": 1,
+    "totalParts": 6
+  },
+  {
+    "module": 3,
+    "title": "Chunk Overlap",
+    "section": "3.3.5",
+    "heading": 93,
+    "notes": "Experimente 12 palavras com overlap de 3, depois diminua tamanho e aumente overlap. Compare o número de trechos e o volume total de palavras indexadas. A demonstração separa por espaços, não por um tokenizador de modelo.",
+    "blocks": [
+      {
+        "index": 97
+      }
+    ],
+    "part": 2,
+    "totalParts": 6
+  },
+  {
+    "module": 3,
+    "title": "Chunk Overlap",
+    "section": "3.3.5",
+    "heading": 93,
+    "notes": "Experimente 12 palavras com overlap de 3, depois diminua tamanho e aumente overlap. Compare o número de trechos e o volume total de palavras indexadas. A demonstração separa por espaços, não por um tokenizador de modelo.",
+    "blocks": [
+      {
+        "index": 98
+      },
+      {
+        "index": 99
+      },
+      {
+        "index": 100
+      }
+    ],
+    "part": 3,
+    "totalParts": 6
+  },
+  {
+    "module": 3,
+    "title": "Chunk Overlap",
+    "section": "3.3.5",
+    "heading": 93,
+    "notes": "Experimente 12 palavras com overlap de 3, depois diminua tamanho e aumente overlap. Compare o número de trechos e o volume total de palavras indexadas. A demonstração separa por espaços, não por um tokenizador de modelo.",
+    "blocks": [
+      {
+        "index": 101
+      },
+      {
+        "index": 102
+      },
+      {
+        "index": 103
+      }
+    ],
+    "columnBreak": 2,
+    "part": 4,
+    "totalParts": 6
+  },
+  {
+    "module": 3,
+    "title": "Chunk Overlap",
+    "section": "3.3.5",
+    "heading": 93,
+    "notes": "Experimente 12 palavras com overlap de 3, depois diminua tamanho e aumente overlap. Compare o número de trechos e o volume total de palavras indexadas. A demonstração separa por espaços, não por um tokenizador de modelo.",
+    "blocks": [
+      {
+        "index": 104
+      },
+      {
+        "index": 105
+      }
+    ],
+    "part": 5,
+    "totalParts": 6
+  },
+  {
+    "module": 3,
+    "title": "Chunk Overlap",
+    "section": "3.3.5",
+    "heading": 93,
+    "notes": "Experimente 12 palavras com overlap de 3, depois diminua tamanho e aumente overlap. Compare o número de trechos e o volume total de palavras indexadas. A demonstração separa por espaços, não por um tokenizador de modelo.",
+    "blocks": [
+      {
+        "index": 106
+      },
+      {
+        "index": 107
+      }
+    ],
+    "part": 6,
+    "totalParts": 6
+  },
+  {
+    "module": 3,
+    "title": "Recursive Chunking",
+    "section": "3.3.6",
+    "heading": 109,
+    "notes": "Use as seções Timeout, Retry e Circuit Breaker para mostrar o splitter recursivo. Explique que semantic chunking pode representar sentenças em vetores e separar depois de uma queda de similaridade. Compare combinações com consultas reais da base antes de escolher.",
+    "blocks": [
+      {
+        "index": 110
+      },
+      {
+        "index": 111
+      },
+      {
+        "index": 112
+      }
+    ],
+    "part": 1,
+    "totalParts": 7
+  },
+  {
+    "module": 3,
+    "title": "Recursive Chunking",
+    "section": "3.3.6",
+    "heading": 109,
+    "notes": "Use as seções Timeout, Retry e Circuit Breaker para mostrar o splitter recursivo. Explique que semantic chunking pode representar sentenças em vetores e separar depois de uma queda de similaridade. Compare combinações com consultas reais da base antes de escolher.",
+    "blocks": [
+      {
+        "index": 113
+      },
+      {
+        "index": 114
+      }
+    ],
+    "part": 2,
+    "totalParts": 7
+  },
+  {
+    "module": 3,
+    "title": "Recursive Chunking",
+    "section": "3.3.6",
+    "heading": 109,
+    "notes": "Use as seções Timeout, Retry e Circuit Breaker para mostrar o splitter recursivo. Explique que semantic chunking pode representar sentenças em vetores e separar depois de uma queda de similaridade. Compare combinações com consultas reais da base antes de escolher.",
+    "blocks": [
+      {
+        "index": 115
+      },
+      {
+        "index": 116
+      },
+      {
+        "index": 117
+      }
+    ],
+    "part": 3,
+    "totalParts": 7
+  },
+  {
+    "module": 3,
+    "title": "Recursive Chunking",
+    "section": "3.3.6",
+    "heading": 109,
+    "notes": "Use as seções Timeout, Retry e Circuit Breaker para mostrar o splitter recursivo. Explique que semantic chunking pode representar sentenças em vetores e separar depois de uma queda de similaridade. Compare combinações com consultas reais da base antes de escolher.",
+    "blocks": [
+      {
+        "index": 118
+      },
+      {
+        "index": 119
+      }
+    ],
+    "part": 4,
+    "totalParts": 7
+  },
+  {
+    "module": 3,
+    "title": "Recursive Chunking",
+    "section": "3.3.6",
+    "heading": 109,
+    "notes": "Use as seções Timeout, Retry e Circuit Breaker para mostrar o splitter recursivo. Explique que semantic chunking pode representar sentenças em vetores e separar depois de uma queda de similaridade. Compare combinações com consultas reais da base antes de escolher.",
+    "blocks": [
+      {
+        "index": 120
+      },
+      {
+        "index": 121
+      }
+    ],
+    "part": 5,
+    "totalParts": 7
+  },
+  {
+    "module": 3,
+    "title": "Recursive Chunking",
+    "section": "3.3.6",
+    "heading": 109,
+    "notes": "Use as seções Timeout, Retry e Circuit Breaker para mostrar o splitter recursivo. Explique que semantic chunking pode representar sentenças em vetores e separar depois de uma queda de similaridade. Compare combinações com consultas reais da base antes de escolher.",
+    "blocks": [
+      {
+        "index": 122
+      },
+      {
+        "index": 123
+      },
+      {
+        "index": 124
+      },
+      {
+        "index": 125
+      }
+    ],
+    "part": 6,
+    "totalParts": 7
+  },
+  {
+    "module": 3,
+    "title": "Recursive Chunking",
+    "section": "3.3.6",
+    "heading": 109,
+    "notes": "Use as seções Timeout, Retry e Circuit Breaker para mostrar o splitter recursivo. Explique que semantic chunking pode representar sentenças em vetores e separar depois de uma queda de similaridade. Compare combinações com consultas reais da base antes de escolher.",
+    "blocks": [
+      {
+        "index": 126
+      }
+    ],
+    "part": 7,
+    "totalParts": 7
+  },
+  {
+    "module": 3,
+    "title": "Semantic Chunking",
+    "section": "3.3.7",
+    "heading": 128,
+    "notes": "Enquanto o Fixed-size Chunking utiliza tamanho e o Recursive Chunking utiliza separadores estruturais, o Semantic Chunking procura utilizar o significado do conteúdo para determinar os pontos de divisão.\n\nA ideia é manter informações semanticamente relacionadas no mesmo chunk.\n\nUma implementação comum utiliza embeddings para representar frases ou grupos de frases e calcular a diferença semântica entre segmentos consecutivos.",
+    "blocks": [
+      {
+        "index": 129
+      },
+      {
+        "index": 130
+      },
+      {
+        "index": 131
+      }
+    ],
+    "part": 1,
+    "totalParts": 5
+  },
+  {
+    "module": 3,
+    "title": "Semantic Chunking",
+    "section": "3.3.7",
+    "heading": 128,
+    "notes": "Fonte: módulo 3, 3.3.7. Semantic Chunking",
+    "blocks": [
+      {
+        "index": 132,
+        "path": [
+          0
+        ]
+      },
+      {
+        "index": 132,
+        "path": [
+          1
+        ]
+      },
+      {
+        "index": 132,
+        "path": [
+          2
+        ]
+      },
+      {
+        "index": 132,
+        "path": [
+          3
+        ]
+      },
+      {
+        "index": 132,
+        "path": [
+          4
+        ]
+      }
+    ],
+    "part": 2,
+    "totalParts": 5
+  },
+  {
+    "module": 3,
+    "title": "Semantic Chunking",
+    "section": "3.3.7",
+    "heading": 128,
+    "notes": "Fonte: módulo 3, 3.3.7. Semantic Chunking",
+    "blocks": [
+      {
+        "index": 132,
+        "path": [
+          5
+        ]
+      },
+      {
+        "index": 132,
+        "path": [
+          6
+        ]
+      },
+      {
+        "index": 132,
+        "path": [
+          7
+        ]
+      }
+    ],
+    "part": 3,
+    "totalParts": 5
+  },
+  {
+    "module": 3,
+    "title": "Semantic Chunking",
+    "section": "3.3.7",
+    "heading": 128,
+    "notes": "Nesse exemplo, uma mudança significativa na similaridade indica um possível limite entre assuntos diferentes.",
+    "blocks": [
+      {
+        "index": 133
+      },
+      {
+        "index": 134
+      },
+      {
+        "index": 135
+      }
+    ],
+    "part": 4,
+    "totalParts": 5
+  },
+  {
+    "module": 3,
+    "title": "Semantic Chunking",
+    "section": "3.3.7",
+    "heading": 128,
+    "notes": "O Semantic Chunking não é necessariamente superior às estratégias mais simples. A escolha precisa considerar o tipo de documento e a qualidade da recuperação obtida.\n\nO funcionamento detalhado dos embeddings será abordado na próxima seção.",
+    "blocks": [
+      {
+        "index": 136
+      },
+      {
+        "index": 137
+      },
+      {
+        "index": 138
+      }
+    ],
+    "part": 5,
+    "totalParts": 5
+  },
+  {
+    "module": 3,
+    "title": "Chunk Size: pequeno ou grande?",
+    "section": "3.3.8",
+    "heading": 140,
+    "notes": "O tamanho do chunk é uma decisão arquitetural que influencia diretamente o comportamento da recuperação.",
+    "blocks": [
+      {
+        "index": 141
+      },
+      {
+        "index": 142
+      }
+    ],
+    "part": 1,
+    "totalParts": 4
+  },
+  {
+    "module": 3,
+    "title": "Chunk Size: pequeno ou grande?",
+    "section": "3.3.8",
+    "heading": 140,
+    "notes": "Fonte: módulo 3, 3.3.8. Chunk Size: pequeno ou grande?",
+    "blocks": [
+      {
+        "index": 143
+      },
+      {
+        "index": 144
+      }
+    ],
+    "columnBreak": 1,
+    "part": 2,
+    "totalParts": 4
+  },
+  {
+    "module": 3,
+    "title": "Chunk Size: pequeno ou grande?",
+    "section": "3.3.8",
+    "heading": 140,
+    "notes": "Fonte: módulo 3, 3.3.8. Chunk Size: pequeno ou grande?",
+    "blocks": [
+      {
+        "index": 145,
+        "path": [
+          0
+        ]
+      },
+      {
+        "index": 145,
+        "path": [
+          1
+        ]
+      },
+      {
+        "index": 145,
+        "path": [
+          3
+        ]
+      },
+      {
+        "index": 145,
+        "path": [
+          4
+        ]
+      },
+      {
+        "index": 145,
+        "path": [
+          5
+        ]
+      },
+      {
+        "index": 145,
+        "path": [
+          7
+        ]
+      },
+      {
+        "index": 145,
+        "path": [
+          8
+        ]
+      },
+      {
+        "index": 145,
+        "path": [
+          9
+        ]
+      },
+      {
+        "index": 145,
+        "path": [
+          11
+        ]
+      },
+      {
+        "index": 145,
+        "path": [
+          12
+        ]
+      },
+      {
+        "index": 145,
+        "path": [
+          13
+        ]
+      }
+    ],
+    "part": 3,
+    "totalParts": 4
+  },
+  {
+    "module": 3,
+    "title": "Chunk Size: pequeno ou grande?",
+    "section": "3.3.8",
+    "heading": 140,
+    "notes": "O tamanho ideal não é necessariamente aquele que produz os menores ou maiores chunks, mas aquele que preserva informações suficientes para responder às perguntas esperadas.",
+    "blocks": [
+      {
+        "index": 146
+      }
+    ],
+    "part": 4,
+    "totalParts": 4
+  },
+  {
+    "module": 3,
+    "title": "Comparação entre estratégias",
+    "section": "3.3.9",
+    "heading": 147,
+    "notes": "Como ponto de partida experimental para documentação técnica textual:",
+    "blocks": [
+      {
+        "index": 148
+      },
+      {
+        "index": 149
+      },
+      {
+        "index": 150
+      }
+    ],
+    "part": 1,
+    "totalParts": 2
+  },
+  {
+    "module": 3,
+    "title": "Comparação entre estratégias",
+    "section": "3.3.9",
+    "heading": 147,
+    "notes": "Esses valores são sugestões iniciais para experimentação, não regras universais.\n\nDocumentos jurídicos, códigos-fonte, tabelas, manuais técnicos e registros de conversas podem exigir estratégias completamente diferentes.",
+    "blocks": [
+      {
+        "index": 151
+      },
+      {
+        "index": 152
+      },
+      {
+        "index": 153
+      }
+    ],
+    "part": 2,
+    "totalParts": 2
+  },
+  {
+    "module": 3,
+    "title": "Embeddings",
+    "section": "3.4",
+    "heading": 155,
+    "notes": "A pergunta usa “repetido” e a resposta usa “tentativas”. Um modelo de embeddings pode aproximar os significados. Não apresente a proximidade como garantida. Os IDs do tokenizador não servem como medida de similaridade semântica.",
+    "blocks": [],
+    "subtopics": [
+      "3.4.1. Motivação: como pesquisar por significado?",
+      "3.4.2. O que são embeddings?",
+      "3.4.3. Embeddings vs. tokenização",
+      "3.4.4. Como um modelo de embeddings aprende significado?",
+      "3.4.5. Espaço vetorial e proximidade semântica",
+      "3.4.6. Dimensionalidade",
+      "3.4.7. Embedding Models vs. LLMs generativos",
+      "3.4.8. Como os embeddings são utilizados no RAG?",
+      "3.4.9. Escolha de um modelo de embeddings"
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 3,
+    "title": "Motivação: como pesquisar por significado?",
+    "section": "3.4.1",
+    "heading": 156,
+    "notes": "A pergunta usa “repetido” e a resposta usa “tentativas”. Um modelo de embeddings pode aproximar os significados. Não apresente a proximidade como garantida. Os IDs do tokenizador não servem como medida de similaridade semântica.",
+    "blocks": [
+      {
+        "index": 157
+      },
+      {
+        "index": 158
+      },
+      {
+        "index": 159
+      },
+      {
+        "index": 160
+      },
+      {
+        "index": 161
+      }
+    ],
+    "part": 1,
+    "totalParts": 2
+  },
+  {
+    "module": 3,
+    "title": "Motivação: como pesquisar por significado?",
+    "section": "3.4.1",
+    "heading": 156,
+    "notes": "A pergunta usa “repetido” e a resposta usa “tentativas”. Um modelo de embeddings pode aproximar os significados. Não apresente a proximidade como garantida. Os IDs do tokenizador não servem como medida de similaridade semântica.",
+    "blocks": [
+      {
+        "index": 162
+      },
+      {
+        "index": 163
+      },
+      {
+        "index": 164
+      },
+      {
+        "index": 165
+      }
+    ],
+    "part": 2,
+    "totalParts": 2
+  },
+  {
+    "module": 3,
+    "title": "O que são embeddings?",
+    "section": "3.4.2",
+    "heading": 167,
+    "notes": "Um embedding é uma representação numérica de uma entidade, normalmente expressa como um vetor de números reais.\n\nPodemos gerar embeddings de textos, imagens, áudios, códigos-fonte e outros tipos de informação.\n\nNo contexto de RAG textual, utilizamos modelos especializados para transformar textos em vetores densos.",
+    "blocks": [
+      {
+        "index": 168
+      },
+      {
+        "index": 169
+      },
+      {
+        "index": 170
+      }
+    ],
+    "part": 1,
+    "totalParts": 3
+  },
+  {
+    "module": 3,
+    "title": "O que são embeddings?",
+    "section": "3.4.2",
+    "heading": 167,
+    "notes": "Matematicamente, podemos representar um modelo de embeddings como uma função:",
+    "blocks": [
+      {
+        "index": 171
+      },
+      {
+        "index": 172
+      }
+    ],
+    "part": 2,
+    "totalParts": 3
+  },
+  {
+    "module": 3,
+    "title": "O que são embeddings?",
+    "section": "3.4.2",
+    "heading": 167,
+    "notes": "Onde:\n\nrepresenta o domínio dos textos. representa os parâmetros do modelo. representa a dimensionalidade do vetor produzido.\n\nPor exemplo:\n\nA dimensionalidade normalmente é determinada pelo modelo e, em alguns casos, pode ser configurável.",
+    "blocks": [
+      {
+        "index": 173
+      },
+      {
+        "index": 174
+      },
+      {
+        "index": 175
+      },
+      {
+        "index": 176
+      },
+      {
+        "index": 177
+      },
+      {
+        "index": 178
+      }
+    ],
+    "part": 3,
+    "totalParts": 3
+  },
+  {
+    "module": 3,
+    "title": "Embeddings vs. tokenização",
+    "section": "3.4.3",
+    "heading": 179,
+    "notes": "É importante não confundir esses dois conceitos.",
+    "blocks": [
+      {
+        "index": 180
+      }
+    ],
+    "part": 1,
+    "totalParts": 4
+  },
+  {
+    "module": 3,
+    "title": "Embeddings vs. tokenização",
+    "section": "3.4.3",
+    "heading": 179,
+    "notes": "Fonte: módulo 3, 3.4.3. Embeddings vs. tokenização",
+    "blocks": [
+      {
+        "index": 181,
+        "path": [
+          0
+        ]
+      }
+    ],
+    "part": 2,
+    "totalParts": 4
+  },
+  {
+    "module": 3,
+    "title": "Embeddings vs. tokenização",
+    "section": "3.4.3",
+    "heading": 179,
+    "notes": "Fonte: módulo 3, 3.4.3. Embeddings vs. tokenização",
+    "blocks": [
+      {
+        "index": 181,
+        "path": [
+          1
+        ]
+      },
+      {
+        "index": 181,
+        "path": [
+          2
+        ]
+      }
+    ],
+    "part": 3,
+    "totalParts": 4
+  },
+  {
+    "module": 3,
+    "title": "Embeddings vs. tokenização",
+    "section": "3.4.3",
+    "heading": 179,
+    "notes": "Modelos também utilizam embeddings internamente para representar tokens. Entretanto, neste capítulo, estamos tratando especificamente de embeddings de sentenças, trechos e documentos utilizados para recuperação.",
+    "blocks": [
+      {
+        "index": 182
+      },
+      {
+        "index": 183
+      }
+    ],
+    "part": 4,
+    "totalParts": 4
+  },
+  {
+    "module": 3,
+    "title": "Como um modelo de embeddings aprende significado?",
+    "section": "3.4.4",
+    "heading": 184,
+    "notes": "Fale de pares pergunta–passagem como exemplo de treinamento, sem afirmar que todo modelo usa a mesma técnica. Explique por que trocar o modelo pode exigir recalcular as representações do acervo.",
+    "blocks": [
+      {
+        "index": 185
+      },
+      {
+        "index": 186
+      },
+      {
+        "index": 187
+      }
+    ],
+    "part": 1,
+    "totalParts": 4
+  },
+  {
+    "module": 3,
+    "title": "Como um modelo de embeddings aprende significado?",
+    "section": "3.4.4",
+    "heading": 184,
+    "notes": "Fale de pares pergunta–passagem como exemplo de treinamento, sem afirmar que todo modelo usa a mesma técnica. Explique por que trocar o modelo pode exigir recalcular as representações do acervo.",
+    "blocks": [
+      {
+        "index": 188,
+        "path": [
+          0
+        ]
+      },
+      {
+        "index": 188,
+        "path": [
+          1
+        ]
+      }
+    ],
+    "part": 2,
+    "totalParts": 4
+  },
+  {
+    "module": 3,
+    "title": "Como um modelo de embeddings aprende significado?",
+    "section": "3.4.4",
+    "heading": 184,
+    "notes": "Fale de pares pergunta–passagem como exemplo de treinamento, sem afirmar que todo modelo usa a mesma técnica. Explique por que trocar o modelo pode exigir recalcular as representações do acervo.",
+    "blocks": [
+      {
+        "index": 188,
+        "path": [
+          2
+        ]
+      }
+    ],
+    "part": 3,
+    "totalParts": 4
+  },
+  {
+    "module": 3,
+    "title": "Como um modelo de embeddings aprende significado?",
+    "section": "3.4.4",
+    "heading": 184,
+    "notes": "Fale de pares pergunta–passagem como exemplo de treinamento, sem afirmar que todo modelo usa a mesma técnica. Explique por que trocar o modelo pode exigir recalcular as representações do acervo.",
+    "blocks": [
+      {
+        "index": 189
+      },
+      {
+        "index": 190
+      },
+      {
+        "index": 191
+      }
+    ],
+    "part": 4,
+    "totalParts": 4
+  },
+  {
+    "module": 3,
+    "title": "Espaço vetorial e proximidade semântica",
+    "section": "3.4.5",
+    "heading": 193,
+    "notes": "Uma maneira intuitiva de compreender embeddings é imaginar um espaço multidimensional no qual cada texto ocupa uma posição.\n\nTextos relacionados tendem a possuir representações próximas, de acordo com a métrica e o objetivo de treinamento utilizados.",
+    "blocks": [
+      {
+        "index": 194
+      },
+      {
+        "index": 195
+      }
+    ],
+    "part": 1,
+    "totalParts": 3
+  },
+  {
+    "module": 3,
+    "title": "Espaço vetorial e proximidade semântica",
+    "section": "3.4.5",
+    "heading": 193,
+    "notes": "O interessante é que a proximidade não depende necessariamente da presença das mesmas palavras.",
+    "blocks": [
+      {
+        "index": 196
+      },
+      {
+        "index": 197
+      }
+    ],
+    "part": 2,
+    "totalParts": 3
+  },
+  {
+    "module": 3,
+    "title": "Espaço vetorial e proximidade semântica",
+    "section": "3.4.5",
+    "heading": 193,
+    "notes": "As relações esperadas dependem do modelo, idioma, domínio e dados de treinamento.",
+    "blocks": [
+      {
+        "index": 198
+      },
+      {
+        "index": 199
+      },
+      {
+        "index": 200
+      }
+    ],
+    "part": 3,
+    "totalParts": 3
+  },
+  {
+    "module": 3,
+    "title": "Dimensionalidade",
+    "section": "3.4.6",
+    "heading": 201,
+    "notes": "Diferencie GB decimal de KiB binário. Não use dimensão como proxy garantido de qualidade. Avalie idioma, domínio, latência, custo, tamanho de entrada e desempenho na tarefa de recuperação.",
+    "blocks": [
+      {
+        "index": 202
+      },
+      {
+        "index": 203
+      }
+    ],
+    "part": 1,
+    "totalParts": 5
+  },
+  {
+    "module": 3,
+    "title": "Dimensionalidade",
+    "section": "3.4.6",
+    "heading": 201,
+    "notes": "Diferencie GB decimal de KiB binário. Não use dimensão como proxy garantido de qualidade. Avalie idioma, domínio, latência, custo, tamanho de entrada e desempenho na tarefa de recuperação.",
+    "blocks": [
+      {
+        "index": 204,
+        "path": [
+          0
+        ]
+      },
+      {
+        "index": 204,
+        "path": [
+          1
+        ]
+      }
+    ],
+    "part": 2,
+    "totalParts": 5
+  },
+  {
+    "module": 3,
+    "title": "Dimensionalidade",
+    "section": "3.4.6",
+    "heading": 201,
+    "notes": "Diferencie GB decimal de KiB binário. Não use dimensão como proxy garantido de qualidade. Avalie idioma, domínio, latência, custo, tamanho de entrada e desempenho na tarefa de recuperação.",
+    "blocks": [
+      {
+        "index": 204,
+        "path": [
+          2
+        ]
+      },
+      {
+        "index": 204,
+        "path": [
+          3
+        ]
+      },
+      {
+        "index": 204,
+        "path": [
+          4
+        ]
+      }
+    ],
+    "part": 3,
+    "totalParts": 5
+  },
+  {
+    "module": 3,
+    "title": "Dimensionalidade",
+    "section": "3.4.6",
+    "heading": 201,
+    "notes": "Diferencie GB decimal de KiB binário. Não use dimensão como proxy garantido de qualidade. Avalie idioma, domínio, latência, custo, tamanho de entrada e desempenho na tarefa de recuperação.",
+    "blocks": [
+      {
+        "index": 205
+      },
+      {
+        "index": 206
+      },
+      {
+        "index": 207
+      },
+      {
+        "index": 208
+      },
+      {
+        "index": 209
+      },
+      {
+        "index": 210
+      },
+      {
+        "index": 211
+      }
+    ],
+    "part": 4,
+    "totalParts": 5
+  },
+  {
+    "module": 3,
+    "title": "Dimensionalidade",
+    "section": "3.4.6",
+    "heading": 201,
+    "notes": "Diferencie GB decimal de KiB binário. Não use dimensão como proxy garantido de qualidade. Avalie idioma, domínio, latência, custo, tamanho de entrada e desempenho na tarefa de recuperação.",
+    "blocks": [
+      {
+        "index": 212
+      },
+      {
+        "index": 213
+      }
+    ],
+    "part": 5,
+    "totalParts": 5
+  },
+  {
+    "module": 3,
+    "title": "Embedding Models vs. LLMs generativos",
+    "section": "3.4.7",
+    "heading": 215,
+    "notes": "Modelos de embeddings e modelos generativos possuem objetivos diferentes.",
+    "blocks": [
+      {
+        "index": 216
+      },
+      {
+        "index": 217
+      }
+    ],
+    "part": 1,
+    "totalParts": 2
+  },
+  {
+    "module": 3,
+    "title": "Embedding Models vs. LLMs generativos",
+    "section": "3.4.7",
+    "heading": 215,
+    "notes": "Em uma arquitetura RAG convencional baseada em busca semântica, normalmente utilizamos pelo menos dois modelos: um para embeddings e outro para geração.",
+    "blocks": [
+      {
+        "index": 218
+      },
+      {
+        "index": 219
+      }
+    ],
+    "part": 2,
+    "totalParts": 2
+  },
+  {
+    "module": 3,
+    "title": "Como os embeddings são utilizados no RAG?",
+    "section": "3.4.8",
+    "heading": 220,
+    "notes": "Durante a indexação, geramos embeddings para os chunks dos documentos.\n\nDurante uma consulta, geramos um embedding para a pergunta do usuário.\n\nDepois, comparamos o vetor da pergunta com os vetores armazenados.\n\nUtilizar modelos diferentes e não compatíveis para gerar os vetores dos documentos e das perguntas pode tornar as comparações sem sentido, mesmo que ambos produzam vetores com a mesma quantidade de dimensões.",
+    "blocks": [
+      {
+        "index": 221
+      },
+      {
+        "index": 222
+      },
+      {
+        "index": 223
+      },
+      {
+        "index": 224
+      },
+      {
+        "index": 225
+      }
+    ],
+    "columnBreak": 4,
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 3,
+    "title": "Escolha de um modelo de embeddings",
+    "section": "3.4.9",
+    "heading": 226,
+    "notes": "Existem diferentes critérios que devem ser considerados.",
+    "blocks": [
+      {
+        "index": 227
+      },
+      {
+        "index": 228
+      }
+    ],
+    "part": 1,
+    "totalParts": 2
+  },
+  {
+    "module": 3,
+    "title": "Escolha de um modelo de embeddings",
+    "section": "3.4.9",
+    "heading": 226,
+    "notes": "A escolha não deve ser baseada exclusivamente na dimensionalidade ou na popularidade do modelo.\n\nPara uma aplicação corporativa em português, por exemplo, devemos avaliar a qualidade da recuperação utilizando perguntas e documentos representativos do próprio domínio.",
+    "blocks": [
+      {
+        "index": 229
+      },
+      {
+        "index": 230
+      },
+      {
+        "index": 231
+      },
+      {
+        "index": 232
+      }
+    ],
+    "part": 2,
+    "totalParts": 2
+  },
+  {
+    "module": 3,
+    "title": "Métricas de similaridade",
+    "section": "3.5",
+    "heading": 234,
+    "notes": "Mostre que cosseno depende do ângulo, produto escalar também depende das normas, e a distância mede separação absoluta. A igualdade e a ordenação equivalente valem nas condições de normalização indicadas.",
+    "blocks": [
+      {
+        "index": 235
+      },
+      {
+        "index": 236
+      },
+      {
+        "index": 237
+      }
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 3,
+    "title": "Cosine Similarity",
+    "section": "3.5.1",
+    "heading": 238,
+    "notes": "Mostre que cosseno depende do ângulo, produto escalar também depende das normas, e a distância mede separação absoluta. A igualdade e a ordenação equivalente valem nas condições de normalização indicadas.",
+    "blocks": [
+      {
+        "index": 239
+      },
+      {
+        "index": 240
+      },
+      {
+        "index": 241
+      }
+    ],
+    "part": 1,
+    "totalParts": 4
+  },
+  {
+    "module": 3,
+    "title": "Cosine Similarity",
+    "section": "3.5.1",
+    "heading": 238,
+    "notes": "Mostre que cosseno depende do ângulo, produto escalar também depende das normas, e a distância mede separação absoluta. A igualdade e a ordenação equivalente valem nas condições de normalização indicadas.",
+    "blocks": [
+      {
+        "index": 242
+      }
+    ],
+    "part": 2,
+    "totalParts": 4
+  },
+  {
+    "module": 3,
+    "title": "Cosine Similarity",
+    "section": "3.5.1",
+    "heading": 238,
+    "notes": "Mostre que cosseno depende do ângulo, produto escalar também depende das normas, e a distância mede separação absoluta. A igualdade e a ordenação equivalente valem nas condições de normalização indicadas.",
+    "blocks": [
+      {
+        "index": 243
+      },
+      {
+        "index": 244
+      },
+      {
+        "index": 245
+      },
+      {
+        "index": 246
+      },
+      {
+        "index": 247
+      },
+      {
+        "index": 248
+      },
+      {
+        "index": 249
+      }
+    ],
+    "part": 3,
+    "totalParts": 4
+  },
+  {
+    "module": 3,
+    "title": "Cosine Similarity",
+    "section": "3.5.1",
+    "heading": 238,
+    "notes": "Mostre que cosseno depende do ângulo, produto escalar também depende das normas, e a distância mede separação absoluta. A igualdade e a ordenação equivalente valem nas condições de normalização indicadas.",
+    "blocks": [
+      {
+        "index": 250
+      },
+      {
+        "index": 251
+      },
+      {
+        "index": 252
+      },
+      {
+        "index": 253
+      }
+    ],
+    "part": 4,
+    "totalParts": 4
+  },
+  {
+    "module": 3,
+    "title": "Euclidean Distance",
+    "section": "3.5.2",
+    "heading": 255,
+    "notes": "A distância euclidiana mede a distância geométrica direta entre dois pontos no espaço vetorial.\n\nDiferentemente da similaridade de cosseno, valores menores indicam maior proximidade geométrica.",
+    "blocks": [
+      {
+        "index": 256
+      },
+      {
+        "index": 257
+      },
+      {
+        "index": 258
+      }
+    ],
+    "part": 1,
+    "totalParts": 2
+  },
+  {
+    "module": 3,
+    "title": "Euclidean Distance",
+    "section": "3.5.2",
+    "heading": 255,
+    "notes": "A distância euclidiana considera as diferenças entre as coordenadas, incluindo diferenças de magnitude.\n\nPor isso, pode produzir resultados diferentes da similaridade de cosseno quando os vetores não são normalizados.",
+    "blocks": [
+      {
+        "index": 259
+      },
+      {
+        "index": 260
+      },
+      {
+        "index": 261
+      }
+    ],
+    "part": 2,
+    "totalParts": 2
+  },
+  {
+    "module": 3,
+    "title": "Dot Product",
+    "section": "3.5.3",
+    "heading": 262,
+    "notes": "O produto escalar consiste em multiplicar os componentes correspondentes de dois vetores e somar os resultados.\n\nPor exemplo:\n\nO Dot Product considera tanto o alinhamento quanto as magnitudes dos vetores.\n\nQuando os vetores são normalizados para possuir norma igual a 1, o produto escalar é matematicamente equivalente à similaridade de cosseno.",
+    "blocks": [
+      {
+        "index": 263
+      },
+      {
+        "index": 264
+      },
+      {
+        "index": 265
+      },
+      {
+        "index": 266
+      },
+      {
+        "index": 267
+      },
+      {
+        "index": 268
+      },
+      {
+        "index": 269
+      },
+      {
+        "index": 270
+      }
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 3,
+    "title": "Visualizador interativo de similaridade",
+    "section": "3.5.4",
+    "heading": 272,
+    "notes": "Comece em 35 graus com normas 1. O cosseno e o produto são aproximadamente 0,819 e a distância 0,601. Fixe 60 graus e altere as magnitudes. Normalize os dois e faça a turma prever o resultado antes de olhar os números.",
+    "blocks": [
+      {
+        "index": 273
+      },
+      {
+        "index": 274
+      }
+    ],
+    "part": 1,
+    "totalParts": 2
+  },
+  {
+    "module": 3,
+    "title": "Visualizador interativo de similaridade",
+    "section": "3.5.4",
+    "heading": 272,
+    "notes": "Comece em 35 graus com normas 1. O cosseno e o produto são aproximadamente 0,819 e a distância 0,601. Fixe 60 graus e altere as magnitudes. Normalize os dois e faça a turma prever o resultado antes de olhar os números.",
+    "blocks": [
+      {
+        "index": 275
+      }
+    ],
+    "part": 2,
+    "totalParts": 2
+  },
+  {
+    "module": 3,
+    "title": "Comparação entre as métricas",
+    "section": "3.5.5",
+    "heading": 276,
+    "notes": "Fonte: módulo 3, 3.5.5. Comparação entre as métricas",
+    "blocks": [
+      {
+        "index": 277
+      },
+      {
+        "index": 278
+      }
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 3,
+    "title": "Demonstração: gerando embeddings reais",
+    "section": "3.5.6",
+    "heading": 280,
+    "notes": "Destaque que o exemplo de scores do material é ilustrativo. Um teste real depende do modelo e de versões de bibliotecas. Para esta aula, o foco é a relação consulta, representação, ranking e evidência recuperada, sem aprofundar algoritmos ou fornecedores de índice.",
+    "blocks": [
+      {
+        "index": 281
+      },
+      {
+        "index": 282
+      },
+      {
+        "index": 283
+      },
+      {
+        "index": 284
+      }
+    ],
+    "columnBreak": 3,
+    "part": 1,
+    "totalParts": 4
+  },
+  {
+    "module": 3,
+    "title": "Demonstração: gerando embeddings reais",
+    "section": "3.5.6",
+    "heading": 280,
+    "notes": "Destaque que o exemplo de scores do material é ilustrativo. Um teste real depende do modelo e de versões de bibliotecas. Para esta aula, o foco é a relação consulta, representação, ranking e evidência recuperada, sem aprofundar algoritmos ou fornecedores de índice.",
+    "blocks": [
+      {
+        "index": 285,
+        "lines": [
+          0,
+          21
+        ]
+      }
+    ],
+    "part": 2,
+    "totalParts": 4
+  },
+  {
+    "module": 3,
+    "title": "Demonstração: gerando embeddings reais",
+    "section": "3.5.6",
+    "heading": 280,
+    "notes": "Destaque que o exemplo de scores do material é ilustrativo. Um teste real depende do modelo e de versões de bibliotecas. Para esta aula, o foco é a relação consulta, representação, ranking e evidência recuperada, sem aprofundar algoritmos ou fornecedores de índice.",
+    "blocks": [
+      {
+        "index": 285,
+        "lines": [
+          21,
+          40
+        ]
+      }
+    ],
+    "part": 3,
+    "totalParts": 4
+  },
+  {
+    "module": 3,
+    "title": "Demonstração: gerando embeddings reais",
+    "section": "3.5.6",
+    "heading": 280,
+    "notes": "Destaque que o exemplo de scores do material é ilustrativo. Um teste real depende do modelo e de versões de bibliotecas. Para esta aula, o foco é a relação consulta, representação, ranking e evidência recuperada, sem aprofundar algoritmos ou fornecedores de índice.",
+    "blocks": [
+      {
+        "index": 286
+      },
+      {
+        "index": 287
+      },
+      {
+        "index": 288
+      },
+      {
+        "index": 289
+      }
+    ],
+    "columnBreak": 3,
+    "part": 4,
+    "totalParts": 4
+  },
+  {
+    "module": 3,
+    "title": "Armazenamento e indexação",
+    "section": "3.6",
+    "heading": 291,
+    "notes": "O vetor acima possui apenas quatro dimensões para simplificar o exemplo.",
+    "blocks": [
+      {
+        "index": 292
+      },
+      {
+        "index": 293
+      },
+      {
+        "index": 294
+      }
+    ],
+    "part": 1,
+    "totalParts": 3
+  },
+  {
+    "module": 3,
+    "title": "Armazenamento e indexação",
+    "section": "3.6",
+    "heading": 291,
+    "notes": "Fonte: módulo 3, 3.6. Armazenamento e indexação",
+    "blocks": [
+      {
+        "index": 295
+      }
+    ],
+    "part": 2,
+    "totalParts": 3
+  },
+  {
+    "module": 3,
+    "title": "Armazenamento e indexação",
+    "section": "3.6",
+    "heading": 291,
+    "notes": "Fonte: módulo 3, 3.6. Armazenamento e indexação",
+    "blocks": [
+      {
+        "index": 296
+      },
+      {
+        "index": 297
+      },
+      {
+        "index": 298
+      }
+    ],
+    "part": 3,
+    "totalParts": 3
+  },
+  {
+    "module": 3,
+    "title": "Recapitulação do módulo",
+    "section": "Recapitulação do módulo",
+    "heading": 300,
+    "notes": "Fonte: módulo 3, Recapitulação do módulo",
+    "blocks": [
+      {
+        "index": 301
+      }
+    ],
+    "part": 1,
+    "totalParts": 2
+  },
+  {
+    "module": 3,
+    "title": "Recapitulação do módulo",
+    "section": "Recapitulação do módulo",
+    "heading": 300,
+    "notes": "Fonte: módulo 3, Recapitulação do módulo",
+    "blocks": [
+      {
+        "index": 302
+      }
+    ],
+    "part": 2,
+    "totalParts": 2
+  },
+  {
+    "module": 3,
+    "title": "Exercício de fixação",
+    "section": "Exercício de fixação",
+    "heading": 304,
+    "notes": "Fonte: módulo 3, Exercício de fixação",
+    "blocks": [
+      {
+        "index": 305,
+        "questions": [
+          0,
+          2
+        ],
+        "reveal": false
+      }
+    ],
+    "part": 1,
+    "totalParts": 6
+  },
+  {
+    "module": 3,
+    "title": "Exercício de fixação",
+    "section": "Exercício de fixação",
+    "heading": 304,
+    "notes": "Fonte: módulo 3, Exercício de fixação",
+    "blocks": [
+      {
+        "index": 305,
+        "questions": [
+          2,
+          4
+        ],
+        "reveal": false
+      }
+    ],
+    "part": 2,
+    "totalParts": 6
+  },
+  {
+    "module": 3,
+    "title": "Exercício de fixação",
+    "section": "Exercício de fixação",
+    "heading": 304,
+    "notes": "Fonte: módulo 3, Exercício de fixação",
+    "blocks": [
+      {
+        "index": 305,
+        "questions": [
+          4,
+          5
+        ],
+        "reveal": false
+      }
+    ],
+    "part": 3,
+    "totalParts": 6
+  },
+  {
+    "module": 3,
+    "title": "Gabarito · Exercício de fixação",
+    "section": "Exercício de fixação",
+    "heading": 304,
+    "notes": "Fonte: módulo 3, Exercício de fixação",
+    "blocks": [
+      {
+        "index": 305,
+        "questions": [
+          0,
+          2
+        ],
+        "reveal": true
+      }
+    ],
+    "part": 4,
+    "totalParts": 6
+  },
+  {
+    "module": 3,
+    "title": "Gabarito · Exercício de fixação",
+    "section": "Exercício de fixação",
+    "heading": 304,
+    "notes": "Fonte: módulo 3, Exercício de fixação",
+    "blocks": [
+      {
+        "index": 305,
+        "questions": [
+          2,
+          4
+        ],
+        "reveal": true
+      }
+    ],
+    "part": 5,
+    "totalParts": 6
+  },
+  {
+    "module": 3,
+    "title": "Gabarito · Exercício de fixação",
+    "section": "Exercício de fixação",
+    "heading": 304,
+    "notes": "Fonte: módulo 3, Exercício de fixação",
+    "blocks": [
+      {
+        "index": 305,
+        "questions": [
+          4,
+          5
+        ],
+        "reveal": true
+      }
+    ],
+    "part": 6,
+    "totalParts": 6
+  },
+  {
+    "module": 3,
+    "title": "Transição para o módulo 4",
+    "section": "Transição para o módulo 4",
+    "heading": 307,
+    "notes": "Sugestão de fala para o encerramento:\n\nAgora conseguimos transformar documentos em unidades menores de conhecimento. Também aprendemos como representar o significado dessas informações por meio de vetores e como comparar essas representações. Entretanto, quando o usuário realiza uma pergunta, precisamos decidir como encontrar os documentos mais relevantes. Será que devemos pesquisar pelas palavras utilizadas na consulta? Pelo significado da pergunta? Ou combinar essas duas abordagens? Quantos documentos devemos recuperar? Como garantir que estamos pesquisando na versão correta de um sistema? Essas são as questões que estudaremos no próximo módulo: estratégias de recuperação de informações.",
+    "blocks": [
+      {
+        "index": 308
+      },
+      {
+        "index": 309
+      }
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 3,
+    "title": "Referências bibliográficas e materiais complementares",
+    "section": "Referências bibliográficas e materiais complementares",
+    "heading": 311,
+    "notes": "Fonte: módulo 3, Referências bibliográficas e materiais complementares",
+    "blocks": [
+      {
+        "index": 312,
+        "path": [
+          0
+        ]
+      },
+      {
+        "index": 312,
+        "path": [
+          2
+        ]
+      },
+      {
+        "index": 312,
+        "path": [
+          4
+        ]
+      },
+      {
+        "index": 312,
+        "path": [
+          6
+        ]
+      },
+      {
+        "index": 312,
+        "path": [
+          8
+        ]
+      }
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 3,
+    "title": "Observações para o professor",
+    "section": "Observações para o professor",
+    "heading": 313,
+    "notes": "Este módulo possui uma densidade técnica consideravelmente maior que os anteriores. Para respeitar os 25 minutos, sugiro a seguinte priorização:",
+    "blocks": [
+      {
+        "index": 314
+      }
+    ],
+    "part": 1,
+    "totalParts": 4
+  },
+  {
+    "module": 3,
+    "title": "Observações para o professor",
+    "section": "Observações para o professor",
+    "heading": 313,
+    "notes": "Fonte: módulo 3, Observações para o professor",
+    "blocks": [
+      {
+        "index": 315,
+        "rows": [
+          0,
+          11
+        ]
+      }
+    ],
+    "part": 2,
+    "totalParts": 4
+  },
+  {
+    "module": 3,
+    "title": "Observações para o professor",
+    "section": "Observações para o professor",
+    "heading": 313,
+    "notes": "Fonte: módulo 3, Observações para o professor",
+    "blocks": [
+      {
+        "index": 315,
+        "rows": [
+          11,
+          16
+        ]
+      }
+    ],
+    "part": 3,
+    "totalParts": 4
+  },
+  {
+    "module": 3,
+    "title": "Observações para o professor",
+    "section": "Observações para o professor",
+    "heading": 313,
+    "notes": "O conteúdo foi elaborado como material de referência para o professor. Os exemplos numéricos e semânticos são didáticos, e os códigos com dependências externas não foram executados neste ambiente. Recomendo preparar previamente o modelo E5 caso utilize a demonstração em sala.\n\nConsidero especialmente importante que os alunos compreendam a relação entre chunking, embeddings e qualidade da recuperação. São decisões interdependentes: um excelente modelo de embeddings não consegue recuperar uma informação que foi perdida durante o parsing ou inadequadamente fragmentada durante o chunking.",
+    "blocks": [
+      {
+        "index": 316
+      },
+      {
+        "index": 317
+      }
+    ],
+    "part": 4,
+    "totalParts": 4
+  },
+  {
+    "module": 4,
+    "title": "Abertura do módulo",
+    "section": "Abertura do módulo",
+    "heading": 0,
+    "notes": "Duração: 20 minutos Público-alvo: Desenvolvedores de software pleno e sênior Objetivo: Compreender os principais mecanismos de recuperação de informações utilizados em aplicações RAG, suas diferenças, limitações e critérios de utilização.\n\nNo módulo anterior, aprendemos a transformar documentos em chunks, enriquecer esses fragmentos com metadados e representar suas características semânticas por meio de embeddings.\n\nAgora, vamos estudar como utilizar essas informações para encontrar os conteúdos relevantes para uma determinada consulta.\n\nA questão central deste módulo é:",
+    "blocks": [
+      {
+        "index": 1
+      },
+      {
+        "index": 2
+      },
+      {
+        "index": 3
+      },
+      {
+        "index": 4
+      },
+      {
+        "index": 5
+      }
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 4,
+    "title": "Distribuição do tempo",
+    "section": "Distribuição do tempo",
+    "heading": 6,
+    "notes": "Fonte: módulo 4, Distribuição do tempo",
+    "blocks": [
+      {
+        "index": 7
+      }
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 4,
+    "title": "Introdução à recuperação de informações",
+    "section": "4.1",
+    "heading": 9,
+    "notes": "Diferencie recuperação e geração. As próximas telas comparam técnicas sobre o mesmo acervo fictício, incluindo termos exatos e referências a versões antigas.",
+    "blocks": [],
+    "subtopics": [
+      "4.1.1. Information Retrieval",
+      "4.1.2. Base de conhecimento utilizada nos exemplos"
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 4,
+    "title": "Information Retrieval",
+    "section": "4.1.1",
+    "heading": 10,
+    "notes": "Diferencie recuperação e geração. As próximas telas comparam técnicas sobre o mesmo acervo fictício, incluindo termos exatos e referências a versões antigas.",
+    "blocks": [
+      {
+        "index": 11
+      },
+      {
+        "index": 12
+      },
+      {
+        "index": 13
+      }
+    ],
+    "part": 1,
+    "totalParts": 3
+  },
+  {
+    "module": 4,
+    "title": "Information Retrieval",
+    "section": "4.1.1",
+    "heading": 10,
+    "notes": "Diferencie recuperação e geração. As próximas telas comparam técnicas sobre o mesmo acervo fictício, incluindo termos exatos e referências a versões antigas.",
+    "blocks": [
+      {
+        "index": 14
+      },
+      {
+        "index": 15
+      }
+    ],
+    "part": 2,
+    "totalParts": 3
+  },
+  {
+    "module": 4,
+    "title": "Information Retrieval",
+    "section": "4.1.1",
+    "heading": 10,
+    "notes": "Diferencie recuperação e geração. As próximas telas comparam técnicas sobre o mesmo acervo fictício, incluindo termos exatos e referências a versões antigas.",
+    "blocks": [
+      {
+        "index": 16
+      },
+      {
+        "index": 17
+      },
+      {
+        "index": 18
+      }
+    ],
+    "part": 3,
+    "totalParts": 3
+  },
+  {
+    "module": 4,
+    "title": "Base de conhecimento utilizada nos exemplos",
+    "section": "4.1.2",
+    "heading": 19,
+    "notes": "D1 a D6 são da versão 2.1 do Payment Service. D7 representa a versão antiga 1.0 e D8 pertence ao Inventory Service. Reuse os IDs em todos os exemplos de recuperação.",
+    "blocks": [
+      {
+        "index": 20
+      },
+      {
+        "index": 21
+      }
+    ],
+    "part": 1,
+    "totalParts": 4
+  },
+  {
+    "module": 4,
+    "title": "Base de conhecimento utilizada nos exemplos",
+    "section": "4.1.2",
+    "heading": 19,
+    "notes": "D1 a D6 são da versão 2.1 do Payment Service. D7 representa a versão antiga 1.0 e D8 pertence ao Inventory Service. Reuse os IDs em todos os exemplos de recuperação.",
+    "blocks": [
+      {
+        "index": 22,
+        "path": [
+          0
+        ]
+      },
+      {
+        "index": 22,
+        "path": [
+          1
+        ]
+      },
+      {
+        "index": 22,
+        "path": [
+          2
+        ]
+      },
+      {
+        "index": 22,
+        "path": [
+          3
+        ]
+      },
+      {
+        "index": 22,
+        "path": [
+          4
+        ]
+      }
+    ],
+    "part": 2,
+    "totalParts": 4
+  },
+  {
+    "module": 4,
+    "title": "Base de conhecimento utilizada nos exemplos",
+    "section": "4.1.2",
+    "heading": 19,
+    "notes": "D1 a D6 são da versão 2.1 do Payment Service. D7 representa a versão antiga 1.0 e D8 pertence ao Inventory Service. Reuse os IDs em todos os exemplos de recuperação.",
+    "blocks": [
+      {
+        "index": 22,
+        "path": [
+          5
+        ]
+      },
+      {
+        "index": 22,
+        "path": [
+          6
+        ]
+      },
+      {
+        "index": 22,
+        "path": [
+          7
+        ]
+      }
+    ],
+    "part": 3,
+    "totalParts": 4
+  },
+  {
+    "module": 4,
+    "title": "Base de conhecimento utilizada nos exemplos",
+    "section": "4.1.2",
+    "heading": 19,
+    "notes": "D1 a D6 são da versão 2.1 do Payment Service. D7 representa a versão antiga 1.0 e D8 pertence ao Inventory Service. Reuse os IDs em todos os exemplos de recuperação.",
+    "blocks": [
+      {
+        "index": 23
+      }
+    ],
+    "part": 4,
+    "totalParts": 4
+  },
+  {
+    "module": 4,
+    "title": "Busca lexical (BM25)",
+    "section": "4.2",
+    "heading": 25,
+    "notes": "Diferencie conversão em termos, índice invertido e ranking. Um termo presente em muitos documentos tem baixo poder discriminativo. Tokenização, normalização e sinônimos dependem do analisador. Introduza TF e IDF no slide seguinte.",
+    "blocks": [],
+    "subtopics": [
+      "4.2.1. O que é busca lexical?",
+      "4.2.2. Índice invertido (Inverted Index)",
+      "4.2.3. O que é BM25?",
+      "4.2.4. Fórmula do BM25",
+      "4.2.5. Exemplo de implementação em Python",
+      "4.2.6. Limitações da busca lexical"
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 4,
+    "title": "O que é busca lexical?",
+    "section": "4.2.1",
+    "heading": 26,
+    "notes": "Diferencie conversão em termos, índice invertido e ranking. Um termo presente em muitos documentos tem baixo poder discriminativo. Tokenização, normalização e sinônimos dependem do analisador. Introduza TF e IDF no slide seguinte.",
+    "blocks": [
+      {
+        "index": 27
+      },
+      {
+        "index": 28
+      }
+    ],
+    "part": 1,
+    "totalParts": 3
+  },
+  {
+    "module": 4,
+    "title": "O que é busca lexical?",
+    "section": "4.2.1",
+    "heading": 26,
+    "notes": "Diferencie conversão em termos, índice invertido e ranking. Um termo presente em muitos documentos tem baixo poder discriminativo. Tokenização, normalização e sinônimos dependem do analisador. Introduza TF e IDF no slide seguinte.",
+    "blocks": [
+      {
+        "index": 29
+      },
+      {
+        "index": 30
+      }
+    ],
+    "part": 2,
+    "totalParts": 3
+  },
+  {
+    "module": 4,
+    "title": "O que é busca lexical?",
+    "section": "4.2.1",
+    "heading": 26,
+    "notes": "Diferencie conversão em termos, índice invertido e ranking. Um termo presente em muitos documentos tem baixo poder discriminativo. Tokenização, normalização e sinônimos dependem do analisador. Introduza TF e IDF no slide seguinte.",
+    "blocks": [
+      {
+        "index": 31
+      },
+      {
+        "index": 32
+      }
+    ],
+    "part": 3,
+    "totalParts": 3
+  },
+  {
+    "module": 4,
+    "title": "Índice invertido (Inverted Index)",
+    "section": "4.2.2",
+    "heading": 34,
+    "notes": "Para pesquisar eficientemente em milhares ou milhões de documentos, mecanismos tradicionais de busca frequentemente utilizam uma estrutura chamada índice invertido.\n\nEm vez de percorrer todos os documentos para descobrir quais contêm determinada palavra, o índice mantém um mapeamento dos termos para os documentos em que aparecem.\n\nConsidere três documentos:",
+    "blocks": [
+      {
+        "index": 35
+      },
+      {
+        "index": 36
+      },
+      {
+        "index": 37
+      },
+      {
+        "index": 38
+      }
+    ],
+    "columnBreak": 3,
+    "part": 1,
+    "totalParts": 2
+  },
+  {
+    "module": 4,
+    "title": "Índice invertido (Inverted Index)",
+    "section": "4.2.2",
+    "heading": 34,
+    "notes": "Ao pesquisar por timeout, o mecanismo pode localizar diretamente os documentos D1 e D3.",
+    "blocks": [
+      {
+        "index": 39
+      },
+      {
+        "index": 40
+      },
+      {
+        "index": 41
+      }
+    ],
+    "part": 2,
+    "totalParts": 2
+  },
+  {
+    "module": 4,
+    "title": "O que é BM25?",
+    "section": "4.2.3",
+    "heading": 43,
+    "notes": "Use “Payment Service” como termos comuns e PAY-042 como código menos frequente. Apresente comprimento em tokens após análise. Explique que k₁ rege a saturação e b a intensidade da normalização.",
+    "blocks": [
+      {
+        "index": 44
+      },
+      {
+        "index": 45
+      },
+      {
+        "index": 46
+      }
+    ],
+    "part": 1,
+    "totalParts": 5
+  },
+  {
+    "module": 4,
+    "title": "O que é BM25?",
+    "section": "4.2.3",
+    "heading": 43,
+    "notes": "Use “Payment Service” como termos comuns e PAY-042 como código menos frequente. Apresente comprimento em tokens após análise. Explique que k₁ rege a saturação e b a intensidade da normalização.",
+    "blocks": [
+      {
+        "index": 47
+      },
+      {
+        "index": 48
+      },
+      {
+        "index": 49
+      },
+      {
+        "index": 50
+      },
+      {
+        "index": 51
+      },
+      {
+        "index": 52
+      }
+    ],
+    "part": 2,
+    "totalParts": 5
+  },
+  {
+    "module": 4,
+    "title": "O que é BM25?",
+    "section": "4.2.3",
+    "heading": 43,
+    "notes": "Use “Payment Service” como termos comuns e PAY-042 como código menos frequente. Apresente comprimento em tokens após análise. Explique que k₁ rege a saturação e b a intensidade da normalização.",
+    "blocks": [
+      {
+        "index": 53
+      },
+      {
+        "index": 54
+      }
+    ],
+    "part": 3,
+    "totalParts": 5
+  },
+  {
+    "module": 4,
+    "title": "O que é BM25?",
+    "section": "4.2.3",
+    "heading": 43,
+    "notes": "Use “Payment Service” como termos comuns e PAY-042 como código menos frequente. Apresente comprimento em tokens após análise. Explique que k₁ rege a saturação e b a intensidade da normalização.",
+    "blocks": [
+      {
+        "index": 55
+      },
+      {
+        "index": 56
+      },
+      {
+        "index": 57
+      },
+      {
+        "index": 58
+      },
+      {
+        "index": 59
+      },
+      {
+        "index": 60
+      }
+    ],
+    "part": 4,
+    "totalParts": 5
+  },
+  {
+    "module": 4,
+    "title": "O que é BM25?",
+    "section": "4.2.3",
+    "heading": 43,
+    "notes": "Use “Payment Service” como termos comuns e PAY-042 como código menos frequente. Apresente comprimento em tokens após análise. Explique que k₁ rege a saturação e b a intensidade da normalização.",
+    "blocks": [
+      {
+        "index": 61
+      },
+      {
+        "index": 62
+      },
+      {
+        "index": 63
+      },
+      {
+        "index": 64
+      },
+      {
+        "index": 65
+      },
+      {
+        "index": 66
+      },
+      {
+        "index": 67
+      }
+    ],
+    "part": 5,
+    "totalParts": 5
+  },
+  {
+    "module": 4,
+    "title": "Fórmula do BM25",
+    "section": "4.2.4",
+    "heading": 69,
+    "notes": "Para cada termo da consulta, calcule a frequência no documento, normalize pelo comprimento e multiplique pela raridade na coleção. Some as contribuições. k₁ controla a saturação, b controla a normalização. Com b igual a zero, comprimento não afeta o fator. Explique que motores podem adotar outras opções de IDF e análise.",
+    "blocks": [
+      {
+        "index": 70
+      },
+      {
+        "index": 71
+      },
+      {
+        "index": 72
+      }
+    ],
+    "part": 1,
+    "totalParts": 5
+  },
+  {
+    "module": 4,
+    "title": "Fórmula do BM25",
+    "section": "4.2.4",
+    "heading": 69,
+    "notes": "Para cada termo da consulta, calcule a frequência no documento, normalize pelo comprimento e multiplique pela raridade na coleção. Some as contribuições. k₁ controla a saturação, b controla a normalização. Com b igual a zero, comprimento não afeta o fator. Explique que motores podem adotar outras opções de IDF e análise.",
+    "blocks": [
+      {
+        "index": 73
+      }
+    ],
+    "part": 2,
+    "totalParts": 5
+  },
+  {
+    "module": 4,
+    "title": "Fórmula do BM25",
+    "section": "4.2.4",
+    "heading": 69,
+    "notes": "Para cada termo da consulta, calcule a frequência no documento, normalize pelo comprimento e multiplique pela raridade na coleção. Some as contribuições. k₁ controla a saturação, b controla a normalização. Com b igual a zero, comprimento não afeta o fator. Explique que motores podem adotar outras opções de IDF e análise.",
+    "blocks": [
+      {
+        "index": 74
+      },
+      {
+        "index": 75
+      },
+      {
+        "index": 76
+      },
+      {
+        "index": 77
+      }
+    ],
+    "part": 3,
+    "totalParts": 5
+  },
+  {
+    "module": 4,
+    "title": "Fórmula do BM25",
+    "section": "4.2.4",
+    "heading": 69,
+    "notes": "Para cada termo da consulta, calcule a frequência no documento, normalize pelo comprimento e multiplique pela raridade na coleção. Some as contribuições. k₁ controla a saturação, b controla a normalização. Com b igual a zero, comprimento não afeta o fator. Explique que motores podem adotar outras opções de IDF e análise.",
+    "blocks": [
+      {
+        "index": 78
+      },
+      {
+        "index": 79
+      },
+      {
+        "index": 80
+      }
+    ],
+    "part": 4,
+    "totalParts": 5
+  },
+  {
+    "module": 4,
+    "title": "Fórmula do BM25",
+    "section": "4.2.4",
+    "heading": 69,
+    "notes": "Para cada termo da consulta, calcule a frequência no documento, normalize pelo comprimento e multiplique pela raridade na coleção. Some as contribuições. k₁ controla a saturação, b controla a normalização. Com b igual a zero, comprimento não afeta o fator. Explique que motores podem adotar outras opções de IDF e análise.",
+    "blocks": [
+      {
+        "index": 81
+      }
+    ],
+    "part": 5,
+    "totalParts": 5
+  },
+  {
+    "module": 4,
+    "title": "Exemplo de implementação em Python",
+    "section": "4.2.5",
+    "heading": 82,
+    "notes": "Podemos utilizar a biblioteca rank-bm25 para experimentar a recuperação lexical sem depender de um banco vetorial.",
+    "blocks": [
+      {
+        "index": 83
+      },
+      {
+        "index": 84
+      }
+    ],
+    "part": 1,
+    "totalParts": 4
+  },
+  {
+    "module": 4,
+    "title": "Exemplo de implementação em Python",
+    "section": "4.2.5",
+    "heading": 82,
+    "notes": "Fonte: módulo 4, 4.2.5. Exemplo de implementação em Python",
+    "blocks": [
+      {
+        "index": 85,
+        "lines": [
+          0,
+          20
+        ]
+      }
+    ],
+    "part": 2,
+    "totalParts": 4
+  },
+  {
+    "module": 4,
+    "title": "Exemplo de implementação em Python",
+    "section": "4.2.5",
+    "heading": 82,
+    "notes": "Fonte: módulo 4, 4.2.5. Exemplo de implementação em Python",
+    "blocks": [
+      {
+        "index": 85,
+        "lines": [
+          20,
+          34
+        ]
+      }
+    ],
+    "part": 3,
+    "totalParts": 4
+  },
+  {
+    "module": 4,
+    "title": "Exemplo de implementação em Python",
+    "section": "4.2.5",
+    "heading": 82,
+    "notes": "Resultado esperado:",
+    "blocks": [
+      {
+        "index": 86
+      },
+      {
+        "index": 87
+      },
+      {
+        "index": 88
+      }
+    ],
+    "part": 4,
+    "totalParts": 4
+  },
+  {
+    "module": 4,
+    "title": "Limitações da busca lexical",
+    "section": "4.2.6",
+    "heading": 89,
+    "notes": "Peça que a turma indique riscos de cada técnica. BM25 pode perder sinônimos e paráfrases. Busca densa pode aproximar identificadores distintos ou regras incompatíveis. Metadados de serviço e versão continuam necessários no exemplo.",
+    "blocks": [
+      {
+        "index": 90
+      },
+      {
+        "index": 91
+      },
+      {
+        "index": 92
+      },
+      {
+        "index": 93
+      },
+      {
+        "index": 94
+      },
+      {
+        "index": 95
+      }
+    ],
+    "part": 1,
+    "totalParts": 2
+  },
+  {
+    "module": 4,
+    "title": "Limitações da busca lexical",
+    "section": "4.2.6",
+    "heading": 89,
+    "notes": "Peça que a turma indique riscos de cada técnica. BM25 pode perder sinônimos e paráfrases. Busca densa pode aproximar identificadores distintos ou regras incompatíveis. Metadados de serviço e versão continuam necessários no exemplo.",
+    "blocks": [
+      {
+        "index": 96
+      },
+      {
+        "index": 97
+      }
+    ],
+    "part": 2,
+    "totalParts": 2
+  },
+  {
+    "module": 4,
+    "title": "Busca semântica (Dense Retrieval)",
+    "section": "4.3",
+    "heading": 99,
+    "notes": "O trecho mostrado é uma evidência plausível para a pergunta, não um resultado medido. Dense retrieval pode aproximar paráfrases, mas a proximidade depende de domínio, modelo e representação.",
+    "blocks": [],
+    "subtopics": [
+      "4.3.1. O que é busca semântica?",
+      "4.3.2. Como funciona a Dense Retrieval?",
+      "4.3.3. Exemplo visual de recuperação semântica",
+      "4.3.4. Implementação simplificada",
+      "4.3.5. Limitações da busca semântica",
+      "4.3.6. Busca lexical vs. Dense Retrieval"
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 4,
+    "title": "O que é busca semântica?",
+    "section": "4.3.1",
+    "heading": 100,
+    "notes": "O trecho mostrado é uma evidência plausível para a pergunta, não um resultado medido. Dense retrieval pode aproximar paráfrases, mas a proximidade depende de domínio, modelo e representação.",
+    "blocks": [
+      {
+        "index": 101
+      },
+      {
+        "index": 102
+      },
+      {
+        "index": 103
+      },
+      {
+        "index": 104
+      }
+    ],
+    "part": 1,
+    "totalParts": 4
+  },
+  {
+    "module": 4,
+    "title": "O que é busca semântica?",
+    "section": "4.3.1",
+    "heading": 100,
+    "notes": "O trecho mostrado é uma evidência plausível para a pergunta, não um resultado medido. Dense retrieval pode aproximar paráfrases, mas a proximidade depende de domínio, modelo e representação.",
+    "blocks": [
+      {
+        "index": 105,
+        "path": [
+          0
+        ]
+      },
+      {
+        "index": 105,
+        "path": [
+          1
+        ]
+      }
+    ],
+    "part": 2,
+    "totalParts": 4
+  },
+  {
+    "module": 4,
+    "title": "O que é busca semântica?",
+    "section": "4.3.1",
+    "heading": 100,
+    "notes": "O trecho mostrado é uma evidência plausível para a pergunta, não um resultado medido. Dense retrieval pode aproximar paráfrases, mas a proximidade depende de domínio, modelo e representação.",
+    "blocks": [
+      {
+        "index": 105,
+        "path": [
+          2
+        ]
+      },
+      {
+        "index": 105,
+        "path": [
+          3
+        ]
+      }
+    ],
+    "part": 3,
+    "totalParts": 4
+  },
+  {
+    "module": 4,
+    "title": "O que é busca semântica?",
+    "section": "4.3.1",
+    "heading": 100,
+    "notes": "O trecho mostrado é uma evidência plausível para a pergunta, não um resultado medido. Dense retrieval pode aproximar paráfrases, mas a proximidade depende de domínio, modelo e representação.",
+    "blocks": [
+      {
+        "index": 106
+      }
+    ],
+    "part": 4,
+    "totalParts": 4
+  },
+  {
+    "module": 4,
+    "title": "Como funciona a Dense Retrieval?",
+    "section": "4.3.2",
+    "heading": 107,
+    "notes": "O mecanismo utiliza os embeddings gerados durante a indexação e os compara com o embedding da consulta.\n\nO processo pode ser dividido em duas fases.\n\nPodemos representar o processo matematicamente:",
+    "blocks": [
+      {
+        "index": 108
+      },
+      {
+        "index": 109
+      },
+      {
+        "index": 110
+      },
+      {
+        "index": 111
+      }
+    ],
+    "part": 1,
+    "totalParts": 2
+  },
+  {
+    "module": 4,
+    "title": "Como funciona a Dense Retrieval?",
+    "section": "4.3.2",
+    "heading": 107,
+    "notes": "O mecanismo retorna os documentos com maior similaridade, ou menor distância, dependendo da métrica utilizada.\n\nOs embeddings dos documentos e da consulta precisam estar em espaços vetoriais compatíveis. A recuperação de trechos a partir de perguntas curtas é um exemplo de busca semântica assimétrica.",
+    "blocks": [
+      {
+        "index": 112
+      },
+      {
+        "index": 113
+      },
+      {
+        "index": 114
+      },
+      {
+        "index": 115
+      },
+      {
+        "index": 116
+      }
+    ],
+    "part": 2,
+    "totalParts": 2
+  },
+  {
+    "module": 4,
+    "title": "Exemplo visual de recuperação semântica",
+    "section": "4.3.3",
+    "heading": 117,
+    "notes": "Considere a consulta:\n\nQuantas vezes posso tentar novamente um pagamento após uma falha?\n\nObserve como os diferentes chunks poderiam estar distribuídos em relação ao vetor dessa consulta.\n\nUm possível resultado seria:",
+    "blocks": [
+      {
+        "index": 118
+      },
+      {
+        "index": 119
+      },
+      {
+        "index": 120
+      },
+      {
+        "index": 121
+      },
+      {
+        "index": 122
+      }
+    ],
+    "columnBreak": 3,
+    "part": 1,
+    "totalParts": 2
+  },
+  {
+    "module": 4,
+    "title": "Exemplo visual de recuperação semântica",
+    "section": "4.3.3",
+    "heading": 117,
+    "notes": "Fonte: módulo 4, 4.3.3. Exemplo visual de recuperação semântica",
+    "blocks": [
+      {
+        "index": 123
+      },
+      {
+        "index": 124
+      }
+    ],
+    "columnBreak": 1,
+    "part": 2,
+    "totalParts": 2
+  },
+  {
+    "module": 4,
+    "title": "Implementação simplificada",
+    "section": "4.3.4",
+    "heading": 125,
+    "notes": "Utilizando os conceitos apresentados no módulo anterior, podemos implementar um Retriever semântico em poucas linhas.",
+    "blocks": [
+      {
+        "index": 126
+      }
+    ],
+    "part": 1,
+    "totalParts": 5
+  },
+  {
+    "module": 4,
+    "title": "Implementação simplificada",
+    "section": "4.3.4",
+    "heading": 125,
+    "notes": "Fonte: módulo 4, 4.3.4. Implementação simplificada",
+    "blocks": [
+      {
+        "index": 127,
+        "lines": [
+          0,
+          20
+        ]
+      }
+    ],
+    "part": 2,
+    "totalParts": 5
+  },
+  {
+    "module": 4,
+    "title": "Implementação simplificada",
+    "section": "4.3.4",
+    "heading": 125,
+    "notes": "Fonte: módulo 4, 4.3.4. Implementação simplificada",
+    "blocks": [
+      {
+        "index": 127,
+        "lines": [
+          20,
+          40
+        ]
+      }
+    ],
+    "part": 3,
+    "totalParts": 5
+  },
+  {
+    "module": 4,
+    "title": "Implementação simplificada",
+    "section": "4.3.4",
+    "heading": 125,
+    "notes": "Fonte: módulo 4, 4.3.4. Implementação simplificada",
+    "blocks": [
+      {
+        "index": 127,
+        "lines": [
+          40,
+          45
+        ]
+      }
+    ],
+    "part": 4,
+    "totalParts": 5
+  },
+  {
+    "module": 4,
+    "title": "Implementação simplificada",
+    "section": "4.3.4",
+    "heading": 125,
+    "notes": "Fonte: módulo 4, 4.3.4. Implementação simplificada",
+    "blocks": [
+      {
+        "index": 128
+      }
+    ],
+    "part": 5,
+    "totalParts": 5
+  },
+  {
+    "module": 4,
+    "title": "Limitações da busca semântica",
+    "section": "4.3.5",
+    "heading": 129,
+    "notes": "Um modelo de embeddings pode produzir vetores próximos para esses documentos porque ambos discutem erros de autenticação relacionados ao provedor de pagamentos.\n\nContudo, os códigos representam condições diferentes.\n\nNesse cenário, uma busca lexical que preserve o identificador exato pode ser especialmente eficaz.",
+    "blocks": [
+      {
+        "index": 130
+      },
+      {
+        "index": 131
+      },
+      {
+        "index": 132
+      },
+      {
+        "index": 133
+      },
+      {
+        "index": 134
+      }
+    ],
+    "part": 1,
+    "totalParts": 2
+  },
+  {
+    "module": 4,
+    "title": "Limitações da busca semântica",
+    "section": "4.3.5",
+    "heading": 129,
+    "notes": "Fonte: módulo 4, 4.3.5. Limitações da busca semântica",
+    "blocks": [
+      {
+        "index": 135
+      }
+    ],
+    "part": 2,
+    "totalParts": 2
+  },
+  {
+    "module": 4,
+    "title": "Busca lexical vs. Dense Retrieval",
+    "section": "4.3.6",
+    "heading": 136,
+    "notes": "Não existe uma estratégia universalmente superior.\n\nCada abordagem captura diferentes sinais de relevância. Essa complementaridade é justamente a motivação para a busca híbrida.",
+    "blocks": [
+      {
+        "index": 137
+      },
+      {
+        "index": 138
+      },
+      {
+        "index": 139
+      }
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 4,
+    "title": "Hybrid Search",
+    "section": "4.4",
+    "heading": 141,
+    "notes": "Explique paralelismo no desenho como arquitetura comum, não requisito lógico. Um score BM25 de 12,50 e um cosseno de 0,93 não se somam de maneira interpretável sem estratégia de calibração. RRF é uma opção de fusão baseada em ranking.",
+    "blocks": [],
+    "subtopics": [
+      "4.4.1. O que é busca híbrida?",
+      "4.4.2. Por que combinar busca lexical e semântica?",
+      "4.4.3. O problema da combinação de scores",
+      "4.4.4. Reciprocal Rank Fusion (RRF)",
+      "4.4.5. Implementação do RRF em Python",
+      "4.4.6. Comparação das três abordagens"
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 4,
+    "title": "O que é busca híbrida?",
+    "section": "4.4.1",
+    "heading": 142,
+    "notes": "Explique paralelismo no desenho como arquitetura comum, não requisito lógico. Um score BM25 de 12,50 e um cosseno de 0,93 não se somam de maneira interpretável sem estratégia de calibração. RRF é uma opção de fusão baseada em ranking.",
+    "blocks": [
+      {
+        "index": 143
+      },
+      {
+        "index": 144
+      },
+      {
+        "index": 145
+      },
+      {
+        "index": 146
+      }
+    ],
+    "part": 1,
+    "totalParts": 2
+  },
+  {
+    "module": 4,
+    "title": "O que é busca híbrida?",
+    "section": "4.4.1",
+    "heading": 142,
+    "notes": "Explique paralelismo no desenho como arquitetura comum, não requisito lógico. Um score BM25 de 12,50 e um cosseno de 0,93 não se somam de maneira interpretável sem estratégia de calibração. RRF é uma opção de fusão baseada em ranking.",
+    "blocks": [
+      {
+        "index": 147
+      },
+      {
+        "index": 148
+      },
+      {
+        "index": 149
+      }
+    ],
+    "columnBreak": 2,
+    "part": 2,
+    "totalParts": 2
+  },
+  {
+    "module": 4,
+    "title": "Por que combinar busca lexical e semântica?",
+    "section": "4.4.2",
+    "heading": 150,
+    "notes": "Considere três perguntas relacionadas à nossa documentação técnica.\n\nUma aplicação corporativa normalmente recebe diferentes tipos de consulta.",
+    "blocks": [
+      {
+        "index": 151
+      },
+      {
+        "index": 152
+      },
+      {
+        "index": 153
+      }
+    ],
+    "part": 1,
+    "totalParts": 2
+  },
+  {
+    "module": 4,
+    "title": "Por que combinar busca lexical e semântica?",
+    "section": "4.4.2",
+    "heading": 150,
+    "notes": "O usuário pode pesquisar utilizando nomes de classes, códigos de erro, endpoints, siglas ou descrições em linguagem natural.\n\nA busca híbrida permite lidar com essa diversidade sem depender exclusivamente de um único mecanismo.",
+    "blocks": [
+      {
+        "index": 154
+      },
+      {
+        "index": 155
+      }
+    ],
+    "part": 2,
+    "totalParts": 2
+  },
+  {
+    "module": 4,
+    "title": "O problema da combinação de scores",
+    "section": "4.4.3",
+    "heading": 157,
+    "notes": "Imagine que o BM25 retorne os seguintes scores:\n\nE a busca semântica retorne:\n\nComo combinar esses valores?\n\nUma primeira tentativa poderia ser:",
+    "blocks": [
+      {
+        "index": 158
+      },
+      {
+        "index": 159
+      },
+      {
+        "index": 160
+      },
+      {
+        "index": 161
+      },
+      {
+        "index": 162
+      },
+      {
+        "index": 163
+      }
+    ],
+    "part": 1,
+    "totalParts": 2
+  },
+  {
+    "module": 4,
+    "title": "O problema da combinação de scores",
+    "section": "4.4.3",
+    "heading": 157,
+    "notes": "Entretanto, existe um problema: esses scores possuem escalas e significados diferentes.\n\nA soma direta poderia fazer com que o score lexical dominasse quase completamente o ranking final.\n\nExistem diferentes maneiras de resolver esse problema, como normalização dos scores ou fusão baseada nas posições dos documentos.\n\nVamos estudar apenas uma delas, suficiente para compreender a essência da busca híbrida.",
+    "blocks": [
+      {
+        "index": 164
+      },
+      {
+        "index": 165
+      },
+      {
+        "index": 166
+      },
+      {
+        "index": 167
+      },
+      {
+        "index": 168
+      },
+      {
+        "index": 169
+      }
+    ],
+    "part": 2,
+    "totalParts": 2
+  },
+  {
+    "module": 4,
+    "title": "Reciprocal Rank Fusion (RRF)",
+    "section": "4.4.4",
+    "heading": 170,
+    "notes": "Use os rankings hipotéticos do material e c = 60. D1 é terceiro na lista lexical e primeiro na semântica; o resultado é 1/63 + 1/61 ≈ 0,03227. D8 aparece só na lista lexical: 1/64 ≈ 0,01563. A constante c controla o peso das posições e é diferente do Top-K.",
+    "blocks": [
+      {
+        "index": 171
+      },
+      {
+        "index": 172
+      },
+      {
+        "index": 173
+      },
+      {
+        "index": 174
+      },
+      {
+        "index": 175
+      },
+      {
+        "index": 176
+      },
+      {
+        "index": 177
+      }
+    ],
+    "part": 1,
+    "totalParts": 5
+  },
+  {
+    "module": 4,
+    "title": "Reciprocal Rank Fusion (RRF)",
+    "section": "4.4.4",
+    "heading": 170,
+    "notes": "Use os rankings hipotéticos do material e c = 60. D1 é terceiro na lista lexical e primeiro na semântica; o resultado é 1/63 + 1/61 ≈ 0,03227. D8 aparece só na lista lexical: 1/64 ≈ 0,01563. A constante c controla o peso das posições e é diferente do Top-K.",
+    "blocks": [
+      {
+        "index": 178
+      },
+      {
+        "index": 179
+      },
+      {
+        "index": 180
+      },
+      {
+        "index": 181
+      },
+      {
+        "index": 182
+      },
+      {
+        "index": 183
+      }
+    ],
+    "part": 2,
+    "totalParts": 5
+  },
+  {
+    "module": 4,
+    "title": "Reciprocal Rank Fusion (RRF)",
+    "section": "4.4.4",
+    "heading": 170,
+    "notes": "Use os rankings hipotéticos do material e c = 60. D1 é terceiro na lista lexical e primeiro na semântica; o resultado é 1/63 + 1/61 ≈ 0,03227. D8 aparece só na lista lexical: 1/64 ≈ 0,01563. A constante c controla o peso das posições e é diferente do Top-K.",
+    "blocks": [
+      {
+        "index": 184,
+        "path": [
+          0
+        ]
+      },
+      {
+        "index": 184,
+        "path": [
+          1
+        ]
+      },
+      {
+        "index": 184,
+        "path": [
+          2
+        ]
+      },
+      {
+        "index": 184,
+        "path": [
+          3
+        ]
+      },
+      {
+        "index": 184,
+        "path": [
+          4
+        ]
+      }
+    ],
+    "part": 3,
+    "totalParts": 5
+  },
+  {
+    "module": 4,
+    "title": "Reciprocal Rank Fusion (RRF)",
+    "section": "4.4.4",
+    "heading": 170,
+    "notes": "Use os rankings hipotéticos do material e c = 60. D1 é terceiro na lista lexical e primeiro na semântica; o resultado é 1/63 + 1/61 ≈ 0,03227. D8 aparece só na lista lexical: 1/64 ≈ 0,01563. A constante c controla o peso das posições e é diferente do Top-K.",
+    "blocks": [
+      {
+        "index": 184,
+        "path": [
+          5
+        ]
+      },
+      {
+        "index": 184,
+        "path": [
+          6
+        ]
+      },
+      {
+        "index": 184,
+        "path": [
+          7
+        ]
+      },
+      {
+        "index": 184,
+        "path": [
+          8
+        ]
+      },
+      {
+        "index": 184,
+        "path": [
+          9
+        ]
+      },
+      {
+        "index": 184,
+        "path": [
+          10
+        ]
+      }
+    ],
+    "part": 4,
+    "totalParts": 5
+  },
+  {
+    "module": 4,
+    "title": "Reciprocal Rank Fusion (RRF)",
+    "section": "4.4.4",
+    "heading": 170,
+    "notes": "Use os rankings hipotéticos do material e c = 60. D1 é terceiro na lista lexical e primeiro na semântica; o resultado é 1/63 + 1/61 ≈ 0,03227. D8 aparece só na lista lexical: 1/64 ≈ 0,01563. A constante c controla o peso das posições e é diferente do Top-K.",
+    "blocks": [
+      {
+        "index": 185
+      }
+    ],
+    "part": 5,
+    "totalParts": 5
+  },
+  {
+    "module": 4,
+    "title": "Implementação do RRF em Python",
+    "section": "4.4.5",
+    "heading": 186,
+    "notes": "A implementação do algoritmo é relativamente simples.",
+    "blocks": [
+      {
+        "index": 187
+      },
+      {
+        "index": 188
+      }
+    ],
+    "part": 1,
+    "totalParts": 3
+  },
+  {
+    "module": 4,
+    "title": "Implementação do RRF em Python",
+    "section": "4.4.5",
+    "heading": 186,
+    "notes": "Utilizando os rankings do exemplo anterior:\n\nResultado:",
+    "blocks": [
+      {
+        "index": 189
+      },
+      {
+        "index": 190
+      },
+      {
+        "index": 191
+      }
+    ],
+    "part": 2,
+    "totalParts": 3
+  },
+  {
+    "module": 4,
+    "title": "Implementação do RRF em Python",
+    "section": "4.4.5",
+    "heading": 186,
+    "notes": "Essa implementação demonstra que a busca híbrida pode ser construída de maneira independente de frameworks especializados.",
+    "blocks": [
+      {
+        "index": 192
+      },
+      {
+        "index": 193
+      }
+    ],
+    "part": 3,
+    "totalParts": 3
+  },
+  {
+    "module": 4,
+    "title": "Comparação das três abordagens",
+    "section": "4.4.6",
+    "heading": 194,
+    "notes": "A adequação é uma expectativa, não garantia de desempenho. Diferencie gerar candidatos de comprovar que a evidência certa está nos primeiros resultados.",
+    "blocks": [
+      {
+        "index": 195
+      },
+      {
+        "index": 196
+      }
+    ],
+    "part": 1,
+    "totalParts": 2
+  },
+  {
+    "module": 4,
+    "title": "Comparação das três abordagens",
+    "section": "4.4.6",
+    "heading": 194,
+    "notes": "A adequação é uma expectativa, não garantia de desempenho. Diferencie gerar candidatos de comprovar que a evidência certa está nos primeiros resultados.",
+    "blocks": [
+      {
+        "index": 197
+      },
+      {
+        "index": 198
+      }
+    ],
+    "part": 2,
+    "totalParts": 2
+  },
+  {
+    "module": 4,
+    "title": "Top-K e filtros por metadados",
+    "section": "4.5",
+    "heading": 200,
+    "notes": "Comece com 3 × 500 = 1.500 tokens e compare com 12 × 1.000 = 12.000 tokens. A estimativa considera chunks uniformes e exclui instruções, pergunta, metadados e saída. K maior pode trazer mais evidência e mais ruído. K pequeno pode omitir o intervalo ou a exceção. Top-K não promete relevância nem necessariamente preenche o limite.",
+    "blocks": [
+      {
+        "index": 201
+      },
+      {
+        "index": 202
+      },
+      {
+        "index": 203
+      }
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 4,
+    "title": "O que é Top-K?",
+    "section": "4.5.1",
+    "heading": 204,
+    "notes": "Comece com 3 × 500 = 1.500 tokens e compare com 12 × 1.000 = 12.000 tokens. A estimativa considera chunks uniformes e exclui instruções, pergunta, metadados e saída. K maior pode trazer mais evidência e mais ruído. K pequeno pode omitir o intervalo ou a exceção. Top-K não promete relevância nem necessariamente preenche o limite.",
+    "blocks": [
+      {
+        "index": 205
+      },
+      {
+        "index": 206
+      },
+      {
+        "index": 207
+      }
+    ],
+    "part": 1,
+    "totalParts": 2
+  },
+  {
+    "module": 4,
+    "title": "O que é Top-K?",
+    "section": "4.5.1",
+    "heading": 204,
+    "notes": "Comece com 3 × 500 = 1.500 tokens e compare com 12 × 1.000 = 12.000 tokens. A estimativa considera chunks uniformes e exclui instruções, pergunta, metadados e saída. K maior pode trazer mais evidência e mais ruído. K pequeno pode omitir o intervalo ou a exceção. Top-K não promete relevância nem necessariamente preenche o limite.",
+    "blocks": [
+      {
+        "index": 208
+      },
+      {
+        "index": 209
+      }
+    ],
+    "part": 2,
+    "totalParts": 2
+  },
+  {
+    "module": 4,
+    "title": "Top-K pequeno vs. Top-K grande",
+    "section": "4.5.2",
+    "heading": 210,
+    "notes": "Imagine a seguinte pergunta:\n\nQuantas tentativas são permitidas no Payment Service, qual é o intervalo entre elas e existem exceções?\n\nEssa pergunta exige três informações diferentes.",
+    "blocks": [
+      {
+        "index": 211
+      },
+      {
+        "index": 212
+      },
+      {
+        "index": 213
+      },
+      {
+        "index": 214
+      }
+    ],
+    "part": 1,
+    "totalParts": 2
+  },
+  {
+    "module": 4,
+    "title": "Top-K pequeno vs. Top-K grande",
+    "section": "4.5.2",
+    "heading": 210,
+    "notes": "O desafio consiste em recuperar informações suficientes sem introduzir quantidade excessiva de conteúdo desnecessário.",
+    "blocks": [
+      {
+        "index": 215
+      },
+      {
+        "index": 216
+      }
+    ],
+    "part": 2,
+    "totalParts": 2
+  },
+  {
+    "module": 4,
+    "title": "Relação entre Top-K e Chunk Size",
+    "section": "4.5.3",
+    "heading": 217,
+    "notes": "Fonte: módulo 4, 4.5.3. Relação entre Top-K e Chunk Size",
+    "blocks": [
+      {
+        "index": 218
+      },
+      {
+        "index": 219
+      },
+      {
+        "index": 220
+      }
+    ],
+    "part": 1,
+    "totalParts": 2
+  },
+  {
+    "module": 4,
+    "title": "Relação entre Top-K e Chunk Size",
+    "section": "4.5.3",
+    "heading": 217,
+    "notes": "Esse exemplo conecta diretamente as decisões de chunking do módulo anterior aos desafios de janela de contexto, custo e latência discutidos no módulo 1.",
+    "blocks": [
+      {
+        "index": 221
+      },
+      {
+        "index": 222
+      },
+      {
+        "index": 223
+      }
+    ],
+    "part": 2,
+    "totalParts": 2
+  },
+  {
+    "module": 4,
+    "title": "Top-K não garante relevância",
+    "section": "4.5.4",
+    "heading": 224,
+    "notes": "Imagine que o usuário faça uma pergunta sobre um assunto inexistente na base de conhecimento:\n\nQual é a política de férias dos colaboradores?\n\nO mecanismo de busca vetorial ainda poderá retornar os três documentos mais próximos, mesmo que nenhum deles seja realmente relevante.",
+    "blocks": [
+      {
+        "index": 225
+      },
+      {
+        "index": 226
+      },
+      {
+        "index": 227
+      },
+      {
+        "index": 228
+      },
+      {
+        "index": 229
+      }
+    ],
+    "part": 1,
+    "totalParts": 3
+  },
+  {
+    "module": 4,
+    "title": "Top-K não garante relevância",
+    "section": "4.5.4",
+    "heading": 224,
+    "notes": "Fonte: módulo 4, 4.5.4. Top-K não garante relevância",
+    "blocks": [
+      {
+        "index": 230
+      },
+      {
+        "index": 231
+      }
+    ],
+    "part": 2,
+    "totalParts": 3
+  },
+  {
+    "module": 4,
+    "title": "Top-K não garante relevância",
+    "section": "4.5.4",
+    "heading": 224,
+    "notes": "Fonte: módulo 4, 4.5.4. Top-K não garante relevância",
+    "blocks": [
+      {
+        "index": 232
+      },
+      {
+        "index": 233
+      }
+    ],
+    "part": 3,
+    "totalParts": 3
+  },
+  {
+    "module": 4,
+    "title": "Filtros por metadados",
+    "section": "4.5.5",
+    "heading": 235,
+    "notes": "O ranking hipotético inicial é D7, D1, D8, D2, D3. D7 tem a regra antiga de 5 tentativas e D8 pertence a outro serviço. Antecipe o efeito de recuperar candidatos adicionais. Outros filtros podem usar status ou origem. Controles de autorização precisam ser aplicados conforme a política do sistema.",
+    "blocks": [
+      {
+        "index": 236
+      },
+      {
+        "index": 237
+      },
+      {
+        "index": 238
+      },
+      {
+        "index": 239
+      }
+    ],
+    "part": 1,
+    "totalParts": 2
+  },
+  {
+    "module": 4,
+    "title": "Filtros por metadados",
+    "section": "4.5.5",
+    "heading": 235,
+    "notes": "O ranking hipotético inicial é D7, D1, D8, D2, D3. D7 tem a regra antiga de 5 tentativas e D8 pertence a outro serviço. Antecipe o efeito de recuperar candidatos adicionais. Outros filtros podem usar status ou origem. Controles de autorização precisam ser aplicados conforme a política do sistema.",
+    "blocks": [
+      {
+        "index": 240
+      },
+      {
+        "index": 241
+      },
+      {
+        "index": 242
+      }
+    ],
+    "part": 2,
+    "totalParts": 2
+  },
+  {
+    "module": 4,
+    "title": "Pre-filtering vs. Post-filtering",
+    "section": "4.5.6",
+    "heading": 243,
+    "notes": "Existem duas abordagens conceituais para aplicar filtros.\n\nO filtro restringe os candidatos antes ou durante a recuperação, de acordo com a implementação do mecanismo.\n\nO mecanismo realiza a busca e posteriormente remove os resultados que não atendem aos filtros.\n\nA diferença pode afetar significativamente a quantidade e a qualidade dos resultados retornados.",
+    "blocks": [
+      {
+        "index": 244
+      },
+      {
+        "index": 245
+      },
+      {
+        "index": 246
+      },
+      {
+        "index": 247
+      },
+      {
+        "index": 248
+      },
+      {
+        "index": 249
+      },
+      {
+        "index": 250
+      },
+      {
+        "index": 251
+      },
+      {
+        "index": 252
+      },
+      {
+        "index": 253
+      }
+    ],
+    "part": 1,
+    "totalParts": 3
+  },
+  {
+    "module": 4,
+    "title": "Pre-filtering vs. Post-filtering",
+    "section": "4.5.6",
+    "heading": 243,
+    "notes": "Aplicaremos os filtros service = payment-service e version = 2.1, com Top-K igual a 3.",
+    "blocks": [
+      {
+        "index": 254
+      },
+      {
+        "index": 255
+      }
+    ],
+    "part": 2,
+    "totalParts": 3
+  },
+  {
+    "module": 4,
+    "title": "Pre-filtering vs. Post-filtering",
+    "section": "4.5.6",
+    "heading": 243,
+    "notes": "Fonte: módulo 4, 4.5.6. Pre-filtering vs. Post-filtering",
+    "blocks": [
+      {
+        "index": 256
+      },
+      {
+        "index": 257
+      }
+    ],
+    "columnBreak": 1,
+    "part": 3,
+    "totalParts": 3
+  },
+  {
+    "module": 4,
+    "title": "Aplicações práticas dos filtros",
+    "section": "4.5.7",
+    "heading": 258,
+    "notes": "Em aplicações corporativas, filtros também fazem parte da estratégia de segurança.",
+    "blocks": [
+      {
+        "index": 259
+      },
+      {
+        "index": 260
+      }
+    ],
+    "part": 1,
+    "totalParts": 2
+  },
+  {
+    "module": 4,
+    "title": "Aplicações práticas dos filtros",
+    "section": "4.5.7",
+    "heading": 258,
+    "notes": "Fonte: módulo 4, 4.5.7. Aplicações práticas dos filtros",
+    "blocks": [
+      {
+        "index": 261
+      },
+      {
+        "index": 262
+      }
+    ],
+    "columnBreak": 1,
+    "part": 2,
+    "totalParts": 2
+  },
+  {
+    "module": 4,
+    "title": "Demonstração integrada — Retrieval Playground",
+    "section": "4.6",
+    "heading": 264,
+    "notes": "Comece com a política completa em busca híbrida, K = 3, filtros de serviço e versão ligados. Confirme D1, D3 e D2. Reduza para K = 1, desative a versão e compare a busca lexical e a densa para PAY-042. As ordenações de entrada são predefinidas; filtro, fusão, seleção e cobertura são calculados. Não use os scores como medida de performance de um modelo real.",
+    "blocks": [
+      {
+        "index": 265
+      }
+    ],
+    "part": 1,
+    "totalParts": 5
+  },
+  {
+    "module": 4,
+    "title": "Demonstração integrada — Retrieval Playground",
+    "section": "4.6",
+    "heading": 264,
+    "notes": "Comece com a política completa em busca híbrida, K = 3, filtros de serviço e versão ligados. Confirme D1, D3 e D2. Reduza para K = 1, desative a versão e compare a busca lexical e a densa para PAY-042. As ordenações de entrada são predefinidas; filtro, fusão, seleção e cobertura são calculados. Não use os scores como medida de performance de um modelo real.",
+    "blocks": [
+      {
+        "index": 266
+      }
+    ],
+    "part": 2,
+    "totalParts": 5
+  },
+  {
+    "module": 4,
+    "title": "Busca lexical por código de erro",
+    "section": "4.6",
+    "heading": 264,
+    "notes": "Comece com a política completa em busca híbrida, K = 3, filtros de serviço e versão ligados. Confirme D1, D3 e D2. Reduza para K = 1, desative a versão e compare a busca lexical e a densa para PAY-042. As ordenações de entrada são predefinidas; filtro, fusão, seleção e cobertura são calculados. Não use os scores como medida de performance de um modelo real.",
+    "blocks": [
+      {
+        "index": 266,
+        "preset": {
+          "scenario4": "0",
+          "strategy4": "lex"
+        }
+      }
+    ],
+    "part": 3,
+    "totalParts": 5
+  },
+  {
+    "module": 4,
+    "title": "Busca densa em linguagem natural",
+    "section": "4.6",
+    "heading": 264,
+    "notes": "Comece com a política completa em busca híbrida, K = 3, filtros de serviço e versão ligados. Confirme D1, D3 e D2. Reduza para K = 1, desative a versão e compare a busca lexical e a densa para PAY-042. As ordenações de entrada são predefinidas; filtro, fusão, seleção e cobertura são calculados. Não use os scores como medida de performance de um modelo real.",
+    "blocks": [
+      {
+        "index": 266,
+        "preset": {
+          "scenario4": "1",
+          "strategy4": "dense"
+        }
+      }
+    ],
+    "part": 4,
+    "totalParts": 5
+  },
+  {
+    "module": 4,
+    "title": "Demonstração integrada — Retrieval Playground",
+    "section": "4.6",
+    "heading": 264,
+    "notes": "Comece com a política completa em busca híbrida, K = 3, filtros de serviço e versão ligados. Confirme D1, D3 e D2. Reduza para K = 1, desative a versão e compare a busca lexical e a densa para PAY-042. As ordenações de entrada são predefinidas; filtro, fusão, seleção e cobertura são calculados. Não use os scores como medida de performance de um modelo real.",
+    "blocks": [
+      {
+        "index": 267
+      },
+      {
+        "index": 268
+      },
+      {
+        "index": 269
+      }
+    ],
+    "part": 5,
+    "totalParts": 5
+  },
+  {
+    "module": 4,
+    "title": "Recapitulação do módulo",
+    "section": "Recapitulação do módulo",
+    "heading": 271,
+    "notes": "Fonte: módulo 4, Recapitulação do módulo",
+    "blocks": [
+      {
+        "index": 272
+      }
+    ],
+    "part": 1,
+    "totalParts": 3
+  },
+  {
+    "module": 4,
+    "title": "Recapitulação do módulo",
+    "section": "Recapitulação do módulo",
+    "heading": 271,
+    "notes": "A principal conclusão deste módulo é que recuperar informações não significa apenas encontrar os vetores mais próximos.",
+    "blocks": [
+      {
+        "index": 273
+      },
+      {
+        "index": 274
+      }
+    ],
+    "part": 2,
+    "totalParts": 3
+  },
+  {
+    "module": 4,
+    "title": "Recapitulação do módulo",
+    "section": "Recapitulação do módulo",
+    "heading": 271,
+    "notes": "Uma recuperação de qualidade depende da estratégia de busca, das características da consulta, dos metadados e da quantidade de informações disponibilizadas ao modelo.",
+    "blocks": [
+      {
+        "index": 275
+      }
+    ],
+    "part": 3,
+    "totalParts": 3
+  },
+  {
+    "module": 4,
+    "title": "Exercício de fixação",
+    "section": "Exercício de fixação",
+    "heading": 277,
+    "notes": "Fonte: módulo 4, Exercício de fixação",
+    "blocks": [
+      {
+        "index": 278,
+        "questions": [
+          0,
+          2
+        ],
+        "reveal": false
+      }
+    ],
+    "part": 1,
+    "totalParts": 6
+  },
+  {
+    "module": 4,
+    "title": "Exercício de fixação",
+    "section": "Exercício de fixação",
+    "heading": 277,
+    "notes": "Fonte: módulo 4, Exercício de fixação",
+    "blocks": [
+      {
+        "index": 278,
+        "questions": [
+          2,
+          4
+        ],
+        "reveal": false
+      }
+    ],
+    "part": 2,
+    "totalParts": 6
+  },
+  {
+    "module": 4,
+    "title": "Exercício de fixação",
+    "section": "Exercício de fixação",
+    "heading": 277,
+    "notes": "Fonte: módulo 4, Exercício de fixação",
+    "blocks": [
+      {
+        "index": 278,
+        "questions": [
+          4,
+          6
+        ],
+        "reveal": false
+      }
+    ],
+    "part": 3,
+    "totalParts": 6
+  },
+  {
+    "module": 4,
+    "title": "Gabarito · Exercício de fixação",
+    "section": "Exercício de fixação",
+    "heading": 277,
+    "notes": "Fonte: módulo 4, Exercício de fixação",
+    "blocks": [
+      {
+        "index": 278,
+        "questions": [
+          0,
+          2
+        ],
+        "reveal": true
+      }
+    ],
+    "part": 4,
+    "totalParts": 6
+  },
+  {
+    "module": 4,
+    "title": "Gabarito · Exercício de fixação",
+    "section": "Exercício de fixação",
+    "heading": 277,
+    "notes": "Fonte: módulo 4, Exercício de fixação",
+    "blocks": [
+      {
+        "index": 278,
+        "questions": [
+          2,
+          4
+        ],
+        "reveal": true
+      }
+    ],
+    "part": 5,
+    "totalParts": 6
+  },
+  {
+    "module": 4,
+    "title": "Gabarito · Exercício de fixação",
+    "section": "Exercício de fixação",
+    "heading": 277,
+    "notes": "Fonte: módulo 4, Exercício de fixação",
+    "blocks": [
+      {
+        "index": 278,
+        "questions": [
+          4,
+          6
+        ],
+        "reveal": true
+      }
+    ],
+    "part": 6,
+    "totalParts": 6
+  },
+  {
+    "module": 4,
+    "title": "Transição para o módulo 5",
+    "section": "Transição para o módulo 5",
+    "heading": 280,
+    "notes": "Sugestão de fala para o encerramento:\n\nAgora sabemos como preparar nossa base de conhecimento e como recuperar informações relevantes utilizando busca lexical, semântica ou híbrida. Entretanto, recuperar os documentos corretos ainda não significa produzir uma resposta correta. Precisamos decidir como organizar esses documentos, como inseri-los no contexto do LLM, como orientar o modelo a utilizar as evidências disponíveis e como lidar com situações em que as informações recuperadas são insuficientes. Essa é a próxima etapa da nossa arquitetura: a geração de respostas contextualizadas.",
+    "blocks": [
+      {
+        "index": 281
+      },
+      {
+        "index": 282
+      }
+    ],
+    "part": 1,
+    "totalParts": 1
+  },
+  {
+    "module": 4,
+    "title": "Referências bibliográficas e materiais complementares",
+    "section": "Referências bibliográficas e materiais complementares",
+    "heading": 284,
+    "notes": "Fonte: módulo 4, Referências bibliográficas e materiais complementares",
+    "blocks": [
+      {
+        "index": 285,
+        "path": [
+          0
+        ]
+      },
+      {
+        "index": 285,
+        "path": [
+          2
+        ]
+      },
+      {
+        "index": 285,
+        "path": [
+          4
+        ]
+      },
+      {
+        "index": 285,
+        "path": [
+          6
+        ]
+      }
+    ],
+    "part": 1,
+    "totalParts": 2
+  },
+  {
+    "module": 4,
+    "title": "Referências bibliográficas e materiais complementares",
+    "section": "Referências bibliográficas e materiais complementares",
+    "heading": 284,
+    "notes": "Fonte: módulo 4, Referências bibliográficas e materiais complementares",
+    "blocks": [
+      {
+        "index": 285,
+        "path": [
+          8
+        ]
+      }
+    ],
+    "part": 2,
+    "totalParts": 2
+  },
+  {
+    "module": 4,
+    "title": "Observações para o professor",
+    "section": "Observações para o professor",
+    "heading": 286,
+    "notes": "Considerando os 20 minutos disponíveis, priorizaria os seguintes conteúdos:",
+    "blocks": [
+      {
+        "index": 287
+      }
+    ],
+    "part": 1,
+    "totalParts": 4
+  },
+  {
+    "module": 4,
+    "title": "Observações para o professor",
+    "section": "Observações para o professor",
+    "heading": 286,
+    "notes": "Fonte: módulo 4, Observações para o professor",
+    "blocks": [
+      {
+        "index": 288,
+        "rows": [
+          0,
+          11
+        ]
+      }
+    ],
+    "part": 2,
+    "totalParts": 4
+  },
+  {
+    "module": 4,
+    "title": "Observações para o professor",
+    "section": "Observações para o professor",
+    "heading": 286,
+    "notes": "Fonte: módulo 4, Observações para o professor",
+    "blocks": [
+      {
+        "index": 288,
+        "rows": [
+          11,
+          17
+        ]
+      }
+    ],
+    "part": 3,
+    "totalParts": 4
+  },
+  {
+    "module": 4,
+    "title": "Observações para o professor",
+    "section": "Observações para o professor",
+    "heading": 286,
+    "notes": "Mantive o módulo restrito aos quatro assuntos definidos na grade, sem introduzir Reranking, Cross-Encoders, Query Rewriting, Multi-Query Retrieval ou HyDE. Esses assuntos permanecem reservados para o módulo avançado.\n\nIncluí índice invertido, RRF e Similarity Threshold como conceitos auxiliares para explicar o funcionamento das estratégias principais. Os exemplos de serviços são fictícios, os rankings simulados estão identificados e os códigos com dependências externas não foram executados.\n\nPara respeitar o tempo, utilizaria o Retrieval Playground como demonstração principal, deixando as derivações matemáticas e implementações individuais como material complementar.\n\nA mensagem que os desenvolvedores devem levar deste módulo é:",
+    "blocks": [
+      {
+        "index": 289
+      },
+      {
+        "index": 290
+      },
+      {
+        "index": 291
+      },
+      {
+        "index": 292
+      },
+      {
+        "index": 293
+      }
+    ],
+    "part": 4,
+    "totalParts": 4
+  }
+]

@@ -1,0 +1,148 @@
+{
+  "state": "66_LOCAL_VISUAL_JUDGMENTS_APPLIED_NOT_DECK_APPROVAL",
+  "created_at": "2026-10-18T12:38:52.330Z",
+  "coordinator": "/root",
+  "baseline_commit": "ac0a3b295cb8a8e3967944b0323da8aa788429b8",
+  "review_before_sha256": "65acb1379bfd6c9aa5c291acdfb831e55d96e2964cdf12c09891e113144ec43b",
+  "review": {
+    "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-review-v7.json",
+    "sha256": "224186ddc3293ddffc784e982bf620d584d205e1b936e8dc7053417876328524"
+  },
+  "changed_pairs": [
+    "S003/T02",
+    "S003/V01",
+    "S003/V02",
+    "S003/V03",
+    "S003/V04",
+    "S003/V05",
+    "S004/T02",
+    "S004/V01",
+    "S004/V02",
+    "S004/V03",
+    "S004/V04",
+    "S004/V05",
+    "S005/T02",
+    "S005/V01",
+    "S005/V02",
+    "S005/V03",
+    "S005/V04",
+    "S005/V05",
+    "S006/T02",
+    "S006/V01",
+    "S006/V02",
+    "S006/V03",
+    "S006/V04",
+    "S006/V05",
+    "S008/T02",
+    "S008/V01",
+    "S008/V02",
+    "S008/V03",
+    "S008/V04",
+    "S008/V05",
+    "S009/T02",
+    "S009/V01",
+    "S009/V02",
+    "S009/V03",
+    "S009/V04",
+    "S009/V05",
+    "S010/T02",
+    "S010/V01",
+    "S010/V02",
+    "S010/V03",
+    "S010/V04",
+    "S010/V05",
+    "S011/T02",
+    "S011/V01",
+    "S011/V02",
+    "S011/V03",
+    "S011/V04",
+    "S011/V05",
+    "S012/T02",
+    "S012/V01",
+    "S012/V02",
+    "S012/V03",
+    "S012/V04",
+    "S012/V05",
+    "S013/T02",
+    "S013/V01",
+    "S013/V02",
+    "S013/V03",
+    "S013/V04",
+    "S013/V05",
+    "S016/T02",
+    "S016/V01",
+    "S016/V02",
+    "S016/V03",
+    "S016/V04",
+    "S016/V05"
+  ],
+  "untouched_literal_objects": 491,
+  "tests": {
+    "passed": 11,
+    "failed": 0
+  },
+  "preflight": {
+    "decision": "REJECTED_RECORD",
+    "coverage": {
+      "slides": 46,
+      "expected_pairs": 557,
+      "recorded_judgments": 557,
+      "unique_expected_pairs": 557,
+      "statuses": {
+        "NA": 23,
+        "PASS": 274,
+        "UNKNOWN": 260
+      },
+      "evidence_references": 1923,
+      "source_files": 217
+    },
+    "expected_incomplete_errors": 778
+  },
+  "evidence": [
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/reconciliacao-visual-estaveis-v10/PLANO.md",
+      "sha256": "a94839a35e4fe44b80cf729301a33cec6aff545f55c91929e7d9e57f7df0a4bf"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/reconciliacao-visual-estaveis-v10/REEXAME.md",
+      "sha256": "48f61f3dda47a605ff2cf1fd45d53485fd123aac4d796a95aa31997185323cd6"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/reconciliacao-visual-estaveis-v10/helper.mjs",
+      "sha256": "e650f8d092005521ea1eda8c6f0010f490fee5b117dfb6938da374d8a38294e6"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/reconciliacao-visual-estaveis-v10/test-helper.mjs",
+      "sha256": "bcce924614954f37323d2008e6fb049331716c429fd04eb27b81cdbdcfdd7c93"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/reconciliacao-visual-estaveis-v10/apply.mjs",
+      "sha256": "15f2abd53fb79cad503a02960d55c3c3a8dffda9bb7716e64772fb9110220c2f"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/reconciliacao-visual-estaveis-v10/testes.txt",
+      "sha256": "b72cff8161680699b06f6f8a74c25f65191e32cb135fe8781fa45cd8c881ced2"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/reconciliacao-visual-estaveis-v10/pixels.py",
+      "sha256": "502b1071a5898067f2bbcf37cf0cebfd649989446b68f77ab8a8d998df69f0a1"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/reconciliacao-visual-estaveis-v10/pixels.json",
+      "sha256": "8d5bc0b27138bf667d1fb169b52c374974ad59de6a3fcbfba1cce54776264fee"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/reconciliacao-visual-estaveis-v10/medicoes.json",
+      "sha256": "6160e7a460d9d44df6b3e6017d9bbd715eec8f2e2849a345d4b42414e0d0323c"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/reconciliacao-visual-estaveis-v10/correspondencia.json",
+      "sha256": "3380ec553320233c9db0fcb640a98d7b75a35712f880c6ab23780cb734b644f4"
+    }
+  ],
+  "limits": [
+    "66 verificações localizadas, não aprovação científica ou integral.",
+    "C04/15 continua UNKNOWN informado; C01/F21, demais visuais e conjunto permanecem abertos.",
+    "Nenhuma alteração da produção, roteiro, PDF, dados, artigo ou dissertação."
+  ]
+}

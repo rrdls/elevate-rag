@@ -1,0 +1,226 @@
+{
+  "title": "ENIAC — apresentação de 12 minutos",
+  "duration_seconds": 720,
+  "transition_reserve_seconds": 20,
+  "slides": [
+    {
+      "source": 1,
+      "seconds": 8,
+      "notes": "Olá, sou Renato Ramos. Apresento nosso trabalho de vinculação de descrições a serviços da construção, com modelos de linguagem e grafo de conhecimento.\n\nTítulo em português (alternativa de fala): “Vinculação de entidades guiada por um grafo de conhecimento com grandes modelos de linguagem para a identificação de itens de custo da construção civil”."
+    },
+    {
+      "source": 2,
+      "seconds": 8,
+      "notes": "Sou mestrando no PPGCC da UFSC e bolsista da FAPESC. Também sou pesquisador de Engenharia e Tecnologia na Fundação CERTI. Vou começar pelo problema na construção civil."
+    },
+    {
+      "source": 3,
+      "seconds": 22,
+      "notes": "Orçar uma obra envolve identificar serviços, quantidades e custos unitários [TCU, 2014]. Nosso recorte é associar a descrição de um projeto ao serviço de referência. Usamos o SINAPI, Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil [IBGE, 2017]. Não geramos o orçamento completo."
+    },
+    {
+      "source": 5,
+      "variant": "faucet-context",
+      "seconds": 22,
+      "notes": "O alvo é o serviço SINAPI, não apenas o objeto. A descrição informa torneira cromada, de mesa, para lavatório e com sensor de presença. Há opções com sensor, botão de pressão e alavanca [CAIXA, 2026]. São exemplos, não uma saída observada do modelo."
+    },
+    {
+      "source": 6,
+      "variant": "linking-rationale",
+      "seconds": 30,
+      "notes": "O exemplo mostra por que reconhecer o objeto não basta. Grandes modelos de linguagem, ou LLMs, já foram aplicados à classificação de descrições de serviços de construção e à extração de informações [Gatto et al., 2025]. Mas podem gerar informação incorreta, problema conhecido como alucinação [Pan et al., 2024]. Nesta tarefa, interpretar o texto não assegura compatibilidade com o catálogo. Por isso, estruturamos o conhecimento SINAPI em um grafo: serviços, componentes, atributos, valores e relações. Na proposta, fornecemos opções do grafo para orientar escolhas e consultas. Investigamos essa combinação na vinculação de entidades; a pergunta vem a seguir."
+    },
+    {
+      "source": 7,
+      "seconds": 15,
+      "notes": "Comparamos duas estratégias completas: decisões intermediárias guiadas pelo grafo e recuperação híbrida, que combina similaridade semântica e correspondência de termos; ambas são seguidas de seleção pelo modelo. As contribuições são a representação SINAPI, seu uso na vinculação e a avaliação com diagnóstico das perdas."
+    },
+    {
+      "source": 8,
+      "merge": [
+        9
+      ],
+      "seconds": 25,
+      "notes": "Os trabalhos de custos destacados tratam de extração e classificação [Gatto et al., 2025; Sousa et al., 2025]. Outras linhas combinam grafos e LLMs para ativos, consultas e produtos [Boscariol et al., 2024; Iranmanesh et al., 2025; Stellmacher et al., 2025]. Nossa lacuna é vincular descrições a códigos SINAPI usando o conhecimento do catálogo nas decisões e na recuperação. Não alegamos ausência universal de Entity Linking."
+    },
+    {
+      "source": 17,
+      "seconds": 30,
+      "notes": "Aqui está o fluxo geral. O grafo fornece opções ao modelo nas decisões de classe, grupo, caderno, componente e atributos. Famílias são expandidas em componentes originais para recuperar serviços. No backend GraphDB, o programa constrói consultas SPARQL; não pede ao LLM que escreva a consulta. Os candidatos são reunidos, ordenados e limitados antes da seleção final. As setas tracejadas representam opções e contexto. O artigo descreve classe de rótulo único; o código inspecionado admite múltiplas classes. Essa inspeção não certifica a configuração histórica da avaliação. RDF representa as relações por triplas de sujeito, predicado e objeto [W3C, 2014]."
+    },
+    {
+      "source": 11,
+      "seconds": 25,
+      "notes": "Começamos pelo fluxo 01: a construção do grafo. O esquema conecta serviço, caderno técnico, componente original e valores dos atributos. A família normalizada reúne componentes originais para as consultas. Classe SINAPI e grupo funcional organizam o roteamento. TBox designa a terminologia; ABox, as asserções sobre instâncias [Herman, 2005]. Consultamos relações registradas; não alegamos uma prova automática de compatibilidade. A entrega transforma documentação técnica em relações consultáveis, permitindo buscar serviços e suas características sem limitar a base a uma classificação de textos."
+    },
+    {
+      "source": 11,
+      "variant": "faucet-tbox-abox",
+      "supplemental": true,
+      "seconds": 0,
+      "notes": "Exemplo opcional. TBox declara a terminologia e ABox afirma dados sobre instâncias [Herman, 2005]. No nosso esquema há os tipos ServicoSinapi, Componente e ValorAtributo e os predicados COMPONENTE e ACIONAMENTO. No grafo,100854 é um serviço concreto: liga-se ao componente TORNEIRA e ao valor SENSOR DE PRESENÇA. TORNEIRA é instância de Componente, não subclasse OWL de serviço. INHI é categoria do catálogo, instância de ClasseSinapi. As ligações mostram dados armazenados, sem demonstrar uma validação automática de compatibilidade."
+    },
+    {
+      "source": 16,
+      "seconds": 16,
+      "notes": "O recorte tem duas classes SINAPI, doze grupos funcionais, 35 cadernos, 500 componentes originais e 3.174 serviços. O artigo publica 307 grupos normalizados, 133 tipos de atributos e 1.227 valores. São unidades diferentes e contagens do estudo, não de todo o SINAPI nem uma recontagem do arquivo atual."
+    },
+    {
+      "source": 17,
+      "variant": "faucet-worked-example",
+      "supplemental": true,
+      "seconds": 0,
+      "notes": "Exemplo opcional, fora do orçamento de fala anterior. Mantemos a descrição da torneira com sensor. Os valores de classe, grupo, caderno, família e atributos estão no grafo, mas as escolhas do LLM e a seleção 100854 são ilustradas, não uma execução histórica observada. A consulta local ao ramo TORNEIRA com os quatro pares retornou 12 candidatos, com quatro coincidências para 100854. A presença dos outros candidatos mostra que coincidências pontuam, sem exigir compatibilidade integral."
+    },
+    {
+      "source": 13,
+      "seconds": 16,
+      "notes": "Na árvore, seguimos torneira, lavatório, cromada, mesa e sensor [CAIXA, 2026]. Aqui construímos o grafo a partir do caderno; depois interpretamos a descrição para consultá-lo. A instrução não garante extração correta.",
+      "hiddenInPdf": true
+    },
+    {
+      "source": 14,
+      "seconds": 22,
+      "notes": "A construção passa por leitura da imagem, consolidação dos caminhos, associação do código e da descrição pela página, curadoria e materialização das relações em RDF. Configurações explícitas ajustam papéis semânticos e mapeiam originais para famílias. A proveniência localiza a origem, mas não comprova fidelidade. NeOn situa o reúso de recursos não ontológicos [Suárez-Figueroa et al., 2015].",
+      "hiddenInPdf": true
+    },
+    {
+      "source": 21,
+      "seconds": 26,
+      "notes": "Retomamos a descrição com sensor de presença. Temos quatro atributos da torneira: acabamento cromado, instalação de mesa, tipo lavatório e acionamento por sensor [CAIXA, 2026]. Interpretamos a descrição para consultar o grafo, não para reconstruir o caderno. As combinações vêm dos serviços cadastrados; não preenchemos aplicação PCD ausente. É uma ilustração, não resposta observada do modelo.",
+      "hiddenInPdf": true
+    },
+    {
+      "source": 22,
+      "seconds": 22,
+      "notes": "Cada predicado coincidente soma um ponto: quatro para sensor, três para as alternativas do exemplo [CAIXA, 2026]. Divergências não excluem automaticamente. Unimos ramos, deduplicamos, ordenamos e cortamos em k. O LLM recebe descrição, candidatos e metadados para escolher até três serviços ou retornar vazio; essa instrução não certifica compatibilidade técnica. Na fronteira de k, o empate não amplia a lista. A ordem global usa pontuação, quantidade de coincidências, ordem do ramo, código textual e descrição; os últimos critérios não medem compatibilidade."
+    },
+    {
+      "source": 26,
+      "seconds": 35,
+      "notes": "O comparador indexa as descrições dos mesmos serviços e conserva os metadados. A consulta percorre buscas densa e lexical. A RRF, Reciprocal Rank Fusion, combina posições nas duas listas [Cormack et al., 2009]. Depois há deduplicação, corte em k e seleção pelo modelo, limitada a três serviços. O comparador confere os códigos recebidos e mantém as descrições oficiais. Esse controle de pertencimento também não certifica compatibilidade técnica. A representação densa usa qwen3-embedding:0.6b [Qwen3-Embedding]. A representação lexical usa Qdrant/bm25 por meio do FastEmbed [FastEmbed 0.8.0]."
+    },
+    {
+      "source": 34,
+      "seconds": 24,
+      "notes": "Três projetos públicos e sete fontes de planilhas produziram 813 descrições, consolidadas em 683 únicas. O benchmark contém 354 entradas com referência não vazia e 332 códigos-alvo. A entrada concatena campos descritivos; quantidade e origem ficam como metadados. Itens fora do recorte ou sem serviço compatível foram excluídos, portanto não avaliamos sua rejeição correta."
+    },
+    {
+      "source": 34,
+      "variant": "spreadsheet-examples",
+      "supplemental": true,
+      "seconds": 15,
+      "notes": "As tabelas mostram linhas reais das listas de materiais da UBS com descrição e item já concatenados. Mantivemos número, quantidade, unidade e origem. O contexto de seção e subseção também compõe a entrada do método; quantidade e unidade permanecem nos metadados. Não são códigos SINAPI já vinculados."
+    },
+    {
+      "source": 35,
+      "seconds": 24,
+      "notes": "São 354 descrições avaliadas com códigos de referência. A referência admite conjuntos de códigos aceitáveis. Houve sugestões automáticas, conferidas por mim, engenheiro civil, consultando o grafo e os documentos SINAPI. Preservamos alternativas quando faltam distinções na descrição. Não há segunda anotação independente documentada. A saída do modelo não se torna automaticamente a referência."
+    },
+    {
+      "source": 35,
+      "variant": "gold-record-example",
+      "supplemental": true,
+      "seconds": 25,
+      "notes": "Este é o registro real 0523: tubo PVC de 100 mm. A referência reúne classificação, atributo e códigos aceitáveis. O texto não define a posição de instalação; a anotação aceita 89714, 89800 e 89848, cujos serviços diferem nessa aplicação [CAIXA, 2023]. É uma descrição com um item de referência e três alternativas, não três acertos exigidos. A referência é usada na avaliação posterior, não enviada como entrada ao modelo."
+    },
+    {
+      "source": 36,
+      "variant": "model-configuration",
+      "supplemental": true,
+      "seconds": 20,
+      "notes": "O artigo escolhe dois LLMs orientados a custo, de provedores distintos. Usa temperatura zero e saída estruturada quando suportada. O comparador combina Qwen na busca densa e BM25 na lexical. Os registros acrescentam raciocínio low e dimensão densa configurada de 1.024. O artigo não informa janela de contexto ou limite de saída; não inventamos esses valores."
+    },
+    {
+      "source": 36,
+      "seconds": 15,
+      "notes": "São duas estratégias e três limites de candidatos: cinco, dez e quinze, mantendo até três serviços finais. Usamos as mesmas entradas e universo. Na proposta, decisões anteriores à recuperação são reutilizadas entre valores de k; as condições não são repetições físicas independentes do prefixo."
+    },
+    {
+      "source": 38,
+      "seconds": 35,
+      "notes": "Candidate Recall verifica se há algum código aceitável entre até k candidatos; Hit@3, entre até três serviços finais. No exemplo, recuperar A e selecionar só B dá acerto na recuperação e erro final. O gabarito só entra na avaliação. Na proposta, Hits diagnosticam grupo, caderno e componente; F1 combina precisão e revocação [Manning et al., 2008]. Também reportamos saídas sem código final, médias de chamadas e tokens por descrição e razão de tokens proposta/híbrido."
+    },
+    {
+      "source": 40,
+      "seconds": 34,
+      "notes": "A proposta teve Hit@3 maior nos seis pares. Com Gemini e quinze candidatos, acertou 342 das 354 descrições: 96,61%, contra 82,49% do comparador, diferença de 14,12 pontos percentuais. O maior ganho foi de 32,77 pontos, com Gemini e cinco candidatos. São comparações descritivas de sistemas completos; não isolam o efeito da ontologia."
+    },
+    {
+      "source": 41,
+      "seconds": 24,
+      "notes": "Na recuperação, Gemini com quinze candidatos disponibilizou um alvo em 345 descrições na proposta: 97,46%, contra 83,05% no comparador. A seleção final acertou 342. A diferença entre as contagens separa disponibilidade e escolha, mas não identifica os casos de erro. Essa interpretação continua sujeita à fronteira de pertencimento da saída à lista."
+    },
+    {
+      "source": 42,
+      "seconds": 22,
+      "notes": "Agora comparamos as quatro etapas nos dois modelos. Esses resultados são iguais em k cinco, dez e quinze, com 354 descrições por modelo. A classe usa F1; os Hits de grupo, documentação e componente verificam ao menos uma alternativa compatível. São medidas das saídas de cada etapa, não percentuais cumulativos de um único funil."
+    },
+    {
+      "source": 43,
+      "seconds": 23,
+      "notes": "A tabela reúne os dois modelos nos três valores de k. O F1 geral considera 348 descrições com atributos na referência. A condição de primeira opção de componente correta seleciona 277 casos para GPT e 325 para Gemini. Os F1 são médias por descrição; os subconjuntos diferem entre modelos. Isso não demonstra o efeito causal de corrigir o componente."
+    },
+    {
+      "source": 44,
+      "seconds": 20,
+      "notes": "A tabela preserva todas as contagens de saídas vazias. A proposta teve menos vazios em todas as condições. Os valores intermediários do comparador detalham os registros preservados da mesma avaliação. Como os 354 casos têm referência não vazia, isso não mede rejeição correta de entradas incompatíveis."
+    },
+    {
+      "source": 45,
+      "seconds": 24,
+      "notes": "Aqui o objetivo não é repetir a pipeline, mas interpretar as falhas. O artigo relata descrições pouco específicas, atributos ausentes ou divergentes e confusões entre contextos ou serviços semelhantes. Confrontamos o registro com a referência: o alvo se perdeu no ramo, na recuperação e no corte ou na seleção? Isso localiza a perda, mas não comprova sua causa nem mostra frequências por motivo."
+    },
+    {
+      "source": 46,
+      "seconds": 30,
+      "notes": "O ganho veio com mais uso de modelo: uma chamada por descrição no comparador, contra médias de 6,31 com GPT e 6,35 com Gemini na proposta. As razões de tokens variaram de 2,49 a 5,66; com Gemini e quinze candidatos, 2,64. Etapas compartilhadas são atribuídas ao caminho. Tokens não medem preço, latência nem custo integral de implantação."
+    },
+    {
+      "source": 49,
+      "variant": "study-conclusions",
+      "supplemental": true,
+      "seconds": 20,
+      "notes": "O trabalho formula a identificação de serviços SINAPI como Entity Linking com decisões intermediárias registradas. A proposta teve maior Hit@3 nos seis pares avaliados. No destaque, 96,61% contra 82,49%, com Gemini e quinze candidatos. Essa vantagem veio com mais chamadas e tokens. São resultados do recorte estudado e de sistemas completos, não efeito causal isolado da ontologia."
+    },
+    {
+      "source": 48,
+      "seconds": 14,
+      "additional_lines": [
+        "Avaliar outros LLMs, comparando qualidade e consumo."
+      ],
+      "notes": "Os próximos passos são ampliar classes SINAPI, avaliar descrições narrativas mais longas e experimentar outros LLMs, comparando qualidade da vinculação e consumo nas mesmas condições. São propostas de continuidade, ainda dependentes de avaliação."
+    },
+    {
+      "source": 49,
+      "seconds": 8,
+      "notes": "Código e dados estão disponíveis no endereço e no QR. Muito obrigado! Fico à disposição para perguntas.",
+      "variant": "thanks"
+    },
+    {
+      "source": 50,
+      "seconds": 1,
+      "notes": "Fico à disposição para perguntas."
+    },
+    {
+      "source": 51,
+      "seconds": 0,
+      "notes": "Referências preservadas para consulta; sem leitura na exposição."
+    },
+    {
+      "source": 52,
+      "seconds": 0,
+      "notes": "Referências preservadas para consulta; sem leitura na exposição."
+    },
+    {
+      "source": 53,
+      "seconds": 0,
+      "notes": "Referências preservadas para consulta; sem leitura na exposição."
+    },
+    {
+      "source": 54,
+      "seconds": 0,
+      "notes": "Referências preservadas para consulta; sem leitura na exposição."
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "captured_at": "2026-10-17T21:15:15.052Z",
+  "projectId": "20261015231124-eniac-sinapi-vers-o-replanejada-h53x",
+  "versionId": "0557356a-881d-406f-aeb0-a0e1babee00b",
+  "status": "ready",
+  "config_sha256": "850a63d8e750b78888299df0403c2cad0b1beb3e75b737b1e4085d8e3ecd7535",
+  "agent_sha256": "08f6b585592467d20717e8abd8dd02b9fb430ba65eb4b745c373ce3001ef5dae",
+  "files": [
+    {
+      "path": "abertura-contextualizacao/entrega/eniac-sinapi-com-contextualizacao.pdf",
+      "sha256": "b6ad69d1f31c4e8e444805549c7b2bdb844747690b9a30eab73468c5813bb37d"
+    },
+    {
+      "path": "abertura-contextualizacao/entrega/eniac-sinapi-com-contextualizacao.pptx",
+      "sha256": "b7d79f2d7060301a3226f0931bf8f9cfa4669023fe1711b3721549b640617b73"
+    },
+    {
+      "path": "abertura-contextualizacao/ROTEIRO-FALA-COM-CONTEXTO.md",
+      "sha256": "35e432ca6c7e36dc05613b6db3c0d0628d1271de30f3bb58578445e15a1467dc"
+    }
+  ],
+  "pages": [
+    {
+      "index": 1,
+      "title": "Knowledge Graph-Guided Entity Linking with LLMs for the Identification of Construction Cost Items",
+      "imagePath": "/home/rrdls/codex-slides-eniac-piloto/data/projects/20261015231124-eniac-sinapi-vers-o-replanejada-h53x/01.png",
+      "image_sha256": "bbc77c8662a5bfa3e2c25a1d4c2413e488ede5c2ee4e9380bc6a9e92985cd394",
+      "notes_sha256": "34501dde83955ce633634de2ef36b9fc306ff5f495b816aed23a840da8aaf581",
+      "page_sha256": "a124652e6b397f45b35874bf9936130853fcf2c2836db73358f25003974e28e2",
+      "description": "Knowledge Graph-Guided Entity Linking with LLMs for the Identification of Construction Cost Items\nENIAC\nRenato Ramos · Renato Fileto — Universidade Federal de Santa Catarina (UFSC)\nDiego Calvetti — Pontificia Universidad Católica de Chile",
+      "speakerNotes": "Tempo-alvo: 20 segundos. Acumulado: 0:20.\n\nOlá, sou Renato Ramos, da UFSC. Este trabalho tem coautoria de Renato Fileto, também da UFSC, e Diego Calvetti, da Pontificia Universidad Católica de Chile. Investigamos a associação de descrições de projetos a serviços de referência, combinando modelos de linguagem e grafo de conhecimento."
+    },
+    {
+      "index": 2,
+      "title": "Do projeto ao orçamento",
+      "imagePath": "/home/rrdls/codex-slides-eniac-piloto/data/projects/20261015231124-eniac-sinapi-vers-o-replanejada-h53x/02.png",
+      "image_sha256": "bc5bbe423759d88a88c2d961fa5947a3a30819f69bba75db720813afcdbc3901",
+      "notes_sha256": "aa7677102d8bab3b7040845685b2da8b744eeaa04bd4f12082aa4db5c9b5cabf",
+      "page_sha256": "aa51ce5a3c2b290b2d8d57379e909c0d7399d11d14e39d4515a0792e8597520c",
+      "description": "ENIAC\nCONTEXTO\nDo projeto ao orçamento\nOrçamentar envolve identificar e quantificar serviços e avaliar seus custos unitários [TCU, 2014].\nProjeto → Serviços e quantidades → Custos de referência → Planilha orçamentária [TCU, 2014].\nEsquema simplificado; síntese visual autoral baseada em TCU [2014, páginas 18, 20–21 e 37–38].\nNosso recorte: descrição → serviço de referência.\nNão calculamos o orçamento completo.",
+      "speakerNotes": "Antes de falar em modelos e grafos, vamos situar a tarefa na orçamentação de uma obra.\n\nO orçamento parte dos serviços previstos no projeto: é preciso identificar o que será executado, medir as quantidades e estimar os custos unitários [TCU, 2014]. O custo unitário é o custo de uma unidade de serviço, e a planilha reúne descrições, unidades, quantidades e valores dos itens [TCU, 2014].\n\nNosso recorte é associar a descrição de um serviço à sua referência no catálogo. Não estimamos as quantidades nem calculamos o orçamento completo.\n\nÉ essa associação que vamos acompanhar agora em um exemplo de instalação."
+    },
+    {
+      "index": 3,
+      "title": "Da descrição ao serviço de referência",
+      "imagePath": "/home/rrdls/codex-slides-eniac-piloto/data/projects/20261015231124-eniac-sinapi-vers-o-replanejada-h53x/03.png",
+      "image_sha256": "f0916ae083abbbd5eca2bd2a9e329d5d0886762394910947bec65f44d8198830",
+      "notes_sha256": "90fac1e15308b45240b646f6a5a70fc2a5ba4a4c670e9f1a683f59ea56c44e4b",
+      "page_sha256": "55819f7679c9957df41e4d02804d41772f410c68f1e7b771d89c09203a81f561",
+      "description": "Da descrição ao serviço de referência\nDescrição do projeto → serviço do catálogo SINAPI\nExemplo: tubo para esgoto · dimensão nominal 100 mm\nO alvo é um serviço de fornecimento e instalação, não só o material [CAIXA, 2023].\nSINAPI: Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil [IBGE, 2017].",
+      "speakerNotes": "Tempo-alvo: 45 segundos. Acumulado: 1:05.\n\nO SINAPI é o Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil [IBGE, 2017]. Neste trabalho, queremos associar uma descrição de projeto a um serviço identificado por código nesse catálogo.\n\nVamos acompanhar um tubo para esgoto, com dimensão nominal de 100 milímetros. O alvo da associação não é simplesmente o material tubo: por exemplo, o serviço 89714 inclui seu fornecimento e sua instalação em uma condição específica [CAIXA, 2023].\n\nIdentificamos serviços, não calculamos um orçamento completo. A dificuldade é que a descrição pode omitir diferenças usadas pelo catálogo para distingui-los."
+    },
+    {
+      "index": 4,
+      "title": "O mesmo tubo, condições diferentes",
+      "imagePath": "/home/rrdls/codex-slides-eniac-piloto/data/projects/20261015231124-eniac-sinapi-vers-o-replanejada-h53x/04.png",
+      "image_sha256": "204f46b80e521da4e825a152a37a50c42dbd4738ba3c67b8d1f4578d071b2890",
+      "notes_sha256": "773dfd62b9d3f0e99d2bc5b1163342fad2ece3d0829985abd99f5856d9244f6c",
+      "page_sha256": "b7058f747588f684d872bb94b1986d76a71f706006ad678cf1144414f1cb44b5",
+      "description": "O mesmo tubo, condições diferentes\nRamal: trecho horizontal dos pontos de coleta · serviço 89714 [CAIXA, 2023].\nPrumada: encaminhamento vertical · serviço 89800 [CAIXA, 2023].\nSubcoletor aéreo: recebe o esgoto dos tubos de queda antes da tubulação enterrada · serviço 89848 [CAIXA, 2023].\nA descrição não informa a posição de instalação.\nEsquema didático, sem escala; códigos de serviços de fornecimento e instalação, não do tubo isolado.",
+      "speakerNotes": "Tempo-alvo: 55 segundos. Acumulado: 2:00.\n\nNo caderno de esgoto, os ramais são trechos horizontais que recebem o esgoto dos pontos de coleta [CAIXA, 2023]. As prumadas são encaminhamentos verticais de queda ou de ventilação [CAIXA, 2023]. Os subcoletores aéreos recebem o esgoto dos tubos de queda e o conduzem às tubulações enterradas [CAIXA, 2023].\n\nPara tubos de dimensão nominal de 100 milímetros, o caderno distingue os serviços 89714, em ramal; 89800, em prumada; e 89848, em subcoletor aéreo [CAIXA, 2023].\n\nA descrição que usamos como exemplo não informa essa posição. Por isso, sua referência aceita alternativas, em vez de presumir um único código. Nossa proposta é representar explicitamente essas distinções e investigar seu uso na vinculação das descrições aos serviços."
+    },
+    {
+      "index": 5,
+      "title": "Textos de custos: classificar e estruturar",
+      "imagePath": "/home/rrdls/codex-slides-eniac-piloto/data/projects/20261015231124-eniac-sinapi-vers-o-replanejada-h53x/05.png",
+      "image_sha256": "74f2017c69cbb3d04e3cd00a0b9c25e300805109bed7cf8fa5a43a89d67b3706",
+      "notes_sha256": "76ac7d3ae09c8d7b155c127753963ff1f291d9d5e7eaa0265af4050b22124510",
+      "page_sha256": "c5181baf46d9924c406184d8a37635a9be91a5f45265b18a97629d2c422c14d1",
+      "description": "ENIAC\nTextos de custos: classificar e estruturar\nTrabalhos relacionados · 1/2\nDescrições de custos → taxonomia de três níveis e extração de informações [Gatto et al., 2025].\nItens de contratação em português → conjunto rotulado para classificação multirrótulo [Sousa et al., 2025].\nAmpliação do treinamento com dados sintéticos [Sousa et al., 2025].\nNosso alvo: descrição de projeto → códigos de serviços SINAPI.\nSíntese visual autoral dos trabalhos citados; não reproduz amostras dos estudos.",
+      "speakerNotes": "Tempo-alvo: 60 segundos. Acumulado na versão12min: 3:00.\n\nAntes de detalhar nossa representação, vou situar duas linhas de trabalhos relacionados. Na primeira, o foco está nos textos usados em processos de custos.\n\nGatto e colaboradores propõem classificar descrições de custos em uma taxonomia de três níveis e extrair informações para uma base de dados [Gatto et al., 2025]. Sousa e colaboradores apresentam um conjunto rotulado de tarefas de contratos públicos portugueses para classificação multirrótulo, com ampliação do treinamento por dados sintéticos [Sousa et al., 2025].\n\nNo nosso estudo, categorias são decisões intermediárias: a saída pretendida são códigos de serviços SINAPI. O exemplo do tubo termina em serviços de fornecimento e instalação, não em uma categoria genérica. Esse é o alvo que orienta a representação e a consulta que vou mostrar."
+    },
+    {
+      "index": 6,
+      "title": "Grafos com modelos de linguagem: qual tarefa?",
+      "imagePath": "/home/rrdls/codex-slides-eniac-piloto/data/projects/20261015231124-eniac-sinapi-vers-o-replanejada-h53x/06.png",
+      "image_sha256": "38d4ee4b4fc7aec97db867f8df6ec33c9acd039ca6fcbfde15dc63cd4908f560",
+      "notes_sha256": "d1f78fbbe932ccbdda809ffa78a49e22b88b57b25cd8afffde6d2a5e8b8f6c6a",
+      "page_sha256": "bb05c9b9133679e8be8c3357ab1be88c751981378f3a871d6acdb5e92a7e9eb7",
+      "description": "ENIAC\nGrafos com modelos de linguagem: qual tarefa?\nTrabalhos relacionados · 2/2\nGestão de informações de ativos construídos: proposta com grafos e modelos de linguagem [Boscariol et al., 2024].\nConsulta a propriedades e relações de modelos de edificações [Iranmanesh et al., 2025].\nNosso recorte: descrição → decisões intermediárias e consultas ao grafo → candidatos → códigos SINAPI.\nComparação de tarefas, não de desempenho entre estudos.\nSíntese visual autoral dos trabalhos citados; não reproduz seus diagramas.",
+      "speakerNotes": "Tempo-alvo: 60 segundos. Acumulado na versão12min: 4:00.\n\nA segunda linha combina modelos de linguagem e grafos, redes de entidades e relações [Boscariol et al., 2024]. Boscariol e colaboradoras propõem usar modelos para extrair informações de documentos, organizá-las em um grafo e apoiar consultas na gestão de ativos construídos [Boscariol et al., 2024]. Iranmanesh e colaboradoras usam uma representação em grafo de modelos digitais de edificações para recuperar propriedades e relações por perguntas em linguagem natural [Iranmanesh et al., 2025].\n\nNão estou comparando os resultados numéricos desses estudos aos nossos. No nosso estudo, o alvo são os serviços SINAPI. O grafo oferece opções nas decisões intermediárias e permite consultar e ordenar candidatos antes da seleção final. O próximo passo é explicitar quais entidades e relações decidimos representar."
+    },
+    {
+      "index": 7,
+      "title": "A ontologia organiza o que será consultado",
+      "imagePath": "/home/rrdls/codex-slides-eniac-piloto/data/projects/20261015231124-eniac-sinapi-vers-o-replanejada-h53x/07.png",
+      "image_sha256": "2ef5fcfc318049de5118a9c7e6dcaa96511246ae0c24d870164de662a2c09162",
+      "notes_sha256": "1a2482a912f6aa798458eb906f53494d8808b75f59755d4641a8bd6e59b0dad8",
+      "page_sha256": "01ceb5a70051c3f23ea85689f2e5c34a5f49830bea3f2f6d56d2ca9942f759eb",
+      "description": "A ontologia organiza o que será consultado\nEsquema: tipos de entidade e propriedades\nServiço SINAPI → COMPONENTE → Componente original\nServiço SINAPI → pertenceAoCaderno → Caderno técnico\nServiço SINAPI → predicado do atributo → Valor de atributo\nComponente original → normalizadoComo → Família normalizada\nTBox: terminologia · ABox: asserções sobre instâncias [Herman, 2005].\nProjeção das relações implementadas; não representa axiomas de domínio, alcance ou cardinalidade.",
+      "speakerNotes": "Tempo-alvo: 55 segundos. Acumulado: 2:55.\n\nComeçamos pelo modelo de representação. Nossa ontologia declara tipos de entidade e propriedades: distingue serviços, componentes, cadernos técnicos, atributos e valores. A partir desse esquema, registramos serviços concretos e suas relações.\n\nA terminologia corresponde à TBox; as asserções sobre instâncias, à ABox [Herman, 2005]. Aqui, essa distinção separa esquema e registros, sem alegar uma axiomatização completa do domínio.\n\nConservamos o componente original e o associamos a uma família normalizada. Selecionar a família TUBO preserva as variantes de instalação: organiza a navegação, sem declarar componentes iguais. Como preencher essa representação a partir dos documentos?"
+    },
+    {
+      "index": 8,
+      "title": "Da documentação ao grafo",
+      "imagePath": "/home/rrdls/codex-slides-eniac-piloto/data/projects/20261015231124-eniac-sinapi-vers-o-replanejada-h53x/08.png",
+      "image_sha256": "a54c7d93bbea24d30d3c621ed1dd7dea327c3032ceed02eaf20754bbae0172f3",
+      "notes_sha256": "7f1a4cf7ca754e053582ee403365bd5e65c5bb341e66182fca358059072d76bf",
+      "page_sha256": "0fb8ebdadae9547633c46ef3406802d56e6c3d694937778d8a1260f4fba0ed85",
+      "description": "Da documentação ao grafo\nComposição 89714 · caderno de esgoto · página 20 [CAIXA, 2023].\nCaminho ativo: componente instalado em ramal → 100 MM [CAIXA, 2023].\nLeitura multimodal → caminhos reunidos → associação de código e origem\nOrganização e normalização → entidades e relações\nProveniência não garante extração documental perfeita.",
+      "speakerNotes": "Tempo-alvo: 60 segundos. Acumulado: 3:55.\n\nOs cadernos técnicos apresentam composições com código, descrição e árvores de fatores [CAIXA, 2023]. Extraímos imagens e usamos leitura multimodal para solicitar o caminho ativo: a sequência destacada de nós da raiz à folha, separada das alternativas visíveis.\n\nNa composição 89714, o caminho passa pelo componente instalado em ramal e pela dimensão nominal de 100 milímetros [CAIXA, 2023]. Reunimos caminhos com prefixos comuns e associamos as folhas aos códigos e às descrições extraídos do texto das páginas.\n\nRepresentamos essas informações como entidades e relações, incorporando organização e normalização. Os registros mantêm documento, página e imagem de origem quando disponíveis.\n\nIsso permite localizar a origem, mas não garante leitura documental perfeita. A construção inclui decisões de curadoria e permanece sujeita a erros."
+    },
+    {
+      "index": 9,
+      "title": "Um serviço concreto no grafo",
+      "imagePath": "/home/rrdls/codex-slides-eniac-piloto/data/projects/20261015231124-eniac-sinapi-vers-o-replanejada-h53x/09.png",
+      "image_sha256": "bd10594dc62209417630f382cfaf0fe4e1b57aac1f822047984a0e567f7309d8",
+      "notes_sha256": "2971fb50d7886a1911c064881203317d0530772c583f41b3aec352678faeaba1",
+      "page_sha256": "17851e8ca76a7234984ff04b08e745eeb33f705ff75839442853bb5016164630",
+      "description": "Um serviço concreto no grafo\nServiço 89714 → COMPONENTE → tubo instalado em ramal\nServiço 89714 → pertenceAoCaderno → caderno de esgoto\nServiço 89714 → DIMENSAO_NOMINAL → recurso 100 MM\nComponente original → normalizadoComo → família TUBO\nRDF: sujeito · predicado · objeto [W3C, 2014].\nExpansão da família: navegação inversa até os componentes originais\nSubgrafo selecionado; identificadores e rótulos abreviados para apresentação.",
+      "speakerNotes": "Tempo-alvo: 45 segundos. Acumulado: 4:40.\n\nO serviço 89714 está ligado ao caderno de esgoto, ao componente original instalado em ramal e ao valor de dimensão nominal de 100 milímetros.\n\nUsamos RDF, um modelo de relações em triplas: sujeito, predicado e objeto [W3C, 2014]. Neste registro, uma dessas relações liga o serviço ao recurso de valor pela propriedade de dimensão nominal.\n\nO componente original aponta para a família TUBO. Selecionada a família, percorremos a relação no sentido inverso para recuperar os originais, preservando as variantes para a vinculação."
+    },
+    {
+      "index": 10,
+      "title": "Interpretar, consultar, selecionar",
+      "imagePath": "/home/rrdls/codex-slides-eniac-piloto/data/projects/20261015231124-eniac-sinapi-vers-o-replanejada-h53x/10.png",
+      "image_sha256": "d363827ddbf61ca18c929596dabf063dca9e2a319a4de40ab6b3a80cc5fdeec7",
+      "notes_sha256": "de6e35ae04e7292784241f3e4f40cdd7b8e3bc97412d0435b91a3b0f27710deb",
+      "page_sha256": "704fa7b097829bc8323a430209a1adb0669957a5475816b92ff6117399ee2224",
+      "description": "Interpretar, consultar, selecionar\nINTERPRETAR · categoria → grupo funcional → caderno → componente → atributos\nExemplo didático\nCategoria: instalações hidrossanitárias\nGrupo funcional: esgoto\nCaderno: caderno de esgoto\nComponente normalizado: TUBO\nDimensão nominal: 100 MM\nCONSULTAR · expandir originais → filtrar ramo → pontuar coincidências\nReunir → remover códigos duplicados → ordenar por pontuação decrescente → até k candidatos\nCoincidências de atributos somam pontos; não exigimos que todos coincidam.\nExcerto didático, não retorno observado\n89714 (ramal)\n89800 (prumada)\n89848 (subcoletor aéreo)\nSELECIONAR\nPEDIDO: ATÉ 3 CÓDIGOS DA LISTA\nInstruir a copiar códigos não garante, sozinho, sua validade.",
+      "speakerNotes": "Tempo-alvo: 70 segundos. Acumulado: 5:50.\n\nA vinculação tem três movimentos: interpretar, consultar e selecionar. Na interpretação, o modelo recebe a descrição e opções obtidas do grafo. O modelo seleciona a categoria e o grupo funcional, que reúne serviços por função, como esgoto; depois, caderno, componente e atributos.\n\nNo exemplo, o percurso pode selecionar o contexto de esgoto, a família TUBO e a dimensão de 100 milímetros. Essa é uma explicação didática do mecanismo, não uma nova execução.\n\nNa consulta, expandimos a família para os originais. Caderno, componente e grupo funcional informado delimitam os serviços. Coincidências de atributos somam pontos: não exigimos que todos coincidam. Reunimos resultados, removemos códigos duplicados, ordenamos por pontuação decrescente e limitamos a lista a k candidatos.\n\nPedimos ao modelo até três códigos dessa lista. A instrução para copiar não garante, sozinha, sua validade. Separamos interpretação linguística de consulta e ordenação explícitas. Como avaliar essa combinação?"
+    },
+    {
+      "index": 11,
+      "title": "Duas rotas, uma regra de acerto",
+      "imagePath": "/home/rrdls/codex-slides-eniac-piloto/data/projects/20261015231124-eniac-sinapi-vers-o-replanejada-h53x/11.png",
+      "image_sha256": "e16137d611851da949b97fcff5633ee08ffc9e5cc5e2e656803280572dcf40d6",
+      "notes_sha256": "4a4ca49c7f25eed14a4adf16586a19e200452af3bb109e149aba0fb9e2428bb3",
+      "page_sha256": "dd2d43f1ec2bc9f6354a9559f64d18bd47a10aa090bad7b61b20d7d431be476a",
+      "description": "Duas rotas, uma regra de acerto\nProposta: interpretação em etapas → consulta ao grafo → seleção pelo modelo\nComparador híbrido: vetores por similaridade [Qwen3-Embedding] + termos ponderados [FastEmbed 0.8.0] → fusão POR posições [Qdrant, s.d.] → seleção pelo modelo\n354 descrições com referência não vazia · 3 projetos · catálogo do recorte: 3.174 serviços\nGPT-5.4 nano · Gemini 3.1 Flash Lite · k = 5, 10 ou 15 candidatos\nHit@3: ao menos um código aceitável entre até 3 saídas\nMétrica de presença de um alvo, não de correção de todas as saídas.",
+      "speakerNotes": "Tempo-alvo: 60 segundos. Acumulado: 6:50.\n\nO comparador combina busca híbrida e seleção pelo modelo. Na busca densa, um codificador transforma os textos em vetores, comparados por similaridade [Qwen3-Embedding]. Na lexical, pontuamos termos compartilhados por sua frequência e pelo comprimento das descrições dos serviços [FastEmbed 0.8.0]. Na fusão, posições mais altas em cada lista contribuem mais para a soma final [Qdrant, s.d.]. O modelo escolhe até três códigos entre os candidatos.\n\nAvaliamos 354 descrições com referência não vazia, de três projetos, usando um catálogo de 3.174 serviços de duas classes de instalações, que incluem água, esgoto e eletricidade. Nas decisões, usamos GPT-5.4 nano e Gemini 3.1 Flash Lite, com limites de cinco, dez e quinze candidatos.\n\nHit@3 conta acerto quando pelo menos um código devolvido pertence à referência. Não exige que todas as saídas estejam corretas."
+    },
+    {
+      "index": 12,
+      "title": "Hit@3 maior nos seis pares observados",
+      "imagePath": "/home/rrdls/codex-slides-eniac-piloto/data/projects/20261015231124-eniac-sinapi-vers-o-replanejada-h53x/12.png",
+      "image_sha256": "171f2cbd005d2e38306e52e253da11034da4e5273ee6ea7f10fb005d5ba11474",
+      "notes_sha256": "4eae3f2dba149250c13929d6a29455c25676db7a1e63c9eb0bd69ee00cd31160",
+      "page_sha256": "5551dc36592058478ae11d6f0d4eab5922bff7899c9c3043f5e3445346e25a6d",
+      "description": "User-uploaded slide image",
+      "speakerNotes": "Tempo-alvo: 60 segundos. Acumulado: 7:50.\n\nOs resultados comparam os mesmos 354 casos em seis pares de condições: dois modelos, cada um com três limites de candidatos. A proposta apresentou Hit@3 maior nos seis pares observados.\n\nNa melhor condição da proposta, Gemini 3.1 Flash Lite com até quinze candidatos, o Hit@3 foi de 96,61%, contra 82,49% do comparador híbrido na mesma condição. São 342 descrições com acerto, contra 292, uma diferença de 14,12 pontos percentuais.\n\nA comparação é entre implementações completas; não isola o efeito causal da ontologia. Observamos maior presença de pelo menos um código aceitável entre as saídas, nesse conjunto de casos."
+    },
+    {
+      "index": 13,
+      "title": "Contrapartida e alcance",
+      "imagePath": "/home/rrdls/codex-slides-eniac-piloto/data/projects/20261015231124-eniac-sinapi-vers-o-replanejada-h53x/13.png",
+      "image_sha256": "218b04434882818262da11ff75613adcf39ff6aa40e2b0acca51683793fffc7c",
+      "notes_sha256": "4fcb12470b8cb8685d01f3fe701fc9d7cfd4cc061e21a51de966d836e5ff829f",
+      "page_sha256": "0a5b12777753e2e4ef304a570ae71d5415bf84bdeeb9cfa79842acee23462751",
+      "description": "Contrapartida e alcance\n2,64× · tokens médios atribuídos por descrição: proposta / híbrido\nMesma condição: Gemini 3.1 Flash Lite · k = 15 · N = 354\nNão é medida de preço nem de latência.\nReferências não vazias · duas classes de instalações\nAnotação assistida, conferida por engenheiro civil; sem segundo anotador independente documentado\nNão avaliamos aqui a rejeição dos casos sem referência.",
+      "speakerNotes": "Tempo-alvo: 40 segundos. Acumulado: 8:30.\n\nNa mesma condição, Gemini com quinze candidatos, a média de tokens atribuídos por descrição foi 2,64 vezes a do comparador híbrido. Isso não é uma medida de preço ou latência.\n\nO resultado está restrito a descrições com referência não vazia e a duas classes de instalações. A referência foi conferida por mim, engenheiro civil, com sugestões automáticas e consulta ao grafo e aos documentos SINAPI. Não há uma segunda anotação independente documentada. Portanto, não demonstramos aqui desempenho para rejeitar serviços incompatíveis nem para qualquer domínio da construção."
+    },
+    {
+      "index": 14,
+      "title": "Representação explícita, uso operacional, evidência",
+      "imagePath": "/home/rrdls/codex-slides-eniac-piloto/data/projects/20261015231124-eniac-sinapi-vers-o-replanejada-h53x/14.png",
+      "image_sha256": "67dc90f83eb0075eb4230b38da76743ea76a9b604cf35e3c43723aaf44adf463",
+      "notes_sha256": "541529397db00c88d9ecf8d5bc6f820be99eab7e64ff7940bdf0e8780cbda534",
+      "page_sha256": "41805cc3485480186dded16a86f6f3ff457d9e2137194af06e60fb57c6d0c7ca",
+      "description": "Representação explícita, uso operacional, evidência\nRepresentação: serviços, documentos, componentes e características conectados\nMétodo: interpretar → consultar → selecionar\nNo recorte avaliado: Hit@3 maior nos seis pares, com mais tokens na condição destacada\nObrigado. Perguntas?\nRenato Ramos · Renato Fileto — UFSC\nDiego Calvetti — Pontificia Universidad Católica de Chile",
+      "speakerNotes": "Tempo-alvo: 30 segundos. Acumulado: 9:00.\n\nConstruímos uma representação que conecta serviços, documentos, componentes e características, e um método que utiliza essas relações na vinculação. No recorte avaliado, obtivemos Hit@3 maior que o comparador, com mais tokens na condição destacada. A contribuição reúne representação explícita, uso operacional e evidência comparativa delimitada. Obrigado."
+    }
+  ]
+}

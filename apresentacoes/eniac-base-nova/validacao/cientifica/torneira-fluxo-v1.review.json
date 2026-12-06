@@ -1,0 +1,2161 @@
+{
+  "schema_version": 1,
+  "document_sha256": "1cf46a728446079ed059f835d7f87c0bf3ab58835dcca67171ea73f0cfb6a9c8",
+  "catalog_sha256": "516a705a154bd207268f16d67149109cdd23bd9a7a0ff23c1243662d70f6f856",
+  "protocol_sha256": "e879ffe4ec49d2503fd61e0a9b03a5637a3fabbd799a1018853f428eaf3c63c6",
+  "manifest_sha256": "499dd24d12134e2134eea1cec671add120a8b1292279cfe3eb70d81ea842e3f5",
+  "contract": {
+    "operation": "revise",
+    "scope": "fragment",
+    "language": "pt-BR",
+    "audience": "Pesquisadores de Ciência da Computação no ENIAC, sem domínio pressuposto de Engenharia Civil",
+    "discipline": "Ciência da Computação aplicada à construção civil",
+    "purpose": "Revisar proposições únicas dos exemplos opcionais09/11, menção SPARQL08, título15 e falas equivalentes. Representação composta, não três períodos para fala nem auditoria integral das36 telas.",
+    "position": "embedded",
+    "before_is_boundary": false,
+    "after_is_boundary": false,
+    "citation_policy": {
+      "external_sentence_citation": true,
+      "consulted_support_required": true,
+      "verified_reference_required": true,
+      "common_knowledge_exemption": false
+    },
+    "reader_context": {
+      "assumed_knowledge": [
+        "Fundamentos de Ciência da Computação"
+      ],
+      "not_assumed": [
+        "Engenharia Civil",
+        "Orçamentação de obras",
+        "SINAPI e seus catálogos e cadernos técnicos"
+      ],
+      "explanation_policy": "Definir os conceitos da construção civil antes de depender deles; explicar objeto, função, relações e consequência para a pesquisa. Não tratar familiaridade com Computação como domínio automático de toda técnica especializada."
+    },
+    "permitted_sources": [
+      "RDF e código chain_kg, nova dissertação: grafo-sinapi e exemplo completo do método",
+      "CAIXA2026 e Herman2005 primários preservados, deck e roteiros ENIAC"
+    ],
+    "excluded_sources": [
+      "Dissertação original; alterar resultados, completa ou diagramas gerais fora da legenda08 e microajuste18"
+    ]
+  },
+  "reviewer": {
+    "id": "Codex/root",
+    "kind": "agent",
+    "independent": false
+  },
+  "sources": [
+    {
+      "id": "KG",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/sinapi_graphdb/kg/sinapi_kg.ttl",
+      "sha256": "1b0da61a2bdf553784142da8dfc5cf77dc5fa52e5a2dd809c890f00ea2688db1",
+      "role": "evidence"
+    },
+    {
+      "id": "LOCAL",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/kg_store.py",
+      "sha256": "f3ee0e3f8cf356b90316d99114b679caa370c541e10e06b1fec4e20f95ccc410",
+      "role": "evidence"
+    },
+    {
+      "id": "GRAPHDB",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/graphdb_store.py",
+      "sha256": "439d645f6c7559005b26b7586d66953205227a97406669c180f09cff247ba0f1",
+      "role": "evidence"
+    },
+    {
+      "id": "PIPE",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/pipeline.py",
+      "sha256": "0bae46d982ba579bdf60a548de5b9fd21dd7e6b890965095929f14f3fb0d16f8",
+      "role": "evidence"
+    },
+    {
+      "id": "VALUES",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/faucet-walkthrough.json",
+      "sha256": "6d0c0bf0e1dd2538f3ae082fbeef386edac7de91a3e0ee010e2357234beb3f26",
+      "role": "evidence"
+    },
+    {
+      "id": "DATA",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/compacta/deck.json",
+      "sha256": "2211759ecd0d699ffef00f39b64fa45b2e5820d065753200279f5bfb0903d09e",
+      "role": "evidence"
+    },
+    {
+      "id": "ORAL",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/compacta/ROTEIRO-ORAL-SEM-LIMITE.md",
+      "sha256": "517c4ccb19b18e65423f9d289b56ac0f41343c1281ed0b43900530e82a7882c7",
+      "role": "evidence"
+    },
+    {
+      "id": "UI",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/FaucetKnowledgeExamples.tsx",
+      "sha256": "6ec70f2aeb77b1d9f8a5e979aee8e5d7e3fb0ae9fd2d517b3f66116e88774284",
+      "role": "rendered"
+    },
+    {
+      "id": "BEFORE",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/compacta/deck.json",
+      "sha256": "2211759ecd0d699ffef00f39b64fa45b2e5820d065753200279f5bfb0903d09e",
+      "role": "context_before"
+    },
+    {
+      "id": "AFTER",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/compacta/ROTEIRO-ORAL-SEM-LIMITE.md",
+      "sha256": "517c4ccb19b18e65423f9d289b56ac0f41343c1281ed0b43900530e82a7882c7",
+      "role": "context_after"
+    },
+    {
+      "id": "DELTA_BIB",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+      "sha256": "b2ffeb8fcbdcd13ad6b4ba84fc0686ca5be50173a8342673fb36ed1378cf43b7",
+      "role": "bibliography"
+    },
+    {
+      "id": "PONTE_CAIXA",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/loucas2026-torneiras-trechos.txt",
+      "role": "evidence",
+      "sha256": "a8403a73ed08f559613c2dff8d6a2dc535dae42f6d0ba67a27dd8d63faea4ecb",
+      "original_path": "/home/rrdls/eqm-code-renato-ramos/src/sinapi_extract_taxonomy_deprecated/cadernos_tecnicos/pdfs/SINAPI-CT-LOUCAS-E-METAIS.pdf",
+      "original_sha256": "43ba195a4f5ed90552021067b927e4a6e3f7ca6976def5b1f17ca1cf320d9614",
+      "reference": "PONTE_CAIXA2026",
+      "consulted_at": "2026-10-18T23:17:58.750Z",
+      "version": "AF_02/2026; composições de02/03/2026; p.176/230/256",
+      "extent": "excerpt",
+      "identity_check": {
+        "status": "PASS",
+        "reason": "Identidade conferida no trecho identificado da obra, com a versão AF_02/2026; composições de02/03/2026; p.176/230/256; uso restrito às passagens consultadas nesta revisão.",
+        "quote": "LOUÇAS E METAIS"
+      }
+    },
+    {
+      "id": "PONTE_CAIXA_META",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/fontes/ponte-caixa-meta-v1.txt",
+      "role": "metadata",
+      "sha256": "3c9c5674ee73b6c39d9d6a3bb3e13abdda3fdf51f11085e3d9feca8ee34dc149",
+      "original_path": "/home/rrdls/eqm-code-renato-ramos/src/sinapi_extract_taxonomy_deprecated/cadernos_tecnicos/pdfs/SINAPI-CT-LOUCAS-E-METAIS.pdf",
+      "original_sha256": "43ba195a4f5ed90552021067b927e4a6e3f7ca6976def5b1f17ca1cf320d9614",
+      "authority": "institution",
+      "consulted_at": "2026-10-18T23:17:58.750Z"
+    },
+    {
+      "id": "DELTA_HERMAN",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/herman-excerto.txt",
+      "sha256": "6261cc3104593bffcd41b2afdb37eabbadb18110e200f522ae6b25c5225f7f8e",
+      "role": "evidence",
+      "reference": "DELTA_HERMAN2005",
+      "version": "Tutorial de Trento, 14/12/2005; páginas 1, 2 e 49 do PDF",
+      "extent": "excerpt",
+      "url": "https://www.w3.org/2005/Talks/1214-Trento-IH/Overview.pdf",
+      "retrieved_at": "2026-10-13T20:01:01.130886+00:00",
+      "identity_check": {
+        "status": "PASS",
+        "reason": "Identidade reconferida na representação primária local: título, autoria e edição correspondem à bibliografia; conteúdo consultado limitado ao excerto indicado, sem certificação da obra inteira.",
+        "quote": "Tutorial on Semantic Web Technologies\n         Trento, Italy, on the 14th December, 2005\n\n\nSemantic Web Tutorail                                Ivan Herman, W3C\n\f         Tutorial on Semantic Web Technologies\n         Slides of the tutorial given in Trento, Italy, on the 14th of December, 2005, as part of the 2nd\n         Italian Semantic Web Workshop on Semantic Web Applications and Perspectives\n         (SWAP2005), held at the University of Trento on the 14-15-16 December, 2005.\n\n         These slides are in XHTML. A printable version in PDF is also available.\n\n\n\n\nSemantic Web Tutorail                                                                                       Ivan Herman, W3C"
+      }
+    },
+    {
+      "id": "DELTA_HERMANMETA",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/grafo-sinapi/fontes/herman-excerto.txt",
+      "sha256": "6261cc3104593bffcd41b2afdb37eabbadb18110e200f522ae6b25c5225f7f8e",
+      "role": "metadata",
+      "reference": "DELTA_HERMAN2005",
+      "version": "Tutorial de Trento, 14/12/2005; páginas 1, 2 e 49 do PDF",
+      "extent": "excerpt",
+      "url": "https://www.w3.org/2005/Talks/1214-Trento-IH/Overview.pdf",
+      "retrieved_at": "2026-10-13T20:01:01.130886+00:00",
+      "authority": "official_documentation",
+      "identity_check": {
+        "status": "PASS",
+        "reason": "Título, autoria Ivan Herman/W3C, evento SWAP2005 e data são visíveis nas duas primeiras páginas; a página 49 associa esquema a TBox e dados concretos a ABox. Não foi tratado como Recommendation normativa nem leitura de todo o tutorial.",
+        "quote": "         Tutorial on Semantic Web Technologies\n         Trento, Italy, on the 14th December, 2005\n\n\nSemantic Web Tutorail                                Ivan Herman, W3C\n\f         Tutorial on Semantic"
+      }
+    }
+  ],
+  "witnesses": {
+    "F0001": {
+      "unit": "F0001",
+      "quote": "O serviço 100854 corresponde à torneira cromada de mesa para lavatório com sensor de presença [CAIXA, 2026]; no fluxo didático, a descrição conduz a INHI, ao grupo de aparelhos sanitários, metais, válvulas e registros, ao caderno Louças e metais e à família normalizada TORNEIRA, com opções e contexto obtidos do grafo e escolhas do LLM ilustradas; os pares são ACABAMENTO=CROMADA, INSTALACAO=MESA, TIPO=LAVATORIO e ACIONAMENTO=SENSOR DE PRESENÇA; a expansão local retorna o componente original TORNEIRA e a consulta local com caderno, componente e grupo retorna 12 candidatos, pontuados pelo número de atributos coincidentes, dos quais a tela mostra uma amostra, não o ranking completo: 100854 com 4, 106779 e 106778 com 3; os filtros estruturais não exigem coincidência de todos os atributos; a seleção 100854 é didática, não uma resposta histórica do LLM observada nos registros consultados."
+    },
+    "F0002": {
+      "unit": "F0002",
+      "quote": "TBox identifica a terminologia e ABox as asserções sobre instâncias [Herman, 2005]; neste exemplo do artefato, ServicoSinapi, Componente e ValorAtributo estão declarados como owl:Class, COMPONENTE como owl:ObjectProperty e ACIONAMENTO apenas como rdf:Property; o serviço 100854 tem tipo ServicoSinapi e relações COMPONENTE com a instância TORNEIRA, do tipo Componente, e ACIONAMENTO com SENSOR DE PRESENÇA, do tipo ValorAtributo; INHI é instância de ClasseSinapi, não o tipo ontológico do serviço; o desenho abrevia os identificadores e mostra relações armazenadas, não etapas do pipeline nem axiomas adicionais de domínio ou alcance; os dados do serviço provêm do caderno consultado [CAIXA, 2026]."
+    },
+    "F0003": {
+      "unit": "F0003",
+      "quote": "No backend GraphDB, o programa constrói consultas SPARQL com os valores selecionados para expandir componentes e recuperar candidatos, em vez de pedir ao LLM que escreva as consultas; a menção acrescentada à legenda do diagrama geral preserva seus nós e setas; o título Extração de atributos da descrição nomeia o texto de entrada, e não o objeto físico; os dois exemplos novos são telas opcionais sem reserva de fala, não uma promessa de apresentação em doze minutos."
+    }
+  },
+  "coverage": {
+    "status": "PASS",
+    "reason": "Três conjuntos de proposições únicos das telas e falas08/09/11/15 inventariados; sem multiplicar cópiasDOM/notas. Geometria e conservação conferidas separadamente; não se transfere aprovação aos defeitos conhecidos21/24.",
+    "anchors": [
+      {
+        "ref": "F0001"
+      },
+      {
+        "ref": "F0002"
+      },
+      {
+        "ref": "F0003"
+      },
+      {
+        "source": "UI",
+        "quote": "Dados reais do grafo; escolhas do LLM ilustradas.",
+        "locator": "banner visível09"
+      },
+      {
+        "source": "VALUES",
+        "quote": "\"candidate_count_before_cut\": 12",
+        "locator": "Resultado da conferência local, repetida nesta rodada; lista amostral não representa top3"
+      }
+    ]
+  },
+  "checks": [
+    {
+      "unit": "P0001",
+      "criterion": "P01",
+      "status": "PASS",
+      "reason": "Concretizar o fluxo é a função; estatuto didático acompanha entrada/saída.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P02",
+      "status": "PASS",
+      "reason": "Dados reais não provam escolhas reais; consulta12/4 é evidência somente da recuperação local.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P03",
+      "status": "PASS",
+      "reason": "Opções contextuais antecedem atributos e recuperação; fala acompanha1–7.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P04",
+      "status": "PASS",
+      "reason": "Repetir estatuto no banner/saída impede confundir amostra com experimento.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P05",
+      "status": "PASS",
+      "reason": "Tela opcional na proposta, não resultado experimental.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P06",
+      "status": "PASS",
+      "reason": "CAIXA restrita à descrição; observação local e escolhas sintéticas separadas, sem crédito decorativo.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P07",
+      "status": "PASS",
+      "reason": "Universo é o mesmo ramo;12candidatos e amostra3 são diferentes explicitamente.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F01",
+      "status": "PASS",
+      "reason": "Descrição, cinco escolhas, expansão, consulta/contagem, filtros e seleção separados por estatuto; amostra não é ranking integral.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F02",
+      "status": "PASS",
+      "reason": "LLM escolhe; programa consulta; descrição é entrada; código100854 é saída ilustrada, não elemento dado ao modelo como referência.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F03",
+      "status": "PASS",
+      "reason": "Coincidência é número de pares correspondentes, não aceitabilidade integral; amostra de três não significa top3.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F04",
+      "status": "PASS",
+      "reason": "A descrição retoma a frase da torneira; quatro pares permanecem os mesmos na consulta; seleção100854 explicitamente ilustrada.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F05",
+      "status": "PASS",
+      "reason": "Não exigir todos os atributos descreve search_services inspecionado, não garante compatibilidade; ausência histórica delimitada aos registros consultados.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F06",
+      "status": "PASS",
+      "reason": "CAIXAp176 apoia descrição; RDF/consulta local repetida apoia valores12/4/3; escolhas sintéticas não exigem trace inventado.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F07",
+      "status": "PASS",
+      "reason": "CAIXA apoia apenas identidade e descrição do serviço; demais dados vêm do artefato próprio, sem extensão indevida do crédito.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F08",
+      "status": "NA",
+      "reason": "percurso didático e consulta não demonstram causa de desempenho.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F09",
+      "status": "PASS",
+      "reason": "12 é total retornado antes do corte100;4/3 contam atributos distintos coincidentes;100854/106779/106778 são identificadores, não medidas.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F10",
+      "status": "PASS",
+      "reason": "Escores4 e3 estão na mesma consulta; amostra não representa ranking completo, desempenho de modelos ou verdade técnica.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F11",
+      "status": "NA",
+      "reason": "consulta determinística local e exemplo sintético, sem inferência estatística.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "SINAPI/LLM preparados03/05; INHI expandida na tela; grupo/caderno/família e atributos concretizados; fala explica consulta/escore.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F13",
+      "status": "PASS",
+      "reason": "Torneira reconhecível e descrição explícita; INHI traduzida para instalações hidrossanitárias; caderno e grupo nomeados, sem conhecimento civil privado.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F14",
+      "status": "PASS",
+      "reason": "Representação composta agrupa proposições únicas; tela usa duas faixas e fala vários parágrafos, não publica este período longo como discurso.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F15",
+      "status": "PASS",
+      "reason": "Descrição SINAPI creditada, sem copiar figura documental; desenho/seleção são autorais e didáticos.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Entrada→classe→grupo→caderno→família→quatro pares→expansão→filtros/pontuação→amostra→seleção ilustrada reconstruíveis na tela/fala; código detalha deduplicação/ordem/corte.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F17",
+      "status": "PASS",
+      "reason": "Consulta local conferida realmente executada; seleção ainda didática, não chamada de observada.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F18",
+      "status": "PASS",
+      "reason": "Acabamento, instalação, lavatório e presença acentuados na apresentação; identificadores preservam grafia do artefato.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F19",
+      "status": "PASS",
+      "reason": "Coincidência é contagem de predicados correspondentes;4não é probabilidade; presença em12não certifica compatibilidade.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F20",
+      "status": "PASS",
+      "reason": "Ausência de trace limitada aos registros examinados; escolhas permanecem sintéticas. Filtro não exige todos os atributos conforme código, sem alegar inexistência universal de execução.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F21",
+      "status": "PASS",
+      "reason": "Descrição externa citada na mesma unidade; percurso sintético/consulta própria classificados separadamente e apoiados por evidências locais.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F22",
+      "status": "PASS",
+      "reason": "CadernoAF02/2026 p176 contém100854 e descrição; sem extrapolar para catálogo atual ou preço.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        }
+      ]
+    },
+    {
+      "unit": "P0002",
+      "criterion": "P01",
+      "status": "PASS",
+      "reason": "Separar esquema/instâncias é a função dos dois painéis.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "P0002",
+      "criterion": "P02",
+      "status": "PASS",
+      "reason": "Declarações fornecem vocabulário; duas relações concretas utilizam esse vocabulário, sem inferência oculta.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "P0002",
+      "criterion": "P03",
+      "status": "PASS",
+      "reason": "Nomenclatura preparada10 antes do exemplo11; tipos declarados antecedem relações concretas.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "P0002",
+      "criterion": "P04",
+      "status": "PASS",
+      "reason": "RepetirTORNEIRA liga exemplo anterior ao recurso;INHI evita confusão semântica relevante.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "P0002",
+      "criterion": "P05",
+      "status": "PASS",
+      "reason": "Tela opcional na construção/representação, não nova avaliação.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "P0002",
+      "criterion": "P06",
+      "status": "PASS",
+      "reason": "Herman restrito à distinção; dados de serviço creditados aCAIXA; RDF próprio comprova as relações.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "P0002",
+      "criterion": "P07",
+      "status": "PASS",
+      "reason": "Muda-se do processamento para representação, anunciado pela distinçãoTBox/ABox.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F01",
+      "status": "PASS",
+      "reason": "Terminologia externa, cinco declarações reais, dois vínculos/ três tipos, categoriaINHI e limites do desenho inventariados.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F02",
+      "status": "PASS",
+      "reason": "Esquema declara tipos; recursos concretos participam das relações; sujeito e objeto de cada seta identificados.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F03",
+      "status": "PASS",
+      "reason": "TBox/ABox definidos pelo papel; tipo ontológico distinto da categoria de catálogo; genericidade de rdf:Property preservada.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F04",
+      "status": "PASS",
+      "reason": "Serviço, TORNEIRA e SENSOR são recursos diferentes; suas classes ontológicas aparecem junto aos nós.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F05",
+      "status": "PASS",
+      "reason": "Apenas rdf:Property restringe a declaração observada; não cria axiomas de domínio/alcance nem transformaINHI em OWLclass de serviço.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F06",
+      "status": "PASS",
+      "reason": "Hermanp49 apoia separação; RDF comprova tipos e predicados exatos, não memória ou README.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F07",
+      "status": "PASS",
+      "reason": "Herman apoia nomenclatura; CAIXA apoia registro de serviço; nenhum dos dois é apresentado como autor do esquema específico.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F08",
+      "status": "NA",
+      "reason": "relações armazenadas não são alegação causal.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F09",
+      "status": "PASS",
+      "reason": "100854 é código; duas relações selecionadas não são afirmação de completude do registro.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F10",
+      "status": "PASS",
+      "reason": "Distinção entre esquema e instâncias é de representação, não superioridade empírica.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F11",
+      "status": "NA",
+      "reason": "inspeção de triplas, sem estimativa ou significância.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Definição de TBox/ABox vem da tela10 e repetida11; tipo é indicado junto de cada nó; códigos de declaração são explicados como vocabulário/esquema na fala.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F13",
+      "status": "PASS",
+      "reason": "Instância concreta100854 e objetoTORNEIRA ancoram a distinção abstrata para Computação; não se exige conhecer regras de instalação.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F14",
+      "status": "PASS",
+      "reason": "Representação linear corresponde aos dois painéis e caveat; relação armazenada não se mistura com etapa temporal.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F15",
+      "status": "PASS",
+      "reason": "Distinção parafraseada deHerman com crédito; subgrafo próprio e fonte documental do serviço identificados.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Declarações versus instâncias exemplificadas por tipos e duas triplas reais; setas explicitamente não temporais; não se insinua inferência ou validação técnica.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F17",
+      "status": "PASS",
+      "reason": "Declarações e relações estão no RDF; terminologia não transforma construção em validação automática.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F18",
+      "status": "PASS",
+      "reason": "Asserções, instâncias e domínio corretos; ServicoSinapi é identificador, não lapso de acentuação.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F19",
+      "status": "PASS",
+      "reason": "CategoriaINHI e classes ontológicas são distintas; nenhuma é métrica de êxito.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F20",
+      "status": "PASS",
+      "reason": "Axiomas não acrescentados ao desenho: limite da representação, não busca exaustiva de toda possível ontologia.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F21",
+      "status": "PASS",
+      "reason": "Definição externa temHerman; origem documental temCAIXA; relações e declarações próprias apoiadas peloRDF.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F22",
+      "status": "PASS",
+      "reason": "TutorialTrento2005 p49 e caderno2026 consultados no primário preservado; não se atribui aHerman a ontologia específica.",
+      "anchors": [
+        {
+          "ref": "F0002"
+        }
+      ]
+    },
+    {
+      "unit": "P0003",
+      "criterion": "P01",
+      "status": "PASS",
+      "reason": "Precisar implementação e rótulos é a função dos ajustes08/15.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "P0003",
+      "criterion": "P02",
+      "status": "PASS",
+      "reason": "Código fundamenta legendaSPARQL; texto de entrada fundamenta título, não se deriva resultado novo.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "P0003",
+      "criterion": "P03",
+      "status": "PASS",
+      "reason": "Grafo/LLM e roteiro geral já apresentados antes dos ajustes.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "P0003",
+      "criterion": "P04",
+      "status": "PASS",
+      "reason": "Repetir descrição no título corrige objeto da extração.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "P0003",
+      "criterion": "P05",
+      "status": "PASS",
+      "reason": "Ajustes pertencem ao método e à navegação, sem alteração da pesquisa.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "P0003",
+      "criterion": "P06",
+      "status": "PASS",
+      "reason": "Não há empréstimo externo e não se promete tempo sem ensaio.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "P0003",
+      "criterion": "P07",
+      "status": "PASS",
+      "reason": "Muda-se para rótulos de operação, sem tratar como eficácia.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F01",
+      "status": "PASS",
+      "reason": "Construção programáticaSPARQL, conservação08, título15 e opcionalidade09/11 examinados sem alegar nova execução remota.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F02",
+      "status": "PASS",
+      "reason": "Programa é sujeito de construir; título refere-se à descrição textual; telas opcionais não recebem tempo fictício.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F03",
+      "status": "PASS",
+      "reason": "SPARQL é linguagem das consultas construídas; extração nomeia transformação do texto, sem expressão vaga do objeto físico.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F04",
+      "status": "PASS",
+      "reason": "Seus nós e setas retomam diagrama08; os dois exemplos novos são09/11.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F05",
+      "status": "PASS",
+      "reason": "No backendGraphDB restringe implementação; não promete duração12min para36telas.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F06",
+      "status": "PASS",
+      "reason": "CódigoGraphDB519+ constrói query; teste preservaPipelineOverview; deck/roteiro reservam0s às duas adições.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F07",
+      "status": "NA",
+      "reason": "código próprio e rótulos de composição, sem afirmação externa.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F08",
+      "status": "NA",
+      "reason": "descrição de implementação, não efeito causal.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F09",
+      "status": "PASS",
+      "reason": "Duas telas opcionais têm0s reservados; doze minutos não é duração certificada.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F10",
+      "status": "NA",
+      "reason": "precisão de rótulo e estatuto temporal não comparam desempenho.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F11",
+      "status": "NA",
+      "reason": "não há inferência estatística ou alegação de duração observada.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "SPARQL introduzida como consultas no grafo em08/fala; backend/programa/LLM têm papéis separados.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F13",
+      "status": "PASS",
+      "reason": "Descrição é textual, já ilustrada04; extração15 mantém os mesmos quatro atributos.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F14",
+      "status": "PASS",
+      "reason": "Três ajustes e a condição opcional são metadados do escopo, separados dos dados de consulta.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F15",
+      "status": "NA",
+      "reason": "não há empréstimo de prosa externa nesta unidade.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Programa usa valores para montarSPARQL; não há geração livre de consulta peloLLM; concretização09 complementa mecanismo08 e título15.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F17",
+      "status": "PASS",
+      "reason": "Constrói descreve código atual; legenda não alega que GraphDB indisponível tenha sido consultado nesta sessão.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F18",
+      "status": "PASS",
+      "reason": "Extração/descrição têm acentos; consultasSPARQL e doze minutos têm referentes completos.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F19",
+      "status": "NA",
+      "reason": "nenhum critério experimental ou medida de desempenho introduzido.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F20",
+      "status": "PASS",
+      "reason": "Não pedir consulta aoLLM é contrato observado das funções, não alegação de ausência universal de geração de código.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F21",
+      "status": "PASS",
+      "reason": "Organização e método próprios apoiados por código/deck; não se inventa referência para rótulo.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F22",
+      "status": "NA",
+      "reason": "sem proposição externa; fontes são implementação e organização próprias.",
+      "anchors": [
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "T0001",
+      "criterion": "T01",
+      "status": "PASS",
+      "reason": "Fluxo concreto→representação que o sustenta; mesmo serviço100854.",
+      "anchors": [
+        {
+          "unit": "P0001",
+          "quote": "O serviço 100854 corresponde à torneira cromada de mesa para lavatório com sensor de presença [CAIXA, 2026]; no fluxo didático, a descrição conduz a INHI, ao grupo de aparelhos sanitários, metais, válvulas e registros, ao caderno Louças e metais e à família normalizada TORNEIRA, com opções e contexto obtidos do grafo e escolhas do LLM ilustradas; os pares são ACABAMENTO=CROMADA, INSTALACAO=MESA, TIPO=LAVATORIO e ACIONAMENTO=SENSOR DE PRESENÇA; a expansão local retorna o componente original TORNEIRA e a consulta local com caderno, componente e grupo retorna 12 candidatos, pontuados pelo número de atributos coincidentes, dos quais a tela mostra uma amostra, não o ranking completo: 100854 com 4, 106779 e 106778 com 3; os filtros estruturais não exigem coincidência de todos os atributos; a seleção 100854 é didática, não uma resposta histórica do LLM observada nos registros consultados."
+        },
+        {
+          "unit": "P0002",
+          "quote": "TBox identifica a terminologia e ABox as asserções sobre instâncias [Herman, 2005]; neste exemplo do artefato, ServicoSinapi, Componente e ValorAtributo estão declarados como owl:Class, COMPONENTE como owl:ObjectProperty e ACIONAMENTO apenas como rdf:Property; o serviço 100854 tem tipo ServicoSinapi e relações COMPONENTE com a instância TORNEIRA, do tipo Componente, e ACIONAMENTO com SENSOR DE PRESENÇA, do tipo ValorAtributo; INHI é instância de ClasseSinapi, não o tipo ontológico do serviço; o desenho abrevia os identificadores e mostra relações armazenadas, não etapas do pipeline nem axiomas adicionais de domínio ou alcance; os dados do serviço provêm do caderno consultado [CAIXA, 2026]."
+        }
+      ]
+    },
+    {
+      "unit": "T0001",
+      "criterion": "T02",
+      "status": "PASS",
+      "reason": "Não há conectivo causal indevido entre consulta e axiomatização.",
+      "anchors": [
+        {
+          "unit": "P0001",
+          "quote": "O serviço 100854 corresponde à torneira cromada de mesa para lavatório com sensor de presença [CAIXA, 2026]; no fluxo didático, a descrição conduz a INHI, ao grupo de aparelhos sanitários, metais, válvulas e registros, ao caderno Louças e metais e à família normalizada TORNEIRA, com opções e contexto obtidos do grafo e escolhas do LLM ilustradas; os pares são ACABAMENTO=CROMADA, INSTALACAO=MESA, TIPO=LAVATORIO e ACIONAMENTO=SENSOR DE PRESENÇA; a expansão local retorna o componente original TORNEIRA e a consulta local com caderno, componente e grupo retorna 12 candidatos, pontuados pelo número de atributos coincidentes, dos quais a tela mostra uma amostra, não o ranking completo: 100854 com 4, 106779 e 106778 com 3; os filtros estruturais não exigem coincidência de todos os atributos; a seleção 100854 é didática, não uma resposta histórica do LLM observada nos registros consultados."
+        },
+        {
+          "unit": "P0002",
+          "quote": "TBox identifica a terminologia e ABox as asserções sobre instâncias [Herman, 2005]; neste exemplo do artefato, ServicoSinapi, Componente e ValorAtributo estão declarados como owl:Class, COMPONENTE como owl:ObjectProperty e ACIONAMENTO apenas como rdf:Property; o serviço 100854 tem tipo ServicoSinapi e relações COMPONENTE com a instância TORNEIRA, do tipo Componente, e ACIONAMENTO com SENSOR DE PRESENÇA, do tipo ValorAtributo; INHI é instância de ClasseSinapi, não o tipo ontológico do serviço; o desenho abrevia os identificadores e mostra relações armazenadas, não etapas do pipeline nem axiomas adicionais de domínio ou alcance; os dados do serviço provêm do caderno consultado [CAIXA, 2026]."
+        }
+      ]
+    },
+    {
+      "unit": "T0001",
+      "criterion": "T03",
+      "status": "PASS",
+      "reason": "TORNEIRA passa de família consultada a instância original, com distinção explícita na fala09/11.",
+      "anchors": [
+        {
+          "unit": "P0001",
+          "quote": "O serviço 100854 corresponde à torneira cromada de mesa para lavatório com sensor de presença [CAIXA, 2026]; no fluxo didático, a descrição conduz a INHI, ao grupo de aparelhos sanitários, metais, válvulas e registros, ao caderno Louças e metais e à família normalizada TORNEIRA, com opções e contexto obtidos do grafo e escolhas do LLM ilustradas; os pares são ACABAMENTO=CROMADA, INSTALACAO=MESA, TIPO=LAVATORIO e ACIONAMENTO=SENSOR DE PRESENÇA; a expansão local retorna o componente original TORNEIRA e a consulta local com caderno, componente e grupo retorna 12 candidatos, pontuados pelo número de atributos coincidentes, dos quais a tela mostra uma amostra, não o ranking completo: 100854 com 4, 106779 e 106778 com 3; os filtros estruturais não exigem coincidência de todos os atributos; a seleção 100854 é didática, não uma resposta histórica do LLM observada nos registros consultados."
+        },
+        {
+          "unit": "P0002",
+          "quote": "TBox identifica a terminologia e ABox as asserções sobre instâncias [Herman, 2005]; neste exemplo do artefato, ServicoSinapi, Componente e ValorAtributo estão declarados como owl:Class, COMPONENTE como owl:ObjectProperty e ACIONAMENTO apenas como rdf:Property; o serviço 100854 tem tipo ServicoSinapi e relações COMPONENTE com a instância TORNEIRA, do tipo Componente, e ACIONAMENTO com SENSOR DE PRESENÇA, do tipo ValorAtributo; INHI é instância de ClasseSinapi, não o tipo ontológico do serviço; o desenho abrevia os identificadores e mostra relações armazenadas, não etapas do pipeline nem axiomas adicionais de domínio ou alcance; os dados do serviço provêm do caderno consultado [CAIXA, 2026]."
+        }
+      ]
+    },
+    {
+      "unit": "T0001",
+      "criterion": "T04",
+      "status": "PASS",
+      "reason": "Status didático doLLM não transforma relaçõesRDF em inferências.",
+      "anchors": [
+        {
+          "unit": "P0001",
+          "quote": "O serviço 100854 corresponde à torneira cromada de mesa para lavatório com sensor de presença [CAIXA, 2026]; no fluxo didático, a descrição conduz a INHI, ao grupo de aparelhos sanitários, metais, válvulas e registros, ao caderno Louças e metais e à família normalizada TORNEIRA, com opções e contexto obtidos do grafo e escolhas do LLM ilustradas; os pares são ACABAMENTO=CROMADA, INSTALACAO=MESA, TIPO=LAVATORIO e ACIONAMENTO=SENSOR DE PRESENÇA; a expansão local retorna o componente original TORNEIRA e a consulta local com caderno, componente e grupo retorna 12 candidatos, pontuados pelo número de atributos coincidentes, dos quais a tela mostra uma amostra, não o ranking completo: 100854 com 4, 106779 e 106778 com 3; os filtros estruturais não exigem coincidência de todos os atributos; a seleção 100854 é didática, não uma resposta histórica do LLM observada nos registros consultados."
+        },
+        {
+          "unit": "P0002",
+          "quote": "TBox identifica a terminologia e ABox as asserções sobre instâncias [Herman, 2005]; neste exemplo do artefato, ServicoSinapi, Componente e ValorAtributo estão declarados como owl:Class, COMPONENTE como owl:ObjectProperty e ACIONAMENTO apenas como rdf:Property; o serviço 100854 tem tipo ServicoSinapi e relações COMPONENTE com a instância TORNEIRA, do tipo Componente, e ACIONAMENTO com SENSOR DE PRESENÇA, do tipo ValorAtributo; INHI é instância de ClasseSinapi, não o tipo ontológico do serviço; o desenho abrevia os identificadores e mostra relações armazenadas, não etapas do pipeline nem axiomas adicionais de domínio ou alcance; os dados do serviço provêm do caderno consultado [CAIXA, 2026]."
+        }
+      ]
+    },
+    {
+      "unit": "T0001",
+      "criterion": "T05",
+      "status": "PASS",
+      "reason": "Nova11 exemplifica10; fronteira09→10→11 funciona como aprofundamento opcional.",
+      "anchors": [
+        {
+          "unit": "P0001",
+          "quote": "O serviço 100854 corresponde à torneira cromada de mesa para lavatório com sensor de presença [CAIXA, 2026]; no fluxo didático, a descrição conduz a INHI, ao grupo de aparelhos sanitários, metais, válvulas e registros, ao caderno Louças e metais e à família normalizada TORNEIRA, com opções e contexto obtidos do grafo e escolhas do LLM ilustradas; os pares são ACABAMENTO=CROMADA, INSTALACAO=MESA, TIPO=LAVATORIO e ACIONAMENTO=SENSOR DE PRESENÇA; a expansão local retorna o componente original TORNEIRA e a consulta local com caderno, componente e grupo retorna 12 candidatos, pontuados pelo número de atributos coincidentes, dos quais a tela mostra uma amostra, não o ranking completo: 100854 com 4, 106779 e 106778 com 3; os filtros estruturais não exigem coincidência de todos os atributos; a seleção 100854 é didática, não uma resposta histórica do LLM observada nos registros consultados."
+        },
+        {
+          "unit": "P0002",
+          "quote": "TBox identifica a terminologia e ABox as asserções sobre instâncias [Herman, 2005]; neste exemplo do artefato, ServicoSinapi, Componente e ValorAtributo estão declarados como owl:Class, COMPONENTE como owl:ObjectProperty e ACIONAMENTO apenas como rdf:Property; o serviço 100854 tem tipo ServicoSinapi e relações COMPONENTE com a instância TORNEIRA, do tipo Componente, e ACIONAMENTO com SENSOR DE PRESENÇA, do tipo ValorAtributo; INHI é instância de ClasseSinapi, não o tipo ontológico do serviço; o desenho abrevia os identificadores e mostra relações armazenadas, não etapas do pipeline nem axiomas adicionais de domínio ou alcance; os dados do serviço provêm do caderno consultado [CAIXA, 2026]."
+        }
+      ]
+    },
+    {
+      "unit": "T0002",
+      "criterion": "T01",
+      "status": "PASS",
+      "reason": "Esquema/instâncias→uso por consulta; ligação declarada e operacional.",
+      "anchors": [
+        {
+          "unit": "P0002",
+          "quote": "TBox identifica a terminologia e ABox as asserções sobre instâncias [Herman, 2005]; neste exemplo do artefato, ServicoSinapi, Componente e ValorAtributo estão declarados como owl:Class, COMPONENTE como owl:ObjectProperty e ACIONAMENTO apenas como rdf:Property; o serviço 100854 tem tipo ServicoSinapi e relações COMPONENTE com a instância TORNEIRA, do tipo Componente, e ACIONAMENTO com SENSOR DE PRESENÇA, do tipo ValorAtributo; INHI é instância de ClasseSinapi, não o tipo ontológico do serviço; o desenho abrevia os identificadores e mostra relações armazenadas, não etapas do pipeline nem axiomas adicionais de domínio ou alcance; os dados do serviço provêm do caderno consultado [CAIXA, 2026]."
+        },
+        {
+          "unit": "P0003",
+          "quote": "No backend GraphDB, o programa constrói consultas SPARQL com os valores selecionados para expandir componentes e recuperar candidatos, em vez de pedir ao LLM que escreva as consultas; a menção acrescentada à legenda do diagrama geral preserva seus nós e setas; o título Extração de atributos da descrição nomeia o texto de entrada, e não o objeto físico; os dois exemplos novos são telas opcionais sem reserva de fala, não uma promessa de apresentação em doze minutos."
+        }
+      ]
+    },
+    {
+      "unit": "T0002",
+      "criterion": "T02",
+      "status": "PASS",
+      "reason": "Em vez de contrasta autoria daquery, não resultados científicos.",
+      "anchors": [
+        {
+          "unit": "P0002",
+          "quote": "TBox identifica a terminologia e ABox as asserções sobre instâncias [Herman, 2005]; neste exemplo do artefato, ServicoSinapi, Componente e ValorAtributo estão declarados como owl:Class, COMPONENTE como owl:ObjectProperty e ACIONAMENTO apenas como rdf:Property; o serviço 100854 tem tipo ServicoSinapi e relações COMPONENTE com a instância TORNEIRA, do tipo Componente, e ACIONAMENTO com SENSOR DE PRESENÇA, do tipo ValorAtributo; INHI é instância de ClasseSinapi, não o tipo ontológico do serviço; o desenho abrevia os identificadores e mostra relações armazenadas, não etapas do pipeline nem axiomas adicionais de domínio ou alcance; os dados do serviço provêm do caderno consultado [CAIXA, 2026]."
+        },
+        {
+          "unit": "P0003",
+          "quote": "No backend GraphDB, o programa constrói consultas SPARQL com os valores selecionados para expandir componentes e recuperar candidatos, em vez de pedir ao LLM que escreva as consultas; a menção acrescentada à legenda do diagrama geral preserva seus nós e setas; o título Extração de atributos da descrição nomeia o texto de entrada, e não o objeto físico; os dois exemplos novos são telas opcionais sem reserva de fala, não uma promessa de apresentação em doze minutos."
+        }
+      ]
+    },
+    {
+      "unit": "T0002",
+      "criterion": "T03",
+      "status": "PASS",
+      "reason": "Grafo e serviço mantêm identidade; SPARQL é operação do programa sobre representação.",
+      "anchors": [
+        {
+          "unit": "P0002",
+          "quote": "TBox identifica a terminologia e ABox as asserções sobre instâncias [Herman, 2005]; neste exemplo do artefato, ServicoSinapi, Componente e ValorAtributo estão declarados como owl:Class, COMPONENTE como owl:ObjectProperty e ACIONAMENTO apenas como rdf:Property; o serviço 100854 tem tipo ServicoSinapi e relações COMPONENTE com a instância TORNEIRA, do tipo Componente, e ACIONAMENTO com SENSOR DE PRESENÇA, do tipo ValorAtributo; INHI é instância de ClasseSinapi, não o tipo ontológico do serviço; o desenho abrevia os identificadores e mostra relações armazenadas, não etapas do pipeline nem axiomas adicionais de domínio ou alcance; os dados do serviço provêm do caderno consultado [CAIXA, 2026]."
+        },
+        {
+          "unit": "P0003",
+          "quote": "No backend GraphDB, o programa constrói consultas SPARQL com os valores selecionados para expandir componentes e recuperar candidatos, em vez de pedir ao LLM que escreva as consultas; a menção acrescentada à legenda do diagrama geral preserva seus nós e setas; o título Extração de atributos da descrição nomeia o texto de entrada, e não o objeto físico; os dois exemplos novos são telas opcionais sem reserva de fala, não uma promessa de apresentação em doze minutos."
+        }
+      ]
+    },
+    {
+      "unit": "T0002",
+      "criterion": "T04",
+      "status": "PASS",
+      "reason": "Sem transformar consulta local em execução remota ou duração garantida.",
+      "anchors": [
+        {
+          "unit": "P0002",
+          "quote": "TBox identifica a terminologia e ABox as asserções sobre instâncias [Herman, 2005]; neste exemplo do artefato, ServicoSinapi, Componente e ValorAtributo estão declarados como owl:Class, COMPONENTE como owl:ObjectProperty e ACIONAMENTO apenas como rdf:Property; o serviço 100854 tem tipo ServicoSinapi e relações COMPONENTE com a instância TORNEIRA, do tipo Componente, e ACIONAMENTO com SENSOR DE PRESENÇA, do tipo ValorAtributo; INHI é instância de ClasseSinapi, não o tipo ontológico do serviço; o desenho abrevia os identificadores e mostra relações armazenadas, não etapas do pipeline nem axiomas adicionais de domínio ou alcance; os dados do serviço provêm do caderno consultado [CAIXA, 2026]."
+        },
+        {
+          "unit": "P0003",
+          "quote": "No backend GraphDB, o programa constrói consultas SPARQL com os valores selecionados para expandir componentes e recuperar candidatos, em vez de pedir ao LLM que escreva as consultas; a menção acrescentada à legenda do diagrama geral preserva seus nós e setas; o título Extração de atributos da descrição nomeia o texto de entrada, e não o objeto físico; os dois exemplos novos são telas opcionais sem reserva de fala, não uma promessa de apresentação em doze minutos."
+        }
+      ]
+    },
+    {
+      "unit": "T0002",
+      "criterion": "T05",
+      "status": "PASS",
+      "reason": "Resumo dos ajustes08/15 mantém o foco nos mesmos mecanismos; tela12retoma documentação.",
+      "anchors": [
+        {
+          "unit": "P0002",
+          "quote": "TBox identifica a terminologia e ABox as asserções sobre instâncias [Herman, 2005]; neste exemplo do artefato, ServicoSinapi, Componente e ValorAtributo estão declarados como owl:Class, COMPONENTE como owl:ObjectProperty e ACIONAMENTO apenas como rdf:Property; o serviço 100854 tem tipo ServicoSinapi e relações COMPONENTE com a instância TORNEIRA, do tipo Componente, e ACIONAMENTO com SENSOR DE PRESENÇA, do tipo ValorAtributo; INHI é instância de ClasseSinapi, não o tipo ontológico do serviço; o desenho abrevia os identificadores e mostra relações armazenadas, não etapas do pipeline nem axiomas adicionais de domínio ou alcance; os dados do serviço provêm do caderno consultado [CAIXA, 2026]."
+        },
+        {
+          "unit": "P0003",
+          "quote": "No backend GraphDB, o programa constrói consultas SPARQL com os valores selecionados para expandir componentes e recuperar candidatos, em vez de pedir ao LLM que escreva as consultas; a menção acrescentada à legenda do diagrama geral preserva seus nós e setas; o título Extração de atributos da descrição nomeia o texto de entrada, e não o objeto físico; os dois exemplos novos são telas opcionais sem reserva de fala, não uma promessa de apresentação em doze minutos."
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D01",
+      "status": "NA",
+      "reason": "fragmento de exemplos e rótulos; não se certificam título do artigo, resumo ou conclusão.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D02",
+      "status": "PASS",
+      "reason": "INHI,100854,TORNEIRA e quatro pares iguais emJSON/tela/fala; três exemplos amostrais conferidos na consulta; numeração09/10/11/15/18 atualizada.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D03",
+      "status": "NA",
+      "reason": "não declara nova contribuição científica; exemplos esclarecem a proposta existente.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D04",
+      "status": "PASS",
+      "reason": "Ilustração previamente autorizada reutilizada; desenho do fluxo/subgrafo autoral, dadosCAIXA e distinçãoHerman creditados; sem novos dados pessoais.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D05",
+      "status": "PASS",
+      "reason": "Consulta local distinguida de execução doLLM; falta de histórico não escondida e pontuação não vendida como correção integral.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D06",
+      "status": "PASS",
+      "reason": "KGsnapshot identificado; código local eGraphDB inspecionados, consulta local repetida; endpoint remoto indisponível, sem prometer reprodução doLLM.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D07",
+      "status": "PASS",
+      "reason": "CAIXA2026 eHerman2005 reconciliados com fontes primárias preservadas e bibliografia; não há referência nova inventada.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D08",
+      "status": "PASS",
+      "reason": "SomenteENIAC e material autorizado; completa, dissertação e resultados não editados. Microajuste18 é exceção explicitamente pedida.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D09",
+      "status": "PASS",
+      "reason": "Leitor deComputação acompanha descrição, opções, quatro pares, coincidências e seleção didática; esquema/instâncias concretos e domínio expandido na tela.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D10",
+      "status": "PASS",
+      "reason": "Dez unidades/113 critérios representam três grupos únicos; todos os rótulos/arestas/créditos e falas correspondentes09/11/08/15 examinados, não aprovação integral do roteiro.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D11",
+      "status": "PASS",
+      "reason": "Cabeçalhos e metadados primários, entradaCAIXAAF02/2026 eHermanTrento2005 conferidos; créditos visíveis e referências preservadas.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D12",
+      "status": "PASS",
+      "reason": "Contrato, representação, exame inicial, consulta acessível, confronto e revisão final documentados em seis checkpoints; nenhum arquivo necessário delegado ao usuário.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D13",
+      "status": "PASS",
+      "reason": "CAIXAé fonte primária adequada ao registro de serviço;Hermané suporte pedagógico localizado à nomenclatura. Esquema e procedimento têm fonte própria, sem alegação ampla de consenso.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "G0001",
+      "criterion": "G01",
+      "status": "PASS",
+      "reason": "Fluxo didático e representação real são complementares e separados; ajustesSPARQL/título não mudam mecanismo.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "G0001",
+      "criterion": "G02",
+      "status": "PASS",
+      "reason": "Diagrama08 e antiga ontologia09 preservados; acréscimos opcionais autorizados, título antigo13precisado e antiga16apenas+20px. Sem novos resultados.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    },
+    {
+      "unit": "G0001",
+      "criterion": "G03",
+      "status": "PASS",
+      "reason": "08prepara09;10prepara11;12retoma documentação e15retoma atributos. Falas foram adaptadas nessas fronteiras e numeração seguinte sincronizada.",
+      "anchors": [
+        {
+          "ref": "F0001"
+        },
+        {
+          "ref": "F0002"
+        },
+        {
+          "ref": "F0003"
+        }
+      ]
+    }
+  ],
+  "risk_reviews": [
+    {
+      "id": "R0001",
+      "status": "PASS",
+      "reason": "Todos em não exigir todos os atributos nega filtro conjuntivo, conforme search_services; não é universal empírico.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "os filtros estruturais não exigem coincidência de todos os atributos"
+        },
+        {
+          "source": "LOCAL",
+          "quote": "score = len(matched)",
+          "locator": "search_services, filtros e pontuação; ordenação final por escore/código/descrição"
+        }
+      ]
+    }
+  ],
+  "profile_overrides": {
+    "audience": "Pesquisadores de Ciência da Computação no ENIAC, sem domínio pressuposto de Engenharia Civil",
+    "reader_context": {
+      "assumed_knowledge": [
+        "Fundamentos de Ciência da Computação"
+      ],
+      "not_assumed": [
+        "Engenharia Civil",
+        "Orçamentação de obras",
+        "SINAPI e seus catálogos e cadernos técnicos"
+      ],
+      "explanation_policy": "Definir os conceitos da construção civil antes de depender deles; explicar objeto, função, relações e consequência para a pesquisa. Não tratar familiaridade com Computação como domínio automático de toda técnica especializada."
+    }
+  },
+  "references": [
+    {
+      "id": "PONTE_CAIXA2026",
+      "citation_key": "CAIXA, 2026",
+      "identity": {
+        "title": "louças e metais",
+        "author": "CAIXA",
+        "year": "2026",
+        "identifier": "AF_02/2026"
+      },
+      "entry": {
+        "source": "DELTA_BIB",
+        "quote": "CAIXA ECONÔMICA FEDERAL. [SINAPI: caderno técnico de composições — louças e metais](https://www.caixa.gov.br/sinapi). AF_02/2026; atualização das composições consultadas: 2 mar. 2026. Versão local consultada: p.176, 230 e 256; árvore da composição 100854."
+      },
+      "verification": {
+        "status": "PASS",
+        "reason": "Capa e p176 do original autorizado e extração preservada reconferidas: Louças e metais, CAIXA, AF_02/2026, serviço100854 e descrição com sensor; entrada bibliográfica do roteiro-mestre coincide. Uso da versão local, não atualização online.",
+        "anchor": {
+          "source": "PONTE_CAIXA_META",
+          "quote": "Original local: src/sinapi_extract_taxonomy_deprecated/cadernos_tecnicos/pdfs/SINAPI-CT-LOUCAS-E-METAIS.pdf\n\nOCR da capa, sem correções:\nCAIXA\n\nSINAPI\n\nSISTEMA NACIONAL DE PESQUISA DE\nCUSTOS E INDICES DA CONSTRUGAO CIVIL\n\nCADERNO TECNICO DE COMPOSIGOES\nLOUGAS E METAIS\n\nAferido em: 02/2026\nUltima Atualizagéo: 02/2026\n\f\nTexto nativo da mesma capa:\nSINAPI\nSISTEMA NACIONAL DE PESQUISA DE\nCUSTOS E ÍNDICES DA CONSTRUÇÃO CIVIL\n\nCADERNO TÉCNICO DE COMPOSIÇÕES\nLOUÇAS E METAIS\n\nAferido em: 02/2026\nÚltima Atualização: 02/2026\n\n\f\nCabeçalho nativo da composição consultada, p.176:\nCADERNO TÉCNICO DE COMPOSIÇÕES SINAPI\nCódigo\n\nDescrição Composição\n\nUnid.\n\n100854\n\nTORNEIRA CROMADA DE MESA PARA LAVATÓRIO COM SENSOR DE UN\nPRESENÇA. AF_02/2026\n\nMacroclasse.classe.grupo\n\nVigência\n\nAtualização\n\nSituação\n\n02.INHI.ASLM.057/01\n\n01/2020\n\n02/03/2026\n\nATIVO\n\n1. ÁRVORE DE FATORES\n\n2. ITENS DA COMPOSIÇÃO\nTIPO\n"
+        }
+      },
+      "publication_status": {
+        "status": "PASS",
+        "state": "corrected",
+        "reason": "Histórico local de revisão02/2026 e atualização das composições02/03/2026 examinados. Trata-se dessa versão fornecida, não alegação de catálogo vigente ou de permanência dos preços.",
+        "anchor": {
+          "source": "PONTE_CAIXA",
+          "quote": "HISTÓRICO DE REVISÕES\nData\n\nRevisão\n\n01/2020\n\n- Inclusão de composições para os seguintes serviços: vaso sanitário infantil, vaso sanitário\npara pessoa com deficiência, assentos sanitários, torneira monocomando, torneira com\nsensor de presença, acabamentos para registro, mictórios, chuveiros, mão francesa, barras\nde apoio para PCD, puxador de porta para PCD e banco articulado.\n\n02/2020\n\n- Inclusão de informações nos critérios de aferição das composições.\n\n04/2023\n\n- Revisão do texto de introdução do grupo de composições;\n- Descontinuidade da composição de código 100855, uma vez que o insumo principal\nestava inadequado;\n- Inclusão de texto no item 8 - Informações Complementares da composição de código\n95545;\n- Substituição das árvores de fatores das composições de códigos 86889, 86893, 86895 e\n86899.\n\n03/2025\n\nSubstituição da menção dos insumos 38605 e 38633 pelos insumos 45333 e 45334 no\ncampo \"CRITÉRIOS DE AFERIÇÃO\" nas composições 86889, 86893, 86895 e 86899.\n\n02/2026\n\n- Revisão dos coeficientes de produtividade de mão de obra e consumo de materiais das\ncomposições aferidas em ciclos anteriores.\n- Inclusões de novas referências para os serviços de cabide metálico; dispenser para toalha,\npapelo higiênico, sabonete líquido; prateleira de vidro; barra de apoio; bacia sanitária com\ncaixa acoplada para PCD; pia de aço inox com cuba; cuba de embutir redonda em louça\nbranca; ducha higiênica em metal cromado; lavatório louça branca com coluna suspensa;\nmictório coletivo em aço inoxidável; tanque em aço inoxidável; torneira cromada com\nalavanca para lavatório PCD; toneira cormada com fechamento automático para\nlavatório; bancada de granito cinza polido para lavatório.\n- Desativações das composições 95470 e 95472 para substituição por equivalentes\naferidas atualizadas.\n\nLOUÇAS E METAIS\n\n2\n\n\f\n\n"
+        }
+      },
+      "consulted_sources": [
+        "PONTE_CAIXA"
+      ]
+    },
+    {
+      "id": "DELTA_HERMAN2005",
+      "citation_key": "Herman, 2005",
+      "identity": {
+        "title": "Tutorial on Semantic Web Technologies",
+        "author": "Herman",
+        "year": "2005",
+        "identifier": "Trento"
+      },
+      "entry": {
+        "source": "DELTA_BIB",
+        "quote": "HERMAN, Ivan. [Tutorial on Semantic Web Technologies](https://www.w3.org/2005/Talks/1214-Trento-IH/Overview.pdf). W3C, Trento, 14 dez. 2005. Página 49 do PDF: distinção TBox/ABox."
+      },
+      "verification": {
+        "status": "PASS",
+        "reason": "Cabeçalhos originais do tutorial local reconferidos: Ivan Herman/W3C, Trento14/12/2005, título e p49; paráfrase limitada à separação terminologia/asserções, não axiomatização completa.",
+        "anchor": {
+          "source": "DELTA_HERMANMETA",
+          "quote": "Tutorial on Semantic Web Technologies\n         Trento, Italy, on the 14th December, 2005\n\n\nSemantic Web Tutorail                                Ivan Herman, W3C\n\f         Tutorial on Semantic Web Technologies\n         Slides of the tutorial given in Trento, Italy, on the 14th of December, 2005, as part of the 2nd\n         Italian Semantic Web Workshop on Semantic Web Applications and Perspectives\n         (SWAP2005), held at the University of Trento on the 14-15-16 December, 2005.\n\n         These slides are in XHTML. A printable version in PDF is also available.\n\n\n\n\nSemantic Web Tutorail                                                                                       Ivan Herman, W3C"
+        }
+      },
+      "publication_status": {
+        "status": "PASS",
+        "state": "checked_no_notice",
+        "reason": "Consultado tutorial histórico2005, páginas de identidade e49: sem aviso relativo à nomenclatura citada nessas páginas. Uso pedagógico restrito, não norma ou revisão por pares; não se garante ausência global de correções.",
+        "anchor": {
+          "source": "DELTA_HERMANMETA",
+          "quote": "Trento, Italy, on the 14th December, 2005"
+        }
+      },
+      "consulted_sources": [
+        "DELTA_HERMAN"
+      ]
+    }
+  ],
+  "source_requests": [],
+  "workflow": {
+    "steps": [
+      {
+        "id": "contract",
+        "status": "DONE",
+        "reason": "Público ENIAC, escopo de proposições únicas e fontes permitidas/exclusões fixados; exemplos opcionais, sem ampliar resultados.",
+        "anchors": [
+          {
+            "ref": "F0001"
+          },
+          {
+            "ref": "F0002"
+          },
+          {
+            "ref": "F0003"
+          },
+          {
+            "source": "PONTE_CAIXA",
+            "quote": "TORNEIRA CROMADA DE MESA PARA LAVATÓRIO COM SENSOR DE UN\nPRESENÇA. AF_02/2026",
+            "locator": "p176, serviço100854; UN é coluna de unidade, não parte da descrição"
+          },
+          {
+            "source": "DELTA_HERMAN",
+            "quote": "“Terminological\n                 axioms”, “Terminological box”, “TBox”; and “Assertions”, “Assertion box”, “ABox”",
+            "locator": "p49, Schema Example in RDF/XML"
+          },
+          {
+            "source": "LOCAL",
+            "quote": "score = len(matched)",
+            "locator": "search_services, filtros e pontuação; ordenação final por escore/código/descrição"
+          },
+          {
+            "source": "GRAPHDB",
+            "quote": "self.last_sparql_query = query.strip()",
+            "locator": "search_services, query construída pelo programa; expansão em original_components_for_normalized"
+          }
+        ],
+        "basis_sha256": "f439e6655b6ac103ffb1bce184ee66b33c0aff5c41dbf49e3cd932eb7b183697",
+        "recorded_at": "2026-10-19T17:20:18.666623+00:00",
+        "reviewer": "Codex/root"
+      },
+      {
+        "id": "draft",
+        "status": "DONE",
+        "reason": "Representação atual de dez unidades comparada às telas09/11, legenda08, título15 e falas; escolhas didáticas explicitadas.",
+        "anchors": [
+          {
+            "ref": "F0001"
+          },
+          {
+            "ref": "F0002"
+          },
+          {
+            "ref": "F0003"
+          },
+          {
+            "source": "PONTE_CAIXA",
+            "quote": "TORNEIRA CROMADA DE MESA PARA LAVATÓRIO COM SENSOR DE UN\nPRESENÇA. AF_02/2026",
+            "locator": "p176, serviço100854; UN é coluna de unidade, não parte da descrição"
+          },
+          {
+            "source": "DELTA_HERMAN",
+            "quote": "“Terminological\n                 axioms”, “Terminological box”, “TBox”; and “Assertions”, “Assertion box”, “ABox”",
+            "locator": "p49, Schema Example in RDF/XML"
+          },
+          {
+            "source": "LOCAL",
+            "quote": "score = len(matched)",
+            "locator": "search_services, filtros e pontuação; ordenação final por escore/código/descrição"
+          },
+          {
+            "source": "GRAPHDB",
+            "quote": "self.last_sparql_query = query.strip()",
+            "locator": "search_services, query construída pelo programa; expansão em original_components_for_normalized"
+          }
+        ],
+        "basis_sha256": "f439e6655b6ac103ffb1bce184ee66b33c0aff5c41dbf49e3cd932eb7b183697",
+        "recorded_at": "2026-10-19T17:20:18.807111+00:00",
+        "reviewer": "Codex/root"
+      },
+      {
+        "id": "initial_review",
+        "status": "DONE",
+        "reason": "113 julgamentos e autoria reconferidos após correção das duas âncoras Turtle: só quebras de linha foram reconciliadas; conteúdo e classificação inalterados.",
+        "anchors": [
+          {
+            "ref": "F0001"
+          },
+          {
+            "ref": "F0002"
+          },
+          {
+            "ref": "F0003"
+          },
+          {
+            "source": "PONTE_CAIXA",
+            "quote": "TORNEIRA CROMADA DE MESA PARA LAVATÓRIO COM SENSOR DE UN\nPRESENÇA. AF_02/2026",
+            "locator": "p176, serviço100854; UN é coluna de unidade, não parte da descrição"
+          },
+          {
+            "source": "DELTA_HERMAN",
+            "quote": "“Terminological\n                 axioms”, “Terminological box”, “TBox”; and “Assertions”, “Assertion box”, “ABox”",
+            "locator": "p49, Schema Example in RDF/XML"
+          },
+          {
+            "source": "LOCAL",
+            "quote": "score = len(matched)",
+            "locator": "search_services, filtros e pontuação; ordenação final por escore/código/descrição"
+          },
+          {
+            "source": "GRAPHDB",
+            "quote": "self.last_sparql_query = query.strip()",
+            "locator": "search_services, query construída pelo programa; expansão em original_components_for_normalized"
+          }
+        ],
+        "basis_sha256": "503062a2c54bd2b6845f27d893899a1539e3eacf3971727b8377079e32c10954",
+        "recorded_at": "2026-10-19T17:21:18.245030+00:00",
+        "reviewer": "Codex/root"
+      },
+      {
+        "id": "source_search",
+        "status": "DONE",
+        "reason": "Fila atual reconferida: fontes necessárias acessíveis e consultadas, sem solicitação ao usuário; CAIXA/Herman têm identidade primária preservada.",
+        "anchors": [
+          {
+            "ref": "F0001"
+          },
+          {
+            "ref": "F0002"
+          },
+          {
+            "ref": "F0003"
+          },
+          {
+            "source": "PONTE_CAIXA",
+            "quote": "TORNEIRA CROMADA DE MESA PARA LAVATÓRIO COM SENSOR DE UN\nPRESENÇA. AF_02/2026",
+            "locator": "p176, serviço100854; UN é coluna de unidade, não parte da descrição"
+          },
+          {
+            "source": "DELTA_HERMAN",
+            "quote": "“Terminological\n                 axioms”, “Terminological box”, “TBox”; and “Assertions”, “Assertion box”, “ABox”",
+            "locator": "p49, Schema Example in RDF/XML"
+          },
+          {
+            "source": "LOCAL",
+            "quote": "score = len(matched)",
+            "locator": "search_services, filtros e pontuação; ordenação final por escore/código/descrição"
+          },
+          {
+            "source": "GRAPHDB",
+            "quote": "self.last_sparql_query = query.strip()",
+            "locator": "search_services, query construída pelo programa; expansão em original_components_for_normalized"
+          }
+        ],
+        "basis_sha256": "19d02d78f40dbc0c7606d66eb3ddb80879da7c3f661cf5e9b34f6013502238a2",
+        "recorded_at": "2026-10-19T17:21:18.377996+00:00",
+        "reviewer": "Codex/root"
+      },
+      {
+        "id": "source_validation",
+        "status": "DONE",
+        "reason": "Confrontados CAIXA176, Herman49, RDF e código; consulta local repetida confirma12/4; âncoras literais e limites de execução reconferidos.",
+        "anchors": [
+          {
+            "ref": "F0001"
+          },
+          {
+            "ref": "F0002"
+          },
+          {
+            "ref": "F0003"
+          },
+          {
+            "source": "PONTE_CAIXA",
+            "quote": "TORNEIRA CROMADA DE MESA PARA LAVATÓRIO COM SENSOR DE UN\nPRESENÇA. AF_02/2026",
+            "locator": "p176, serviço100854; UN é coluna de unidade, não parte da descrição"
+          },
+          {
+            "source": "DELTA_HERMAN",
+            "quote": "“Terminological\n                 axioms”, “Terminological box”, “TBox”; and “Assertions”, “Assertion box”, “ABox”",
+            "locator": "p49, Schema Example in RDF/XML"
+          },
+          {
+            "source": "LOCAL",
+            "quote": "score = len(matched)",
+            "locator": "search_services, filtros e pontuação; ordenação final por escore/código/descrição"
+          },
+          {
+            "source": "GRAPHDB",
+            "quote": "self.last_sparql_query = query.strip()",
+            "locator": "search_services, query construída pelo programa; expansão em original_components_for_normalized"
+          }
+        ],
+        "basis_sha256": "19d02d78f40dbc0c7606d66eb3ddb80879da7c3f661cf5e9b34f6013502238a2",
+        "recorded_at": "2026-10-19T17:21:18.501937+00:00",
+        "reviewer": "Codex/root"
+      },
+      {
+        "id": "final_review",
+        "status": "DONE",
+        "reason": "Proposições, conexões, atores, amostra e tipos revistos no delta; escolhas didáticas distintas da consulta local. Sem fonte ou critério pendente.",
+        "anchors": [
+          {
+            "ref": "F0001"
+          },
+          {
+            "ref": "F0002"
+          },
+          {
+            "ref": "F0003"
+          },
+          {
+            "source": "PONTE_CAIXA",
+            "quote": "TORNEIRA CROMADA DE MESA PARA LAVATÓRIO COM SENSOR DE UN\nPRESENÇA. AF_02/2026",
+            "locator": "p176, serviço100854; UN é coluna de unidade, não parte da descrição"
+          },
+          {
+            "source": "DELTA_HERMAN",
+            "quote": "“Terminological\n                 axioms”, “Terminological box”, “TBox”; and “Assertions”, “Assertion box”, “ABox”",
+            "locator": "p49, Schema Example in RDF/XML"
+          },
+          {
+            "source": "LOCAL",
+            "quote": "score = len(matched)",
+            "locator": "search_services, filtros e pontuação; ordenação final por escore/código/descrição"
+          },
+          {
+            "source": "GRAPHDB",
+            "quote": "self.last_sparql_query = query.strip()",
+            "locator": "search_services, query construída pelo programa; expansão em original_components_for_normalized"
+          }
+        ],
+        "basis_sha256": "d9f5944058641b2486038c6b464f3e0cee61899f23b466578fd2f640c554b8ed",
+        "recorded_at": "2026-10-19T17:21:18.624992+00:00",
+        "reviewer": "Codex/root"
+      }
+    ],
+    "history": [],
+    "reconciliation": null
+  },
+  "attribution_reviews": [
+    {
+      "unit": "F0001",
+      "unit_sha256": "358184c3175060457a2000c2619ff6650e4037acb5c2a6aff6ece44cff177175",
+      "status": "PASS",
+      "reason": "Descrição externa separada das escolhas ilustradas e da consulta determinística efetivamente conferida; seleção não é observação do modelo.",
+      "claims": [
+        {
+          "id": "TF-DESC",
+          "start": 0,
+          "end": 107,
+          "quote": "O serviço 100854 corresponde à torneira cromada de mesa para lavatório com sensor de presença [CAIXA, 2026]",
+          "origin": "external",
+          "mode": "paraphrase",
+          "status": "PASS",
+          "reason": "Paráfrase delimitada ao conteúdo primário consultado e citação nesta unidade.",
+          "support": [
+            {
+              "source": "PONTE_CAIXA",
+              "quote": "TORNEIRA CROMADA DE MESA PARA LAVATÓRIO COM SENSOR DE UN\nPRESENÇA. AF_02/2026",
+              "locator": "p176, serviço100854; UN é coluna de unidade, não parte da descrição"
+            }
+          ],
+          "citations": [
+            {
+              "reference": "PONTE_CAIXA2026",
+              "quote": "[CAIXA, 2026]"
+            }
+          ]
+        },
+        {
+          "id": "TF-STEPS",
+          "start": 107,
+          "end": 446,
+          "quote": "; no fluxo didático, a descrição conduz a INHI, ao grupo de aparelhos sanitários, metais, válvulas e registros, ao caderno Louças e metais e à família normalizada TORNEIRA, com opções e contexto obtidos do grafo e escolhas do LLM ilustradas; os pares são ACABAMENTO=CROMADA, INSTALACAO=MESA, TIPO=LAVATORIO e ACIONAMENTO=SENSOR DE PRESENÇA",
+          "origin": "synthetic_example",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Escolhas do LLM explicitamente didáticas, com valores verificados no RDF; não é observação de execução.",
+          "support": [
+            {
+              "source": "VALUES",
+              "quote": "\"candidate_count_before_cut\": 12",
+              "locator": "Resultado da conferência local, repetida nesta rodada; lista amostral não representa top3"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "TF-QUERY",
+          "start": 446,
+          "end": 793,
+          "quote": "; a expansão local retorna o componente original TORNEIRA e a consulta local com caderno, componente e grupo retorna 12 candidatos, pontuados pelo número de atributos coincidentes, dos quais a tela mostra uma amostra, não o ranking completo: 100854 com 4, 106779 e 106778 com 3; os filtros estruturais não exigem coincidência de todos os atributos",
+          "origin": "own_result",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Afirmação do artefato próprio confrontada com RDF, código ou composição atual, sem atribuir validação semântica ao escore.",
+          "support": [
+            {
+              "source": "LOCAL",
+              "quote": "score = len(matched)",
+              "locator": "search_services, filtros e pontuação; ordenação final por escore/código/descrição"
+            },
+            {
+              "source": "VALUES",
+              "quote": "\"candidate_count_before_cut\": 12",
+              "locator": "Resultado da conferência local, repetida nesta rodada; lista amostral não representa top3"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "TF-SELECTION",
+          "start": 793,
+          "end": 894,
+          "quote": "; a seleção 100854 é didática, não uma resposta histórica do LLM observada nos registros consultados.",
+          "origin": "synthetic_example",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Escolhas do LLM explicitamente didáticas, com valores verificados no RDF; não é observação de execução.",
+          "support": [
+            {
+              "source": "ORAL",
+              "quote": "não estamos exibindo um trace histórico do modelo para essa frase",
+              "locator": "fala09, autorização didática e limites"
+            }
+          ],
+          "citations": []
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "unit_sha256": "7c36cbb56d0516874dac8b6be20291314c57b7768bf1f8dd034c12f29470d167",
+      "status": "PASS",
+      "reason": "Definição de terceiros creditada a Herman; declarações e relações específicas comprovadas no RDF; CAIXA apoia origem documental do serviço, não os axiomas do artefato.",
+      "claims": [
+        {
+          "id": "TF-TBOXDEF",
+          "start": 0,
+          "end": 82,
+          "quote": "TBox identifica a terminologia e ABox as asserções sobre instâncias [Herman, 2005]",
+          "origin": "external",
+          "mode": "paraphrase",
+          "status": "PASS",
+          "reason": "Paráfrase delimitada ao conteúdo primário consultado e citação nesta unidade.",
+          "support": [
+            {
+              "source": "DELTA_HERMAN",
+              "quote": "“Terminological\n                 axioms”, “Terminological box”, “TBox”; and “Assertions”, “Assertion box”, “ABox”",
+              "locator": "p49, Schema Example in RDF/XML"
+            }
+          ],
+          "citations": [
+            {
+              "reference": "DELTA_HERMAN2005",
+              "quote": "[Herman, 2005]"
+            }
+          ]
+        },
+        {
+          "id": "TF-RDF",
+          "start": 82,
+          "end": 633,
+          "quote": "; neste exemplo do artefato, ServicoSinapi, Componente e ValorAtributo estão declarados como owl:Class, COMPONENTE como owl:ObjectProperty e ACIONAMENTO apenas como rdf:Property; o serviço 100854 tem tipo ServicoSinapi e relações COMPONENTE com a instância TORNEIRA, do tipo Componente, e ACIONAMENTO com SENSOR DE PRESENÇA, do tipo ValorAtributo; INHI é instância de ClasseSinapi, não o tipo ontológico do serviço; o desenho abrevia os identificadores e mostra relações armazenadas, não etapas do pipeline nem axiomas adicionais de domínio ou alcance",
+          "origin": "own_method",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Afirmação do artefato próprio confrontada com RDF, código ou composição atual, sem atribuir validação semântica ao escore.",
+          "support": [
+            {
+              "source": "KG",
+              "quote": "kg:ACIONAMENTO\n    a rdf:Property",
+              "locator": "declaração do predicado dinâmico no RDF"
+            },
+            {
+              "source": "KG",
+              "quote": "kg:COMPONENTE\n    a owl:ObjectProperty",
+              "locator": "cabeçalho do esquema gerado"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "TF-DOCUMENT",
+          "start": 633,
+          "end": 698,
+          "quote": "; os dados do serviço provêm do caderno consultado [CAIXA, 2026].",
+          "origin": "external",
+          "mode": "paraphrase",
+          "status": "PASS",
+          "reason": "Paráfrase delimitada ao conteúdo primário consultado e citação nesta unidade.",
+          "support": [
+            {
+              "source": "PONTE_CAIXA",
+              "quote": "TORNEIRA CROMADA DE MESA PARA LAVATÓRIO COM SENSOR DE UN\nPRESENÇA. AF_02/2026",
+              "locator": "p176, serviço100854; UN é coluna de unidade, não parte da descrição"
+            }
+          ],
+          "citations": [
+            {
+              "reference": "PONTE_CAIXA2026",
+              "quote": "[CAIXA, 2026]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "unit_sha256": "175c55cae426e36b3feebf9d2f1b1a44623ce28073b1d460f00596dc5b013bfe",
+      "status": "PASS",
+      "reason": "Implementação e rótulos autorais: construção SPARQL examinada no código, diagrama08 preservado por teste de hash, título e estatuto opcional conferidos em deck/fala.",
+      "claims": [
+        {
+          "id": "TF-SPARQL",
+          "start": 0,
+          "end": 182,
+          "quote": "No backend GraphDB, o programa constrói consultas SPARQL com os valores selecionados para expandir componentes e recuperar candidatos, em vez de pedir ao LLM que escreva as consultas",
+          "origin": "own_method",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Afirmação do artefato próprio confrontada com RDF, código ou composição atual, sem atribuir validação semântica ao escore.",
+          "support": [
+            {
+              "source": "GRAPHDB",
+              "quote": "self.last_sparql_query = query.strip()",
+              "locator": "search_services, query construída pelo programa; expansão em original_components_for_normalized"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "TF-LABELS",
+          "start": 182,
+          "end": 468,
+          "quote": "; a menção acrescentada à legenda do diagrama geral preserva seus nós e setas; o título Extração de atributos da descrição nomeia o texto de entrada, e não o objeto físico; os dois exemplos novos são telas opcionais sem reserva de fala, não uma promessa de apresentação em doze minutos.",
+          "origin": "organizational",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Afirmação do artefato próprio confrontada com RDF, código ou composição atual, sem atribuir validação semântica ao escore.",
+          "support": [
+            {
+              "source": "DATA",
+              "quote": "Extração de atributos da descrição",
+              "locator": "slide15"
+            }
+          ],
+          "citations": []
+        }
+      ]
+    }
+  ]
+}

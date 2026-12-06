@@ -1,0 +1,70 @@
+@font-face { font-family: Inter; src: url('/assets/InterVariable.woff2') format('woff2'); font-weight: 100 900; font-display: block; }
+:root { font-family: Inter, Arial, sans-serif; color: #0F172A; background: #F8FAFC; font-synthesis: none; -webkit-font-smoothing: antialiased; --oral-teal: #0F766E; --oral-line: #CBD5E1; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: var(--oral-teal); }
+a:focus-visible, summary:focus-visible { outline: 3px solid #2563EB; outline-offset: 4px; }
+.oral-skip { position: fixed; top: -80px; left: 20px; z-index: 3; padding: 14px 20px; background: white; border: 2px solid var(--oral-teal); }
+.oral-skip:focus { top: 12px; }
+.oral-header { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 20px 32px; background: white; border-bottom: 1px solid var(--oral-line); }
+.oral-brand, .oral-actions, .oral-actions a { display: flex; align-items: center; gap: 10px; }
+.oral-brand { color: #0F172A; font-size: 17px; font-weight: 700; text-decoration: none; }
+.oral-brand svg { color: var(--oral-teal); }
+.oral-brand span { color: #475569; font-weight: 450; }
+.oral-actions { gap: 24px; }
+.oral-actions a { font-size: 14px; font-weight: 600; text-decoration: none; padding: 6px 0; }
+.oral-layout { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 64px; max-width: 1320px; margin: 0 auto; padding: 48px 32px 64px; }
+.oral-sidebar { position: sticky; top: 120px; align-self: start; max-height: calc(100dvh - 152px); overflow-y: auto; scrollbar-width: thin; padding-right: 14px; }
+.oral-eyebrow { font-size: 12px; font-weight: 700; color: var(--oral-teal); text-transform: uppercase; letter-spacing: 1.2px; margin: 0 0 18px; }
+.oral-sidebar nav, .oral-mobile-index nav { display: flex; flex-direction: column; gap: 4px; }
+.oral-sidebar nav a, .oral-mobile-index nav a { display: grid; grid-template-columns: 24px 1fr; gap: 10px; padding: 10px 8px; border-radius: 8px; color: #475569; font-size: 13px; line-height: 1.5; text-decoration: none; }
+.oral-sidebar nav a span, .oral-mobile-index nav a span { color: var(--oral-teal); font-weight: 700; font-variant-numeric: tabular-nums; }
+.oral-sidebar nav a:hover, .oral-mobile-index nav a:hover { background: #E7F1F1; color: #0F172A; }
+.oral-reader { min-width: 0; max-width: 820px; }
+.oral-intro { padding: 4px 0 36px; border-bottom: 1px solid var(--oral-line); }
+.oral-intro h1 { font-size: 40px; letter-spacing: -1.5px; line-height: 1.18; margin: 0 0 24px; font-weight: 700; text-wrap: balance; }
+.oral-intro > p:not(.oral-eyebrow) { color: #475569; font-size: 17px; line-height: 1.75; margin: 0; }
+.oral-section { scroll-margin-top: 112px; padding: 40px 0; border-bottom: 1px solid var(--oral-line); }
+.oral-section-meta { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 14px; }
+.oral-section-meta .oral-eyebrow { margin: 0; }
+.oral-section-meta > a { display: inline-flex; align-items: center; gap: 5px; font-size: 13px; text-decoration: none; }
+.oral-section h2 { font-size: 29px; line-height: 1.3; letter-spacing: -.6px; margin: 0 0 24px; font-weight: 650; text-wrap: pretty; }
+.oral-speech p { font-size: 20px; line-height: 1.85; margin: 0 0 20px; }
+.oral-speech p:last-child { margin-bottom: 0; }
+.oral-speech .oral-cue { padding: 14px 20px; background: #E7F1F1; border-left: 3px solid var(--oral-teal); border-radius: 0 10px 10px 0; color: #475569; font-size: 16px; line-height: 1.65; }
+.oral-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px; padding-top: 32px; color: #475569; font-size: 13px; line-height: 1.6; }
+.oral-mobile-index { display: none; }
+#inicio, #conteudo { scroll-margin-top: 100px; }
+@media (max-width: 900px) {
+  .oral-header { padding: 16px 24px; }
+  .oral-brand span { display: none; }
+  .oral-layout { display: block; padding: 32px 24px 48px; }
+  .oral-sidebar { display: none; }
+  .oral-reader { margin: 0 auto; }
+  .oral-intro h1 { font-size: 34px; }
+  .oral-mobile-index { display: block; margin-top: 24px; }
+  .oral-mobile-index summary { cursor: pointer; color: var(--oral-teal); font-size: 15px; font-weight: 600; padding: 8px 0; }
+  .oral-mobile-index nav { padding-top: 12px; }
+}
+@media (max-width: 480px) {
+  .oral-header { padding: 14px 20px; gap: 12px; }
+  .oral-actions { gap: 16px; }
+  .oral-actions a { font-size: 12px; gap: 6px; }
+  .oral-actions a:first-child span { display: none; }
+  .oral-layout { padding: 28px 20px 40px; }
+  .oral-intro h1 { font-size: 30px; }
+  .oral-section h2 { font-size: 25px; }
+  .oral-speech p { font-size: 19px; line-height: 1.8; }
+  .oral-section { scroll-margin-top: 90px; }
+}
+@media print {
+  @page { size: A4; margin: 20mm; }
+  :root { background: white; }
+  .oral-header, .oral-sidebar, .oral-mobile-index, .oral-section-meta > a, .oral-footer, .oral-skip { display: none; }
+  .oral-layout { display: block; padding: 0; max-width: none; }
+  .oral-reader { max-width: none; }
+  .oral-intro h1 { font-size: 24pt; }
+  .oral-section { padding: 20px 0; }
+  .oral-section h2 { font-size: 17pt; break-after: avoid; }
+  .oral-speech p { font-size: 11pt; line-height: 1.65; orphans: 3; widows: 3; }
+}

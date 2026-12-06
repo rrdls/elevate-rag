@@ -1,0 +1,6 @@
+URL: https://raw.githubusercontent.com/qdrant/fastembed/v0.8.0/fastembed/common/utils.py
+
+
+
+def remove_non_alphanumeric(text: str) -> str:
+    return re.sub(r"[^\w\s]", " ", text, flags=re.UNICODE)

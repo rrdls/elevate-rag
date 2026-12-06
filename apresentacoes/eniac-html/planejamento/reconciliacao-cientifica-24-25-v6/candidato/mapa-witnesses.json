@@ -1,0 +1,614 @@
+{
+  "M2425V2_P_ASCII": {
+    "new_name": "M2425V6_FROM_V4_P_ASCII",
+    "old": {
+      "source": "M2425V2_SRC_CODE_QS",
+      "quote": "def ascii_fold(text: str) -> str:\n    \"\"\"Remove diacríticos via NFKD decomposition (ex: SIFÃO → SIFAO).\n\n    Aplicado ao texto antes de gerar sparse vectors (BM25), garantindo\n    que termos com e sem acento produzam os mesmos tokens.\n    \"\"\"\n    nfkd = unicodedata.normalize(\"NFKD\", text)\n    return \"\".join(c for c in nfkd if not unicodedata.combining(c))"
+    },
+    "new": {
+      "source": "M2425V2_SRC_CODE_QS",
+      "quote": "def ascii_fold(text: str) -> str:\n    \"\"\"Remove diacríticos via NFKD decomposition (ex: SIFÃO → SIFAO).\n\n    Aplicado ao texto antes de gerar sparse vectors (BM25), garantindo\n    que termos com e sem acento produzam os mesmos tokens.\n    \"\"\"\n    nfkd = unicodedata.normalize(\"NFKD\", text)\n    return \"\".join(c for c in nfkd if not unicodedata.combining(c))"
+    },
+    "quote_sha256": "8e497856bc958850d6c02a671d24f8c53c8ea584dad88f54f92e9d250ff36a15"
+  },
+  "M2425V2_P_ASCII_DOC": {
+    "new_name": "M2425V6_FROM_V4_P_ASCII_DOC",
+    "old": {
+      "source": "M2425V2_SRC_CODE_QS",
+      "quote": "        normalize_content: bool = True,\n    ) -> None:\n        \"\"\"Indexa documentos já montados usando a coleção híbrida configurada.\"\"\"\n        documents = list(documents)\n        if not documents:\n            raise ValueError(\"Nenhum documento disponível para gerar embeddings.\")\n\n        # ASCII folding: normaliza o page_content para que o BM25 tokenize\n        # sem acentos (ex: SIFÃO → SIFAO), garantindo match accent-insensitive.\n        if normalize_content:\n            for doc in documents:\n                doc.page_content = ascii_fold(doc.page_content)\n        vector_store = self._build_vector_store(RetrievalMode.HYBRID)\n        document_ids = list(ids) if ids is not None else [str(uuid4()) for _ in documents]\n        if len(document_ids) != len(documents):\n            raise ValueError(\"A quantidade de ids deve ser igual à quantidade de documentos.\")\n        vector_store.add_documents(documents=documents, ids=document_ids)"
+    },
+    "new": {
+      "source": "M2425V2_SRC_CODE_QS",
+      "quote": "        normalize_content: bool = True,\n    ) -> None:\n        \"\"\"Indexa documentos já montados usando a coleção híbrida configurada.\"\"\"\n        documents = list(documents)\n        if not documents:\n            raise ValueError(\"Nenhum documento disponível para gerar embeddings.\")\n\n        # ASCII folding: normaliza o page_content para que o BM25 tokenize\n        # sem acentos (ex: SIFÃO → SIFAO), garantindo match accent-insensitive.\n        if normalize_content:\n            for doc in documents:\n                doc.page_content = ascii_fold(doc.page_content)\n        vector_store = self._build_vector_store(RetrievalMode.HYBRID)\n        document_ids = list(ids) if ids is not None else [str(uuid4()) for _ in documents]\n        if len(document_ids) != len(documents):\n            raise ValueError(\"A quantidade de ids deve ser igual à quantidade de documentos.\")\n        vector_store.add_documents(documents=documents, ids=document_ids)"
+    },
+    "quote_sha256": "de9896616a4e0da3ea3b6fa4189fbf4468d7f2e3b519ebd347b7f0f3b111b3bb"
+  },
+  "M2425V2_P_ASCII_QUERY": {
+    "new_name": "M2425V6_FROM_V4_P_ASCII_QUERY",
+    "old": {
+      "source": "M2425V2_SRC_CODE_QS",
+      "quote": "        fetch_k = k * 2 if deduplicate else k\n        # ASCII folding na query para match accent-insensitive no BM25\n        folded_query = ascii_fold(query)\n        results = vector_store.similarity_search(\n            query=folded_query,\n            k=fetch_k,\n            filter=filter_object,\n        )"
+    },
+    "new": {
+      "source": "M2425V2_SRC_CODE_QS",
+      "quote": "        fetch_k = k * 2 if deduplicate else k\n        # ASCII folding na query para match accent-insensitive no BM25\n        folded_query = ascii_fold(query)\n        results = vector_store.similarity_search(\n            query=folded_query,\n            k=fetch_k,\n            filter=filter_object,\n        )"
+    },
+    "quote_sha256": "3b288011cfafe90f950ac7a1e3d8563eb5bffeda25d2ed828545130fcacd6580"
+  },
+  "M2425V2_P_BM25": {
+    "new_name": "M2425V6_FROM_V4_P_BM25",
+    "old": {
+      "source": "M2425V2_SRC_FAST",
+      "quote": "class Bm25(SparseTextEmbeddingBase):\n    \"\"\"Implements traditional BM25 in a form of sparse embeddings.\n    Uses a count of tokens in the document to evaluate the importance of the token.\n\n    WARNING: This model is expected to be used with `modifier=\"idf\"` in the sparse vector index of Qdrant.\n\n    BM25 formula:\n\n    score(q, d) = SUM[ IDF(q_i) * (f(q_i, d) * (k + 1)) / (f(q_i, d) + k * (1 - b + b * (|d| / avg_len))) ],\n\n    where IDF is the inverse document frequency, computed on Qdrant's side\n    f(q_i, d) is the term frequency of the token q_i in the document d\n    k, b, avg_len are hyperparameters, described below."
+    },
+    "new": {
+      "source": "M2425V2_SRC_FAST",
+      "quote": "class Bm25(SparseTextEmbeddingBase):\n    \"\"\"Implements traditional BM25 in a form of sparse embeddings.\n    Uses a count of tokens in the document to evaluate the importance of the token.\n\n    WARNING: This model is expected to be used with `modifier=\"idf\"` in the sparse vector index of Qdrant.\n\n    BM25 formula:\n\n    score(q, d) = SUM[ IDF(q_i) * (f(q_i, d) * (k + 1)) / (f(q_i, d) + k * (1 - b + b * (|d| / avg_len))) ],\n\n    where IDF is the inverse document frequency, computed on Qdrant's side\n    f(q_i, d) is the term frequency of the token q_i in the document d\n    k, b, avg_len are hyperparameters, described below."
+    },
+    "quote_sha256": "6ec0eaf7443988dded606e75fa691947e3035bf6d10290d72502f8cf924b64eb"
+  },
+  "M2425V2_P_CLEAN": {
+    "new_name": "M2425V6_FROM_V4_P_CLEAN",
+    "old": {
+      "source": "M2425V2_SRC_CLEAN",
+      "quote": "def remove_non_alphanumeric(text: str) -> str:\n    return re.sub(r\"[^\\w\\s]\", \" \", text, flags=re.UNICODE)"
+    },
+    "new": {
+      "source": "M2425V2_SRC_CLEAN",
+      "quote": "def remove_non_alphanumeric(text: str) -> str:\n    return re.sub(r\"[^\\w\\s]\", \" \", text, flags=re.UNICODE)"
+    },
+    "quote_sha256": "41f2c02ded3b019e300c26438e04b465cc040cd79a76f624622c1ed7fba04886"
+  },
+  "M2425V2_P_COSINE": {
+    "new_name": "M2425V6_FROM_V4_P_COSINE",
+    "old": {
+      "source": "M2425V2_SRC_MANNING",
+      "quote": "To compensate for the effect of document length, the standard way of quantifying the similarity between two documents $d_1$ and $d_2$ is to compute the cosine similarity of their vector representations $\\vec{V}(d_1)$ and $\\vec{V}(d_2)$ \n\n \\begin{displaymath}\n\\mbox{sim}(d_1,d_2)= \\frac{\\vec{V}(d_1)\\cdot \\vec{V}(d_2)}{\\vert\\vec{V}(d_1)\\vert \\vert\\vec{V}(d_2)\\vert},\n\\end{displaymath} \n\n(24)\n\nwhere the numerator represents the dot product (also known as the inner product ) of the vectors $\\vec{V}(d_1)$ and $\\vec{V}(d_2)$ , while the denominator is the product of\ntheir Euclidean lengths . The dot product \n $\\vec{x} \\cdot \\vec{y}$ of two vectors is defined as \n $\\sum_{i=1}^Mx_iy_i$ . Let $\\vec{V}(d)$ denote the document vector for $d$ , with $M$ components \n $\\vec{V}_1(d)\\ldots \\vec{V}_M(d)$ . The Euclidean length of $d$ is defined to be \n $\\sqrt{\\sum_{i=1}^M\\vec{V}_i^2(d)}$ ."
+    },
+    "new": {
+      "source": "M2425V2_SRC_MANNING",
+      "quote": "To compensate for the effect of document length, the standard way of quantifying the similarity between two documents $d_1$ and $d_2$ is to compute the cosine similarity of their vector representations $\\vec{V}(d_1)$ and $\\vec{V}(d_2)$ \n\n \\begin{displaymath}\n\\mbox{sim}(d_1,d_2)= \\frac{\\vec{V}(d_1)\\cdot \\vec{V}(d_2)}{\\vert\\vec{V}(d_1)\\vert \\vert\\vec{V}(d_2)\\vert},\n\\end{displaymath} \n\n(24)\n\nwhere the numerator represents the dot product (also known as the inner product ) of the vectors $\\vec{V}(d_1)$ and $\\vec{V}(d_2)$ , while the denominator is the product of\ntheir Euclidean lengths . The dot product \n $\\vec{x} \\cdot \\vec{y}$ of two vectors is defined as \n $\\sum_{i=1}^Mx_iy_i$ . Let $\\vec{V}(d)$ denote the document vector for $d$ , with $M$ components \n $\\vec{V}_1(d)\\ldots \\vec{V}_M(d)$ . The Euclidean length of $d$ is defined to be \n $\\sqrt{\\sum_{i=1}^M\\vec{V}_i^2(d)}$ ."
+    },
+    "quote_sha256": "14443fc07a2708aba2e14875faeeaf4fd064591b9b5d1db3d2bf1ce58f5732f9"
+  },
+  "M2425V2_P_DF": {
+    "new_name": "M2425V6_FROM_V4_P_DF",
+    "old": {
+      "source": "M2425V2_SRC_IDF",
+      "quote": "Instead, it is more commonplace to use for this purpose the document frequency $\\mbox{df}_t$ , defined to be the number of documents in the collection that contain a term $t$ . This is because in trying to discriminate between documents for the purpose of scoring it is better to use a document-level statistic (such as the number of documents containing a term) than to use a collection-wide statistic for the term."
+    },
+    "new": {
+      "source": "M2425V2_SRC_IDF",
+      "quote": "Instead, it is more commonplace to use for this purpose the document frequency $\\mbox{df}_t$ , defined to be the number of documents in the collection that contain a term $t$ . This is because in trying to discriminate between documents for the purpose of scoring it is better to use a document-level statistic (such as the number of documents containing a term) than to use a collection-wide statistic for the term."
+    },
+    "quote_sha256": "c092681179afbd7d142f315f58b0bdab62c30c5d2280189658df4fcda77fce71"
+  },
+  "M2425V2_P_EOS": {
+    "new_name": "M2425V6_FROM_V4_P_EOS",
+    "old": {
+      "source": "M2425V2_SRC_QWEN",
+      "quote": "The Qwen3 embedding and reranking models are built on the dense version of Qwen3 foundation models and are available in three sizes: 0.6B, 4B, and 8B parameters. We initialize these models using the Qwen3 foundation models to leverage their capabilities in text modeling and instruction following. The model layers, hidden size, and context length for each model configuration are detailed in Table 1.\n\nEmbedding Models\n\nFor text embeddings, we utilize LLMs with causal attention, appending an [EOS] token at the end of the input sequence. The final embedding is derived from the hidden state of the last layer corresponding to this [EOS] token.\n\nTo ensure embeddings follow instructions during downstream tasks, we concatenate the instruction and the query into a single input context, while leaving the document unchanged before processing with LLMs. The input format for queries is as follows:"
+    },
+    "new": {
+      "source": "M2425V2_SRC_QWEN",
+      "quote": "The Qwen3 embedding and reranking models are built on the dense version of Qwen3 foundation models and are available in three sizes: 0.6B, 4B, and 8B parameters. We initialize these models using the Qwen3 foundation models to leverage their capabilities in text modeling and instruction following. The model layers, hidden size, and context length for each model configuration are detailed in Table 1.\n\nEmbedding Models\n\nFor text embeddings, we utilize LLMs with causal attention, appending an [EOS] token at the end of the input sequence. The final embedding is derived from the hidden state of the last layer corresponding to this [EOS] token.\n\nTo ensure embeddings follow instructions during downstream tasks, we concatenate the instruction and the query into a single input context, while leaving the document unchanged before processing with LLMs. The input format for queries is as follows:"
+    },
+    "quote_sha256": "24097edbe1fbe1f9ad9d983b3363cb722bee2f0f1fac91722319fd34df886fd0"
+  },
+  "M2425V2_P_IDF": {
+    "new_name": "M2425V6_FROM_V4_P_IDF",
+    "old": {
+      "source": "M2425V2_SRC_IDF",
+      "quote": "How is the document frequency df of a term used to scale its weight? Denoting as usual the total number of documents in a collection by $N$ , we define the inverse document frequency of a term $t$ as follows:\n\n \\begin{displaymath}\n\\mbox{idf}_t = \\log {N\\over \\mbox{df}_t}.\n\\end{displaymath} \n\n(21)\n\nThus the idf of a rare term is high, whereas the idf of a\nfrequent term is likely to be low. Figure 6.8 gives\nan example of idf's in the Reuters collection of 806,791\ndocuments; in this example logarithms are to the base 10. In\nfact, as we will see in Exercise 6.2.2 , the precise\nbase of the logarithm is not material to ranking. We will give\non page 11.3.3 a justification of the\nparticular form in Equation 21."
+    },
+    "new": {
+      "source": "M2425V2_SRC_IDF",
+      "quote": "How is the document frequency df of a term used to scale its weight? Denoting as usual the total number of documents in a collection by $N$ , we define the inverse document frequency of a term $t$ as follows:\n\n \\begin{displaymath}\n\\mbox{idf}_t = \\log {N\\over \\mbox{df}_t}.\n\\end{displaymath} \n\n(21)\n\nThus the idf of a rare term is high, whereas the idf of a\nfrequent term is likely to be low. Figure 6.8 gives\nan example of idf's in the Reuters collection of 806,791\ndocuments; in this example logarithms are to the base 10. In\nfact, as we will see in Exercise 6.2.2 , the precise\nbase of the logarithm is not material to ranking. We will give\non page 11.3.3 a justification of the\nparticular form in Equation 21."
+    },
+    "quote_sha256": "87d4e0ef0f22ecbed455477df9f81331378975fb9cf245c615a254f1008b6ae6"
+  },
+  "M2425V2_P_INDEX": {
+    "new_name": "M2425V6_FROM_V4_P_INDEX",
+    "old": {
+      "source": "M2425V2_SRC_CODE_QS",
+      "quote": "    def create_collection(self):\n        \"\"\"Cria uma coleção híbrida (densa + esparsa)\"\"\"\n        self.client.recreate_collection(\n            collection_name=self.collection_name,\n            vectors_config={\n                \"dense\": VectorParams(size=self.dense_size, distance=Distance.COSINE)\n            },\n            sparse_vectors_config={\n                \"sparse\": SparseVectorParams(\n                    index=models.SparseIndexParams(on_disk=False)\n                )\n            },\n        )\n\n    def _build_vector_store(self, retrieval_mode: RetrievalMode):\n        \"\"\"Cria um VectorStore configurado com o modo desejado\"\"\"\n        return QdrantVectorStore(\n            client=self.client,\n            collection_name=self.collection_name,\n            embedding=self.dense_embeddings,\n            sparse_embedding=self.sparse_embeddings,\n            retrieval_mode=retrieval_mode,\n            vector_name=\"dense\",\n            sparse_vector_name=\"sparse\",\n        )"
+    },
+    "new": {
+      "source": "M2425V2_SRC_CODE_QS",
+      "quote": "    def create_collection(self):\n        \"\"\"Cria uma coleção híbrida (densa + esparsa)\"\"\"\n        self.client.recreate_collection(\n            collection_name=self.collection_name,\n            vectors_config={\n                \"dense\": VectorParams(size=self.dense_size, distance=Distance.COSINE)\n            },\n            sparse_vectors_config={\n                \"sparse\": SparseVectorParams(\n                    index=models.SparseIndexParams(on_disk=False)\n                )\n            },\n        )\n\n    def _build_vector_store(self, retrieval_mode: RetrievalMode):\n        \"\"\"Cria um VectorStore configurado com o modo desejado\"\"\"\n        return QdrantVectorStore(\n            client=self.client,\n            collection_name=self.collection_name,\n            embedding=self.dense_embeddings,\n            sparse_embedding=self.sparse_embeddings,\n            retrieval_mode=retrieval_mode,\n            vector_name=\"dense\",\n            sparse_vector_name=\"sparse\",\n        )"
+    },
+    "quote_sha256": "f6d1fc1879f6a06fa04200e5355fb67e5f71a88a58913a5ead002c3aa67acf03"
+  },
+  "M2425V2_P_MODEL": {
+    "new_name": "M2425V6_FROM_V4_P_MODEL",
+    "old": {
+      "source": "M2425V2_SRC_CODE_BASE",
+      "quote": "DEFAULT_COLLECTION = \"chain_kg_services\"\nDEFAULT_QDRANT_URL = \"http://localhost:6333\"\nDEFAULT_DENSE_PROVIDER = \"ollama\"\nDEFAULT_DENSE_MODEL = \"qwen3-embedding:0.6b\"\nDEFAULT_DENSE_VECTOR_SIZE = 1024"
+    },
+    "new": {
+      "source": "M2425V2_SRC_CODE_BASE",
+      "quote": "DEFAULT_COLLECTION = \"chain_kg_services\"\nDEFAULT_QDRANT_URL = \"http://localhost:6333\"\nDEFAULT_DENSE_PROVIDER = \"ollama\"\nDEFAULT_DENSE_MODEL = \"qwen3-embedding:0.6b\"\nDEFAULT_DENSE_VECTOR_SIZE = 1024"
+    },
+    "quote_sha256": "1b9b471532b2d33452b82d8a6d3d9b8cccfa8b0b6cb1ca0a688881bf9e3cd265"
+  },
+  "M2425V2_P_OPTIONS": {
+    "new_name": "M2425V6_FROM_V4_P_OPTIONS",
+    "old": {
+      "source": "M2425V2_SRC_FAST",
+      "quote": "        k (float, optional): The k parameter in the BM25 formula. Defines the saturation of the term frequency.\n            I.e. defines how fast the moment when additional terms stop to increase the score. Defaults to 1.2.\n        b (float, optional): The b parameter in the BM25 formula. Defines the importance of the document length.\n            Defaults to 0.75.\n        avg_len (float, optional): The average length of the documents in the corpus. Defaults to 256.0.\n        language (str): Specifies the language for the stemmer.\n        disable_stemmer (bool): Disable the stemmer."
+    },
+    "new": {
+      "source": "M2425V2_SRC_FAST",
+      "quote": "        k (float, optional): The k parameter in the BM25 formula. Defines the saturation of the term frequency.\n            I.e. defines how fast the moment when additional terms stop to increase the score. Defaults to 1.2.\n        b (float, optional): The b parameter in the BM25 formula. Defines the importance of the document length.\n            Defaults to 0.75.\n        avg_len (float, optional): The average length of the documents in the corpus. Defaults to 256.0.\n        language (str): Specifies the language for the stemmer.\n        disable_stemmer (bool): Disable the stemmer."
+    },
+    "quote_sha256": "e4c94c58850e1c71c68e79427b439a27b3432f68b0c8a9cca18eea189653618b"
+  },
+  "M2425V2_P_PREP": {
+    "new_name": "M2425V6_FROM_V4_P_PREP",
+    "old": {
+      "source": "M2425V2_SRC_FAST",
+      "quote": "def _stem(self, tokens: list[str]) -> list[str]:\n        stemmed_tokens: list[str] = []\n        for token in tokens:\n            lower_token = token.lower()\n\n            if token in self.punctuation:\n                continue\n\n            if lower_token in self.stopwords:\n                continue\n\n            if len(token) > self.token_max_length:\n                continue\n\n            stemmed_token = self.stemmer.stem_word(lower_token) if self.stemmer else lower_token\n\n            if stemmed_token:\n                stemmed_tokens.append(stemmed_token)\n        return stemmed_tokens\n\n    def raw_embed(\n        self,\n        documents: list[str],\n    ) -> list[SparseEmbedding]:\n        embeddings: list[SparseEmbedding] = []\n        for document in documents:\n            document = remove_non_alphanumeric(document)\n            tokens = self.tokenizer.tokenize(document)\n            stemmed_tokens = self._stem(tokens)\n            token_id2value = self._term_frequency(stemmed_tokens)\n            embeddings.append(SparseEmbedding.from_dict(token_id2value))\n        return embeddings"
+    },
+    "new": {
+      "source": "M2425V2_SRC_FAST",
+      "quote": "def _stem(self, tokens: list[str]) -> list[str]:\n        stemmed_tokens: list[str] = []\n        for token in tokens:\n            lower_token = token.lower()\n\n            if token in self.punctuation:\n                continue\n\n            if lower_token in self.stopwords:\n                continue\n\n            if len(token) > self.token_max_length:\n                continue\n\n            stemmed_token = self.stemmer.stem_word(lower_token) if self.stemmer else lower_token\n\n            if stemmed_token:\n                stemmed_tokens.append(stemmed_token)\n        return stemmed_tokens\n\n    def raw_embed(\n        self,\n        documents: list[str],\n    ) -> list[SparseEmbedding]:\n        embeddings: list[SparseEmbedding] = []\n        for document in documents:\n            document = remove_non_alphanumeric(document)\n            tokens = self.tokenizer.tokenize(document)\n            stemmed_tokens = self._stem(tokens)\n            token_id2value = self._term_frequency(stemmed_tokens)\n            embeddings.append(SparseEmbedding.from_dict(token_id2value))\n        return embeddings"
+    },
+    "quote_sha256": "40c5ea7f54a071c55003914ff07703763b02f1173b56afe6f3130de923a88fbf"
+  },
+  "M2425V2_P_QUERY": {
+    "new_name": "M2425V6_FROM_V4_P_QUERY",
+    "old": {
+      "source": "M2425V2_SRC_FAST",
+      "quote": "    def query_embed(self, query: str | Iterable[str], **kwargs: Any) -> Iterable[SparseEmbedding]:\n        \"\"\"To emulate BM25 behaviour, we don't need to use weights in the query, and\n        it's enough to just hash the tokens and assign a weight of 1.0 to them.\n        \"\"\"\n        if isinstance(query, str):\n            query = [query]\n\n        for text in query:\n            text = remove_non_alphanumeric(text)\n            tokens = self.tokenizer.tokenize(text)\n            stemmed_tokens = self._stem(tokens)\n            token_ids = np.array(\n                list(set(self.compute_token_id(token) for token in stemmed_tokens)),\n                dtype=np.int32,\n            )\n            values = np.ones_like(token_ids)\n            yield SparseEmbedding(indices=token_ids, values=values)"
+    },
+    "new": {
+      "source": "M2425V2_SRC_FAST",
+      "quote": "    def query_embed(self, query: str | Iterable[str], **kwargs: Any) -> Iterable[SparseEmbedding]:\n        \"\"\"To emulate BM25 behaviour, we don't need to use weights in the query, and\n        it's enough to just hash the tokens and assign a weight of 1.0 to them.\n        \"\"\"\n        if isinstance(query, str):\n            query = [query]\n\n        for text in query:\n            text = remove_non_alphanumeric(text)\n            tokens = self.tokenizer.tokenize(text)\n            stemmed_tokens = self._stem(tokens)\n            token_ids = np.array(\n                list(set(self.compute_token_id(token) for token in stemmed_tokens)),\n                dtype=np.int32,\n            )\n            values = np.ones_like(token_ids)\n            yield SparseEmbedding(indices=token_ids, values=values)"
+    },
+    "quote_sha256": "f1a701106918f54be4d10edda793988f54429f3ac5f1f467d9b42d6d5d3c3aa2"
+  },
+  "M2425V2_P_SPARSE": {
+    "new_name": "M2425V6_FROM_V4_P_SPARSE",
+    "old": {
+      "source": "M2425V2_SRC_CODE_QS",
+      "quote": "        self.sparse_embeddings = FastEmbedSparse(model_name=\"Qdrant/bm25\")"
+    },
+    "new": {
+      "source": "M2425V2_SRC_CODE_QS",
+      "quote": "        self.sparse_embeddings = FastEmbedSparse(model_name=\"Qdrant/bm25\")"
+    },
+    "quote_sha256": "1929f8e3b3eca3609ab465aeb5139703966497d98aa1e5ed56d47f08544a11ab"
+  },
+  "M2425V2_P_STEM_OPTIONS": {
+    "new_name": "M2425V6_FROM_V4_P_STEM_OPTIONS",
+    "old": {
+      "source": "M2425V2_SRC_FAST",
+      "quote": "        self.token_max_length = token_max_length\n        self.punctuation = set(get_all_punctuation())\n        self.disable_stemmer = disable_stemmer\n\n        if disable_stemmer:\n            self.stopwords: set[str] = set()\n            self.stemmer = None\n        else:\n            self.stopwords = set(self._load_stopwords(self._model_dir, self.language))\n            self.stemmer = SnowballStemmer(language)\n\n        self.tokenizer = SimpleTokenizer"
+    },
+    "new": {
+      "source": "M2425V2_SRC_FAST",
+      "quote": "        self.token_max_length = token_max_length\n        self.punctuation = set(get_all_punctuation())\n        self.disable_stemmer = disable_stemmer\n\n        if disable_stemmer:\n            self.stopwords: set[str] = set()\n            self.stemmer = None\n        else:\n            self.stopwords = set(self._load_stopwords(self._model_dir, self.language))\n            self.stemmer = SnowballStemmer(language)\n\n        self.tokenizer = SimpleTokenizer"
+    },
+    "quote_sha256": "1707ee388d1fa6f7f3c255a2f8cd9a4589a3048632f0c954ec023d9ac53728c2"
+  },
+  "M2425V2_P_TOKENIZER": {
+    "new_name": "M2425V6_FROM_V4_P_TOKENIZER",
+    "old": {
+      "source": "M2425V2_SRC_TOKEN",
+      "quote": "class SimpleTokenizer:\n    @staticmethod\n    def tokenize(text: str) -> list[str]:\n        text = re.sub(r\"[^\\w]\", \" \", text.lower())\n        text = re.sub(r\"\\s+\", \" \", text)\n\n        return text.strip().split()"
+    },
+    "new": {
+      "source": "M2425V2_SRC_TOKEN",
+      "quote": "class SimpleTokenizer:\n    @staticmethod\n    def tokenize(text: str) -> list[str]:\n        text = re.sub(r\"[^\\w]\", \" \", text.lower())\n        text = re.sub(r\"\\s+\", \" \", text)\n\n        return text.strip().split()"
+    },
+    "quote_sha256": "fd06e4f3ebfb803cded10d63580e9ad21bf1299502f3e7510aa11f7514c8d0b7"
+  },
+  "M2425V2_P_WEIGHT": {
+    "new_name": "M2425V6_FROM_V4_P_WEIGHT",
+    "old": {
+      "source": "M2425V2_SRC_FAST",
+      "quote": "    def _term_frequency(self, tokens: list[str]) -> dict[int, float]:\n        \"\"\"Calculate the term frequency part of the BM25 formula.\n\n        (\n            f(q_i, d) * (k + 1)\n        ) / (\n            f(q_i, d) + k * (1 - b + b * (|d| / avg_len))\n        )\n\n        Args:\n            tokens (list[str]): The list of tokens in the document.\n\n        Returns:\n            dict[int, float]: The token_id to term frequency mapping.\n        \"\"\"\n        tf_map: dict[int, float] = {}\n        counter: defaultdict[str, int] = defaultdict(int)\n        for stemmed_token in tokens:\n            counter[stemmed_token] += 1\n\n        doc_len = len(tokens)\n        for stemmed_token in counter:\n            token_id = self.compute_token_id(stemmed_token)\n            num_occurrences = counter[stemmed_token]\n            tf_map[token_id] = num_occurrences * (self.k + 1)\n            tf_map[token_id] /= num_occurrences + self.k * (\n                1 - self.b + self.b * doc_len / self.avg_len\n            )\n        return tf_map\n\n    @classmethod\n    def compute_token_id(cls, token: str) -> int:\n        return abs(mmh3.hash(token))"
+    },
+    "new": {
+      "source": "M2425V2_SRC_FAST",
+      "quote": "    def _term_frequency(self, tokens: list[str]) -> dict[int, float]:\n        \"\"\"Calculate the term frequency part of the BM25 formula.\n\n        (\n            f(q_i, d) * (k + 1)\n        ) / (\n            f(q_i, d) + k * (1 - b + b * (|d| / avg_len))\n        )\n\n        Args:\n            tokens (list[str]): The list of tokens in the document.\n\n        Returns:\n            dict[int, float]: The token_id to term frequency mapping.\n        \"\"\"\n        tf_map: dict[int, float] = {}\n        counter: defaultdict[str, int] = defaultdict(int)\n        for stemmed_token in tokens:\n            counter[stemmed_token] += 1\n\n        doc_len = len(tokens)\n        for stemmed_token in counter:\n            token_id = self.compute_token_id(stemmed_token)\n            num_occurrences = counter[stemmed_token]\n            tf_map[token_id] = num_occurrences * (self.k + 1)\n            tf_map[token_id] /= num_occurrences + self.k * (\n                1 - self.b + self.b * doc_len / self.avg_len\n            )\n        return tf_map\n\n    @classmethod\n    def compute_token_id(cls, token: str) -> int:\n        return abs(mmh3.hash(token))"
+    },
+    "quote_sha256": "245d89e85c942eb52fbfccde21a5e5db186634c140690b1c2ce1202a51e1d25a"
+  },
+  "M2425V2_U_F0440": {
+    "new_name": "M2425V6_FROM_V4_U_F0440",
+    "old": {
+      "unit": "F0440",
+      "quote": "Um embedding é uma representação numérica produzida pelo codificador a partir do texto [Qwen3-Embedding]."
+    },
+    "new": {
+      "unit": "F0447",
+      "quote": "Um embedding é uma representação numérica produzida pelo codificador a partir do texto [Qwen3-Embedding]."
+    },
+    "quote_sha256": "6872316be92050661d3aec5233458388d4bbea7462571cf0933a843f77338d7c"
+  },
+  "M2425V2_U_F0441": {
+    "new_name": "M2425V6_FROM_V4_U_F0441",
+    "old": {
+      "unit": "F0441",
+      "quote": "Na arquitetura publicada da família Qwen3 Embedding, acrescenta-se à sequência de entrada um marcador de fim chamado EOS; o embedding é o vetor interno desse marcador na última camada do modelo [Qwen3-Embedding]."
+    },
+    "new": {
+      "unit": "F0448",
+      "quote": "Na arquitetura publicada da família Qwen3 Embedding, acrescenta-se à sequência de entrada um marcador de fim chamado EOS; o embedding é o vetor interno desse marcador na última camada do modelo [Qwen3-Embedding]."
+    },
+    "quote_sha256": "c0a372c1b4b9f5ccd7ce07ec3132286d77b46d85ddcf0bedca9b7f38e9c11038"
+  },
+  "M2425V2_U_F0442": {
+    "new_name": "M2425V6_FROM_V4_U_F0442",
+    "old": {
+      "unit": "F0442",
+      "quote": "A representação nessa posição é calculada no contexto do texto precedente [Qwen3-Embedding]."
+    },
+    "new": {
+      "unit": "F0449",
+      "quote": "A representação nessa posição é calculada no contexto do texto precedente [Qwen3-Embedding]."
+    },
+    "quote_sha256": "57560ea0129f2ba0ac4dbdcc31cbd5136b97ca3d276e04b164cc8e879fff6e61"
+  },
+  "M2425V2_U_F0443": {
+    "new_name": "M2425V6_FROM_V4_U_F0443",
+    "old": {
+      "unit": "F0443",
+      "quote": "Isso identifica de onde se lê a saída do codificador; não estamos recuperando seus pesos nem apresentando um vetor observado deste benchmark."
+    },
+    "new": {
+      "unit": "F0450",
+      "quote": "Isso identifica de onde se lê a saída do codificador; não estamos recuperando seus pesos nem apresentando um vetor observado deste benchmark."
+    },
+    "quote_sha256": "6dbc2910aef85dd4ae9137f8595ab74fbd0a31d0f9d948faf44937c75eb2d078"
+  },
+  "M2425V2_U_F0444": {
+    "new_name": "M2425V6_FROM_V4_U_F0444",
+    "old": {
+      "unit": "F0444",
+      "quote": "No comparador, usamos qwen3-embedding:0.6b para representar a entrada e as descrições dos serviços."
+    },
+    "new": {
+      "unit": "F0451",
+      "quote": "No comparador, usamos qwen3-embedding:0.6b para representar a entrada e as descrições dos serviços."
+    },
+    "quote_sha256": "6c158564defb034957810c789ec7cfb17192afcd79d3323ab10e52ec8e654869"
+  },
+  "M2425V2_U_F0445": {
+    "new_name": "M2425V6_FROM_V4_U_F0445",
+    "old": {
+      "unit": "F0445",
+      "quote": "A similaridade de cosseno divide o produto interno pelo produto dos comprimentos euclidianos dos vetores, para vetores não nulos [Manning et al., 2008]."
+    },
+    "new": {
+      "unit": "F0452",
+      "quote": "A similaridade de cosseno divide o produto interno pelo produto dos comprimentos euclidianos dos vetores, para vetores não nulos [Manning et al., 2008]."
+    },
+    "quote_sha256": "51fdf8d8e0f6e1143c35fc5c19d5c4510cbd1a74e55214c85e376e3572eafcfa"
+  },
+  "M2425V2_U_F0446": {
+    "new_name": "M2425V6_FROM_V4_U_F0446",
+    "old": {
+      "unit": "F0446",
+      "quote": "O produto interno soma os produtos das coordenadas correspondentes; a norma é a raiz da soma dos quadrados das coordenadas [Manning et al., 2008]."
+    },
+    "new": {
+      "unit": "F0453",
+      "quote": "O produto interno soma os produtos das coordenadas correspondentes; a norma é a raiz da soma dos quadrados das coordenadas [Manning et al., 2008]."
+    },
+    "quote_sha256": "c890e271231538f7fcdde0ddce79cbe5cca6529efefce107e78993978a02c728"
+  },
+  "M2425V2_U_F0447": {
+    "new_name": "M2425V6_FROM_V4_U_F0447",
+    "old": {
+      "unit": "F0447",
+      "quote": "No exemplo sintético, estipulamos u igual a um e zero, e v igual a zero vírgula oito e zero vírgula seis: as duas normas valem um, e a conta resulta em zero vírgula oito."
+    },
+    "new": {
+      "unit": "F0454",
+      "quote": "No exemplo sintético, estipulamos u igual a um e zero, e v igual a zero vírgula oito e zero vírgula seis: as duas normas valem um, e a conta resulta em zero vírgula oito."
+    },
+    "quote_sha256": "848d7ffafedb2b7f97b9b7162691988ff512652fd1e5947edf4200b590d039c4"
+  },
+  "M2425V2_U_F0448": {
+    "new_name": "M2425V6_FROM_V4_U_F0448",
+    "old": {
+      "unit": "F0448",
+      "quote": "Não são embeddings medidos do codificador."
+    },
+    "new": {
+      "unit": "F0455",
+      "quote": "Não são embeddings medidos do codificador."
+    },
+    "quote_sha256": "c478ac285e68e8793f8348d55b891a5690b69b12dafa464ea9b82a30893b091d"
+  },
+  "M2425V2_U_F0449": {
+    "new_name": "M2425V6_FROM_V4_U_F0449",
+    "old": {
+      "unit": "F0449",
+      "quote": "Esse valor ilustra uma medida de similaridade, não um certificado de compatibilidade técnica."
+    },
+    "new": {
+      "unit": "F0456",
+      "quote": "Esse valor ilustra uma medida de similaridade, não um certificado de compatibilidade técnica."
+    },
+    "quote_sha256": "286f65560477d6bcaad671ae228fe1dc301c3ac3a54640ab7e7a61298a60a420"
+  },
+  "M2425V2_U_F0450": {
+    "new_name": "M2425V6_FROM_V4_U_F0450",
+    "old": {
+      "unit": "F0450",
+      "quote": "A busca lexical, apresentada a seguir, usa outra representação."
+    },
+    "new": {
+      "unit": "F0457",
+      "quote": "A busca lexical, apresentada a seguir, usa outra representação."
+    },
+    "quote_sha256": "41fcb3aa890427ab9787bb05cb74f9c59f5a7b45825c58ae254b8d7300828d9b"
+  },
+  "M2425V2_U_F0475": {
+    "new_name": "M2425V6_FROM_V4_U_F0475",
+    "old": {
+      "unit": "F0475",
+      "quote": "BM25 é uma função de pontuação lexical que combina frequência de termos, ajuste pelo comprimento do documento e raridade dos termos na coleção [FastEmbed 0.8.0]."
+    },
+    "new": {
+      "unit": "F0482",
+      "quote": "BM25 é uma função de pontuação lexical que combina frequência de termos, ajuste pelo comprimento do documento e raridade dos termos na coleção [FastEmbed 0.8.0]."
+    },
+    "quote_sha256": "d55dc5e117c31db3951436adb151571957c7a300ee417de899a96bfacb0ffff5"
+  },
+  "M2425V2_U_F0476": {
+    "new_name": "M2425V6_FROM_V4_U_F0476",
+    "old": {
+      "unit": "F0476",
+      "quote": "No código próprio inspecionado, a consulta perde marcas diacríticas por decomposição Unicode e descarte dos sinais combinantes; SIFÃO torna-se SIFAO."
+    },
+    "new": {
+      "unit": "F0483",
+      "quote": "No código próprio inspecionado, a consulta perde marcas diacríticas por decomposição Unicode e descarte dos sinais combinantes; SIFÃO torna-se SIFAO."
+    },
+    "quote_sha256": "09160391598ab78a3a4176419dcbfa36fa5222ce7035afecba54ffcaccd24530"
+  },
+  "M2425V2_U_F0477": {
+    "new_name": "M2425V6_FROM_V4_U_F0477",
+    "old": {
+      "unit": "F0477",
+      "quote": "A mesma transformação é aplicada ao texto do documento quando a opção de normalização da indexação está habilitada."
+    },
+    "new": {
+      "unit": "F0484",
+      "quote": "A mesma transformação é aplicada ao texto do documento quando a opção de normalização da indexação está habilitada."
+    },
+    "quote_sha256": "b60ddf879172243e8ef2e4ef67fc69e7795eca7aff5b4738a01af9d5174a04e1"
+  },
+  "M2425V2_U_F0478": {
+    "new_name": "M2425V6_FROM_V4_U_F0478",
+    "old": {
+      "unit": "F0478",
+      "quote": "Na dependência FastEmbed 0.8.0 inspecionada, a limpeza substitui por espaços caracteres que não sejam alfanuméricos, sublinhado ou espaço; o tokenizador converte para minúsculas e separa o texto em termos [FastEmbed 0.8.0]."
+    },
+    "new": {
+      "unit": "F0485",
+      "quote": "Na dependência FastEmbed 0.8.0 inspecionada, a limpeza substitui por espaços caracteres que não sejam alfanuméricos, sublinhado ou espaço; o tokenizador converte para minúsculas e separa o texto em termos [FastEmbed 0.8.0]."
+    },
+    "quote_sha256": "412805fad392595ebcff834e1fafcccd50f3b9e70719e9b722f488b2455b4012"
+  },
+  "M2425V2_U_F0479": {
+    "new_name": "M2425V6_FROM_V4_U_F0479",
+    "old": {
+      "unit": "F0479",
+      "quote": "As opções da dependência podem ainda excluir termos de uma lista e aplicar redução morfológica, isto é, regras do idioma que reduzem variantes a uma forma usada na contagem [FastEmbed 0.8.0]."
+    },
+    "new": {
+      "unit": "F0486",
+      "quote": "As opções da dependência podem ainda excluir termos de uma lista e aplicar redução morfológica, isto é, regras do idioma que reduzem variantes a uma forma usada na contagem [FastEmbed 0.8.0]."
+    },
+    "quote_sha256": "7405d33c9554727c331428acd24734f45ff4e2d5c12991c8c2aabf36e8480acb"
+  },
+  "M2425V2_U_F0480": {
+    "new_name": "M2425V6_FROM_V4_U_F0480",
+    "old": {
+      "unit": "F0480",
+      "quote": "O índice real é calculado por abs(mmh3.hash(termo)), uma transformação determinística do termo em um inteiro, e o documento associa esse índice a um peso de ocorrências [FastEmbed 0.8.0]."
+    },
+    "new": {
+      "unit": "F0487",
+      "quote": "O índice real é calculado por abs(mmh3.hash(termo)), uma transformação determinística do termo em um inteiro, e o documento associa esse índice a um peso de ocorrências [FastEmbed 0.8.0]."
+    },
+    "quote_sha256": "13b49d5f4c737e9f8ff9fb1cb9916d4bd66fe0b34f08235b0957500bde23f40d"
+  },
+  "M2425V2_U_F0481": {
+    "new_name": "M2425V6_FROM_V4_U_F0481",
+    "old": {
+      "unit": "F0481",
+      "quote": "Essa chave não é uma coordenada semântica aprendida."
+    },
+    "new": {
+      "unit": "F0488",
+      "quote": "Essa chave não é uma coordenada semântica aprendida."
+    },
+    "quote_sha256": "180a0f88d2dbebaed60a4cde1959b4201bc46e243c1b07d6faca690a7519f125"
+  },
+  "M2425V2_U_F0482": {
+    "new_name": "M2425V6_FROM_V4_U_F0482",
+    "old": {
+      "unit": "F0482",
+      "quote": "Não inferimos dessas operações a versão, o idioma ou todas as opções efetivamente usados no servidor histórico."
+    },
+    "new": {
+      "unit": "F0489",
+      "quote": "Não inferimos dessas operações a versão, o idioma ou todas as opções efetivamente usados no servidor histórico."
+    },
+    "quote_sha256": "de1e68527ea28b6fce70e1c7e51d384c0c75d4ac08c9232bc74748f2023d36b6"
+  },
+  "M2425V2_U_F0483": {
+    "new_name": "M2425V6_FROM_V4_U_F0483",
+    "old": {
+      "unit": "F0483",
+      "quote": "Para explicar apenas a forma esparsa, nosso vocabulário didático tem tubo, pvc, 100 e 75: o texto tubo pvc 100 teria frequências um, um, um e zero; guardamos índices zero, um e dois, com valores um, um e um."
+    },
+    "new": {
+      "unit": "F0490",
+      "quote": "Para explicar apenas a forma esparsa, nosso vocabulário didático tem tubo, pvc, 100 e 75: o texto tubo pvc 100 teria frequências um, um, um e zero; guardamos índices zero, um e dois, com valores um, um e um."
+    },
+    "quote_sha256": "152db56b56266dfa8607c6909f4a4b5ec704bbdaeb3f8f4d827d19efdb6ad5f7"
+  },
+  "M2425V2_U_F0484": {
+    "new_name": "M2425V6_FROM_V4_U_F0484",
+    "old": {
+      "unit": "F0484",
+      "quote": "Esses índices pequenos são convenção didática, não os hashes reais; as frequências simples também não são os pesos documentais BM25."
+    },
+    "new": {
+      "unit": "F0491",
+      "quote": "Esses índices pequenos são convenção didática, não os hashes reais; as frequências simples também não são os pesos documentais BM25."
+    },
+    "quote_sha256": "3b1c62c4e86bc5725a6aec60169901ae6550591c0502eeb00e218cd5a5e8e64f"
+  },
+  "M2425V2_U_F0485": {
+    "new_name": "M2425V6_FROM_V4_U_F0485",
+    "old": {
+      "unit": "F0485",
+      "quote": "A fórmula mostrada é a parcela documental implementada na dependência: f conta ocorrências do termo preparado, L conta os termos preparados do documento, a controla a saturação, b o ajuste pelo comprimento e L₀ o comprimento de referência [FastEmbed 0.8.0]."
+    },
+    "new": {
+      "unit": "F0492",
+      "quote": "A fórmula mostrada é a parcela documental implementada na dependência: f conta ocorrências do termo preparado, L conta os termos preparados do documento, a controla a saturação, b o ajuste pelo comprimento e L₀ o comprimento de referência [FastEmbed 0.8.0]."
+    },
+    "quote_sha256": "3c90c0094f457c61f72ca31ce55663a27b2c2f4fc4cb5bf2f3f513af632f8c26"
+  },
+  "M2425V2_U_F0486": {
+    "new_name": "M2425V6_FROM_V4_U_F0486",
+    "old": {
+      "unit": "F0486",
+      "quote": "Fixando a em 1,2 e L igual a L₀ no exemplo, uma ocorrência dá peso um, e duas dão 1,375: cresce menos que o dobro."
+    },
+    "new": {
+      "unit": "F0493",
+      "quote": "Fixando a em 1,2 e L igual a L₀ no exemplo, uma ocorrência dá peso um, e duas dão 1,375: cresce menos que o dobro."
+    },
+    "quote_sha256": "ddf4558495ac9e262e2f34cb76b83481079d8136d143b9dc167e1d4750560e79"
+  },
+  "M2425V2_U_F0487": {
+    "new_name": "M2425V6_FROM_V4_U_F0487",
+    "old": {
+      "unit": "F0487",
+      "quote": "São contas sintéticas."
+    },
+    "new": {
+      "unit": "F0494",
+      "quote": "São contas sintéticas."
+    },
+    "quote_sha256": "3317d7ccc97011779aef4a0df893ddfdc20bcdaf33824b8e15afd43fb5c81e9f"
+  },
+  "M2425V2_U_F0488": {
+    "new_name": "M2425V6_FROM_V4_U_F0488",
+    "old": {
+      "unit": "F0488",
+      "quote": "A consulta usa índices de termos únicos com peso um [FastEmbed 0.8.0]."
+    },
+    "new": {
+      "unit": "F0495",
+      "quote": "A consulta usa índices de termos únicos com peso um [FastEmbed 0.8.0]."
+    },
+    "quote_sha256": "b7a10cf2a2f4a0ce52310034f7861e3394330600399df24f7fd0eff1dd3ae92c"
+  },
+  "M2425V2_U_F0489": {
+    "new_name": "M2425V6_FROM_V4_U_F0489",
+    "old": {
+      "unit": "F0489",
+      "quote": "A frequência documental conta quantos documentos contêm um termo, não quantas vezes ele se repete dentro de um documento [Manning et al., 2008]."
+    },
+    "new": {
+      "unit": "F0496",
+      "quote": "A frequência documental conta quantos documentos contêm um termo, não quantas vezes ele se repete dentro de um documento [Manning et al., 2008]."
+    },
+    "quote_sha256": "7a9645c4099b2841e282d2830d501863d5f786aa281e590547111e5cb8b842f4"
+  },
+  "M2425V2_U_F0490": {
+    "new_name": "M2425V6_FROM_V4_U_F0490",
+    "old": {
+      "unit": "F0490",
+      "quote": "A frequência inversa de documentos, ou IDF, dá maior peso aos termos presentes em menos documentos da coleção [Manning et al., 2008]."
+    },
+    "new": {
+      "unit": "F0497",
+      "quote": "A frequência inversa de documentos, ou IDF, dá maior peso aos termos presentes em menos documentos da coleção [Manning et al., 2008]."
+    },
+    "quote_sha256": "7447527275c4c83c43815710bcfcaa7840d783f04e2a2ec34c11b616eb9a4006"
+  },
+  "M2425V2_U_F0491": {
+    "new_name": "M2425V6_FROM_V4_U_F0491",
+    "old": {
+      "unit": "F0491",
+      "quote": "Uma definição didática é IDF = log₁₀(N/df), em que N é o total de documentos e df é o número dos que contêm o termo [Manning et al., 2008]."
+    },
+    "new": {
+      "unit": "F0498",
+      "quote": "Uma definição didática é IDF = log₁₀(N/df), em que N é o total de documentos e df é o número dos que contêm o termo [Manning et al., 2008]."
+    },
+    "quote_sha256": "fae66626222b59c0ec4480656021086e9227c536b24289d4f8e2c9210ab009c4"
+  },
+  "M2425V2_U_F0492": {
+    "new_name": "M2425V6_FROM_V4_U_F0492",
+    "old": {
+      "unit": "F0492",
+      "quote": "Num exemplo sintético com cem documentos, um termo presente em dez recebe IDF um; um termo presente em todos recebe zero."
+    },
+    "new": {
+      "unit": "F0499",
+      "quote": "Num exemplo sintético com cem documentos, um termo presente em dez recebe IDF um; um termo presente em todos recebe zero."
+    },
+    "quote_sha256": "1bfd0d9e641b20546c8d2f49ab6dfa8589e8c25679e11d8a7fb56dd77e9b7f92"
+  },
+  "M2425V2_U_F0493": {
+    "new_name": "M2425V6_FROM_V4_U_F0493",
+    "old": {
+      "unit": "F0493",
+      "quote": "Essa conta ilustra a definição do livro, não a fórmula ou a configuração histórica do Qdrant."
+    },
+    "new": {
+      "unit": "F0500",
+      "quote": "Essa conta ilustra a definição do livro, não a fórmula ou a configuração histórica do Qdrant."
+    },
+    "quote_sha256": "753fc2dd90efa311eeabc6132a0bf26d51442a095010f2696f048fab09f855e6"
+  },
+  "M2425V2_U_F0494": {
+    "new_name": "M2425V6_FROM_V4_U_F0494",
+    "old": {
+      "unit": "F0494",
+      "quote": "Na pontuação documentada pela dependência, somam-se as contribuições dos termos coincidentes; cada contribuição multiplica a parcela documental pelo fator IDF calculado no servidor [FastEmbed 0.8.0]."
+    },
+    "new": {
+      "unit": "F0501",
+      "quote": "Na pontuação documentada pela dependência, somam-se as contribuições dos termos coincidentes; cada contribuição multiplica a parcela documental pelo fator IDF calculado no servidor [FastEmbed 0.8.0]."
+    },
+    "quote_sha256": "617cdb04e4e5e76343f192b3a4e9311e036ddf4ff79ea23bbf578bebadf218bc"
+  },
+  "M2425V2_U_F0495": {
+    "new_name": "M2425V6_FROM_V4_U_F0495",
+    "old": {
+      "unit": "F0495",
+      "quote": "O construtor local não declara esse modificador; por isso, não afirmamos que ele esteve ativo nos experimentos nem que a parcela documental isolada seja a pontuação histórica completa."
+    },
+    "new": {
+      "unit": "F0502",
+      "quote": "O construtor local não declara esse modificador; por isso, não afirmamos que ele esteve ativo nos experimentos nem que a parcela documental isolada seja a pontuação histórica completa."
+    },
+    "quote_sha256": "dbb96161c4d3646161cfbf56e9ef7b4c2764e27b50555a3471ee969fb627b47b"
+  },
+  "M2425V2_U_F0496": {
+    "new_name": "M2425V6_FROM_V4_U_F0496",
+    "old": {
+      "unit": "F0496",
+      "quote": "O nome Qdrant/bm25 identifica a dependência usada, não comprova sua configuração histórica integral."
+    },
+    "new": {
+      "unit": "F0503",
+      "quote": "O nome Qdrant/bm25 identifica a dependência usada, não comprova sua configuração histórica integral."
+    },
+    "quote_sha256": "c3553fc80be403efdbb3533a2a0b1ce128554afe5918b6b3e7ed65f4e5f190d0"
+  }
+}

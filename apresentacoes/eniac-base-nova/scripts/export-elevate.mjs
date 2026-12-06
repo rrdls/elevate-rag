@@ -1,0 +1,114 @@
+import assert from 'node:assert/strict';
+import { mkdir } from 'node:fs/promises';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { PDFDocument } from 'pdf-lib';
+import { launchBrowser } from './browser.mjs';
+import { startServer } from './server.mjs';
+
+const browser = await launchBrowser();
+const server = await startServer();
+const screenshotDir = process.env.ELEVATE_SCREENSHOTS;
+const viewport = { width: 1664, height: 1088 };
+const url = server.url + '/elevate.html';
+const faults = [];
+const geometry = [];
+
+async function prepare(page, suffix = '') {
+  page.on('pageerror', err => faults.push(err.message));
+  page.on('response', response => {
+    if (!response.ok() && response.status() !== 304) faults.push(`${response.status()} ${response.url()}`);
+  });
+  await page.route('**/*', route => route.request().url().startsWith(server.url + '/') ? route.continue() : route.abort());
+  await page.goto(url + suffix);
+  await page.locator('[data-course-slide]').first().waitFor({state:'attached'});
+  await page.evaluate(async () => {
+    await document.fonts.ready;
+    await Promise.all([...document.images].map(img => img.decode()));
+  });
+}
+
+async function checkFrame(s, mode) {
+  const clipped = await s.evaluate(el => {
+    const frame = el.getBoundingClientRect();
+    const footer = el.querySelector('footer').getBoundingClientRect();
+    return [...el.querySelectorAll('.e-body, .e-body > *, .e-panel, .e-panel > *, .e-quote, .e-diagram text, .e-agenda li, .e-lesson-index a, img')]
+      .filter(n => !n.closest('.e-paper') || getComputedStyle(n.closest('.e-paper')).display !== 'none')
+      .flatMap(n => {
+        const b = n.getBoundingClientRect();
+        if (!b.width || !b.height || (b.left >= frame.left-1 && b.right <= frame.right+1 && b.top >= frame.top-1 && b.bottom <= footer.top + 1)) return [];
+        return [{name:n.textContent.trim().slice(0,95), left:Math.round(b.left-frame.left), right:Math.round(b.right-frame.right), bottom:Math.round(b.bottom-footer.top)}];
+      });
+  });
+  if (clipped.length) geometry.push({mode, slide: await s.getAttribute('data-course-slide'), clipped});
+}
+
+try {
+  if (screenshotDir) await mkdir(screenshotDir, {recursive:true});
+  const page = await browser.newPage({viewport});
+  await prepare(page);
+  const deck = await page.locator('[data-course-slide]').evaluateAll(slides=>slides.map(el=>({
+    id:Number(el.dataset.courseSlide), section:el.dataset.section, title:el.querySelector('h1').textContent,
+  })));
+  assert.deepEqual(deck.slice(0,4).map(s=>s.title),['Retrieval-Augmented Generation','Renato Ramos','Percurso do curso','Fundamentos de LLMs']);
+  const expected = ['1.1','1.1.1','1.1.2','1.1.3','1.2.1','1.2.2','1.2.3','1.2.3.1','1.2.3.2','1.2.3.3','1.2.4','1.3.1','1.3.2','1.3.3','1.3.4','1.3.5','1.3.6','1.3.7'];
+  assert.deepEqual([...new Set(deck.flatMap(s=>s.section?.split(' · ') ?? []))],expected);
+  const go = async id => {
+    await page.evaluate(n=>{location.hash=`slide=${n}`;},id);
+    const target=page.locator(`.current [data-course-slide="${id}"]`);
+    await target.waitFor();
+    return target;
+  };
+  for (const slide of deck) {
+    const current=await go(slide.id);
+    await checkFrame(current,'tela');
+    if(screenshotDir) await current.screenshot({path:path.join(screenshotDir,`tela-${String(slide.id).padStart(2,'0')}.png`)});
+  }
+  await page.keyboard.press('Home');
+  await page.locator('.current [data-course-slide="1"]').waitFor();
+  await page.keyboard.press('ArrowRight');
+  await page.locator('.current [data-course-slide="2"]').waitFor();
+  await page.keyboard.press('End');
+  await page.locator(`.current [data-course-slide="${deck.length}"]`).waitFor();
+  const token = await go(deck.find(s=>s.title==='Uma resposta, um token por vez').id);
+  for (let i=0;i<7;i++) await token.getByRole('button',{name:'Gerar próximo token'}).click();
+  assert.match(await token.locator('.e-transcript').textContent(), /A capital do Brasil é Brasília\./);
+  assert.ok(await token.getByRole('button',{name:'Gerar próximo token'}).isDisabled());
+  await token.getByRole('button',{name:'Reiniciar geração'}).click();
+  assert.match(await token.locator('.e-transcript').textContent(), /Resposta ainda vazia/);
+  const budget = await go(deck.find(s=>s.section==='1.2.3').id);
+  assert.match(await budget.locator('.e-budget-count').textContent(), /20\.000 \/ 20\.000 tokens/);
+  await budget.getByRole('slider',{name:'Quantidade de tokens de documentos'}).focus();
+  await page.keyboard.press('End');
+  assert.match(await budget.getByRole('status').textContent(), /15\.000 tokens além do limite/);
+  await page.keyboard.press('Home');
+  assert.match(await budget.getByRole('status').textContent(), /12\.000 tokens livres/);
+  await budget.getByRole("slider").blur();
+  await page.keyboard.press('n');
+  assert.ok(await page.getByRole('link',{name:'Ver seção no material de gravação'}).isVisible());
+  await page.close();
+
+  const print = await browser.newPage({viewport});
+  await print.emulateMedia({media:'print'});
+  await prepare(print,'?print=1');
+  assert.equal(await print.locator('[data-course-slide]:visible').count(),deck.length);
+  assert.equal(await print.locator('.no-print:visible, .e-live:visible').count(),0);
+  for (const slide of deck) await checkFrame(print.locator(`[data-course-slide="${slide.id}"]`),'PDF');
+  assert.deepEqual(faults,[]);
+  if(geometry.length) console.table(geometry.map(e=>({...e,clipped:JSON.stringify(e.clipped)})));
+  assert.deepEqual(geometry,[]);
+  const buf = await print.pdf({preferCSSPageSize:true, printBackground:true});
+  const pdf = await PDFDocument.load(buf);
+  assert.equal(pdf.getPageCount(),deck.length);
+  assert.ok(pdf.getPages().every(p=>p.getWidth()===960 && p.getHeight()===540));
+  const folder = new URL('../entrega/',import.meta.url);
+  await mkdir(folder,{recursive:true});
+  const filename = fileURLToPath(new URL('elevate-modulo-01.pdf',folder));
+  const {writeFile} = await import('node:fs/promises');
+  await writeFile(filename,buf);
+  console.log(`${deck.length} slides, ${pdf.getPageCount()} páginas 16:9 e dois laboratórios conferidos · Chromium ${browser.version()}`);
+  console.log(filename);
+} finally {
+  await browser.close();
+  await server.close();
+}

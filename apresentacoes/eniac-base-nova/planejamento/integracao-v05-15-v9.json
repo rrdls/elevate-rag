@@ -1,0 +1,27 @@
+{
+  "status": "ONE_LOCAL_JUDGMENT_APPLIED_NOT_DECK_APPROVAL",
+  "baseline_commit": "158b574114002bc29ce0b087d625127c41f06ed4",
+  "canonical_review": {
+    "path": "apresentacoes/eniac-html/validacao/slides-review-v6.json",
+    "sha256": "a8ab040a2f09572b1c94ebc847a622c22425517a7f2855e9f50989536d32a13d"
+  },
+  "changed_pairs": [
+    "S015/V05"
+  ],
+  "other_judgment_objects_preserved_literal_bytes": 556,
+  "quantitative_S015_C04": "UNKNOWN",
+  "gate": {
+    "decision": "REJECTED_RECORD",
+    "statuses": {
+      "PASS": 1,
+      "UNKNOWN": 556
+    },
+    "errors": 1668,
+    "evidence_references": 4,
+    "source_files": 217
+  },
+  "limits": [
+    "Somente V05/15 foi examinado e aplicado; a integridade do registro não aprova os demais critérios.",
+    "O parecer localizado distingue representatividade das figuras da pendência dos quantitativos do grafo."
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "schema_version": 1,
+  "document_sha256": "a3aa28a4f71de1a386687a06f7e94649a8627ed56ce8a870b65fc76ec2142328",
+  "catalog_sha256": "516a705a154bd207268f16d67149109cdd23bd9a7a0ff23c1243662d70f6f856",
+  "protocol_sha256": "6e88e0ee0de1d16a3e99f31aaccd71e5efe6611a0cf0604cea2f3322cff09571",
+  "format": "markdown",
+  "scope": "fragment",
+  "profile": {
+    "path": "/home/rrdls/eqm-code-renato-ramos/perfil-escrita.json",
+    "sha256": "115e7ff7e58d6cd0eed4578bdc927176d3d340bfca70e80b40c7f1ead89e700d",
+    "data": {
+      "schema_version": 1,
+      "language": "pt-BR",
+      "audience": "Banca de mestrado e pesquisadores de Ciência da Computação",
+      "discipline": "Ciência da Computação aplicada à construção civil",
+      "reader_context": {
+        "assumed_knowledge": [
+          "Fundamentos de Ciência da Computação"
+        ],
+        "not_assumed": [
+          "Engenharia Civil",
+          "Orçamentação de obras",
+          "SINAPI e seus catálogos e cadernos técnicos"
+        ],
+        "explanation_policy": "Definir os conceitos da construção civil antes de depender deles; explicar objeto, função, relações e consequência para a pesquisa. Não tratar familiaridade com Computação como domínio automático de toda técnica especializada."
+      },
+      "citation_policy": {
+        "external_sentence_citation": true,
+        "consulted_support_required": true,
+        "verified_reference_required": true,
+        "common_knowledge_exemption": false
+      }
+    },
+    "selection": "explicit"
+  },
+  "units": [
+    {
+      "id": "H0001",
+      "kind": "heading",
+      "start": 2,
+      "end": 38,
+      "line": 1,
+      "text": "Baseline: da busca híbrida à seleção",
+      "level": 1
+    },
+    {
+      "id": "O0001",
+      "kind": "object",
+      "start": 40,
+      "end": 612,
+      "line": 3,
+      "text": "```text\nIndexação offline\nServiços do grafo (Descrição e metadados) → Representações (Densa + esparsa) → Índice Qdrant (Vetores e metadados)\nConsulta da descrição\nDescrição → {Busca densa (Vetores do texto) || Busca lexical (Termos e pesos)} → Fusão RRF (Posições nas listas) → Candidatos (Deduplicar · até k) → Seleção LLM (Até K = 3) → Conferir códigos → Serviços SINAPI\nÍndice Qdrant ⇢ Dados do índice ⇢ {Busca densa || Busca lexical}\nPertencimento à lista não certifica compatibilidade técnica.\nEsquema da implementação do comparador · RRF: [Cormack et al., 2009].\n```",
+      "object_type": "code"
+    },
+    {
+      "id": "P0001",
+      "kind": "paragraph",
+      "start": 614,
+      "end": 1531,
+      "line": 13,
+      "text": "O baseline usa os serviços do mesmo recorte, mas produz os candidatos por busca textual. Na preparação offline, as descrições dos serviços recebem representações densa e esparsa, e o índice conserva também os metadados para a seleção. Na consulta, a descrição percorre duas buscas em paralelo: uma usa os vetores do texto e a outra usa termos e pesos. A fusão por posições recíprocas, ou RRF, combina as posições dos itens nas listas [Cormack et al., 2009]. A implementação deduplica por código e limita os candidatos a k; o modelo recebe a descrição, os candidatos e seus metadados, com pedido de até K igual a três serviços. Depois da resposta, o baseline elimina códigos ausentes da lista e duplicados, preservando as descrições dos candidatos. Essa conferência verifica pertencimento à lista, não demonstra que a seleção é tecnicamente adequada. A seguir, detalhamos a indexação, as duas representações e a fusão."
+    },
+    {
+      "id": "F0001",
+      "kind": "sentence",
+      "start": 614,
+      "end": 702,
+      "line": 13,
+      "text": "O baseline usa os serviços do mesmo recorte, mas produz os candidatos por busca textual.",
+      "parent": "P0001"
+    },
+    {
+      "id": "F0002",
+      "kind": "sentence",
+      "start": 703,
+      "end": 848,
+      "line": 13,
+      "text": "Na preparação offline, as descrições dos serviços recebem representações densa e esparsa, e o índice conserva também os metadados para a seleção.",
+      "parent": "P0001"
+    },
+    {
+      "id": "F0003",
+      "kind": "sentence",
+      "start": 849,
+      "end": 965,
+      "line": 13,
+      "text": "Na consulta, a descrição percorre duas buscas em paralelo: uma usa os vetores do texto e a outra usa termos e pesos.",
+      "parent": "P0001"
+    },
+    {
+      "id": "F0004",
+      "kind": "sentence",
+      "start": 966,
+      "end": 1071,
+      "line": 13,
+      "text": "A fusão por posições recíprocas, ou RRF, combina as posições dos itens nas listas [Cormack et al., 2009].",
+      "parent": "P0001"
+    },
+    {
+      "id": "F0005",
+      "kind": "sentence",
+      "start": 1072,
+      "end": 1240,
+      "line": 13,
+      "text": "A implementação deduplica por código e limita os candidatos a k; o modelo recebe a descrição, os candidatos e seus metadados, com pedido de até K igual a três serviços.",
+      "parent": "P0001"
+    },
+    {
+      "id": "F0006",
+      "kind": "sentence",
+      "start": 1241,
+      "end": 1361,
+      "line": 13,
+      "text": "Depois da resposta, o baseline elimina códigos ausentes da lista e duplicados, preservando as descrições dos candidatos.",
+      "parent": "P0001"
+    },
+    {
+      "id": "F0007",
+      "kind": "sentence",
+      "start": 1362,
+      "end": 1463,
+      "line": 13,
+      "text": "Essa conferência verifica pertencimento à lista, não demonstra que a seleção é tecnicamente adequada.",
+      "parent": "P0001"
+    },
+    {
+      "id": "F0008",
+      "kind": "sentence",
+      "start": 1464,
+      "end": 1531,
+      "line": 13,
+      "text": "A seguir, detalhamos a indexação, as duas representações e a fusão.",
+      "parent": "P0001"
+    },
+    {
+      "id": "T0001",
+      "kind": "transition",
+      "start": 614,
+      "end": 848,
+      "line": 13,
+      "text": "O baseline usa os serviços do mesmo recorte, mas produz os candidatos por busca textual. Na preparação offline, as descrições dos serviços recebem representações densa e esparsa, e o índice conserva também os metadados para a seleção.",
+      "source": "F0001",
+      "target": "F0002",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0002",
+      "kind": "transition",
+      "start": 703,
+      "end": 965,
+      "line": 13,
+      "text": "Na preparação offline, as descrições dos serviços recebem representações densa e esparsa, e o índice conserva também os metadados para a seleção. Na consulta, a descrição percorre duas buscas em paralelo: uma usa os vetores do texto e a outra usa termos e pesos.",
+      "source": "F0002",
+      "target": "F0003",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0003",
+      "kind": "transition",
+      "start": 849,
+      "end": 1071,
+      "line": 13,
+      "text": "Na consulta, a descrição percorre duas buscas em paralelo: uma usa os vetores do texto e a outra usa termos e pesos. A fusão por posições recíprocas, ou RRF, combina as posições dos itens nas listas [Cormack et al., 2009].",
+      "source": "F0003",
+      "target": "F0004",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0004",
+      "kind": "transition",
+      "start": 966,
+      "end": 1240,
+      "line": 13,
+      "text": "A fusão por posições recíprocas, ou RRF, combina as posições dos itens nas listas [Cormack et al., 2009]. A implementação deduplica por código e limita os candidatos a k; o modelo recebe a descrição, os candidatos e seus metadados, com pedido de até K igual a três serviços.",
+      "source": "F0004",
+      "target": "F0005",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0005",
+      "kind": "transition",
+      "start": 1072,
+      "end": 1361,
+      "line": 13,
+      "text": "A implementação deduplica por código e limita os candidatos a k; o modelo recebe a descrição, os candidatos e seus metadados, com pedido de até K igual a três serviços. Depois da resposta, o baseline elimina códigos ausentes da lista e duplicados, preservando as descrições dos candidatos.",
+      "source": "F0005",
+      "target": "F0006",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0006",
+      "kind": "transition",
+      "start": 1241,
+      "end": 1463,
+      "line": 13,
+      "text": "Depois da resposta, o baseline elimina códigos ausentes da lista e duplicados, preservando as descrições dos candidatos. Essa conferência verifica pertencimento à lista, não demonstra que a seleção é tecnicamente adequada.",
+      "source": "F0006",
+      "target": "F0007",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0007",
+      "kind": "transition",
+      "start": 1362,
+      "end": 1531,
+      "line": 13,
+      "text": "Essa conferência verifica pertencimento à lista, não demonstra que a seleção é tecnicamente adequada. A seguir, detalhamos a indexação, as duas representações e a fusão.",
+      "source": "F0007",
+      "target": "F0008",
+      "boundary": "sentence"
+    },
+    {
+      "id": "S0001",
+      "kind": "section",
+      "start": 0,
+      "end": 1531,
+      "line": 1,
+      "text": "# Baseline: da busca híbrida à seleção\n\n```text\nIndexação offline\nServiços do grafo (Descrição e metadados) → Representações (Densa + esparsa) → Índice Qdrant (Vetores e metadados)\nConsulta da descrição\nDescrição → {Busca densa (Vetores do texto) || Busca lexical (Termos e pesos)} → Fusão RRF (Posições nas listas) → Candidatos (Deduplicar · até k) → Seleção LLM (Até K = 3) → Conferir códigos → Serviços SINAPI\nÍndice Qdrant ⇢ Dados do índice ⇢ {Busca densa || Busca lexical}\nPertencimento à lista não certifica compatibilidade técnica.\nEsquema da implementação do comparador · RRF: [Cormack et al., 2009].\n```\n\nO baseline usa os serviços do mesmo recorte, mas produz os candidatos por busca textual. Na preparação offline, as descrições dos serviços recebem representações densa e esparsa, e o índice conserva também os metadados para a seleção. Na consulta, a descrição percorre duas buscas em paralelo: uma usa os vetores do texto e a outra usa termos e pesos. A fusão por posições recíprocas, ou RRF, combina as posições dos itens nas listas [Cormack et al., 2009]. A implementação deduplica por código e limita os candidatos a k; o modelo recebe a descrição, os candidatos e seus metadados, com pedido de até K igual a três serviços. Depois da resposta, o baseline elimina códigos ausentes da lista e duplicados, preservando as descrições dos candidatos. Essa conferência verifica pertencimento à lista, não demonstra que a seleção é tecnicamente adequada. A seguir, detalhamos a indexação, as duas representações e a fusão.",
+      "heading": "H0001",
+      "level": 1
+    },
+    {
+      "id": "D0001",
+      "kind": "document",
+      "start": 0,
+      "end": 1531,
+      "line": 1,
+      "text": "# Baseline: da busca híbrida à seleção\n\n```text\nIndexação offline\nServiços do grafo (Descrição e metadados) → Representações (Densa + esparsa) → Índice Qdrant (Vetores e metadados)\nConsulta da descrição\nDescrição → {Busca densa (Vetores do texto) || Busca lexical (Termos e pesos)} → Fusão RRF (Posições nas listas) → Candidatos (Deduplicar · até k) → Seleção LLM (Até K = 3) → Conferir códigos → Serviços SINAPI\nÍndice Qdrant ⇢ Dados do índice ⇢ {Busca densa || Busca lexical}\nPertencimento à lista não certifica compatibilidade técnica.\nEsquema da implementação do comparador · RRF: [Cormack et al., 2009].\n```\n\nO baseline usa os serviços do mesmo recorte, mas produz os candidatos por busca textual. Na preparação offline, as descrições dos serviços recebem representações densa e esparsa, e o índice conserva também os metadados para a seleção. Na consulta, a descrição percorre duas buscas em paralelo: uma usa os vetores do texto e a outra usa termos e pesos. A fusão por posições recíprocas, ou RRF, combina as posições dos itens nas listas [Cormack et al., 2009]. A implementação deduplica por código e limita os candidatos a k; o modelo recebe a descrição, os candidatos e seus metadados, com pedido de até K igual a três serviços. Depois da resposta, o baseline elimina códigos ausentes da lista e duplicados, preservando as descrições dos candidatos. Essa conferência verifica pertencimento à lista, não demonstra que a seleção é tecnicamente adequada. A seguir, detalhamos a indexação, as duas representações e a fusão.",
+      "scope": "fragment"
+    },
+    {
+      "id": "G0001",
+      "kind": "fragment",
+      "start": 0,
+      "end": 1531,
+      "line": 1,
+      "text": "# Baseline: da busca híbrida à seleção\n\n```text\nIndexação offline\nServiços do grafo (Descrição e metadados) → Representações (Densa + esparsa) → Índice Qdrant (Vetores e metadados)\nConsulta da descrição\nDescrição → {Busca densa (Vetores do texto) || Busca lexical (Termos e pesos)} → Fusão RRF (Posições nas listas) → Candidatos (Deduplicar · até k) → Seleção LLM (Até K = 3) → Conferir códigos → Serviços SINAPI\nÍndice Qdrant ⇢ Dados do índice ⇢ {Busca densa || Busca lexical}\nPertencimento à lista não certifica compatibilidade técnica.\nEsquema da implementação do comparador · RRF: [Cormack et al., 2009].\n```\n\nO baseline usa os serviços do mesmo recorte, mas produz os candidatos por busca textual. Na preparação offline, as descrições dos serviços recebem representações densa e esparsa, e o índice conserva também os metadados para a seleção. Na consulta, a descrição percorre duas buscas em paralelo: uma usa os vetores do texto e a outra usa termos e pesos. A fusão por posições recíprocas, ou RRF, combina as posições dos itens nas listas [Cormack et al., 2009]. A implementação deduplica por código e limita os candidatos a k; o modelo recebe a descrição, os candidatos e seus metadados, com pedido de até K igual a três serviços. Depois da resposta, o baseline elimina códigos ausentes da lista e duplicados, preservando as descrições dos candidatos. Essa conferência verifica pertencimento à lista, não demonstra que a seleção é tecnicamente adequada. A seguir, detalhamos a indexação, as duas representações e a fusão."
+    }
+  ],
+  "exclusions": [],
+  "risks": [
+    {
+      "id": "R0001",
+      "unit": "F0007",
+      "category": "precision",
+      "quote": "adequada"
+    }
+  ],
+  "automatic_failures": []
+}

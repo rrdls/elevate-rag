@@ -1,0 +1,716 @@
+{
+  "schema_version": 1,
+  "kind": "LOCALIZED_RECHECK_C02_NOT_GLOBAL_APPROVAL",
+  "reviewer": "/root/html_method_evidence",
+  "created_at": "2026-10-18T04:08:17.465353+00:00",
+  "status": "LOCAL_C02_FAILURES_RESOLVED_ON_V6_NOT_DECK_APPROVAL",
+  "scope": {
+    "judgments": [
+      [
+        "S036",
+        "C02"
+      ],
+      [
+        "S041",
+        "C02"
+      ]
+    ],
+    "connections": [
+      "35→36",
+      "36→37",
+      "36→41"
+    ],
+    "audience": "Cientistas da Computação não especialistas em Engenharia Civil; explicação proporcional da unidade e da contabilização.",
+    "excluded": [
+      "C01 integral",
+      "F21 global",
+      "demais critérios científicos/HTML",
+      "aprovação bibliográfica integral",
+      "aprovação do deck",
+      "reconstrução do tokenizador histórico"
+    ]
+  },
+  "versions": {
+    "master": {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+      "sha256": "9cf1ca2965d9ef680d451ffe10e2f8ad6d8b47aca75fcb604df40b89217ff972"
+    },
+    "deck": {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+      "sha256": "aa7a00998e8d35db8262704db0706257c047ecd3d071a947d8c06575f4ac092e"
+    },
+    "compound": {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/cientifica/material-composto-v6.md",
+      "sha256": "e36182004d9705554465b77a5a561045c610952c2a01d1c1c7bf1e8663c35c31"
+    },
+    "manifest": {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/cientifica/manifest-v6.json",
+      "sha256": "23b1ab175224c7e85afc39114acc24837201b82596325bd842fa002281f52356"
+    },
+    "inventory": {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v4.json",
+      "sha256": "12e486092d04465250b6378bc10681d92827b2d0ff1a51e6f0c692aaac4089fc"
+    },
+    "pdf": {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-draft.pdf",
+      "sha256": "bd95efaa3ba019b286b6354d3090a5448309a8f4e01607906e38b1ccea34ae88"
+    },
+    "catalog": {
+      "path": "/home/rrdls/eqm-code-renato-ramos/.agents/skills/create-html-slides/references/review-criteria.json",
+      "sha256": "7bd23eed9972cd2f6ea601a49b005474aee532562fafef6e222c04194a3bafac"
+    },
+    "previous_md": {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-semantica-32-45-v1.md",
+      "sha256": "a594428a74e12b2a1c4d2b1c442e1013ac6aebebddc99164f1b0329ca355d1f3"
+    },
+    "previous_json": {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-semantica-32-45-v1.json",
+      "sha256": "061526eb78413c55046768f07bbb5a536a76c733e1837aa7b61c2f6eb2a81729"
+    },
+    "preparation": {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/preparacao-reparo-tokens-v1.json",
+      "sha256": "f8a7470c8dfab6a995f7b8aaa885de893d63c31a8b115b5d736f74d1b0830c88"
+    },
+    "pipeline": {
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/pipeline.py",
+      "sha256": "0bae46d982ba579bdf60a548de5b9fd21dd7e6b890965095929f14f3fb0d16f8"
+    },
+    "baseline": {
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/semantic_baseline/pipeline.py",
+      "sha256": "515ccccd36c7e57d5134da788c3ab36e4b91377c145d76f29c3201948c91c2cb"
+    },
+    "evaluator": {
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/evaluation_kg/evaluator.py",
+      "sha256": "f3f70757b1292190bc03bb7ad42a3dedfd9f3102ba113cf10092f01c09135a59"
+    }
+  },
+  "summary": {
+    "C02": {
+      "PASS": 2,
+      "FAIL": 0,
+      "UNKNOWN": 0,
+      "NA": 0
+    },
+    "connections": {
+      "PASS": 3,
+      "FAIL": 0,
+      "UNKNOWN": 0
+    },
+    "previous_v1_preserved": true
+  },
+  "primary_source_consultation": {
+    "title": "Understand and count tokens",
+    "author": "Google",
+    "product": "Gemini API — Google AI for Developers",
+    "url": "https://ai.google.dev/gemini-api/docs/tokens",
+    "directly_opened_this_recheck": true,
+    "extent": "Abertura e seção About tokens; metadados de uso atuais apenas como contexto, não configuração histórica.",
+    "locator": "Linhas90/95 na consulta direta da página oficial",
+    "quotes": [
+      "process input and output at a granularity called a token",
+      "Long words are broken up into several tokens."
+    ],
+    "durable_excerpt_container": {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/preparacao-reparo-tokens-v1.json",
+      "sha256": "f8a7470c8dfab6a995f7b8aaa885de893d63c31a8b115b5d736f74d1b0830c88",
+      "locator": "/official_source/quotes; /official_source/receipt"
+    },
+    "provenance_limit": "A consulta própria confirma o conteúdo primário. O SHA do HTML no recibo da preparação identifica a consulta anterior daquele revisor; não alego ter baixado nesta rodada bytes HTML idênticos nem salvo uma página integral nova.",
+    "full_entry_in_current_slide45": "GOOGLE. [Understand and count tokens](https://ai.google.dev/gemini-api/docs/tokens). Gemini API — Google AI for Developers, s.d. Acesso em: 18 out. 2026. Fonte conceitual; não comprova o tokenizador histórico do experimento.",
+    "publication_date": "Original não estabelecida; s.d. não foi substituído pelo ano de acesso."
+  },
+  "judgments": [
+    {
+      "unit": "S036",
+      "criterion": "C02",
+      "status": "PASS",
+      "reason": "A primeira frase da fala define a unidade de texto e sua possível granularidade subpalavra antes da leitura do consumo. A seguinte define os contadores de metadados, atribuição ao caminho e média por descrição. O reúso do prefixo é explicado como atribuição, não execução física independente. A fonte oficial aberta sustenta a definição, enquanto código e registros sustentam a medida própria; não se confundem token lexical BM25, palavra, preço, latência ou configuração histórica.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "9cf1ca2965d9ef680d451ffe10e2f8ad6d8b47aca75fcb604df40b89217ff972",
+          "locator": "linhas 492–492"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-36.png",
+          "sha256": "97c82da223496f3341e7f787a812771c42ab791bb0f907c2d032a404ae6058de",
+          "locator": "Tela 36, composição inteira aberta na versão v6"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-36.png",
+          "sha256": "6153da01f1df5620d870a5087baf43b39ca05b6cac1ca1725b39f48ae2dae6b8",
+          "locator": "PDF bd95…, página 36, composição aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/pipeline.py",
+          "sha256": "0bae46d982ba579bdf60a548de5b9fd21dd7e6b890965095929f14f3fb0d16f8",
+          "locator": "91–156;177–248;3319–3357;3384–3389"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/evaluation_kg/evaluator.py",
+          "sha256": "f3f70757b1292190bc03bb7ad42a3dedfd9f3102ba113cf10092f01c09135a59",
+          "locator": "858–909"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/preparacao-reparo-tokens-v1.json",
+          "sha256": "f8a7470c8dfab6a995f7b8aaa885de893d63c31a8b115b5d736f74d1b0830c88",
+          "locator": "/official_source/quotes; definição consultada também diretamente na página oficial Google, abertura/About tokens"
+        }
+      ],
+      "na_condition": null
+    },
+    {
+      "unit": "S041",
+      "criterion": "C02",
+      "status": "PASS",
+      "reason": "A retomada ‘maior uso de chamadas e tokens’ encontra agora preparação operacional suficiente na abertura da fala36. O fechamento sintetiza o trade-off já explicado, preserva o recorte e não acrescenta conversão financeira ou garantia de compatibilidade. Não exige repetir definição no fecho; o percurso36→41 foi relido na versão v6.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "9cf1ca2965d9ef680d451ffe10e2f8ad6d8b47aca75fcb604df40b89217ff972",
+          "locator": "linhas 562–562"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-41.png",
+          "sha256": "04f35bc8207f068c77086b8175ee124a9d9c37e830065677c099da562e3d4c9e",
+          "locator": "Tela 41, composição inteira aberta na versão v6"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-41.png",
+          "sha256": "8f9a99eba19a0b311b5b153552dc9c1f8e516cf1ba28f6b1a33a3c1053a92121",
+          "locator": "PDF bd95…, página 41, composição aberta e confrontada com a tela"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "9cf1ca2965d9ef680d451ffe10e2f8ad6d8b47aca75fcb604df40b89217ff972",
+          "locator": "linhas 492–492"
+        }
+      ],
+      "na_condition": null
+    }
+  ],
+  "propositions_examined": [
+    {
+      "id": "TOK_C01",
+      "origin": "external",
+      "text": "Token é uma unidade de texto processada pelo modelo e pode ser apenas parte de uma palavra (Google, Gemini API, s.d.).",
+      "assessment": "SUPPORTED_FOR_LOCAL_C02",
+      "citation": "(Google, Gemini API, s.d.)",
+      "source": "Google, Understand and count tokens, abertura/About tokens, linhas90/95 da consulta direta",
+      "reason": "Granularidade do processamento e divisão de palavras longas sustentam a formulação proporcional. Não afirma que token é sempre palavra ou que esta documentação descreva tokenizador histórico."
+    },
+    {
+      "id": "TOK_C02",
+      "origin": "own_method",
+      "text": "Nesta tabela, usamos os totais de tokens registrados nos metadados de uso das chamadas de LLM atribuídas ao caminho completo e calculamos a média por descrição.",
+      "assessment": "SUPPORTED_FOR_LOCAL_C02",
+      "source": "pipeline.py91–156,177–215; evaluator.py858–909; nova conferência delimitada dos4.248registros",
+      "reason": "São totais recebidos nos metadados, somados por caminho e depois promediados por descrição com total; não tokenização local para recalcular consumo."
+    },
+    {
+      "id": "TOK_C03",
+      "origin": "own_method",
+      "text": "As etapas comuns aos valores de k são atribuídas a cada caminho; somar essas condições como execuções físicas independentes mudaria a medida.",
+      "assessment": "SUPPORTED_FOR_LOCAL_C02",
+      "source": "pipeline.py218–223,3324–3357,3384–3389",
+      "reason": "Clona o coletor do prefixo para cada variante; somar variantes como execuções independentes contaria novamente trabalho compartilhado."
+    },
+    {
+      "id": "TOK_C04",
+      "origin": "own_result",
+      "text": "As médias atribuídas ao caminho completo foram 6,31 chamadas com GPT e 6,35 com Gemini.",
+      "assessment": "UNCHANGED_AND_CONTEXT_CHECKED",
+      "reason": "A nova definição não altera a unidade das chamadas. O coletor conta retornos registrados, não promete todas as tentativas físicas."
+    },
+    {
+      "id": "TOK_C05",
+      "origin": "own_result",
+      "text": "Nas seis condições, as razões de tokens entre proposta e comparador variaram de 2,49 a 5,66.",
+      "assessment": "UNCHANGED_AND_CONTEXT_CHECKED",
+      "reason": "A definição não transforma tokens em custo monetário; médias e razões continuam ligadas aos contadores preservados."
+    },
+    {
+      "id": "TOK_C06",
+      "origin": "own_result",
+      "text": "Para Gemini com quinze candidatos, a razão é 2,64, calculada dos totais não arredondados.",
+      "assessment": "UNCHANGED_AND_CONTEXT_CHECKED",
+      "reason": "A abertura nova mantém o mesmo sentido operacional do total; não redefine o total universalmente como soma de todas as categorias retornadas."
+    },
+    {
+      "id": "TOK_C07",
+      "origin": "own_inference",
+      "text": "A tabela mostra médias arredondadas, por isso não devemos reconstruir a razão dividindo apenas esses números abreviados.",
+      "assessment": "SUPPORTED_FOR_LOCAL_C02",
+      "reason": "Regra de cálculo explicada; linguagem proporcional à apresentação."
+    },
+    {
+      "id": "TOK_C08",
+      "origin": "own_definition",
+      "text": "Esses indicadores não medem preço, tempo de resposta ou custo integral de implantação.",
+      "assessment": "SUPPORTED_FOR_LOCAL_C02",
+      "reason": "Limite de medida preservado; não se atribui à documentação atual uma taxa financeira ou latência histórica."
+    }
+  ],
+  "connections": [
+    {
+      "id": "S035_TO_S036",
+      "source": "S035",
+      "target": "S036",
+      "status": "PASS",
+      "relation": "Mudança de diagnóstico de qualidade dos atributos para consumo operacional, anunciada pelo título e por ‘Nesta tabela’.",
+      "reason": "A fala35 encerra com a limitação causal de médias em subconjuntos348/325; a36 começa nova medida, define sua unidade, origem dos contadores e média por descrição. Não compara F1 com tokens nem transfere os subconjuntos de atributos para o custo. O caminho completo e as seis condições voltam a ser a base; a cobertura dos contadores foi conferida nos354registros de cada condição.",
+      "anchors": [
+        {
+          "slide": 35,
+          "quote": "A diferença entre as médias descreve esses subconjuntos; não demonstra que corrigir componentes causaria exatamente esse aumento em qualquer entrada."
+        },
+        {
+          "slide": 36,
+          "quote": "Nesta tabela, usamos os totais de tokens registrados nos metadados de uso das chamadas de LLM atribuídas ao caminho completo e calculamos a média por descrição."
+        }
+      ]
+    },
+    {
+      "id": "S036_TO_S037",
+      "source": "S036",
+      "target": "S037",
+      "status": "PASS",
+      "relation": "Continuação dos diagnósticos com mudança explícita de consumo para estado da saída.",
+      "reason": "A36 termina negando preço/tempo/custo integral. A37 identifica descrições sem código final, k e N354, sem confundir menos tokens com menos erros ou vazio com rejeição correta. A unidade descrição é mantida; o novo desfecho é nomeado na figura e na fala.",
+      "anchors": [
+        {
+          "slide": 36,
+          "quote": "Esses indicadores não medem preço, tempo de resposta ou custo integral de implantação."
+        },
+        {
+          "slide": 37,
+          "quote": "Como todas as entradas deste benchmark têm referência não vazia, uma saída vazia não demonstra rejeição correta de um serviço incompatível."
+        }
+      ]
+    },
+    {
+      "id": "S036_TO_S041",
+      "source": "S036",
+      "target": "S041",
+      "status": "PASS",
+      "relation": "Síntese do trade-off operacional já apresentado.",
+      "reason": "Token e atribuição ao caminho estão definidos36 antes da retomada41. ‘Maior uso’ conserva a propriedade medida, sem virar maior preço, latência ou gasto físico independente do prefixo. A conclusão permanece vinculação no recorte avaliado, não orçamento completo.",
+      "anchors": [
+        {
+          "slide": 36,
+          "quote": "Token é uma unidade de texto processada pelo modelo e pode ser apenas parte de uma palavra (Google, Gemini API, s.d.)."
+        },
+        {
+          "slide": 36,
+          "quote": "As etapas comuns aos valores de k são atribuídas a cada caminho; somar essas condições como execuções físicas independentes mudaria a medida."
+        },
+        {
+          "slide": 41,
+          "quote": "Voltando à pergunta inicial, a proposta apresentou Hit@3 maior que o comparador nos seis pares avaliados, com maior uso de chamadas e tokens."
+        }
+      ]
+    }
+  ],
+  "mechanism_reconstruction": {
+    "what": "Unidade do processamento de texto; não palavra inteira obrigatória.",
+    "input": "Metadados de uso retornados nas chamadas de LLM.",
+    "operation": "Somar total_tokens das chamadas com uso atribuídas à condição; calcular média por descrição com totais.",
+    "parameters": "Prefixo comum atribuído a cada k;354descrições com totais em cada condição examinada.",
+    "output": "Média de consumo registrada e razão entre métodos no mesmo modelo/k.",
+    "example_need": "Não é necessário inventar segmentação de PVC/100MM: a explicação não compara tokenizadores. A tabela e o exemplo real preservado permitem acompanhar a soma/média. Reconstrução de treinamento/tokenização completa não é exigida para este argumento.",
+    "limits": "Sem conversão para dinheiro/tempo, sem soma adicional de reasoning, sem afirmar tokenizador histórico ou contagem de todas as tentativas físicas."
+  },
+  "read_only_checks": {
+    "usage_function_fixtures": {
+      "supplied_total": {
+        "input_tokens": 100,
+        "output_tokens": 50,
+        "reasoning_tokens": 10,
+        "total_tokens": 300
+      },
+      "missing_total_fallback": {
+        "input_tokens": 100,
+        "output_tokens": 50,
+        "reasoning_tokens": 10,
+        "total_tokens": 150
+      }
+    },
+    "records_rechecked": 4248,
+    "conditions": [
+      {
+        "method": "grafo",
+        "folder": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/results/consolidated-gemini-3.1-flash-lite-chain-kg-graphdb-consolidated-spreadsheet-fgtop3-cadtop3-ctop3-distop3-reasoning-low-k10",
+        "N": 354,
+        "N_with_totals": 354,
+        "calls_without_usage": 0,
+        "total_vs_call_sum_mismatches": 0,
+        "total_tokens": 6308493,
+        "mean_per_description": 17820.601694915254,
+        "report": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/results/consolidated-gemini-3.1-flash-lite-chain-kg-graphdb-consolidated-spreadsheet-fgtop3-cadtop3-ctop3-distop3-reasoning-low-k10/report.json",
+          "sha256": "8d31973b90e13213357563d46f70d8cbc825efba858b4ba89e227438a960853d"
+        }
+      },
+      {
+        "method": "grafo",
+        "folder": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/results/consolidated-gemini-3.1-flash-lite-chain-kg-graphdb-consolidated-spreadsheet-fgtop3-cadtop3-ctop3-distop3-reasoning-low-k15",
+        "N": 354,
+        "N_with_totals": 354,
+        "calls_without_usage": 0,
+        "total_vs_call_sum_mismatches": 0,
+        "total_tokens": 6875714,
+        "mean_per_description": 19422.9209039548,
+        "report": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/results/consolidated-gemini-3.1-flash-lite-chain-kg-graphdb-consolidated-spreadsheet-fgtop3-cadtop3-ctop3-distop3-reasoning-low-k15/report.json",
+          "sha256": "d2febfb8ffb2a7e8ab7a0e001f7fcabe8cc91b81fce19f1989c1871b2f7b9ca1"
+        }
+      },
+      {
+        "method": "grafo",
+        "folder": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/results/consolidated-gemini-3.1-flash-lite-chain-kg-graphdb-consolidated-spreadsheet-fgtop3-cadtop3-ctop3-distop3-reasoning-low-k5",
+        "N": 354,
+        "N_with_totals": 354,
+        "calls_without_usage": 0,
+        "total_vs_call_sum_mismatches": 0,
+        "total_tokens": 5704032,
+        "mean_per_description": 16113.084745762711,
+        "report": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/results/consolidated-gemini-3.1-flash-lite-chain-kg-graphdb-consolidated-spreadsheet-fgtop3-cadtop3-ctop3-distop3-reasoning-low-k5/report.json",
+          "sha256": "2711072e3fc6804a5ba4e59b89487c64ba606d0ff7146a0326316b3cfb74203e"
+        }
+      },
+      {
+        "method": "grafo",
+        "folder": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/results/consolidated-gpt-5.4-nano-openai-chain-kg-graphdb-consolidated-spreadsheet-fgtop3-cadtop3-ctop3-distop3-reasoning-low-k10",
+        "N": 354,
+        "N_with_totals": 354,
+        "calls_without_usage": 0,
+        "total_vs_call_sum_mismatches": 0,
+        "total_tokens": 5722310,
+        "mean_per_description": 16164.717514124293,
+        "report": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/results/consolidated-gpt-5.4-nano-openai-chain-kg-graphdb-consolidated-spreadsheet-fgtop3-cadtop3-ctop3-distop3-reasoning-low-k10/report.json",
+          "sha256": "ba2119d7a765d8e1b78ee1bfb8446bf2d76790a0a8f8b1466c50b05aee1f084f"
+        }
+      },
+      {
+        "method": "grafo",
+        "folder": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/results/consolidated-gpt-5.4-nano-openai-chain-kg-graphdb-consolidated-spreadsheet-fgtop3-cadtop3-ctop3-distop3-reasoning-low-k15",
+        "N": 354,
+        "N_with_totals": 354,
+        "calls_without_usage": 0,
+        "total_vs_call_sum_mismatches": 0,
+        "total_tokens": 6172795,
+        "mean_per_description": 17437.274011299436,
+        "report": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/results/consolidated-gpt-5.4-nano-openai-chain-kg-graphdb-consolidated-spreadsheet-fgtop3-cadtop3-ctop3-distop3-reasoning-low-k15/report.json",
+          "sha256": "803727cb3e1306e2c3a56e56da0c596a0e4e92bb490dfb39a3e73bda256a3f2e"
+        }
+      },
+      {
+        "method": "grafo",
+        "folder": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/results/consolidated-gpt-5.4-nano-openai-chain-kg-graphdb-consolidated-spreadsheet-fgtop3-cadtop3-ctop3-distop3-reasoning-low-k5",
+        "N": 354,
+        "N_with_totals": 354,
+        "calls_without_usage": 0,
+        "total_vs_call_sum_mismatches": 0,
+        "total_tokens": 5154651,
+        "mean_per_description": 14561.161016949152,
+        "report": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/results/consolidated-gpt-5.4-nano-openai-chain-kg-graphdb-consolidated-spreadsheet-fgtop3-cadtop3-ctop3-distop3-reasoning-low-k5/report.json",
+          "sha256": "fb2bd6404cedde4b16e8b2854de4f5385ad87dbdc3dba518f6a2ef56f82ae5fa"
+        }
+      },
+      {
+        "method": "hibrido",
+        "folder": "/home/rrdls/eqm-code-renato-ramos/src/semantic_baseline/results/consolidated-gemini-3.1-flash-lite-semantic-baseline-consolidated-spreadsheet-inhi-inel-distop3-reasoning-low-k10",
+        "N": 354,
+        "N_with_totals": 354,
+        "calls_without_usage": 0,
+        "total_vs_call_sum_mismatches": 0,
+        "total_tokens": 1801340,
+        "mean_per_description": 5088.531073446327,
+        "report": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/semantic_baseline/results/consolidated-gemini-3.1-flash-lite-semantic-baseline-consolidated-spreadsheet-inhi-inel-distop3-reasoning-low-k10/report.json",
+          "sha256": "7024775a060aea3da02feb09ee90490ef61da8852bac620508969b4d1d76e817"
+        }
+      },
+      {
+        "method": "hibrido",
+        "folder": "/home/rrdls/eqm-code-renato-ramos/src/semantic_baseline/results/consolidated-gemini-3.1-flash-lite-semantic-baseline-consolidated-spreadsheet-inhi-inel-distop3-reasoning-low-k15",
+        "N": 354,
+        "N_with_totals": 354,
+        "calls_without_usage": 0,
+        "total_vs_call_sum_mismatches": 0,
+        "total_tokens": 2608078,
+        "mean_per_description": 7367.45197740113,
+        "report": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/semantic_baseline/results/consolidated-gemini-3.1-flash-lite-semantic-baseline-consolidated-spreadsheet-inhi-inel-distop3-reasoning-low-k15/report.json",
+          "sha256": "e43d1fdafb8c54c26d4345ab6449638935886d669ff9de878a1d4d21dcd97ee8"
+        }
+      },
+      {
+        "method": "hibrido",
+        "folder": "/home/rrdls/eqm-code-renato-ramos/src/semantic_baseline/results/consolidated-gemini-3.1-flash-lite-semantic-baseline-consolidated-spreadsheet-inhi-inel-distop3-reasoning-low-k5",
+        "N": 354,
+        "N_with_totals": 354,
+        "calls_without_usage": 0,
+        "total_vs_call_sum_mismatches": 0,
+        "total_tokens": 1008582,
+        "mean_per_description": 2849.101694915254,
+        "report": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/semantic_baseline/results/consolidated-gemini-3.1-flash-lite-semantic-baseline-consolidated-spreadsheet-inhi-inel-distop3-reasoning-low-k5/report.json",
+          "sha256": "caf87d0b7b6d61f93abc7f431a92b8fbdedd4f2d54adcdadb5ea6bbaead2bfb8"
+        }
+      },
+      {
+        "method": "hibrido",
+        "folder": "/home/rrdls/eqm-code-renato-ramos/src/semantic_baseline/results/consolidated-gpt-5.4-nano-openai-semantic-baseline-consolidated-spreadsheet-inhi-inel-distop3-reasoning-low-k10",
+        "N": 354,
+        "N_with_totals": 354,
+        "calls_without_usage": 0,
+        "total_vs_call_sum_mismatches": 0,
+        "total_tokens": 1760633,
+        "mean_per_description": 4973.539548022599,
+        "report": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/semantic_baseline/results/consolidated-gpt-5.4-nano-openai-semantic-baseline-consolidated-spreadsheet-inhi-inel-distop3-reasoning-low-k10/report.json",
+          "sha256": "10c8bd5a4df1653e86bf407596b778bfb4616bd01b6034b2223b93fbe6274da1"
+        }
+      },
+      {
+        "method": "hibrido",
+        "folder": "/home/rrdls/eqm-code-renato-ramos/src/semantic_baseline/results/consolidated-gpt-5.4-nano-openai-semantic-baseline-consolidated-spreadsheet-inhi-inel-distop3-reasoning-low-k15",
+        "N": 354,
+        "N_with_totals": 354,
+        "calls_without_usage": 0,
+        "total_vs_call_sum_mismatches": 0,
+        "total_tokens": 2482585,
+        "mean_per_description": 7012.95197740113,
+        "report": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/semantic_baseline/results/consolidated-gpt-5.4-nano-openai-semantic-baseline-consolidated-spreadsheet-inhi-inel-distop3-reasoning-low-k15/report.json",
+          "sha256": "6129c49b4037f67373ac27b95574ff37aa85b3f5e074e1815101a2600486f056"
+        }
+      },
+      {
+        "method": "hibrido",
+        "folder": "/home/rrdls/eqm-code-renato-ramos/src/semantic_baseline/results/consolidated-gpt-5.4-nano-openai-semantic-baseline-consolidated-spreadsheet-inhi-inel-distop3-reasoning-low-k5",
+        "N": 354,
+        "N_with_totals": 354,
+        "calls_without_usage": 0,
+        "total_vs_call_sum_mismatches": 0,
+        "total_tokens": 1033565,
+        "mean_per_description": 2919.675141242938,
+        "report": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/src/semantic_baseline/results/consolidated-gpt-5.4-nano-openai-semantic-baseline-consolidated-spreadsheet-inhi-inel-distop3-reasoning-low-k5/report.json",
+          "sha256": "2cae9ace28ebd8afef6844adfc7751996ee69d31081cfd15a97ebf24e50a86ca"
+        }
+      }
+    ],
+    "real_example": {
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/results/consolidated-gemini-3.1-flash-lite-chain-kg-graphdb-consolidated-spreadsheet-fgtop3-cadtop3-ctop3-distop3-reasoning-low-k15/consolidated-spreadsheet-chunk-0523.json",
+      "sha256": "ca0c07ee65f29e970e824fd42a088defbd3ae305a043bea5e19ca44ec477e945",
+      "totals": {
+        "input_tokens": 15130,
+        "output_tokens": 2029,
+        "reasoning_tokens": 730,
+        "total_tokens": 17159
+      },
+      "call_count": 6
+    },
+    "interpretation": "O parser conserva total recebido; usa input+output apenas se total ausente. Os12conjuntos têm354descrições com totais e nenhuma chamada registrada sem uso. Não foi reexecutado experimento nem alterado dado."
+  },
+  "rendered": [
+    {
+      "id": 35,
+      "unit": "S035",
+      "notes": "O F1 de atributos é calculado por descrição e depois recebe média entre os casos elegíveis. Os 91,32% consideram 348 descrições com atributos na referência. Neste diagnóstico, top-1 designa a primeira opção de componente produzida, não a melhor alternativa escolhida depois de conhecer a resposta. Os 93,22% usam um subconjunto de 325 descrições que também satisfaz a condição de componente top-1 correto no avaliador. Não é o mesmo que selecionar qualquer Hit positivo entre todas as alternativas de componente. A diferença entre as médias descreve esses subconjuntos; não demonstra que corrigir componentes causaria exatamente esse aumento em qualquer entrada.",
+      "title": "Atributos: medida e subconjuntos diferentes",
+      "lines": [
+        "F1 de atributos: 91,32% · n = 348.",
+        "Referência com ao menos um atributo; média de F1 por descrição.",
+        "Com componente top-1 correto: 93,22% · n = 325.",
+        "Subconjunto condicional, não efeito causal demonstrado."
+      ],
+      "compound_locator": {
+        "lines": [
+          1713,
+          1753
+        ],
+        "start": 47690,
+        "end": 49045
+      },
+      "evidence": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-35.png",
+          "sha256": "77b41a4ed616eab6d6a15dce5a058152232431bf4ebae2abd2cd2d5e70807e0d"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-35.png",
+          "sha256": "bbeb7fee575d9ceb54cb03b2e75df602732f85758fb5a0339e205f0a8fc3772a"
+        },
+        "script": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "9cf1ca2965d9ef680d451ffe10e2f8ad6d8b47aca75fcb604df40b89217ff972",
+          "locator": "linhas 478–478"
+        }
+      },
+      "browser_opened": true,
+      "pdf_opened": false
+    },
+    {
+      "id": 36,
+      "unit": "S036",
+      "notes": "Token é uma unidade de texto processada pelo modelo e pode ser apenas parte de uma palavra (Google, Gemini API, s.d.). Nesta tabela, usamos os totais de tokens registrados nos metadados de uso das chamadas de LLM atribuídas ao caminho completo e calculamos a média por descrição. A proposta usa várias decisões de modelo antes da seleção final, enquanto o comparador usa uma chamada por descrição. As médias atribuídas ao caminho completo foram 6,31 chamadas com GPT e 6,35 com Gemini. As etapas comuns aos valores de k são atribuídas a cada caminho; somar essas condições como execuções físicas independentes mudaria a medida. Nas seis condições, as razões de tokens entre proposta e comparador variaram de 2,49 a 5,66. Para Gemini com quinze candidatos, a razão é 2,64, calculada dos totais não arredondados. A tabela mostra médias arredondadas, por isso não devemos reconstruir a razão dividindo apenas esses números abreviados. Esses indicadores não medem preço, tempo de resposta ou custo integral de implantação.",
+      "title": "Mais chamadas e tokens no caminho completo",
+      "lines": [
+        "Comparador: uma chamada de LLM por descrição.",
+        "Proposta: médias de 6,31 chamadas com GPT e 6,35 com Gemini.",
+        "Tokens médios por descrição nas seis condições.",
+        "Razão proposta/híbrido: 2,49× a 5,66×.",
+        "Tokens não são preço nem latência."
+      ],
+      "compound_locator": {
+        "lines": [
+          1754,
+          1867
+        ],
+        "start": 49046,
+        "end": 50987
+      },
+      "evidence": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-36.png",
+          "sha256": "97c82da223496f3341e7f787a812771c42ab791bb0f907c2d032a404ae6058de"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-36.png",
+          "sha256": "6153da01f1df5620d870a5087baf43b39ca05b6cac1ca1725b39f48ae2dae6b8"
+        },
+        "script": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "9cf1ca2965d9ef680d451ffe10e2f8ad6d8b47aca75fcb604df40b89217ff972",
+          "locator": "linhas 492–492"
+        }
+      },
+      "browser_opened": true,
+      "pdf_opened": true
+    },
+    {
+      "id": 37,
+      "unit": "S037",
+      "notes": "Os registros mostram menos descrições sem código final na proposta em todas as condições comparadas. O artigo explicita as três contagens da proposta e os extremos do comparador; os valores intermediários do comparador aqui mostrados vêm da conferência dos registros preservados. Isso detalha a mesma avaliação, não acrescenta uma amostra. Como todas as entradas deste benchmark têm referência não vazia, uma saída vazia não demonstra rejeição correta de um serviço incompatível. Tampouco a redução dessas saídas, sozinha, prova o motivo interno pelo qual o modelo decidiu responder.",
+      "title": "Menos saídas vazias não significa rejeição correta",
+      "lines": [
+        "Sem resposta final · k = 5 → 10 → 15.",
+        "Proposta/GPT: 27 → 23 → 24; proposta/Gemini: 7 → 5 → 6.",
+        "Híbrido/GPT: 53 → 40 → 40; híbrido/Gemini: 67 → 40 → 25.",
+        "Valores centrais do híbrido: detalhe dos registros preservados.",
+        "Todos os 354 casos têm referência não vazia."
+      ],
+      "compound_locator": {
+        "lines": [
+          1868,
+          1931
+        ],
+        "start": 50988,
+        "end": 52320
+      },
+      "evidence": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-37.png",
+          "sha256": "585c907700b0303183e5a63c1f0d4491ab02302edca417b9152af3941255869c"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-37.png",
+          "sha256": "3b77b0ac9c0c301f76206a78917bb88bada461f9284ac224fe3c665432b8208b"
+        },
+        "script": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "9cf1ca2965d9ef680d451ffe10e2f8ad6d8b47aca75fcb604df40b89217ff972",
+          "locator": "linhas 506–506"
+        }
+      },
+      "browser_opened": true,
+      "pdf_opened": false
+    },
+    {
+      "id": 41,
+      "unit": "S041",
+      "notes": "Voltando à pergunta inicial, a proposta apresentou Hit@3 maior que o comparador nos seis pares avaliados, com maior uso de chamadas e tokens. A contribuição reúne uma representação técnica do catálogo, um modo de utilizá-la durante a interpretação e a recuperação, e evidência comparativa com diagnósticos examináveis. O resultado é vinculação de descrições a serviços no recorte avaliado, não geração de um orçamento completo nem garantia irrestrita de compatibilidade. Obrigado.",
+      "title": "Representação explícita, uso operacional, evidência",
+      "lines": [
+        "Descrição de projeto → serviços de referência.",
+        "Representação: documentos, componentes, características e serviços conectados.",
+        "Método: opções do grafo + interpretação + consulta + seleção.",
+        "Evidência: Hit@3 maior nos seis pares; mais tokens no caminho destacado.",
+        "Obrigado. Perguntas?"
+      ],
+      "compound_locator": {
+        "lines": [
+          2056,
+          2088
+        ],
+        "start": 56886,
+        "end": 57990
+      },
+      "evidence": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-41.png",
+          "sha256": "04f35bc8207f068c77086b8175ee124a9d9c37e830065677c099da562e3d4c9e"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-41.png",
+          "sha256": "8f9a99eba19a0b311b5b153552dc9c1f8e516cf1ba28f6b1a33a3c1053a92121"
+        },
+        "script": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "9cf1ca2965d9ef680d451ffe10e2f8ad6d8b47aca75fcb604df40b89217ff972",
+          "locator": "linhas 562–562"
+        }
+      },
+      "browser_opened": true,
+      "pdf_opened": true
+    },
+    {
+      "id": 45,
+      "unit": "S045",
+      "notes": "Estas são as referências de recuperação, das dependências técnicas e dos materiais autorais do estudo. As versões de Qwen e FastEmbed identificam o material consultado; não substituem o registro do ambiente histórico dos experimentos. O artigo e a implementação são materiais próprios, separados do crédito aos conceitos e às dependências de terceiros.",
+      "title": "Referências: recuperação e código",
+      "lines": [
+        "ZHANG, Yanzhao; LI, Mingxin; LONG, Dingkun; ZHANG, Xin; LIN, Huan; YANG, Baosong; XIE, Pengjun; YANG, An; LIU, Dayiheng; LIN, Junyang; HUANG, Fei; ZHOU, Jingren. Qwen3 Embedding: Advancing Text Embedding and Reranking Through Foundation Models. [arXiv:2506.05176v1](https://arxiv.org/abs/2506.05176v1), 2025. Versão v1 consultada; o registro informa versão posterior.",
+        "QDRANT. [fastembed/sparse/bm25.py](https://github.com/qdrant/fastembed/blob/v0.8.0/fastembed/sparse/bm25.py). FastEmbed, tag v0.8.0, 2026; release de 23 mar. 2026. Código-fonte versionado; não é prova do ambiente histórico completo.",
+        "CORMACK, Gordon V.; CLARKE, Charles L. A.; BÜTTCHER, Stefan. Reciprocal Rank Fusion outperforms Condorcet and individual Rank Learning Methods. SIGIR, 2009, p. 758–759. [DOI: 10.1145/1571941.1572114](https://doi.org/10.1145/1571941.1572114).",
+        "RAMOS, Renato; FILETO, Renato; CALVETTI, Diego. [Knowledge Graph-Guided Entity Linking with LLMs for the Identification of Construction Cost Items](../../../artefatos-artigo/template-latex/sbc-template.tex). Artigo apresentado no ENIAC; fonte autoral local preservada.",
+        "AUTORES DO ESTUDO. Implementação da vinculação guiada pelo grafo, comparador híbrido e avaliador. Código-fonte autoral preservado no projeto; arquivos consultados identificados por hashes no inventário. [Repositório declarado no artigo](https://github.com/rrdls/sinapi-kg-entity-linking).",
+        "GOOGLE. [Understand and count tokens](https://ai.google.dev/gemini-api/docs/tokens). Gemini API — Google AI for Developers, s.d. Acesso em: 18 out. 2026. Fonte conceitual; não comprova o tokenizador histórico do experimento."
+      ],
+      "compound_locator": {
+        "lines": [
+          2191,
+          2233
+        ],
+        "start": 62005,
+        "end": 63935
+      },
+      "evidence": {
+        "image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-45.png",
+          "sha256": "04aafebb58ad32525feb3436ff377cc8659181d82d6d3256940892774e760ff0"
+        },
+        "pdf_image": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-45.png",
+          "sha256": "426f42daeff2db249d87f33bc096b3f00a2a9eeac3fc8ccbad7402857c08d43d"
+        },
+        "script": {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "9cf1ca2965d9ef680d451ffe10e2f8ad6d8b47aca75fcb604df40b89217ff972",
+          "locator": "linhas 616–616"
+        }
+      },
+      "browser_opened": true,
+      "pdf_opened": true
+    }
+  ],
+  "review_limits": "Foram abertas screenshots35/36/37/41/45 e páginasPDF36/41/45 da v6. O corpo da36/41 permanece numérico/visual já visto, mas a fala e a preparação foram reexaminadas, não aprovadas por regex ou identidade de pixels. A referênciaGoogle45 foi vista e ligada à primeira frase; isso não preenche F21 global.",
+  "handoff": "O coordenador pode integrar os dois julgamentos C02 localizados após conferir estas âncoras. O parecer32–45v1 permanece histórico. Demais estados da apresentação não são alterados por consequência; somente v6 nos hashes registrados foi examinada."
+}

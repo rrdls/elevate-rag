@@ -1,0 +1,2193 @@
+{
+  "schema_version": 1,
+  "kind": "INDEPENDENT_SCIENTIFIC_AND_VISUAL_DELTA_REVIEW",
+  "state": "DIAGNOSTIC_COMPLETE_AFTER_LOCATED_REGRESSIONS_NOT_DECK_APPROVAL",
+  "reviewer": "/root/html_method_evidence",
+  "recorded_at": "2026-10-18T02:05:51Z",
+  "contract": {
+    "operation": "Auditoria científica e visual do delta45, sem edição de conteúdo, registro canônico ou Git.",
+    "scope": [
+      24,
+      25,
+      26,
+      29,
+      38
+    ],
+    "position": "embedded",
+    "language": "pt-BR",
+    "audience": "Cientistas da Computação participantes do ENIAC, sem pressupor Engenharia Civil.",
+    "profile": "/home/rrdls/eqm-code-renato-ramos/perfil-escrita.json",
+    "profile_overrides": {
+      "audience": "Cientistas da Computação participantes do ENIAC",
+      "reader_context": {
+        "assumed_knowledge": [
+          "Fundamentos de Ciência da Computação"
+        ],
+        "not_assumed": [
+          "Engenharia Civil",
+          "Orçamentação de obras",
+          "SINAPI e seus catálogos e cadernos técnicos"
+        ],
+        "explanation_policy": "Definir conceitos e mecanismos necessários no roteiro/telas; não tratar especialidades de Computação como automaticamente conhecidas."
+      }
+    },
+    "permitted_sources": [
+      "Artigo ENIAC autoral",
+      "Roteiro HTML atual, componentes, CSS, compilados, screenshots e recibos",
+      "Código-fonte e registros locais autorizados",
+      "Passagens primárias locais de Qwen3, Manning, FastEmbed e RRF"
+    ],
+    "excluded_sources": [
+      "Dissertação antiga/qualificação e planos antigos excluídos",
+      "Credenciais e .env",
+      "Fontes inacessíveis tratadas como lidas",
+      "Alterações de código/dados/manuscritos/app/canônico/Git"
+    ],
+    "skills": [
+      "write-scientific-text",
+      "create-html-slides"
+    ],
+    "note": "O recorte foi reinspecionado; não se transferiu PASS do parecer22–40por renumeração. Os estados abaixo são apenas dos testes descritos."
+  },
+  "versions": {
+    "initial_snapshot": [
+      {
+        "path": "/tmp/eniac-delta45-audit.T6kppF/RetrievalRepresentations.tsx",
+        "sha256": "54d69b776d010e046ad2462673de26d3dc1c5abee5f20121295975c67238556b"
+      },
+      {
+        "path": "/tmp/eniac-delta45-audit.T6kppF/SlideBodyMore.tsx",
+        "sha256": "7ffe6d2a553d20fa20292624dfff30d319aaf4756c705a595387647f056ff244"
+      },
+      {
+        "path": "/tmp/eniac-delta45-audit.T6kppF/styles.css",
+        "sha256": "f03bc9dbc3ac20cd246fa7fa22968f777eb951dd77c2831c038397aa8b798f25"
+      },
+      {
+        "path": "/tmp/eniac-delta45-audit.T6kppF/ROTEIRO-MESTRE.md",
+        "sha256": "e803ef4517fa176289a08e6f8103c7c21568c85f9d45fc6c421ddb4a3d035171"
+      },
+      {
+        "path": "/tmp/eniac-delta45-audit.T6kppF/deck.json",
+        "sha256": "ca9c44d573336ac29c7ac313bfadcecb7aa1b541ee8d14d999de5a9643c91220"
+      },
+      {
+        "path": "/tmp/eniac-delta45-audit.T6kppF/navegador.json",
+        "sha256": "90667a958375231deac4e0428525fbef44bbf55745f8b5769dcb4e31a7a8a923"
+      }
+    ],
+    "final_snapshot": [
+      {
+        "path": "/tmp/eniac-delta45-final.TBBpAD/RetrievalRepresentations.tsx",
+        "sha256": "0d46716223ce72f68f9ffc1ad586901d0ef1743a9204f4ef46d9013d9298bccf"
+      },
+      {
+        "path": "/tmp/eniac-delta45-final.TBBpAD/SlideBodyMore.tsx",
+        "sha256": "7ffe6d2a553d20fa20292624dfff30d319aaf4756c705a595387647f056ff244"
+      },
+      {
+        "path": "/tmp/eniac-delta45-final.TBBpAD/styles.css",
+        "sha256": "3b2f97545ce8e540f5108f2d4b56d3be49c21108d66e0745446b1a1d5aa4bac5"
+      },
+      {
+        "path": "/tmp/eniac-delta45-final.TBBpAD/ROTEIRO-MESTRE.md",
+        "sha256": "1ffaa3fa32430424c729d35cacc0fe1ff613a09a2a8ef89a974d8a3a71dd1985"
+      },
+      {
+        "path": "/tmp/eniac-delta45-final.TBBpAD/deck.json",
+        "sha256": "f8b5984e45b74136a62b3011136725deb6844d12bae1079495651fabe9ec7455"
+      },
+      {
+        "path": "/tmp/eniac-delta45-final.TBBpAD/navegador.json",
+        "sha256": "97f12333d93cc6659cafbeb3be15893b90c80e269ed8f652828b5527d0e62c65"
+      }
+    ],
+    "final_receipt": {
+      "status": "COMPLETED",
+      "checked_at": "2026-10-18T02:01:27.539Z",
+      "count": 45,
+      "mode": "ACCEPTANCE_TEST",
+      "errors": [],
+      "external": [],
+      "failed": [],
+      "overflow_slides": []
+    },
+    "final_slides": [
+      {
+        "id": 24,
+        "title": "Texto, embeddings e similaridade",
+        "canonical_section_sha256": "6b93abf7042a1e5d3f2fbeafac11cca1a5b50974ea7ae778a587c90e54beac2f",
+        "compiled_slide_sha256": "856571c883449b76dd3597c77ab9f6c8c7fd5c13b26850f280415adad64556f0",
+        "image": {
+          "path": "/tmp/eniac-delta45-final.TBBpAD/slide-24.png",
+          "sha256": "11836c49e2e6d712751c992a54829bf758aa93845081fcbe1c486bd52c99bcc8",
+          "receipt_sha256": "11836c49e2e6d712751c992a54829bf758aa93845081fcbe1c486bd52c99bcc8"
+        },
+        "speaker_notes": {
+          "verified": true,
+          "canonical_sha256": "4f4100a5282aad68b900662e5e3735583d61e98ef6adfbb8554a4239ca01d231",
+          "actual_sha256": "4f4100a5282aad68b900662e5e3735583d61e98ef6adfbb8554a4239ca01d231",
+          "paragraphs": 1
+        }
+      },
+      {
+        "id": 25,
+        "title": "Busca lexical: dos termos aos pesos",
+        "canonical_section_sha256": "f3fb93a18c37723e8b6121a0dc8c935efee21dcaaae9de2a626c157510c91181",
+        "compiled_slide_sha256": "8cbb009ea3e4ec40d294856c73ad9a9a570a70a9462e0813de09ed6531d20185",
+        "image": {
+          "path": "/tmp/eniac-delta45-final.TBBpAD/slide-25.png",
+          "sha256": "28028d3b20cd1b4b7b614a4faa1debed23505281bf12fbddeeb3d141d0dc3ae4",
+          "receipt_sha256": "28028d3b20cd1b4b7b614a4faa1debed23505281bf12fbddeeb3d141d0dc3ae4"
+        },
+        "speaker_notes": {
+          "verified": true,
+          "canonical_sha256": "dcb8176f22973972194b12cbd720cc4c79b969a757020acc864266cb35164344",
+          "actual_sha256": "dcb8176f22973972194b12cbd720cc4c79b969a757020acc864266cb35164344",
+          "paragraphs": 1
+        }
+      },
+      {
+        "id": 26,
+        "title": "Combinar posições, depois desambiguar",
+        "canonical_section_sha256": "130b72f00083e4b138540363e1ef93946ef5cc9b40a99704215abc0bb0984847",
+        "compiled_slide_sha256": "5e6840e06f85434bd60fb5df34f50b233ad123664038bfe991f2a08f246365fc",
+        "image": {
+          "path": "/tmp/eniac-delta45-final.TBBpAD/slide-26.png",
+          "sha256": "4e844bd12474d773a88ecfaacc54cd180887b2e37703d68183268eaa0d86c3a7",
+          "receipt_sha256": "4e844bd12474d773a88ecfaacc54cd180887b2e37703d68183268eaa0d86c3a7"
+        },
+        "speaker_notes": {
+          "verified": true,
+          "canonical_sha256": "801a8eeeda228476e09e05be0c463d5f97766a419de9018430782220383b1a7e",
+          "actual_sha256": "801a8eeeda228476e09e05be0c463d5f97766a419de9018430782220383b1a7e",
+          "paragraphs": 1
+        }
+      },
+      {
+        "id": 29,
+        "title": "O protocolo distingue k de K",
+        "canonical_section_sha256": "5012d11eed0c5e43b350af88733213ac06229b440af7497ac736caac82e4117d",
+        "compiled_slide_sha256": "3c4851a4902331e57fd2b1643265dd98eabed86ca2e2143f1666e69ef5fe9ee5",
+        "image": {
+          "path": "/tmp/eniac-delta45-final.TBBpAD/slide-29.png",
+          "sha256": "3e3a4c449edccd6f9c6ad44bc068fee52b84c4da85e668bcdf208234053c2115",
+          "receipt_sha256": "3e3a4c449edccd6f9c6ad44bc068fee52b84c4da85e668bcdf208234053c2115"
+        },
+        "speaker_notes": {
+          "verified": true,
+          "canonical_sha256": "cceac3152ff3fae77d1e97f76360450714ffdcce9a53121e0a8b29455be28f17",
+          "actual_sha256": "cceac3152ff3fae77d1e97f76360450714ffdcce9a53121e0a8b29455be28f17",
+          "paragraphs": 1
+        }
+      },
+      {
+        "id": 38,
+        "title": "O trace ajuda a localizar onde o alvo se perde",
+        "canonical_section_sha256": "1ade10f75380a8b88e6ea96a88de495c05fe53ac6777aedb0e0b714998968071",
+        "compiled_slide_sha256": "6cd4291082484ae75a10518192f2f92b0d7800647194a8bca5a1109ddaa39a38",
+        "image": {
+          "path": "/tmp/eniac-delta45-final.TBBpAD/slide-38.png",
+          "sha256": "559b9b781820acc083c07bcafd55a45c7ac738515298fc1ad7c9df083242cc09",
+          "receipt_sha256": "559b9b781820acc083c07bcafd55a45c7ac738515298fc1ad7c9df083242cc09"
+        },
+        "speaker_notes": {
+          "verified": true,
+          "canonical_sha256": "c54d98944c5cb0f661d73c3c530f0b2c6b3eb631a9f4b787581dc914e5a11659",
+          "actual_sha256": "c54d98944c5cb0f661d73c3c530f0b2c6b3eb631a9f4b787581dc914e5a11659",
+          "paragraphs": 1
+        }
+      }
+    ],
+    "image_opening": {
+      "first": [
+        24,
+        25,
+        26,
+        29,
+        38
+      ],
+      "reopened_after_visual_fixes": [
+        24,
+        25
+      ],
+      "exact_bytes_of_final24_25_match_reopened": [
+        {
+          "id": 24,
+          "sameAsReopenedRegression": true
+        },
+        {
+          "id": 25,
+          "sameAsReopenedRegression": true
+        }
+      ],
+      "note": "As imagens26/29/38do snapshot final têm os mesmos bytes das novas imagens45já abertas nesta rodada;24/25foram reabertas após alteração e seus bytes reconferidos. O novo texto da fala25foi lido separadamente."
+    }
+  },
+  "sources": [
+    {
+      "id": "article",
+      "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+      "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d",
+      "opened_content": true,
+      "passages": [
+        {
+          "locator": "linhas 114–158"
+        },
+        {
+          "locator": "linhas 181–186"
+        },
+        {
+          "locator": "linhas 197–216"
+        },
+        {
+          "locator": "linhas 224–244"
+        },
+        {
+          "locator": "linhas 255–269"
+        }
+      ],
+      "excerpt_or_locator_note": "The reported metrics are therefore restricted to 354 manually annotated service descriptions and 332 distinct valid target SINAPI codes.",
+      "note": "A frase curta é apenas âncora de localização; a verificação considerou o trecho primário contextualizado aberto, não só este prefixo.",
+      "opened_content_in_delta": true,
+      "previous_judgments_reused": false
+    },
+    {
+      "id": "pipeline",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/pipeline.py",
+      "sha256": "0bae46d982ba579bdf60a548de5b9fd21dd7e6b890965095929f14f3fb0d16f8",
+      "opened_content": true,
+      "passages": [
+        {
+          "locator": "linhas 404–424"
+        },
+        {
+          "locator": "linhas 1284–1311"
+        },
+        {
+          "locator": "linhas 2520–2555"
+        },
+        {
+          "locator": "linhas 2981–3010"
+        },
+        {
+          "locator": "linhas 3320–3401"
+        }
+      ],
+      "excerpt_or_locator_note": "sparql_query = getattr(kg_store, \"last_sparql_query\", None)",
+      "note": "A frase curta é apenas âncora de localização; a verificação considerou o trecho primário contextualizado aberto, não só este prefixo.",
+      "opened_content_in_delta": true,
+      "previous_judgments_reused": false
+    },
+    {
+      "id": "graphdb",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/graphdb_store.py",
+      "sha256": "439d645f6c7559005b26b7586d66953205227a97406669c180f09cff247ba0f1",
+      "opened_content": true,
+      "passages": [
+        {
+          "locator": "linhas 529–598"
+        }
+      ],
+      "excerpt_or_locator_note": "BIND(COALESCE(?matchCount, 0) AS ?score)",
+      "note": "A frase curta é apenas âncora de localização; a verificação considerou o trecho primário contextualizado aberto, não só este prefixo.",
+      "opened_content_in_delta": true,
+      "previous_judgments_reused": false
+    },
+    {
+      "id": "baseline",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/semantic_baseline/pipeline.py",
+      "sha256": "515ccccd36c7e57d5134da788c3ab36e4b91377c145d76f29c3201948c91c2cb",
+      "opened_content": true,
+      "passages": [
+        {
+          "locator": "linhas 98–120"
+        },
+        {
+          "locator": "linhas 180–215"
+        }
+      ],
+      "excerpt_or_locator_note": "if not code or code in seen or code not in by_code:",
+      "note": "A frase curta é apenas âncora de localização; a verificação considerou o trecho primário contextualizado aberto, não só este prefixo.",
+      "opened_content_in_delta": true,
+      "previous_judgments_reused": false
+    },
+    {
+      "id": "qdrant",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/sinapi/qdrant_simple.py",
+      "sha256": "afa356c478b29f55a2f7219288f5dee0ca97623c999cb55145185b98af5859cc",
+      "opened_content": true,
+      "passages": [
+        {
+          "locator": "linhas 29–36"
+        },
+        {
+          "locator": "linhas 94–163"
+        },
+        {
+          "locator": "linhas 350–398"
+        }
+      ],
+      "excerpt_or_locator_note": "self.sparse_embeddings = FastEmbedSparse(model_name=\"Qdrant/bm25\")",
+      "note": "A frase curta é apenas âncora de localização; a verificação considerou o trecho primário contextualizado aberto, não só este prefixo.",
+      "opened_content_in_delta": true,
+      "previous_judgments_reused": false
+    },
+    {
+      "id": "fastembed",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/fastembed.txt",
+      "sha256": "2e1b06b64056b5af2156cae8f6d0f2dd5063642e7415d6f8ad9b4a2d2be350c0",
+      "opened_content": true,
+      "passages": [
+        {
+          "locator": "linhas 5–29"
+        },
+        {
+          "locator": "linhas 100–134"
+        },
+        {
+          "locator": "linhas 145–195"
+        }
+      ],
+      "excerpt_or_locator_note": "tf_map[token_id] = num_occurrences * (self.k + 1)",
+      "note": "A frase curta é apenas âncora de localização; a verificação considerou o trecho primário contextualizado aberto, não só este prefixo.",
+      "opened_content_in_delta": true,
+      "previous_judgments_reused": false
+    },
+    {
+      "id": "qwen",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/qwen.txt",
+      "sha256": "1b87f8b52b1eb33349530db35db476977f8a4474a85d4b9515fc574a148d91be",
+      "opened_content": true,
+      "passages": [
+        {
+          "locator": "linhas 9–13"
+        }
+      ],
+      "excerpt_or_locator_note": "The final embedding is derived from the hidden state",
+      "note": "A frase curta é apenas âncora de localização; a verificação considerou o trecho primário contextualizado aberto, não só este prefixo.",
+      "opened_content_in_delta": true,
+      "previous_judgments_reused": false
+    },
+    {
+      "id": "manning-cos",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/ir-passagens-identificadas.txt",
+      "sha256": "c2ed032f1f686e0a954f8637b78e58cb6d4b34814bb83b2e92042e00139790aa",
+      "opened_content": true,
+      "passages": [
+        {
+          "locator": "linhas 71–71"
+        },
+        {
+          "locator": "linhas 93–127"
+        }
+      ],
+      "excerpt_or_locator_note": "The dot product",
+      "note": "A frase curta é apenas âncora de localização; a verificação considerou o trecho primário contextualizado aberto, não só este prefixo.",
+      "opened_content_in_delta": true,
+      "previous_judgments_reused": false
+    },
+    {
+      "id": "rrf",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/referencial/fontes/rrf.txt",
+      "sha256": "51f700e419a8787e7326847bbc674ddd37cfc4848862fe45f6bb94ec0ccc913e",
+      "opened_content": true,
+      "passages": [
+        {
+          "locator": "linhas 39–50"
+        }
+      ],
+      "excerpt_or_locator_note": "where k = 60 was fixed during a pilot investigation",
+      "note": "A frase curta é apenas âncora de localização; a verificação considerou o trecho primário contextualizado aberto, não só este prefixo.",
+      "opened_content_in_delta": true,
+      "previous_judgments_reused": false
+    },
+    {
+      "id": "langchain",
+      "path": "/home/rrdls/eqm-code-renato-ramos/dissertacao-nova-versao-template-ufsc/validacao/fundamentacao-mecanismos/fontes/langchain-qdrant.txt",
+      "sha256": "bc4aaff5e17ee9168854f9c2d0e70e9538052bfe6b6d07a83e03530e4b4c7cdc",
+      "opened_content": true,
+      "passages": [
+        {
+          "locator": "linhas 6–34"
+        }
+      ],
+      "excerpt_or_locator_note": "query=hybrid_fusion or models.FusionQuery(fusion=models.Fusion.RRF)",
+      "note": "A frase curta é apenas âncora de localização; a verificação considerou o trecho primário contextualizado aberto, não só este prefixo.",
+      "opened_content_in_delta": true,
+      "previous_judgments_reused": false
+    }
+  ],
+  "propositions_and_mechanisms": [
+    {
+      "id": 24,
+      "title": "Texto, embeddings e similaridade",
+      "mechanisms": [
+        "Texto → codificador → vetor por texto.",
+        "Produto interno dividido pelas normas, restrito a vetores não nulos.",
+        "Conta sintética separada de saída medida de Qwen."
+      ],
+      "definitions": [
+        {
+          "term": "embedding",
+          "location": "Tela e primeira frase da fala24",
+          "state": "explicit"
+        },
+        {
+          "term": "cosseno/produto interno/norma",
+          "location": "Fórmula e norma na tela; operações na fala24",
+          "state": "explicit"
+        },
+        {
+          "term": "u/v/coordenadas",
+          "location": "Vetores estipulados na tela e fala24",
+          "state": "explicit"
+        }
+      ],
+      "claims": [
+        {
+          "id": "D24-C1",
+          "origin": "external",
+          "status": "PASS",
+          "reason": "A fonte descreve a representação final obtida do codificador; não se atribui interpretação técnica a coordenadas isoladas.",
+          "support": [
+            "qwen:9–15"
+          ],
+          "proposition": "Embedding: representação numérica do texto produzida pelo codificador [Qwen3-Embedding].",
+          "anchors": [
+            {
+              "scope": "slide24:canonical+rendered",
+              "quote": "Embedding: representação numérica do texto produzida pelo codificador [Qwen3-Embedding].",
+              "literal_verified": true
+            }
+          ]
+        },
+        {
+          "id": "D24-C2",
+          "origin": "own_method",
+          "status": "PASS",
+          "reason": "Modelo identificado no artigo; COSINE configurado no construtor local. Não é alegação sobre pesos internos.",
+          "support": [
+            "article:133",
+            "qdrant:134–148"
+          ],
+          "proposition": "No comparador: qwen3-embedding:0.6b e similaridade de cosseno.",
+          "anchors": [
+            {
+              "scope": "slide24:canonical+rendered",
+              "quote": "No comparador: qwen3-embedding:0.6b e similaridade de cosseno.",
+              "literal_verified": true
+            }
+          ]
+        },
+        {
+          "id": "D24-C3",
+          "origin": "external",
+          "status": "PASS",
+          "reason": "A fórmula, definição de produto interno e de norma foram confrontadas com a equação24 e texto adjacente.",
+          "support": [
+            "manning-cos:106–127"
+          ],
+          "proposition": "cos(u,v) = Σᵢ uᵢvᵢ / (‖u‖ ‖v‖)",
+          "anchors": [
+            {
+              "scope": "slide24:canonical+rendered",
+              "quote": "Cosseno, para vetores não nulos: cos(u,v) = (Σᵢ uᵢvᵢ) / (‖u‖ ‖v‖) [Manning et al., 2008].",
+              "literal_verified": true
+            }
+          ]
+        },
+        {
+          "id": "D24-C4",
+          "origin": "synthetic_example",
+          "status": "PASS",
+          "reason": "Recalculei normas1/1 e produto interno0,8; exemplo e ressalva dizem que não é saída medida.",
+          "support": [
+            "math:dense"
+          ],
+          "proposition": "u = (1; 0); v = (0,8; 0,6)",
+          "anchors": [
+            {
+              "scope": "slide24:canonical+rendered",
+              "quote": "Exemplo sintético: u = (1; 0), v = (0,8; 0,6); ambas as normas valem 1; cosseno = 0,8.",
+              "literal_verified": true
+            }
+          ]
+        },
+        {
+          "id": "D24-C5",
+          "origin": "own_limitation",
+          "status": "PASS",
+          "reason": "O retorno é ranqueamento por representação, não verificador técnico. A fronteira evita promover similaridade a compatibilidade.",
+          "support": [
+            "article:133–135",
+            "qdrant:350–398"
+          ],
+          "proposition": "Similaridade ordena aproximações; não certifica compatibilidade técnica.",
+          "anchors": [
+            {
+              "scope": "slide24:canonical+rendered",
+              "quote": "Similaridade ordena aproximações; não certifica compatibilidade técnica.",
+              "literal_verified": true
+            }
+          ]
+        },
+        {
+          "id": "D24-C6",
+          "origin": "external",
+          "status": "PASS",
+          "reason": "A condição não nula da comparação reaparece no corpo24px; a norma corresponde à fonte e está definida.",
+          "support": [
+            "manning-cos:106–127"
+          ],
+          "proposition": "Para vetores não nulos, usamos a norma ‖u‖ = √(Σᵢ uᵢ²), o comprimento euclidiano [Manning et al., 2008].",
+          "anchors": [
+            {
+              "scope": "slide24:canonical+rendered",
+              "quote": "Para vetores não nulos, usamos a norma ‖u‖ = √(Σᵢ uᵢ²), o comprimento euclidiano [Manning et al., 2008].",
+              "literal_verified": true
+            }
+          ]
+        }
+      ],
+      "tests": [
+        {
+          "criterion": "F12/F16/S02/D09/C02",
+          "status": "PASS",
+          "reason": "A nova tela prepara embedding, vetor, operação do cosseno e norma; a fala explica produtos/soma/raiz e o exemplo fornece entrada numérica e saída.",
+          "anchors": [
+            "D24-C1",
+            "D24-C3",
+            "D24-C4"
+          ]
+        },
+        {
+          "criterion": "F07/F21/F22/O07",
+          "status": "PASS",
+          "reason": "Qwen e Manning estão citados na tela/fala relevantes; fontes primárias locais foram reabertas e a versão está identificada. Esta checagem não recertifica avisos atuais da publicação.",
+          "anchors": [
+            "D24-C1",
+            "D24-C3"
+          ]
+        },
+        {
+          "criterion": "F09/F17/O03/O04",
+          "status": "PASS",
+          "reason": "0,8 foi recalculado e explicitamente classificado como sintético. Não se fabricou embedding observado.",
+          "anchors": [
+            "D24-C4"
+          ]
+        },
+        {
+          "criterion": "T02/V01/V04/O05",
+          "status": "PASS",
+          "reason": "PNG24 aberto integralmente: os dois painéis, fórmulas, conta, conclusão e moldura permanecem separados e sem corte material; recibo não aponta overflow/overlap.",
+          "anchors": [
+            "image24",
+            "receipt"
+          ]
+        },
+        {
+          "criterion": "V02",
+          "status": "PASS",
+          "reason": "Regressão executada: a condição 'Para vetores não nulos' agora reaparece no corpo 24px. Os elementos de cálculo têm24–29px; os captions 18px funcionam como crédito/repetição da interpretação já contida na fórmula/fala, e foram abertos a100%.",
+          "anchors": [
+            "font24",
+            "RetrievalRepresentations.tsx:DenseExplanation"
+          ]
+        },
+        {
+          "criterion": "V03",
+          "status": "PASS",
+          "reason": "Contrastes calculados: teal/superfície teal 4,7565:1 e navy/branco 17,8525:1. Fórmulas e rótulos não dependem só da cor.",
+          "anchors": [
+            "contrasts"
+          ]
+        }
+      ],
+      "correction": null,
+      "version": {
+        "id": 24,
+        "title": "Texto, embeddings e similaridade",
+        "kind": "representations",
+        "canonical_section": "## Slide 24 — Texto, embeddings e similaridade\n\n### Tela\n\n- Embedding: representação numérica do texto produzida pelo codificador [Qwen3-Embedding].\n- No comparador: qwen3-embedding:0.6b e similaridade de cosseno.\n- Cosseno, para vetores não nulos: cos(u,v) = (Σᵢ uᵢvᵢ) / (‖u‖ ‖v‖) [Manning et al., 2008].\n- Para vetores não nulos, usamos a norma ‖u‖ = √(Σᵢ uᵢ²), o comprimento euclidiano [Manning et al., 2008].\n- Exemplo sintético: u = (1; 0), v = (0,8; 0,6); ambas as normas valem 1; cosseno = 0,8.\n- Números estipulados para explicar a conta, não saída medida do codificador.\n\n### Fala\n\nUm embedding é uma representação numérica produzida pelo codificador a partir do texto [Qwen3-Embedding]. No comparador, usamos qwen3-embedding:0.6b para representar a entrada e as descrições dos serviços. A similaridade de cosseno divide o produto interno pelo produto dos comprimentos euclidianos dos vetores, para vetores não nulos [Manning et al., 2008]. O produto interno soma os produtos das coordenadas correspondentes; a norma é a raiz da soma dos quadrados das coordenadas [Manning et al., 2008]. No exemplo sintético, estipulamos u igual a um e zero, e v igual a zero vírgula oito e zero vírgula seis: as duas normas valem um, e a conta resulta em zero vírgula oito. Não são embeddings medidos do codificador. Esse valor ilustra uma medida de similaridade, não um certificado de compatibilidade técnica. A busca lexical, apresentada a seguir, usa outra representação.\n\n",
+        "canonical_section_sha256": "6b93abf7042a1e5d3f2fbeafac11cca1a5b50974ea7ae778a587c90e54beac2f",
+        "compiled_slide": {
+          "id": 24,
+          "kind": "representations",
+          "section": "COMPARADOR HÍBRIDO",
+          "title": "Texto, embeddings e similaridade",
+          "accent": "similaridade",
+          "lines": [
+            "Embedding: representação numérica do texto produzida pelo codificador [Qwen3-Embedding].",
+            "No comparador: qwen3-embedding:0.6b e similaridade de cosseno.",
+            "Cosseno, para vetores não nulos: cos(u,v) = (Σᵢ uᵢvᵢ) / (‖u‖ ‖v‖) [Manning et al., 2008].",
+            "Para vetores não nulos, usamos a norma ‖u‖ = √(Σᵢ uᵢ²), o comprimento euclidiano [Manning et al., 2008].",
+            "Exemplo sintético: u = (1; 0), v = (0,8; 0,6); ambas as normas valem 1; cosseno = 0,8.",
+            "Números estipulados para explicar a conta, não saída medida do codificador."
+          ],
+          "notes": "Um embedding é uma representação numérica produzida pelo codificador a partir do texto [Qwen3-Embedding]. No comparador, usamos qwen3-embedding:0.6b para representar a entrada e as descrições dos serviços. A similaridade de cosseno divide o produto interno pelo produto dos comprimentos euclidianos dos vetores, para vetores não nulos [Manning et al., 2008]. O produto interno soma os produtos das coordenadas correspondentes; a norma é a raiz da soma dos quadrados das coordenadas [Manning et al., 2008]. No exemplo sintético, estipulamos u igual a um e zero, e v igual a zero vírgula oito e zero vírgula seis: as duas normas valem um, e a conta resulta em zero vírgula oito. Não são embeddings medidos do codificador. Esse valor ilustra uma medida de similaridade, não um certificado de compatibilidade técnica. A busca lexical, apresentada a seguir, usa outra representação."
+        },
+        "compiled_slide_sha256": "856571c883449b76dd3597c77ab9f6c8c7fd5c13b26850f280415adad64556f0",
+        "browser": {
+          "text": "ENIAC · Vinculação de serviços SINAPI\nCOMPARADOR HÍBRIDO\nTexto, embeddings e similaridade\nREPRESENTAÇÃO DOS TEXTOS\n\nEmbedding: representação numérica do texto produzida pelo codificador [Qwen3-Embedding].\n\nEntrada textual\nDescrição do serviço\nCodificador\nqwen3-embedding:0.6b\nUm vetor por texto\nCOMPARAR VETORES NÃO NULOS\ncos(u,v) = Σᵢ uᵢvᵢ / (‖u‖ ‖v‖)\n\nCosseno: produto interno normalizado [Manning et al., 2008].\n\nPara vetores não nulos, usamos a norma ‖u‖ = √(Σᵢ uᵢ²), o comprimento euclidiano [Manning et al., 2008].\n\nEXEMPLO NUMÉRICO SINTÉTICO\nu = (1; 0); v = (0,8; 0,6)\n(1 × 0,8 + 0 × 0,6) / (1 × 1)\n0,8\n\nNúmeros estipulados para explicar a conta, não saída medida do codificador.\n\nSimilaridade ordena aproximações; não certifica compatibilidade técnica.\n24 / 45",
+          "fonts": [
+            {
+              "text": "Texto, embeddings e similaridade",
+              "px": 66,
+              "effective_canvas_px": 66,
+              "family": "Inter, Arial, sans-serif"
+            },
+            {
+              "text": "Embedding: representação numérica do texto produzida pelo codificador [Qwen3-Emb",
+              "px": 24,
+              "effective_canvas_px": 24,
+              "family": "Inter, Arial, sans-serif"
+            },
+            {
+              "text": "qwen3-embedding:0.6b",
+              "px": 24,
+              "effective_canvas_px": 24,
+              "family": "\"JetBrains Mono Variable\", monospace"
+            },
+            {
+              "text": "cos(u,v) = Σᵢ uᵢvᵢ / (‖u‖ ‖v‖)",
+              "px": 29,
+              "effective_canvas_px": 29,
+              "family": "\"JetBrains Mono Variable\", monospace"
+            },
+            {
+              "text": "Cosseno: produto interno normalizado [Manning et al., 2008].",
+              "px": 18,
+              "effective_canvas_px": 18,
+              "family": "Inter, Arial, sans-serif"
+            },
+            {
+              "text": "Para vetores não nulos, usamos a norma ‖u‖ = √(Σᵢ uᵢ²), o comprimento euclidiano",
+              "px": 24,
+              "effective_canvas_px": 24,
+              "family": "Inter, Arial, sans-serif"
+            },
+            {
+              "text": "u = (1; 0); v = (0,8; 0,6)",
+              "px": 26,
+              "effective_canvas_px": 26,
+              "family": "\"JetBrains Mono Variable\", monospace"
+            },
+            {
+              "text": "(1 × 0,8 + 0 × 0,6) / (1 × 1)",
+              "px": 26,
+              "effective_canvas_px": 26,
+              "family": "\"JetBrains Mono Variable\", monospace"
+            },
+            {
+              "text": "Números estipulados para explicar a conta, não saída medida do codificador.",
+              "px": 18,
+              "effective_canvas_px": 18,
+              "family": "Inter, Arial, sans-serif"
+            }
+          ],
+          "overflow": [],
+          "overlaps": [],
+          "speaker_notes": {
+            "verified": true,
+            "canonical_sha256": "4f4100a5282aad68b900662e5e3735583d61e98ef6adfbb8554a4239ca01d231",
+            "actual_sha256": "4f4100a5282aad68b900662e5e3735583d61e98ef6adfbb8554a4239ca01d231",
+            "paragraphs": 1
+          },
+          "width": 1600,
+          "height": 900,
+          "image": {
+            "path": "/tmp/eniac-delta45-final.TBBpAD/slide-24.png",
+            "sha256": "11836c49e2e6d712751c992a54829bf758aa93845081fcbe1c486bd52c99bcc8",
+            "receipt_sha256": "11836c49e2e6d712751c992a54829bf758aa93845081fcbe1c486bd52c99bcc8"
+          }
+        },
+        "interLoaded": true,
+        "monoLoaded": true
+      }
+    },
+    {
+      "id": 25,
+      "title": "Busca lexical: dos termos aos pesos",
+      "mechanisms": [
+        "Representação didática completa → posições presentes e valores.",
+        "Pesos documentais por frequência saturada e ajuste de comprimento.",
+        "Consulta com termos únicos/peso1; fronteira de configuração histórica do servidor."
+      ],
+      "definitions": [
+        {
+          "term": "forma esparsa",
+          "location": "Tela25: frequências completas e índices presentes, interpretados na fala",
+          "state": "explicit"
+        },
+        {
+          "term": "f/L/a/b/L₀/w",
+          "location": "Fórmula e linha de definições25; fala explica termo preparado e documento",
+          "state": "explicit"
+        },
+        {
+          "term": "hash",
+          "location": "Fala25: função que calcula os índices; público tem fundamentos de Computação",
+          "state": "contextually_sufficient"
+        },
+        {
+          "term": "frequência inversa de documentos",
+          "location": "Fala25: fator baseado na presença do termo nos documentos da coleção",
+          "state": "explicit"
+        }
+      ],
+      "claims": [
+        {
+          "id": "D25-C1",
+          "origin": "external",
+          "status": "PASS",
+          "reason": "O código prepara termos, calcula IDs por hash e produz mapeamento de índice a peso.",
+          "support": [
+            "fastembed:100–134",
+            "fastembed:145–195"
+          ],
+          "proposition": "Termos preparados → índices e pesos de ocorrências [FastEmbed 0.8.0].",
+          "anchors": [
+            {
+              "scope": "slide25:canonical+rendered",
+              "quote": "Termos preparados → índices e pesos de ocorrências [FastEmbed 0.8.0].",
+              "literal_verified": true
+            }
+          ]
+        },
+        {
+          "id": "D25-C2",
+          "origin": "synthetic_example",
+          "status": "PASS",
+          "reason": "No vocabulário ordenado tubo/pvc/100/75, as três primeiras entradas têm frequência1 e a última0. Não são hashes nem pesos BM25 observados.",
+          "support": [
+            "math:sparse"
+          ],
+          "proposition": "Frequências (1, 1, 1, 0); índices presentes [0, 1, 2]; valores [1, 1, 1].",
+          "anchors": [
+            {
+              "scope": "slide25:canonical+rendered",
+              "quote": "(1, 1, 1, 0)",
+              "literal_verified": true
+            }
+          ]
+        },
+        {
+          "id": "D25-C3",
+          "origin": "external",
+          "status": "PASS",
+          "reason": "É a parcela documental de _term_frequency; a renomeia self.k, evitando conflito com k de candidatos.",
+          "support": [
+            "fastembed:145–175"
+          ],
+          "proposition": "w = f(a+1) / [f+a(1−b+bL/L₀)]",
+          "anchors": [
+            {
+              "scope": "slide25:canonical+rendered",
+              "quote": "Parcela documental: w = f(a + 1) / [f + a(1 − b + bL/L₀)] [FastEmbed 0.8.0].",
+              "literal_verified": true
+            }
+          ]
+        },
+        {
+          "id": "D25-C4",
+          "origin": "synthetic_example",
+          "status": "PASS",
+          "reason": "Com L/L₀=1, o denominador é f+1,2:1×2,2/2,2=1 e2×2,2/3,2=1,375.",
+          "support": [
+            "math:bm25"
+          ],
+          "proposition": "a = 1,2 · L = L₀ · exemplo sintético; 1 ocorrência → 1; 2 ocorrências → 1,375.",
+          "anchors": [
+            {
+              "scope": "slide25:canonical+rendered",
+              "quote": "Exemplo sintético: a = 1,2 e L = L₀; f = 1 → w = 1; f = 2 → w = 1,375.",
+              "literal_verified": true
+            }
+          ]
+        },
+        {
+          "id": "D25-C5",
+          "origin": "external",
+          "status": "PASS",
+          "reason": "query_embed usa set dos IDs e np.ones_like. A fórmula/documentação localiza os termos da consulta na parcela documental; não se atribui configuração histórica completa ao servidor.",
+          "support": [
+            "fastembed:177–195",
+            "fastembed:9–17"
+          ],
+          "proposition": "Consulta: índices únicos com peso 1; comparação por índices coincidentes [FastEmbed 0.8.0].",
+          "anchors": [
+            {
+              "scope": "slide25:canonical+rendered",
+              "quote": "Consulta: índices únicos com peso 1; coincidências combinam pesos dos termos correspondentes [FastEmbed 0.8.0].",
+              "literal_verified": true
+            }
+          ]
+        },
+        {
+          "id": "D25-C6",
+          "origin": "own_limitation",
+          "status": "PASS",
+          "reason": "A documentação espera modificador de frequência inversa no servidor; o construtor local não declara esse modificador. A fala nega que a ativação histórica esteja provada.",
+          "support": [
+            "fastembed:9–17",
+            "qdrant:134–148"
+          ],
+          "proposition": "Parcela documental inspecionada ≠ configuração histórica completa do servidor.",
+          "anchors": [
+            {
+              "scope": "slide25:canonical+rendered",
+              "quote": "Parcela documental inspecionada ≠ configuração histórica completa do servidor.",
+              "literal_verified": true
+            }
+          ]
+        },
+        {
+          "id": "D25-C7",
+          "origin": "external",
+          "status": "PASS",
+          "reason": "A nova frase explicita SUM[IDF(qᵢ)×parcela documental] do cabeçalho primário e conserva a distinção entre contrato documentado e ativação histórica não comprovada.",
+          "support": [
+            "fastembed:9–17"
+          ],
+          "proposition": "Na pontuação documentada, somam-se as contribuições dos termos coincidentes; cada contribuição multiplica a parcela documental pelo fator de frequência inversa de documentos, calculado no servidor com base na presença do termo nos documentos da coleção [FastEmbed 0.8.0].",
+          "anchors": [
+            {
+              "scope": "slide25:canonical+rendered",
+              "quote": "Na pontuação documentada, somam-se as contribuições dos termos coincidentes; cada contribuição multiplica a parcela documental pelo fator de frequência inversa de documentos, calculado no servidor com base na presença do termo nos documentos da coleção [FastEmbed 0.8.0].",
+              "literal_verified": true
+            }
+          ]
+        }
+      ],
+      "tests": [
+        {
+          "criterion": "F12/F16/S02/D06/D09/C02",
+          "status": "PASS",
+          "reason": "A forma esparsa inclui o zero omitido; parâmetros e conta de frequência/comprimento são definidos; a fala final agora explicita a soma das contribuições lexicais. A incerteza histórica do fator do servidor permanece, sem ocultar a operação documentada.",
+          "anchors": [
+            "D25-C1",
+            "D25-C2",
+            "D25-C3",
+            "D25-C4",
+            "D25-C5",
+            "D25-C6",
+            "D25-C7"
+          ]
+        },
+        {
+          "criterion": "F07/F21/F22/O07",
+          "status": "PASS",
+          "reason": "A parcela documental e seus conceitos externos têm crédito FastEmbed0.8.0 na tela/fala; o arquivo primário versionado foi reaberto. A figura de frequência simples é explicitamente autoral/didática.",
+          "anchors": [
+            "D25-C1",
+            "D25-C2",
+            "D25-C3",
+            "D25-C5"
+          ]
+        },
+        {
+          "criterion": "F09/F17/O03/O04/O06",
+          "status": "PASS",
+          "reason": "Recalculei1/1,375, conferi o mapeamento dos índices e confrontei _term_frequency/query_embed. Frequência simples não é promovida a peso BM25, nem documentação inspecionada a execução histórica.",
+          "anchors": [
+            "D25-C2",
+            "D25-C3",
+            "D25-C4",
+            "D25-C6"
+          ]
+        },
+        {
+          "criterion": "T02/V01/V04/O05",
+          "status": "PASS",
+          "reason": "PNG25 aberto integralmente: esquerda representa forma esparsa; direita pesa termos; conclusão de escopo aparece em faixa distinta. Não há corte ou colisão material observado.",
+          "anchors": [
+            "image25",
+            "receipt"
+          ]
+        },
+        {
+          "criterion": "V02",
+          "status": "PASS",
+          "reason": "Regressão executada: condição a=1,2 e L=L₀ passou a24px, medidos em navegador próprio. Fórmula 26px, parâmetros/índices 24px e valores 25px. Os captions 18px dão crédito/estatuto ou repetem o comportamento já demonstrado pela conta; não são usados como única explicação dos parâmetros.",
+          "anchors": [
+            "font25",
+            "styles.css:.weight-example>span"
+          ]
+        },
+        {
+          "criterion": "V03",
+          "status": "PASS",
+          "reason": "Texto navy e teal tem contraste suficiente nos fundos neutro/azulado; índices azuis e rótulos mantêm explicação não exclusivamente cromática.",
+          "anchors": [
+            "contrasts"
+          ]
+        }
+      ],
+      "correction": null,
+      "version": {
+        "id": 25,
+        "title": "Busca lexical: dos termos aos pesos",
+        "kind": "lexical-mechanism",
+        "canonical_section": "## Slide 25 — Busca lexical: dos termos aos pesos\n\n### Tela\n\n- Termos preparados → índices e pesos de ocorrências [FastEmbed 0.8.0].\n- Parcela documental: w = f(a + 1) / [f + a(1 − b + bL/L₀)] [FastEmbed 0.8.0].\n- f: ocorrências; L: número de termos; a: saturação; b: ajuste pelo comprimento; L₀: comprimento de referência [FastEmbed 0.8.0].\n- Exemplo sintético: a = 1,2 e L = L₀; f = 1 → w = 1; f = 2 → w = 1,375.\n- Consulta: índices únicos com peso 1; coincidências combinam pesos dos termos correspondentes [FastEmbed 0.8.0].\n- Parcela documental inspecionada ≠ configuração histórica completa do servidor.\n\n### Fala\n\nNa dependência FastEmbed 0.8.0 inspecionada, o texto é preparado em termos, cujos índices são calculados por uma função de hash; o documento associa cada índice a um peso de ocorrências [FastEmbed 0.8.0]. Para explicar apenas a forma esparsa, nosso vocabulário didático tem tubo, pvc, 100 e 75: o texto tubo pvc 100 teria frequências um, um, um e zero; guardamos índices zero, um e dois, com valores um, um e um. Esses índices pequenos são convenção didática, não os hashes reais; as frequências simples também não são os pesos documentais BM25. A fórmula mostrada é a parcela documental implementada na dependência: f conta ocorrências do termo preparado, L conta os termos preparados do documento, a controla a saturação, b o ajuste pelo comprimento e L₀ o comprimento de referência [FastEmbed 0.8.0]. Fixando a em 1,2 e L igual a L₀ no exemplo, uma ocorrência dá peso um, e duas dão 1,375: cresce menos que o dobro. São contas sintéticas. A consulta usa índices de termos únicos com peso um [FastEmbed 0.8.0]. Na pontuação documentada, somam-se as contribuições dos termos coincidentes; cada contribuição multiplica a parcela documental pelo fator de frequência inversa de documentos, calculado no servidor com base na presença do termo nos documentos da coleção [FastEmbed 0.8.0]. O construtor local não declara esse modificador; por isso, não afirmamos que ele esteve ativo nos experimentos nem que a parcela documental isolada seja a pontuação histórica completa. O nome Qdrant/bm25 identifica a dependência usada, não comprova sua configuração histórica integral.\n\n",
+        "canonical_section_sha256": "f3fb93a18c37723e8b6121a0dc8c935efee21dcaaae9de2a626c157510c91181",
+        "compiled_slide": {
+          "id": 25,
+          "kind": "lexical-mechanism",
+          "section": "COMPARADOR HÍBRIDO",
+          "title": "Busca lexical: dos termos aos pesos",
+          "accent": "pesos",
+          "lines": [
+            "Termos preparados → índices e pesos de ocorrências [FastEmbed 0.8.0].",
+            "Parcela documental: w = f(a + 1) / [f + a(1 − b + bL/L₀)] [FastEmbed 0.8.0].",
+            "f: ocorrências; L: número de termos; a: saturação; b: ajuste pelo comprimento; L₀: comprimento de referência [FastEmbed 0.8.0].",
+            "Exemplo sintético: a = 1,2 e L = L₀; f = 1 → w = 1; f = 2 → w = 1,375.",
+            "Consulta: índices únicos com peso 1; coincidências combinam pesos dos termos correspondentes [FastEmbed 0.8.0].",
+            "Parcela documental inspecionada ≠ configuração histórica completa do servidor."
+          ],
+          "notes": "Na dependência FastEmbed 0.8.0 inspecionada, o texto é preparado em termos, cujos índices são calculados por uma função de hash; o documento associa cada índice a um peso de ocorrências [FastEmbed 0.8.0]. Para explicar apenas a forma esparsa, nosso vocabulário didático tem tubo, pvc, 100 e 75: o texto tubo pvc 100 teria frequências um, um, um e zero; guardamos índices zero, um e dois, com valores um, um e um. Esses índices pequenos são convenção didática, não os hashes reais; as frequências simples também não são os pesos documentais BM25. A fórmula mostrada é a parcela documental implementada na dependência: f conta ocorrências do termo preparado, L conta os termos preparados do documento, a controla a saturação, b o ajuste pelo comprimento e L₀ o comprimento de referência [FastEmbed 0.8.0]. Fixando a em 1,2 e L igual a L₀ no exemplo, uma ocorrência dá peso um, e duas dão 1,375: cresce menos que o dobro. São contas sintéticas. A consulta usa índices de termos únicos com peso um [FastEmbed 0.8.0]. Na pontuação documentada, somam-se as contribuições dos termos coincidentes; cada contribuição multiplica a parcela documental pelo fator de frequência inversa de documentos, calculado no servidor com base na presença do termo nos documentos da coleção [FastEmbed 0.8.0]. O construtor local não declara esse modificador; por isso, não afirmamos que ele esteve ativo nos experimentos nem que a parcela documental isolada seja a pontuação histórica completa. O nome Qdrant/bm25 identifica a dependência usada, não comprova sua configuração histórica integral."
+        },
+        "compiled_slide_sha256": "8cbb009ea3e4ec40d294856c73ad9a9a570a70a9462e0813de09ed6531d20185",
+        "browser": {
+          "text": "ENIAC · Vinculação de serviços SINAPI\nCOMPARADOR HÍBRIDO\nBusca lexical: dos termos aos pesos\n\nTermos preparados → índices e pesos de ocorrências [FastEmbed 0.8.0].\n\nFORMA ESPARSA · EXEMPLO DIDÁTICO\n“tubo pvc 100”\n\nVocabulário: tubo · pvc · 100 · 75\n\nFrequências\n(1, 1, 1, 0)\nÍndices presentes\n[0, 1, 2]\nValores\n[1, 1, 1]\n\nÍndices pequenos e frequências são didáticos, não hashes reais nem pesos BM25.\n\nPESO DOCUMENTAL · DEPENDÊNCIA INSPECIONADA\nw = f(a+1) / [f+a(1−b+bL/L₀)]\n\n[FastEmbed 0.8.0]\n\nf: ocorrências; L: número de termos; a: saturação; b: ajuste pelo comprimento; L₀: comprimento de referência [FastEmbed 0.8.0].\n\na = 1,2 · L = L₀ · exemplo sintético\n1 ocorrência\n1\n2 ocorrências\n1,375\n\nA repetição aumenta o peso menos que linearmente; a parcela L/L₀ ajusta o comprimento [FastEmbed 0.8.0].\n\nConsulta: índices únicos com peso 1; comparação por índices coincidentes [FastEmbed 0.8.0].\n\nParcela documental inspecionada ≠ configuração histórica completa do servidor.\n25 / 45",
+          "fonts": [
+            {
+              "text": "Busca lexical: dos termos aos pesos",
+              "px": 66,
+              "effective_canvas_px": 66,
+              "family": "Inter, Arial, sans-serif"
+            },
+            {
+              "text": "Termos preparados → índices e pesos de ocorrências [FastEmbed 0.8.0].",
+              "px": 30,
+              "effective_canvas_px": 30,
+              "family": "Inter, Arial, sans-serif"
+            },
+            {
+              "text": "“tubo pvc 100”",
+              "px": 32,
+              "effective_canvas_px": 32,
+              "family": "Inter, Arial, sans-serif"
+            },
+            {
+              "text": "Vocabulário: tubo · pvc · 100 · 75",
+              "px": 26,
+              "effective_canvas_px": 26,
+              "family": "Inter, Arial, sans-serif"
+            },
+            {
+              "text": "(1, 1, 1, 0)",
+              "px": 24,
+              "effective_canvas_px": 24,
+              "family": "\"JetBrains Mono Variable\", monospace"
+            },
+            {
+              "text": "[0, 1, 2]",
+              "px": 24,
+              "effective_canvas_px": 24,
+              "family": "\"JetBrains Mono Variable\", monospace"
+            },
+            {
+              "text": "[1, 1, 1]",
+              "px": 24,
+              "effective_canvas_px": 24,
+              "family": "\"JetBrains Mono Variable\", monospace"
+            },
+            {
+              "text": "Índices pequenos e frequências são didáticos, não hashes reais nem pesos BM25.",
+              "px": 18,
+              "effective_canvas_px": 18,
+              "family": "Inter, Arial, sans-serif"
+            },
+            {
+              "text": "w = f(a+1) / [f+a(1−b+bL/L₀)]",
+              "px": 26,
+              "effective_canvas_px": 26,
+              "family": "\"JetBrains Mono Variable\", monospace"
+            },
+            {
+              "text": "[FastEmbed 0.8.0]",
+              "px": 18,
+              "effective_canvas_px": 18,
+              "family": "Inter, Arial, sans-serif"
+            },
+            {
+              "text": "f: ocorrências; L: número de termos; a: saturação; b: ajuste pelo comprimento; L",
+              "px": 24,
+              "effective_canvas_px": 24,
+              "family": "Inter, Arial, sans-serif"
+            },
+            {
+              "text": "A repetição aumenta o peso menos que linearmente; a parcela L/L₀ ajusta o compri",
+              "px": 18,
+              "effective_canvas_px": 18,
+              "family": "Inter, Arial, sans-serif"
+            },
+            {
+              "text": "Consulta: índices únicos com peso 1; comparação por índices coincidentes [FastEm",
+              "px": 24,
+              "effective_canvas_px": 24,
+              "family": "Inter, Arial, sans-serif"
+            }
+          ],
+          "overflow": [],
+          "overlaps": [],
+          "speaker_notes": {
+            "verified": true,
+            "canonical_sha256": "dcb8176f22973972194b12cbd720cc4c79b969a757020acc864266cb35164344",
+            "actual_sha256": "dcb8176f22973972194b12cbd720cc4c79b969a757020acc864266cb35164344",
+            "paragraphs": 1
+          },
+          "width": 1600,
+          "height": 900,
+          "image": {
+            "path": "/tmp/eniac-delta45-final.TBBpAD/slide-25.png",
+            "sha256": "28028d3b20cd1b4b7b614a4faa1debed23505281bf12fbddeeb3d141d0dc3ae4",
+            "receipt_sha256": "28028d3b20cd1b4b7b614a4faa1debed23505281bf12fbddeeb3d141d0dc3ae4"
+          }
+        },
+        "interLoaded": true,
+        "monoLoaded": true
+      }
+    },
+    {
+      "id": 26,
+      "title": "Combinar posições, depois desambiguar",
+      "mechanisms": [
+        "Duas ordenações → soma de contribuições recíprocas → lista fundida.",
+        "Deduplicação por código e corte global até k antes da seleção."
+      ],
+      "definitions": [
+        {
+          "term": "listas densa/lexical",
+          "location": "24–25",
+          "state": "prepared"
+        },
+        {
+          "term": "RRF",
+          "location": "Fala26: fusão por posições recíprocas",
+          "state": "explicit"
+        },
+        {
+          "term": "c/posição",
+          "location": "Tela26:60 ilustrativo e posições desde1",
+          "state": "explicit"
+        }
+      ],
+      "claims": [
+        {
+          "id": "D26-C1",
+          "origin": "external",
+          "status": "PASS",
+          "reason": "O original define soma sobre rankings e contribuição1/(constante+posição). A constante da ilustração não é atribuída ao servidor.",
+          "support": [
+            "rrf:39–50"
+          ],
+          "proposition": "RRF soma contribuições inversamente relacionadas à posição em cada lista [Cormack et al., 2009].",
+          "anchors": [
+            {
+              "scope": "slide26:canonical+rendered",
+              "quote": "RRF soma contribuições inversamente relacionadas à posição em cada lista [Cormack et al., 2009].",
+              "literal_verified": true
+            }
+          ]
+        },
+        {
+          "id": "D26-C2",
+          "origin": "synthetic_example",
+          "status": "PASS",
+          "reason": "Refiz os cálculos: B.03252247 > A.03226646 > C.03200205; todos os arredondamentos do caption estão corretos.",
+          "support": [
+            "math:rrf"
+          ],
+          "proposition": "Listas A,B,C e B,C,A; lista fundida B,A,C.",
+          "anchors": [
+            {
+              "scope": "slide26:canonical+rendered",
+              "quote": "Pontuações do exemplo: B ≈ 0,03252; A ≈ 0,03227; C ≈ 0,03200.",
+              "literal_verified": true
+            }
+          ]
+        },
+        {
+          "id": "D26-C3",
+          "origin": "own_method",
+          "status": "PASS",
+          "reason": "A integração solicita RRF à dependência; o invólucro conserva a primeira ocorrência do código e retorna até k após buscar2k.",
+          "support": [
+            "qdrant:54–89",
+            "qdrant:350–398",
+            "langchain:6–34"
+          ],
+          "proposition": "Deduplicação por código → até k candidatos → seleção pelo modelo.",
+          "anchors": [
+            {
+              "scope": "slide26:canonical+rendered",
+              "quote": "Deduplicação por código → até k candidatos → seleção pelo modelo.",
+              "literal_verified": true
+            }
+          ]
+        }
+      ],
+      "tests": [
+        {
+          "criterion": "F12/F16/S02/C02/O06",
+          "status": "PASS",
+          "reason": "Reexaminei o mecanismo e o código nesta rodada: as listas preparadas24–25 têm posições declaradas; a soma e o corte estão interpretados. Não transferi o PASS do antigo25.",
+          "anchors": [
+            "D26-C1",
+            "D26-C2",
+            "D26-C3"
+          ]
+        },
+        {
+          "criterion": "F07/F09/F17/F21/F22/O03/O04/O07",
+          "status": "PASS",
+          "reason": "A fonte foi reaberta; exemplo didático e constante ilustrativa estão identificados; a conta e a ordem foram refeitas.",
+          "anchors": [
+            "D26-C1",
+            "D26-C2"
+          ]
+        },
+        {
+          "criterion": "T02/V01/V04/O05",
+          "status": "PASS",
+          "reason": "PNG26 aberto: fluxos esquerda→direita, três listas e regras não colidem. A legenda e os dados pequenos são apoio à conta, não números centrais únicos.",
+          "anchors": [
+            "image26",
+            "receipt"
+          ]
+        },
+        {
+          "criterion": "V02",
+          "status": "PASS",
+          "reason": "Fórmula28px, constante/posição24px, títulos30px; os créditos e valores de apoio18px foram inspecionados como exceções não centrais à ordem B>A>C já mostrada em corpo grande.",
+          "anchors": [
+            "receipt:fonts26"
+          ]
+        },
+        {
+          "criterion": "V03",
+          "status": "PASS",
+          "reason": "Contrastes conferidos, nomes A/B/C e posições explicitam a codificação sem depender da cor.",
+          "anchors": [
+            "contrasts"
+          ]
+        }
+      ],
+      "correction": null,
+      "version": {
+        "id": 26,
+        "title": "Combinar posições, depois desambiguar",
+        "kind": "fusion",
+        "canonical_section": "## Slide 26 — Combinar posições, depois desambiguar\n\n### Tela\n\n- Lista densa + lista lexical → fusão RRF → candidatos.\n- RRF soma contribuições inversamente relacionadas à posição em cada lista [Cormack et al., 2009].\n- Deduplicação por código → até k candidatos → seleção pelo modelo.\n- Não somamos diretamente cosseno e pontuação lexical.\n\n### Fala\n\nA fusão por posições recíprocas, ou RRF, soma contribuições que diminuem quando um item aparece mais abaixo em cada ordenação [Cormack et al., 2009]. Esse procedimento usa posições, não exige somar pontuações brutas de escalas diferentes [Cormack et al., 2009]. Na integração inspecionada, a consulta híbrida solicita essa fusão ao Qdrant; o invólucro preserva a primeira ocorrência de cada código e corta a lista ao atingir k serviços distintos. Um exemplo com listas A, B, C e B, C, A ilustrará a operação, com constante declaradamente didática. Não atribuímos essa constante à configuração histórica do servidor.\n\n",
+        "canonical_section_sha256": "130b72f00083e4b138540363e1ef93946ef5cc9b40a99704215abc0bb0984847",
+        "compiled_slide": {
+          "id": 26,
+          "kind": "fusion",
+          "section": "COMPARADOR HÍBRIDO",
+          "title": "Combinar posições, depois desambiguar",
+          "accent": "desambiguar",
+          "lines": [
+            "Lista densa + lista lexical → fusão RRF → candidatos.",
+            "RRF soma contribuições inversamente relacionadas à posição em cada lista [Cormack et al., 2009].",
+            "Deduplicação por código → até k candidatos → seleção pelo modelo.",
+            "Não somamos diretamente cosseno e pontuação lexical."
+          ],
+          "notes": "A fusão por posições recíprocas, ou RRF, soma contribuições que diminuem quando um item aparece mais abaixo em cada ordenação [Cormack et al., 2009]. Esse procedimento usa posições, não exige somar pontuações brutas de escalas diferentes [Cormack et al., 2009]. Na integração inspecionada, a consulta híbrida solicita essa fusão ao Qdrant; o invólucro preserva a primeira ocorrência de cada código e corta a lista ao atingir k serviços distintos. Um exemplo com listas A, B, C e B, C, A ilustrará a operação, com constante declaradamente didática. Não atribuímos essa constante à configuração histórica do servidor."
+        },
+        "compiled_slide_sha256": "5e6840e06f85434bd60fb5df34f50b233ad123664038bfe991f2a08f246365fc",
+        "browser": {
+          "text": "ENIAC · Vinculação de serviços SINAPI\nCOMPARADOR HÍBRIDO\nCombinar posições, depois desambiguar\nDensa\n1\nA\n2\nB\n3\nC\nLexical\n1\nB\n2\nC\n3\nA\nRRF · EXEMPLO DIDÁTICO\nΣ 1 / (c + posição)\n\nc = 60 · posições desde 1\n\nConstante ilustrativa, não configuração histórica declarada.\nLista fundida\n1\nB\n2\nA\n3\nC\n\nRRF soma contribuições inversamente relacionadas à posição em cada lista [Cormack et al., 2009].\n\nDeduplicação por código → até k candidatos → seleção pelo modelo.\n\nNão somamos diretamente cosseno e pontuação lexical. Pontuações do exemplo: B ≈ 0,03252; A ≈ 0,03227; C ≈ 0,03200.\n\n26 / 45",
+          "fonts": [
+            {
+              "text": "Combinar posições, depois desambiguar",
+              "px": 66,
+              "effective_canvas_px": 66,
+              "family": "Inter, Arial, sans-serif"
+            },
+            {
+              "text": "Densa",
+              "px": 30,
+              "effective_canvas_px": 30,
+              "family": "Inter, Arial, sans-serif"
+            },
+            {
+              "text": "Lexical",
+              "px": 30,
+              "effective_canvas_px": 30,
+              "family": "Inter, Arial, sans-serif"
+            },
+            {
+              "text": "Σ 1 / (c + posição)",
+              "px": 28,
+              "effective_canvas_px": 28,
+              "family": "\"JetBrains Mono Variable\", monospace"
+            },
+            {
+              "text": "c = 60 · posições desde 1",
+              "px": 24,
+              "effective_canvas_px": 24,
+              "family": "Inter, Arial, sans-serif"
+            },
+            {
+              "text": "Lista fundida",
+              "px": 30,
+              "effective_canvas_px": 30,
+              "family": "Inter, Arial, sans-serif"
+            },
+            {
+              "text": "RRF soma contribuições inversamente relacionadas à posição em cada lista [Cormac",
+              "px": 28,
+              "effective_canvas_px": 28,
+              "family": "Inter, Arial, sans-serif"
+            },
+            {
+              "text": "Não somamos diretamente cosseno e pontuação lexical. Pontuações do exemplo: B ≈ ",
+              "px": 18,
+              "effective_canvas_px": 18,
+              "family": "Inter, Arial, sans-serif"
+            }
+          ],
+          "overflow": [],
+          "overlaps": [],
+          "speaker_notes": {
+            "verified": true,
+            "canonical_sha256": "801a8eeeda228476e09e05be0c463d5f97766a419de9018430782220383b1a7e",
+            "actual_sha256": "801a8eeeda228476e09e05be0c463d5f97766a419de9018430782220383b1a7e",
+            "paragraphs": 1
+          },
+          "width": 1600,
+          "height": 900,
+          "image": {
+            "path": "/tmp/eniac-delta45-final.TBBpAD/slide-26.png",
+            "sha256": "4e844bd12474d773a88ecfaacc54cd180887b2e37703d68183268eaa0d86c3a7",
+            "receipt_sha256": "4e844bd12474d773a88ecfaacc54cd180887b2e37703d68183268eaa0d86c3a7"
+          }
+        },
+        "interLoaded": true,
+        "monoLoaded": true
+      }
+    },
+    {
+      "id": 29,
+      "title": "O protocolo distingue k de K",
+      "mechanisms": [
+        "Cruzamento2×2×3; limite candidato k e limite final K.",
+        "Prefixo reutilizado e pós-controles distintos apesar de instruções nucleares comuns."
+      ],
+      "definitions": [
+        {
+          "term": "k/K",
+          "location": "Cartões29 e fala29",
+          "state": "explicit"
+        },
+        {
+          "term": "pós-controles",
+          "location": "Tela21 e fala29 que recapitula as diferenças",
+          "state": "prepared_and_recapitulated"
+        }
+      ],
+      "claims": [
+        {
+          "id": "D29-C1",
+          "origin": "own_method",
+          "status": "PASS",
+          "reason": "A fala distingue limite oferecido e limite máximo da resposta; o corpo mostra 'até3'.",
+          "support": [
+            "article:140–146",
+            "pipeline:404–424"
+          ],
+          "proposition": "k = 5, 10 ou 15 candidatos; K = 3 saídas finais.",
+          "anchors": [
+            {
+              "scope": "slide29:canonical+rendered",
+              "quote": "k = 5, 10 ou 15 candidatos; K = 3 saídas finais.",
+              "literal_verified": true
+            }
+          ]
+        },
+        {
+          "id": "D29-C2",
+          "origin": "own_method",
+          "status": "PASS",
+          "reason": "A nova frase não alega controles idênticos. A fala nomeia validação de código, deduplicação e descrição oficial adicionais do híbrido.",
+          "support": [
+            "pipeline:404–424",
+            "baseline:181–215"
+          ],
+          "proposition": "Mesmas entradas, universo e limite final; núcleo de instruções comum, com pós-controles diferentes.",
+          "anchors": [
+            {
+              "scope": "slide29:canonical+rendered",
+              "quote": "Mesmas entradas, universo e limite final; núcleo de instruções comum, com pós-controles diferentes.",
+              "literal_verified": true
+            }
+          ]
+        },
+        {
+          "id": "D29-C3",
+          "origin": "own_method",
+          "status": "PASS",
+          "reason": "O relato de prefixo comum e contadores atribuídos ao caminho completo corresponde às variantes, sem somar trabalho compartilhado como independente.",
+          "support": [
+            "article:142",
+            "pipeline:3320–3401"
+          ],
+          "proposition": "Etapas anteriores à recuperação são reutilizadas entre valores de k.",
+          "anchors": [
+            {
+              "scope": "slide29:canonical+rendered",
+              "quote": "Etapas anteriores à recuperação são reutilizadas entre valores de k.",
+              "literal_verified": true
+            }
+          ]
+        }
+      ],
+      "tests": [
+        {
+          "criterion": "F10/F12/F16/S02/O06/C01/C03",
+          "status": "PASS",
+          "reason": "Reabri as duas recepções no código: a proposta corta a lista; o híbrido ainda verifica pertencimento/deduplica/reconstrói. A frase e a fala atualizadas preservam essas diferenças.",
+          "anchors": [
+            "D29-C2"
+          ]
+        },
+        {
+          "criterion": "F09/F17/O02/O03",
+          "status": "PASS",
+          "reason": "O desenho2×2×3 e os limites foram confrontados com o artigo/código; a frase 'até3' evita dizer que toda resposta tem3itens. Não se contou outra campanha experimental nesta revisão.",
+          "anchors": [
+            "D29-C1",
+            "D29-C3"
+          ]
+        },
+        {
+          "criterion": "T02/V01/V04/O05",
+          "status": "PASS",
+          "reason": "PNG29 aberto: quatro cartões distinguem parâmetros e comparadores; caption novo não invade rodapé ou compete com números.",
+          "anchors": [
+            "image29",
+            "receipt"
+          ]
+        },
+        {
+          "criterion": "V02",
+          "status": "PASS",
+          "reason": "Corpo dos cartões26px e retomada28px; o caption18px resume uma fronteira já explicada em21 e na fala atual, não substitui a explicação necessária.",
+          "anchors": [
+            "receipt:fonts29"
+          ]
+        },
+        {
+          "criterion": "V03",
+          "status": "PASS",
+          "reason": "Corpo e números têm contraste suficiente; k/K são distinguidos também por caixa e legenda, não só por cor.",
+          "anchors": [
+            "contrasts"
+          ]
+        }
+      ],
+      "correction": null,
+      "version": {
+        "id": 29,
+        "title": "O protocolo distingue k de K",
+        "kind": "protocol",
+        "canonical_section": "## Slide 29 — O protocolo distingue k de K\n\n### Tela\n\n- 2 estratégias × 2 modelos × 3 limites de candidatos.\n- GPT-5.4 nano · Gemini 3.1 Flash Lite.\n- k = 5, 10 ou 15 candidatos; K = 3 saídas finais.\n- Temperatura 0; saídas não resolvidas contam como erro final.\n- Etapas anteriores à recuperação são reutilizadas entre valores de k.\n- Mesmas entradas, universo e limite final; núcleo de instruções comum, com pós-controles diferentes.\n\n### Fala\n\nComparamos as duas estratégias com GPT-5.4 nano e Gemini 3.1 Flash Lite, usando limites de cinco, dez e quinze candidatos. O k minúsculo limita a lista oferecida à decisão; o K maiúsculo limita a resposta final a três serviços. As chamadas usam temperatura zero, e o protocolo considera saídas finais vazias ou não resolvidas como erros de Hit@3. Na proposta, as etapas anteriores à recuperação são executadas por modelo e descrição e reaproveitadas ao variar k. Os contadores de cada condição representam o caminho completo atribuído a ela, não autorização para somar repetidamente o trabalho compartilhado. Mesmas entradas e limite final não significam pós-controles idênticos: como vimos na tela 21, o híbrido também confere pertencimento à lista, deduplica códigos e recupera as descrições oficiais, enquanto a recepção da proposta limita a quantidade. Comparamos implementações completas.\n\n",
+        "canonical_section_sha256": "5012d11eed0c5e43b350af88733213ac06229b440af7497ac736caac82e4117d",
+        "compiled_slide": {
+          "id": 29,
+          "kind": "protocol",
+          "section": "AVALIAÇÃO EXPERIMENTAL",
+          "title": "O protocolo distingue k de K",
+          "accent": "K",
+          "lines": [
+            "2 estratégias × 2 modelos × 3 limites de candidatos.",
+            "GPT-5.4 nano · Gemini 3.1 Flash Lite.",
+            "k = 5, 10 ou 15 candidatos; K = 3 saídas finais.",
+            "Temperatura 0; saídas não resolvidas contam como erro final.",
+            "Etapas anteriores à recuperação são reutilizadas entre valores de k.",
+            "Mesmas entradas, universo e limite final; núcleo de instruções comum, com pós-controles diferentes."
+          ],
+          "notes": "Comparamos as duas estratégias com GPT-5.4 nano e Gemini 3.1 Flash Lite, usando limites de cinco, dez e quinze candidatos. O k minúsculo limita a lista oferecida à decisão; o K maiúsculo limita a resposta final a três serviços. As chamadas usam temperatura zero, e o protocolo considera saídas finais vazias ou não resolvidas como erros de Hit@3. Na proposta, as etapas anteriores à recuperação são executadas por modelo e descrição e reaproveitadas ao variar k. Os contadores de cada condição representam o caminho completo atribuído a ela, não autorização para somar repetidamente o trabalho compartilhado. Mesmas entradas e limite final não significam pós-controles idênticos: como vimos na tela 21, o híbrido também confere pertencimento à lista, deduplica códigos e recupera as descrições oficiais, enquanto a recepção da proposta limita a quantidade. Comparamos implementações completas."
+        },
+        "compiled_slide_sha256": "3c4851a4902331e57fd2b1643265dd98eabed86ca2e2143f1666e69ef5fe9ee5",
+        "browser": {
+          "text": "ENIAC · Vinculação de serviços SINAPI\nAVALIAÇÃO EXPERIMENTAL\nO protocolo distingue k de K\nESTRATÉGIAS\n2\n\nGrafo + modelo\nHíbrido + modelo\n\nMODELOS\n2\n\nGPT-5.4 nano\nGemini 3.1 Flash Lite\n\nCANDIDATOS\nk\n\n5 · 10 · 15\n\nSAÍDAS FINAIS\nK\n\naté 3\n\nTemperatura 0; saídas não resolvidas contam como erro final.\n\nEtapas anteriores à recuperação são reutilizadas entre valores de k.\n\nMesmas entradas, universo e limite final; núcleo de instruções comum, com pós-controles diferentes. Ver fronteiras de recepção na tela 21.\n\n29 / 45",
+          "fonts": [
+            {
+              "text": "O protocolo distingue k de K",
+              "px": 66,
+              "effective_canvas_px": 66,
+              "family": "Inter, Arial, sans-serif"
+            },
+            {
+              "text": "Grafo + modeloHíbrido + modelo",
+              "px": 26,
+              "effective_canvas_px": 26,
+              "family": "Inter, Arial, sans-serif"
+            },
+            {
+              "text": "GPT-5.4 nanoGemini 3.1 Flash Lite",
+              "px": 26,
+              "effective_canvas_px": 26,
+              "family": "Inter, Arial, sans-serif"
+            },
+            {
+              "text": "5 · 10 · 15",
+              "px": 26,
+              "effective_canvas_px": 26,
+              "family": "Inter, Arial, sans-serif"
+            },
+            {
+              "text": "até 3",
+              "px": 26,
+              "effective_canvas_px": 26,
+              "family": "Inter, Arial, sans-serif"
+            },
+            {
+              "text": "Etapas anteriores à recuperação são reutilizadas entre valores de k.",
+              "px": 28,
+              "effective_canvas_px": 28,
+              "family": "Inter, Arial, sans-serif"
+            },
+            {
+              "text": "Mesmas entradas, universo e limite final; núcleo de instruções comum, com pós-co",
+              "px": 18,
+              "effective_canvas_px": 18,
+              "family": "Inter, Arial, sans-serif"
+            }
+          ],
+          "overflow": [],
+          "overlaps": [],
+          "speaker_notes": {
+            "verified": true,
+            "canonical_sha256": "cceac3152ff3fae77d1e97f76360450714ffdcce9a53121e0a8b29455be28f17",
+            "actual_sha256": "cceac3152ff3fae77d1e97f76360450714ffdcce9a53121e0a8b29455be28f17",
+            "paragraphs": 1
+          },
+          "width": 1600,
+          "height": 900,
+          "image": {
+            "path": "/tmp/eniac-delta45-final.TBBpAD/slide-29.png",
+            "sha256": "3e3a4c449edccd6f9c6ad44bc068fee52b84c4da85e668bcdf208234053c2115",
+            "receipt_sha256": "3e3a4c449edccd6f9c6ad44bc068fee52b84c4da85e668bcdf208234053c2115"
+          }
+        },
+        "interLoaded": true,
+        "monoLoaded": true
+      }
+    },
+    {
+      "id": 38,
+      "title": "O trace ajuda a localizar onde o alvo se perde",
+      "mechanisms": [
+        "Acompanhar alvos aceitáveis hipotéticos em etapas, não todos os candidatos.",
+        "Ausência ilustrada após recuperação/corte, em vez de eliminação conjuntiva por atributo.",
+        "Inspeção de saídas registradas, com apenas a última consulta expandida no campo da ramificação."
+      ],
+      "definitions": [
+        {
+          "term": "círculos cheios/contorno",
+          "location": "Legenda explícita38",
+          "state": "explicit"
+        },
+        {
+          "term": "filtro estrutural/pontuação suave/ordenação/corte",
+          "location": "20 e fala38",
+          "state": "prepared_and_recapitulated"
+        },
+        {
+          "term": "trace",
+          "location": "Título, fala e caption38: saídas registradas, não internos do modelo",
+          "state": "explicit"
+        }
+      ],
+      "claims": [
+        {
+          "id": "D38-C1",
+          "origin": "synthetic_example",
+          "status": "PASS",
+          "reason": "Novo desenho mantém preenchidos até Atributos e só muda em Recuperação e corte. A legenda diz a que os círculos se referem.",
+          "support": [
+            "diagram:38"
+          ],
+          "proposition": "Círculos: alvos aceitáveis hipotéticos; cheio = mantido; contorno = ausente após recuperação e corte.",
+          "anchors": [
+            {
+              "scope": "slide38:canonical+rendered",
+              "quote": "Círculos: alvos aceitáveis hipotéticos; cheio = mantido; contorno = ausente após recuperação e corte.",
+              "literal_verified": true
+            }
+          ]
+        },
+        {
+          "id": "D38-C2",
+          "origin": "own_method",
+          "status": "PASS",
+          "reason": "OPTIONAL/COALESCE permite escore0; ordenação e corte são posteriores. A fala não alega que a causa ilustrativa foi observada.",
+          "support": [
+            "graphdb:529–559",
+            "pipeline:1284–1311",
+            "pipeline:2520–2555"
+          ],
+          "proposition": "Atributos divergentes podem mudar a pontuação e a ordenação, mas não são uma conjunção rígida que elimine diretamente os serviços.",
+          "anchors": [
+            {
+              "scope": "slide38:canonical+rendered",
+              "quote": "Atributos divergentes podem mudar a pontuação e a ordenação, mas não são uma conjunção rígida que elimine diretamente os serviços; por isso, o destaque fica na lista após recuperação e corte.",
+              "literal_verified": true
+            }
+          ]
+        },
+        {
+          "id": "D38-C3",
+          "origin": "synthetic_example",
+          "status": "PASS",
+          "reason": "Estatuto está visível no caption; a fala esclarece que podem restar candidatos não aceitáveis.",
+          "support": [
+            "diagram:38"
+          ],
+          "proposition": "Diagrama conceitual, não erro observado específico.",
+          "anchors": [
+            {
+              "scope": "slide38:canonical+rendered",
+              "quote": "Diagrama conceitual, não erro observado específico.",
+              "literal_verified": true
+            }
+          ]
+        },
+        {
+          "id": "D38-C4",
+          "origin": "own_method",
+          "status": "PASS",
+          "reason": "O código consulta cada original e só depois lê last_sparql_query. A ressalva não promete histórico integral nem raciocínio interno.",
+          "support": [
+            "pipeline:2520–2555"
+          ],
+          "proposition": "O registro de consulta da ramificação conserva a última consulta expandida.",
+          "anchors": [
+            {
+              "scope": "slide38:canonical+rendered",
+              "quote": "O registro de consulta da ramificação conserva a última consulta expandida.",
+              "literal_verified": true
+            }
+          ]
+        }
+      ],
+      "tests": [
+        {
+          "criterion": "F12/F16/S02/O02/O06/C02/C03",
+          "status": "PASS",
+          "reason": "O referente dos círculos foi definido, a perda foi deslocada para a etapa compatível com ordenação/corte e a fala reconcilia a figura com a consulta suave. A interpretação não depende de tratar contornos como lista candidata inteira vazia.",
+          "anchors": [
+            "D38-C1",
+            "D38-C2",
+            "D38-C3"
+          ]
+        },
+        {
+          "criterion": "F06/F17/O03/O04",
+          "status": "PASS",
+          "reason": "O exemplo é explicitamente hipotético; não entra nas contagens do artigo nem atribui erro real/cadeia interna ao modelo. A limitação de consulta foi reconferida no código.",
+          "anchors": [
+            "D38-C3",
+            "D38-C4"
+          ]
+        },
+        {
+          "criterion": "T02/V01/V04/O05",
+          "status": "PASS",
+          "reason": "PNG38 aberto: setas conectam etapas sem atravessar rótulos; Recuperação e corte quebra em duas linhas sem cobrir círculos; legenda, notice e ressalvas ficam separadas.",
+          "anchors": [
+            "image38",
+            "receipt"
+          ]
+        },
+        {
+          "criterion": "V02",
+          "status": "PASS",
+          "reason": "Nós26px; legenda semântica23px satisfaz mínimo22px para rótulo de diagrama. Caption18px é limitação adicional, inspecionada e também enunciada na fala; não substitui a legenda principal.",
+          "anchors": [
+            "receipt:fonts38"
+          ]
+        },
+        {
+          "criterion": "V03",
+          "status": "PASS",
+          "reason": "Cheio/contorno distingue os estados além da cor. Texto sobre branco/azulado tem contraste calculado suficiente; cinza claro dos contornos não é o único meio de identificar a perda.",
+          "anchors": [
+            "contrasts"
+          ]
+        }
+      ],
+      "correction": null,
+      "version": {
+        "id": 38,
+        "title": "O trace ajuda a localizar onde o alvo se perde",
+        "kind": "trace",
+        "canonical_section": "## Slide 38 — O trace ajuda a localizar onde o alvo se perde\n\n### Tela\n\n- Rótulos escolhidos · atributos · candidatos · seleção.\n- Procurar o primeiro descarte de todas as alternativas compatíveis.\n- Erros: informação ausente, roteamento, componente, atributos, recuperação ou seleção.\n- Diagnóstico das saídas, não acesso ao raciocínio interno do modelo.\n- Círculos: alvos aceitáveis hipotéticos; cheio = mantido; contorno = ausente após recuperação e corte.\n\n### Fala\n\nO método preserva hipóteses intermediárias, atributos, candidatos e serviços selecionados. Podemos confrontar esse percurso com as alternativas da referência e procurar o primeiro estágio em que nenhuma opção compatível permanece. Neste diagrama conceitual, os círculos acompanham apenas alvos aceitáveis hipotéticos, não todos os serviços: cheios significam preservados, e contornos indicam ausência após recuperação e corte. Atributos divergentes podem mudar a pontuação e a ordenação, mas não são uma conjunção rígida que elimine diretamente os serviços; por isso, o destaque fica na lista após recuperação e corte. Ainda podem existir candidatos não aceitáveis nessa lista. Não atribuímos uma causa comprovada a um caso real. No diagnóstico publicado, aparecem informação insuficiente, atributos ausentes ou divergentes, confusões de documento ou componente e ambiguidades entre serviços próximos. O trace torna as saídas examináveis, mas não revela os internos do modelo nem garante que toda consulta expandida esteja preservada: o registro de consulta guardado por ramificação conserva apenas a última consulta expandida. Rastreabilidade é uma condição de inspeção, não prova automática de correção.\n\n",
+        "canonical_section_sha256": "1ade10f75380a8b88e6ea96a88de495c05fe53ac6777aedb0e0b714998968071",
+        "compiled_slide": {
+          "id": 38,
+          "kind": "trace",
+          "section": "RESULTADOS E DIAGNÓSTICOS",
+          "title": "O trace ajuda a localizar onde o alvo se perde",
+          "accent": "se perde",
+          "lines": [
+            "Rótulos escolhidos · atributos · candidatos · seleção.",
+            "Procurar o primeiro descarte de todas as alternativas compatíveis.",
+            "Erros: informação ausente, roteamento, componente, atributos, recuperação ou seleção.",
+            "Diagnóstico das saídas, não acesso ao raciocínio interno do modelo.",
+            "Círculos: alvos aceitáveis hipotéticos; cheio = mantido; contorno = ausente após recuperação e corte."
+          ],
+          "notes": "O método preserva hipóteses intermediárias, atributos, candidatos e serviços selecionados. Podemos confrontar esse percurso com as alternativas da referência e procurar o primeiro estágio em que nenhuma opção compatível permanece. Neste diagrama conceitual, os círculos acompanham apenas alvos aceitáveis hipotéticos, não todos os serviços: cheios significam preservados, e contornos indicam ausência após recuperação e corte. Atributos divergentes podem mudar a pontuação e a ordenação, mas não são uma conjunção rígida que elimine diretamente os serviços; por isso, o destaque fica na lista após recuperação e corte. Ainda podem existir candidatos não aceitáveis nessa lista. Não atribuímos uma causa comprovada a um caso real. No diagnóstico publicado, aparecem informação insuficiente, atributos ausentes ou divergentes, confusões de documento ou componente e ambiguidades entre serviços próximos. O trace torna as saídas examináveis, mas não revela os internos do modelo nem garante que toda consulta expandida esteja preservada: o registro de consulta guardado por ramificação conserva apenas a última consulta expandida. Rastreabilidade é uma condição de inspeção, não prova automática de correção."
+        },
+        "compiled_slide_sha256": "6cd4291082484ae75a10518192f2f92b0d7800647194a8bca5a1109ddaa39a38",
+        "browser": {
+          "text": "ENIAC · Vinculação de serviços SINAPI\nRESULTADOS E DIAGNÓSTICOS\nO trace ajuda a localizar onde o alvo se perde\n\nRótulos escolhidos · atributos · candidatos · seleção.\n\n01\nRoteamento\n02\nComponente\n03\nAtributos\n04\nRecuperação e corte\n05\nSeleção\n\nCírculos: alvos aceitáveis hipotéticos; cheio = mantido; contorno = ausente após recuperação e corte.\n\nProcurar o primeiro descarte de todas as alternativas compatíveis.\n\nErros: informação ausente, roteamento, componente, atributos, recuperação ou seleção.\n\nDiagrama conceitual, não erro observado específico. Diagnóstico das saídas, não acesso ao raciocínio interno do modelo. O registro de consulta da ramificação conserva a última consulta expandida.\n\n38 / 45",
+          "fonts": [
+            {
+              "text": "O trace ajuda a localizar onde o alvo se perde",
+              "px": 66,
+              "effective_canvas_px": 66,
+              "family": "Inter, Arial, sans-serif"
+            },
+            {
+              "text": "Rótulos escolhidos · atributos · candidatos · seleção.",
+              "px": 30,
+              "effective_canvas_px": 30,
+              "family": "Inter, Arial, sans-serif"
+            },
+            {
+              "text": "Roteamento",
+              "px": 26,
+              "effective_canvas_px": 26,
+              "family": "Inter, Arial, sans-serif"
+            },
+            {
+              "text": "Componente",
+              "px": 26,
+              "effective_canvas_px": 26,
+              "family": "Inter, Arial, sans-serif"
+            },
+            {
+              "text": "Atributos",
+              "px": 26,
+              "effective_canvas_px": 26,
+              "family": "Inter, Arial, sans-serif"
+            },
+            {
+              "text": "Recuperação e corte",
+              "px": 26,
+              "effective_canvas_px": 26,
+              "family": "Inter, Arial, sans-serif"
+            },
+            {
+              "text": "Seleção",
+              "px": 26,
+              "effective_canvas_px": 26,
+              "family": "Inter, Arial, sans-serif"
+            },
+            {
+              "text": "Círculos: alvos aceitáveis hipotéticos; cheio = mantido; contorno = ausente após",
+              "px": 23,
+              "effective_canvas_px": 23,
+              "family": "Inter, Arial, sans-serif"
+            },
+            {
+              "text": "Erros: informação ausente, roteamento, componente, atributos, recuperação ou sel",
+              "px": 28,
+              "effective_canvas_px": 28,
+              "family": "Inter, Arial, sans-serif"
+            },
+            {
+              "text": "Diagrama conceitual, não erro observado específico. Diagnóstico das saídas, não ",
+              "px": 18,
+              "effective_canvas_px": 18,
+              "family": "Inter, Arial, sans-serif"
+            }
+          ],
+          "overflow": [],
+          "overlaps": [],
+          "speaker_notes": {
+            "verified": true,
+            "canonical_sha256": "c54d98944c5cb0f661d73c3c530f0b2c6b3eb631a9f4b787581dc914e5a11659",
+            "actual_sha256": "c54d98944c5cb0f661d73c3c530f0b2c6b3eb631a9f4b787581dc914e5a11659",
+            "paragraphs": 1
+          },
+          "width": 1600,
+          "height": 900,
+          "image": {
+            "path": "/tmp/eniac-delta45-final.TBBpAD/slide-38.png",
+            "sha256": "559b9b781820acc083c07bcafd55a45c7ac738515298fc1ad7c9df083242cc09",
+            "receipt_sha256": "559b9b781820acc083c07bcafd55a45c7ac738515298fc1ad7c9df083242cc09"
+          }
+        },
+        "interLoaded": true,
+        "monoLoaded": true
+      }
+    }
+  ],
+  "mathematical_recalculations": {
+    "dense_dot": 0.8,
+    "dense_norms": [
+      1,
+      1
+    ],
+    "cosine": 0.8,
+    "bm25": {
+      "f1": 1,
+      "f2": 1.375
+    },
+    "rrf": {
+      "A": 0.032266458495966696,
+      "B": 0.03252247488101534,
+      "C": 0.03200204813108039
+    }
+  },
+  "contrasts": [
+    {
+      "foreground": "#0f172a",
+      "background": "#ffffff",
+      "ratio": 17.85253496299567
+    },
+    {
+      "foreground": "#0f766e",
+      "background": "#ffffff",
+      "ratio": 5.473250081210842
+    },
+    {
+      "foreground": "#0f766e",
+      "background": "#e7f1f1",
+      "ratio": 4.7565353715017515
+    },
+    {
+      "foreground": "#0f766e",
+      "background": "#eff6ff",
+      "ratio": 5.0292525659294975
+    },
+    {
+      "foreground": "#475569",
+      "background": "#e7f1f1",
+      "ratio": 6.585379088024637
+    },
+    {
+      "foreground": "#475569",
+      "background": "#eff6ff",
+      "ratio": 6.962953513285813
+    },
+    {
+      "foreground": "#2563eb",
+      "background": "#f8fafc",
+      "ratio": 4.939955162140827
+    }
+  ],
+  "direct_browser_measurements": {
+    "initial": [
+      {
+        "id": 24,
+        "labelDetails": [
+          {
+            "text": "REPRESENTAÇÃO DOS TEXTOS",
+            "font": "13px",
+            "color": "rgb(15, 118, 110)",
+            "background": "rgba(0, 0, 0, 0)",
+            "rect": {
+              "x": 262.21875,
+              "y": 336.40625,
+              "w": 234.734375,
+              "h": 16.890625
+            }
+          },
+          {
+            "text": "COMPARAR VETORES NÃO NULOS",
+            "font": "13px",
+            "color": "rgb(15, 118, 110)",
+            "background": "rgba(0, 0, 0, 0)",
+            "rect": {
+              "x": 724.1875,
+              "y": 367.5625,
+              "w": 828.8125,
+              "h": 16.890625
+            }
+          },
+          {
+            "text": "Cosseno: produto interno normalizado [Manning et al., 2008].",
+            "font": "18px",
+            "color": "rgb(71, 85, 105)",
+            "background": "rgba(0, 0, 0, 0)",
+            "rect": {
+              "x": 724.1875,
+              "y": 440.140625,
+              "w": 828.8125,
+              "h": 25.1875
+            }
+          },
+          {
+            "text": "EXEMPLO NUMÉRICO SINTÉTICO",
+            "font": "13px",
+            "color": "rgb(15, 118, 110)",
+            "background": "rgba(0, 0, 0, 0)",
+            "rect": {
+              "x": 747.1875,
+              "y": 536.921875,
+              "w": 782.8125,
+              "h": 16.890625
+            }
+          },
+          {
+            "text": "Números estipulados para explicar a conta, não saída medida do codificador.",
+            "font": "18px",
+            "color": "rgb(71, 85, 105)",
+            "background": "rgba(0, 0, 0, 0)",
+            "rect": {
+              "x": 724.1875,
+              "y": 725.40625,
+              "w": 828.8125,
+              "h": 25.1875
+            }
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "labelDetails": [
+          {
+            "text": "FORMA ESPARSA · EXEMPLO DIDÁTICO",
+            "font": "13px",
+            "color": "rgb(15, 118, 110)",
+            "background": "rgba(0, 0, 0, 0)",
+            "rect": {
+              "x": 115,
+              "y": 401.671875,
+              "w": 608.71875,
+              "h": 16.890625
+            }
+          },
+          {
+            "text": "Índices pequenos e frequências são didáticos, não hashes reais nem pesos BM25.",
+            "font": "18px",
+            "color": "rgb(71, 85, 105)",
+            "background": "rgba(0, 0, 0, 0)",
+            "rect": {
+              "x": 115,
+              "y": 680.90625,
+              "w": 608.71875,
+              "h": 50.375
+            }
+          },
+          {
+            "text": "PESO DOCUMENTAL · DEPENDÊNCIA INSPECIONADA",
+            "font": "13px",
+            "color": "rgb(15, 118, 110)",
+            "background": "rgba(0, 0, 0, 0)",
+            "rect": {
+              "x": 807.71875,
+              "y": 375.609375,
+              "w": 741.265625,
+              "h": 16.890625
+            }
+          },
+          {
+            "text": "[FastEmbed 0.8.0]",
+            "font": "18px",
+            "color": "rgb(71, 85, 105)",
+            "background": "rgba(0, 0, 0, 0)",
+            "rect": {
+              "x": 807.71875,
+              "y": 446.296875,
+              "w": 741.265625,
+              "h": 25.1875
+            }
+          },
+          {
+            "text": "a = 1,2 · L = L₀ · exemplo sintético",
+            "font": "21px",
+            "color": "rgb(71, 85, 105)",
+            "background": "rgba(0, 0, 0, 0)",
+            "rect": {
+              "x": 828.71875,
+              "y": 571.671875,
+              "w": 699.265625,
+              "h": 27.296875
+            }
+          },
+          {
+            "text": "A repetição aumenta o peso menos que linearmente; a parcela L/L₀ ajusta o comprimento [FastEmbed 0.8.0].",
+            "font": "18px",
+            "color": "rgb(71, 85, 105)",
+            "background": "rgba(0, 0, 0, 0)",
+            "rect": {
+              "x": 807.71875,
+              "y": 706.96875,
+              "w": 741.265625,
+              "h": 50.375
+            }
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "labelDetails": [
+          {
+            "text": "RRF · EXEMPLO DIDÁTICO",
+            "font": "13px",
+            "color": "rgb(15, 118, 110)",
+            "background": "rgba(0, 0, 0, 0)",
+            "rect": {
+              "x": 719.203125,
+              "y": 413.640625,
+              "w": 516.203125,
+              "h": 16.890625
+            }
+          },
+          {
+            "text": "Constante ilustrativa, não configuração histórica declarada.",
+            "font": "18px",
+            "color": "rgb(71, 85, 105)",
+            "background": "rgba(0, 0, 0, 0)",
+            "rect": {
+              "x": 719.203125,
+              "y": 575.515625,
+              "w": 516.203125,
+              "h": 24.296875
+            }
+          },
+          {
+            "text": "Não somamos diretamente cosseno e pontuação lexical. Pontuações do exemplo: B ≈ 0,03252; A ≈ 0,03227; C ≈ 0,03200.",
+            "font": "18px",
+            "color": "rgb(71, 85, 105)",
+            "background": "rgba(0, 0, 0, 0)",
+            "rect": {
+              "x": 88,
+              "y": 903.703125,
+              "w": 1488,
+              "h": 24.296875
+            }
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "labelDetails": [
+          {
+            "text": "ESTRATÉGIAS",
+            "font": "13px",
+            "color": "rgb(15, 118, 110)",
+            "background": "rgba(0, 0, 0, 0)",
+            "rect": {
+              "x": 115,
+              "y": 386.890625,
+              "w": 260.65625,
+              "h": 16.890625
+            }
+          },
+          {
+            "text": "MODELOS",
+            "font": "13px",
+            "color": "rgb(15, 118, 110)",
+            "background": "rgba(0, 0, 0, 0)",
+            "rect": {
+              "x": 453.65625,
+              "y": 386.890625,
+              "w": 418,
+              "h": 16.890625
+            }
+          },
+          {
+            "text": "CANDIDATOS",
+            "font": "13px",
+            "color": "rgb(15, 118, 110)",
+            "background": "rgba(0, 0, 0, 0)",
+            "rect": {
+              "x": 949.65625,
+              "y": 405.09375,
+              "w": 260.671875,
+              "h": 16.890625
+            }
+          },
+          {
+            "text": "SAÍDAS FINAIS",
+            "font": "13px",
+            "color": "rgb(15, 118, 110)",
+            "background": "rgba(0, 0, 0, 0)",
+            "rect": {
+              "x": 1288.328125,
+              "y": 405.09375,
+              "w": 260.65625,
+              "h": 16.890625
+            }
+          },
+          {
+            "text": "Mesmas entradas, universo e limite final; núcleo de instruções comum, com pós-controles diferentes. Ver fronteiras de recepção na tela 21.",
+            "font": "18px",
+            "color": "rgb(71, 85, 105)",
+            "background": "rgba(0, 0, 0, 0)",
+            "rect": {
+              "x": 88,
+              "y": 903.703125,
+              "w": 1488,
+              "h": 24.296875
+            }
+          }
+        ]
+      },
+      {
+        "id": 38,
+        "labelDetails": [
+          {
+            "text": "Círculos: alvos aceitáveis hipotéticos; cheio = mantido; contorno = ausente após recuperação e corte.",
+            "font": "23px",
+            "color": "rgb(71, 85, 105)",
+            "background": "rgba(0, 0, 0, 0)",
+            "rect": {
+              "x": 88,
+              "y": 673.328125,
+              "w": 1488,
+              "h": 29.890625
+            }
+          },
+          {
+            "text": "Diagrama conceitual, não erro observado específico. Diagnóstico das saídas, não acesso ao raciocínio interno do modelo. O registro de consulta da ramificação conserva a última consulta expandida.",
+            "font": "18px",
+            "color": "rgb(71, 85, 105)",
+            "background": "rgba(0, 0, 0, 0)",
+            "rect": {
+              "x": 88,
+              "y": 879.40625,
+              "w": 1488,
+              "h": 48.59375
+            }
+          }
+        ]
+      }
+    ],
+    "after_fix": [
+      {
+        "id": 24,
+        "elements": [
+          {
+            "text": "Para vetores não nulos, usamos a norma ‖u‖ = √(Σᵢ uᵢ²), o comprimento euclidiano [Manning et al., 2008].",
+            "font": "24px"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "elements": [
+          {
+            "text": "a = 1,2 · L = L₀ · exemplo sintético",
+            "font": "24px"
+          }
+        ]
+      }
+    ],
+    "note": "Sessões próprias de navegador/servidor efêmeros somente leitura. Não invocaram o check canônico nem regravaram imagens/recibos."
+  },
+  "history": [
+    {
+      "id": "DELTA24-V02",
+      "initial_status": "FAIL",
+      "reason": "Condição não nula apenas em eyebrow13px.",
+      "disposition": "RESOLVED",
+      "current_status": "PASS",
+      "evidence": "Nova norma de corpo contém a condição em24px; imagem24reaberta e medida."
+    },
+    {
+      "id": "DELTA25-V02",
+      "initial_status": "FAIL",
+      "reason": "Parâmetros centrais do exemplo em21px.",
+      "disposition": "RESOLVED",
+      "current_status": "PASS",
+      "evidence": "Span agora24px; imagem25reaberta, sem novo corte/colisão."
+    },
+    {
+      "id": "DELTA25-SUM",
+      "initial_status": "FAIL",
+      "criteria": [
+        "F16",
+        "S02",
+        "C02"
+      ],
+      "reason": "Índices coincidentes e peso documental não explicitavam a soma que produz a pontuação documentada.",
+      "disposition": "RESOLVED",
+      "current_status": "PASS",
+      "evidence": "Nova fala25explicita soma das contribuições e multiplicação por fator do servidor, com crédito e ressalva histórica. VerD25-C7."
+    }
+  ],
+  "connections": [
+    {
+      "from": 23,
+      "to": 24,
+      "status": "PASS",
+      "relation": "Indexação → representação densa do texto; o papel de descrição versus metadados permanece."
+    },
+    {
+      "from": 24,
+      "to": 25,
+      "status": "PASS",
+      "relation": "Duas representações anunciadas; a fala24apresenta a busca lexical a seguir sem exigir o mecanismo antes de sua explicação."
+    },
+    {
+      "from": 25,
+      "to": 26,
+      "status": "PASS",
+      "relation": "Duas pontuações/ordenações → fusão de posições. A soma lexical interna não se confunde com somar cosseno e escore lexical."
+    },
+    {
+      "from": 21,
+      "to": 29,
+      "status": "PASS",
+      "relation": "A ressalva dos pós-controles é retomada explicitamente, sem identidade operacional indevida."
+    },
+    {
+      "from": 20,
+      "to": 38,
+      "status": "PASS",
+      "relation": "Atributos afetam coincidências/ordem/corte, não filtro conjuntivo rígido; o trace didático representa a perda depois dessa operação."
+    }
+  ],
+  "automatic_inspection": {
+    "command": "audit_text.py scan --resume-review (registro diagnóstico temporário)",
+    "exit_code": 0,
+    "output": "{\"automatic_failures\":[],\"risks\":7,\"state\":\"NEEDS_REVIEW\",\"units\":341}\n",
+    "input": "/tmp/eniac-delta45-final.TBBpAD/escopo-delta-final.md",
+    "manifest": "/tmp/eniac-delta45-final.TBBpAD/manifest.json",
+    "review": "/tmp/eniac-delta45-final.TBBpAD/review-inicial.json"
+  },
+  "formal_gate": {
+    "status": "NOT_EXECUTED_AS_APPROVAL",
+    "reason": "O scan temporário retornou NEEDS_REVIEW,341unidades e7alertas, sem falha automática. Este parecer é evidência para o registro canônico, não um registro integral preenchido/gate aceito."
+  },
+  "unknowns": [
+    {
+      "status": "UNKNOWN",
+      "item": "Inspeção do PDF45neste parecer",
+      "reason": "A exportação45foi informada pronta após o exame de navegador. Será auditada em pacote separado; não recebe aprovação por estas screenshots."
+    },
+    {
+      "status": "UNKNOWN",
+      "item": "Configuração histórica integral do servidor e dependências",
+      "reason": "As fontes/código inspecionados não congelam retroativamente o ambiente experimental; as limitações correspondentes foram preservadas."
+    },
+    {
+      "status": "UNKNOWN",
+      "item": "Aprovação científica e visual integral da apresentação",
+      "reason": "O escopo desta delegação é5telas e suas conexões necessárias; nenhum gate do conjunto foi aprovado aqui."
+    }
+  ],
+  "source_requests": {
+    "user_downloads": [],
+    "note": "Nenhuma falta de acesso primário necessária a estes testes foi identificada; as pendências acima não foram convertidas em NA nem em pedidos fictícios."
+  },
+  "handoff": {
+    "open_located_failures": [],
+    "prior_diagnostic_preserved": true,
+    "content_edited": false,
+    "canonical_registry_edited": false,
+    "commits": false,
+    "next": "Integrar o parecer por conteúdo/hash no registro canônico; auditar PDF45separadamente e não transformar o resultado deste delta em aprovação do conjunto."
+  }
+}

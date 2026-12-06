@@ -1,0 +1,1436 @@
+{
+  "state": "PROVEN_PRESERVATION_OF_VISUAL_MEASUREMENTS_NOT_GENERIC_APPROVAL",
+  "created_at": "2026-10-18T12:32:48.465Z",
+  "css": {
+    "unchanged_applicable_rules": true,
+    "excluded_selectors": [
+      ".cover-event",
+      ".cover-event img",
+      ".profile-linkedin",
+      ".construction-step-heading",
+      ".construction-step-icon",
+      ".scope-classes svg",
+      ".closing-thanks > strong",
+      ".closing-signoff",
+      ".closing-signoff > strong",
+      ".closing-thanks > span",
+      ".closing-signoff > span",
+      ".closing-repository",
+      ".closing-repository > img",
+      ".closing-repository > span",
+      ".closing-repository b",
+      ".closing-repository span > span"
+    ],
+    "old_excluded_lines": [
+      ".scope-classes svg { width: 210px; height: 180px; }",
+      ".closing-thanks > strong { font-size: 56px; font-weight: 750; letter-spacing: -2px; }",
+      ".closing-thanks > span { font-size: 22px; color: var(--muted); line-height: 1.6; }"
+    ],
+    "current_excluded_lines": [
+      ".cover-event { position: absolute; right: 56px; bottom: 91px; }",
+      ".cover-event img { display: block; width: 270px; height: auto; object-fit: contain; }",
+      ".profile-linkedin { display: flex; align-items: center; gap: 16px; margin-top: 27px; color: var(--teal); text-decoration: none; font-size: 26px; font-weight: 600; }",
+      ".construction-step-heading { display: flex; align-items: center; justify-content: space-between; }",
+      ".construction-step-icon { flex-shrink: 0; color: var(--teal); }",
+      ".scope-classes svg { width: 250px; height: 220px; max-width: 100%; }",
+      ".closing-signoff { display: flex; flex-direction: column; gap: 12px; }",
+      ".closing-signoff > strong { font-size: 56px; font-weight: 750; letter-spacing: -2px; }",
+      ".closing-signoff > span { font-size: 22px; color: var(--muted); line-height: 1.6; }",
+      ".closing-repository { display: flex; align-items: center; gap: 20px; color: var(--ink); text-decoration: none; }",
+      ".closing-repository > img { width: 156px; height: 156px; flex-shrink: 0; }",
+      ".closing-repository > span { display: flex; flex-direction: column; gap: 10px; }",
+      ".closing-repository b { color: var(--teal); font-size: 26px; font-weight: 650; }",
+      ".closing-repository span > span { font-size: 24px; line-height: 1.4; }"
+    ]
+  },
+  "pixels": {
+    "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/reconciliacao-visual-estaveis-v10/pixels.json",
+    "sha256": "8d5bc0b27138bf667d1fb169b52c374974ad59de6a3fcbfba1cce54776264fee"
+  },
+  "facts": [
+    {
+      "id": 3,
+      "body_and_speech_literal": true,
+      "body_images_pixel_equal": true,
+      "current_no_overflow": true,
+      "current_no_independent_collision": true,
+      "effective_font_metrics_equal": true,
+      "media": {
+        "screen": {
+          "visible_body_nodes": 13,
+          "styles_and_wrap_exact": true,
+          "geometry_exact": true,
+          "subpixel_differences": [],
+          "maximum_absolute_delta": 0,
+          "contrast": {
+            "solid_pairs": 19,
+            "min_solid_contrast": 4.7565353715017515,
+            "variable_background_texts": [],
+            "hatch_endpoints": null,
+            "method": "Preservação do exame de cores após prova de pixels/estilos; não nova medição no navegador."
+          }
+        },
+        "print": {
+          "visible_body_nodes": 13,
+          "styles_and_wrap_exact": true,
+          "geometry_exact": true,
+          "subpixel_differences": [],
+          "maximum_absolute_delta": 0,
+          "contrast": {
+            "solid_pairs": 19,
+            "min_solid_contrast": 4.7565353715017515,
+            "variable_background_texts": [],
+            "hatch_endpoints": null,
+            "method": "Preservação do exame de cores após prova de pixels/estilos; não nova medição no navegador."
+          }
+        }
+      },
+      "small_body_texts": [
+        {
+          "text": "01",
+          "effective_px": 20,
+          "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1)"
+        },
+        {
+          "text": "02",
+          "effective_px": 20,
+          "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1)"
+        },
+        {
+          "text": "03",
+          "effective_px": 20,
+          "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1)"
+        },
+        {
+          "text": "04",
+          "effective_px": 20,
+          "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1)"
+        },
+        {
+          "text": "Projeto → serviços e quantidades → custos de referência → planilha orçamentária [TCU, 2014].",
+          "effective_px": 18,
+          "path": "div:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(1)"
+        }
+      ],
+      "old_measurement": {
+        "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-visual-v4/candidato/evidencias/pagina-03.json",
+        "sha256": "dbdadd3f1e41bb2747e6cf7e258b1ad740c38394f03fd32a9952479ed3fb97e8",
+        "locator": "/fact; /current_measurement/media; fontes efetivas, cores, CSS, geometria e fala atuais"
+      }
+    },
+    {
+      "id": 4,
+      "body_and_speech_literal": true,
+      "body_images_pixel_equal": true,
+      "current_no_overflow": true,
+      "current_no_independent_collision": true,
+      "effective_font_metrics_equal": true,
+      "media": {
+        "screen": {
+          "visible_body_nodes": 10,
+          "styles_and_wrap_exact": true,
+          "geometry_exact": true,
+          "subpixel_differences": [],
+          "maximum_absolute_delta": 0,
+          "contrast": {
+            "solid_pairs": 16,
+            "min_solid_contrast": 4.7565353715017515,
+            "variable_background_texts": [],
+            "hatch_endpoints": null,
+            "method": "Preservação do exame de cores após prova de pixels/estilos; não nova medição no navegador."
+          }
+        },
+        "print": {
+          "visible_body_nodes": 10,
+          "styles_and_wrap_exact": true,
+          "geometry_exact": true,
+          "subpixel_differences": [],
+          "maximum_absolute_delta": 0,
+          "contrast": {
+            "solid_pairs": 16,
+            "min_solid_contrast": 4.7565353715017515,
+            "variable_background_texts": [],
+            "hatch_endpoints": null,
+            "method": "Preservação do exame de cores após prova de pixels/estilos; não nova medição no navegador."
+          }
+        }
+      },
+      "small_body_texts": [
+        {
+          "text": "MATERIAL",
+          "effective_px": 19,
+          "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)"
+        },
+        {
+          "text": "Catálogo SINAPI",
+          "effective_px": 22,
+          "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)"
+        },
+        {
+          "text": "SERVIÇO DE REFERÊNCIA",
+          "effective_px": 13,
+          "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1)"
+        }
+      ],
+      "old_measurement": {
+        "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-visual-v4/candidato/evidencias/pagina-04.json",
+        "sha256": "d8d048d66e0f3ce3d4fae6dbd73b776c125cc9571e4d20639c7d7ce40ab7e8b0",
+        "locator": "/fact; /current_measurement/media; fontes efetivas, cores, CSS, geometria e fala atuais"
+      }
+    },
+    {
+      "id": 5,
+      "body_and_speech_literal": true,
+      "body_images_pixel_equal": true,
+      "current_no_overflow": true,
+      "current_no_independent_collision": true,
+      "effective_font_metrics_equal": true,
+      "media": {
+        "screen": {
+          "visible_body_nodes": 15,
+          "styles_and_wrap_exact": true,
+          "geometry_exact": true,
+          "subpixel_differences": [],
+          "maximum_absolute_delta": 0,
+          "contrast": {
+            "solid_pairs": 20,
+            "min_solid_contrast": 4.7565353715017515,
+            "variable_background_texts": [
+              "continuação enterrada"
+            ],
+            "hatch_endpoints": {
+              "slate_white": 7.577663953533317,
+              "slate_hatch": 5.103827476683451
+            },
+            "method": "Preservação do exame de cores após prova de pixels/estilos; não nova medição no navegador."
+          }
+        },
+        "print": {
+          "visible_body_nodes": 15,
+          "styles_and_wrap_exact": true,
+          "geometry_exact": false,
+          "subpixel_differences": [
+            {
+              "text": "solo",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > svg:nth-of-type(1) > text:nth-of-type(1)",
+              "field": "box",
+              "axis": "height",
+              "before": 28.749923706054688,
+              "current": 28.75,
+              "delta": 0.0000762939453125
+            },
+            {
+              "text": "solo",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > svg:nth-of-type(1) > text:nth-of-type(1)",
+              "field": "fragments/0/box",
+              "axis": "height",
+              "before": 28.749923706054688,
+              "current": 28.75,
+              "delta": 0.0000762939453125
+            }
+          ],
+          "maximum_absolute_delta": 0.0000762939453125,
+          "contrast": {
+            "solid_pairs": 20,
+            "min_solid_contrast": 4.7565353715017515,
+            "variable_background_texts": [
+              "continuação enterrada"
+            ],
+            "hatch_endpoints": {
+              "slate_white": 7.577663953533317,
+              "slate_hatch": 5.103827476683451
+            },
+            "method": "Preservação do exame de cores após prova de pixels/estilos; não nova medição no navegador."
+          }
+        }
+      },
+      "small_body_texts": [
+        {
+          "text": "0",
+          "effective_px": 20,
+          "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)"
+        },
+        {
+          "text": "1",
+          "effective_px": 20,
+          "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)"
+        },
+        {
+          "text": "0",
+          "effective_px": 20,
+          "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)"
+        },
+        {
+          "text": "2",
+          "effective_px": 20,
+          "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)"
+        },
+        {
+          "text": "0",
+          "effective_px": 20,
+          "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > span:nth-of-type(1)"
+        },
+        {
+          "text": "3",
+          "effective_px": 20,
+          "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > span:nth-of-type(1)"
+        },
+        {
+          "text": "Esquema didático, sem escala; os códigos identificam serviços de fornecimento e instalação [CAIXA, 2023].",
+          "effective_px": 18,
+          "path": "div:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(1)"
+        }
+      ],
+      "old_measurement": {
+        "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-visual-v4/candidato/evidencias/pagina-05.json",
+        "sha256": "4bce66f5151380763143e61247b178835323c93023638b9284f020281524bb58",
+        "locator": "/fact; /current_measurement/media; fontes efetivas, cores, CSS, geometria e fala atuais"
+      }
+    },
+    {
+      "id": 6,
+      "body_and_speech_literal": true,
+      "body_images_pixel_equal": true,
+      "current_no_overflow": true,
+      "current_no_independent_collision": true,
+      "effective_font_metrics_equal": true,
+      "media": {
+        "screen": {
+          "visible_body_nodes": 17,
+          "styles_and_wrap_exact": true,
+          "geometry_exact": true,
+          "subpixel_differences": [],
+          "maximum_absolute_delta": 0,
+          "contrast": {
+            "solid_pairs": 23,
+            "min_solid_contrast": 5.473250081210842,
+            "variable_background_texts": [],
+            "hatch_endpoints": null,
+            "method": "Preservação do exame de cores após prova de pixels/estilos; não nova medição no navegador."
+          }
+        },
+        "print": {
+          "visible_body_nodes": 17,
+          "styles_and_wrap_exact": true,
+          "geometry_exact": true,
+          "subpixel_differences": [],
+          "maximum_absolute_delta": 0,
+          "contrast": {
+            "solid_pairs": 23,
+            "min_solid_contrast": 5.473250081210842,
+            "variable_background_texts": [],
+            "hatch_endpoints": null,
+            "method": "Preservação do exame de cores após prova de pixels/estilos; não nova medição no navegador."
+          }
+        }
+      },
+      "small_body_texts": [
+        {
+          "text": "UNIVERSO DE REFERÊNCIA",
+          "effective_px": 13,
+          "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1)"
+        },
+        {
+          "text": "Alternativas do exemplo [CAIXA, 2023].",
+          "effective_px": 18,
+          "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1)"
+        },
+        {
+          "text": "Entrada: descrição do projeto.",
+          "effective_px": 22,
+          "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > span:nth-of-type(1)"
+        },
+        {
+          "text": "Universo: serviços SINAPI do recorte representado.",
+          "effective_px": 22,
+          "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > span:nth-of-type(2)"
+        }
+      ],
+      "old_measurement": {
+        "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-visual-v4/candidato/evidencias/pagina-06.json",
+        "sha256": "3e460468930ffcd590b645f01ee265702988e07e2420f7021593e2aa2a50a554",
+        "locator": "/fact; /current_measurement/media; fontes efetivas, cores, CSS, geometria e fala atuais"
+      }
+    },
+    {
+      "id": 8,
+      "body_and_speech_literal": true,
+      "body_images_pixel_equal": true,
+      "current_no_overflow": true,
+      "current_no_independent_collision": true,
+      "effective_font_metrics_equal": true,
+      "media": {
+        "screen": {
+          "visible_body_nodes": 7,
+          "styles_and_wrap_exact": true,
+          "geometry_exact": true,
+          "subpixel_differences": [],
+          "maximum_absolute_delta": 0,
+          "contrast": {
+            "solid_pairs": 13,
+            "min_solid_contrast": 5.23117332848158,
+            "variable_background_texts": [],
+            "hatch_endpoints": null,
+            "method": "Preservação do exame de cores após prova de pixels/estilos; não nova medição no navegador."
+          }
+        },
+        "print": {
+          "visible_body_nodes": 7,
+          "styles_and_wrap_exact": true,
+          "geometry_exact": true,
+          "subpixel_differences": [],
+          "maximum_absolute_delta": 0,
+          "contrast": {
+            "solid_pairs": 13,
+            "min_solid_contrast": 5.23117332848158,
+            "variable_background_texts": [],
+            "hatch_endpoints": null,
+            "method": "Preservação do exame de cores após prova de pixels/estilos; não nova medição no navegador."
+          }
+        }
+      },
+      "small_body_texts": [
+        {
+          "text": "CLASSIFICAR E ESTRUTURAR",
+          "effective_px": 13,
+          "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)"
+        },
+        {
+          "text": "DADOS EM PORTUGUÊS",
+          "effective_px": 13,
+          "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)"
+        }
+      ],
+      "old_measurement": {
+        "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-visual-v4/candidato/evidencias/pagina-08.json",
+        "sha256": "250d4fa3821384f8cefd571db80fd7307304a68b9dabcd7f3510cc8f2a3fb2e6",
+        "locator": "/fact; /current_measurement/media; fontes efetivas, cores, CSS, geometria e fala atuais"
+      }
+    },
+    {
+      "id": 9,
+      "body_and_speech_literal": true,
+      "body_images_pixel_equal": true,
+      "current_no_overflow": true,
+      "current_no_independent_collision": true,
+      "effective_font_metrics_equal": true,
+      "media": {
+        "screen": {
+          "visible_body_nodes": 6,
+          "styles_and_wrap_exact": true,
+          "geometry_exact": true,
+          "subpixel_differences": [],
+          "maximum_absolute_delta": 0,
+          "contrast": {
+            "solid_pairs": 12,
+            "min_solid_contrast": 5.473250081210842,
+            "variable_background_texts": [],
+            "hatch_endpoints": null,
+            "method": "Preservação do exame de cores após prova de pixels/estilos; não nova medição no navegador."
+          }
+        },
+        "print": {
+          "visible_body_nodes": 6,
+          "styles_and_wrap_exact": true,
+          "geometry_exact": true,
+          "subpixel_differences": [],
+          "maximum_absolute_delta": 0,
+          "contrast": {
+            "solid_pairs": 12,
+            "min_solid_contrast": 5.473250081210842,
+            "variable_background_texts": [],
+            "hatch_endpoints": null,
+            "method": "Preservação do exame de cores após prova de pixels/estilos; não nova medição no navegador."
+          }
+        }
+      },
+      "small_body_texts": [
+        {
+          "text": "Comparação de tarefas, não de desempenho entre estudos.",
+          "effective_px": 18,
+          "path": "div:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(1)"
+        }
+      ],
+      "old_measurement": {
+        "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-visual-v4/candidato/evidencias/pagina-09.json",
+        "sha256": "bbfd2d735046d6551c89316215477bd2ec48c1442e01e4a8e271e41e51573484",
+        "locator": "/fact; /current_measurement/media; fontes efetivas, cores, CSS, geometria e fala atuais"
+      }
+    },
+    {
+      "id": 10,
+      "body_and_speech_literal": true,
+      "body_images_pixel_equal": true,
+      "current_no_overflow": true,
+      "current_no_independent_collision": true,
+      "effective_font_metrics_equal": true,
+      "media": {
+        "screen": {
+          "visible_body_nodes": 12,
+          "styles_and_wrap_exact": true,
+          "geometry_exact": true,
+          "subpixel_differences": [],
+          "maximum_absolute_delta": 0,
+          "contrast": {
+            "solid_pairs": 18,
+            "min_solid_contrast": 5.23117332848158,
+            "variable_background_texts": [],
+            "hatch_endpoints": null,
+            "method": "Preservação do exame de cores após prova de pixels/estilos; não nova medição no navegador."
+          }
+        },
+        "print": {
+          "visible_body_nodes": 12,
+          "styles_and_wrap_exact": true,
+          "geometry_exact": true,
+          "subpixel_differences": [],
+          "maximum_absolute_delta": 0,
+          "contrast": {
+            "solid_pairs": 18,
+            "min_solid_contrast": 5.23117332848158,
+            "variable_background_texts": [],
+            "hatch_endpoints": null,
+            "method": "Preservação do exame de cores após prova de pixels/estilos; não nova medição no navegador."
+          }
+        }
+      },
+      "small_body_texts": [
+        {
+          "text": "CONSTRUÇÃO",
+          "effective_px": 13,
+          "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)"
+        },
+        {
+          "text": "opções para as decisões",
+          "effective_px": 23,
+          "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(1)"
+        },
+        {
+          "text": "relações para recuperar",
+          "effective_px": 23,
+          "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1)"
+        }
+      ],
+      "old_measurement": {
+        "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-visual-v4/candidato/evidencias/pagina-10.json",
+        "sha256": "fcf9548a136123737b58a7f03ca21bb11f08284485cd4e5afe70446a64a17656",
+        "locator": "/fact; /current_measurement/media; fontes efetivas, cores, CSS, geometria e fala atuais"
+      }
+    },
+    {
+      "id": 11,
+      "body_and_speech_literal": true,
+      "body_images_pixel_equal": true,
+      "current_no_overflow": true,
+      "current_no_independent_collision": true,
+      "effective_font_metrics_equal": true,
+      "media": {
+        "screen": {
+          "visible_body_nodes": 17,
+          "styles_and_wrap_exact": true,
+          "geometry_exact": true,
+          "subpixel_differences": [],
+          "maximum_absolute_delta": 0,
+          "contrast": {
+            "solid_pairs": 23,
+            "min_solid_contrast": 5.473250081210842,
+            "variable_background_texts": [],
+            "hatch_endpoints": null,
+            "method": "Preservação do exame de cores após prova de pixels/estilos; não nova medição no navegador."
+          }
+        },
+        "print": {
+          "visible_body_nodes": 17,
+          "styles_and_wrap_exact": true,
+          "geometry_exact": false,
+          "subpixel_differences": [
+            {
+              "text": "COMPONENTE",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(2) > text:nth-of-type(1)",
+              "field": "box",
+              "axis": "y",
+              "before": 358.05187225341797,
+              "current": 358.0517578125,
+              "delta": -0.00011444091796875
+            },
+            {
+              "text": "COMPONENTE",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(2) > text:nth-of-type(1)",
+              "field": "fragments/0/box",
+              "axis": "y",
+              "before": 358.05187225341797,
+              "current": 358.0517578125,
+              "delta": -0.00011444091796875
+            },
+            {
+              "text": "pertenceAoCaderno",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+              "field": "box",
+              "axis": "y",
+              "before": 409.30702209472656,
+              "current": 409.3072509765625,
+              "delta": 0.0002288818359375
+            },
+            {
+              "text": "pertenceAoCaderno",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+              "field": "fragments/0/box",
+              "axis": "y",
+              "before": 409.30702209472656,
+              "current": 409.3072509765625,
+              "delta": 0.0002288818359375
+            },
+            {
+              "text": "predicado do atributo",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(4) > text:nth-of-type(1)",
+              "field": "box",
+              "axis": "y",
+              "before": 521.3734436035156,
+              "current": 521.373291015625,
+              "delta": -0.000152587890625
+            },
+            {
+              "text": "predicado do atributo",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(4) > text:nth-of-type(1)",
+              "field": "fragments/0/box",
+              "axis": "y",
+              "before": 521.3734436035156,
+              "current": 521.373291015625,
+              "delta": -0.000152587890625
+            },
+            {
+              "text": "normalizadoComo",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(5) > text:nth-of-type(1)",
+              "field": "box",
+              "axis": "y",
+              "before": 295.50315856933594,
+              "current": 295.5029296875,
+              "delta": -0.0002288818359375
+            },
+            {
+              "text": "normalizadoComo",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(5) > text:nth-of-type(1)",
+              "field": "fragments/0/box",
+              "axis": "y",
+              "before": 295.50315856933594,
+              "current": 295.5029296875,
+              "delta": -0.0002288818359375
+            },
+            {
+              "text": "Serviço SINAPI",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(6) > text:nth-of-type(1) > tspan:nth-of-type(1)",
+              "field": "box",
+              "axis": "y",
+              "before": 424.1816711425781,
+              "current": 424.1815185546875,
+              "delta": -0.000152587890625
+            },
+            {
+              "text": "Serviço SINAPI",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(6) > text:nth-of-type(1) > tspan:nth-of-type(1)",
+              "field": "fragments/0/box",
+              "axis": "y",
+              "before": 424.1816711425781,
+              "current": 424.1815185546875,
+              "delta": -0.000152587890625
+            },
+            {
+              "text": "Componente",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(7) > text:nth-of-type(1) > tspan:nth-of-type(1)",
+              "field": "box",
+              "axis": "y",
+              "before": 303.42796325683594,
+              "current": 303.427734375,
+              "delta": -0.0002288818359375
+            },
+            {
+              "text": "Componente",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(7) > text:nth-of-type(1) > tspan:nth-of-type(1)",
+              "field": "fragments/0/box",
+              "axis": "y",
+              "before": 303.42796325683594,
+              "current": 303.427734375,
+              "delta": -0.0002288818359375
+            },
+            {
+              "text": "original",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(7) > text:nth-of-type(1) > tspan:nth-of-type(2)",
+              "field": "box",
+              "axis": "y",
+              "before": 332.96485900878906,
+              "current": 332.965087890625,
+              "delta": 0.0002288818359375
+            },
+            {
+              "text": "original",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(7) > text:nth-of-type(1) > tspan:nth-of-type(2)",
+              "field": "fragments/0/box",
+              "axis": "y",
+              "before": 332.96485900878906,
+              "current": 332.965087890625,
+              "delta": 0.0002288818359375
+            },
+            {
+              "text": "Família",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(8) > text:nth-of-type(1) > tspan:nth-of-type(1)",
+              "field": "box",
+              "axis": "y",
+              "before": 303.42796325683594,
+              "current": 303.427734375,
+              "delta": -0.0002288818359375
+            },
+            {
+              "text": "Família",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(8) > text:nth-of-type(1) > tspan:nth-of-type(1)",
+              "field": "fragments/0/box",
+              "axis": "y",
+              "before": 303.42796325683594,
+              "current": 303.427734375,
+              "delta": -0.0002288818359375
+            },
+            {
+              "text": "normalizada",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(8) > text:nth-of-type(1) > tspan:nth-of-type(2)",
+              "field": "box",
+              "axis": "y",
+              "before": 332.96485900878906,
+              "current": 332.965087890625,
+              "delta": 0.0002288818359375
+            },
+            {
+              "text": "normalizada",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(8) > text:nth-of-type(1) > tspan:nth-of-type(2)",
+              "field": "fragments/0/box",
+              "axis": "y",
+              "before": 332.96485900878906,
+              "current": 332.965087890625,
+              "delta": 0.0002288818359375
+            },
+            {
+              "text": "Caderno técnico",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(9) > text:nth-of-type(1) > tspan:nth-of-type(1)",
+              "field": "box",
+              "axis": "y",
+              "before": 429.3940734863281,
+              "current": 429.3939208984375,
+              "delta": -0.000152587890625
+            },
+            {
+              "text": "Caderno técnico",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(9) > text:nth-of-type(1) > tspan:nth-of-type(1)",
+              "field": "fragments/0/box",
+              "axis": "y",
+              "before": 429.3940734863281,
+              "current": 429.3939208984375,
+              "delta": -0.000152587890625
+            },
+            {
+              "text": "Valor de atributo",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(10) > text:nth-of-type(1) > tspan:nth-of-type(1)",
+              "field": "box",
+              "axis": "y",
+              "before": 557.0977020263672,
+              "current": 557.0977783203125,
+              "delta": 0.0000762939453125
+            },
+            {
+              "text": "Valor de atributo",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(10) > text:nth-of-type(1) > tspan:nth-of-type(1)",
+              "field": "box",
+              "axis": "height",
+              "before": 31.249923706054688,
+              "current": 31.25,
+              "delta": 0.0000762939453125
+            },
+            {
+              "text": "Valor de atributo",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(10) > text:nth-of-type(1) > tspan:nth-of-type(1)",
+              "field": "fragments/0/box",
+              "axis": "y",
+              "before": 557.0977020263672,
+              "current": 557.0977783203125,
+              "delta": 0.0000762939453125
+            },
+            {
+              "text": "Valor de atributo",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(10) > text:nth-of-type(1) > tspan:nth-of-type(1)",
+              "field": "fragments/0/box",
+              "axis": "height",
+              "before": 31.249923706054688,
+              "current": 31.25,
+              "delta": 0.0000762939453125
+            }
+          ],
+          "maximum_absolute_delta": 0.0002288818359375,
+          "contrast": {
+            "solid_pairs": 23,
+            "min_solid_contrast": 5.473250081210842,
+            "variable_background_texts": [],
+            "hatch_endpoints": null,
+            "method": "Preservação do exame de cores após prova de pixels/estilos; não nova medição no navegador."
+          }
+        }
+      },
+      "small_body_texts": [],
+      "old_measurement": {
+        "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-visual-v4/candidato/evidencias/pagina-11.json",
+        "sha256": "3ee782cea3c5e9acf1d755d394a60c0d57789f906a781b801727c5e3683d252d",
+        "locator": "/fact; /current_measurement/media; fontes efetivas, cores, CSS, geometria e fala atuais"
+      }
+    },
+    {
+      "id": 12,
+      "body_and_speech_literal": true,
+      "body_images_pixel_equal": true,
+      "current_no_overflow": true,
+      "current_no_independent_collision": true,
+      "effective_font_metrics_equal": true,
+      "media": {
+        "screen": {
+          "visible_body_nodes": 18,
+          "styles_and_wrap_exact": true,
+          "geometry_exact": true,
+          "subpixel_differences": [],
+          "maximum_absolute_delta": 0,
+          "contrast": {
+            "solid_pairs": 24,
+            "min_solid_contrast": 5.168555560022562,
+            "variable_background_texts": [],
+            "hatch_endpoints": null,
+            "method": "Preservação do exame de cores após prova de pixels/estilos; não nova medição no navegador."
+          }
+        },
+        "print": {
+          "visible_body_nodes": 18,
+          "styles_and_wrap_exact": true,
+          "geometry_exact": false,
+          "subpixel_differences": [
+            {
+              "text": "COMPONENTE",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(2) > text:nth-of-type(1)",
+              "field": "box",
+              "axis": "y",
+              "before": 342.88055419921875,
+              "current": 342.880859375,
+              "delta": 0.00030517578125
+            },
+            {
+              "text": "COMPONENTE",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(2) > text:nth-of-type(1)",
+              "field": "fragments/0/box",
+              "axis": "y",
+              "before": 342.88055419921875,
+              "current": 342.880859375,
+              "delta": 0.00030517578125
+            },
+            {
+              "text": "pertenceAoCaderno",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+              "field": "box",
+              "axis": "y",
+              "before": 401.88087463378906,
+              "current": 401.881103515625,
+              "delta": 0.0002288818359375
+            },
+            {
+              "text": "pertenceAoCaderno",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+              "field": "fragments/0/box",
+              "axis": "y",
+              "before": 401.88087463378906,
+              "current": 401.881103515625,
+              "delta": 0.0002288818359375
+            },
+            {
+              "text": "DIMENSAO_NOMINAL",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(4) > text:nth-of-type(1)",
+              "field": "box",
+              "axis": "y",
+              "before": 530.8815002441406,
+              "current": 530.88134765625,
+              "delta": -0.000152587890625
+            },
+            {
+              "text": "DIMENSAO_NOMINAL",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(4) > text:nth-of-type(1)",
+              "field": "fragments/0/box",
+              "axis": "y",
+              "before": 530.8815002441406,
+              "current": 530.88134765625,
+              "delta": -0.000152587890625
+            },
+            {
+              "text": "normalizadoComo",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(5) > text:nth-of-type(1)",
+              "field": "box",
+              "axis": "y",
+              "before": 270.88016510009766,
+              "current": 270.880126953125,
+              "delta": -0.00003814697265625
+            },
+            {
+              "text": "normalizadoComo",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(5) > text:nth-of-type(1)",
+              "field": "fragments/0/box",
+              "axis": "y",
+              "before": 270.88016510009766,
+              "current": 270.880126953125,
+              "delta": -0.00003814697265625
+            },
+            {
+              "text": "Serviço",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(6) > text:nth-of-type(1) > tspan:nth-of-type(1)",
+              "field": "box",
+              "axis": "y",
+              "before": 401.13086700439453,
+              "current": 401.13037109375,
+              "delta": -0.00049591064453125
+            },
+            {
+              "text": "Serviço",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(6) > text:nth-of-type(1) > tspan:nth-of-type(1)",
+              "field": "box",
+              "axis": "height",
+              "before": 36.249961853027344,
+              "current": 36.25,
+              "delta": 0.00003814697265625
+            },
+            {
+              "text": "Serviço",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(6) > text:nth-of-type(1) > tspan:nth-of-type(1)",
+              "field": "fragments/0/box",
+              "axis": "y",
+              "before": 401.13086700439453,
+              "current": 401.13037109375,
+              "delta": -0.00049591064453125
+            },
+            {
+              "text": "Serviço",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(6) > text:nth-of-type(1) > tspan:nth-of-type(1)",
+              "field": "fragments/0/box",
+              "axis": "height",
+              "before": 36.249961853027344,
+              "current": 36.25,
+              "delta": 0.00003814697265625
+            },
+            {
+              "text": "89714",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(6) > text:nth-of-type(1) > tspan:nth-of-type(2)",
+              "field": "box",
+              "axis": "y",
+              "before": 435.1310729980469,
+              "current": 435.130615234375,
+              "delta": -0.000457763671875
+            },
+            {
+              "text": "89714",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(6) > text:nth-of-type(1) > tspan:nth-of-type(2)",
+              "field": "fragments/0/box",
+              "axis": "y",
+              "before": 435.1310729980469,
+              "current": 435.130615234375,
+              "delta": -0.000457763671875
+            },
+            {
+              "text": "tubo instalado",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(7) > text:nth-of-type(1) > tspan:nth-of-type(1)",
+              "field": "box",
+              "axis": "y",
+              "before": 279.13021087646484,
+              "current": 279.1302490234375,
+              "delta": 0.00003814697265625
+            },
+            {
+              "text": "tubo instalado",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(7) > text:nth-of-type(1) > tspan:nth-of-type(1)",
+              "field": "box",
+              "axis": "height",
+              "before": 36.250038146972656,
+              "current": 36.25,
+              "delta": -0.00003814697265625
+            },
+            {
+              "text": "tubo instalado",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(7) > text:nth-of-type(1) > tspan:nth-of-type(1)",
+              "field": "fragments/0/box",
+              "axis": "y",
+              "before": 279.13021087646484,
+              "current": 279.1302490234375,
+              "delta": 0.00003814697265625
+            },
+            {
+              "text": "tubo instalado",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(7) > text:nth-of-type(1) > tspan:nth-of-type(1)",
+              "field": "fragments/0/box",
+              "axis": "height",
+              "before": 36.250038146972656,
+              "current": 36.25,
+              "delta": -0.00003814697265625
+            },
+            {
+              "text": "em ramal",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(7) > text:nth-of-type(1) > tspan:nth-of-type(2)",
+              "field": "box",
+              "axis": "y",
+              "before": 313.1304168701172,
+              "current": 313.1304931640625,
+              "delta": 0.0000762939453125
+            },
+            {
+              "text": "em ramal",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(7) > text:nth-of-type(1) > tspan:nth-of-type(2)",
+              "field": "box",
+              "axis": "height",
+              "before": 36.25,
+              "current": 36.2493896484375,
+              "delta": -0.0006103515625
+            },
+            {
+              "text": "em ramal",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(7) > text:nth-of-type(1) > tspan:nth-of-type(2)",
+              "field": "fragments/0/box",
+              "axis": "y",
+              "before": 313.1304168701172,
+              "current": 313.1304931640625,
+              "delta": 0.0000762939453125
+            },
+            {
+              "text": "em ramal",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(7) > text:nth-of-type(1) > tspan:nth-of-type(2)",
+              "field": "fragments/0/box",
+              "axis": "height",
+              "before": 36.25,
+              "current": 36.2493896484375,
+              "delta": -0.0006103515625
+            },
+            {
+              "text": "Família TUBO",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(8) > text:nth-of-type(1) > tspan:nth-of-type(1)",
+              "field": "box",
+              "axis": "y",
+              "before": 296.13033294677734,
+              "current": 296.13037109375,
+              "delta": 0.00003814697265625
+            },
+            {
+              "text": "Família TUBO",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(8) > text:nth-of-type(1) > tspan:nth-of-type(1)",
+              "field": "fragments/0/box",
+              "axis": "y",
+              "before": 296.13033294677734,
+              "current": 296.13037109375,
+              "delta": 0.00003814697265625
+            },
+            {
+              "text": "caderno de esgoto",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(9) > text:nth-of-type(1) > tspan:nth-of-type(1)",
+              "field": "box",
+              "axis": "y",
+              "before": 424.1310119628906,
+              "current": 424.130859375,
+              "delta": -0.000152587890625
+            },
+            {
+              "text": "caderno de esgoto",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(9) > text:nth-of-type(1) > tspan:nth-of-type(1)",
+              "field": "fragments/0/box",
+              "axis": "y",
+              "before": 424.1310119628906,
+              "current": 424.130859375,
+              "delta": -0.000152587890625
+            },
+            {
+              "text": "recurso 100 MM",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(10) > text:nth-of-type(1) > tspan:nth-of-type(1)",
+              "field": "box",
+              "axis": "y",
+              "before": 571.1317443847656,
+              "current": 571.131591796875,
+              "delta": -0.000152587890625
+            },
+            {
+              "text": "recurso 100 MM",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(10) > text:nth-of-type(1) > tspan:nth-of-type(1)",
+              "field": "fragments/0/box",
+              "axis": "y",
+              "before": 571.1317443847656,
+              "current": 571.131591796875,
+              "delta": -0.000152587890625
+            },
+            {
+              "text": "navegação inversa",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > text:nth-of-type(1)",
+              "field": "box",
+              "axis": "y",
+              "before": 216.62986755371094,
+              "current": 216.629638671875,
+              "delta": -0.0002288818359375
+            },
+            {
+              "text": "navegação inversa",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > text:nth-of-type(1)",
+              "field": "fragments/0/box",
+              "axis": "y",
+              "before": 216.62986755371094,
+              "current": 216.629638671875,
+              "delta": -0.0002288818359375
+            },
+            {
+              "text": "código literal: “89714”",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > text:nth-of-type(2)",
+              "field": "box",
+              "axis": "y",
+              "before": 520.6314849853516,
+              "current": 520.631103515625,
+              "delta": -0.0003814697265625
+            },
+            {
+              "text": "código literal: “89714”",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > text:nth-of-type(2)",
+              "field": "box",
+              "axis": "height",
+              "before": 26.249923706054688,
+              "current": 26.25,
+              "delta": 0.0000762939453125
+            },
+            {
+              "text": "código literal: “89714”",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > text:nth-of-type(2)",
+              "field": "fragments/0/box",
+              "axis": "y",
+              "before": 520.6314849853516,
+              "current": 520.631103515625,
+              "delta": -0.0003814697265625
+            },
+            {
+              "text": "código literal: “89714”",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > svg:nth-of-type(1) > text:nth-of-type(2)",
+              "field": "fragments/0/box",
+              "axis": "height",
+              "before": 26.249923706054688,
+              "current": 26.25,
+              "delta": 0.0000762939453125
+            }
+          ],
+          "maximum_absolute_delta": 0.0006103515625,
+          "contrast": {
+            "solid_pairs": 24,
+            "min_solid_contrast": 5.168555560022562,
+            "variable_background_texts": [],
+            "hatch_endpoints": null,
+            "method": "Preservação do exame de cores após prova de pixels/estilos; não nova medição no navegador."
+          }
+        }
+      },
+      "small_body_texts": [],
+      "old_measurement": {
+        "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-visual-v4/candidato/evidencias/pagina-12.json",
+        "sha256": "e7f521d7b5967f9a0b57cbf81ed86c8e39aa24b434351b3333ac02be2ed72cbc",
+        "locator": "/fact; /current_measurement/media; fontes efetivas, cores, CSS, geometria e fala atuais"
+      }
+    },
+    {
+      "id": 13,
+      "body_and_speech_literal": true,
+      "body_images_pixel_equal": true,
+      "current_no_overflow": true,
+      "current_no_independent_collision": true,
+      "effective_font_metrics_equal": true,
+      "media": {
+        "screen": {
+          "visible_body_nodes": 20,
+          "styles_and_wrap_exact": true,
+          "geometry_exact": true,
+          "subpixel_differences": [],
+          "maximum_absolute_delta": 0,
+          "contrast": {
+            "solid_pairs": 26,
+            "min_solid_contrast": 4.7565353715017515,
+            "variable_background_texts": [],
+            "hatch_endpoints": null,
+            "method": "Preservação do exame de cores após prova de pixels/estilos; não nova medição no navegador."
+          }
+        },
+        "print": {
+          "visible_body_nodes": 20,
+          "styles_and_wrap_exact": true,
+          "geometry_exact": false,
+          "subpixel_differences": [
+            {
+              "text": "TUBO PVC SÉRIE NORMAL",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > svg:nth-of-type(1) > text:nth-of-type(1) > tspan:nth-of-type(1)",
+              "field": "box",
+              "axis": "y",
+              "before": 287.15858459472656,
+              "current": 287.158203125,
+              "delta": -0.0003814697265625
+            },
+            {
+              "text": "TUBO PVC SÉRIE NORMAL",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > svg:nth-of-type(1) > text:nth-of-type(1) > tspan:nth-of-type(1)",
+              "field": "fragments/0/box",
+              "axis": "y",
+              "before": 287.15858459472656,
+              "current": 287.158203125,
+              "delta": -0.0003814697265625
+            },
+            {
+              "text": "INSTALADO EM RAMAL",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > svg:nth-of-type(1) > text:nth-of-type(1) > tspan:nth-of-type(2)",
+              "field": "box",
+              "axis": "y",
+              "before": 320.2886962890625,
+              "current": 320.2880859375,
+              "delta": -0.0006103515625
+            },
+            {
+              "text": "INSTALADO EM RAMAL",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > svg:nth-of-type(1) > text:nth-of-type(1) > tspan:nth-of-type(2)",
+              "field": "fragments/0/box",
+              "axis": "y",
+              "before": 320.2886962890625,
+              "current": 320.2880859375,
+              "delta": -0.0006103515625
+            },
+            {
+              "text": "40",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(1) > text:nth-of-type(1)",
+              "field": "box",
+              "axis": "y",
+              "before": 536.6085815429688,
+              "current": 536.60888671875,
+              "delta": 0.00030517578125
+            },
+            {
+              "text": "40",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(1) > text:nth-of-type(1)",
+              "field": "fragments/0/box",
+              "axis": "y",
+              "before": 536.6085815429688,
+              "current": 536.60888671875,
+              "delta": 0.00030517578125
+            },
+            {
+              "text": " MM",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(1) > text:nth-of-type(1)",
+              "field": "box",
+              "axis": "y",
+              "before": 536.6085815429688,
+              "current": 536.60888671875,
+              "delta": 0.00030517578125
+            },
+            {
+              "text": " MM",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(1) > text:nth-of-type(1)",
+              "field": "fragments/0/box",
+              "axis": "y",
+              "before": 536.6085815429688,
+              "current": 536.60888671875,
+              "delta": 0.00030517578125
+            },
+            {
+              "text": "50",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(2) > text:nth-of-type(1)",
+              "field": "box",
+              "axis": "y",
+              "before": 536.6085815429688,
+              "current": 536.60888671875,
+              "delta": 0.00030517578125
+            },
+            {
+              "text": "50",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(2) > text:nth-of-type(1)",
+              "field": "fragments/0/box",
+              "axis": "y",
+              "before": 536.6085815429688,
+              "current": 536.60888671875,
+              "delta": 0.00030517578125
+            },
+            {
+              "text": " MM",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(2) > text:nth-of-type(1)",
+              "field": "box",
+              "axis": "y",
+              "before": 536.6085815429688,
+              "current": 536.60888671875,
+              "delta": 0.00030517578125
+            },
+            {
+              "text": " MM",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(2) > text:nth-of-type(1)",
+              "field": "fragments/0/box",
+              "axis": "y",
+              "before": 536.6085815429688,
+              "current": 536.60888671875,
+              "delta": 0.00030517578125
+            },
+            {
+              "text": "75",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+              "field": "box",
+              "axis": "y",
+              "before": 536.6085815429688,
+              "current": 536.60888671875,
+              "delta": 0.00030517578125
+            },
+            {
+              "text": "75",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+              "field": "fragments/0/box",
+              "axis": "y",
+              "before": 536.6085815429688,
+              "current": 536.60888671875,
+              "delta": 0.00030517578125
+            },
+            {
+              "text": " MM",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+              "field": "box",
+              "axis": "y",
+              "before": 536.6085815429688,
+              "current": 536.60888671875,
+              "delta": 0.00030517578125
+            },
+            {
+              "text": " MM",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+              "field": "fragments/0/box",
+              "axis": "y",
+              "before": 536.6085815429688,
+              "current": 536.60888671875,
+              "delta": 0.00030517578125
+            },
+            {
+              "text": "100",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(4) > text:nth-of-type(1)",
+              "field": "box",
+              "axis": "y",
+              "before": 536.6085815429688,
+              "current": 536.60888671875,
+              "delta": 0.00030517578125
+            },
+            {
+              "text": "100",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(4) > text:nth-of-type(1)",
+              "field": "fragments/0/box",
+              "axis": "y",
+              "before": 536.6085815429688,
+              "current": 536.60888671875,
+              "delta": 0.00030517578125
+            },
+            {
+              "text": " MM",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(4) > text:nth-of-type(1)",
+              "field": "box",
+              "axis": "y",
+              "before": 536.6085815429688,
+              "current": 536.60888671875,
+              "delta": 0.00030517578125
+            },
+            {
+              "text": " MM",
+              "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(4) > text:nth-of-type(1)",
+              "field": "fragments/0/box",
+              "axis": "y",
+              "before": 536.6085815429688,
+              "current": 536.60888671875,
+              "delta": 0.00030517578125
+            }
+          ],
+          "maximum_absolute_delta": 0.0006103515625,
+          "contrast": {
+            "solid_pairs": 26,
+            "min_solid_contrast": 4.7565353715017515,
+            "variable_background_texts": [],
+            "hatch_endpoints": null,
+            "method": "Preservação do exame de cores após prova de pixels/estilos; não nova medição no navegador."
+          }
+        }
+      },
+      "small_body_texts": [
+        {
+          "text": "CAMINHO ATIVO",
+          "effective_px": 13,
+          "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1)"
+        },
+        {
+          "text": "Componente: tubo PVC série normal instalado em ramal [CAIXA, 2023].",
+          "effective_px": 18,
+          "path": "div:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(2)"
+        },
+        {
+          "text": "Alternativas visíveis: 40 · 50 · 75 · 100 MM; caminho ativo: 100 MM [CAIXA, 2023].",
+          "effective_px": 18,
+          "path": "div:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(3)"
+        }
+      ],
+      "old_measurement": {
+        "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-visual-v4/candidato/evidencias/pagina-13.json",
+        "sha256": "2d71c04a0bd3412f3293333c28e234f8e53aa55e480a42dae9ca24045992da4f",
+        "locator": "/fact; /current_measurement/media; fontes efetivas, cores, CSS, geometria e fala atuais"
+      }
+    },
+    {
+      "id": 16,
+      "body_and_speech_literal": true,
+      "body_images_pixel_equal": true,
+      "current_no_overflow": true,
+      "current_no_independent_collision": true,
+      "effective_font_metrics_equal": true,
+      "media": {
+        "screen": {
+          "visible_body_nodes": 13,
+          "styles_and_wrap_exact": true,
+          "geometry_exact": true,
+          "subpixel_differences": [],
+          "maximum_absolute_delta": 0,
+          "contrast": {
+            "solid_pairs": 19,
+            "min_solid_contrast": 5.473250081210842,
+            "variable_background_texts": [],
+            "hatch_endpoints": null,
+            "method": "Preservação do exame de cores após prova de pixels/estilos; não nova medição no navegador."
+          }
+        },
+        "print": {
+          "visible_body_nodes": 13,
+          "styles_and_wrap_exact": true,
+          "geometry_exact": true,
+          "subpixel_differences": [],
+          "maximum_absolute_delta": 0,
+          "contrast": {
+            "solid_pairs": 19,
+            "min_solid_contrast": 5.473250081210842,
+            "variable_background_texts": [],
+            "hatch_endpoints": null,
+            "method": "Preservação do exame de cores após prova de pixels/estilos; não nova medição no navegador."
+          }
+        }
+      },
+      "small_body_texts": [],
+      "old_measurement": {
+        "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-visual-v4/candidato/evidencias/pagina-16.json",
+        "sha256": "ec2fe83aa939cfbb59ba99d17a395ddcfafac72d78df4317f0b69d1761ce7a3c",
+        "locator": "/fact; /current_measurement/media; fontes efetivas, cores, CSS, geometria e fala atuais"
+      }
+    }
+  ],
+  "scope": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    16
+  ],
+  "limits": [
+    "O corpo é igual por pixels; cabeçalho/contador não são chamados de idênticos.",
+    "As razões de cor anteriores foram recalculadas e preservadas sob identidade de corpo/estilos, não medidas novamente.",
+    "Diferenças subpixel de caixas SVG são registradas, sem modificar as imagens ou a geometria."
+  ]
+}

@@ -1,0 +1,384 @@
+{
+  "schema_version": 1,
+  "document_sha256": "c6676c21e3de802cc848e2139889c0a2d83d50f78201786aa775fdcdb0b5fa15",
+  "catalog_sha256": "516a705a154bd207268f16d67149109cdd23bd9a7a0ff23c1243662d70f6f856",
+  "protocol_sha256": "b26e4e5f1b4a6d606b959bc4a0e1b90a54ab13f28953cd1e0b47d5821f84e1a0",
+  "format": "markdown",
+  "scope": "fragment",
+  "profile": {
+    "path": "/home/rrdls/eqm-code-renato-ramos/perfil-escrita.json",
+    "sha256": "115e7ff7e58d6cd0eed4578bdc927176d3d340bfca70e80b40c7f1ead89e700d",
+    "data": {
+      "schema_version": 1,
+      "language": "pt-BR",
+      "audience": "Banca de mestrado e pesquisadores de Ciência da Computação",
+      "discipline": "Ciência da Computação aplicada à construção civil",
+      "reader_context": {
+        "assumed_knowledge": [
+          "Fundamentos de Ciência da Computação"
+        ],
+        "not_assumed": [
+          "Engenharia Civil",
+          "Orçamentação de obras",
+          "SINAPI e seus catálogos e cadernos técnicos"
+        ],
+        "explanation_policy": "Definir os conceitos da construção civil antes de depender deles; explicar objeto, função, relações e consequência para a pesquisa. Não tratar familiaridade com Computação como domínio automático de toda técnica especializada."
+      },
+      "citation_policy": {
+        "external_sentence_citation": true,
+        "consulted_support_required": true,
+        "verified_reference_required": true,
+        "common_knowledge_exemption": false
+      }
+    },
+    "selection": "explicit"
+  },
+  "units": [
+    {
+      "id": "H0001",
+      "kind": "heading",
+      "start": 2,
+      "end": 35,
+      "line": 1,
+      "text": "Por que combinar modelos e grafo?",
+      "level": 1
+    },
+    {
+      "id": "O0001",
+      "kind": "object",
+      "start": 37,
+      "end": 761,
+      "line": 3,
+      "text": "```text\nVinculação de entidades: descrição → serviço do catálogo [Sevgili et al., 2022].\n\nModelo de linguagem (LLM)\n\nInterpreta a descrição entre opções.\n\nTorneira cromada\nde mesa para lavatório.\n\ncromada\nmesa\nlavatório\n\nAcionamento não informado.\n\nopções do grafo\nescolhas para consultar\nGrafo de conhecimento\n\nOrganiza atributos, opções e serviços.\n\nTORNEIRA\ncromada · mesa · lavatório\n100854\nSensor de presença\n106779\nFechamento automático\n106778\nCom alavanca\n\nServiços e atributos: [CAIXA, 2026].\n\nCOMPARAÇÃO\nSemântica + termos\nrecuperação híbrida\nServiços candidatos\nlista para a decisão\nEscolha pelo modelo\ndesambiguação\n\nEsquema didático do método; não é execução. Recuperação: [Qwen3-Embedding; FastEmbed 0.8.0].\n```",
+      "object_type": "code"
+    },
+    {
+      "id": "P0001",
+      "kind": "paragraph",
+      "start": 763,
+      "end": 1505,
+      "line": 47,
+      "text": "Vincular entidades é associar uma expressão textual a uma entidade de uma base de referência [Sevgili et al., 2022]. Aqui, ligamos a descrição a serviços SINAPI. Neste método, o modelo de linguagem interpreta o texto entre opções fornecidas pelo grafo; suas escolhas orientam as consultas que recuperam candidatos. A torneira ilustra acabamento, instalação e tipo já informados, enquanto o acionamento continua ausente [CAIXA, 2026]. O grafo não fornece essa informação omitida nem garante uma seleção correta. No comparador, recuperamos candidatos combinando semântica e termos [Qwen3-Embedding; FastEmbed 0.8.0] e o modelo escolhe entre eles: essa escolha é a desambiguação. A próxima tela formula a pergunta que avalia esses dois caminhos."
+    },
+    {
+      "id": "F0001",
+      "kind": "sentence",
+      "start": 763,
+      "end": 879,
+      "line": 47,
+      "text": "Vincular entidades é associar uma expressão textual a uma entidade de uma base de referência [Sevgili et al., 2022].",
+      "parent": "P0001"
+    },
+    {
+      "id": "F0002",
+      "kind": "sentence",
+      "start": 880,
+      "end": 924,
+      "line": 47,
+      "text": "Aqui, ligamos a descrição a serviços SINAPI.",
+      "parent": "P0001"
+    },
+    {
+      "id": "F0003",
+      "kind": "sentence",
+      "start": 925,
+      "end": 1077,
+      "line": 47,
+      "text": "Neste método, o modelo de linguagem interpreta o texto entre opções fornecidas pelo grafo; suas escolhas orientam as consultas que recuperam candidatos.",
+      "parent": "P0001"
+    },
+    {
+      "id": "F0004",
+      "kind": "sentence",
+      "start": 1078,
+      "end": 1196,
+      "line": 47,
+      "text": "A torneira ilustra acabamento, instalação e tipo já informados, enquanto o acionamento continua ausente [CAIXA, 2026].",
+      "parent": "P0001"
+    },
+    {
+      "id": "F0005",
+      "kind": "sentence",
+      "start": 1197,
+      "end": 1273,
+      "line": 47,
+      "text": "O grafo não fornece essa informação omitida nem garante uma seleção correta.",
+      "parent": "P0001"
+    },
+    {
+      "id": "F0006",
+      "kind": "sentence",
+      "start": 1274,
+      "end": 1439,
+      "line": 47,
+      "text": "No comparador, recuperamos candidatos combinando semântica e termos [Qwen3-Embedding; FastEmbed 0.8.0] e o modelo escolhe entre eles: essa escolha é a desambiguação.",
+      "parent": "P0001"
+    },
+    {
+      "id": "F0007",
+      "kind": "sentence",
+      "start": 1440,
+      "end": 1505,
+      "line": 47,
+      "text": "A próxima tela formula a pergunta que avalia esses dois caminhos.",
+      "parent": "P0001"
+    },
+    {
+      "id": "T0001",
+      "kind": "transition",
+      "start": 763,
+      "end": 924,
+      "line": 47,
+      "text": "Vincular entidades é associar uma expressão textual a uma entidade de uma base de referência [Sevgili et al., 2022]. Aqui, ligamos a descrição a serviços SINAPI.",
+      "source": "F0001",
+      "target": "F0002",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0002",
+      "kind": "transition",
+      "start": 880,
+      "end": 1077,
+      "line": 47,
+      "text": "Aqui, ligamos a descrição a serviços SINAPI. Neste método, o modelo de linguagem interpreta o texto entre opções fornecidas pelo grafo; suas escolhas orientam as consultas que recuperam candidatos.",
+      "source": "F0002",
+      "target": "F0003",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0003",
+      "kind": "transition",
+      "start": 925,
+      "end": 1196,
+      "line": 47,
+      "text": "Neste método, o modelo de linguagem interpreta o texto entre opções fornecidas pelo grafo; suas escolhas orientam as consultas que recuperam candidatos. A torneira ilustra acabamento, instalação e tipo já informados, enquanto o acionamento continua ausente [CAIXA, 2026].",
+      "source": "F0003",
+      "target": "F0004",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0004",
+      "kind": "transition",
+      "start": 1078,
+      "end": 1273,
+      "line": 47,
+      "text": "A torneira ilustra acabamento, instalação e tipo já informados, enquanto o acionamento continua ausente [CAIXA, 2026]. O grafo não fornece essa informação omitida nem garante uma seleção correta.",
+      "source": "F0004",
+      "target": "F0005",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0005",
+      "kind": "transition",
+      "start": 1197,
+      "end": 1439,
+      "line": 47,
+      "text": "O grafo não fornece essa informação omitida nem garante uma seleção correta. No comparador, recuperamos candidatos combinando semântica e termos [Qwen3-Embedding; FastEmbed 0.8.0] e o modelo escolhe entre eles: essa escolha é a desambiguação.",
+      "source": "F0005",
+      "target": "F0006",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0006",
+      "kind": "transition",
+      "start": 1274,
+      "end": 1505,
+      "line": 47,
+      "text": "No comparador, recuperamos candidatos combinando semântica e termos [Qwen3-Embedding; FastEmbed 0.8.0] e o modelo escolhe entre eles: essa escolha é a desambiguação. A próxima tela formula a pergunta que avalia esses dois caminhos.",
+      "source": "F0006",
+      "target": "F0007",
+      "boundary": "sentence"
+    },
+    {
+      "id": "H0002",
+      "kind": "heading",
+      "start": 1510,
+      "end": 1541,
+      "line": 49,
+      "text": "Fala de 30 segundos na compacta",
+      "level": 2
+    },
+    {
+      "id": "P0002",
+      "kind": "paragraph",
+      "start": 1543,
+      "end": 1967,
+      "line": 51,
+      "text": "A tarefa é ligar a descrição a serviços do catálogo: vinculação de entidades [Sevgili et al., 2022]. Nosso modelo interpreta o texto entre opções do grafo; suas escolhas orientam consultas que recuperam serviços candidatos. Informação ausente continua ausente. Comparamos esse caminho com recuperar por semântica e termos [Qwen3-Embedding; FastEmbed 0.8.0] e pedir ao modelo que escolha entre os candidatos: a desambiguação."
+    },
+    {
+      "id": "F0008",
+      "kind": "sentence",
+      "start": 1543,
+      "end": 1643,
+      "line": 51,
+      "text": "A tarefa é ligar a descrição a serviços do catálogo: vinculação de entidades [Sevgili et al., 2022].",
+      "parent": "P0002"
+    },
+    {
+      "id": "F0009",
+      "kind": "sentence",
+      "start": 1644,
+      "end": 1766,
+      "line": 51,
+      "text": "Nosso modelo interpreta o texto entre opções do grafo; suas escolhas orientam consultas que recuperam serviços candidatos.",
+      "parent": "P0002"
+    },
+    {
+      "id": "F0010",
+      "kind": "sentence",
+      "start": 1767,
+      "end": 1803,
+      "line": 51,
+      "text": "Informação ausente continua ausente.",
+      "parent": "P0002"
+    },
+    {
+      "id": "F0011",
+      "kind": "sentence",
+      "start": 1804,
+      "end": 1967,
+      "line": 51,
+      "text": "Comparamos esse caminho com recuperar por semântica e termos [Qwen3-Embedding; FastEmbed 0.8.0] e pedir ao modelo que escolha entre os candidatos: a desambiguação.",
+      "parent": "P0002"
+    },
+    {
+      "id": "T0007",
+      "kind": "transition",
+      "start": 1543,
+      "end": 1766,
+      "line": 51,
+      "text": "A tarefa é ligar a descrição a serviços do catálogo: vinculação de entidades [Sevgili et al., 2022]. Nosso modelo interpreta o texto entre opções do grafo; suas escolhas orientam consultas que recuperam serviços candidatos.",
+      "source": "F0008",
+      "target": "F0009",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0008",
+      "kind": "transition",
+      "start": 1644,
+      "end": 1803,
+      "line": 51,
+      "text": "Nosso modelo interpreta o texto entre opções do grafo; suas escolhas orientam consultas que recuperam serviços candidatos. Informação ausente continua ausente.",
+      "source": "F0009",
+      "target": "F0010",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0009",
+      "kind": "transition",
+      "start": 1767,
+      "end": 1967,
+      "line": 51,
+      "text": "Informação ausente continua ausente. Comparamos esse caminho com recuperar por semântica e termos [Qwen3-Embedding; FastEmbed 0.8.0] e pedir ao modelo que escolha entre os candidatos: a desambiguação.",
+      "source": "F0010",
+      "target": "F0011",
+      "boundary": "sentence"
+    },
+    {
+      "id": "H0003",
+      "kind": "heading",
+      "start": 1971,
+      "end": 1995,
+      "line": 53,
+      "text": "Pergunta e contribuições",
+      "level": 1
+    },
+    {
+      "id": "P0003",
+      "kind": "paragraph",
+      "start": 1997,
+      "end": 2242,
+      "line": 55,
+      "text": "em que medida um método em etapas, combinando modelos de linguagem e um grafo de conhecimento, melhora a vinculação de descrições de serviços a itens SINAPI, em comparação com recuperação híbrida seguida de desambiguação por modelo de linguagem?"
+    },
+    {
+      "id": "F0012",
+      "kind": "sentence",
+      "start": 1997,
+      "end": 2242,
+      "line": 55,
+      "text": "em que medida um método em etapas, combinando modelos de linguagem e um grafo de conhecimento, melhora a vinculação de descrições de serviços a itens SINAPI, em comparação com recuperação híbrida seguida de desambiguação por modelo de linguagem?",
+      "parent": "P0003"
+    },
+    {
+      "id": "S0001",
+      "kind": "section",
+      "start": 0,
+      "end": 1967,
+      "line": 1,
+      "text": "# Por que combinar modelos e grafo?\n\n```text\nVinculação de entidades: descrição → serviço do catálogo [Sevgili et al., 2022].\n\nModelo de linguagem (LLM)\n\nInterpreta a descrição entre opções.\n\nTorneira cromada\nde mesa para lavatório.\n\ncromada\nmesa\nlavatório\n\nAcionamento não informado.\n\nopções do grafo\nescolhas para consultar\nGrafo de conhecimento\n\nOrganiza atributos, opções e serviços.\n\nTORNEIRA\ncromada · mesa · lavatório\n100854\nSensor de presença\n106779\nFechamento automático\n106778\nCom alavanca\n\nServiços e atributos: [CAIXA, 2026].\n\nCOMPARAÇÃO\nSemântica + termos\nrecuperação híbrida\nServiços candidatos\nlista para a decisão\nEscolha pelo modelo\ndesambiguação\n\nEsquema didático do método; não é execução. Recuperação: [Qwen3-Embedding; FastEmbed 0.8.0].\n```\n\nVincular entidades é associar uma expressão textual a uma entidade de uma base de referência [Sevgili et al., 2022]. Aqui, ligamos a descrição a serviços SINAPI. Neste método, o modelo de linguagem interpreta o texto entre opções fornecidas pelo grafo; suas escolhas orientam as consultas que recuperam candidatos. A torneira ilustra acabamento, instalação e tipo já informados, enquanto o acionamento continua ausente [CAIXA, 2026]. O grafo não fornece essa informação omitida nem garante uma seleção correta. No comparador, recuperamos candidatos combinando semântica e termos [Qwen3-Embedding; FastEmbed 0.8.0] e o modelo escolhe entre eles: essa escolha é a desambiguação. A próxima tela formula a pergunta que avalia esses dois caminhos.\n\n## Fala de 30 segundos na compacta\n\nA tarefa é ligar a descrição a serviços do catálogo: vinculação de entidades [Sevgili et al., 2022]. Nosso modelo interpreta o texto entre opções do grafo; suas escolhas orientam consultas que recuperam serviços candidatos. Informação ausente continua ausente. Comparamos esse caminho com recuperar por semântica e termos [Qwen3-Embedding; FastEmbed 0.8.0] e pedir ao modelo que escolha entre os candidatos: a desambiguação.",
+      "heading": "H0001",
+      "level": 1
+    },
+    {
+      "id": "S0002",
+      "kind": "section",
+      "start": 1507,
+      "end": 1967,
+      "line": 49,
+      "text": "## Fala de 30 segundos na compacta\n\nA tarefa é ligar a descrição a serviços do catálogo: vinculação de entidades [Sevgili et al., 2022]. Nosso modelo interpreta o texto entre opções do grafo; suas escolhas orientam consultas que recuperam serviços candidatos. Informação ausente continua ausente. Comparamos esse caminho com recuperar por semântica e termos [Qwen3-Embedding; FastEmbed 0.8.0] e pedir ao modelo que escolha entre os candidatos: a desambiguação.",
+      "heading": "H0002",
+      "level": 2
+    },
+    {
+      "id": "S0003",
+      "kind": "section",
+      "start": 1969,
+      "end": 2242,
+      "line": 53,
+      "text": "# Pergunta e contribuições\n\nem que medida um método em etapas, combinando modelos de linguagem e um grafo de conhecimento, melhora a vinculação de descrições de serviços a itens SINAPI, em comparação com recuperação híbrida seguida de desambiguação por modelo de linguagem?",
+      "heading": "H0003",
+      "level": 1
+    },
+    {
+      "id": "T0010",
+      "kind": "transition",
+      "start": 763,
+      "end": 1967,
+      "line": 47,
+      "text": "Vincular entidades é associar uma expressão textual a uma entidade de uma base de referência [Sevgili et al., 2022]. Aqui, ligamos a descrição a serviços SINAPI. Neste método, o modelo de linguagem interpreta o texto entre opções fornecidas pelo grafo; suas escolhas orientam as consultas que recuperam candidatos. A torneira ilustra acabamento, instalação e tipo já informados, enquanto o acionamento continua ausente [CAIXA, 2026]. O grafo não fornece essa informação omitida nem garante uma seleção correta. No comparador, recuperamos candidatos combinando semântica e termos [Qwen3-Embedding; FastEmbed 0.8.0] e o modelo escolhe entre eles: essa escolha é a desambiguação. A próxima tela formula a pergunta que avalia esses dois caminhos.\n\n## Fala de 30 segundos na compacta\n\nA tarefa é ligar a descrição a serviços do catálogo: vinculação de entidades [Sevgili et al., 2022]. Nosso modelo interpreta o texto entre opções do grafo; suas escolhas orientam consultas que recuperam serviços candidatos. Informação ausente continua ausente. Comparamos esse caminho com recuperar por semântica e termos [Qwen3-Embedding; FastEmbed 0.8.0] e pedir ao modelo que escolha entre os candidatos: a desambiguação.",
+      "source": "P0001",
+      "target": "P0002",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0011",
+      "kind": "transition",
+      "start": 1543,
+      "end": 2242,
+      "line": 51,
+      "text": "A tarefa é ligar a descrição a serviços do catálogo: vinculação de entidades [Sevgili et al., 2022]. Nosso modelo interpreta o texto entre opções do grafo; suas escolhas orientam consultas que recuperam serviços candidatos. Informação ausente continua ausente. Comparamos esse caminho com recuperar por semântica e termos [Qwen3-Embedding; FastEmbed 0.8.0] e pedir ao modelo que escolha entre os candidatos: a desambiguação.\n\n# Pergunta e contribuições\n\nem que medida um método em etapas, combinando modelos de linguagem e um grafo de conhecimento, melhora a vinculação de descrições de serviços a itens SINAPI, em comparação com recuperação híbrida seguida de desambiguação por modelo de linguagem?",
+      "source": "P0002",
+      "target": "P0003",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "D0001",
+      "kind": "document",
+      "start": 0,
+      "end": 2242,
+      "line": 1,
+      "text": "# Por que combinar modelos e grafo?\n\n```text\nVinculação de entidades: descrição → serviço do catálogo [Sevgili et al., 2022].\n\nModelo de linguagem (LLM)\n\nInterpreta a descrição entre opções.\n\nTorneira cromada\nde mesa para lavatório.\n\ncromada\nmesa\nlavatório\n\nAcionamento não informado.\n\nopções do grafo\nescolhas para consultar\nGrafo de conhecimento\n\nOrganiza atributos, opções e serviços.\n\nTORNEIRA\ncromada · mesa · lavatório\n100854\nSensor de presença\n106779\nFechamento automático\n106778\nCom alavanca\n\nServiços e atributos: [CAIXA, 2026].\n\nCOMPARAÇÃO\nSemântica + termos\nrecuperação híbrida\nServiços candidatos\nlista para a decisão\nEscolha pelo modelo\ndesambiguação\n\nEsquema didático do método; não é execução. Recuperação: [Qwen3-Embedding; FastEmbed 0.8.0].\n```\n\nVincular entidades é associar uma expressão textual a uma entidade de uma base de referência [Sevgili et al., 2022]. Aqui, ligamos a descrição a serviços SINAPI. Neste método, o modelo de linguagem interpreta o texto entre opções fornecidas pelo grafo; suas escolhas orientam as consultas que recuperam candidatos. A torneira ilustra acabamento, instalação e tipo já informados, enquanto o acionamento continua ausente [CAIXA, 2026]. O grafo não fornece essa informação omitida nem garante uma seleção correta. No comparador, recuperamos candidatos combinando semântica e termos [Qwen3-Embedding; FastEmbed 0.8.0] e o modelo escolhe entre eles: essa escolha é a desambiguação. A próxima tela formula a pergunta que avalia esses dois caminhos.\n\n## Fala de 30 segundos na compacta\n\nA tarefa é ligar a descrição a serviços do catálogo: vinculação de entidades [Sevgili et al., 2022]. Nosso modelo interpreta o texto entre opções do grafo; suas escolhas orientam consultas que recuperam serviços candidatos. Informação ausente continua ausente. Comparamos esse caminho com recuperar por semântica e termos [Qwen3-Embedding; FastEmbed 0.8.0] e pedir ao modelo que escolha entre os candidatos: a desambiguação.\n\n# Pergunta e contribuições\n\nem que medida um método em etapas, combinando modelos de linguagem e um grafo de conhecimento, melhora a vinculação de descrições de serviços a itens SINAPI, em comparação com recuperação híbrida seguida de desambiguação por modelo de linguagem?",
+      "scope": "fragment"
+    },
+    {
+      "id": "G0001",
+      "kind": "fragment",
+      "start": 0,
+      "end": 2242,
+      "line": 1,
+      "text": "# Por que combinar modelos e grafo?\n\n```text\nVinculação de entidades: descrição → serviço do catálogo [Sevgili et al., 2022].\n\nModelo de linguagem (LLM)\n\nInterpreta a descrição entre opções.\n\nTorneira cromada\nde mesa para lavatório.\n\ncromada\nmesa\nlavatório\n\nAcionamento não informado.\n\nopções do grafo\nescolhas para consultar\nGrafo de conhecimento\n\nOrganiza atributos, opções e serviços.\n\nTORNEIRA\ncromada · mesa · lavatório\n100854\nSensor de presença\n106779\nFechamento automático\n106778\nCom alavanca\n\nServiços e atributos: [CAIXA, 2026].\n\nCOMPARAÇÃO\nSemântica + termos\nrecuperação híbrida\nServiços candidatos\nlista para a decisão\nEscolha pelo modelo\ndesambiguação\n\nEsquema didático do método; não é execução. Recuperação: [Qwen3-Embedding; FastEmbed 0.8.0].\n```\n\nVincular entidades é associar uma expressão textual a uma entidade de uma base de referência [Sevgili et al., 2022]. Aqui, ligamos a descrição a serviços SINAPI. Neste método, o modelo de linguagem interpreta o texto entre opções fornecidas pelo grafo; suas escolhas orientam as consultas que recuperam candidatos. A torneira ilustra acabamento, instalação e tipo já informados, enquanto o acionamento continua ausente [CAIXA, 2026]. O grafo não fornece essa informação omitida nem garante uma seleção correta. No comparador, recuperamos candidatos combinando semântica e termos [Qwen3-Embedding; FastEmbed 0.8.0] e o modelo escolhe entre eles: essa escolha é a desambiguação. A próxima tela formula a pergunta que avalia esses dois caminhos.\n\n## Fala de 30 segundos na compacta\n\nA tarefa é ligar a descrição a serviços do catálogo: vinculação de entidades [Sevgili et al., 2022]. Nosso modelo interpreta o texto entre opções do grafo; suas escolhas orientam consultas que recuperam serviços candidatos. Informação ausente continua ausente. Comparamos esse caminho com recuperar por semântica e termos [Qwen3-Embedding; FastEmbed 0.8.0] e pedir ao modelo que escolha entre os candidatos: a desambiguação.\n\n# Pergunta e contribuições\n\nem que medida um método em etapas, combinando modelos de linguagem e um grafo de conhecimento, melhora a vinculação de descrições de serviços a itens SINAPI, em comparação com recuperação híbrida seguida de desambiguação por modelo de linguagem?"
+    }
+  ],
+  "exclusions": [],
+  "risks": [
+    {
+      "id": "R0001",
+      "unit": "F0005",
+      "category": "scope",
+      "quote": "garante"
+    }
+  ],
+  "automatic_failures": []
+}

@@ -1,0 +1,53 @@
+{
+  "created_at": "2026-10-18T03:16:44.572Z",
+  "status": "PROPOSAL_ONLY_CANONICAL_REVIEW_UNCHANGED",
+  "gate_command": [
+    "python3",
+    "/home/rrdls/eqm-code-renato-ramos/.agents/skills/create-html-slides/scripts/review_slides.py",
+    "gate",
+    "--inventory",
+    "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v2.json",
+    "--review",
+    "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-visual-v2/proposta-review.json",
+    "--report",
+    "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-visual-v2/gate-diagnostico.json"
+  ],
+  "gate_exit_code": 1,
+  "gate_stderr": "",
+  "gate_coverage": {
+    "slides": 45,
+    "expected_pairs": 545,
+    "recorded_judgments": 545,
+    "unique_expected_pairs": 545,
+    "statuses": {
+      "PASS": 180,
+      "UNKNOWN": 365
+    },
+    "evidence_references": 1260,
+    "source_files": 210
+  },
+  "expected_unknown_errors": 1095,
+  "canonical_review_sha256_before_and_after": "c725f580cbf04cd57d4560183f2a40e9aa540c12473c502aa7740df1189659f9",
+  "outputs": {
+    "reconciliacao": {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-visual-v2/reconciliacao.json",
+      "sha256": "a7e106a9a2b945d101e6130034195b4edcfecbd61fd171d06d82524c9d2f7385"
+    },
+    "pares-importados": {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-visual-v2/pares-importados.json",
+      "sha256": "87c090a692faae2d5c5c0521c9f513cf29a6a219340fcde21404acaca8b868ce"
+    },
+    "proposta-review": {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-visual-v2/proposta-review.json",
+      "sha256": "3162e2463ee602aedd31aa8503374cb72c571ccfa9e97133c289fe62b1aca021"
+    },
+    "review-original": {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-visual-v2/review-original.json",
+      "sha256": "c725f580cbf04cd57d4560183f2a40e9aa540c12473c502aa7740df1189659f9"
+    },
+    "gate-diagnostico": {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/integracao-visual-v2/gate-diagnostico.json",
+      "sha256": "9927cad61c83c2ce94051b33d16829bb687c7a79475067e82c6c39acfa040e0c"
+    }
+  }
+}

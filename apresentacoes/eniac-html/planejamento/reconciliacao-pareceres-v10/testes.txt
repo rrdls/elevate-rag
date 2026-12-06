@@ -1,0 +1,70 @@
+TAP version 13
+# Subtest: 231 registros com origem efetivamente aplicada, 207 PASS/23 NA/1 UNKNOWN
+ok 1 - 231 registros com origem efetivamente aplicada, 207 PASS/23 NA/1 UNKNOWN
+  ---
+  duration_ms: 145.19539
+  type: 'test'
+  ...
+# Subtest: Omissão, duplicação, troca de tela e critério não solicitado bloqueiam
+ok 2 - Omissão, duplicação, troca de tela e critério não solicitado bloqueiam
+  ---
+  duration_ms: 5.70289
+  type: 'test'
+  ...
+# Subtest: Pendência quantitativa não pode ser promovida nem desaparecer
+ok 3 - Pendência quantitativa não pode ser promovida nem desaparecer
+  ---
+  duration_ms: 16.373757
+  type: 'test'
+  ...
+# Subtest: Origem falsa, genérica ou troca silenciosa de NA são rejeitadas
+ok 4 - Origem falsa, genérica ou troca silenciosa de NA são rejeitadas
+  ---
+  duration_ms: 19.752135
+  type: 'test'
+  ...
+# Subtest: Três juízos 14 têm motivos novos, não correspondência literal ou evidência vazia
+ok 5 - Três juízos 14 têm motivos novos, não correspondência literal ou evidência vazia
+  ---
+  duration_ms: 19.622655
+  type: 'test'
+  ...
+# Subtest: Corpo preservado exige texto, SVG e fala efetivamente iguais
+ok 6 - Corpo preservado exige texto, SVG e fala efetivamente iguais
+  ---
+  duration_ms: 16.872359
+  type: 'test'
+  ...
+# Subtest: Fonte ou captura adulterada impede aplicação
+ok 7 - Fonte ou captura adulterada impede aplicação
+  ---
+  duration_ms: 2.783957
+  type: 'test'
+  ...
+# Subtest: Geometria atual rejeita página extra, rotação e escala divergente
+ok 8 - Geometria atual rejeita página extra, rotação e escala divergente
+  ---
+  duration_ms: 41.26405
+  type: 'test'
+  ...
+# Subtest: Prova de fontes rejeita fallback e recurso externo mesmo com loaded verdadeiro
+ok 9 - Prova de fontes rejeita fallback e recurso externo mesmo com loaded verdadeiro
+  ---
+  duration_ms: 50.993178
+  type: 'test'
+  ...
+# Subtest: Aplicação preserva literalmente outros 326 registros, inclusive V05/14
+ok 10 - Aplicação preserva literalmente outros 326 registros, inclusive V05/14
+  ---
+  duration_ms: 338.228269
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1105.337366

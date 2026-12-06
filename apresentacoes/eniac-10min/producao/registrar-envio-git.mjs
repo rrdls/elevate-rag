@@ -1,0 +1,15 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {execFileSync} from 'node:child_process';
+const root=process.cwd(),base=path.join(root,'apresentacoes/eniac-10min');
+const git=(...args)=>execFileSync('git',args,{encoding:'utf8'}).trim();
+const commit=git('rev-parse','HEAD'),branch=git('branch','--show-current');
+if(branch!=='mestrado'||commit!=='5413cbc493bf0ac4c9847944958b9f14ba03f170')throw new Error('Pacote/branch inesperados.');
+const remote=git('ls-remote','origin','refs/heads/mestrado').split(/\s+/)[0];
+if(remote!==commit)throw new Error('Commit do pacote não confirmado no remoto.');
+const receipt={recorded_at:new Date().toISOString(),package_commit:commit,branch,remote:'origin',remote_ref:'refs/heads/mestrado',remote_sha:remote,push_status:'CONFIRMED',scope:'Pacote completo ENIAC: entrega atual, planejamento, roteiro, fontes e histórico de verificação. Este recibo é incluído em commit documental posterior ao envio do pacote.'};
+const reviewPath=path.join(base,'producao/congelamento-v2/review-visual.json'),review=JSON.parse(fs.readFileSync(reviewPath,'utf8'));
+review.progress.git_delivery=receipt;
+fs.writeFileSync(reviewPath,JSON.stringify(review,null,2)+'\n');
+fs.writeFileSync(path.join(base,'producao/recibo-envio-git.json'),JSON.stringify(receipt,null,2)+'\n');
+console.log(JSON.stringify(receipt));

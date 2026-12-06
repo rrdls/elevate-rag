@@ -1,0 +1,185 @@
+# Excertos primários consultados — precisão, revocação e F1
+
+Registro de seleção de trechos em 18/10/2026. Os blocos abaixo são excertos literais de duas páginas dos autores, não uma página única nem uma tradução editorial. Equações preservam o comentário matemático do HTML original. Escopo: definições de precisão/recall e F1 equilibrado; convenções de denominador zero pertencem ao avaliador local.
+
+## Identidade — excerto do snapshot primário já preservado em ir-metadata.txt
+
+URL: https://nlp.stanford.edu/IR-book/
+
+Introduction to Information Retrieval
+
+Introduction to Information Retrieval
+
+Introduction to Information Retrieval
+
+ Introduction to Information Retrieval 
+
+This is the companion website for the
+following book.
+
+Christopher D. Manning,
+Prabhakar Raghavan
+and 
+Hinrich
+Schütze,
+Introduction to Information Retrieval, Cambridge
+University Press. 2008.
+
+
+## Conteúdo — HTML consultado da seção Evaluation of unranked retrieval sets
+
+URL: https://nlp.stanford.edu/IR-book/html/htmledition/evaluation-of-unranked-retrieval-sets-1.html
+Versão: edição HTML do livro de 2008, página datada de 2009-04-07 no rodapé.
+Extensão: excertos, definições/equações 36, 37, 40 e 41.
+
+<DD><A NAME="10625"></A> <I>Precision</I>  (<IMG
+ WIDTH="14" HEIGHT="32" ALIGN="MIDDLE" BORDER="0"
+ SRC="img115.png"
+ ALT="$P$"><A NAME="P-notation"></A>) is the fraction of retrieved documents that
+  are relevant
+<BR>
+<DIV ALIGN="RIGHT">
+
+<!-- MATH
+ \begin{equation}
+\mbox{Precision} = \frac{\#(\mbox{relevant items retrieved})}{\#(\mbox{retrieved items})}
+= P(\mbox{relevant}|\mbox{retrieved})
+\end{equation}
+ -->
+<TABLE WIDTH="100%" ALIGN="CENTER">
+<TR VALIGN="MIDDLE"><TD ALIGN="CENTER" NOWRAP><IMG
+ WIDTH="449" HEIGHT="45" BORDER="0"
+ SRC="img509.png"
+ ALT="\begin{displaymath}
+\mbox{Precision} = \frac{\char93 (\mbox{relevant items retri...
+...x{retrieved items})}
+= P(\mbox{relevant}\vert\mbox{retrieved})
+\end{displaymath}"></TD>
+<TD WIDTH=10 ALIGN="RIGHT">
+(36)</TD></TR>
+</TABLE>
+<BR CLEAR="ALL"></DIV><P></P>
+</DD>
+<DT></DT>
+<DD><A NAME="10635"></A> <I>Recall</I>  (<IMG
+ WIDTH="15" HEIGHT="32" ALIGN="MIDDLE" BORDER="0"
+ SRC="img143.png"
+ ALT="$R$"><A NAME="R-notation"></A>) is the fraction of relevant documents that
+  are retrieved
+<BR>
+<DIV ALIGN="RIGHT">
+
+<!-- MATH
+ \begin{equation}
+\mbox{Recall} = \frac{\#(\mbox{relevant items retrieved})}{\#(\mbox{relevant items})} =
+ P(\mbox{retrieved}|\mbox{relevant})
+\end{equation}
+ -->
+<TABLE WIDTH="100%" ALIGN="CENTER">
+<TR VALIGN="MIDDLE"><TD ALIGN="CENTER" NOWRAP><IMG
+ WIDTH="428" HEIGHT="45" BORDER="0"
+ SRC="img510.png"
+ ALT="\begin{displaymath}
+\mbox{Recall} = \frac{\char93 (\mbox{relevant items retrieve...
+...x{relevant items})} =
+P(\mbox{retrieved}\vert\mbox{relevant})
+\end{displaymath}"></TD>
+<TD WIDTH=10 ALIGN="RIGHT">
+(37)</TD></TR>
+</TABLE>
+<BR CLEAR="ALL"></DIV><P></P>
+</DD>
+</DL>
+
+[Intervalo intermediário omitido: discussão da matriz de contingência e de accuracy.]
+
+A single measure that trades off precision versus
+recall is the <A NAME="10657"></A> <I>F&nbsp;measure</I> , which is the weighted harmonic mean of
+precision and recall:
+<BR>
+<DIV ALIGN="RIGHT">
+
+<!-- MATH
+ \begin{equation}
+F = \frac{1}{\alpha\frac{1}{P} + (1-\alpha)\frac{1}{R}} 
+= \frac{(\beta^2 + 1)PR}{\beta^2P + R} 
+\mbox{\quad where \quad} \beta^2 = \frac{1-\alpha}{\alpha}
+\end{equation}
+ -->
+<TABLE WIDTH="100%" ALIGN="CENTER">
+<TR VALIGN="MIDDLE"><TD ALIGN="CENTER" NOWRAP><A NAME="f-measure"></A><IMG
+ WIDTH="400" HEIGHT="50" BORDER="0"
+ SRC="img517.png"
+ ALT="\begin{displaymath}
+F = \frac{1}{\alpha\frac{1}{P} + (1-\alpha)\frac{1}{R}}
+= \...
+...
+\mbox{\quad where \quad} \beta^2 = \frac{1-\alpha}{\alpha}
+\end{displaymath}"></TD>
+<TD WIDTH=10 ALIGN="RIGHT">
+(40)</TD></TR>
+</TABLE>
+<BR CLEAR="ALL"></DIV><P></P>
+where <!-- MATH
+ $\alpha \in [0,1]$
+ -->
+<IMG
+ WIDTH="65" HEIGHT="33" ALIGN="MIDDLE" BORDER="0"
+ SRC="img518.png"
+ ALT="$\alpha \in [0,1]$"> and thus <!-- MATH
+ $\beta^2
+\in [0, \infty]$
+ -->
+<IMG
+ WIDTH="79" HEIGHT="36" ALIGN="MIDDLE" BORDER="0"
+ SRC="img519.png"
+ ALT="$\beta^2
+\in [0, \infty]$">.
+The default 
+<A NAME="10672"></A> <I>balanced F&nbsp;measure</I> 
+equally weights precision and recall,
+which means making <IMG
+ WIDTH="61" HEIGHT="31" ALIGN="MIDDLE" BORDER="0"
+ SRC="img520.png"
+ ALT="$\alpha = 1/2$"> or <IMG
+ WIDTH="44" HEIGHT="31" ALIGN="MIDDLE" BORDER="0"
+ SRC="img521.png"
+ ALT="$\beta = 1$">.
+It is commonly written as <IMG
+ WIDTH="19" HEIGHT="32" ALIGN="MIDDLE" BORDER="0"
+ SRC="img522.png"
+ ALT="$F_1$">, which is short for
+<IMG
+ WIDTH="36" HEIGHT="32" ALIGN="MIDDLE" BORDER="0"
+ SRC="img523.png"
+ ALT="$F_{\beta=1}$">, even though the formulation in terms of <IMG
+ WIDTH="12" HEIGHT="32" ALIGN="MIDDLE" BORDER="0"
+ SRC="img524.png"
+ ALT="$\alpha$">
+more transparently exhibits the F&nbsp;measure as a weighted harmonic mean.
+When using <IMG
+ WIDTH="44" HEIGHT="31" ALIGN="MIDDLE" BORDER="0"
+ SRC="img521.png"
+ ALT="$\beta = 1$">, the formula on the right simplifies
+to:
+<BR>
+<DIV ALIGN="RIGHT">
+
+<!-- MATH
+ \begin{equation}
+F_{\beta=1} = \frac{2PR}{P+R}
+\end{equation}
+ -->
+<TABLE WIDTH="100%" ALIGN="CENTER">
+<TR VALIGN="MIDDLE"><TD ALIGN="CENTER" NOWRAP><IMG
+ WIDTH="98" HEIGHT="41" BORDER="0"
+ SRC="img525.png"
+ ALT="\begin{displaymath}
+F_{\beta=1} = \frac{2PR}{P+R}
+\end{displaymath}"></TD>
+<TD WIDTH=10 ALIGN="RIGHT">
+(41)</TD></TR>
+</TABLE>
+<BR CLEAR="ALL"></DIV><P></P>
+
+

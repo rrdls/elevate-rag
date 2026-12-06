@@ -1,0 +1,115 @@
+{
+  "recorded_at": "2026-10-17T21:37:20.829Z",
+  "state": "DIAGNOSTIC_PACKAGE_VERIFIED_NO_DECK_APPROVAL",
+  "versionId": "0557356a-881d-406f-aeb0-a0e1babee00b",
+  "report_sha256": "b6b02783944c7935b61e09f5bbcb4f56754b6d1f91d2e64e2bf9bc6a9bfadcac",
+  "checks": {
+    "fourteenSlideSectionsInOrder": true,
+    "threePeerScopesCoverAll14Images": true,
+    "peerImagesMatchBaseline": true,
+    "live14ImagesNotesConfigAndDeliveriesUnchanged": true,
+    "raw4248RecordsAnd12ConditionsRecounted": true,
+    "numericPercentagesAndTokenRatioMatch": true,
+    "diagnosisNotApprovalAndSourcesIntact": true
+  },
+  "rawChecks": [
+    {
+      "model": "GPT-5.4 nano",
+      "k": 5,
+      "method": "graph",
+      "records": 354,
+      "hits": 307,
+      "tokenTotal": 5154651
+    },
+    {
+      "model": "GPT-5.4 nano",
+      "k": 10,
+      "method": "graph",
+      "records": 354,
+      "hits": 311,
+      "tokenTotal": 5722310
+    },
+    {
+      "model": "GPT-5.4 nano",
+      "k": 15,
+      "method": "graph",
+      "records": 354,
+      "hits": 311,
+      "tokenTotal": 6172795
+    },
+    {
+      "model": "Gemini 3.1 Flash Lite",
+      "k": 5,
+      "method": "graph",
+      "records": 354,
+      "hits": 337,
+      "tokenTotal": 5704032
+    },
+    {
+      "model": "Gemini 3.1 Flash Lite",
+      "k": 10,
+      "method": "graph",
+      "records": 354,
+      "hits": 341,
+      "tokenTotal": 6308493
+    },
+    {
+      "model": "Gemini 3.1 Flash Lite",
+      "k": 15,
+      "method": "graph",
+      "records": 354,
+      "hits": 342,
+      "tokenTotal": 6875714
+    },
+    {
+      "model": "GPT-5.4 nano",
+      "k": 5,
+      "method": "hybrid",
+      "records": 354,
+      "hits": 219,
+      "tokenTotal": 1033565
+    },
+    {
+      "model": "GPT-5.4 nano",
+      "k": 10,
+      "method": "hybrid",
+      "records": 354,
+      "hits": 253,
+      "tokenTotal": 1760633
+    },
+    {
+      "model": "GPT-5.4 nano",
+      "k": 15,
+      "method": "hybrid",
+      "records": 354,
+      "hits": 273,
+      "tokenTotal": 2482585
+    },
+    {
+      "model": "Gemini 3.1 Flash Lite",
+      "k": 5,
+      "method": "hybrid",
+      "records": 354,
+      "hits": 221,
+      "tokenTotal": 1008582
+    },
+    {
+      "model": "Gemini 3.1 Flash Lite",
+      "k": 10,
+      "method": "hybrid",
+      "records": 354,
+      "hits": 257,
+      "tokenTotal": 1801340
+    },
+    {
+      "model": "Gemini 3.1 Flash Lite",
+      "k": 15,
+      "method": "hybrid",
+      "records": 354,
+      "hits": 292,
+      "tokenTotal": 2608078
+    }
+  ],
+  "tokenRatio": 2.6363145580768674,
+  "formalGate": "REJECTED_AS_EXPECTED_NOT_FULL_SCIENTIFIC_APPROVAL"
+}

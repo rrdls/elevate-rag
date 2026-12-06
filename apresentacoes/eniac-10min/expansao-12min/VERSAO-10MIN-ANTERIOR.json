@@ -1,0 +1,59 @@
+{
+  "recorded_at": "2026-10-16T00:07:01.148Z",
+  "projectId": "20261015231124-eniac-sinapi-vers-o-replanejada-h53x",
+  "url": "http://localhost:4311/project/20261015231124-eniac-sinapi-vers-o-replanejada-h53x",
+  "playUrl": "http://localhost:4311/project/20261015231124-eniac-sinapi-vers-o-replanejada-h53x?slide=1&mode=play",
+  "currentNativeVersion": "eaa7f636-d53f-488b-b62d-66de7ed22358",
+  "reviewedExportVersion": "14478768-8155-418d-8646-a35138afab3b",
+  "currentVisualsAndNotesMatchReviewedVersion": true,
+  "nativeStatus": "ready",
+  "finalRenderRun": "run-8e43e364-46d9-45a9-9839-79d82b777de3",
+  "mainSlides": 11,
+  "plannedSeconds": 540,
+  "marginSeconds": 60,
+  "talkGate": {
+    "state": "ACCEPTED",
+    "sha256": "2a138b9fb0db2edc02e3414e6fbbc2f87f4e6fba79f56609451566edaca383ca",
+    "units": 270,
+    "checks": 3416
+  },
+  "visualGate": {
+    "state": "ACCEPTED",
+    "sha256": "be0568cce318e0c5a360e784c3876c77fe70db57cf6485a5c9d00c5d7bf14e69",
+    "units": 286,
+    "checks": 3307,
+    "automatic": 3,
+    "risks": 5
+  },
+  "files": {
+    "pdf": "entrega/eniac-sinapi-10min.pdf",
+    "pptx": "entrega/eniac-sinapi-10min.pptx",
+    "spokenText": "entrega/ROTEIRO-FALA.md",
+    "references": "entrega/FONTES-ROTEIRO.md",
+    "storyboard": "replanejamento/PLANEJAMENTO.md",
+    "designSystem": "../padroes/renato-scientific-web/"
+  },
+  "exports": [
+    {
+      "format": "pdf",
+      "file": "apresentacoes/eniac-10min/entrega/eniac-sinapi-10min.pdf",
+      "sha256": "d34a30c07e957e664f89c69bd5cb8a73299549e56cbaa35e07e065dba15ced88",
+      "bytes": 15071574,
+      "url": "http://127.0.0.1:4311/api/projects/20261015231124-eniac-sinapi-vers-o-replanejada-h53x/versions/14478768-8155-418d-8646-a35138afab3b/export?format=pdf"
+    },
+    {
+      "format": "pptx",
+      "file": "apresentacoes/eniac-10min/entrega/eniac-sinapi-10min.pptx",
+      "sha256": "67c84716f8870d1ea13d48e8fb8f473460f0f8df6267f7b245d042b94ff9eb69",
+      "bytes": 16324792,
+      "url": "http://127.0.0.1:4311/api/projects/20261015231124-eniac-sinapi-vers-o-replanejada-h53x/versions/14478768-8155-418d-8646-a35138afab3b/export?format=pptx"
+    }
+  ],
+  "limitations": [
+    "Tempo é meta editorial; falta ensaio humano cronometrado.",
+    "Browser interno do Codex indisponível nesta sessão; PNGs e superfície real foram inspecionadas em Chromium independente.",
+    "PPTX contém slides como imagens e notas como texto nativo.",
+    "Pequeno colchete cosmético no crédito da lista da tela7 não afeta identidade da fonte; documentado na revisão.",
+    "Aceitação é do escopo e dos registros examinados, não revisão por pares, avaliação institucional ou garantia universal de ausência de plágio."
+  ]
+}

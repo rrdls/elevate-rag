@@ -1,0 +1,87 @@
+{
+  "kind": "EXPLICIT_COORDINATOR_CORRIGENDUM_NOT_STATUS_PROMOTION",
+  "created_at": "2026-10-18T10:25:22.772282+00:00",
+  "reviewer": "/root",
+  "historical_json_sha256": "b833348e90f69aaca76e17d58e5bd2389e95c819c6375fde6c2a55625956d955",
+  "historical_md_sha256": "5920a1d4a1ef3290e09f6d0455287fb37dbacd59ec435e58e09edfe4c492d2f0",
+  "json_reading_corrections": [
+    {
+      "pointer": "/findings/4/reason",
+      "historical": "Atribuição visual inequívoca, não ausência de crédito. Regra Σ1/(c+posição) e frase explicativa creditada no mesmo diagrama 26; não confundir c=10 didático com constante do ensaio ou servidor. O extrator separou expressão e crédito em unidades distintas; resta resolver explicitamente a fronteira semântica no registro F21, sem duplicação editorial automática.",
+      "corrected_reading": "Atribuição visual inequívoca, não ausência de crédito. Regra Σ1/(c+posição) e frase explicativa creditada no mesmo diagrama 26; não confundir c=60 didático com constante do ensaio ou servidor. O extrator separou expressão e crédito em unidades distintas; resta resolver explicitamente a fronteira semântica no registro F21, sem duplicação editorial automática."
+    },
+    {
+      "pointer": "/attribution_reviews/122/reason",
+      "historical": "Atribuição visual inequívoca, não ausência de crédito. Regra Σ1/(c+posição) e frase explicativa creditada no mesmo diagrama 26; não confundir c=10 didático com constante do ensaio ou servidor. O extrator separou expressão e crédito em unidades distintas; resta resolver explicitamente a fronteira semântica no registro F21, sem duplicação editorial automática.",
+      "corrected_reading": "Atribuição visual inequívoca, não ausência de crédito. Regra Σ1/(c+posição) e frase explicativa creditada no mesmo diagrama 26; não confundir c=60 didático com constante do ensaio ou servidor. O extrator separou expressão e crédito em unidades distintas; resta resolver explicitamente a fronteira semântica no registro F21, sem duplicação editorial automática."
+    },
+    {
+      "pointer": "/attribution_reviews/122/claims/0/reason",
+      "historical": "Atribuição visual inequívoca, não ausência de crédito. Regra Σ1/(c+posição) e frase explicativa creditada no mesmo diagrama 26; não confundir c=10 didático com constante do ensaio ou servidor. O extrator separou expressão e crédito em unidades distintas; resta resolver explicitamente a fronteira semântica no registro F21, sem duplicação editorial automática.",
+      "corrected_reading": "Atribuição visual inequívoca, não ausência de crédito. Regra Σ1/(c+posição) e frase explicativa creditada no mesmo diagrama 26; não confundir c=60 didático com constante do ensaio ou servidor. O extrator separou expressão e crédito em unidades distintas; resta resolver explicitamente a fronteira semântica no registro F21, sem duplicação editorial automática."
+    },
+    {
+      "pointer": "/attribution_reviews/122/attribution_boundary/scope",
+      "historical": "Regra Σ1/(c+posição) e frase explicativa creditada no mesmo diagrama 26; não confundir c=10 didático com constante do ensaio ou servidor.",
+      "corrected_reading": "Regra Σ1/(c+posição) e frase explicativa creditada no mesmo diagrama 26; não confundir c=60 didático com constante do ensaio ou servidor."
+    },
+    {
+      "pointer": "/attribution_reviews/793/attribution_boundary/0/scope",
+      "historical": "Regra Σ1/(c+posição) e frase explicativa creditada no mesmo diagrama 26; não confundir c=10 didático com constante do ensaio ou servidor.",
+      "corrected_reading": "Regra Σ1/(c+posição) e frase explicativa creditada no mesmo diagrama 26; não confundir c=60 didático com constante do ensaio ou servidor."
+    }
+  ],
+  "markdown_reading_corrections": [
+    {
+      "line": 78,
+      "historical": "- **26:** Cormack/Clarke/Büttcher, duas páginas, regra de soma de inversos das posições; integraçãoLangChain-Qdrant inspecionada e invólucro local. O `c=10` mostrado é didático; o artigoRRF usou `k=60` em seus experimentos. Não se afirmou a constante histórica do servidor deste estudo.",
+      "corrected_reading": "- **26:** Cormack/Clarke/Büttcher, duas páginas, regra de soma de inversos das posições; integraçãoLangChain-Qdrant inspecionada e invólucro local. O `c=60` mostrado é didático; o artigoRRF usou `k=60` em seus experimentos. Não se afirmou a constante histórica do servidor deste estudo."
+    }
+  ],
+  "actual_source": {
+    "path": "apresentacoes/eniac-html/src/SlideBodyMore.tsx",
+    "sha256": "89cb43e4fc1695dc9f0593b3d9dc6e87cb116cba81807c3b1340a6e033923171",
+    "quote": "<p>c = 60 · posições desde 1</p>"
+  },
+  "exact_historical_and_current_units": [
+    {
+      "version": 6,
+      "unit": "F0520",
+      "text": "c = 60 · posições desde 1",
+      "start": 34926,
+      "end": 34951
+    },
+    {
+      "version": 7,
+      "unit": "F0520",
+      "text": "c = 60 · posições desde 1",
+      "start": 35016,
+      "end": 35041
+    }
+  ],
+  "synthetic_recalculation": {
+    "A": {
+      "exact_decimal": "0.03226645849596669268800416341399947957325",
+      "rounded_5_decimals": "0.03227"
+    },
+    "B": {
+      "exact_decimal": "0.03252247488101533580116340560549973558964",
+      "rounded_5_decimals": "0.03252"
+    },
+    "C": {
+      "exact_decimal": "0.03200204813108038914490527393753200204813",
+      "rounded_5_decimals": "0.03200"
+    }
+  },
+  "ranking": [
+    "B",
+    "A",
+    "C"
+  ],
+  "limits": [
+    "Corrige cinco razões/fronteiras do JSON e um parágrafo do Markdown, sem reescrever o parecer histórico.",
+    "A constante60 é do exemplo didático da apresentação; não se infere constante do endpoint histórico ou do experimento publicado.",
+    "Nenhum estado de atribuição/F21, aviso ACM ou outro critério é promovido aPASS por esta corrigenda.",
+    "Sem alteração da apresentação, artigo, dados ou resultados experimentais."
+  ]
+}

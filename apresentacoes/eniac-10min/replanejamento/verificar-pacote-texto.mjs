@@ -1,0 +1,32 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import crypto from 'node:crypto';
+
+const root=process.cwd(),base=path.join(root,'apresentacoes/eniac-10min/replanejamento');
+const read=n=>JSON.parse(fs.readFileSync(path.join(base,n),'utf8'));
+const sha=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+const input=path.join(base,'ROTEIRO-FALA.md'),text=fs.readFileSync(input,'utf8'),gate=read('gate-fala-v6.json'),review=read('review-fala-v6.json');
+const sections=text.split(/^## /m).slice(1);
+const times=[20,45,55,55,60,45,70,60,60,40,30];
+let total=0,elapsed=0;
+const slides=sections.map((section,i)=>{
+  const [heading,...parts]=section.split(/\n\n/),time=parts[0];
+  const seconds=Number(time.match(/Tempo-alvo: (\d+) segundos/)[1]);
+  if(seconds!==times[i])throw new Error(`Tempo divergente: ${i+1}`);
+  elapsed+=seconds;
+  const marker=`${Math.floor(elapsed/60)}:${String(elapsed%60).padStart(2,'0')}`;
+  if(!time.includes(`Acumulado: ${marker}.`))throw new Error(`Acumulado divergente:${i+1}`);
+  const words=parts.slice(1).join(' ').replace(/\[[^\]]*\]/g,'').trim().split(/\s+/).length;
+  total+=words;
+  return{slide:i+1,heading,seconds,accumulated:marker,orthographic_words_excluding_citations:words};
+});
+if(gate.state!=='ACCEPTED'||gate.document_sha256!==sha(input))throw new Error('Gate não corresponde à fala.');
+if(sections.length!==11||elapsed!==540)throw new Error('Estrutura/tempo não corresponde ao plano.');
+if(/chain\s*[_-]?\s*kg|no exemplo do artigo/i.test(text))throw new Error('Terminologia pública rejeitada encontrada.');
+if(review.references.length!==7||review.source_requests.some(r=>r.status==='OPEN'))throw new Error('Referências/fila pendentes.');
+const statuses={};for(const c of review.checks)statuses[c.status]=(statuses[c.status]??0)+1;
+const receipt={recorded_at:new Date().toISOString(),scope:'Texto integral de estudo/fala. Não certifica plano operacional completo, figuras, aplicativo ou exportações.',scientific_state:gate.state,input,sha256:sha(input),units:gate.units,semantic_checks:gate.required_semantic_checks,automatic_checks:gate.automatic_checks,risks_examined:gate.risks,statuses,execution_steps:review.workflow.steps.map(s=>({step:s.id,status:s.status,recorded_at:s.recorded_at})),references:review.references.length,open_source_requests:review.source_requests.filter(r=>r.status==='OPEN').length,words:total,planned_seconds:elapsed,margin_seconds:60,slides,limitations:['Contagem ortográfica não equivale à duração oral; falta ensaio humano cronometrado.','Texto aceito não aprova diagramas ainda inexistentes.','Slides novos não criados nesta fase; aplicativo e exportações anteriores não representam este roteiro.','Sem commit ou push neste pacote de replanejamento.']};
+fs.writeFileSync(path.join(base,'RECIBO-TEXTO.json'),JSON.stringify(receipt,null,2)+'\n');
+const log=`Pacote textual ENIAC — ${receipt.recorded_at}\nFonte: ${input}\nSHA256: ${receipt.sha256}\nGate: ${receipt.scientific_state}; ${receipt.units} unidades; ${receipt.semantic_checks} critérios semânticos; ${receipt.automatic_checks} verificações automáticas; ${receipt.risks_examined} alertas examinados.\nEstados: ${JSON.stringify(statuses)}.\nEtapas: ${receipt.execution_steps.map(s=>s.step+'='+s.status).join('; ')}.\nEstrutura: 11 falas; 540s-alvo; 60s de margem; ${total} palavras ortográficas sem citações.\nTerminologia pública: sem nome interno e sem 'no exemplo do artigo'.\nFontes: 7 referências usadas; 0 pedidos abertos.\nFaltam: ensaio humano, criação/revisão visual, notas do aplicativo e exportações da nova versão.\n`;
+fs.writeFileSync(path.join(base,'testes-texto.log'),log);
+console.log(JSON.stringify({scientific_state:receipt.scientific_state,sha256:receipt.sha256,words:total,seconds:elapsed,statuses,remaining:receipt.limitations}));

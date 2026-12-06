@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "reviewer": "/root",
+  "recorded_at": "2026-10-18T03:26:00Z",
+  "scope": "Recebimento técnico do diagnóstico bibliográfico independente, sem aprovação científica ou edição das entradas.",
+  "report": {
+    "path": "verificacao-bibliografica-atual-v1.json",
+    "sha256": "3e0433e28a832f434fed1736c7eb1d0931d7d727b0f29972327241a13e10d127"
+  },
+  "markdown": {
+    "path": "verificacao-bibliografica-atual-v1.md",
+    "sha256": "c2eca669c8be0ecb7472b83ebae23569ac161c80562f4bc220e12121f263bafa"
+  },
+  "integrity_rechecked": {
+    "references": 15,
+    "distinct_reference_ids": 15,
+    "source_and_asset_links": 89,
+    "hash_failures": 0,
+    "canonical_bibliography_unchanged": true
+  },
+  "metadata_spot_check": {
+    "reference": "FASTEMBED080",
+    "actual_release_receipt_status": 200,
+    "published_at": "2026-03-23T17:14:03Z",
+    "draft": false,
+    "prerelease": false,
+    "annotated_tag_target": "6fa442b9603cd197c4b8cf19f072b3b9bbaac9b0",
+    "decision": "Corrigir a entrada de versão na próxima renderização, sem certificar ambiente histórico."
+  },
+  "git_whitespace_check": {
+    "exit_code": 2,
+    "interpretation": "Avisos em seis capturas/extratos congelados: cinco novas linhas em branco no EOF e uma combinação de espaço final/EOF. Bytes preservados para manter a fidelidade e os hashes do parecer estável; não se afirma que diff --check foi limpo.",
+    "files": [
+      "fontes/verificacao-bibliografica-atual-v1/crossref-tentativas-429.json",
+      "fontes/verificacao-bibliografica-atual-v1/identidades-erratas-locais.json",
+      "fontes/verificacao-bibliografica-atual-v1/identidades-pdfs-locais.json",
+      "fontes/verificacao-bibliografica-atual-v1/rdf-errata-web.txt",
+      "fontes/verificacao-bibliografica-atual-v1/rrf-identidade-web.txt",
+      "fontes/verificacao-bibliografica-atual-v1/sevgili-decisao-web.txt"
+    ]
+  },
+  "limits": [
+    "Três verificações remotas de avisos continuam UNKNOWN, sem nova solicitação dos originais já disponíveis.",
+    "Data de release e identidade não são prova de suporte científico, versão instalada no experimento ou ausência universal de avisos.",
+    "Parecer v1 preservado sem alterações posteriores; decisões adicionais exigem outro registro."
+  ]
+}

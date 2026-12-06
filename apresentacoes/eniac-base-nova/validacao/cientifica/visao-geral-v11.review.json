@@ -1,0 +1,2916 @@
+{
+  "schema_version": 1,
+  "document_sha256": "8157f9db4489b4ba6cd93a2df12d95614a1221af6274bc51cea8617f50c04be9",
+  "catalog_sha256": "516a705a154bd207268f16d67149109cdd23bd9a7a0ff23c1243662d70f6f856",
+  "protocol_sha256": "6e88e0ee0de1d16a3e99f31aaccd71e5efe6611a0cf0604cea2f3322cff09571",
+  "manifest_sha256": "b3a7748672b0530f9f0f5319fbfa4b47a4f1d6a1c8176bee71b21208c11bfe67",
+  "contract": {
+    "operation": "review",
+    "scope": "fragment",
+    "language": "pt-BR",
+    "audience": "Banca de mestrado e pesquisadores de Ciência da Computação",
+    "discipline": "Ciência da Computação aplicada à construção civil",
+    "purpose": "Revisar exclusivamente a nova tela 16: título, representação semântica do SVG e fala, inserida entre o recorte do grafo e a entrada da planilha; não aprovar todo o deck.",
+    "position": "embedded",
+    "before_is_boundary": false,
+    "after_is_boundary": false,
+    "citation_policy": {
+      "external_sentence_citation": true,
+      "consulted_support_required": true,
+      "verified_reference_required": true,
+      "common_knowledge_exemption": false
+    },
+    "reader_context": {
+      "assumed_knowledge": [
+        "Fundamentos de Ciência da Computação"
+      ],
+      "not_assumed": [
+        "Engenharia Civil",
+        "Orçamentação de obras",
+        "SINAPI e seus catálogos e cadernos técnicos"
+      ],
+      "explanation_policy": "Definir os conceitos da construção civil antes de depender deles; explicar objeto, função, relações e consequência para a pesquisa. Não tratar familiaridade com Computação como domínio automático de toda técnica especializada."
+    },
+    "permitted_sources": [
+      "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+      "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/pipeline.py",
+      "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/graphdb_store.py",
+      "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+      "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+      "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/diagrams.tsx",
+      "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/ENIAC-CHAIN_KG.png"
+    ],
+    "excluded_sources": []
+  },
+  "reviewer": {
+    "id": "/root",
+    "kind": "agent",
+    "independent": false
+  },
+  "sources": [
+    {
+      "id": "ART",
+      "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+      "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d",
+      "role": "evidence"
+    },
+    {
+      "id": "PIPE",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/pipeline.py",
+      "sha256": "0bae46d982ba579bdf60a548de5b9fd21dd7e6b890965095929f14f3fb0d16f8",
+      "role": "evidence"
+    },
+    {
+      "id": "STORE",
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/graphdb_store.py",
+      "sha256": "439d645f6c7559005b26b7586d66953205227a97406669c180f09cff247ba0f1",
+      "role": "evidence"
+    },
+    {
+      "id": "BEFORE",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+      "sha256": "bbe22e18ea6b25fbd333952c7d8b401b7594f83d0157353629600b3b21e2d352",
+      "role": "context_before"
+    },
+    {
+      "id": "AFTER",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+      "sha256": "bbe22e18ea6b25fbd333952c7d8b401b7594f83d0157353629600b3b21e2d352",
+      "role": "context_after"
+    },
+    {
+      "id": "SVG",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/diagrams.tsx",
+      "sha256": "7de13befd629c64201fdca167649b397289f01fced9555051f2cde822a72b235",
+      "role": "evidence"
+    }
+  ],
+  "witnesses": {
+    "ART": {
+      "source": "ART",
+      "quote": "The pipeline processes \\(d_i\\) through SINAPI Class Selection, Functional Group Selection, Documentation Selection, Component Resolution, Attribute Extraction, KG Candidate Retrieval, and LLM Disambiguation."
+    },
+    "PIPE": {
+      "source": "PIPE",
+      "quote": "expanded_components = kg_store.original_components_for_normalized("
+    },
+    "SORT": {
+      "source": "PIPE",
+      "quote": "global_candidates = _dedupe_service_candidates("
+    },
+    "ASK": {
+      "source": "PIPE",
+      "quote": "Tarefa: escolher no máximo {disambiguation_top_k} Serviço(s) SINAPI mais compatível(is) com o texto do chunk entre candidatos de múltiplos cadernos e componentes."
+    },
+    "SVG": {
+      "source": "SVG",
+      "quote": "stages.slice(1, 7).map(stage =>"
+    },
+    "BEFORE": {
+      "source": "BEFORE",
+      "quote": "Esses números descrevem o universo representado no artigo; não são contagens de todo o catálogo SINAPI nem de qualquer versão posterior do grafo."
+    },
+    "AFTER": {
+      "source": "AFTER",
+      "quote": "Na implementação da proposta, a recepção limita a quantidade, mas não confere explicitamente se todo código devolvido pertence aos candidatos."
+    }
+  },
+  "coverage": {
+    "status": "PASS",
+    "reason": "13 unidades: um título, um objeto com as duas camadas e todas as arestas/papéis, quatro frases de fala, seu parágrafo, três transições e os agregados. O objeto é representação textual explícita do SVG, não pseudocódigo executável. Confrontados rótulos/01–07/tracejado com a imagem integral do navegador e PDF e com o componente. Os rótulos repetidos não são novas afirmações independentes.",
+    "anchors": [
+      {
+        "unit": "H0001",
+        "quote": "Do grafo à vinculação: o fluxo completo"
+      },
+      {
+        "unit": "O0001",
+        "quote": "```text\nConstrução do grafo\nDocumentação SINAPI → Extração e integração → Grafo SINAPI · GraphDB\nVinculação de serviços\nDescrição → Classe SINAPI → Grupo funcional → Caderno técnico → Componente → Atributos → Recuperar candidatos → Selecionar serviços → Serviços SINAPI\nOpções e contexto do grafo: Grafo SINAPI → Classe SINAPI; Grupo funcional; Caderno técnico; Componente; Atributos; Recuperar candidatos\n01–05 e 07: LLM; 06: GRAFO.\nLLM: interpretação e seleção.\nGrafo: expansão e recuperação.\nRedesenho da visão geral do artigo ENIAC · detalhes e limites nas próximas telas.\n```"
+      },
+      {
+        "unit": "F0001",
+        "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+      },
+      {
+        "unit": "F0004",
+        "quote": "As setas contínuas indicam a sequência, não uma garantia de acerto: os próximos slides detalham as ramificações, a pontuação e a diferença entre instruir o modelo e verificar sua saída."
+      },
+      {
+        "ref": "SVG"
+      }
+    ]
+  },
+  "checks": [
+    {
+      "unit": "H0001",
+      "criterion": "F01",
+      "status": "PASS",
+      "reason": "O título anuncia uma visão completa da sequência de vinculação, não completude do catálogo ou garantia de correção. As proposições do trecho foram separadas no inventário de autoria; rótulo, método próprio e organização não são confundidos.",
+      "anchors": [
+        {
+          "unit": "H0001",
+          "quote": "Do grafo à vinculação: o fluxo completo"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F02",
+      "status": "PASS",
+      "reason": "O título anuncia uma visão completa da sequência de vinculação, não completude do catálogo ou garantia de correção. O agente/objeto é recuperável: o modelo interpreta/seleciona, o grafo fornece contexto e a rotina recupera; nenhum desses papéis foi trocado.",
+      "anchors": [
+        {
+          "unit": "H0001",
+          "quote": "Do grafo à vinculação: o fluxo completo"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F03",
+      "status": "PASS",
+      "reason": "O título anuncia uma visão completa da sequência de vinculação, não completude do catálogo ou garantia de correção. 'Fluxo completo' significa a sequência mostrada, não cobertura universal; 'opções', 'candidatos' e 'seleção' são estados distintos, não sinônimos de acerto.",
+      "anchors": [
+        {
+          "unit": "H0001",
+          "quote": "Do grafo à vinculação: o fluxo completo"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F04",
+      "status": "PASS",
+      "reason": "O título anuncia uma visão completa da sequência de vinculação, não completude do catálogo ou garantia de correção. 'Esta visão', 'linha inferior', 'dessa lista' e 'próximos slides' apontam respectivamente ao objeto, à vinculação, aos candidatos e às telas 17–23.",
+      "anchors": [
+        {
+          "unit": "H0001",
+          "quote": "Do grafo à vinculação: o fluxo completo"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F05",
+      "status": "PASS",
+      "reason": "O título anuncia uma visão completa da sequência de vinculação, não completude do catálogo ou garantia de correção. As duas camadas e o conjunto de cinco decisões são os desenhados; não se afirma sucesso de toda entrada nem que um ramo elimine todas as alternativas.",
+      "anchors": [
+        {
+          "unit": "H0001",
+          "quote": "Do grafo à vinculação: o fluxo completo"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F06",
+      "status": "PASS",
+      "reason": "O título anuncia uma visão completa da sequência de vinculação, não completude do catálogo ou garantia de correção. Método próprio confrontado com a Figura 1/§3 do artigo e com montagem dos contextos, recuperação e prompt no código; o desenho não é prova de execução nova.",
+      "anchors": [
+        {
+          "unit": "H0001",
+          "quote": "Do grafo à vinculação: o fluxo completo"
+        },
+        {
+          "ref": "ART"
+        },
+        {
+          "ref": "PIPE"
+        },
+        {
+          "ref": "ASK"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F07",
+      "status": "NA",
+      "reason": "O título anuncia uma visão completa da sequência de vinculação, não completude do catálogo ou garantia de correção. Não atribui conceito teórico ou resultado a terceiro; não há citação externa a avaliar nesta unidade de descrição do próprio método.",
+      "anchors": [
+        {
+          "unit": "H0001",
+          "quote": "Do grafo à vinculação: o fluxo completo"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F08",
+      "status": "NA",
+      "reason": "O título anuncia uma visão completa da sequência de vinculação, não completude do catálogo ou garantia de correção. Sequência operacional e função de cada etapa não são inferência de ganho causal ou prova de eficácia.",
+      "anchors": [
+        {
+          "unit": "H0001",
+          "quote": "Do grafo à vinculação: o fluxo completo"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F09",
+      "status": "NA",
+      "reason": "O título anuncia uma visão completa da sequência de vinculação, não completude do catálogo ou garantia de correção. A única contagem material é de duas camadas; índices 01–07 são ordinais do diagrama, não amostra, taxa ou medida experimental.",
+      "anchors": [
+        {
+          "unit": "H0001",
+          "quote": "Do grafo à vinculação: o fluxo completo"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F10",
+      "status": "NA",
+      "reason": "O título anuncia uma visão completa da sequência de vinculação, não completude do catálogo ou garantia de correção. Não compara desempenho, superioridade ou equivalência entre estratégias.",
+      "anchors": [
+        {
+          "unit": "H0001",
+          "quote": "Do grafo à vinculação: o fluxo completo"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F11",
+      "status": "NA",
+      "reason": "O título anuncia uma visão completa da sequência de vinculação, não completude do catálogo ou garantia de correção. Não apresenta estimativa, significância ou certeza sobre observações experimentais.",
+      "anchors": [
+        {
+          "unit": "H0001",
+          "quote": "Do grafo à vinculação: o fluxo completo"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "O título anuncia uma visão completa da sequência de vinculação, não completude do catálogo ou garantia de correção. SINAPI/serviço foram preparados nas telas 3–6; LLM é expandido na abertura; grafo, caderno, família e atributos nas 10–14. GraphDB identifica o armazenamento, não substitui a explicação das consultas nas telas 19–21.",
+      "anchors": [
+        {
+          "unit": "H0001",
+          "quote": "Do grafo à vinculação: o fluxo completo"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F13",
+      "status": "PASS",
+      "reason": "O título anuncia uma visão completa da sequência de vinculação, não completude do catálogo ou garantia de correção. Os objetos de Engenharia Civil retomam serviços e documentação já ilustrados; não exige conhecer orçamento nem inferir uma posição de instalação.",
+      "anchors": [
+        {
+          "unit": "H0001",
+          "quote": "Do grafo à vinculação: o fluxo completo"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F14",
+      "status": "PASS",
+      "reason": "O título anuncia uma visão completa da sequência de vinculação, não completude do catálogo ou garantia de correção. A ordem separa preparação, decisões, recuperação e seleção; cada coordenação conserva os agentes e suas condições.",
+      "anchors": [
+        {
+          "unit": "H0001",
+          "quote": "Do grafo à vinculação: o fluxo completo"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F15",
+      "status": "NA",
+      "reason": "O título anuncia uma visão completa da sequência de vinculação, não completude do catálogo ou garantia de correção. O artigo é dos autores da apresentação; a legenda declara o redesenho. A fala foi redigida em português para esta figura e não reproduz a redação inglesa.",
+      "anchors": [
+        {
+          "unit": "H0001",
+          "quote": "Do grafo à vinculação: o fluxo completo"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F16",
+      "status": "NA",
+      "reason": "O título anuncia uma visão completa da sequência de vinculação, não completude do catálogo ou garantia de correção. A visão geral é acompanhada pelas remissões verificadas: entrada17, roteamento18, expansão19, atributos20, escore/união/corte21, recepção22 e exemplo23. O caso trabalhado é necessário e já está nessas telas; este resumo não cria outro exemplo sintético.",
+      "anchors": [
+        {
+          "unit": "H0001",
+          "quote": "Do grafo à vinculação: o fluxo completo"
+        },
+        {
+          "ref": "ART"
+        },
+        {
+          "ref": "PIPE"
+        },
+        {
+          "ref": "ASK"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F17",
+      "status": "PASS",
+      "reason": "O título anuncia uma visão completa da sequência de vinculação, não completude do catálogo ou garantia de correção. Os verbos descrevem o artefato do estudo, não uma nova execução, nem um mecanismo futuro já avaliado.",
+      "anchors": [
+        {
+          "unit": "H0001",
+          "quote": "Do grafo à vinculação: o fluxo completo"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F18",
+      "status": "PASS",
+      "reason": "O título anuncia uma visão completa da sequência de vinculação, não completude do catálogo ou garantia de correção. Conferidos acentos em vinculação, descrição, opções, famílias e desambiguação; coordenações e regências mantêm o agente correto.",
+      "anchors": [
+        {
+          "unit": "H0001",
+          "quote": "Do grafo à vinculação: o fluxo completo"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F19",
+      "status": "NA",
+      "reason": "O título anuncia uma visão completa da sequência de vinculação, não completude do catálogo ou garantia de correção. Não introduz uma métrica nem define um novo critério de sucesso; candidato e serviço selecionado não são chamados de acerto.",
+      "anchors": [
+        {
+          "unit": "H0001",
+          "quote": "Do grafo à vinculação: o fluxo completo"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F20",
+      "status": "NA",
+      "reason": "O título anuncia uma visão completa da sequência de vinculação, não completude do catálogo ou garantia de correção. 'Não uma garantia de acerto' delimita o significado da seta e a fronteira de validação, sem alegar uma busca exaustiva de erros.",
+      "anchors": [
+        {
+          "unit": "H0001",
+          "quote": "Do grafo à vinculação: o fluxo completo"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F21",
+      "status": "PASS",
+      "reason": "O título anuncia uma visão completa da sequência de vinculação, não completude do catálogo ou garantia de correção. Origem é método próprio/organização; não se pede citação fictícia para uma descrição do próprio artefato. A origem publicada da figura é explicitada e há apoio de artigo e código.",
+      "anchors": [
+        {
+          "unit": "H0001",
+          "quote": "Do grafo à vinculação: o fluxo completo"
+        },
+        {
+          "ref": "ART"
+        },
+        {
+          "ref": "PIPE"
+        },
+        {
+          "ref": "ASK"
+        }
+      ]
+    },
+    {
+      "unit": "H0001",
+      "criterion": "F22",
+      "status": "NA",
+      "reason": "O título anuncia uma visão completa da sequência de vinculação, não completude do catálogo ou garantia de correção. Não há material de terceiros nesta unidade; artigo e código são fontes primárias do método dos autores.",
+      "anchors": [
+        {
+          "unit": "H0001",
+          "quote": "Do grafo à vinculação: o fluxo completo"
+        }
+      ]
+    },
+    {
+      "unit": "O0001",
+      "criterion": "O01",
+      "status": "PASS",
+      "reason": "O objeto mostra a ligação entre construção do grafo e vinculação e localiza as sete etapas detalhadas em seguida.",
+      "anchors": [
+        {
+          "unit": "O0001",
+          "quote": "```text\nConstrução do grafo\nDocumentação SINAPI → Extração e integração → Grafo SINAPI · GraphDB\nVinculação de serviços\nDescrição → Classe SINAPI → Grupo funcional → Caderno técnico → Componente → Atributos → Recuperar candidatos → Selecionar serviços → Serviços SINAPI\nOpções e contexto do grafo: Grafo SINAPI → Classe SINAPI; Grupo funcional; Caderno técnico; Componente; Atributos; Recuperar candidatos\n01–05 e 07: LLM; 06: GRAFO.\nLLM: interpretação e seleção.\nGrafo: expansão e recuperação.\nRedesenho da visão geral do artigo ENIAC · detalhes e limites nas próximas telas.\n```"
+        }
+      ]
+    },
+    {
+      "unit": "O0001",
+      "criterion": "O02",
+      "status": "PASS",
+      "reason": "Índices01–07 são sequência; LLM é modelo de linguagem na abertura; SINAPI/serviço/grafo e classes foram preparados. Tracejado e contínuo têm sentidos diferentes na fala; GRAFO não é um modelo gerador.",
+      "anchors": [
+        {
+          "unit": "O0001",
+          "quote": "```text\nConstrução do grafo\nDocumentação SINAPI → Extração e integração → Grafo SINAPI · GraphDB\nVinculação de serviços\nDescrição → Classe SINAPI → Grupo funcional → Caderno técnico → Componente → Atributos → Recuperar candidatos → Selecionar serviços → Serviços SINAPI\nOpções e contexto do grafo: Grafo SINAPI → Classe SINAPI; Grupo funcional; Caderno técnico; Componente; Atributos; Recuperar candidatos\n01–05 e 07: LLM; 06: GRAFO.\nLLM: interpretação e seleção.\nGrafo: expansão e recuperação.\nRedesenho da visão geral do artigo ENIAC · detalhes e limites nas próximas telas.\n```"
+        }
+      ]
+    },
+    {
+      "unit": "O0001",
+      "criterion": "O03",
+      "status": "PASS",
+      "reason": "Figura1 do artigo e código de contextos/recuperação sustentam as arestas; nada é apresentado como trace ou dado de uma nova execução.",
+      "anchors": [
+        {
+          "unit": "O0001",
+          "quote": "```text\nConstrução do grafo\nDocumentação SINAPI → Extração e integração → Grafo SINAPI · GraphDB\nVinculação de serviços\nDescrição → Classe SINAPI → Grupo funcional → Caderno técnico → Componente → Atributos → Recuperar candidatos → Selecionar serviços → Serviços SINAPI\nOpções e contexto do grafo: Grafo SINAPI → Classe SINAPI; Grupo funcional; Caderno técnico; Componente; Atributos; Recuperar candidatos\n01–05 e 07: LLM; 06: GRAFO.\nLLM: interpretação e seleção.\nGrafo: expansão e recuperação.\nRedesenho da visão geral do artigo ENIAC · detalhes e limites nas próximas telas.\n```"
+        },
+        {
+          "ref": "ART"
+        },
+        {
+          "ref": "PIPE"
+        },
+        {
+          "ref": "ASK"
+        }
+      ]
+    },
+    {
+      "unit": "O0001",
+      "criterion": "O04",
+      "status": "NA",
+      "reason": "Não contém transformação matemática, escala quantitativa ou conclusão numérica; as duas camadas/ordinais são organização.",
+      "anchors": [
+        {
+          "unit": "O0001",
+          "quote": "```text\nConstrução do grafo\nDocumentação SINAPI → Extração e integração → Grafo SINAPI · GraphDB\nVinculação de serviços\nDescrição → Classe SINAPI → Grupo funcional → Caderno técnico → Componente → Atributos → Recuperar candidatos → Selecionar serviços → Serviços SINAPI\nOpções e contexto do grafo: Grafo SINAPI → Classe SINAPI; Grupo funcional; Caderno técnico; Componente; Atributos; Recuperar candidatos\n01–05 e 07: LLM; 06: GRAFO.\nLLM: interpretação e seleção.\nGrafo: expansão e recuperação.\nRedesenho da visão geral do artigo ENIAC · detalhes e limites nas próximas telas.\n```"
+        }
+      ]
+    },
+    {
+      "unit": "O0001",
+      "criterion": "O05",
+      "status": "PASS",
+      "reason": "SVG e PDF16 abertos integralmente: rótulos23/24/26, índices22, fundo branco/navy/teal, sem colisões. Quebras dos dois cartões de construção foram corrigidas antes deste exame.",
+      "anchors": [
+        {
+          "unit": "O0001",
+          "quote": "```text\nConstrução do grafo\nDocumentação SINAPI → Extração e integração → Grafo SINAPI · GraphDB\nVinculação de serviços\nDescrição → Classe SINAPI → Grupo funcional → Caderno técnico → Componente → Atributos → Recuperar candidatos → Selecionar serviços → Serviços SINAPI\nOpções e contexto do grafo: Grafo SINAPI → Classe SINAPI; Grupo funcional; Caderno técnico; Componente; Atributos; Recuperar candidatos\n01–05 e 07: LLM; 06: GRAFO.\nLLM: interpretação e seleção.\nGrafo: expansão e recuperação.\nRedesenho da visão geral do artigo ENIAC · detalhes e limites nas próximas telas.\n```"
+        }
+      ]
+    },
+    {
+      "unit": "O0001",
+      "criterion": "O06",
+      "status": "PASS",
+      "reason": "Cinco decisões LLM, recuperação no grafo e seleção LLM correspondem ao código/§3. Feed alcança1–6, não7; expansão/união/corte são no backend, não nova chamada de LLM.",
+      "anchors": [
+        {
+          "unit": "O0001",
+          "quote": "```text\nConstrução do grafo\nDocumentação SINAPI → Extração e integração → Grafo SINAPI · GraphDB\nVinculação de serviços\nDescrição → Classe SINAPI → Grupo funcional → Caderno técnico → Componente → Atributos → Recuperar candidatos → Selecionar serviços → Serviços SINAPI\nOpções e contexto do grafo: Grafo SINAPI → Classe SINAPI; Grupo funcional; Caderno técnico; Componente; Atributos; Recuperar candidatos\n01–05 e 07: LLM; 06: GRAFO.\nLLM: interpretação e seleção.\nGrafo: expansão e recuperação.\nRedesenho da visão geral do artigo ENIAC · detalhes e limites nas próximas telas.\n```"
+        },
+        {
+          "ref": "ART"
+        },
+        {
+          "ref": "PIPE"
+        },
+        {
+          "ref": "ASK"
+        }
+      ]
+    },
+    {
+      "unit": "O0001",
+      "criterion": "O07",
+      "status": "PASS",
+      "reason": "Legenda indica redesenho da visão geral do artigo ENIAC, dos próprios autores; SVG nativo autoral, sem bitmap da figura e sem representar resultado inédito.",
+      "anchors": [
+        {
+          "unit": "O0001",
+          "quote": "```text\nConstrução do grafo\nDocumentação SINAPI → Extração e integração → Grafo SINAPI · GraphDB\nVinculação de serviços\nDescrição → Classe SINAPI → Grupo funcional → Caderno técnico → Componente → Atributos → Recuperar candidatos → Selecionar serviços → Serviços SINAPI\nOpções e contexto do grafo: Grafo SINAPI → Classe SINAPI; Grupo funcional; Caderno técnico; Componente; Atributos; Recuperar candidatos\n01–05 e 07: LLM; 06: GRAFO.\nLLM: interpretação e seleção.\nGrafo: expansão e recuperação.\nRedesenho da visão geral do artigo ENIAC · detalhes e limites nas próximas telas.\n```"
+        },
+        {
+          "ref": "ART"
+        },
+        {
+          "ref": "PIPE"
+        },
+        {
+          "ref": "ASK"
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P01",
+      "status": "PASS",
+      "reason": "Função dominante: orientar a leitura da Figura 16, passando pelas duas camadas e pelo contrato das setas.",
+      "anchors": [
+        {
+          "unit": "P0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições. Na linha inferior, o modelo interpreta a descrição em decisões sobre classe, grupo funcional, caderno, componente e atributos; as linhas tracejadas mostram as opções e o contexto fornecidos pelo grafo. A recuperação expande famílias para componentes originais e reúne, ordena e limita os candidatos; a desambiguação pede ao modelo que selecione serviços dessa lista. As setas contínuas indicam a sequência, não uma garantia de acerto: os próximos slides detalham as ramificações, a pontuação e a diferença entre instruir o modelo e verificar sua saída."
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P02",
+      "status": "PASS",
+      "reason": "Da construção deriva disponibilidade do grafo; depois vêm interpretação, recuperação e seleção. Não se conclui eficácia a partir dessa organização.",
+      "anchors": [
+        {
+          "unit": "P0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições. Na linha inferior, o modelo interpreta a descrição em decisões sobre classe, grupo funcional, caderno, componente e atributos; as linhas tracejadas mostram as opções e o contexto fornecidos pelo grafo. A recuperação expande famílias para componentes originais e reúne, ordena e limita os candidatos; a desambiguação pede ao modelo que selecione serviços dessa lista. As setas contínuas indicam a sequência, não uma garantia de acerto: os próximos slides detalham as ramificações, a pontuação e a diferença entre instruir o modelo e verificar sua saída."
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P03",
+      "status": "PASS",
+      "reason": "A preparação aparece antes da vinculação; contexto antes de candidatos; candidatos antes de seleção; limites encerram a explicação.",
+      "anchors": [
+        {
+          "unit": "P0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições. Na linha inferior, o modelo interpreta a descrição em decisões sobre classe, grupo funcional, caderno, componente e atributos; as linhas tracejadas mostram as opções e o contexto fornecidos pelo grafo. A recuperação expande famílias para componentes originais e reúne, ordena e limita os candidatos; a desambiguação pede ao modelo que selecione serviços dessa lista. As setas contínuas indicam a sequência, não uma garantia de acerto: os próximos slides detalham as ramificações, a pontuação e a diferença entre instruir o modelo e verificar sua saída."
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P04",
+      "status": "PASS",
+      "reason": "As duas camadas retomam a arquitetura10 para apresentar as sete etapas detalhadas; não repetem um resultado para simular evidência.",
+      "anchors": [
+        {
+          "unit": "P0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições. Na linha inferior, o modelo interpreta a descrição em decisões sobre classe, grupo funcional, caderno, componente e atributos; as linhas tracejadas mostram as opções e o contexto fornecidos pelo grafo. A recuperação expande famílias para componentes originais e reúne, ordena e limita os candidatos; a desambiguação pede ao modelo que selecione serviços dessa lista. As setas contínuas indicam a sequência, não uma garantia de acerto: os próximos slides detalham as ramificações, a pontuação e a diferença entre instruir o modelo e verificar sua saída."
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P05",
+      "status": "PASS",
+      "reason": "A figura faz a transição representação→método. Não inclui um resultado novo nem redefine a pergunta de pesquisa.",
+      "anchors": [
+        {
+          "unit": "P0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições. Na linha inferior, o modelo interpreta a descrição em decisões sobre classe, grupo funcional, caderno, componente e atributos; as linhas tracejadas mostram as opções e o contexto fornecidos pelo grafo. A recuperação expande famílias para componentes originais e reúne, ordena e limita os candidatos; a desambiguação pede ao modelo que selecione serviços dessa lista. As setas contínuas indicam a sequência, não uma garantia de acerto: os próximos slides detalham as ramificações, a pontuação e a diferença entre instruir o modelo e verificar sua saída."
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P06",
+      "status": "PASS",
+      "reason": "O limite de garantia permanece junto da descrição de seleção. A referência ao próprio artigo é explícita na figura, não uma citação emprestada de parágrafo anterior.",
+      "anchors": [
+        {
+          "unit": "P0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições. Na linha inferior, o modelo interpreta a descrição em decisões sobre classe, grupo funcional, caderno, componente e atributos; as linhas tracejadas mostram as opções e o contexto fornecidos pelo grafo. A recuperação expande famílias para componentes originais e reúne, ordena e limita os candidatos; a desambiguação pede ao modelo que selecione serviços dessa lista. As setas contínuas indicam a sequência, não uma garantia de acerto: os próximos slides detalham as ramificações, a pontuação e a diferença entre instruir o modelo e verificar sua saída."
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P07",
+      "status": "PASS",
+      "reason": "Permanece no mesmo universo de descrições e serviços do recorte; uma caixa de componente não vira serviço ou código.",
+      "anchors": [
+        {
+          "unit": "P0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições. Na linha inferior, o modelo interpreta a descrição em decisões sobre classe, grupo funcional, caderno, componente e atributos; as linhas tracejadas mostram as opções e o contexto fornecidos pelo grafo. A recuperação expande famílias para componentes originais e reúne, ordena e limita os candidatos; a desambiguação pede ao modelo que selecione serviços dessa lista. As setas contínuas indicam a sequência, não uma garantia de acerto: os próximos slides detalham as ramificações, a pontuação e a diferença entre instruir o modelo e verificar sua saída."
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F01",
+      "status": "PASS",
+      "reason": "Duas camadas concretas: documentação→extração/integração→grafo, seguido de uso desse grafo na vinculação; o depois é ordem de preparação, não nova execução. As proposições do trecho foram separadas no inventário de autoria; rótulo, método próprio e organização não são confundidos.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F02",
+      "status": "PASS",
+      "reason": "Duas camadas concretas: documentação→extração/integração→grafo, seguido de uso desse grafo na vinculação; o depois é ordem de preparação, não nova execução. O agente/objeto é recuperável: o modelo interpreta/seleciona, o grafo fornece contexto e a rotina recupera; nenhum desses papéis foi trocado.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F03",
+      "status": "PASS",
+      "reason": "Duas camadas concretas: documentação→extração/integração→grafo, seguido de uso desse grafo na vinculação; o depois é ordem de preparação, não nova execução. 'Fluxo completo' significa a sequência mostrada, não cobertura universal; 'opções', 'candidatos' e 'seleção' são estados distintos, não sinônimos de acerto.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F04",
+      "status": "PASS",
+      "reason": "Duas camadas concretas: documentação→extração/integração→grafo, seguido de uso desse grafo na vinculação; o depois é ordem de preparação, não nova execução. 'Esta visão', 'linha inferior', 'dessa lista' e 'próximos slides' apontam respectivamente ao objeto, à vinculação, aos candidatos e às telas 17–23.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F05",
+      "status": "PASS",
+      "reason": "Duas camadas concretas: documentação→extração/integração→grafo, seguido de uso desse grafo na vinculação; o depois é ordem de preparação, não nova execução. As duas camadas e o conjunto de cinco decisões são os desenhados; não se afirma sucesso de toda entrada nem que um ramo elimine todas as alternativas.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F06",
+      "status": "PASS",
+      "reason": "Duas camadas concretas: documentação→extração/integração→grafo, seguido de uso desse grafo na vinculação; o depois é ordem de preparação, não nova execução. Método próprio confrontado com a Figura 1/§3 do artigo e com montagem dos contextos, recuperação e prompt no código; o desenho não é prova de execução nova.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        },
+        {
+          "ref": "ART"
+        },
+        {
+          "ref": "PIPE"
+        },
+        {
+          "ref": "ASK"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F07",
+      "status": "NA",
+      "reason": "Duas camadas concretas: documentação→extração/integração→grafo, seguido de uso desse grafo na vinculação; o depois é ordem de preparação, não nova execução. Não atribui conceito teórico ou resultado a terceiro; não há citação externa a avaliar nesta unidade de descrição do próprio método.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F08",
+      "status": "NA",
+      "reason": "Duas camadas concretas: documentação→extração/integração→grafo, seguido de uso desse grafo na vinculação; o depois é ordem de preparação, não nova execução. Sequência operacional e função de cada etapa não são inferência de ganho causal ou prova de eficácia.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F09",
+      "status": "PASS",
+      "reason": "Duas camadas concretas: documentação→extração/integração→grafo, seguido de uso desse grafo na vinculação; o depois é ordem de preparação, não nova execução. A única contagem material é de duas camadas; índices 01–07 são ordinais do diagrama, não amostra, taxa ou medida experimental.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F10",
+      "status": "NA",
+      "reason": "Duas camadas concretas: documentação→extração/integração→grafo, seguido de uso desse grafo na vinculação; o depois é ordem de preparação, não nova execução. Não compara desempenho, superioridade ou equivalência entre estratégias.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F11",
+      "status": "NA",
+      "reason": "Duas camadas concretas: documentação→extração/integração→grafo, seguido de uso desse grafo na vinculação; o depois é ordem de preparação, não nova execução. Não apresenta estimativa, significância ou certeza sobre observações experimentais.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Duas camadas concretas: documentação→extração/integração→grafo, seguido de uso desse grafo na vinculação; o depois é ordem de preparação, não nova execução. SINAPI/serviço foram preparados nas telas 3–6; LLM é expandido na abertura; grafo, caderno, família e atributos nas 10–14. GraphDB identifica o armazenamento, não substitui a explicação das consultas nas telas 19–21.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F13",
+      "status": "PASS",
+      "reason": "Duas camadas concretas: documentação→extração/integração→grafo, seguido de uso desse grafo na vinculação; o depois é ordem de preparação, não nova execução. Os objetos de Engenharia Civil retomam serviços e documentação já ilustrados; não exige conhecer orçamento nem inferir uma posição de instalação.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F14",
+      "status": "PASS",
+      "reason": "Duas camadas concretas: documentação→extração/integração→grafo, seguido de uso desse grafo na vinculação; o depois é ordem de preparação, não nova execução. A ordem separa preparação, decisões, recuperação e seleção; cada coordenação conserva os agentes e suas condições.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F15",
+      "status": "PASS",
+      "reason": "Duas camadas concretas: documentação→extração/integração→grafo, seguido de uso desse grafo na vinculação; o depois é ordem de preparação, não nova execução. O artigo é dos autores da apresentação; a legenda declara o redesenho. A fala foi redigida em português para esta figura e não reproduz a redação inglesa.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "Duas camadas concretas: documentação→extração/integração→grafo, seguido de uso desse grafo na vinculação; o depois é ordem de preparação, não nova execução. A visão geral é acompanhada pelas remissões verificadas: entrada17, roteamento18, expansão19, atributos20, escore/união/corte21, recepção22 e exemplo23. O caso trabalhado é necessário e já está nessas telas; este resumo não cria outro exemplo sintético.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        },
+        {
+          "ref": "ART"
+        },
+        {
+          "ref": "PIPE"
+        },
+        {
+          "ref": "ASK"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F17",
+      "status": "PASS",
+      "reason": "Duas camadas concretas: documentação→extração/integração→grafo, seguido de uso desse grafo na vinculação; o depois é ordem de preparação, não nova execução. Os verbos descrevem o artefato do estudo, não uma nova execução, nem um mecanismo futuro já avaliado.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F18",
+      "status": "PASS",
+      "reason": "Duas camadas concretas: documentação→extração/integração→grafo, seguido de uso desse grafo na vinculação; o depois é ordem de preparação, não nova execução. Conferidos acentos em vinculação, descrição, opções, famílias e desambiguação; coordenações e regências mantêm o agente correto.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F19",
+      "status": "NA",
+      "reason": "Duas camadas concretas: documentação→extração/integração→grafo, seguido de uso desse grafo na vinculação; o depois é ordem de preparação, não nova execução. Não introduz uma métrica nem define um novo critério de sucesso; candidato e serviço selecionado não são chamados de acerto.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F20",
+      "status": "NA",
+      "reason": "Duas camadas concretas: documentação→extração/integração→grafo, seguido de uso desse grafo na vinculação; o depois é ordem de preparação, não nova execução. 'Não uma garantia de acerto' delimita o significado da seta e a fronteira de validação, sem alegar uma busca exaustiva de erros.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F21",
+      "status": "PASS",
+      "reason": "Duas camadas concretas: documentação→extração/integração→grafo, seguido de uso desse grafo na vinculação; o depois é ordem de preparação, não nova execução. Origem é método próprio/organização; não se pede citação fictícia para uma descrição do próprio artefato. A origem publicada da figura é explicitada e há apoio de artigo e código.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        },
+        {
+          "ref": "ART"
+        },
+        {
+          "ref": "PIPE"
+        },
+        {
+          "ref": "ASK"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F22",
+      "status": "NA",
+      "reason": "Duas camadas concretas: documentação→extração/integração→grafo, seguido de uso desse grafo na vinculação; o depois é ordem de preparação, não nova execução. Não há material de terceiros nesta unidade; artigo e código são fontes primárias do método dos autores.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F01",
+      "status": "PASS",
+      "reason": "A linha inferior contém cinco decisões interpretativas (classe, grupo, caderno, componente e atributos); o tracejado fornece contexto a essas cinco e à recuperação, não à seleção final. As proposições do trecho foram separadas no inventário de autoria; rótulo, método próprio e organização não são confundidos.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "Na linha inferior, o modelo interpreta a descrição em decisões sobre classe, grupo funcional, caderno, componente e atributos; as linhas tracejadas mostram as opções e o contexto fornecidos pelo grafo."
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F02",
+      "status": "PASS",
+      "reason": "A linha inferior contém cinco decisões interpretativas (classe, grupo, caderno, componente e atributos); o tracejado fornece contexto a essas cinco e à recuperação, não à seleção final. O agente/objeto é recuperável: o modelo interpreta/seleciona, o grafo fornece contexto e a rotina recupera; nenhum desses papéis foi trocado.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "Na linha inferior, o modelo interpreta a descrição em decisões sobre classe, grupo funcional, caderno, componente e atributos; as linhas tracejadas mostram as opções e o contexto fornecidos pelo grafo."
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F03",
+      "status": "PASS",
+      "reason": "A linha inferior contém cinco decisões interpretativas (classe, grupo, caderno, componente e atributos); o tracejado fornece contexto a essas cinco e à recuperação, não à seleção final. 'Fluxo completo' significa a sequência mostrada, não cobertura universal; 'opções', 'candidatos' e 'seleção' são estados distintos, não sinônimos de acerto.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "Na linha inferior, o modelo interpreta a descrição em decisões sobre classe, grupo funcional, caderno, componente e atributos; as linhas tracejadas mostram as opções e o contexto fornecidos pelo grafo."
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F04",
+      "status": "PASS",
+      "reason": "A linha inferior contém cinco decisões interpretativas (classe, grupo, caderno, componente e atributos); o tracejado fornece contexto a essas cinco e à recuperação, não à seleção final. 'Esta visão', 'linha inferior', 'dessa lista' e 'próximos slides' apontam respectivamente ao objeto, à vinculação, aos candidatos e às telas 17–23.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "Na linha inferior, o modelo interpreta a descrição em decisões sobre classe, grupo funcional, caderno, componente e atributos; as linhas tracejadas mostram as opções e o contexto fornecidos pelo grafo."
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F05",
+      "status": "PASS",
+      "reason": "A linha inferior contém cinco decisões interpretativas (classe, grupo, caderno, componente e atributos); o tracejado fornece contexto a essas cinco e à recuperação, não à seleção final. As duas camadas e o conjunto de cinco decisões são os desenhados; não se afirma sucesso de toda entrada nem que um ramo elimine todas as alternativas.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "Na linha inferior, o modelo interpreta a descrição em decisões sobre classe, grupo funcional, caderno, componente e atributos; as linhas tracejadas mostram as opções e o contexto fornecidos pelo grafo."
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F06",
+      "status": "PASS",
+      "reason": "A linha inferior contém cinco decisões interpretativas (classe, grupo, caderno, componente e atributos); o tracejado fornece contexto a essas cinco e à recuperação, não à seleção final. Método próprio confrontado com a Figura 1/§3 do artigo e com montagem dos contextos, recuperação e prompt no código; o desenho não é prova de execução nova.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "Na linha inferior, o modelo interpreta a descrição em decisões sobre classe, grupo funcional, caderno, componente e atributos; as linhas tracejadas mostram as opções e o contexto fornecidos pelo grafo."
+        },
+        {
+          "ref": "ART"
+        },
+        {
+          "ref": "PIPE"
+        },
+        {
+          "ref": "ASK"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F07",
+      "status": "NA",
+      "reason": "A linha inferior contém cinco decisões interpretativas (classe, grupo, caderno, componente e atributos); o tracejado fornece contexto a essas cinco e à recuperação, não à seleção final. Não atribui conceito teórico ou resultado a terceiro; não há citação externa a avaliar nesta unidade de descrição do próprio método.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "Na linha inferior, o modelo interpreta a descrição em decisões sobre classe, grupo funcional, caderno, componente e atributos; as linhas tracejadas mostram as opções e o contexto fornecidos pelo grafo."
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F08",
+      "status": "NA",
+      "reason": "A linha inferior contém cinco decisões interpretativas (classe, grupo, caderno, componente e atributos); o tracejado fornece contexto a essas cinco e à recuperação, não à seleção final. Sequência operacional e função de cada etapa não são inferência de ganho causal ou prova de eficácia.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "Na linha inferior, o modelo interpreta a descrição em decisões sobre classe, grupo funcional, caderno, componente e atributos; as linhas tracejadas mostram as opções e o contexto fornecidos pelo grafo."
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F09",
+      "status": "NA",
+      "reason": "A linha inferior contém cinco decisões interpretativas (classe, grupo, caderno, componente e atributos); o tracejado fornece contexto a essas cinco e à recuperação, não à seleção final. A única contagem material é de duas camadas; índices 01–07 são ordinais do diagrama, não amostra, taxa ou medida experimental.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "Na linha inferior, o modelo interpreta a descrição em decisões sobre classe, grupo funcional, caderno, componente e atributos; as linhas tracejadas mostram as opções e o contexto fornecidos pelo grafo."
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F10",
+      "status": "NA",
+      "reason": "A linha inferior contém cinco decisões interpretativas (classe, grupo, caderno, componente e atributos); o tracejado fornece contexto a essas cinco e à recuperação, não à seleção final. Não compara desempenho, superioridade ou equivalência entre estratégias.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "Na linha inferior, o modelo interpreta a descrição em decisões sobre classe, grupo funcional, caderno, componente e atributos; as linhas tracejadas mostram as opções e o contexto fornecidos pelo grafo."
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F11",
+      "status": "NA",
+      "reason": "A linha inferior contém cinco decisões interpretativas (classe, grupo, caderno, componente e atributos); o tracejado fornece contexto a essas cinco e à recuperação, não à seleção final. Não apresenta estimativa, significância ou certeza sobre observações experimentais.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "Na linha inferior, o modelo interpreta a descrição em decisões sobre classe, grupo funcional, caderno, componente e atributos; as linhas tracejadas mostram as opções e o contexto fornecidos pelo grafo."
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "A linha inferior contém cinco decisões interpretativas (classe, grupo, caderno, componente e atributos); o tracejado fornece contexto a essas cinco e à recuperação, não à seleção final. SINAPI/serviço foram preparados nas telas 3–6; LLM é expandido na abertura; grafo, caderno, família e atributos nas 10–14. GraphDB identifica o armazenamento, não substitui a explicação das consultas nas telas 19–21.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "Na linha inferior, o modelo interpreta a descrição em decisões sobre classe, grupo funcional, caderno, componente e atributos; as linhas tracejadas mostram as opções e o contexto fornecidos pelo grafo."
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F13",
+      "status": "PASS",
+      "reason": "A linha inferior contém cinco decisões interpretativas (classe, grupo, caderno, componente e atributos); o tracejado fornece contexto a essas cinco e à recuperação, não à seleção final. Os objetos de Engenharia Civil retomam serviços e documentação já ilustrados; não exige conhecer orçamento nem inferir uma posição de instalação.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "Na linha inferior, o modelo interpreta a descrição em decisões sobre classe, grupo funcional, caderno, componente e atributos; as linhas tracejadas mostram as opções e o contexto fornecidos pelo grafo."
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F14",
+      "status": "PASS",
+      "reason": "A linha inferior contém cinco decisões interpretativas (classe, grupo, caderno, componente e atributos); o tracejado fornece contexto a essas cinco e à recuperação, não à seleção final. A ordem separa preparação, decisões, recuperação e seleção; cada coordenação conserva os agentes e suas condições.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "Na linha inferior, o modelo interpreta a descrição em decisões sobre classe, grupo funcional, caderno, componente e atributos; as linhas tracejadas mostram as opções e o contexto fornecidos pelo grafo."
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F15",
+      "status": "PASS",
+      "reason": "A linha inferior contém cinco decisões interpretativas (classe, grupo, caderno, componente e atributos); o tracejado fornece contexto a essas cinco e à recuperação, não à seleção final. O artigo é dos autores da apresentação; a legenda declara o redesenho. A fala foi redigida em português para esta figura e não reproduz a redação inglesa.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "Na linha inferior, o modelo interpreta a descrição em decisões sobre classe, grupo funcional, caderno, componente e atributos; as linhas tracejadas mostram as opções e o contexto fornecidos pelo grafo."
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "A linha inferior contém cinco decisões interpretativas (classe, grupo, caderno, componente e atributos); o tracejado fornece contexto a essas cinco e à recuperação, não à seleção final. A visão geral é acompanhada pelas remissões verificadas: entrada17, roteamento18, expansão19, atributos20, escore/união/corte21, recepção22 e exemplo23. O caso trabalhado é necessário e já está nessas telas; este resumo não cria outro exemplo sintético.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "Na linha inferior, o modelo interpreta a descrição em decisões sobre classe, grupo funcional, caderno, componente e atributos; as linhas tracejadas mostram as opções e o contexto fornecidos pelo grafo."
+        },
+        {
+          "ref": "ART"
+        },
+        {
+          "ref": "PIPE"
+        },
+        {
+          "ref": "ASK"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F17",
+      "status": "PASS",
+      "reason": "A linha inferior contém cinco decisões interpretativas (classe, grupo, caderno, componente e atributos); o tracejado fornece contexto a essas cinco e à recuperação, não à seleção final. Os verbos descrevem o artefato do estudo, não uma nova execução, nem um mecanismo futuro já avaliado.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "Na linha inferior, o modelo interpreta a descrição em decisões sobre classe, grupo funcional, caderno, componente e atributos; as linhas tracejadas mostram as opções e o contexto fornecidos pelo grafo."
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F18",
+      "status": "PASS",
+      "reason": "A linha inferior contém cinco decisões interpretativas (classe, grupo, caderno, componente e atributos); o tracejado fornece contexto a essas cinco e à recuperação, não à seleção final. Conferidos acentos em vinculação, descrição, opções, famílias e desambiguação; coordenações e regências mantêm o agente correto.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "Na linha inferior, o modelo interpreta a descrição em decisões sobre classe, grupo funcional, caderno, componente e atributos; as linhas tracejadas mostram as opções e o contexto fornecidos pelo grafo."
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F19",
+      "status": "NA",
+      "reason": "A linha inferior contém cinco decisões interpretativas (classe, grupo, caderno, componente e atributos); o tracejado fornece contexto a essas cinco e à recuperação, não à seleção final. Não introduz uma métrica nem define um novo critério de sucesso; candidato e serviço selecionado não são chamados de acerto.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "Na linha inferior, o modelo interpreta a descrição em decisões sobre classe, grupo funcional, caderno, componente e atributos; as linhas tracejadas mostram as opções e o contexto fornecidos pelo grafo."
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F20",
+      "status": "NA",
+      "reason": "A linha inferior contém cinco decisões interpretativas (classe, grupo, caderno, componente e atributos); o tracejado fornece contexto a essas cinco e à recuperação, não à seleção final. 'Não uma garantia de acerto' delimita o significado da seta e a fronteira de validação, sem alegar uma busca exaustiva de erros.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "Na linha inferior, o modelo interpreta a descrição em decisões sobre classe, grupo funcional, caderno, componente e atributos; as linhas tracejadas mostram as opções e o contexto fornecidos pelo grafo."
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F21",
+      "status": "PASS",
+      "reason": "A linha inferior contém cinco decisões interpretativas (classe, grupo, caderno, componente e atributos); o tracejado fornece contexto a essas cinco e à recuperação, não à seleção final. Origem é método próprio/organização; não se pede citação fictícia para uma descrição do próprio artefato. A origem publicada da figura é explicitada e há apoio de artigo e código.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "Na linha inferior, o modelo interpreta a descrição em decisões sobre classe, grupo funcional, caderno, componente e atributos; as linhas tracejadas mostram as opções e o contexto fornecidos pelo grafo."
+        },
+        {
+          "ref": "ART"
+        },
+        {
+          "ref": "PIPE"
+        },
+        {
+          "ref": "ASK"
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "criterion": "F22",
+      "status": "NA",
+      "reason": "A linha inferior contém cinco decisões interpretativas (classe, grupo, caderno, componente e atributos); o tracejado fornece contexto a essas cinco e à recuperação, não à seleção final. Não há material de terceiros nesta unidade; artigo e código são fontes primárias do método dos autores.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "Na linha inferior, o modelo interpreta a descrição em decisões sobre classe, grupo funcional, caderno, componente e atributos; as linhas tracejadas mostram as opções e o contexto fornecidos pelo grafo."
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F01",
+      "status": "PASS",
+      "reason": "A expansão normalizado→originais e a união/ordenação/corte aparecem em _retrieve_class_component_branches; a desambiguação pede seleção na lista, sem converter pedido em validação. As proposições do trecho foram separadas no inventário de autoria; rótulo, método próprio e organização não são confundidos.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "A recuperação expande famílias para componentes originais e reúne, ordena e limita os candidatos; a desambiguação pede ao modelo que selecione serviços dessa lista."
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F02",
+      "status": "PASS",
+      "reason": "A expansão normalizado→originais e a união/ordenação/corte aparecem em _retrieve_class_component_branches; a desambiguação pede seleção na lista, sem converter pedido em validação. O agente/objeto é recuperável: o modelo interpreta/seleciona, o grafo fornece contexto e a rotina recupera; nenhum desses papéis foi trocado.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "A recuperação expande famílias para componentes originais e reúne, ordena e limita os candidatos; a desambiguação pede ao modelo que selecione serviços dessa lista."
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F03",
+      "status": "PASS",
+      "reason": "A expansão normalizado→originais e a união/ordenação/corte aparecem em _retrieve_class_component_branches; a desambiguação pede seleção na lista, sem converter pedido em validação. 'Fluxo completo' significa a sequência mostrada, não cobertura universal; 'opções', 'candidatos' e 'seleção' são estados distintos, não sinônimos de acerto.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "A recuperação expande famílias para componentes originais e reúne, ordena e limita os candidatos; a desambiguação pede ao modelo que selecione serviços dessa lista."
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F04",
+      "status": "PASS",
+      "reason": "A expansão normalizado→originais e a união/ordenação/corte aparecem em _retrieve_class_component_branches; a desambiguação pede seleção na lista, sem converter pedido em validação. 'Esta visão', 'linha inferior', 'dessa lista' e 'próximos slides' apontam respectivamente ao objeto, à vinculação, aos candidatos e às telas 17–23.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "A recuperação expande famílias para componentes originais e reúne, ordena e limita os candidatos; a desambiguação pede ao modelo que selecione serviços dessa lista."
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F05",
+      "status": "PASS",
+      "reason": "A expansão normalizado→originais e a união/ordenação/corte aparecem em _retrieve_class_component_branches; a desambiguação pede seleção na lista, sem converter pedido em validação. As duas camadas e o conjunto de cinco decisões são os desenhados; não se afirma sucesso de toda entrada nem que um ramo elimine todas as alternativas.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "A recuperação expande famílias para componentes originais e reúne, ordena e limita os candidatos; a desambiguação pede ao modelo que selecione serviços dessa lista."
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F06",
+      "status": "PASS",
+      "reason": "A expansão normalizado→originais e a união/ordenação/corte aparecem em _retrieve_class_component_branches; a desambiguação pede seleção na lista, sem converter pedido em validação. Método próprio confrontado com a Figura 1/§3 do artigo e com montagem dos contextos, recuperação e prompt no código; o desenho não é prova de execução nova.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "A recuperação expande famílias para componentes originais e reúne, ordena e limita os candidatos; a desambiguação pede ao modelo que selecione serviços dessa lista."
+        },
+        {
+          "ref": "ART"
+        },
+        {
+          "ref": "PIPE"
+        },
+        {
+          "ref": "ASK"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F07",
+      "status": "NA",
+      "reason": "A expansão normalizado→originais e a união/ordenação/corte aparecem em _retrieve_class_component_branches; a desambiguação pede seleção na lista, sem converter pedido em validação. Não atribui conceito teórico ou resultado a terceiro; não há citação externa a avaliar nesta unidade de descrição do próprio método.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "A recuperação expande famílias para componentes originais e reúne, ordena e limita os candidatos; a desambiguação pede ao modelo que selecione serviços dessa lista."
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F08",
+      "status": "NA",
+      "reason": "A expansão normalizado→originais e a união/ordenação/corte aparecem em _retrieve_class_component_branches; a desambiguação pede seleção na lista, sem converter pedido em validação. Sequência operacional e função de cada etapa não são inferência de ganho causal ou prova de eficácia.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "A recuperação expande famílias para componentes originais e reúne, ordena e limita os candidatos; a desambiguação pede ao modelo que selecione serviços dessa lista."
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F09",
+      "status": "NA",
+      "reason": "A expansão normalizado→originais e a união/ordenação/corte aparecem em _retrieve_class_component_branches; a desambiguação pede seleção na lista, sem converter pedido em validação. A única contagem material é de duas camadas; índices 01–07 são ordinais do diagrama, não amostra, taxa ou medida experimental.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "A recuperação expande famílias para componentes originais e reúne, ordena e limita os candidatos; a desambiguação pede ao modelo que selecione serviços dessa lista."
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F10",
+      "status": "NA",
+      "reason": "A expansão normalizado→originais e a união/ordenação/corte aparecem em _retrieve_class_component_branches; a desambiguação pede seleção na lista, sem converter pedido em validação. Não compara desempenho, superioridade ou equivalência entre estratégias.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "A recuperação expande famílias para componentes originais e reúne, ordena e limita os candidatos; a desambiguação pede ao modelo que selecione serviços dessa lista."
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F11",
+      "status": "NA",
+      "reason": "A expansão normalizado→originais e a união/ordenação/corte aparecem em _retrieve_class_component_branches; a desambiguação pede seleção na lista, sem converter pedido em validação. Não apresenta estimativa, significância ou certeza sobre observações experimentais.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "A recuperação expande famílias para componentes originais e reúne, ordena e limita os candidatos; a desambiguação pede ao modelo que selecione serviços dessa lista."
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "A expansão normalizado→originais e a união/ordenação/corte aparecem em _retrieve_class_component_branches; a desambiguação pede seleção na lista, sem converter pedido em validação. SINAPI/serviço foram preparados nas telas 3–6; LLM é expandido na abertura; grafo, caderno, família e atributos nas 10–14. GraphDB identifica o armazenamento, não substitui a explicação das consultas nas telas 19–21.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "A recuperação expande famílias para componentes originais e reúne, ordena e limita os candidatos; a desambiguação pede ao modelo que selecione serviços dessa lista."
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F13",
+      "status": "PASS",
+      "reason": "A expansão normalizado→originais e a união/ordenação/corte aparecem em _retrieve_class_component_branches; a desambiguação pede seleção na lista, sem converter pedido em validação. Os objetos de Engenharia Civil retomam serviços e documentação já ilustrados; não exige conhecer orçamento nem inferir uma posição de instalação.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "A recuperação expande famílias para componentes originais e reúne, ordena e limita os candidatos; a desambiguação pede ao modelo que selecione serviços dessa lista."
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F14",
+      "status": "PASS",
+      "reason": "A expansão normalizado→originais e a união/ordenação/corte aparecem em _retrieve_class_component_branches; a desambiguação pede seleção na lista, sem converter pedido em validação. A ordem separa preparação, decisões, recuperação e seleção; cada coordenação conserva os agentes e suas condições.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "A recuperação expande famílias para componentes originais e reúne, ordena e limita os candidatos; a desambiguação pede ao modelo que selecione serviços dessa lista."
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F15",
+      "status": "PASS",
+      "reason": "A expansão normalizado→originais e a união/ordenação/corte aparecem em _retrieve_class_component_branches; a desambiguação pede seleção na lista, sem converter pedido em validação. O artigo é dos autores da apresentação; a legenda declara o redesenho. A fala foi redigida em português para esta figura e não reproduz a redação inglesa.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "A recuperação expande famílias para componentes originais e reúne, ordena e limita os candidatos; a desambiguação pede ao modelo que selecione serviços dessa lista."
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "A expansão normalizado→originais e a união/ordenação/corte aparecem em _retrieve_class_component_branches; a desambiguação pede seleção na lista, sem converter pedido em validação. A visão geral é acompanhada pelas remissões verificadas: entrada17, roteamento18, expansão19, atributos20, escore/união/corte21, recepção22 e exemplo23. O caso trabalhado é necessário e já está nessas telas; este resumo não cria outro exemplo sintético.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "A recuperação expande famílias para componentes originais e reúne, ordena e limita os candidatos; a desambiguação pede ao modelo que selecione serviços dessa lista."
+        },
+        {
+          "ref": "ART"
+        },
+        {
+          "ref": "PIPE"
+        },
+        {
+          "ref": "ASK"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F17",
+      "status": "PASS",
+      "reason": "A expansão normalizado→originais e a união/ordenação/corte aparecem em _retrieve_class_component_branches; a desambiguação pede seleção na lista, sem converter pedido em validação. Os verbos descrevem o artefato do estudo, não uma nova execução, nem um mecanismo futuro já avaliado.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "A recuperação expande famílias para componentes originais e reúne, ordena e limita os candidatos; a desambiguação pede ao modelo que selecione serviços dessa lista."
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F18",
+      "status": "PASS",
+      "reason": "A expansão normalizado→originais e a união/ordenação/corte aparecem em _retrieve_class_component_branches; a desambiguação pede seleção na lista, sem converter pedido em validação. Conferidos acentos em vinculação, descrição, opções, famílias e desambiguação; coordenações e regências mantêm o agente correto.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "A recuperação expande famílias para componentes originais e reúne, ordena e limita os candidatos; a desambiguação pede ao modelo que selecione serviços dessa lista."
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F19",
+      "status": "NA",
+      "reason": "A expansão normalizado→originais e a união/ordenação/corte aparecem em _retrieve_class_component_branches; a desambiguação pede seleção na lista, sem converter pedido em validação. Não introduz uma métrica nem define um novo critério de sucesso; candidato e serviço selecionado não são chamados de acerto.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "A recuperação expande famílias para componentes originais e reúne, ordena e limita os candidatos; a desambiguação pede ao modelo que selecione serviços dessa lista."
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F20",
+      "status": "NA",
+      "reason": "A expansão normalizado→originais e a união/ordenação/corte aparecem em _retrieve_class_component_branches; a desambiguação pede seleção na lista, sem converter pedido em validação. 'Não uma garantia de acerto' delimita o significado da seta e a fronteira de validação, sem alegar uma busca exaustiva de erros.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "A recuperação expande famílias para componentes originais e reúne, ordena e limita os candidatos; a desambiguação pede ao modelo que selecione serviços dessa lista."
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F21",
+      "status": "PASS",
+      "reason": "A expansão normalizado→originais e a união/ordenação/corte aparecem em _retrieve_class_component_branches; a desambiguação pede seleção na lista, sem converter pedido em validação. Origem é método próprio/organização; não se pede citação fictícia para uma descrição do próprio artefato. A origem publicada da figura é explicitada e há apoio de artigo e código.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "A recuperação expande famílias para componentes originais e reúne, ordena e limita os candidatos; a desambiguação pede ao modelo que selecione serviços dessa lista."
+        },
+        {
+          "ref": "ART"
+        },
+        {
+          "ref": "PIPE"
+        },
+        {
+          "ref": "ASK"
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "criterion": "F22",
+      "status": "NA",
+      "reason": "A expansão normalizado→originais e a união/ordenação/corte aparecem em _retrieve_class_component_branches; a desambiguação pede seleção na lista, sem converter pedido em validação. Não há material de terceiros nesta unidade; artigo e código são fontes primárias do método dos autores.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "A recuperação expande famílias para componentes originais e reúne, ordena e limita os candidatos; a desambiguação pede ao modelo que selecione serviços dessa lista."
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F01",
+      "status": "PASS",
+      "reason": "A seta contínua codifica sequência; a negação de garantia é sustentada pela ausência de teste de pertencimento na proposta e pelos limites explícitos nas telas 18–22. As proposições do trecho foram separadas no inventário de autoria; rótulo, método próprio e organização não são confundidos.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "As setas contínuas indicam a sequência, não uma garantia de acerto: os próximos slides detalham as ramificações, a pontuação e a diferença entre instruir o modelo e verificar sua saída."
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F02",
+      "status": "PASS",
+      "reason": "A seta contínua codifica sequência; a negação de garantia é sustentada pela ausência de teste de pertencimento na proposta e pelos limites explícitos nas telas 18–22. O agente/objeto é recuperável: o modelo interpreta/seleciona, o grafo fornece contexto e a rotina recupera; nenhum desses papéis foi trocado.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "As setas contínuas indicam a sequência, não uma garantia de acerto: os próximos slides detalham as ramificações, a pontuação e a diferença entre instruir o modelo e verificar sua saída."
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F03",
+      "status": "PASS",
+      "reason": "A seta contínua codifica sequência; a negação de garantia é sustentada pela ausência de teste de pertencimento na proposta e pelos limites explícitos nas telas 18–22. 'Fluxo completo' significa a sequência mostrada, não cobertura universal; 'opções', 'candidatos' e 'seleção' são estados distintos, não sinônimos de acerto.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "As setas contínuas indicam a sequência, não uma garantia de acerto: os próximos slides detalham as ramificações, a pontuação e a diferença entre instruir o modelo e verificar sua saída."
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F04",
+      "status": "PASS",
+      "reason": "A seta contínua codifica sequência; a negação de garantia é sustentada pela ausência de teste de pertencimento na proposta e pelos limites explícitos nas telas 18–22. 'Esta visão', 'linha inferior', 'dessa lista' e 'próximos slides' apontam respectivamente ao objeto, à vinculação, aos candidatos e às telas 17–23.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "As setas contínuas indicam a sequência, não uma garantia de acerto: os próximos slides detalham as ramificações, a pontuação e a diferença entre instruir o modelo e verificar sua saída."
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F05",
+      "status": "PASS",
+      "reason": "A seta contínua codifica sequência; a negação de garantia é sustentada pela ausência de teste de pertencimento na proposta e pelos limites explícitos nas telas 18–22. As duas camadas e o conjunto de cinco decisões são os desenhados; não se afirma sucesso de toda entrada nem que um ramo elimine todas as alternativas.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "As setas contínuas indicam a sequência, não uma garantia de acerto: os próximos slides detalham as ramificações, a pontuação e a diferença entre instruir o modelo e verificar sua saída."
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F06",
+      "status": "PASS",
+      "reason": "A seta contínua codifica sequência; a negação de garantia é sustentada pela ausência de teste de pertencimento na proposta e pelos limites explícitos nas telas 18–22. Método próprio confrontado com a Figura 1/§3 do artigo e com montagem dos contextos, recuperação e prompt no código; o desenho não é prova de execução nova.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "As setas contínuas indicam a sequência, não uma garantia de acerto: os próximos slides detalham as ramificações, a pontuação e a diferença entre instruir o modelo e verificar sua saída."
+        },
+        {
+          "ref": "ART"
+        },
+        {
+          "ref": "PIPE"
+        },
+        {
+          "ref": "ASK"
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F07",
+      "status": "NA",
+      "reason": "A seta contínua codifica sequência; a negação de garantia é sustentada pela ausência de teste de pertencimento na proposta e pelos limites explícitos nas telas 18–22. Não atribui conceito teórico ou resultado a terceiro; não há citação externa a avaliar nesta unidade de descrição do próprio método.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "As setas contínuas indicam a sequência, não uma garantia de acerto: os próximos slides detalham as ramificações, a pontuação e a diferença entre instruir o modelo e verificar sua saída."
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F08",
+      "status": "NA",
+      "reason": "A seta contínua codifica sequência; a negação de garantia é sustentada pela ausência de teste de pertencimento na proposta e pelos limites explícitos nas telas 18–22. Sequência operacional e função de cada etapa não são inferência de ganho causal ou prova de eficácia.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "As setas contínuas indicam a sequência, não uma garantia de acerto: os próximos slides detalham as ramificações, a pontuação e a diferença entre instruir o modelo e verificar sua saída."
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F09",
+      "status": "NA",
+      "reason": "A seta contínua codifica sequência; a negação de garantia é sustentada pela ausência de teste de pertencimento na proposta e pelos limites explícitos nas telas 18–22. A única contagem material é de duas camadas; índices 01–07 são ordinais do diagrama, não amostra, taxa ou medida experimental.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "As setas contínuas indicam a sequência, não uma garantia de acerto: os próximos slides detalham as ramificações, a pontuação e a diferença entre instruir o modelo e verificar sua saída."
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F10",
+      "status": "NA",
+      "reason": "A seta contínua codifica sequência; a negação de garantia é sustentada pela ausência de teste de pertencimento na proposta e pelos limites explícitos nas telas 18–22. Não compara desempenho, superioridade ou equivalência entre estratégias.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "As setas contínuas indicam a sequência, não uma garantia de acerto: os próximos slides detalham as ramificações, a pontuação e a diferença entre instruir o modelo e verificar sua saída."
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F11",
+      "status": "NA",
+      "reason": "A seta contínua codifica sequência; a negação de garantia é sustentada pela ausência de teste de pertencimento na proposta e pelos limites explícitos nas telas 18–22. Não apresenta estimativa, significância ou certeza sobre observações experimentais.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "As setas contínuas indicam a sequência, não uma garantia de acerto: os próximos slides detalham as ramificações, a pontuação e a diferença entre instruir o modelo e verificar sua saída."
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "A seta contínua codifica sequência; a negação de garantia é sustentada pela ausência de teste de pertencimento na proposta e pelos limites explícitos nas telas 18–22. SINAPI/serviço foram preparados nas telas 3–6; LLM é expandido na abertura; grafo, caderno, família e atributos nas 10–14. GraphDB identifica o armazenamento, não substitui a explicação das consultas nas telas 19–21.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "As setas contínuas indicam a sequência, não uma garantia de acerto: os próximos slides detalham as ramificações, a pontuação e a diferença entre instruir o modelo e verificar sua saída."
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F13",
+      "status": "PASS",
+      "reason": "A seta contínua codifica sequência; a negação de garantia é sustentada pela ausência de teste de pertencimento na proposta e pelos limites explícitos nas telas 18–22. Os objetos de Engenharia Civil retomam serviços e documentação já ilustrados; não exige conhecer orçamento nem inferir uma posição de instalação.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "As setas contínuas indicam a sequência, não uma garantia de acerto: os próximos slides detalham as ramificações, a pontuação e a diferença entre instruir o modelo e verificar sua saída."
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F14",
+      "status": "PASS",
+      "reason": "A seta contínua codifica sequência; a negação de garantia é sustentada pela ausência de teste de pertencimento na proposta e pelos limites explícitos nas telas 18–22. A ordem separa preparação, decisões, recuperação e seleção; cada coordenação conserva os agentes e suas condições.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "As setas contínuas indicam a sequência, não uma garantia de acerto: os próximos slides detalham as ramificações, a pontuação e a diferença entre instruir o modelo e verificar sua saída."
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F15",
+      "status": "PASS",
+      "reason": "A seta contínua codifica sequência; a negação de garantia é sustentada pela ausência de teste de pertencimento na proposta e pelos limites explícitos nas telas 18–22. O artigo é dos autores da apresentação; a legenda declara o redesenho. A fala foi redigida em português para esta figura e não reproduz a redação inglesa.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "As setas contínuas indicam a sequência, não uma garantia de acerto: os próximos slides detalham as ramificações, a pontuação e a diferença entre instruir o modelo e verificar sua saída."
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F16",
+      "status": "PASS",
+      "reason": "A seta contínua codifica sequência; a negação de garantia é sustentada pela ausência de teste de pertencimento na proposta e pelos limites explícitos nas telas 18–22. A visão geral é acompanhada pelas remissões verificadas: entrada17, roteamento18, expansão19, atributos20, escore/união/corte21, recepção22 e exemplo23. O caso trabalhado é necessário e já está nessas telas; este resumo não cria outro exemplo sintético.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "As setas contínuas indicam a sequência, não uma garantia de acerto: os próximos slides detalham as ramificações, a pontuação e a diferença entre instruir o modelo e verificar sua saída."
+        },
+        {
+          "ref": "ART"
+        },
+        {
+          "ref": "PIPE"
+        },
+        {
+          "ref": "ASK"
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F17",
+      "status": "PASS",
+      "reason": "A seta contínua codifica sequência; a negação de garantia é sustentada pela ausência de teste de pertencimento na proposta e pelos limites explícitos nas telas 18–22. Os verbos descrevem o artefato do estudo, não uma nova execução, nem um mecanismo futuro já avaliado.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "As setas contínuas indicam a sequência, não uma garantia de acerto: os próximos slides detalham as ramificações, a pontuação e a diferença entre instruir o modelo e verificar sua saída."
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F18",
+      "status": "PASS",
+      "reason": "A seta contínua codifica sequência; a negação de garantia é sustentada pela ausência de teste de pertencimento na proposta e pelos limites explícitos nas telas 18–22. Conferidos acentos em vinculação, descrição, opções, famílias e desambiguação; coordenações e regências mantêm o agente correto.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "As setas contínuas indicam a sequência, não uma garantia de acerto: os próximos slides detalham as ramificações, a pontuação e a diferença entre instruir o modelo e verificar sua saída."
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F19",
+      "status": "NA",
+      "reason": "A seta contínua codifica sequência; a negação de garantia é sustentada pela ausência de teste de pertencimento na proposta e pelos limites explícitos nas telas 18–22. Não introduz uma métrica nem define um novo critério de sucesso; candidato e serviço selecionado não são chamados de acerto.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "As setas contínuas indicam a sequência, não uma garantia de acerto: os próximos slides detalham as ramificações, a pontuação e a diferença entre instruir o modelo e verificar sua saída."
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F20",
+      "status": "PASS",
+      "reason": "A seta contínua codifica sequência; a negação de garantia é sustentada pela ausência de teste de pertencimento na proposta e pelos limites explícitos nas telas 18–22. 'Não uma garantia de acerto' delimita o significado da seta e a fronteira de validação, sem alegar uma busca exaustiva de erros.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "As setas contínuas indicam a sequência, não uma garantia de acerto: os próximos slides detalham as ramificações, a pontuação e a diferença entre instruir o modelo e verificar sua saída."
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F21",
+      "status": "PASS",
+      "reason": "A seta contínua codifica sequência; a negação de garantia é sustentada pela ausência de teste de pertencimento na proposta e pelos limites explícitos nas telas 18–22. Origem é método próprio/organização; não se pede citação fictícia para uma descrição do próprio artefato. A origem publicada da figura é explicitada e há apoio de artigo e código.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "As setas contínuas indicam a sequência, não uma garantia de acerto: os próximos slides detalham as ramificações, a pontuação e a diferença entre instruir o modelo e verificar sua saída."
+        },
+        {
+          "ref": "ART"
+        },
+        {
+          "ref": "PIPE"
+        },
+        {
+          "ref": "ASK"
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "criterion": "F22",
+      "status": "NA",
+      "reason": "A seta contínua codifica sequência; a negação de garantia é sustentada pela ausência de teste de pertencimento na proposta e pelos limites explícitos nas telas 18–22. Não há material de terceiros nesta unidade; artigo e código são fontes primárias do método dos autores.",
+      "anchors": [
+        {
+          "unit": "F0004",
+          "quote": "As setas contínuas indicam a sequência, não uma garantia de acerto: os próximos slides detalham as ramificações, a pontuação e a diferença entre instruir o modelo e verificar sua saída."
+        }
+      ]
+    },
+    {
+      "unit": "T0001",
+      "criterion": "T01",
+      "status": "PASS",
+      "reason": "Visão das duas camadas→especificação da camada inferior: retoma o grafo e discrimina as cinco decisões sem nova premissa. Relação identificada pelos dois lados.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        },
+        {
+          "unit": "F0002",
+          "quote": "Na linha inferior, o modelo interpreta a descrição em decisões sobre classe, grupo funcional, caderno, componente e atributos; as linhas tracejadas mostram as opções e o contexto fornecidos pelo grafo."
+        }
+      ]
+    },
+    {
+      "unit": "T0001",
+      "criterion": "T02",
+      "status": "PASS",
+      "reason": "Visão das duas camadas→especificação da camada inferior: retoma o grafo e discrimina as cinco decisões sem nova premissa. Sem conectivo causal indevido; o avanço é operacional.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        },
+        {
+          "unit": "F0002",
+          "quote": "Na linha inferior, o modelo interpreta a descrição em decisões sobre classe, grupo funcional, caderno, componente e atributos; as linhas tracejadas mostram as opções e o contexto fornecidos pelo grafo."
+        }
+      ]
+    },
+    {
+      "unit": "T0001",
+      "criterion": "T03",
+      "status": "PASS",
+      "reason": "Visão das duas camadas→especificação da camada inferior: retoma o grafo e discrimina as cinco decisões sem nova premissa. Modelo/grafo/candidatos preservam seus referentes.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        },
+        {
+          "unit": "F0002",
+          "quote": "Na linha inferior, o modelo interpreta a descrição em decisões sobre classe, grupo funcional, caderno, componente e atributos; as linhas tracejadas mostram as opções e o contexto fornecidos pelo grafo."
+        }
+      ]
+    },
+    {
+      "unit": "T0001",
+      "criterion": "T04",
+      "status": "PASS",
+      "reason": "Visão das duas camadas→especificação da camada inferior: retoma o grafo e discrimina as cinco decisões sem nova premissa. Não se transforma pedido em garantia nem síntese em resultado.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        },
+        {
+          "unit": "F0002",
+          "quote": "Na linha inferior, o modelo interpreta a descrição em decisões sobre classe, grupo funcional, caderno, componente e atributos; as linhas tracejadas mostram as opções e o contexto fornecidos pelo grafo."
+        }
+      ]
+    },
+    {
+      "unit": "T0001",
+      "criterion": "T05",
+      "status": "PASS",
+      "reason": "Visão das duas camadas→especificação da camada inferior: retoma o grafo e discrimina as cinco decisões sem nova premissa. A transição acrescenta a etapa seguinte ou seu limite, sem repetir desempenho.",
+      "anchors": [
+        {
+          "unit": "F0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        },
+        {
+          "unit": "F0002",
+          "quote": "Na linha inferior, o modelo interpreta a descrição em decisões sobre classe, grupo funcional, caderno, componente e atributos; as linhas tracejadas mostram as opções e o contexto fornecidos pelo grafo."
+        }
+      ]
+    },
+    {
+      "unit": "T0002",
+      "criterion": "T01",
+      "status": "PASS",
+      "reason": "Decisões/atributos→recuperação/seleção: avança do contexto interpretado à lista candidata e desta ao pedido final, sem atribuir validação total. Relação identificada pelos dois lados.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "Na linha inferior, o modelo interpreta a descrição em decisões sobre classe, grupo funcional, caderno, componente e atributos; as linhas tracejadas mostram as opções e o contexto fornecidos pelo grafo."
+        },
+        {
+          "unit": "F0003",
+          "quote": "A recuperação expande famílias para componentes originais e reúne, ordena e limita os candidatos; a desambiguação pede ao modelo que selecione serviços dessa lista."
+        }
+      ]
+    },
+    {
+      "unit": "T0002",
+      "criterion": "T02",
+      "status": "PASS",
+      "reason": "Decisões/atributos→recuperação/seleção: avança do contexto interpretado à lista candidata e desta ao pedido final, sem atribuir validação total. Sem conectivo causal indevido; o avanço é operacional.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "Na linha inferior, o modelo interpreta a descrição em decisões sobre classe, grupo funcional, caderno, componente e atributos; as linhas tracejadas mostram as opções e o contexto fornecidos pelo grafo."
+        },
+        {
+          "unit": "F0003",
+          "quote": "A recuperação expande famílias para componentes originais e reúne, ordena e limita os candidatos; a desambiguação pede ao modelo que selecione serviços dessa lista."
+        }
+      ]
+    },
+    {
+      "unit": "T0002",
+      "criterion": "T03",
+      "status": "PASS",
+      "reason": "Decisões/atributos→recuperação/seleção: avança do contexto interpretado à lista candidata e desta ao pedido final, sem atribuir validação total. Modelo/grafo/candidatos preservam seus referentes.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "Na linha inferior, o modelo interpreta a descrição em decisões sobre classe, grupo funcional, caderno, componente e atributos; as linhas tracejadas mostram as opções e o contexto fornecidos pelo grafo."
+        },
+        {
+          "unit": "F0003",
+          "quote": "A recuperação expande famílias para componentes originais e reúne, ordena e limita os candidatos; a desambiguação pede ao modelo que selecione serviços dessa lista."
+        }
+      ]
+    },
+    {
+      "unit": "T0002",
+      "criterion": "T04",
+      "status": "PASS",
+      "reason": "Decisões/atributos→recuperação/seleção: avança do contexto interpretado à lista candidata e desta ao pedido final, sem atribuir validação total. Não se transforma pedido em garantia nem síntese em resultado.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "Na linha inferior, o modelo interpreta a descrição em decisões sobre classe, grupo funcional, caderno, componente e atributos; as linhas tracejadas mostram as opções e o contexto fornecidos pelo grafo."
+        },
+        {
+          "unit": "F0003",
+          "quote": "A recuperação expande famílias para componentes originais e reúne, ordena e limita os candidatos; a desambiguação pede ao modelo que selecione serviços dessa lista."
+        }
+      ]
+    },
+    {
+      "unit": "T0002",
+      "criterion": "T05",
+      "status": "PASS",
+      "reason": "Decisões/atributos→recuperação/seleção: avança do contexto interpretado à lista candidata e desta ao pedido final, sem atribuir validação total. A transição acrescenta a etapa seguinte ou seu limite, sem repetir desempenho.",
+      "anchors": [
+        {
+          "unit": "F0002",
+          "quote": "Na linha inferior, o modelo interpreta a descrição em decisões sobre classe, grupo funcional, caderno, componente e atributos; as linhas tracejadas mostram as opções e o contexto fornecidos pelo grafo."
+        },
+        {
+          "unit": "F0003",
+          "quote": "A recuperação expande famílias para componentes originais e reúne, ordena e limita os candidatos; a desambiguação pede ao modelo que selecione serviços dessa lista."
+        }
+      ]
+    },
+    {
+      "unit": "T0003",
+      "criterion": "T01",
+      "status": "PASS",
+      "reason": "Pedido de seleção→limites e próximos detalhes: a ressalva bloqueia uma leitura de acerto garantido e remete às etapas já presentes. Relação identificada pelos dois lados.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "A recuperação expande famílias para componentes originais e reúne, ordena e limita os candidatos; a desambiguação pede ao modelo que selecione serviços dessa lista."
+        },
+        {
+          "unit": "F0004",
+          "quote": "As setas contínuas indicam a sequência, não uma garantia de acerto: os próximos slides detalham as ramificações, a pontuação e a diferença entre instruir o modelo e verificar sua saída."
+        }
+      ]
+    },
+    {
+      "unit": "T0003",
+      "criterion": "T02",
+      "status": "PASS",
+      "reason": "Pedido de seleção→limites e próximos detalhes: a ressalva bloqueia uma leitura de acerto garantido e remete às etapas já presentes. Sem conectivo causal indevido; o avanço é operacional.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "A recuperação expande famílias para componentes originais e reúne, ordena e limita os candidatos; a desambiguação pede ao modelo que selecione serviços dessa lista."
+        },
+        {
+          "unit": "F0004",
+          "quote": "As setas contínuas indicam a sequência, não uma garantia de acerto: os próximos slides detalham as ramificações, a pontuação e a diferença entre instruir o modelo e verificar sua saída."
+        }
+      ]
+    },
+    {
+      "unit": "T0003",
+      "criterion": "T03",
+      "status": "PASS",
+      "reason": "Pedido de seleção→limites e próximos detalhes: a ressalva bloqueia uma leitura de acerto garantido e remete às etapas já presentes. Modelo/grafo/candidatos preservam seus referentes.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "A recuperação expande famílias para componentes originais e reúne, ordena e limita os candidatos; a desambiguação pede ao modelo que selecione serviços dessa lista."
+        },
+        {
+          "unit": "F0004",
+          "quote": "As setas contínuas indicam a sequência, não uma garantia de acerto: os próximos slides detalham as ramificações, a pontuação e a diferença entre instruir o modelo e verificar sua saída."
+        }
+      ]
+    },
+    {
+      "unit": "T0003",
+      "criterion": "T04",
+      "status": "PASS",
+      "reason": "Pedido de seleção→limites e próximos detalhes: a ressalva bloqueia uma leitura de acerto garantido e remete às etapas já presentes. Não se transforma pedido em garantia nem síntese em resultado.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "A recuperação expande famílias para componentes originais e reúne, ordena e limita os candidatos; a desambiguação pede ao modelo que selecione serviços dessa lista."
+        },
+        {
+          "unit": "F0004",
+          "quote": "As setas contínuas indicam a sequência, não uma garantia de acerto: os próximos slides detalham as ramificações, a pontuação e a diferença entre instruir o modelo e verificar sua saída."
+        }
+      ]
+    },
+    {
+      "unit": "T0003",
+      "criterion": "T05",
+      "status": "PASS",
+      "reason": "Pedido de seleção→limites e próximos detalhes: a ressalva bloqueia uma leitura de acerto garantido e remete às etapas já presentes. A transição acrescenta a etapa seguinte ou seu limite, sem repetir desempenho.",
+      "anchors": [
+        {
+          "unit": "F0003",
+          "quote": "A recuperação expande famílias para componentes originais e reúne, ordena e limita os candidatos; a desambiguação pede ao modelo que selecione serviços dessa lista."
+        },
+        {
+          "unit": "F0004",
+          "quote": "As setas contínuas indicam a sequência, não uma garantia de acerto: os próximos slides detalham as ramificações, a pontuação e a diferença entre instruir o modelo e verificar sua saída."
+        }
+      ]
+    },
+    {
+      "unit": "S0001",
+      "criterion": "S01",
+      "status": "PASS",
+      "reason": "O título promete o fluxo e o objeto exibe construção, entrada, sete etapas e saída, todos interpretados na fala.",
+      "anchors": [
+        {
+          "unit": "S0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        }
+      ]
+    },
+    {
+      "unit": "S0001",
+      "criterion": "S02",
+      "status": "PASS",
+      "reason": "As seis perguntas de reconstrução foram confrontadas: entrada17, decisão18, expansão19, atributos20, ranking21, recepção22 e exemplo23. Parâmetros e regras finas não são omitidos do conjunto por este resumo.",
+      "anchors": [
+        {
+          "unit": "S0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        },
+        {
+          "ref": "ART"
+        },
+        {
+          "ref": "PIPE"
+        },
+        {
+          "ref": "ASK"
+        }
+      ]
+    },
+    {
+      "unit": "S0001",
+      "criterion": "S03",
+      "status": "PASS",
+      "reason": "Recebe o recorte15 e entrega o mapa para 17–23; as remissões são diretas e os detalhes foram abertos no roteiro, não remetem circularmente ao título.",
+      "anchors": [
+        {
+          "unit": "S0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        },
+        {
+          "ref": "BEFORE"
+        },
+        {
+          "ref": "AFTER"
+        }
+      ]
+    },
+    {
+      "unit": "S0001",
+      "criterion": "S04",
+      "status": "NA",
+      "reason": "O slide não relata resultados nem inferência de desempenho.",
+      "anchors": [
+        {
+          "unit": "S0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        }
+      ]
+    },
+    {
+      "unit": "S0001",
+      "criterion": "S05",
+      "status": "NA",
+      "reason": "Não é revisão ou comparação de literatura.",
+      "anchors": [
+        {
+          "unit": "S0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        }
+      ]
+    },
+    {
+      "unit": "S0001",
+      "criterion": "S06",
+      "status": "PASS",
+      "reason": "O objeto é central: distingue sequência contínua de contexto tracejado e papéis LLM/grafo; foi visto nas duas mídias após corrigir duas quebras dos cartões superiores.",
+      "anchors": [
+        {
+          "unit": "S0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        }
+      ]
+    },
+    {
+      "unit": "S0001",
+      "criterion": "S07",
+      "status": "NA",
+      "reason": "É abertura metodológica, não conclusão ou síntese final da pesquisa.",
+      "anchors": [
+        {
+          "unit": "S0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        }
+      ]
+    },
+    {
+      "unit": "S0001",
+      "criterion": "S08",
+      "status": "PASS",
+      "reason": "Aplica o padrão1600×900, tipografia ≥22 nos rótulos e atribuição do redesenho; browser/PDF47 e comparação de impressão passaram.",
+      "anchors": [
+        {
+          "unit": "S0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D01",
+      "status": "NA",
+      "reason": "Escopo fragmento16; título/resumo/conclusão externos não são certificados.",
+      "anchors": [
+        {
+          "unit": "D0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D02",
+      "status": "PASS",
+      "reason": "Classe, grupo, caderno, componente, atributos, candidatos e serviços mantêm o significado nas duas camadas e na fala; índices não são resultados.",
+      "anchors": [
+        {
+          "unit": "D0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D03",
+      "status": "NA",
+      "reason": "O fragmento não declara pergunta/contribuição nova; apresenta o método já situado na tela7.",
+      "anchors": [
+        {
+          "unit": "D0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D04",
+      "status": "PASS",
+      "reason": "Reuso do próprio artigo está identificado como redesenho, sem copiar a imagem original. Não introduz consentimento, licença externa ou financiamento.",
+      "anchors": [
+        {
+          "unit": "D0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D05",
+      "status": "NA",
+      "reason": "Não relata nova avaliação ou síntese empírica; a negação de garantia preserva, em vez de suprimir, o limite do artefato.",
+      "anchors": [
+        {
+          "unit": "D0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D06",
+      "status": "PASS",
+      "reason": "Artigo§3, código de contextos/expansão/ordenação e tela22 delimitam o mecanismo; não se promete reprodução histórica ou nova execução. O armazenamento nomeado tem contrato explicitado nos detalhes seguintes.",
+      "anchors": [
+        {
+          "unit": "D0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        },
+        {
+          "ref": "ART"
+        },
+        {
+          "ref": "PIPE"
+        },
+        {
+          "ref": "ASK"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D07",
+      "status": "NA",
+      "reason": "Não há referência externa nova no fragmento; fontes primárias são artigo/código dos próprios autores.",
+      "anchors": [
+        {
+          "unit": "D0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D08",
+      "status": "PASS",
+      "reason": "Somente artigo, código, roteiro e imagens autorizados usados. Não alterou pesquisa, dissertação, dados ou resultados.",
+      "anchors": [
+        {
+          "unit": "D0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D09",
+      "status": "PASS",
+      "reason": "Cientista de Computação encontra SINAPI/serviço/LLM já preparados, grafo nas10–14 e detalhes com exemplo17–23; a distinção entre sequência e contexto impede leitura de garantia.",
+      "anchors": [
+        {
+          "unit": "D0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        },
+        {
+          "ref": "BEFORE"
+        },
+        {
+          "ref": "AFTER"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D10",
+      "status": "PASS",
+      "reason": "Inventário inclui título, todos os nós/arestas/papéis e legenda, fala completa e transições. A representação textual do SVG foi cotejada com a imagem renderizada.",
+      "anchors": [
+        {
+          "unit": "D0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D11",
+      "status": "NA",
+      "reason": "Não há obra externa citada neste recorte; não se tenta aprovar a bibliografia integral por consequência.",
+      "anchors": [
+        {
+          "unit": "D0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D12",
+      "status": "PASS",
+      "reason": "Contrato, rascunho, revisão inicial, consulta das fontes próprias e revisão final são registráveis no escopo13/163; não há fonte a pedir ao autor ou etapa experimental alegada.",
+      "anchors": [
+        {
+          "unit": "D0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D13",
+      "status": "NA",
+      "reason": "Não há alegação externa ampla: a concentração no artigo próprio e no código é pertinente à descrição deste artefato, não corroboração independente.",
+      "anchors": [
+        {
+          "unit": "D0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        }
+      ]
+    },
+    {
+      "unit": "G0001",
+      "criterion": "G01",
+      "status": "PASS",
+      "reason": "Título, figura e quatro frases explicam as mesmas duas camadas, com papéis e limites concordantes.",
+      "anchors": [
+        {
+          "unit": "G0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        }
+      ]
+    },
+    {
+      "unit": "G0001",
+      "criterion": "G02",
+      "status": "PASS",
+      "reason": "Redesenho preserva a sequência e feeds da Figura1; não reutiliza imagem. A ressalva de garantia é explicitada em vez de copiar a formulação excessiva do artigo.",
+      "anchors": [
+        {
+          "unit": "G0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        }
+      ]
+    },
+    {
+      "unit": "G0001",
+      "criterion": "G03",
+      "status": "PASS",
+      "reason": "Conexões conferidas: recorte15→mapa16→entrada17; definições10–14 e exemplo/detalhes18–23 acessíveis no mesmo deck.",
+      "anchors": [
+        {
+          "unit": "G0001",
+          "quote": "Esta visão geral reúne as duas camadas do método: a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições."
+        },
+        {
+          "ref": "BEFORE"
+        },
+        {
+          "ref": "AFTER"
+        }
+      ]
+    }
+  ],
+  "risk_reviews": [],
+  "profile_overrides": {},
+  "references": [],
+  "source_requests": [],
+  "workflow": {
+    "steps": [
+      {
+        "id": "contract",
+        "status": "DONE",
+        "reason": "Escopo16/público/fontes mantidos, sem incluir baseline24 nesta aprovação.",
+        "anchors": [
+          {
+            "unit": "F0001",
+            "quote": "Esta visão geral reúne as duas camadas do método"
+          },
+          {
+            "source": "SVG",
+            "quote": "stages.slice(1, 7).map(stage =>"
+          }
+        ],
+        "basis_sha256": "5581a90cb37035477bf339c81149e57901006fa1b468c72f6036dfdffc729990",
+        "recorded_at": "2026-10-18T13:30:33.901290+00:00",
+        "reviewer": "/root"
+      },
+      {
+        "id": "draft",
+        "status": "DONE",
+        "reason": "Título/figura/fala16 continuam idênticos à representação auditada.",
+        "anchors": [
+          {
+            "unit": "F0001",
+            "quote": "Esta visão geral reúne as duas camadas do método"
+          },
+          {
+            "source": "SVG",
+            "quote": "stages.slice(1, 7).map(stage =>"
+          }
+        ],
+        "basis_sha256": "5581a90cb37035477bf339c81149e57901006fa1b468c72f6036dfdffc729990",
+        "recorded_at": "2026-10-18T13:30:33.908959+00:00",
+        "reviewer": "/root"
+      },
+      {
+        "id": "initial_review",
+        "status": "DONE",
+        "reason": "Revalidado o delta: somente legenda de citação do baseline24 mudou; os163 exames de16 e suas dependências não sofreram alteração material.",
+        "anchors": [
+          {
+            "unit": "F0001",
+            "quote": "Esta visão geral reúne as duas camadas do método"
+          },
+          {
+            "source": "SVG",
+            "quote": "stages.slice(1, 7).map(stage =>"
+          }
+        ],
+        "basis_sha256": "bf78b822eb1d67a85411b70f8cbf650b4fe303ac727a490235bd182fafb75823",
+        "recorded_at": "2026-10-18T13:30:33.917276+00:00",
+        "reviewer": "/root"
+      },
+      {
+        "id": "source_search",
+        "status": "DONE",
+        "reason": "Artigo, código e contexto necessários ao escopo16 continuam disponíveis e sem nova necessidade de fonte.",
+        "anchors": [
+          {
+            "unit": "F0001",
+            "quote": "Esta visão geral reúne as duas camadas do método"
+          },
+          {
+            "source": "SVG",
+            "quote": "stages.slice(1, 7).map(stage =>"
+          }
+        ],
+        "basis_sha256": "19ce2e98befa38edbf717eba22058ce804bdf572b9f524096fcc4b4f25527651",
+        "recorded_at": "2026-10-18T13:30:33.928628+00:00",
+        "reviewer": "/root"
+      },
+      {
+        "id": "source_validation",
+        "status": "DONE",
+        "reason": "Conferidas as fontes atuais: alteração do roteiro foi de parênteses para colchetes no crédito24;10–23 e SVG PipelineOverview inalterados. Não se transfere aprovação de16 para24.",
+        "anchors": [
+          {
+            "unit": "F0001",
+            "quote": "Esta visão geral reúne as duas camadas do método"
+          },
+          {
+            "source": "SVG",
+            "quote": "stages.slice(1, 7).map(stage =>"
+          }
+        ],
+        "basis_sha256": "19ce2e98befa38edbf717eba22058ce804bdf572b9f524096fcc4b4f25527651",
+        "recorded_at": "2026-10-18T13:30:33.937792+00:00",
+        "reviewer": "/root"
+      },
+      {
+        "id": "final_review",
+        "status": "DONE",
+        "reason": "Escopo16 revalidado na apresentação48 e sem novo mecanismo/quantitativo; fontes e âncoras atuais conferidas.",
+        "anchors": [
+          {
+            "unit": "F0001",
+            "quote": "Esta visão geral reúne as duas camadas do método"
+          },
+          {
+            "source": "SVG",
+            "quote": "stages.slice(1, 7).map(stage =>"
+          }
+        ],
+        "basis_sha256": "0eac61b4a84330e5edd56abf869dc7c73593b2ddd55f54c7290402a2291b997e",
+        "recorded_at": "2026-10-18T13:30:33.950030+00:00",
+        "reviewer": "/root"
+      }
+    ],
+    "history": [],
+    "reconciliation": null
+  },
+  "attribution_reviews": [
+    {
+      "unit": "H0001",
+      "unit_sha256": "c63e85afc4cd8f979cfb3627121761940f296211f7e2888b0898d9aa9f75f6da",
+      "status": "PASS",
+      "reason": "O título anuncia uma visão completa da sequência de vinculação, não completude do catálogo ou garantia de correção. Origem examinada por proposição.",
+      "claims": [
+        {
+          "id": "VG11-C001",
+          "start": 0,
+          "end": 39,
+          "quote": "Do grafo à vinculação: o fluxo completo",
+          "origin": "organizational",
+          "mode": "label",
+          "status": "PASS",
+          "reason": "Rótulo/organização da própria representação e atribuição transparente do redesenho; não é teoria externa.",
+          "support": [],
+          "citations": []
+        }
+      ]
+    },
+    {
+      "unit": "O0001",
+      "unit_sha256": "091cc6c9259af1779b0671b9b11fef71772ab3618827d64a3cc439387fbdcfb8",
+      "status": "PASS",
+      "reason": "Legenda indica redesenho da visão geral do artigo ENIAC, dos próprios autores; SVG nativo autoral, sem bitmap da figura e sem representar resultado inédito.",
+      "claims": [
+        {
+          "id": "VG11-C002",
+          "start": 0,
+          "end": 7,
+          "quote": "```text",
+          "origin": "organizational",
+          "mode": "label",
+          "status": "PASS",
+          "reason": "Rótulo/organização da própria representação e atribuição transparente do redesenho; não é teoria externa.",
+          "support": [],
+          "citations": []
+        },
+        {
+          "id": "VG11-C003",
+          "start": 8,
+          "end": 27,
+          "quote": "Construção do grafo",
+          "origin": "own_method",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Cinco decisões LLM, recuperação no grafo e seleção LLM correspondem ao código/§3. Feed alcança1–6, não7; expansão/união/corte são no backend, não nova chamada de LLM.",
+          "support": [
+            {
+              "source": "ART",
+              "quote": "The pipeline processes \\(d_i\\) through SINAPI Class Selection, Functional Group Selection, Documentation Selection, Component Resolution, Attribute Extraction, KG Candidate Retrieval, and LLM Disambiguation.",
+              "locator": "§3.3, sequência do pipeline; Figura1"
+            },
+            {
+              "source": "ART",
+              "quote": "The method relies on a domain knowledge graph derived from SINAPI technical documentation.",
+              "locator": "§3.2, construção"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "VG11-C004",
+          "start": 28,
+          "end": 96,
+          "quote": "Documentação SINAPI → Extração e integração → Grafo SINAPI · GraphDB",
+          "origin": "own_method",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Cinco decisões LLM, recuperação no grafo e seleção LLM correspondem ao código/§3. Feed alcança1–6, não7; expansão/união/corte são no backend, não nova chamada de LLM.",
+          "support": [
+            {
+              "source": "ART",
+              "quote": "The pipeline processes \\(d_i\\) through SINAPI Class Selection, Functional Group Selection, Documentation Selection, Component Resolution, Attribute Extraction, KG Candidate Retrieval, and LLM Disambiguation.",
+              "locator": "§3.3, sequência do pipeline; Figura1"
+            },
+            {
+              "source": "ART",
+              "quote": "The method relies on a domain knowledge graph derived from SINAPI technical documentation.",
+              "locator": "§3.2, construção"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "VG11-C005",
+          "start": 97,
+          "end": 119,
+          "quote": "Vinculação de serviços",
+          "origin": "own_method",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Cinco decisões LLM, recuperação no grafo e seleção LLM correspondem ao código/§3. Feed alcança1–6, não7; expansão/união/corte são no backend, não nova chamada de LLM.",
+          "support": [
+            {
+              "source": "ART",
+              "quote": "The pipeline processes \\(d_i\\) through SINAPI Class Selection, Functional Group Selection, Documentation Selection, Component Resolution, Attribute Extraction, KG Candidate Retrieval, and LLM Disambiguation.",
+              "locator": "§3.3, sequência do pipeline; Figura1"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "VG11-C006",
+          "start": 120,
+          "end": 269,
+          "quote": "Descrição → Classe SINAPI → Grupo funcional → Caderno técnico → Componente → Atributos → Recuperar candidatos → Selecionar serviços → Serviços SINAPI",
+          "origin": "own_method",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Cinco decisões LLM, recuperação no grafo e seleção LLM correspondem ao código/§3. Feed alcança1–6, não7; expansão/união/corte são no backend, não nova chamada de LLM.",
+          "support": [
+            {
+              "source": "ART",
+              "quote": "The pipeline processes \\(d_i\\) through SINAPI Class Selection, Functional Group Selection, Documentation Selection, Component Resolution, Attribute Extraction, KG Candidate Retrieval, and LLM Disambiguation.",
+              "locator": "§3.3, sequência do pipeline; Figura1"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "VG11-C007",
+          "start": 270,
+          "end": 405,
+          "quote": "Opções e contexto do grafo: Grafo SINAPI → Classe SINAPI; Grupo funcional; Caderno técnico; Componente; Atributos; Recuperar candidatos",
+          "origin": "own_method",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Cinco decisões LLM, recuperação no grafo e seleção LLM correspondem ao código/§3. Feed alcança1–6, não7; expansão/união/corte são no backend, não nova chamada de LLM.",
+          "support": [
+            {
+              "source": "ART",
+              "quote": "The pipeline processes \\(d_i\\) through SINAPI Class Selection, Functional Group Selection, Documentation Selection, Component Resolution, Attribute Extraction, KG Candidate Retrieval, and LLM Disambiguation.",
+              "locator": "§3.3, sequência do pipeline; Figura1"
+            },
+            {
+              "source": "ART",
+              "quote": "At each LLM-based stage, the prompt contains the service description and admissible labels retrieved from the graph; the LLM must return only labels copied from that set.",
+              "locator": "§3.3, contexto/instrução, não garantia"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "VG11-C008",
+          "start": 406,
+          "end": 433,
+          "quote": "01–05 e 07: LLM; 06: GRAFO.",
+          "origin": "organizational",
+          "mode": "label",
+          "status": "PASS",
+          "reason": "Rótulo/organização da própria representação e atribuição transparente do redesenho; não é teoria externa.",
+          "support": [],
+          "citations": []
+        },
+        {
+          "id": "VG11-C009",
+          "start": 434,
+          "end": 463,
+          "quote": "LLM: interpretação e seleção.",
+          "origin": "own_method",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Cinco decisões LLM, recuperação no grafo e seleção LLM correspondem ao código/§3. Feed alcança1–6, não7; expansão/união/corte são no backend, não nova chamada de LLM.",
+          "support": [
+            {
+              "source": "ART",
+              "quote": "The pipeline processes \\(d_i\\) through SINAPI Class Selection, Functional Group Selection, Documentation Selection, Component Resolution, Attribute Extraction, KG Candidate Retrieval, and LLM Disambiguation.",
+              "locator": "§3.3, sequência do pipeline; Figura1"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "VG11-C010",
+          "start": 464,
+          "end": 494,
+          "quote": "Grafo: expansão e recuperação.",
+          "origin": "own_method",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Cinco decisões LLM, recuperação no grafo e seleção LLM correspondem ao código/§3. Feed alcança1–6, não7; expansão/união/corte são no backend, não nova chamada de LLM.",
+          "support": [
+            {
+              "source": "ART",
+              "quote": "The pipeline processes \\(d_i\\) through SINAPI Class Selection, Functional Group Selection, Documentation Selection, Component Resolution, Attribute Extraction, KG Candidate Retrieval, and LLM Disambiguation.",
+              "locator": "§3.3, sequência do pipeline; Figura1"
+            },
+            {
+              "source": "PIPE",
+              "quote": "global_candidates = _dedupe_service_candidates(",
+              "locator": "_retrieve_class_component_branches, união/ordenação/corte"
+            },
+            {
+              "source": "PIPE",
+              "quote": "expanded_components = kg_store.original_components_for_normalized(",
+              "locator": "_retrieve_class_component_branches, expansão"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "VG11-C011",
+          "start": 495,
+          "end": 576,
+          "quote": "Redesenho da visão geral do artigo ENIAC · detalhes e limites nas próximas telas.",
+          "origin": "organizational",
+          "mode": "label",
+          "status": "PASS",
+          "reason": "Rótulo/organização da própria representação e atribuição transparente do redesenho; não é teoria externa.",
+          "support": [],
+          "citations": []
+        },
+        {
+          "id": "VG11-C012",
+          "start": 577,
+          "end": 580,
+          "quote": "```",
+          "origin": "organizational",
+          "mode": "label",
+          "status": "PASS",
+          "reason": "Rótulo/organização da própria representação e atribuição transparente do redesenho; não é teoria externa.",
+          "support": [],
+          "citations": []
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "unit_sha256": "00151f6c25d54c628a105937bd27d15c1372ac409d694442a4ce9fa415870343",
+      "status": "PASS",
+      "reason": "Duas camadas concretas: documentação→extração/integração→grafo, seguido de uso desse grafo na vinculação; o depois é ordem de preparação, não nova execução. Origem examinada por proposição.",
+      "claims": [
+        {
+          "id": "VG11-C013",
+          "start": 0,
+          "end": 49,
+          "quote": "Esta visão geral reúne as duas camadas do método:",
+          "origin": "own_method",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Duas camadas concretas: documentação→extração/integração→grafo, seguido de uso desse grafo na vinculação; o depois é ordem de preparação, não nova execução.",
+          "support": [
+            {
+              "source": "ART",
+              "quote": "The pipeline processes \\(d_i\\) through SINAPI Class Selection, Functional Group Selection, Documentation Selection, Component Resolution, Attribute Extraction, KG Candidate Retrieval, and LLM Disambiguation.",
+              "locator": "§3.3, sequência do pipeline; Figura1"
+            },
+            {
+              "source": "ART",
+              "quote": "The method relies on a domain knowledge graph derived from SINAPI technical documentation.",
+              "locator": "§3.2, construção"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "VG11-C014",
+          "start": 49,
+          "end": 147,
+          "quote": " a documentação é transformada no grafo e, depois, o grafo participa da vinculação das descrições.",
+          "origin": "own_method",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "Duas camadas concretas: documentação→extração/integração→grafo, seguido de uso desse grafo na vinculação; o depois é ordem de preparação, não nova execução.",
+          "support": [
+            {
+              "source": "ART",
+              "quote": "The pipeline processes \\(d_i\\) through SINAPI Class Selection, Functional Group Selection, Documentation Selection, Component Resolution, Attribute Extraction, KG Candidate Retrieval, and LLM Disambiguation.",
+              "locator": "§3.3, sequência do pipeline; Figura1"
+            },
+            {
+              "source": "ART",
+              "quote": "The method relies on a domain knowledge graph derived from SINAPI technical documentation.",
+              "locator": "§3.2, construção"
+            }
+          ],
+          "citations": []
+        }
+      ]
+    },
+    {
+      "unit": "F0002",
+      "unit_sha256": "0389dc4f911a2c91c8328dcfe85fd857d279702e2821a20c44311cd4ddc07342",
+      "status": "PASS",
+      "reason": "A linha inferior contém cinco decisões interpretativas (classe, grupo, caderno, componente e atributos); o tracejado fornece contexto a essas cinco e à recuperação, não à seleção final. Origem examinada por proposição.",
+      "claims": [
+        {
+          "id": "VG11-C015",
+          "start": 0,
+          "end": 126,
+          "quote": "Na linha inferior, o modelo interpreta a descrição em decisões sobre classe, grupo funcional, caderno, componente e atributos;",
+          "origin": "own_method",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "A linha inferior contém cinco decisões interpretativas (classe, grupo, caderno, componente e atributos); o tracejado fornece contexto a essas cinco e à recuperação, não à seleção final.",
+          "support": [
+            {
+              "source": "ART",
+              "quote": "The pipeline processes \\(d_i\\) through SINAPI Class Selection, Functional Group Selection, Documentation Selection, Component Resolution, Attribute Extraction, KG Candidate Retrieval, and LLM Disambiguation.",
+              "locator": "§3.3, sequência do pipeline; Figura1"
+            },
+            {
+              "source": "ART",
+              "quote": "At each LLM-based stage, the prompt contains the service description and admissible labels retrieved from the graph; the LLM must return only labels copied from that set.",
+              "locator": "§3.3, contexto/instrução, não garantia"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "VG11-C016",
+          "start": 126,
+          "end": 201,
+          "quote": " as linhas tracejadas mostram as opções e o contexto fornecidos pelo grafo.",
+          "origin": "own_method",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "A linha inferior contém cinco decisões interpretativas (classe, grupo, caderno, componente e atributos); o tracejado fornece contexto a essas cinco e à recuperação, não à seleção final.",
+          "support": [
+            {
+              "source": "ART",
+              "quote": "The pipeline processes \\(d_i\\) through SINAPI Class Selection, Functional Group Selection, Documentation Selection, Component Resolution, Attribute Extraction, KG Candidate Retrieval, and LLM Disambiguation.",
+              "locator": "§3.3, sequência do pipeline; Figura1"
+            },
+            {
+              "source": "ART",
+              "quote": "At each LLM-based stage, the prompt contains the service description and admissible labels retrieved from the graph; the LLM must return only labels copied from that set.",
+              "locator": "§3.3, contexto/instrução, não garantia"
+            }
+          ],
+          "citations": []
+        }
+      ]
+    },
+    {
+      "unit": "F0003",
+      "unit_sha256": "28faf898e0f06c6c67690a29ecae2e711c56c65dfd67135cef4948024da10b96",
+      "status": "PASS",
+      "reason": "A expansão normalizado→originais e a união/ordenação/corte aparecem em _retrieve_class_component_branches; a desambiguação pede seleção na lista, sem converter pedido em validação. Origem examinada por proposição.",
+      "claims": [
+        {
+          "id": "VG11-C017",
+          "start": 0,
+          "end": 97,
+          "quote": "A recuperação expande famílias para componentes originais e reúne, ordena e limita os candidatos;",
+          "origin": "own_method",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "A expansão normalizado→originais e a união/ordenação/corte aparecem em _retrieve_class_component_branches; a desambiguação pede seleção na lista, sem converter pedido em validação.",
+          "support": [
+            {
+              "source": "PIPE",
+              "quote": "expanded_components = kg_store.original_components_for_normalized(",
+              "locator": "PIPE: _retrieve_class_component_branches; SVG: PipelineOverview"
+            },
+            {
+              "source": "PIPE",
+              "quote": "Tarefa: escolher no máximo {disambiguation_top_k} Serviço(s) SINAPI mais compatível(is) com o texto do chunk entre candidatos de múltiplos cadernos e componentes.",
+              "locator": "disambiguate_global_kg, prompt de seleção"
+            },
+            {
+              "source": "PIPE",
+              "quote": "global_candidates = _dedupe_service_candidates(",
+              "locator": "_retrieve_class_component_branches, união/ordenação/corte"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "VG11-C018",
+          "start": 97,
+          "end": 164,
+          "quote": " a desambiguação pede ao modelo que selecione serviços dessa lista.",
+          "origin": "own_method",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "A expansão normalizado→originais e a união/ordenação/corte aparecem em _retrieve_class_component_branches; a desambiguação pede seleção na lista, sem converter pedido em validação.",
+          "support": [
+            {
+              "source": "PIPE",
+              "quote": "expanded_components = kg_store.original_components_for_normalized(",
+              "locator": "PIPE: _retrieve_class_component_branches; SVG: PipelineOverview"
+            },
+            {
+              "source": "PIPE",
+              "quote": "Tarefa: escolher no máximo {disambiguation_top_k} Serviço(s) SINAPI mais compatível(is) com o texto do chunk entre candidatos de múltiplos cadernos e componentes.",
+              "locator": "disambiguate_global_kg, prompt de seleção"
+            }
+          ],
+          "citations": []
+        }
+      ]
+    },
+    {
+      "unit": "F0004",
+      "unit_sha256": "00087647f62070c46398c3a54e9ab6b75ab675ed678edd21071692af3abaa187",
+      "status": "PASS",
+      "reason": "A seta contínua codifica sequência; a negação de garantia é sustentada pela ausência de teste de pertencimento na proposta e pelos limites explícitos nas telas 18–22. Origem examinada por proposição.",
+      "claims": [
+        {
+          "id": "VG11-C019",
+          "start": 0,
+          "end": 67,
+          "quote": "As setas contínuas indicam a sequência, não uma garantia de acerto:",
+          "origin": "own_method",
+          "mode": "authorial",
+          "status": "PASS",
+          "reason": "A seta contínua codifica sequência; a negação de garantia é sustentada pela ausência de teste de pertencimento na proposta e pelos limites explícitos nas telas 18–22.",
+          "support": [
+            {
+              "source": "SVG",
+              "quote": "stages.slice(1, 7).map(stage =>",
+              "locator": "PIPE: _retrieve_class_component_branches; SVG: PipelineOverview"
+            },
+            {
+              "source": "SVG",
+              "quote": "markerEnd={`url(#${id}-sequence)`}",
+              "locator": "PipelineOverview, sequência contínua"
+            }
+          ],
+          "citations": []
+        },
+        {
+          "id": "VG11-C020",
+          "start": 67,
+          "end": 185,
+          "quote": " os próximos slides detalham as ramificações, a pontuação e a diferença entre instruir o modelo e verificar sua saída.",
+          "origin": "organizational",
+          "mode": "label",
+          "status": "PASS",
+          "reason": "Rótulo/organização da própria representação e atribuição transparente do redesenho; não é teoria externa.",
+          "support": [],
+          "citations": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "document_sha256": "a615230b8ac37fdbe6e4832e4f789d1d52423036cfc54ad918bd0c8bcbfbf89a",
+  "catalog_sha256": "516a705a154bd207268f16d67149109cdd23bd9a7a0ff23c1243662d70f6f856",
+  "protocol_sha256": "26a83c678d635c12abca9bac4990f548a402cdf8bd2b9154807946a781159827",
+  "format": "markdown",
+  "scope": "fragment",
+  "profile": {
+    "path": "/home/rrdls/eqm-code-renato-ramos/perfil-escrita.json",
+    "sha256": "115e7ff7e58d6cd0eed4578bdc927176d3d340bfca70e80b40c7f1ead89e700d",
+    "data": {
+      "schema_version": 1,
+      "language": "pt-BR",
+      "audience": "Banca de mestrado e pesquisadores de Ciência da Computação",
+      "discipline": "Ciência da Computação aplicada à construção civil",
+      "reader_context": {
+        "assumed_knowledge": [
+          "Fundamentos de Ciência da Computação"
+        ],
+        "not_assumed": [
+          "Engenharia Civil",
+          "Orçamentação de obras",
+          "SINAPI e seus catálogos e cadernos técnicos"
+        ],
+        "explanation_policy": "Definir os conceitos da construção civil antes de depender deles; explicar objeto, função, relações e consequência para a pesquisa. Não tratar familiaridade com Computação como domínio automático de toda técnica especializada."
+      },
+      "citation_policy": {
+        "external_sentence_citation": true,
+        "consulted_support_required": true,
+        "verified_reference_required": true,
+        "common_knowledge_exemption": false
+      }
+    },
+    "selection": "nearest"
+  },
+  "units": [
+    {
+      "id": "P0001",
+      "kind": "paragraph",
+      "start": 0,
+      "end": 151,
+      "line": 1,
+      "text": "Vinculação de entidades guiada por um grafo de conhecimento com grandes modelos de linguagem para a identificação de itens de custo da construção civil"
+    },
+    {
+      "id": "F0001",
+      "kind": "sentence",
+      "start": 0,
+      "end": 151,
+      "line": 1,
+      "text": "Vinculação de entidades guiada por um grafo de conhecimento com grandes modelos de linguagem para a identificação de itens de custo da construção civil",
+      "parent": "P0001"
+    },
+    {
+      "id": "D0001",
+      "kind": "document",
+      "start": 0,
+      "end": 151,
+      "line": 1,
+      "text": "Vinculação de entidades guiada por um grafo de conhecimento com grandes modelos de linguagem para a identificação de itens de custo da construção civil",
+      "scope": "fragment"
+    },
+    {
+      "id": "G0001",
+      "kind": "fragment",
+      "start": 0,
+      "end": 151,
+      "line": 1,
+      "text": "Vinculação de entidades guiada por um grafo de conhecimento com grandes modelos de linguagem para a identificação de itens de custo da construção civil"
+    }
+  ],
+  "exclusions": [],
+  "risks": [],
+  "automatic_failures": []
+}

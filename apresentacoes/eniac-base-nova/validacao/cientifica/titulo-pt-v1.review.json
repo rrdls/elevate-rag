@@ -1,0 +1,910 @@
+{
+  "schema_version": 1,
+  "document_sha256": "a615230b8ac37fdbe6e4832e4f789d1d52423036cfc54ad918bd0c8bcbfbf89a",
+  "catalog_sha256": "516a705a154bd207268f16d67149109cdd23bd9a7a0ff23c1243662d70f6f856",
+  "protocol_sha256": "26a83c678d635c12abca9bac4990f548a402cdf8bd2b9154807946a781159827",
+  "manifest_sha256": "c521121a23065bd98b948f10d722a0ad210b6f86881bbab6e0c4f9a5d18eb831",
+  "contract": {
+    "operation": "translate",
+    "scope": "fragment",
+    "language": "pt-BR",
+    "audience": "Cientistas da Computação no ENIAC, sem pressupor Engenharia Civil",
+    "discipline": "Ciência da Computação aplicada à construção civil",
+    "purpose": "Traduzir somente o título próprio como alternativa de fala ENIAC01, sem mudar a capa nem aprovar o restante do roteiro.",
+    "position": "embedded",
+    "before_is_boundary": false,
+    "after_is_boundary": false,
+    "citation_policy": {
+      "external_sentence_citation": true,
+      "consulted_support_required": true,
+      "verified_reference_required": true,
+      "common_knowledge_exemption": false
+    },
+    "reader_context": {
+      "assumed_knowledge": [
+        "Fundamentos de Ciência da Computação"
+      ],
+      "not_assumed": [
+        "Engenharia Civil",
+        "Orçamentação de obras",
+        "SINAPI e seus catálogos e cadernos técnicos"
+      ],
+      "explanation_policy": "Definir os conceitos da construção civil antes de depender deles; explicar objeto, função, relações e consequência para a pesquisa. Não tratar familiaridade com Computação como domínio automático de toda técnica especializada."
+    },
+    "permitted_sources": [
+      "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+      "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/compacta/ROTEIRO-ORAL-SEM-LIMITE.md"
+    ],
+    "excluded_sources": [
+      "Dissertação anterior",
+      "Outras seções como nova aprovação"
+    ]
+  },
+  "reviewer": {
+    "id": "root-titulo-pt-2026-10-19",
+    "kind": "agent",
+    "independent": false
+  },
+  "sources": [
+    {
+      "id": "ORIGINAL",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+      "sha256": "b92e3f108a25cad1bb37c033d7ae2a5373560ab50039b31ab775e4b20e7a7fb3",
+      "role": "original"
+    },
+    {
+      "id": "ORAL",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/compacta/ROTEIRO-ORAL-SEM-LIMITE.md",
+      "sha256": "c3693b2c929f4bebae43d31133a087f52c9b3d65bf581d8008d6f61a7dd1cdd7",
+      "role": "context_after"
+    },
+    {
+      "id": "BEFORE",
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+      "sha256": "b92e3f108a25cad1bb37c033d7ae2a5373560ab50039b31ab775e4b20e7a7fb3",
+      "role": "context_before"
+    }
+  ],
+  "witnesses": {
+    "W": {
+      "unit": "F0001",
+      "quote": "Vinculação de entidades guiada por um grafo de conhecimento com grandes modelos de linguagem para a identificação de itens de custo da construção civil"
+    },
+    "E": {
+      "source": "ORIGINAL",
+      "quote": "Knowledge Graph-Guided Entity Linking with LLMs for the Identification of Construction Cost Items"
+    },
+    "A": {
+      "source": "ORAL",
+      "quote": "Olá, pessoal. Eu sou Renato Ramos e vou apresentar um trabalho sobre vinculação de entidades na construção civil."
+    },
+    "M": {
+      "source": "ORAL",
+      "quote": "O grande modelo de linguagem, ou LLM, participa interpretando a descrição; o grafo fornece opções do catálogo e as relações usadas na recuperação."
+    }
+  },
+  "coverage": {
+    "status": "PASS",
+    "reason": "Título único completo, F/P/G/D e45 critérios; cinco grupos nominais e duas fronteiras examinados. Não certifica o roteiro inteiro.",
+    "anchors": [
+      {
+        "ref": "W"
+      },
+      {
+        "ref": "E"
+      },
+      {
+        "ref": "A"
+      }
+    ]
+  },
+  "checks": [
+    {
+      "unit": "P0001",
+      "criterion": "P01",
+      "status": "PASS",
+      "reason": "Função única: nomear em português o trabalho da capa.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "E"
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P02",
+      "status": "PASS",
+      "reason": "Rótulo nominal liga tarefa, KG, LLMs e finalidade, sem deduzir resultados.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "E"
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P03",
+      "status": "PASS",
+      "reason": "Tarefa→grafo→LLMs→finalidade; a saudação prepara o detalhamento posterior.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "E"
+        },
+        {
+          "ref": "A"
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P04",
+      "status": "PASS",
+      "reason": "Ocorrência é alternativa ao inglês, não instrução para ler ambos.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "E"
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P05",
+      "status": "PASS",
+      "reason": "Título é anunciado na abertura, sem resultado novo na contextualização.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "E"
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P06",
+      "status": "PASS",
+      "reason": "Marcado como tradução própria; nenhum exemplo ou citação com alcance deslocado.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "E"
+        }
+      ]
+    },
+    {
+      "unit": "P0001",
+      "criterion": "P07",
+      "status": "PASS",
+      "reason": "Mantidos vinculação e itens de custo da construção civil, sem trocar a população.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "E"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F01",
+      "status": "PASS",
+      "reason": "Cinco elementos nominais identificados: vinculação, orientação por KG, LLMs, identificação e itens de custo; sem alegação de ganho.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "E"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F02",
+      "status": "PASS",
+      "reason": "Guiada concorda e se liga a vinculação; para a identificação mantém a finalidade.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "E"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F03",
+      "status": "PASS",
+      "reason": "Grandes traduz Large em LLMs, não avalia superioridade.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "E"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F04",
+      "status": "PASS",
+      "reason": "Não há pronome ambíguo; um grafo nomeia o recurso do título.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "E"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F05",
+      "status": "PASS",
+      "reason": "Um é artigo indefinido, não tamanho experimental; sem universal novo.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "E"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F06",
+      "status": "PASS",
+      "reason": "Base identificada: título próprio inglês literalmente na capa.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "E"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F07",
+      "status": "NA",
+      "reason": "Sem citação ou afirmação externa: traduz título da própria pesquisa.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "E"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F08",
+      "status": "NA",
+      "reason": "Guiada conserva nome do método, sem afirmar efeito causal ou ganho.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "E"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F09",
+      "status": "NA",
+      "reason": "Sem medida ou número; um grafo é artigo indefinido.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "E"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F10",
+      "status": "NA",
+      "reason": "Sem comparação de desempenho, ranking ou superioridade.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "E"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F11",
+      "status": "NA",
+      "reason": "Sem inferência estatística ou certeza sobre observações.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "E"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F12",
+      "status": "PASS",
+      "reason": "Entity Linking→vinculação de entidades; KG→grafo de conhecimento; LLMs é expandido, sem redefinição.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "E"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F13",
+      "status": "PASS",
+      "reason": "Construção civil explicita Construction; itens de custo não vira geração de orçamento completo.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "E"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F14",
+      "status": "PASS",
+      "reason": "Título nominal único com finalidade no fim, sem inciso que mude seu alcance.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "E"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F15",
+      "status": "PASS",
+      "reason": "Tradução explicitamente rotulada do título próprio, sem atribuir texto de terceiro a si.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "E"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F16",
+      "status": "NA",
+      "reason": "Título nominal não descreve operações; explicação material permanece nas falas05/08, sem substituí-las por nomes.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "E"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F17",
+      "status": "PASS",
+      "reason": "Nomeia o mesmo trabalho, sem mudar planejamento para resultado.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "E"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F18",
+      "status": "PASS",
+      "reason": "Conferidos acentos e concordância de guiada com vinculação e plural de modelos.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "E"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F19",
+      "status": "NA",
+      "reason": "Sem métrica, desfecho ou critério de sucesso.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "E"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F20",
+      "status": "NA",
+      "reason": "Sem alegação de ausência, inexistência ou exaustividade.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "E"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F21",
+      "status": "PASS",
+      "reason": "Origem integral é o rótulo próprio da pesquisa; nenhuma definição externa escondida.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "E"
+        }
+      ]
+    },
+    {
+      "unit": "F0001",
+      "criterion": "F22",
+      "status": "NA",
+      "reason": "Nenhum material de terceiro; tradução do título próprio solicitada pelo autor.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "E"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D01",
+      "status": "PASS",
+      "reason": "Título traduzido corresponde ao original e à saudação sobre vinculação; não certifica resumo ou conclusão.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "E"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D02",
+      "status": "PASS",
+      "reason": "Termos coincidem com o roteiro; Cost Items não é trocado por apenas insumos.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "E"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D03",
+      "status": "PASS",
+      "reason": "Finalidade identificação é a mesma, sem objetivo adicional de orçamento automático.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "E"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D04",
+      "status": "PASS",
+      "reason": "Reúso próprio declarado como alternativa oral; não é novo título oficial publicado.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "E"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D05",
+      "status": "NA",
+      "reason": "Rótulo traduzido não relata avaliação, busca ou síntese de evidências.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "E"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D06",
+      "status": "PASS",
+      "reason": "Não altera mecanismo/configuração nem promete reprodução; fala05 distingue interpretação do LLM e contexto do grafo.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "E"
+        },
+        {
+          "ref": "M"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D07",
+      "status": "NA",
+      "reason": "Sem referência bibliográfica ou fato externo no fragmento.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "E"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D08",
+      "status": "PASS",
+      "reason": "Só deck e roteiro autorizados; sem consulta à dissertação anterior ou mudança de capa.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "E"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D09",
+      "status": "PASS",
+      "reason": "Título identifica o estudo; saudação e fala05 explicam texto/catálogo e papéis, sem pressupor Engenharia Civil.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "E"
+        },
+        {
+          "ref": "A"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D10",
+      "status": "PASS",
+      "reason": "Todo o único título está em F/P/G/D; escopo não se amplia para o restante do roteiro.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "E"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D11",
+      "status": "NA",
+      "reason": "Sem obra externa ou entrada bibliográfica; inventário cobre apenas rótulo próprio.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "E"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D12",
+      "status": "PASS",
+      "reason": "Contrato e origem explícitos, sem pedido aberto; seis etapas localizadas serão exigidas pelo gate desta tradução.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "E"
+        }
+      ]
+    },
+    {
+      "unit": "D0001",
+      "criterion": "D13",
+      "status": "NA",
+      "reason": "Sem família externa de evidências; título do próprio trabalho é fonte suficiente para sua tradução.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "E"
+        }
+      ]
+    },
+    {
+      "unit": "G0001",
+      "criterion": "G01",
+      "status": "PASS",
+      "reason": "Uma alternativa portuguesa para identificar o mesmo trabalho, sem síntese misturada.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "E"
+        }
+      ]
+    },
+    {
+      "unit": "G0001",
+      "criterion": "G02",
+      "status": "PASS",
+      "reason": "Preservados Knowledge Graph-Guided, Entity Linking, LLMs, Identification e Construction Cost Items nos cinco grupos portugueses.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "E"
+        }
+      ]
+    },
+    {
+      "unit": "G0001",
+      "criterion": "G03",
+      "status": "PASS",
+      "reason": "Inserido após título inglês e antes da saudação; esta funciona em qualquer idioma escolhido.",
+      "anchors": [
+        {
+          "ref": "W"
+        },
+        {
+          "ref": "E"
+        },
+        {
+          "ref": "A"
+        }
+      ]
+    }
+  ],
+  "risk_reviews": [],
+  "profile_overrides": {
+    "audience": "Cientistas da Computação no ENIAC, sem pressupor Engenharia Civil",
+    "reader_context": {
+      "assumed_knowledge": [
+        "Fundamentos de Ciência da Computação"
+      ],
+      "not_assumed": [
+        "Engenharia Civil",
+        "Orçamentação de obras",
+        "SINAPI e seus catálogos e cadernos técnicos"
+      ],
+      "explanation_policy": "Definir os conceitos da construção civil antes de depender deles; explicar objeto, função, relações e consequência para a pesquisa. Não tratar familiaridade com Computação como domínio automático de toda técnica especializada."
+    }
+  },
+  "references": [],
+  "source_requests": [],
+  "workflow": {
+    "steps": [
+      {
+        "id": "contract",
+        "status": "DONE",
+        "reason": "Fonte do título separada corretamente como original e como contexto da capa, público/escopo da tradução conferidos.",
+        "anchors": [
+          {
+            "ref": "W"
+          },
+          {
+            "ref": "E"
+          },
+          {
+            "ref": "A"
+          }
+        ],
+        "basis_sha256": "def2cde5108938c96986dedbe7072ae78fce73a420279c8ca7544e1678dcfd32",
+        "recorded_at": "2026-10-19T11:37:03.338412+00:00",
+        "reviewer": "root-titulo-pt-2026-10-19"
+      },
+      {
+        "id": "draft",
+        "status": "DONE",
+        "reason": "Título português completo e correspondência no roteiro/N conferidos; nenhuma mudança da versão textual.",
+        "anchors": [
+          {
+            "ref": "W"
+          },
+          {
+            "ref": "E"
+          },
+          {
+            "ref": "A"
+          }
+        ],
+        "basis_sha256": "def2cde5108938c96986dedbe7072ae78fce73a420279c8ca7544e1678dcfd32",
+        "recorded_at": "2026-10-19T11:37:03.416577+00:00",
+        "reviewer": "root-titulo-pt-2026-10-19"
+      },
+      {
+        "id": "initial_review",
+        "status": "DONE",
+        "reason": "45 critérios e única proposição autoral reexaminados; cinco grupos nominais mantidos e nenhum alerta.",
+        "anchors": [
+          {
+            "ref": "W"
+          },
+          {
+            "ref": "E"
+          },
+          {
+            "ref": "A"
+          }
+        ],
+        "basis_sha256": "3e5f3e1f8024c76df21374582578c991a642b3368ccf3d9c47029ca6709c7bbf",
+        "recorded_at": "2026-10-19T11:37:03.495183+00:00",
+        "reviewer": "root-titulo-pt-2026-10-19"
+      },
+      {
+        "id": "source_search",
+        "status": "DONE",
+        "reason": "Título próprio original e contexto acessíveis no projeto; sem fonte externa necessária ou pedido aberto.",
+        "anchors": [
+          {
+            "ref": "W"
+          },
+          {
+            "ref": "E"
+          },
+          {
+            "ref": "A"
+          }
+        ],
+        "basis_sha256": "8fc6756b78844e17dec454ae5841ac10845715f6afe0d406649ca9e55772418c",
+        "recorded_at": "2026-10-19T11:37:03.576829+00:00",
+        "reviewer": "root-titulo-pt-2026-10-19"
+      },
+      {
+        "id": "source_validation",
+        "status": "DONE",
+        "reason": "Fonte original consultada na capa e corretamente registrada com papel original; cinco correspondências lexicais e fronteiras verificadas.",
+        "anchors": [
+          {
+            "ref": "W"
+          },
+          {
+            "ref": "E"
+          },
+          {
+            "ref": "A"
+          }
+        ],
+        "basis_sha256": "8fc6756b78844e17dec454ae5841ac10845715f6afe0d406649ca9e55772418c",
+        "recorded_at": "2026-10-19T11:37:03.660703+00:00",
+        "reviewer": "root-titulo-pt-2026-10-19"
+      },
+      {
+        "id": "final_review",
+        "status": "DONE",
+        "reason": "Alternativa de tradução final conferida com a capa inglesa e saudação; não acrescenta resultado e não aprova outros trechos.",
+        "anchors": [
+          {
+            "ref": "W"
+          },
+          {
+            "ref": "E"
+          },
+          {
+            "ref": "A"
+          }
+        ],
+        "basis_sha256": "f51aaca0edd344851385b7730f4d23fcfd1047eacbccd6ad099f16260cee0272",
+        "recorded_at": "2026-10-19T11:37:03.738427+00:00",
+        "reviewer": "root-titulo-pt-2026-10-19"
+      }
+    ],
+    "history": [],
+    "reconciliation": null
+  },
+  "attribution_reviews": [
+    {
+      "unit": "F0001",
+      "unit_sha256": "ac176304ca72b76c988e6f5f7649c229c7a1674351535235c6ab7719337b5aa7",
+      "status": "PASS",
+      "reason": "Tradução de rótulo próprio integral, sem desempenho ou definição de terceiro.",
+      "claims": [
+        {
+          "id": "C-TITULO-PT",
+          "start": 0,
+          "end": 151,
+          "quote": "Vinculação de entidades guiada por um grafo de conhecimento com grandes modelos de linguagem para a identificação de itens de custo da construção civil",
+          "origin": "organizational",
+          "mode": "label",
+          "status": "PASS",
+          "reason": "Nome próprio do trabalho em português; cinco grupos preservam tarefa, recursos e finalidade.",
+          "support": [
+            {
+              "source": "ORIGINAL",
+              "quote": "Knowledge Graph-Guided Entity Linking with LLMs for the Identification of Construction Cost Items",
+              "locator": "Capa01, título"
+            }
+          ],
+          "citations": []
+        }
+      ]
+    }
+  ]
+}

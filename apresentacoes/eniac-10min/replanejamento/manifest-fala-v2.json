@@ -1,0 +1,2670 @@
+{
+  "schema_version": 1,
+  "document_sha256": "2d1f50eb166afcf64741a920546997b839d1bcb069e387066c54d2d97f4ad108",
+  "catalog_sha256": "516a705a154bd207268f16d67149109cdd23bd9a7a0ff23c1243662d70f6f856",
+  "protocol_sha256": "6e88e0ee0de1d16a3e99f31aaccd71e5efe6611a0cf0604cea2f3322cff09571",
+  "format": "markdown",
+  "scope": "document",
+  "profile": {
+    "path": "/home/rrdls/eqm-code-renato-ramos/perfil-escrita.json",
+    "sha256": "115e7ff7e58d6cd0eed4578bdc927176d3d340bfca70e80b40c7f1ead89e700d",
+    "data": {
+      "schema_version": 1,
+      "language": "pt-BR",
+      "audience": "Banca de mestrado e pesquisadores de Ciência da Computação",
+      "discipline": "Ciência da Computação aplicada à construção civil",
+      "reader_context": {
+        "assumed_knowledge": [
+          "Fundamentos de Ciência da Computação"
+        ],
+        "not_assumed": [
+          "Engenharia Civil",
+          "Orçamentação de obras",
+          "SINAPI e seus catálogos e cadernos técnicos"
+        ],
+        "explanation_policy": "Definir os conceitos da construção civil antes de depender deles; explicar objeto, função, relações e consequência para a pesquisa. Não tratar familiaridade com Computação como domínio automático de toda técnica especializada."
+      },
+      "citation_policy": {
+        "external_sentence_citation": true,
+        "consulted_support_required": true,
+        "verified_reference_required": true,
+        "common_knowledge_exemption": false
+      }
+    },
+    "selection": "explicit"
+  },
+  "units": [
+    {
+      "id": "H0001",
+      "kind": "heading",
+      "start": 2,
+      "end": 34,
+      "line": 1,
+      "text": "Roteiro integral de fala — ENIAC",
+      "level": 1
+    },
+    {
+      "id": "P0001",
+      "kind": "paragraph",
+      "start": 36,
+      "end": 429,
+      "line": 3,
+      "text": "Versão de trabalho para estudo e ensaio. A conferência científica desta redação está em andamento; os slides novos ainda não foram produzidos. Os tempos são metas editoriais, não um ensaio cronometrado. Leia em voz alta apenas os parágrafos de fala; títulos, tempos e chamadas bibliográficas são apoio de estudo. As referências ficam documentadas separadamente e não precisam ser pronunciadas."
+    },
+    {
+      "id": "F0001",
+      "kind": "sentence",
+      "start": 36,
+      "end": 76,
+      "line": 3,
+      "text": "Versão de trabalho para estudo e ensaio.",
+      "parent": "P0001"
+    },
+    {
+      "id": "F0002",
+      "kind": "sentence",
+      "start": 77,
+      "end": 178,
+      "line": 3,
+      "text": "A conferência científica desta redação está em andamento; os slides novos ainda não foram produzidos.",
+      "parent": "P0001"
+    },
+    {
+      "id": "F0003",
+      "kind": "sentence",
+      "start": 179,
+      "end": 238,
+      "line": 3,
+      "text": "Os tempos são metas editoriais, não um ensaio cronometrado.",
+      "parent": "P0001"
+    },
+    {
+      "id": "F0004",
+      "kind": "sentence",
+      "start": 239,
+      "end": 348,
+      "line": 3,
+      "text": "Leia em voz alta apenas os parágrafos de fala; títulos, tempos e chamadas bibliográficas são apoio de estudo.",
+      "parent": "P0001"
+    },
+    {
+      "id": "F0005",
+      "kind": "sentence",
+      "start": 349,
+      "end": 429,
+      "line": 3,
+      "text": "As referências ficam documentadas separadamente e não precisam ser pronunciadas.",
+      "parent": "P0001"
+    },
+    {
+      "id": "T0001",
+      "kind": "transition",
+      "start": 36,
+      "end": 178,
+      "line": 3,
+      "text": "Versão de trabalho para estudo e ensaio. A conferência científica desta redação está em andamento; os slides novos ainda não foram produzidos.",
+      "source": "F0001",
+      "target": "F0002",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0002",
+      "kind": "transition",
+      "start": 77,
+      "end": 238,
+      "line": 3,
+      "text": "A conferência científica desta redação está em andamento; os slides novos ainda não foram produzidos. Os tempos são metas editoriais, não um ensaio cronometrado.",
+      "source": "F0002",
+      "target": "F0003",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0003",
+      "kind": "transition",
+      "start": 179,
+      "end": 348,
+      "line": 3,
+      "text": "Os tempos são metas editoriais, não um ensaio cronometrado. Leia em voz alta apenas os parágrafos de fala; títulos, tempos e chamadas bibliográficas são apoio de estudo.",
+      "source": "F0003",
+      "target": "F0004",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0004",
+      "kind": "transition",
+      "start": 239,
+      "end": 429,
+      "line": 3,
+      "text": "Leia em voz alta apenas os parágrafos de fala; títulos, tempos e chamadas bibliográficas são apoio de estudo. As referências ficam documentadas separadamente e não precisam ser pronunciadas.",
+      "source": "F0004",
+      "target": "F0005",
+      "boundary": "sentence"
+    },
+    {
+      "id": "H0002",
+      "kind": "heading",
+      "start": 434,
+      "end": 461,
+      "line": 5,
+      "text": "Slide 01 — Título e autoria",
+      "level": 2
+    },
+    {
+      "id": "P0002",
+      "kind": "paragraph",
+      "start": 463,
+      "end": 504,
+      "line": 7,
+      "text": "Tempo-alvo: 20 segundos. Acumulado: 0:20."
+    },
+    {
+      "id": "F0006",
+      "kind": "sentence",
+      "start": 463,
+      "end": 487,
+      "line": 7,
+      "text": "Tempo-alvo: 20 segundos.",
+      "parent": "P0002"
+    },
+    {
+      "id": "F0007",
+      "kind": "sentence",
+      "start": 488,
+      "end": 504,
+      "line": 7,
+      "text": "Acumulado: 0:20.",
+      "parent": "P0002"
+    },
+    {
+      "id": "T0005",
+      "kind": "transition",
+      "start": 463,
+      "end": 504,
+      "line": 7,
+      "text": "Tempo-alvo: 20 segundos. Acumulado: 0:20.",
+      "source": "F0006",
+      "target": "F0007",
+      "boundary": "sentence"
+    },
+    {
+      "id": "P0003",
+      "kind": "paragraph",
+      "start": 506,
+      "end": 797,
+      "line": 9,
+      "text": "Olá, sou Renato Ramos, da UFSC. Este trabalho tem coautoria de Renato Fileto, também da UFSC, e Diego Calvetti, da Pontificia Universidad Católica de Chile. Investigamos a associação de descrições de projetos a serviços de referência, combinando modelos de linguagem e grafo de conhecimento."
+    },
+    {
+      "id": "F0008",
+      "kind": "sentence",
+      "start": 506,
+      "end": 537,
+      "line": 9,
+      "text": "Olá, sou Renato Ramos, da UFSC.",
+      "parent": "P0003"
+    },
+    {
+      "id": "F0009",
+      "kind": "sentence",
+      "start": 538,
+      "end": 662,
+      "line": 9,
+      "text": "Este trabalho tem coautoria de Renato Fileto, também da UFSC, e Diego Calvetti, da Pontificia Universidad Católica de Chile.",
+      "parent": "P0003"
+    },
+    {
+      "id": "F0010",
+      "kind": "sentence",
+      "start": 663,
+      "end": 797,
+      "line": 9,
+      "text": "Investigamos a associação de descrições de projetos a serviços de referência, combinando modelos de linguagem e grafo de conhecimento.",
+      "parent": "P0003"
+    },
+    {
+      "id": "T0006",
+      "kind": "transition",
+      "start": 506,
+      "end": 662,
+      "line": 9,
+      "text": "Olá, sou Renato Ramos, da UFSC. Este trabalho tem coautoria de Renato Fileto, também da UFSC, e Diego Calvetti, da Pontificia Universidad Católica de Chile.",
+      "source": "F0008",
+      "target": "F0009",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0007",
+      "kind": "transition",
+      "start": 538,
+      "end": 797,
+      "line": 9,
+      "text": "Este trabalho tem coautoria de Renato Fileto, também da UFSC, e Diego Calvetti, da Pontificia Universidad Católica de Chile. Investigamos a associação de descrições de projetos a serviços de referência, combinando modelos de linguagem e grafo de conhecimento.",
+      "source": "F0009",
+      "target": "F0010",
+      "boundary": "sentence"
+    },
+    {
+      "id": "H0003",
+      "kind": "heading",
+      "start": 802,
+      "end": 850,
+      "line": 11,
+      "text": "Slide 02 — Da descrição ao serviço de referência",
+      "level": 2
+    },
+    {
+      "id": "P0004",
+      "kind": "paragraph",
+      "start": 852,
+      "end": 893,
+      "line": 13,
+      "text": "Tempo-alvo: 45 segundos. Acumulado: 1:05."
+    },
+    {
+      "id": "F0011",
+      "kind": "sentence",
+      "start": 852,
+      "end": 876,
+      "line": 13,
+      "text": "Tempo-alvo: 45 segundos.",
+      "parent": "P0004"
+    },
+    {
+      "id": "F0012",
+      "kind": "sentence",
+      "start": 877,
+      "end": 893,
+      "line": 13,
+      "text": "Acumulado: 1:05.",
+      "parent": "P0004"
+    },
+    {
+      "id": "T0008",
+      "kind": "transition",
+      "start": 852,
+      "end": 893,
+      "line": 13,
+      "text": "Tempo-alvo: 45 segundos. Acumulado: 1:05.",
+      "source": "F0011",
+      "target": "F0012",
+      "boundary": "sentence"
+    },
+    {
+      "id": "P0005",
+      "kind": "paragraph",
+      "start": 895,
+      "end": 1102,
+      "line": 15,
+      "text": "O SINAPI é o Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil [IBGE, 2017]. Neste trabalho, queremos associar uma descrição de projeto a um serviço identificado por código nesse catálogo."
+    },
+    {
+      "id": "F0013",
+      "kind": "sentence",
+      "start": 895,
+      "end": 990,
+      "line": 15,
+      "text": "O SINAPI é o Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil [IBGE, 2017].",
+      "parent": "P0005"
+    },
+    {
+      "id": "F0014",
+      "kind": "sentence",
+      "start": 991,
+      "end": 1102,
+      "line": 15,
+      "text": "Neste trabalho, queremos associar uma descrição de projeto a um serviço identificado por código nesse catálogo.",
+      "parent": "P0005"
+    },
+    {
+      "id": "T0009",
+      "kind": "transition",
+      "start": 895,
+      "end": 1102,
+      "line": 15,
+      "text": "O SINAPI é o Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil [IBGE, 2017]. Neste trabalho, queremos associar uma descrição de projeto a um serviço identificado por código nesse catálogo.",
+      "source": "F0013",
+      "target": "F0014",
+      "boundary": "sentence"
+    },
+    {
+      "id": "P0006",
+      "kind": "paragraph",
+      "start": 1104,
+      "end": 1357,
+      "line": 17,
+      "text": "Vamos acompanhar um tubo de PVC para esgoto, com dimensão nominal de 100 milímetros. O alvo da associação não é simplesmente o material tubo: por exemplo, o serviço 89714 inclui seu fornecimento e sua instalação em uma condição específica [CAIXA, 2023]."
+    },
+    {
+      "id": "F0015",
+      "kind": "sentence",
+      "start": 1104,
+      "end": 1188,
+      "line": 17,
+      "text": "Vamos acompanhar um tubo de PVC para esgoto, com dimensão nominal de 100 milímetros.",
+      "parent": "P0006"
+    },
+    {
+      "id": "F0016",
+      "kind": "sentence",
+      "start": 1189,
+      "end": 1357,
+      "line": 17,
+      "text": "O alvo da associação não é simplesmente o material tubo: por exemplo, o serviço 89714 inclui seu fornecimento e sua instalação em uma condição específica [CAIXA, 2023].",
+      "parent": "P0006"
+    },
+    {
+      "id": "T0010",
+      "kind": "transition",
+      "start": 1104,
+      "end": 1357,
+      "line": 17,
+      "text": "Vamos acompanhar um tubo de PVC para esgoto, com dimensão nominal de 100 milímetros. O alvo da associação não é simplesmente o material tubo: por exemplo, o serviço 89714 inclui seu fornecimento e sua instalação em uma condição específica [CAIXA, 2023].",
+      "source": "F0015",
+      "target": "F0016",
+      "boundary": "sentence"
+    },
+    {
+      "id": "P0007",
+      "kind": "paragraph",
+      "start": 1359,
+      "end": 1516,
+      "line": 19,
+      "text": "Identificamos serviços, não calculamos um orçamento completo. A dificuldade é que a descrição pode omitir diferenças usadas pelo catálogo para distingui-los."
+    },
+    {
+      "id": "F0017",
+      "kind": "sentence",
+      "start": 1359,
+      "end": 1420,
+      "line": 19,
+      "text": "Identificamos serviços, não calculamos um orçamento completo.",
+      "parent": "P0007"
+    },
+    {
+      "id": "F0018",
+      "kind": "sentence",
+      "start": 1421,
+      "end": 1516,
+      "line": 19,
+      "text": "A dificuldade é que a descrição pode omitir diferenças usadas pelo catálogo para distingui-los.",
+      "parent": "P0007"
+    },
+    {
+      "id": "T0011",
+      "kind": "transition",
+      "start": 1359,
+      "end": 1516,
+      "line": 19,
+      "text": "Identificamos serviços, não calculamos um orçamento completo. A dificuldade é que a descrição pode omitir diferenças usadas pelo catálogo para distingui-los.",
+      "source": "F0017",
+      "target": "F0018",
+      "boundary": "sentence"
+    },
+    {
+      "id": "H0004",
+      "kind": "heading",
+      "start": 1521,
+      "end": 1566,
+      "line": 21,
+      "text": "Slide 03 — O mesmo tubo, condições diferentes",
+      "level": 2
+    },
+    {
+      "id": "P0008",
+      "kind": "paragraph",
+      "start": 1568,
+      "end": 1609,
+      "line": 23,
+      "text": "Tempo-alvo: 55 segundos. Acumulado: 2:00."
+    },
+    {
+      "id": "F0019",
+      "kind": "sentence",
+      "start": 1568,
+      "end": 1592,
+      "line": 23,
+      "text": "Tempo-alvo: 55 segundos.",
+      "parent": "P0008"
+    },
+    {
+      "id": "F0020",
+      "kind": "sentence",
+      "start": 1593,
+      "end": 1609,
+      "line": 23,
+      "text": "Acumulado: 2:00.",
+      "parent": "P0008"
+    },
+    {
+      "id": "T0012",
+      "kind": "transition",
+      "start": 1568,
+      "end": 1609,
+      "line": 23,
+      "text": "Tempo-alvo: 55 segundos. Acumulado: 2:00.",
+      "source": "F0019",
+      "target": "F0020",
+      "boundary": "sentence"
+    },
+    {
+      "id": "P0009",
+      "kind": "paragraph",
+      "start": 1611,
+      "end": 1902,
+      "line": 25,
+      "text": "No caderno de esgoto, os ramais são trechos horizontais que recebem o esgoto dos pontos de coleta [CAIXA, 2023]. As prumadas correspondem aos encaminhamentos verticais, enquanto os subcoletores aéreos recebem esses encaminhamentos e conduzem o esgoto até tubulações enterradas [CAIXA, 2023]."
+    },
+    {
+      "id": "F0021",
+      "kind": "sentence",
+      "start": 1611,
+      "end": 1723,
+      "line": 25,
+      "text": "No caderno de esgoto, os ramais são trechos horizontais que recebem o esgoto dos pontos de coleta [CAIXA, 2023].",
+      "parent": "P0009"
+    },
+    {
+      "id": "F0022",
+      "kind": "sentence",
+      "start": 1724,
+      "end": 1902,
+      "line": 25,
+      "text": "As prumadas correspondem aos encaminhamentos verticais, enquanto os subcoletores aéreos recebem esses encaminhamentos e conduzem o esgoto até tubulações enterradas [CAIXA, 2023].",
+      "parent": "P0009"
+    },
+    {
+      "id": "T0013",
+      "kind": "transition",
+      "start": 1611,
+      "end": 1902,
+      "line": 25,
+      "text": "No caderno de esgoto, os ramais são trechos horizontais que recebem o esgoto dos pontos de coleta [CAIXA, 2023]. As prumadas correspondem aos encaminhamentos verticais, enquanto os subcoletores aéreos recebem esses encaminhamentos e conduzem o esgoto até tubulações enterradas [CAIXA, 2023].",
+      "source": "F0021",
+      "target": "F0022",
+      "boundary": "sentence"
+    },
+    {
+      "id": "P0010",
+      "kind": "paragraph",
+      "start": 1904,
+      "end": 2065,
+      "line": 27,
+      "text": "Para tubos de dimensão nominal de 100 milímetros, o caderno distingue os serviços 89714, em ramal; 89800, em prumada; e 89848, em subcoletor aéreo [CAIXA, 2023]."
+    },
+    {
+      "id": "F0023",
+      "kind": "sentence",
+      "start": 1904,
+      "end": 2065,
+      "line": 27,
+      "text": "Para tubos de dimensão nominal de 100 milímetros, o caderno distingue os serviços 89714, em ramal; 89800, em prumada; e 89848, em subcoletor aéreo [CAIXA, 2023].",
+      "parent": "P0010"
+    },
+    {
+      "id": "P0011",
+      "kind": "paragraph",
+      "start": 2067,
+      "end": 2335,
+      "line": 29,
+      "text": "A descrição que usamos como exemplo não informa essa posição. Por isso, sua referência aceita alternativas, em vez de presumir um único código. Nossa proposta é representar explicitamente essas distinções e investigar seu uso na vinculação das descrições aos serviços."
+    },
+    {
+      "id": "F0024",
+      "kind": "sentence",
+      "start": 2067,
+      "end": 2128,
+      "line": 29,
+      "text": "A descrição que usamos como exemplo não informa essa posição.",
+      "parent": "P0011"
+    },
+    {
+      "id": "F0025",
+      "kind": "sentence",
+      "start": 2129,
+      "end": 2210,
+      "line": 29,
+      "text": "Por isso, sua referência aceita alternativas, em vez de presumir um único código.",
+      "parent": "P0011"
+    },
+    {
+      "id": "F0026",
+      "kind": "sentence",
+      "start": 2211,
+      "end": 2335,
+      "line": 29,
+      "text": "Nossa proposta é representar explicitamente essas distinções e investigar seu uso na vinculação das descrições aos serviços.",
+      "parent": "P0011"
+    },
+    {
+      "id": "T0014",
+      "kind": "transition",
+      "start": 2067,
+      "end": 2210,
+      "line": 29,
+      "text": "A descrição que usamos como exemplo não informa essa posição. Por isso, sua referência aceita alternativas, em vez de presumir um único código.",
+      "source": "F0024",
+      "target": "F0025",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0015",
+      "kind": "transition",
+      "start": 2129,
+      "end": 2335,
+      "line": 29,
+      "text": "Por isso, sua referência aceita alternativas, em vez de presumir um único código. Nossa proposta é representar explicitamente essas distinções e investigar seu uso na vinculação das descrições aos serviços.",
+      "source": "F0025",
+      "target": "F0026",
+      "boundary": "sentence"
+    },
+    {
+      "id": "H0005",
+      "kind": "heading",
+      "start": 2340,
+      "end": 2393,
+      "line": 31,
+      "text": "Slide 04 — A ontologia organiza o que será consultado",
+      "level": 2
+    },
+    {
+      "id": "P0012",
+      "kind": "paragraph",
+      "start": 2395,
+      "end": 2436,
+      "line": 33,
+      "text": "Tempo-alvo: 55 segundos. Acumulado: 2:55."
+    },
+    {
+      "id": "F0027",
+      "kind": "sentence",
+      "start": 2395,
+      "end": 2419,
+      "line": 33,
+      "text": "Tempo-alvo: 55 segundos.",
+      "parent": "P0012"
+    },
+    {
+      "id": "F0028",
+      "kind": "sentence",
+      "start": 2420,
+      "end": 2436,
+      "line": 33,
+      "text": "Acumulado: 2:55.",
+      "parent": "P0012"
+    },
+    {
+      "id": "T0016",
+      "kind": "transition",
+      "start": 2395,
+      "end": 2436,
+      "line": 33,
+      "text": "Tempo-alvo: 55 segundos. Acumulado: 2:55.",
+      "source": "F0027",
+      "target": "F0028",
+      "boundary": "sentence"
+    },
+    {
+      "id": "P0013",
+      "kind": "paragraph",
+      "start": 2438,
+      "end": 2680,
+      "line": 35,
+      "text": "Começamos pelo modelo de representação. Nossa ontologia declara tipos de entidade e propriedades: distingue serviços, componentes, cadernos técnicos, atributos e valores. A partir desse esquema, registramos serviços concretos e suas relações."
+    },
+    {
+      "id": "F0029",
+      "kind": "sentence",
+      "start": 2438,
+      "end": 2477,
+      "line": 35,
+      "text": "Começamos pelo modelo de representação.",
+      "parent": "P0013"
+    },
+    {
+      "id": "F0030",
+      "kind": "sentence",
+      "start": 2478,
+      "end": 2608,
+      "line": 35,
+      "text": "Nossa ontologia declara tipos de entidade e propriedades: distingue serviços, componentes, cadernos técnicos, atributos e valores.",
+      "parent": "P0013"
+    },
+    {
+      "id": "F0031",
+      "kind": "sentence",
+      "start": 2609,
+      "end": 2680,
+      "line": 35,
+      "text": "A partir desse esquema, registramos serviços concretos e suas relações.",
+      "parent": "P0013"
+    },
+    {
+      "id": "T0017",
+      "kind": "transition",
+      "start": 2438,
+      "end": 2608,
+      "line": 35,
+      "text": "Começamos pelo modelo de representação. Nossa ontologia declara tipos de entidade e propriedades: distingue serviços, componentes, cadernos técnicos, atributos e valores.",
+      "source": "F0029",
+      "target": "F0030",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0018",
+      "kind": "transition",
+      "start": 2478,
+      "end": 2680,
+      "line": 35,
+      "text": "Nossa ontologia declara tipos de entidade e propriedades: distingue serviços, componentes, cadernos técnicos, atributos e valores. A partir desse esquema, registramos serviços concretos e suas relações.",
+      "source": "F0030",
+      "target": "F0031",
+      "boundary": "sentence"
+    },
+    {
+      "id": "P0014",
+      "kind": "paragraph",
+      "start": 2682,
+      "end": 2874,
+      "line": 37,
+      "text": "A distinção entre terminologia e asserções sobre instâncias é conhecida como TBox e ABox [Herman, 2005]. Aqui, ela separa esquema e registros, sem alegar uma axiomatização completa do domínio."
+    },
+    {
+      "id": "F0032",
+      "kind": "sentence",
+      "start": 2682,
+      "end": 2786,
+      "line": 37,
+      "text": "A distinção entre terminologia e asserções sobre instâncias é conhecida como TBox e ABox [Herman, 2005].",
+      "parent": "P0014"
+    },
+    {
+      "id": "F0033",
+      "kind": "sentence",
+      "start": 2787,
+      "end": 2874,
+      "line": 37,
+      "text": "Aqui, ela separa esquema e registros, sem alegar uma axiomatização completa do domínio.",
+      "parent": "P0014"
+    },
+    {
+      "id": "T0019",
+      "kind": "transition",
+      "start": 2682,
+      "end": 2874,
+      "line": 37,
+      "text": "A distinção entre terminologia e asserções sobre instâncias é conhecida como TBox e ABox [Herman, 2005]. Aqui, ela separa esquema e registros, sem alegar uma axiomatização completa do domínio.",
+      "source": "F0032",
+      "target": "F0033",
+      "boundary": "sentence"
+    },
+    {
+      "id": "P0015",
+      "kind": "paragraph",
+      "start": 2876,
+      "end": 3128,
+      "line": 39,
+      "text": "Conservamos o componente original e o associamos a uma família normalizada. Selecionar a família TUBO preserva as variantes de instalação: organiza a navegação, sem declarar componentes iguais. Como preencher essa representação a partir dos documentos?"
+    },
+    {
+      "id": "F0034",
+      "kind": "sentence",
+      "start": 2876,
+      "end": 2951,
+      "line": 39,
+      "text": "Conservamos o componente original e o associamos a uma família normalizada.",
+      "parent": "P0015"
+    },
+    {
+      "id": "F0035",
+      "kind": "sentence",
+      "start": 2952,
+      "end": 3069,
+      "line": 39,
+      "text": "Selecionar a família TUBO preserva as variantes de instalação: organiza a navegação, sem declarar componentes iguais.",
+      "parent": "P0015"
+    },
+    {
+      "id": "F0036",
+      "kind": "sentence",
+      "start": 3070,
+      "end": 3128,
+      "line": 39,
+      "text": "Como preencher essa representação a partir dos documentos?",
+      "parent": "P0015"
+    },
+    {
+      "id": "T0020",
+      "kind": "transition",
+      "start": 2876,
+      "end": 3069,
+      "line": 39,
+      "text": "Conservamos o componente original e o associamos a uma família normalizada. Selecionar a família TUBO preserva as variantes de instalação: organiza a navegação, sem declarar componentes iguais.",
+      "source": "F0034",
+      "target": "F0035",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0021",
+      "kind": "transition",
+      "start": 2952,
+      "end": 3128,
+      "line": 39,
+      "text": "Selecionar a família TUBO preserva as variantes de instalação: organiza a navegação, sem declarar componentes iguais. Como preencher essa representação a partir dos documentos?",
+      "source": "F0035",
+      "target": "F0036",
+      "boundary": "sentence"
+    },
+    {
+      "id": "H0006",
+      "kind": "heading",
+      "start": 3133,
+      "end": 3168,
+      "line": 41,
+      "text": "Slide 05 — Da documentação ao grafo",
+      "level": 2
+    },
+    {
+      "id": "P0016",
+      "kind": "paragraph",
+      "start": 3170,
+      "end": 3211,
+      "line": 43,
+      "text": "Tempo-alvo: 60 segundos. Acumulado: 3:55."
+    },
+    {
+      "id": "F0037",
+      "kind": "sentence",
+      "start": 3170,
+      "end": 3194,
+      "line": 43,
+      "text": "Tempo-alvo: 60 segundos.",
+      "parent": "P0016"
+    },
+    {
+      "id": "F0038",
+      "kind": "sentence",
+      "start": 3195,
+      "end": 3211,
+      "line": 43,
+      "text": "Acumulado: 3:55.",
+      "parent": "P0016"
+    },
+    {
+      "id": "T0022",
+      "kind": "transition",
+      "start": 3170,
+      "end": 3211,
+      "line": 43,
+      "text": "Tempo-alvo: 60 segundos. Acumulado: 3:55.",
+      "source": "F0037",
+      "target": "F0038",
+      "boundary": "sentence"
+    },
+    {
+      "id": "P0017",
+      "kind": "paragraph",
+      "start": 3213,
+      "end": 3428,
+      "line": 45,
+      "text": "Os cadernos técnicos apresentam composições com código, descrição e árvores de fatores [CAIXA, 2023]. Extraímos imagens e usamos leitura multimodal para solicitar o caminho ativo, separado das alternativas visíveis."
+    },
+    {
+      "id": "F0039",
+      "kind": "sentence",
+      "start": 3213,
+      "end": 3314,
+      "line": 45,
+      "text": "Os cadernos técnicos apresentam composições com código, descrição e árvores de fatores [CAIXA, 2023].",
+      "parent": "P0017"
+    },
+    {
+      "id": "F0040",
+      "kind": "sentence",
+      "start": 3315,
+      "end": 3428,
+      "line": 45,
+      "text": "Extraímos imagens e usamos leitura multimodal para solicitar o caminho ativo, separado das alternativas visíveis.",
+      "parent": "P0017"
+    },
+    {
+      "id": "T0023",
+      "kind": "transition",
+      "start": 3213,
+      "end": 3428,
+      "line": 45,
+      "text": "Os cadernos técnicos apresentam composições com código, descrição e árvores de fatores [CAIXA, 2023]. Extraímos imagens e usamos leitura multimodal para solicitar o caminho ativo, separado das alternativas visíveis.",
+      "source": "F0039",
+      "target": "F0040",
+      "boundary": "sentence"
+    },
+    {
+      "id": "P0018",
+      "kind": "paragraph",
+      "start": 3430,
+      "end": 3679,
+      "line": 47,
+      "text": "Na composição 89714, o caminho passa pelo componente instalado em ramal e pela dimensão nominal de 100 milímetros [CAIXA, 2023]. Reunimos caminhos com prefixos comuns e associamos as folhas aos códigos e às descrições extraídos do texto das páginas."
+    },
+    {
+      "id": "F0041",
+      "kind": "sentence",
+      "start": 3430,
+      "end": 3558,
+      "line": 47,
+      "text": "Na composição 89714, o caminho passa pelo componente instalado em ramal e pela dimensão nominal de 100 milímetros [CAIXA, 2023].",
+      "parent": "P0018"
+    },
+    {
+      "id": "F0042",
+      "kind": "sentence",
+      "start": 3559,
+      "end": 3679,
+      "line": 47,
+      "text": "Reunimos caminhos com prefixos comuns e associamos as folhas aos códigos e às descrições extraídos do texto das páginas.",
+      "parent": "P0018"
+    },
+    {
+      "id": "T0024",
+      "kind": "transition",
+      "start": 3430,
+      "end": 3679,
+      "line": 47,
+      "text": "Na composição 89714, o caminho passa pelo componente instalado em ramal e pela dimensão nominal de 100 milímetros [CAIXA, 2023]. Reunimos caminhos com prefixos comuns e associamos as folhas aos códigos e às descrições extraídos do texto das páginas.",
+      "source": "F0041",
+      "target": "F0042",
+      "boundary": "sentence"
+    },
+    {
+      "id": "P0019",
+      "kind": "paragraph",
+      "start": 3681,
+      "end": 3857,
+      "line": 49,
+      "text": "Representamos essas informações como entidades e relações, incorporando organização e normalização. Os registros mantêm documento, página e imagem de origem quando disponíveis."
+    },
+    {
+      "id": "F0043",
+      "kind": "sentence",
+      "start": 3681,
+      "end": 3780,
+      "line": 49,
+      "text": "Representamos essas informações como entidades e relações, incorporando organização e normalização.",
+      "parent": "P0019"
+    },
+    {
+      "id": "F0044",
+      "kind": "sentence",
+      "start": 3781,
+      "end": 3857,
+      "line": 49,
+      "text": "Os registros mantêm documento, página e imagem de origem quando disponíveis.",
+      "parent": "P0019"
+    },
+    {
+      "id": "T0025",
+      "kind": "transition",
+      "start": 3681,
+      "end": 3857,
+      "line": 49,
+      "text": "Representamos essas informações como entidades e relações, incorporando organização e normalização. Os registros mantêm documento, página e imagem de origem quando disponíveis.",
+      "source": "F0043",
+      "target": "F0044",
+      "boundary": "sentence"
+    },
+    {
+      "id": "P0020",
+      "kind": "paragraph",
+      "start": 3859,
+      "end": 4007,
+      "line": 51,
+      "text": "Isso permite localizar a origem, mas não garante leitura documental perfeita. A construção inclui decisões de curadoria e permanece sujeita a erros."
+    },
+    {
+      "id": "F0045",
+      "kind": "sentence",
+      "start": 3859,
+      "end": 3936,
+      "line": 51,
+      "text": "Isso permite localizar a origem, mas não garante leitura documental perfeita.",
+      "parent": "P0020"
+    },
+    {
+      "id": "F0046",
+      "kind": "sentence",
+      "start": 3937,
+      "end": 4007,
+      "line": 51,
+      "text": "A construção inclui decisões de curadoria e permanece sujeita a erros.",
+      "parent": "P0020"
+    },
+    {
+      "id": "T0026",
+      "kind": "transition",
+      "start": 3859,
+      "end": 4007,
+      "line": 51,
+      "text": "Isso permite localizar a origem, mas não garante leitura documental perfeita. A construção inclui decisões de curadoria e permanece sujeita a erros.",
+      "source": "F0045",
+      "target": "F0046",
+      "boundary": "sentence"
+    },
+    {
+      "id": "H0007",
+      "kind": "heading",
+      "start": 4012,
+      "end": 4051,
+      "line": 53,
+      "text": "Slide 06 — Um serviço concreto no grafo",
+      "level": 2
+    },
+    {
+      "id": "P0021",
+      "kind": "paragraph",
+      "start": 4053,
+      "end": 4094,
+      "line": 55,
+      "text": "Tempo-alvo: 45 segundos. Acumulado: 4:40."
+    },
+    {
+      "id": "F0047",
+      "kind": "sentence",
+      "start": 4053,
+      "end": 4077,
+      "line": 55,
+      "text": "Tempo-alvo: 45 segundos.",
+      "parent": "P0021"
+    },
+    {
+      "id": "F0048",
+      "kind": "sentence",
+      "start": 4078,
+      "end": 4094,
+      "line": 55,
+      "text": "Acumulado: 4:40.",
+      "parent": "P0021"
+    },
+    {
+      "id": "T0027",
+      "kind": "transition",
+      "start": 4053,
+      "end": 4094,
+      "line": 55,
+      "text": "Tempo-alvo: 45 segundos. Acumulado: 4:40.",
+      "source": "F0047",
+      "target": "F0048",
+      "boundary": "sentence"
+    },
+    {
+      "id": "P0022",
+      "kind": "paragraph",
+      "start": 4096,
+      "end": 4237,
+      "line": 57,
+      "text": "O serviço 89714 está ligado ao caderno de esgoto, ao componente original instalado em ramal e ao valor de dimensão nominal de 100 milímetros."
+    },
+    {
+      "id": "F0049",
+      "kind": "sentence",
+      "start": 4096,
+      "end": 4237,
+      "line": 57,
+      "text": "O serviço 89714 está ligado ao caderno de esgoto, ao componente original instalado em ramal e ao valor de dimensão nominal de 100 milímetros.",
+      "parent": "P0022"
+    },
+    {
+      "id": "P0023",
+      "kind": "paragraph",
+      "start": 4239,
+      "end": 4434,
+      "line": 59,
+      "text": "Usamos RDF, um modelo de relações em triplas: sujeito, predicado e objeto [W3C, 2014]. Neste registro, uma dessas relações liga o serviço ao recurso de valor pela propriedade de dimensão nominal."
+    },
+    {
+      "id": "F0050",
+      "kind": "sentence",
+      "start": 4239,
+      "end": 4325,
+      "line": 59,
+      "text": "Usamos RDF, um modelo de relações em triplas: sujeito, predicado e objeto [W3C, 2014].",
+      "parent": "P0023"
+    },
+    {
+      "id": "F0051",
+      "kind": "sentence",
+      "start": 4326,
+      "end": 4434,
+      "line": 59,
+      "text": "Neste registro, uma dessas relações liga o serviço ao recurso de valor pela propriedade de dimensão nominal.",
+      "parent": "P0023"
+    },
+    {
+      "id": "T0028",
+      "kind": "transition",
+      "start": 4239,
+      "end": 4434,
+      "line": 59,
+      "text": "Usamos RDF, um modelo de relações em triplas: sujeito, predicado e objeto [W3C, 2014]. Neste registro, uma dessas relações liga o serviço ao recurso de valor pela propriedade de dimensão nominal.",
+      "source": "F0050",
+      "target": "F0051",
+      "boundary": "sentence"
+    },
+    {
+      "id": "P0024",
+      "kind": "paragraph",
+      "start": 4436,
+      "end": 4622,
+      "line": 61,
+      "text": "O componente original aponta para a família TUBO. Selecionada a família, percorremos a relação no sentido inverso para recuperar os originais, preservando as variantes para a vinculação."
+    },
+    {
+      "id": "F0052",
+      "kind": "sentence",
+      "start": 4436,
+      "end": 4485,
+      "line": 61,
+      "text": "O componente original aponta para a família TUBO.",
+      "parent": "P0024"
+    },
+    {
+      "id": "F0053",
+      "kind": "sentence",
+      "start": 4486,
+      "end": 4622,
+      "line": 61,
+      "text": "Selecionada a família, percorremos a relação no sentido inverso para recuperar os originais, preservando as variantes para a vinculação.",
+      "parent": "P0024"
+    },
+    {
+      "id": "T0029",
+      "kind": "transition",
+      "start": 4436,
+      "end": 4622,
+      "line": 61,
+      "text": "O componente original aponta para a família TUBO. Selecionada a família, percorremos a relação no sentido inverso para recuperar os originais, preservando as variantes para a vinculação.",
+      "source": "F0052",
+      "target": "F0053",
+      "boundary": "sentence"
+    },
+    {
+      "id": "H0008",
+      "kind": "heading",
+      "start": 4627,
+      "end": 4671,
+      "line": 63,
+      "text": "Slide 07 — Como a descrição percorre o grafo",
+      "level": 2
+    },
+    {
+      "id": "P0025",
+      "kind": "paragraph",
+      "start": 4673,
+      "end": 4714,
+      "line": 65,
+      "text": "Tempo-alvo: 70 segundos. Acumulado: 5:50."
+    },
+    {
+      "id": "F0054",
+      "kind": "sentence",
+      "start": 4673,
+      "end": 4697,
+      "line": 65,
+      "text": "Tempo-alvo: 70 segundos.",
+      "parent": "P0025"
+    },
+    {
+      "id": "F0055",
+      "kind": "sentence",
+      "start": 4698,
+      "end": 4714,
+      "line": 65,
+      "text": "Acumulado: 5:50.",
+      "parent": "P0025"
+    },
+    {
+      "id": "T0030",
+      "kind": "transition",
+      "start": 4673,
+      "end": 4714,
+      "line": 65,
+      "text": "Tempo-alvo: 70 segundos. Acumulado: 5:50.",
+      "source": "F0054",
+      "target": "F0055",
+      "boundary": "sentence"
+    },
+    {
+      "id": "P0026",
+      "kind": "paragraph",
+      "start": 4716,
+      "end": 4944,
+      "line": 67,
+      "text": "A vinculação tem três movimentos: interpretar, consultar e selecionar. Na interpretação, o modelo recebe a descrição e opções obtidas do grafo. Suas decisões percorrem categoria, grupo funcional, caderno, componente e atributos."
+    },
+    {
+      "id": "F0056",
+      "kind": "sentence",
+      "start": 4716,
+      "end": 4786,
+      "line": 67,
+      "text": "A vinculação tem três movimentos: interpretar, consultar e selecionar.",
+      "parent": "P0026"
+    },
+    {
+      "id": "F0057",
+      "kind": "sentence",
+      "start": 4787,
+      "end": 4859,
+      "line": 67,
+      "text": "Na interpretação, o modelo recebe a descrição e opções obtidas do grafo.",
+      "parent": "P0026"
+    },
+    {
+      "id": "F0058",
+      "kind": "sentence",
+      "start": 4860,
+      "end": 4944,
+      "line": 67,
+      "text": "Suas decisões percorrem categoria, grupo funcional, caderno, componente e atributos.",
+      "parent": "P0026"
+    },
+    {
+      "id": "T0031",
+      "kind": "transition",
+      "start": 4716,
+      "end": 4859,
+      "line": 67,
+      "text": "A vinculação tem três movimentos: interpretar, consultar e selecionar. Na interpretação, o modelo recebe a descrição e opções obtidas do grafo.",
+      "source": "F0056",
+      "target": "F0057",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0032",
+      "kind": "transition",
+      "start": 4787,
+      "end": 4944,
+      "line": 67,
+      "text": "Na interpretação, o modelo recebe a descrição e opções obtidas do grafo. Suas decisões percorrem categoria, grupo funcional, caderno, componente e atributos.",
+      "source": "F0057",
+      "target": "F0058",
+      "boundary": "sentence"
+    },
+    {
+      "id": "P0027",
+      "kind": "paragraph",
+      "start": 4946,
+      "end": 5121,
+      "line": 69,
+      "text": "No exemplo, o percurso pode selecionar o contexto de esgoto, a família TUBO e a dimensão de 100 milímetros. Essa é uma explicação didática do mecanismo, não uma nova execução."
+    },
+    {
+      "id": "F0059",
+      "kind": "sentence",
+      "start": 4946,
+      "end": 5053,
+      "line": 69,
+      "text": "No exemplo, o percurso pode selecionar o contexto de esgoto, a família TUBO e a dimensão de 100 milímetros.",
+      "parent": "P0027"
+    },
+    {
+      "id": "F0060",
+      "kind": "sentence",
+      "start": 5054,
+      "end": 5121,
+      "line": 69,
+      "text": "Essa é uma explicação didática do mecanismo, não uma nova execução.",
+      "parent": "P0027"
+    },
+    {
+      "id": "T0033",
+      "kind": "transition",
+      "start": 4946,
+      "end": 5121,
+      "line": 69,
+      "text": "No exemplo, o percurso pode selecionar o contexto de esgoto, a família TUBO e a dimensão de 100 milímetros. Essa é uma explicação didática do mecanismo, não uma nova execução.",
+      "source": "F0059",
+      "target": "F0060",
+      "boundary": "sentence"
+    },
+    {
+      "id": "P0028",
+      "kind": "paragraph",
+      "start": 5123,
+      "end": 5418,
+      "line": 71,
+      "text": "Na consulta, expandimos a família para os originais. Caderno, componente e grupo funcional informado delimitam os serviços. Coincidências de atributos somam pontos: não exigimos que todos coincidam. Reunimos resultados, removemos códigos duplicados, ordenamos e limitamos a lista a k candidatos."
+    },
+    {
+      "id": "F0061",
+      "kind": "sentence",
+      "start": 5123,
+      "end": 5175,
+      "line": 71,
+      "text": "Na consulta, expandimos a família para os originais.",
+      "parent": "P0028"
+    },
+    {
+      "id": "F0062",
+      "kind": "sentence",
+      "start": 5176,
+      "end": 5246,
+      "line": 71,
+      "text": "Caderno, componente e grupo funcional informado delimitam os serviços.",
+      "parent": "P0028"
+    },
+    {
+      "id": "F0063",
+      "kind": "sentence",
+      "start": 5247,
+      "end": 5321,
+      "line": 71,
+      "text": "Coincidências de atributos somam pontos: não exigimos que todos coincidam.",
+      "parent": "P0028"
+    },
+    {
+      "id": "F0064",
+      "kind": "sentence",
+      "start": 5322,
+      "end": 5418,
+      "line": 71,
+      "text": "Reunimos resultados, removemos códigos duplicados, ordenamos e limitamos a lista a k candidatos.",
+      "parent": "P0028"
+    },
+    {
+      "id": "T0034",
+      "kind": "transition",
+      "start": 5123,
+      "end": 5246,
+      "line": 71,
+      "text": "Na consulta, expandimos a família para os originais. Caderno, componente e grupo funcional informado delimitam os serviços.",
+      "source": "F0061",
+      "target": "F0062",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0035",
+      "kind": "transition",
+      "start": 5176,
+      "end": 5321,
+      "line": 71,
+      "text": "Caderno, componente e grupo funcional informado delimitam os serviços. Coincidências de atributos somam pontos: não exigimos que todos coincidam.",
+      "source": "F0062",
+      "target": "F0063",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0036",
+      "kind": "transition",
+      "start": 5247,
+      "end": 5418,
+      "line": 71,
+      "text": "Coincidências de atributos somam pontos: não exigimos que todos coincidam. Reunimos resultados, removemos códigos duplicados, ordenamos e limitamos a lista a k candidatos.",
+      "source": "F0063",
+      "target": "F0064",
+      "boundary": "sentence"
+    },
+    {
+      "id": "P0029",
+      "kind": "paragraph",
+      "start": 5420,
+      "end": 5629,
+      "line": 73,
+      "text": "Pedimos ao modelo até três códigos dessa lista. A instrução para copiar não garante, sozinha, sua validade. Separamos interpretação linguística de consulta e ordenação explícitas. Como avaliar essa combinação?"
+    },
+    {
+      "id": "F0065",
+      "kind": "sentence",
+      "start": 5420,
+      "end": 5467,
+      "line": 73,
+      "text": "Pedimos ao modelo até três códigos dessa lista.",
+      "parent": "P0029"
+    },
+    {
+      "id": "F0066",
+      "kind": "sentence",
+      "start": 5468,
+      "end": 5527,
+      "line": 73,
+      "text": "A instrução para copiar não garante, sozinha, sua validade.",
+      "parent": "P0029"
+    },
+    {
+      "id": "F0067",
+      "kind": "sentence",
+      "start": 5528,
+      "end": 5599,
+      "line": 73,
+      "text": "Separamos interpretação linguística de consulta e ordenação explícitas.",
+      "parent": "P0029"
+    },
+    {
+      "id": "F0068",
+      "kind": "sentence",
+      "start": 5600,
+      "end": 5629,
+      "line": 73,
+      "text": "Como avaliar essa combinação?",
+      "parent": "P0029"
+    },
+    {
+      "id": "T0037",
+      "kind": "transition",
+      "start": 5420,
+      "end": 5527,
+      "line": 73,
+      "text": "Pedimos ao modelo até três códigos dessa lista. A instrução para copiar não garante, sozinha, sua validade.",
+      "source": "F0065",
+      "target": "F0066",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0038",
+      "kind": "transition",
+      "start": 5468,
+      "end": 5599,
+      "line": 73,
+      "text": "A instrução para copiar não garante, sozinha, sua validade. Separamos interpretação linguística de consulta e ordenação explícitas.",
+      "source": "F0066",
+      "target": "F0067",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0039",
+      "kind": "transition",
+      "start": 5528,
+      "end": 5629,
+      "line": 73,
+      "text": "Separamos interpretação linguística de consulta e ordenação explícitas. Como avaliar essa combinação?",
+      "source": "F0067",
+      "target": "F0068",
+      "boundary": "sentence"
+    },
+    {
+      "id": "H0009",
+      "kind": "heading",
+      "start": 5634,
+      "end": 5676,
+      "line": 75,
+      "text": "Slide 08 — Duas rotas, uma regra de acerto",
+      "level": 2
+    },
+    {
+      "id": "P0030",
+      "kind": "paragraph",
+      "start": 5678,
+      "end": 5719,
+      "line": 77,
+      "text": "Tempo-alvo: 60 segundos. Acumulado: 6:50."
+    },
+    {
+      "id": "F0069",
+      "kind": "sentence",
+      "start": 5678,
+      "end": 5702,
+      "line": 77,
+      "text": "Tempo-alvo: 60 segundos.",
+      "parent": "P0030"
+    },
+    {
+      "id": "F0070",
+      "kind": "sentence",
+      "start": 5703,
+      "end": 5719,
+      "line": 77,
+      "text": "Acumulado: 6:50.",
+      "parent": "P0030"
+    },
+    {
+      "id": "T0040",
+      "kind": "transition",
+      "start": 5678,
+      "end": 5719,
+      "line": 77,
+      "text": "Tempo-alvo: 60 segundos. Acumulado: 6:50.",
+      "source": "F0069",
+      "target": "F0070",
+      "boundary": "sentence"
+    },
+    {
+      "id": "P0031",
+      "kind": "paragraph",
+      "start": 5721,
+      "end": 6141,
+      "line": 79,
+      "text": "Comparamos a proposta com busca híbrida seguida de modelo de linguagem. O comparador combina uma representação vetorial densa com uma representação lexical esparsa, produzidas por Qwen3-Embedding e FastEmbed [Qwen3-Embedding; FastEmbed 0.8.0]. A fusão usa posições nas listas recuperadas, não uma soma direta das pontuações originais [Qdrant, s.d.]. Depois, o modelo recebe os candidatos para escolher até três serviços."
+    },
+    {
+      "id": "F0071",
+      "kind": "sentence",
+      "start": 5721,
+      "end": 5792,
+      "line": 79,
+      "text": "Comparamos a proposta com busca híbrida seguida de modelo de linguagem.",
+      "parent": "P0031"
+    },
+    {
+      "id": "F0072",
+      "kind": "sentence",
+      "start": 5793,
+      "end": 5964,
+      "line": 79,
+      "text": "O comparador combina uma representação vetorial densa com uma representação lexical esparsa, produzidas por Qwen3-Embedding e FastEmbed [Qwen3-Embedding; FastEmbed 0.8.0].",
+      "parent": "P0031"
+    },
+    {
+      "id": "F0073",
+      "kind": "sentence",
+      "start": 5965,
+      "end": 6070,
+      "line": 79,
+      "text": "A fusão usa posições nas listas recuperadas, não uma soma direta das pontuações originais [Qdrant, s.d.].",
+      "parent": "P0031"
+    },
+    {
+      "id": "F0074",
+      "kind": "sentence",
+      "start": 6071,
+      "end": 6141,
+      "line": 79,
+      "text": "Depois, o modelo recebe os candidatos para escolher até três serviços.",
+      "parent": "P0031"
+    },
+    {
+      "id": "T0041",
+      "kind": "transition",
+      "start": 5721,
+      "end": 5964,
+      "line": 79,
+      "text": "Comparamos a proposta com busca híbrida seguida de modelo de linguagem. O comparador combina uma representação vetorial densa com uma representação lexical esparsa, produzidas por Qwen3-Embedding e FastEmbed [Qwen3-Embedding; FastEmbed 0.8.0].",
+      "source": "F0071",
+      "target": "F0072",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0042",
+      "kind": "transition",
+      "start": 5793,
+      "end": 6070,
+      "line": 79,
+      "text": "O comparador combina uma representação vetorial densa com uma representação lexical esparsa, produzidas por Qwen3-Embedding e FastEmbed [Qwen3-Embedding; FastEmbed 0.8.0]. A fusão usa posições nas listas recuperadas, não uma soma direta das pontuações originais [Qdrant, s.d.].",
+      "source": "F0072",
+      "target": "F0073",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0043",
+      "kind": "transition",
+      "start": 5965,
+      "end": 6141,
+      "line": 79,
+      "text": "A fusão usa posições nas listas recuperadas, não uma soma direta das pontuações originais [Qdrant, s.d.]. Depois, o modelo recebe os candidatos para escolher até três serviços.",
+      "source": "F0073",
+      "target": "F0074",
+      "boundary": "sentence"
+    },
+    {
+      "id": "P0032",
+      "kind": "paragraph",
+      "start": 6143,
+      "end": 6315,
+      "line": 81,
+      "text": "Foram avaliadas 354 descrições com referência não vazia, de três projetos, em um recorte de 3.174 serviços. Usamos dois modelos e limites de cinco, dez e quinze candidatos."
+    },
+    {
+      "id": "F0075",
+      "kind": "sentence",
+      "start": 6143,
+      "end": 6250,
+      "line": 81,
+      "text": "Foram avaliadas 354 descrições com referência não vazia, de três projetos, em um recorte de 3.174 serviços.",
+      "parent": "P0032"
+    },
+    {
+      "id": "F0076",
+      "kind": "sentence",
+      "start": 6251,
+      "end": 6315,
+      "line": 81,
+      "text": "Usamos dois modelos e limites de cinco, dez e quinze candidatos.",
+      "parent": "P0032"
+    },
+    {
+      "id": "T0044",
+      "kind": "transition",
+      "start": 6143,
+      "end": 6315,
+      "line": 81,
+      "text": "Foram avaliadas 354 descrições com referência não vazia, de três projetos, em um recorte de 3.174 serviços. Usamos dois modelos e limites de cinco, dez e quinze candidatos.",
+      "source": "F0075",
+      "target": "F0076",
+      "boundary": "sentence"
+    },
+    {
+      "id": "P0033",
+      "kind": "paragraph",
+      "start": 6317,
+      "end": 6496,
+      "line": 83,
+      "text": "A medida principal é Hit@3: uma descrição conta como acerto se pelo menos um dos códigos devolvidos pertence à referência. Isso não significa que todas as saídas estejam corretas."
+    },
+    {
+      "id": "F0077",
+      "kind": "sentence",
+      "start": 6317,
+      "end": 6439,
+      "line": 83,
+      "text": "A medida principal é Hit@3: uma descrição conta como acerto se pelo menos um dos códigos devolvidos pertence à referência.",
+      "parent": "P0033"
+    },
+    {
+      "id": "F0078",
+      "kind": "sentence",
+      "start": 6440,
+      "end": 6496,
+      "line": 83,
+      "text": "Isso não significa que todas as saídas estejam corretas.",
+      "parent": "P0033"
+    },
+    {
+      "id": "T0045",
+      "kind": "transition",
+      "start": 6317,
+      "end": 6496,
+      "line": 83,
+      "text": "A medida principal é Hit@3: uma descrição conta como acerto se pelo menos um dos códigos devolvidos pertence à referência. Isso não significa que todas as saídas estejam corretas.",
+      "source": "F0077",
+      "target": "F0078",
+      "boundary": "sentence"
+    },
+    {
+      "id": "H0010",
+      "kind": "heading",
+      "start": 6501,
+      "end": 6537,
+      "line": 85,
+      "text": "Slide 09 — O resultado da comparação",
+      "level": 2
+    },
+    {
+      "id": "P0034",
+      "kind": "paragraph",
+      "start": 6539,
+      "end": 6580,
+      "line": 87,
+      "text": "Tempo-alvo: 60 segundos. Acumulado: 7:50."
+    },
+    {
+      "id": "F0079",
+      "kind": "sentence",
+      "start": 6539,
+      "end": 6563,
+      "line": 87,
+      "text": "Tempo-alvo: 60 segundos.",
+      "parent": "P0034"
+    },
+    {
+      "id": "F0080",
+      "kind": "sentence",
+      "start": 6564,
+      "end": 6580,
+      "line": 87,
+      "text": "Acumulado: 7:50.",
+      "parent": "P0034"
+    },
+    {
+      "id": "T0046",
+      "kind": "transition",
+      "start": 6539,
+      "end": 6580,
+      "line": 87,
+      "text": "Tempo-alvo: 60 segundos. Acumulado: 7:50.",
+      "source": "F0079",
+      "target": "F0080",
+      "boundary": "sentence"
+    },
+    {
+      "id": "P0035",
+      "kind": "paragraph",
+      "start": 6582,
+      "end": 6767,
+      "line": 89,
+      "text": "Os resultados comparam os mesmos 354 casos em seis pares de condições: dois modelos, cada um com três limites de candidatos. A proposta apresentou Hit@3 maior nos seis pares observados."
+    },
+    {
+      "id": "F0081",
+      "kind": "sentence",
+      "start": 6582,
+      "end": 6706,
+      "line": 89,
+      "text": "Os resultados comparam os mesmos 354 casos em seis pares de condições: dois modelos, cada um com três limites de candidatos.",
+      "parent": "P0035"
+    },
+    {
+      "id": "F0082",
+      "kind": "sentence",
+      "start": 6707,
+      "end": 6767,
+      "line": 89,
+      "text": "A proposta apresentou Hit@3 maior nos seis pares observados.",
+      "parent": "P0035"
+    },
+    {
+      "id": "T0047",
+      "kind": "transition",
+      "start": 6582,
+      "end": 6767,
+      "line": 89,
+      "text": "Os resultados comparam os mesmos 354 casos em seis pares de condições: dois modelos, cada um com três limites de candidatos. A proposta apresentou Hit@3 maior nos seis pares observados.",
+      "source": "F0081",
+      "target": "F0082",
+      "boundary": "sentence"
+    },
+    {
+      "id": "P0036",
+      "kind": "paragraph",
+      "start": 6769,
+      "end": 7013,
+      "line": 91,
+      "text": "Na melhor condição da proposta, Gemini 3.1 Flash Lite com até quinze candidatos, o Hit@3 foi de 96,61%, contra 82,49% do comparador híbrido na mesma condição. São 342 descrições com acerto, contra 292, uma diferença de 14,12 pontos percentuais."
+    },
+    {
+      "id": "F0083",
+      "kind": "sentence",
+      "start": 6769,
+      "end": 6927,
+      "line": 91,
+      "text": "Na melhor condição da proposta, Gemini 3.1 Flash Lite com até quinze candidatos, o Hit@3 foi de 96,61%, contra 82,49% do comparador híbrido na mesma condição.",
+      "parent": "P0036"
+    },
+    {
+      "id": "F0084",
+      "kind": "sentence",
+      "start": 6928,
+      "end": 7013,
+      "line": 91,
+      "text": "São 342 descrições com acerto, contra 292, uma diferença de 14,12 pontos percentuais.",
+      "parent": "P0036"
+    },
+    {
+      "id": "T0048",
+      "kind": "transition",
+      "start": 6769,
+      "end": 7013,
+      "line": 91,
+      "text": "Na melhor condição da proposta, Gemini 3.1 Flash Lite com até quinze candidatos, o Hit@3 foi de 96,61%, contra 82,49% do comparador híbrido na mesma condição. São 342 descrições com acerto, contra 292, uma diferença de 14,12 pontos percentuais.",
+      "source": "F0083",
+      "target": "F0084",
+      "boundary": "sentence"
+    },
+    {
+      "id": "P0037",
+      "kind": "paragraph",
+      "start": 7015,
+      "end": 7203,
+      "line": 93,
+      "text": "A comparação é entre implementações completas; não isola o efeito causal da ontologia. Observamos maior presença de pelo menos um código aceitável entre as saídas, nesse conjunto de casos."
+    },
+    {
+      "id": "F0085",
+      "kind": "sentence",
+      "start": 7015,
+      "end": 7101,
+      "line": 93,
+      "text": "A comparação é entre implementações completas; não isola o efeito causal da ontologia.",
+      "parent": "P0037"
+    },
+    {
+      "id": "F0086",
+      "kind": "sentence",
+      "start": 7102,
+      "end": 7203,
+      "line": 93,
+      "text": "Observamos maior presença de pelo menos um código aceitável entre as saídas, nesse conjunto de casos.",
+      "parent": "P0037"
+    },
+    {
+      "id": "T0049",
+      "kind": "transition",
+      "start": 7015,
+      "end": 7203,
+      "line": 93,
+      "text": "A comparação é entre implementações completas; não isola o efeito causal da ontologia. Observamos maior presença de pelo menos um código aceitável entre as saídas, nesse conjunto de casos.",
+      "source": "F0085",
+      "target": "F0086",
+      "boundary": "sentence"
+    },
+    {
+      "id": "H0011",
+      "kind": "heading",
+      "start": 7208,
+      "end": 7242,
+      "line": 95,
+      "text": "Slide 10 — Contrapartida e alcance",
+      "level": 2
+    },
+    {
+      "id": "P0038",
+      "kind": "paragraph",
+      "start": 7244,
+      "end": 7285,
+      "line": 97,
+      "text": "Tempo-alvo: 40 segundos. Acumulado: 8:30."
+    },
+    {
+      "id": "F0087",
+      "kind": "sentence",
+      "start": 7244,
+      "end": 7268,
+      "line": 97,
+      "text": "Tempo-alvo: 40 segundos.",
+      "parent": "P0038"
+    },
+    {
+      "id": "F0088",
+      "kind": "sentence",
+      "start": 7269,
+      "end": 7285,
+      "line": 97,
+      "text": "Acumulado: 8:30.",
+      "parent": "P0038"
+    },
+    {
+      "id": "T0050",
+      "kind": "transition",
+      "start": 7244,
+      "end": 7285,
+      "line": 97,
+      "text": "Tempo-alvo: 40 segundos. Acumulado: 8:30.",
+      "source": "F0087",
+      "target": "F0088",
+      "boundary": "sentence"
+    },
+    {
+      "id": "P0039",
+      "kind": "paragraph",
+      "start": 7287,
+      "end": 7455,
+      "line": 99,
+      "text": "Na mesma condição, Gemini com quinze candidatos, a proposta consumiu 2,64 vezes mais tokens médios atribuídos por descrição. Isso não é uma medida de preço ou latência."
+    },
+    {
+      "id": "F0089",
+      "kind": "sentence",
+      "start": 7287,
+      "end": 7411,
+      "line": 99,
+      "text": "Na mesma condição, Gemini com quinze candidatos, a proposta consumiu 2,64 vezes mais tokens médios atribuídos por descrição.",
+      "parent": "P0039"
+    },
+    {
+      "id": "F0090",
+      "kind": "sentence",
+      "start": 7412,
+      "end": 7455,
+      "line": 99,
+      "text": "Isso não é uma medida de preço ou latência.",
+      "parent": "P0039"
+    },
+    {
+      "id": "T0051",
+      "kind": "transition",
+      "start": 7287,
+      "end": 7455,
+      "line": 99,
+      "text": "Na mesma condição, Gemini com quinze candidatos, a proposta consumiu 2,64 vezes mais tokens médios atribuídos por descrição. Isso não é uma medida de preço ou latência.",
+      "source": "F0089",
+      "target": "F0090",
+      "boundary": "sentence"
+    },
+    {
+      "id": "P0040",
+      "kind": "paragraph",
+      "start": 7457,
+      "end": 7853,
+      "line": 101,
+      "text": "O resultado está restrito a descrições com referência não vazia e a duas classes de instalações. A referência foi conferida por mim, engenheiro civil, com sugestões automáticas e consulta ao grafo e aos documentos SINAPI. Não há uma segunda anotação independente documentada. Portanto, não demonstramos aqui desempenho para rejeitar serviços incompatíveis nem para qualquer domínio da construção."
+    },
+    {
+      "id": "F0091",
+      "kind": "sentence",
+      "start": 7457,
+      "end": 7553,
+      "line": 101,
+      "text": "O resultado está restrito a descrições com referência não vazia e a duas classes de instalações.",
+      "parent": "P0040"
+    },
+    {
+      "id": "F0092",
+      "kind": "sentence",
+      "start": 7554,
+      "end": 7678,
+      "line": 101,
+      "text": "A referência foi conferida por mim, engenheiro civil, com sugestões automáticas e consulta ao grafo e aos documentos SINAPI.",
+      "parent": "P0040"
+    },
+    {
+      "id": "F0093",
+      "kind": "sentence",
+      "start": 7679,
+      "end": 7732,
+      "line": 101,
+      "text": "Não há uma segunda anotação independente documentada.",
+      "parent": "P0040"
+    },
+    {
+      "id": "F0094",
+      "kind": "sentence",
+      "start": 7733,
+      "end": 7853,
+      "line": 101,
+      "text": "Portanto, não demonstramos aqui desempenho para rejeitar serviços incompatíveis nem para qualquer domínio da construção.",
+      "parent": "P0040"
+    },
+    {
+      "id": "T0052",
+      "kind": "transition",
+      "start": 7457,
+      "end": 7678,
+      "line": 101,
+      "text": "O resultado está restrito a descrições com referência não vazia e a duas classes de instalações. A referência foi conferida por mim, engenheiro civil, com sugestões automáticas e consulta ao grafo e aos documentos SINAPI.",
+      "source": "F0091",
+      "target": "F0092",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0053",
+      "kind": "transition",
+      "start": 7554,
+      "end": 7732,
+      "line": 101,
+      "text": "A referência foi conferida por mim, engenheiro civil, com sugestões automáticas e consulta ao grafo e aos documentos SINAPI. Não há uma segunda anotação independente documentada.",
+      "source": "F0092",
+      "target": "F0093",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0054",
+      "kind": "transition",
+      "start": 7679,
+      "end": 7853,
+      "line": 101,
+      "text": "Não há uma segunda anotação independente documentada. Portanto, não demonstramos aqui desempenho para rejeitar serviços incompatíveis nem para qualquer domínio da construção.",
+      "source": "F0093",
+      "target": "F0094",
+      "boundary": "sentence"
+    },
+    {
+      "id": "H0012",
+      "kind": "heading",
+      "start": 7858,
+      "end": 7897,
+      "line": 103,
+      "text": "Slide 11 — Contribuições e encerramento",
+      "level": 2
+    },
+    {
+      "id": "P0041",
+      "kind": "paragraph",
+      "start": 7899,
+      "end": 7940,
+      "line": 105,
+      "text": "Tempo-alvo: 30 segundos. Acumulado: 9:00."
+    },
+    {
+      "id": "F0095",
+      "kind": "sentence",
+      "start": 7899,
+      "end": 7923,
+      "line": 105,
+      "text": "Tempo-alvo: 30 segundos.",
+      "parent": "P0041"
+    },
+    {
+      "id": "F0096",
+      "kind": "sentence",
+      "start": 7924,
+      "end": 7940,
+      "line": 105,
+      "text": "Acumulado: 9:00.",
+      "parent": "P0041"
+    },
+    {
+      "id": "T0055",
+      "kind": "transition",
+      "start": 7899,
+      "end": 7940,
+      "line": 105,
+      "text": "Tempo-alvo: 30 segundos. Acumulado: 9:00.",
+      "source": "F0095",
+      "target": "F0096",
+      "boundary": "sentence"
+    },
+    {
+      "id": "P0042",
+      "kind": "paragraph",
+      "start": 7942,
+      "end": 8298,
+      "line": 107,
+      "text": "Construímos uma representação que conecta serviços, documentos, componentes e características, e um método que utiliza essas relações na vinculação. No recorte avaliado, obtivemos Hit@3 maior que o comparador, com mais tokens na condição destacada. A contribuição reúne representação explícita, uso operacional e evidência comparativa delimitada. Obrigado."
+    },
+    {
+      "id": "F0097",
+      "kind": "sentence",
+      "start": 7942,
+      "end": 8090,
+      "line": 107,
+      "text": "Construímos uma representação que conecta serviços, documentos, componentes e características, e um método que utiliza essas relações na vinculação.",
+      "parent": "P0042"
+    },
+    {
+      "id": "F0098",
+      "kind": "sentence",
+      "start": 8091,
+      "end": 8190,
+      "line": 107,
+      "text": "No recorte avaliado, obtivemos Hit@3 maior que o comparador, com mais tokens na condição destacada.",
+      "parent": "P0042"
+    },
+    {
+      "id": "F0099",
+      "kind": "sentence",
+      "start": 8191,
+      "end": 8288,
+      "line": 107,
+      "text": "A contribuição reúne representação explícita, uso operacional e evidência comparativa delimitada.",
+      "parent": "P0042"
+    },
+    {
+      "id": "F0100",
+      "kind": "sentence",
+      "start": 8289,
+      "end": 8298,
+      "line": 107,
+      "text": "Obrigado.",
+      "parent": "P0042"
+    },
+    {
+      "id": "T0056",
+      "kind": "transition",
+      "start": 7942,
+      "end": 8190,
+      "line": 107,
+      "text": "Construímos uma representação que conecta serviços, documentos, componentes e características, e um método que utiliza essas relações na vinculação. No recorte avaliado, obtivemos Hit@3 maior que o comparador, com mais tokens na condição destacada.",
+      "source": "F0097",
+      "target": "F0098",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0057",
+      "kind": "transition",
+      "start": 8091,
+      "end": 8288,
+      "line": 107,
+      "text": "No recorte avaliado, obtivemos Hit@3 maior que o comparador, com mais tokens na condição destacada. A contribuição reúne representação explícita, uso operacional e evidência comparativa delimitada.",
+      "source": "F0098",
+      "target": "F0099",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0058",
+      "kind": "transition",
+      "start": 8191,
+      "end": 8298,
+      "line": 107,
+      "text": "A contribuição reúne representação explícita, uso operacional e evidência comparativa delimitada. Obrigado.",
+      "source": "F0099",
+      "target": "F0100",
+      "boundary": "sentence"
+    },
+    {
+      "id": "S0001",
+      "kind": "section",
+      "start": 0,
+      "end": 8298,
+      "line": 1,
+      "text": "# Roteiro integral de fala — ENIAC\n\nVersão de trabalho para estudo e ensaio. A conferência científica desta redação está em andamento; os slides novos ainda não foram produzidos. Os tempos são metas editoriais, não um ensaio cronometrado. Leia em voz alta apenas os parágrafos de fala; títulos, tempos e chamadas bibliográficas são apoio de estudo. As referências ficam documentadas separadamente e não precisam ser pronunciadas.\n\n## Slide 01 — Título e autoria\n\nTempo-alvo: 20 segundos. Acumulado: 0:20.\n\nOlá, sou Renato Ramos, da UFSC. Este trabalho tem coautoria de Renato Fileto, também da UFSC, e Diego Calvetti, da Pontificia Universidad Católica de Chile. Investigamos a associação de descrições de projetos a serviços de referência, combinando modelos de linguagem e grafo de conhecimento.\n\n## Slide 02 — Da descrição ao serviço de referência\n\nTempo-alvo: 45 segundos. Acumulado: 1:05.\n\nO SINAPI é o Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil [IBGE, 2017]. Neste trabalho, queremos associar uma descrição de projeto a um serviço identificado por código nesse catálogo.\n\nVamos acompanhar um tubo de PVC para esgoto, com dimensão nominal de 100 milímetros. O alvo da associação não é simplesmente o material tubo: por exemplo, o serviço 89714 inclui seu fornecimento e sua instalação em uma condição específica [CAIXA, 2023].\n\nIdentificamos serviços, não calculamos um orçamento completo. A dificuldade é que a descrição pode omitir diferenças usadas pelo catálogo para distingui-los.\n\n## Slide 03 — O mesmo tubo, condições diferentes\n\nTempo-alvo: 55 segundos. Acumulado: 2:00.\n\nNo caderno de esgoto, os ramais são trechos horizontais que recebem o esgoto dos pontos de coleta [CAIXA, 2023]. As prumadas correspondem aos encaminhamentos verticais, enquanto os subcoletores aéreos recebem esses encaminhamentos e conduzem o esgoto até tubulações enterradas [CAIXA, 2023].\n\nPara tubos de dimensão nominal de 100 milímetros, o caderno distingue os serviços 89714, em ramal; 89800, em prumada; e 89848, em subcoletor aéreo [CAIXA, 2023].\n\nA descrição que usamos como exemplo não informa essa posição. Por isso, sua referência aceita alternativas, em vez de presumir um único código. Nossa proposta é representar explicitamente essas distinções e investigar seu uso na vinculação das descrições aos serviços.\n\n## Slide 04 — A ontologia organiza o que será consultado\n\nTempo-alvo: 55 segundos. Acumulado: 2:55.\n\nComeçamos pelo modelo de representação. Nossa ontologia declara tipos de entidade e propriedades: distingue serviços, componentes, cadernos técnicos, atributos e valores. A partir desse esquema, registramos serviços concretos e suas relações.\n\nA distinção entre terminologia e asserções sobre instâncias é conhecida como TBox e ABox [Herman, 2005]. Aqui, ela separa esquema e registros, sem alegar uma axiomatização completa do domínio.\n\nConservamos o componente original e o associamos a uma família normalizada. Selecionar a família TUBO preserva as variantes de instalação: organiza a navegação, sem declarar componentes iguais. Como preencher essa representação a partir dos documentos?\n\n## Slide 05 — Da documentação ao grafo\n\nTempo-alvo: 60 segundos. Acumulado: 3:55.\n\nOs cadernos técnicos apresentam composições com código, descrição e árvores de fatores [CAIXA, 2023]. Extraímos imagens e usamos leitura multimodal para solicitar o caminho ativo, separado das alternativas visíveis.\n\nNa composição 89714, o caminho passa pelo componente instalado em ramal e pela dimensão nominal de 100 milímetros [CAIXA, 2023]. Reunimos caminhos com prefixos comuns e associamos as folhas aos códigos e às descrições extraídos do texto das páginas.\n\nRepresentamos essas informações como entidades e relações, incorporando organização e normalização. Os registros mantêm documento, página e imagem de origem quando disponíveis.\n\nIsso permite localizar a origem, mas não garante leitura documental perfeita. A construção inclui decisões de curadoria e permanece sujeita a erros.\n\n## Slide 06 — Um serviço concreto no grafo\n\nTempo-alvo: 45 segundos. Acumulado: 4:40.\n\nO serviço 89714 está ligado ao caderno de esgoto, ao componente original instalado em ramal e ao valor de dimensão nominal de 100 milímetros.\n\nUsamos RDF, um modelo de relações em triplas: sujeito, predicado e objeto [W3C, 2014]. Neste registro, uma dessas relações liga o serviço ao recurso de valor pela propriedade de dimensão nominal.\n\nO componente original aponta para a família TUBO. Selecionada a família, percorremos a relação no sentido inverso para recuperar os originais, preservando as variantes para a vinculação.\n\n## Slide 07 — Como a descrição percorre o grafo\n\nTempo-alvo: 70 segundos. Acumulado: 5:50.\n\nA vinculação tem três movimentos: interpretar, consultar e selecionar. Na interpretação, o modelo recebe a descrição e opções obtidas do grafo. Suas decisões percorrem categoria, grupo funcional, caderno, componente e atributos.\n\nNo exemplo, o percurso pode selecionar o contexto de esgoto, a família TUBO e a dimensão de 100 milímetros. Essa é uma explicação didática do mecanismo, não uma nova execução.\n\nNa consulta, expandimos a família para os originais. Caderno, componente e grupo funcional informado delimitam os serviços. Coincidências de atributos somam pontos: não exigimos que todos coincidam. Reunimos resultados, removemos códigos duplicados, ordenamos e limitamos a lista a k candidatos.\n\nPedimos ao modelo até três códigos dessa lista. A instrução para copiar não garante, sozinha, sua validade. Separamos interpretação linguística de consulta e ordenação explícitas. Como avaliar essa combinação?\n\n## Slide 08 — Duas rotas, uma regra de acerto\n\nTempo-alvo: 60 segundos. Acumulado: 6:50.\n\nComparamos a proposta com busca híbrida seguida de modelo de linguagem. O comparador combina uma representação vetorial densa com uma representação lexical esparsa, produzidas por Qwen3-Embedding e FastEmbed [Qwen3-Embedding; FastEmbed 0.8.0]. A fusão usa posições nas listas recuperadas, não uma soma direta das pontuações originais [Qdrant, s.d.]. Depois, o modelo recebe os candidatos para escolher até três serviços.\n\nForam avaliadas 354 descrições com referência não vazia, de três projetos, em um recorte de 3.174 serviços. Usamos dois modelos e limites de cinco, dez e quinze candidatos.\n\nA medida principal é Hit@3: uma descrição conta como acerto se pelo menos um dos códigos devolvidos pertence à referência. Isso não significa que todas as saídas estejam corretas.\n\n## Slide 09 — O resultado da comparação\n\nTempo-alvo: 60 segundos. Acumulado: 7:50.\n\nOs resultados comparam os mesmos 354 casos em seis pares de condições: dois modelos, cada um com três limites de candidatos. A proposta apresentou Hit@3 maior nos seis pares observados.\n\nNa melhor condição da proposta, Gemini 3.1 Flash Lite com até quinze candidatos, o Hit@3 foi de 96,61%, contra 82,49% do comparador híbrido na mesma condição. São 342 descrições com acerto, contra 292, uma diferença de 14,12 pontos percentuais.\n\nA comparação é entre implementações completas; não isola o efeito causal da ontologia. Observamos maior presença de pelo menos um código aceitável entre as saídas, nesse conjunto de casos.\n\n## Slide 10 — Contrapartida e alcance\n\nTempo-alvo: 40 segundos. Acumulado: 8:30.\n\nNa mesma condição, Gemini com quinze candidatos, a proposta consumiu 2,64 vezes mais tokens médios atribuídos por descrição. Isso não é uma medida de preço ou latência.\n\nO resultado está restrito a descrições com referência não vazia e a duas classes de instalações. A referência foi conferida por mim, engenheiro civil, com sugestões automáticas e consulta ao grafo e aos documentos SINAPI. Não há uma segunda anotação independente documentada. Portanto, não demonstramos aqui desempenho para rejeitar serviços incompatíveis nem para qualquer domínio da construção.\n\n## Slide 11 — Contribuições e encerramento\n\nTempo-alvo: 30 segundos. Acumulado: 9:00.\n\nConstruímos uma representação que conecta serviços, documentos, componentes e características, e um método que utiliza essas relações na vinculação. No recorte avaliado, obtivemos Hit@3 maior que o comparador, com mais tokens na condição destacada. A contribuição reúne representação explícita, uso operacional e evidência comparativa delimitada. Obrigado.",
+      "heading": "H0001",
+      "level": 1
+    },
+    {
+      "id": "S0002",
+      "kind": "section",
+      "start": 431,
+      "end": 797,
+      "line": 5,
+      "text": "## Slide 01 — Título e autoria\n\nTempo-alvo: 20 segundos. Acumulado: 0:20.\n\nOlá, sou Renato Ramos, da UFSC. Este trabalho tem coautoria de Renato Fileto, também da UFSC, e Diego Calvetti, da Pontificia Universidad Católica de Chile. Investigamos a associação de descrições de projetos a serviços de referência, combinando modelos de linguagem e grafo de conhecimento.",
+      "heading": "H0002",
+      "level": 2
+    },
+    {
+      "id": "S0003",
+      "kind": "section",
+      "start": 799,
+      "end": 1516,
+      "line": 11,
+      "text": "## Slide 02 — Da descrição ao serviço de referência\n\nTempo-alvo: 45 segundos. Acumulado: 1:05.\n\nO SINAPI é o Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil [IBGE, 2017]. Neste trabalho, queremos associar uma descrição de projeto a um serviço identificado por código nesse catálogo.\n\nVamos acompanhar um tubo de PVC para esgoto, com dimensão nominal de 100 milímetros. O alvo da associação não é simplesmente o material tubo: por exemplo, o serviço 89714 inclui seu fornecimento e sua instalação em uma condição específica [CAIXA, 2023].\n\nIdentificamos serviços, não calculamos um orçamento completo. A dificuldade é que a descrição pode omitir diferenças usadas pelo catálogo para distingui-los.",
+      "heading": "H0003",
+      "level": 2
+    },
+    {
+      "id": "S0004",
+      "kind": "section",
+      "start": 1518,
+      "end": 2335,
+      "line": 21,
+      "text": "## Slide 03 — O mesmo tubo, condições diferentes\n\nTempo-alvo: 55 segundos. Acumulado: 2:00.\n\nNo caderno de esgoto, os ramais são trechos horizontais que recebem o esgoto dos pontos de coleta [CAIXA, 2023]. As prumadas correspondem aos encaminhamentos verticais, enquanto os subcoletores aéreos recebem esses encaminhamentos e conduzem o esgoto até tubulações enterradas [CAIXA, 2023].\n\nPara tubos de dimensão nominal de 100 milímetros, o caderno distingue os serviços 89714, em ramal; 89800, em prumada; e 89848, em subcoletor aéreo [CAIXA, 2023].\n\nA descrição que usamos como exemplo não informa essa posição. Por isso, sua referência aceita alternativas, em vez de presumir um único código. Nossa proposta é representar explicitamente essas distinções e investigar seu uso na vinculação das descrições aos serviços.",
+      "heading": "H0004",
+      "level": 2
+    },
+    {
+      "id": "S0005",
+      "kind": "section",
+      "start": 2337,
+      "end": 3128,
+      "line": 31,
+      "text": "## Slide 04 — A ontologia organiza o que será consultado\n\nTempo-alvo: 55 segundos. Acumulado: 2:55.\n\nComeçamos pelo modelo de representação. Nossa ontologia declara tipos de entidade e propriedades: distingue serviços, componentes, cadernos técnicos, atributos e valores. A partir desse esquema, registramos serviços concretos e suas relações.\n\nA distinção entre terminologia e asserções sobre instâncias é conhecida como TBox e ABox [Herman, 2005]. Aqui, ela separa esquema e registros, sem alegar uma axiomatização completa do domínio.\n\nConservamos o componente original e o associamos a uma família normalizada. Selecionar a família TUBO preserva as variantes de instalação: organiza a navegação, sem declarar componentes iguais. Como preencher essa representação a partir dos documentos?",
+      "heading": "H0005",
+      "level": 2
+    },
+    {
+      "id": "S0006",
+      "kind": "section",
+      "start": 3130,
+      "end": 4007,
+      "line": 41,
+      "text": "## Slide 05 — Da documentação ao grafo\n\nTempo-alvo: 60 segundos. Acumulado: 3:55.\n\nOs cadernos técnicos apresentam composições com código, descrição e árvores de fatores [CAIXA, 2023]. Extraímos imagens e usamos leitura multimodal para solicitar o caminho ativo, separado das alternativas visíveis.\n\nNa composição 89714, o caminho passa pelo componente instalado em ramal e pela dimensão nominal de 100 milímetros [CAIXA, 2023]. Reunimos caminhos com prefixos comuns e associamos as folhas aos códigos e às descrições extraídos do texto das páginas.\n\nRepresentamos essas informações como entidades e relações, incorporando organização e normalização. Os registros mantêm documento, página e imagem de origem quando disponíveis.\n\nIsso permite localizar a origem, mas não garante leitura documental perfeita. A construção inclui decisões de curadoria e permanece sujeita a erros.",
+      "heading": "H0006",
+      "level": 2
+    },
+    {
+      "id": "S0007",
+      "kind": "section",
+      "start": 4009,
+      "end": 4622,
+      "line": 53,
+      "text": "## Slide 06 — Um serviço concreto no grafo\n\nTempo-alvo: 45 segundos. Acumulado: 4:40.\n\nO serviço 89714 está ligado ao caderno de esgoto, ao componente original instalado em ramal e ao valor de dimensão nominal de 100 milímetros.\n\nUsamos RDF, um modelo de relações em triplas: sujeito, predicado e objeto [W3C, 2014]. Neste registro, uma dessas relações liga o serviço ao recurso de valor pela propriedade de dimensão nominal.\n\nO componente original aponta para a família TUBO. Selecionada a família, percorremos a relação no sentido inverso para recuperar os originais, preservando as variantes para a vinculação.",
+      "heading": "H0007",
+      "level": 2
+    },
+    {
+      "id": "S0008",
+      "kind": "section",
+      "start": 4624,
+      "end": 5629,
+      "line": 63,
+      "text": "## Slide 07 — Como a descrição percorre o grafo\n\nTempo-alvo: 70 segundos. Acumulado: 5:50.\n\nA vinculação tem três movimentos: interpretar, consultar e selecionar. Na interpretação, o modelo recebe a descrição e opções obtidas do grafo. Suas decisões percorrem categoria, grupo funcional, caderno, componente e atributos.\n\nNo exemplo, o percurso pode selecionar o contexto de esgoto, a família TUBO e a dimensão de 100 milímetros. Essa é uma explicação didática do mecanismo, não uma nova execução.\n\nNa consulta, expandimos a família para os originais. Caderno, componente e grupo funcional informado delimitam os serviços. Coincidências de atributos somam pontos: não exigimos que todos coincidam. Reunimos resultados, removemos códigos duplicados, ordenamos e limitamos a lista a k candidatos.\n\nPedimos ao modelo até três códigos dessa lista. A instrução para copiar não garante, sozinha, sua validade. Separamos interpretação linguística de consulta e ordenação explícitas. Como avaliar essa combinação?",
+      "heading": "H0008",
+      "level": 2
+    },
+    {
+      "id": "S0009",
+      "kind": "section",
+      "start": 5631,
+      "end": 6496,
+      "line": 75,
+      "text": "## Slide 08 — Duas rotas, uma regra de acerto\n\nTempo-alvo: 60 segundos. Acumulado: 6:50.\n\nComparamos a proposta com busca híbrida seguida de modelo de linguagem. O comparador combina uma representação vetorial densa com uma representação lexical esparsa, produzidas por Qwen3-Embedding e FastEmbed [Qwen3-Embedding; FastEmbed 0.8.0]. A fusão usa posições nas listas recuperadas, não uma soma direta das pontuações originais [Qdrant, s.d.]. Depois, o modelo recebe os candidatos para escolher até três serviços.\n\nForam avaliadas 354 descrições com referência não vazia, de três projetos, em um recorte de 3.174 serviços. Usamos dois modelos e limites de cinco, dez e quinze candidatos.\n\nA medida principal é Hit@3: uma descrição conta como acerto se pelo menos um dos códigos devolvidos pertence à referência. Isso não significa que todas as saídas estejam corretas.",
+      "heading": "H0009",
+      "level": 2
+    },
+    {
+      "id": "S0010",
+      "kind": "section",
+      "start": 6498,
+      "end": 7203,
+      "line": 85,
+      "text": "## Slide 09 — O resultado da comparação\n\nTempo-alvo: 60 segundos. Acumulado: 7:50.\n\nOs resultados comparam os mesmos 354 casos em seis pares de condições: dois modelos, cada um com três limites de candidatos. A proposta apresentou Hit@3 maior nos seis pares observados.\n\nNa melhor condição da proposta, Gemini 3.1 Flash Lite com até quinze candidatos, o Hit@3 foi de 96,61%, contra 82,49% do comparador híbrido na mesma condição. São 342 descrições com acerto, contra 292, uma diferença de 14,12 pontos percentuais.\n\nA comparação é entre implementações completas; não isola o efeito causal da ontologia. Observamos maior presença de pelo menos um código aceitável entre as saídas, nesse conjunto de casos.",
+      "heading": "H0010",
+      "level": 2
+    },
+    {
+      "id": "S0011",
+      "kind": "section",
+      "start": 7205,
+      "end": 7853,
+      "line": 95,
+      "text": "## Slide 10 — Contrapartida e alcance\n\nTempo-alvo: 40 segundos. Acumulado: 8:30.\n\nNa mesma condição, Gemini com quinze candidatos, a proposta consumiu 2,64 vezes mais tokens médios atribuídos por descrição. Isso não é uma medida de preço ou latência.\n\nO resultado está restrito a descrições com referência não vazia e a duas classes de instalações. A referência foi conferida por mim, engenheiro civil, com sugestões automáticas e consulta ao grafo e aos documentos SINAPI. Não há uma segunda anotação independente documentada. Portanto, não demonstramos aqui desempenho para rejeitar serviços incompatíveis nem para qualquer domínio da construção.",
+      "heading": "H0011",
+      "level": 2
+    },
+    {
+      "id": "S0012",
+      "kind": "section",
+      "start": 7855,
+      "end": 8298,
+      "line": 103,
+      "text": "## Slide 11 — Contribuições e encerramento\n\nTempo-alvo: 30 segundos. Acumulado: 9:00.\n\nConstruímos uma representação que conecta serviços, documentos, componentes e características, e um método que utiliza essas relações na vinculação. No recorte avaliado, obtivemos Hit@3 maior que o comparador, com mais tokens na condição destacada. A contribuição reúne representação explícita, uso operacional e evidência comparativa delimitada. Obrigado.",
+      "heading": "H0012",
+      "level": 2
+    },
+    {
+      "id": "T0059",
+      "kind": "transition",
+      "start": 36,
+      "end": 504,
+      "line": 3,
+      "text": "Versão de trabalho para estudo e ensaio. A conferência científica desta redação está em andamento; os slides novos ainda não foram produzidos. Os tempos são metas editoriais, não um ensaio cronometrado. Leia em voz alta apenas os parágrafos de fala; títulos, tempos e chamadas bibliográficas são apoio de estudo. As referências ficam documentadas separadamente e não precisam ser pronunciadas.\n\n## Slide 01 — Título e autoria\n\nTempo-alvo: 20 segundos. Acumulado: 0:20.",
+      "source": "P0001",
+      "target": "P0002",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0060",
+      "kind": "transition",
+      "start": 463,
+      "end": 797,
+      "line": 7,
+      "text": "Tempo-alvo: 20 segundos. Acumulado: 0:20.\n\nOlá, sou Renato Ramos, da UFSC. Este trabalho tem coautoria de Renato Fileto, também da UFSC, e Diego Calvetti, da Pontificia Universidad Católica de Chile. Investigamos a associação de descrições de projetos a serviços de referência, combinando modelos de linguagem e grafo de conhecimento.",
+      "source": "P0002",
+      "target": "P0003",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0061",
+      "kind": "transition",
+      "start": 506,
+      "end": 893,
+      "line": 9,
+      "text": "Olá, sou Renato Ramos, da UFSC. Este trabalho tem coautoria de Renato Fileto, também da UFSC, e Diego Calvetti, da Pontificia Universidad Católica de Chile. Investigamos a associação de descrições de projetos a serviços de referência, combinando modelos de linguagem e grafo de conhecimento.\n\n## Slide 02 — Da descrição ao serviço de referência\n\nTempo-alvo: 45 segundos. Acumulado: 1:05.",
+      "source": "P0003",
+      "target": "P0004",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0062",
+      "kind": "transition",
+      "start": 852,
+      "end": 1102,
+      "line": 13,
+      "text": "Tempo-alvo: 45 segundos. Acumulado: 1:05.\n\nO SINAPI é o Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil [IBGE, 2017]. Neste trabalho, queremos associar uma descrição de projeto a um serviço identificado por código nesse catálogo.",
+      "source": "P0004",
+      "target": "P0005",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0063",
+      "kind": "transition",
+      "start": 895,
+      "end": 1357,
+      "line": 15,
+      "text": "O SINAPI é o Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil [IBGE, 2017]. Neste trabalho, queremos associar uma descrição de projeto a um serviço identificado por código nesse catálogo.\n\nVamos acompanhar um tubo de PVC para esgoto, com dimensão nominal de 100 milímetros. O alvo da associação não é simplesmente o material tubo: por exemplo, o serviço 89714 inclui seu fornecimento e sua instalação em uma condição específica [CAIXA, 2023].",
+      "source": "P0005",
+      "target": "P0006",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0064",
+      "kind": "transition",
+      "start": 1104,
+      "end": 1516,
+      "line": 17,
+      "text": "Vamos acompanhar um tubo de PVC para esgoto, com dimensão nominal de 100 milímetros. O alvo da associação não é simplesmente o material tubo: por exemplo, o serviço 89714 inclui seu fornecimento e sua instalação em uma condição específica [CAIXA, 2023].\n\nIdentificamos serviços, não calculamos um orçamento completo. A dificuldade é que a descrição pode omitir diferenças usadas pelo catálogo para distingui-los.",
+      "source": "P0006",
+      "target": "P0007",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0065",
+      "kind": "transition",
+      "start": 1359,
+      "end": 1609,
+      "line": 19,
+      "text": "Identificamos serviços, não calculamos um orçamento completo. A dificuldade é que a descrição pode omitir diferenças usadas pelo catálogo para distingui-los.\n\n## Slide 03 — O mesmo tubo, condições diferentes\n\nTempo-alvo: 55 segundos. Acumulado: 2:00.",
+      "source": "P0007",
+      "target": "P0008",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0066",
+      "kind": "transition",
+      "start": 1568,
+      "end": 1902,
+      "line": 23,
+      "text": "Tempo-alvo: 55 segundos. Acumulado: 2:00.\n\nNo caderno de esgoto, os ramais são trechos horizontais que recebem o esgoto dos pontos de coleta [CAIXA, 2023]. As prumadas correspondem aos encaminhamentos verticais, enquanto os subcoletores aéreos recebem esses encaminhamentos e conduzem o esgoto até tubulações enterradas [CAIXA, 2023].",
+      "source": "P0008",
+      "target": "P0009",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0067",
+      "kind": "transition",
+      "start": 1611,
+      "end": 2065,
+      "line": 25,
+      "text": "No caderno de esgoto, os ramais são trechos horizontais que recebem o esgoto dos pontos de coleta [CAIXA, 2023]. As prumadas correspondem aos encaminhamentos verticais, enquanto os subcoletores aéreos recebem esses encaminhamentos e conduzem o esgoto até tubulações enterradas [CAIXA, 2023].\n\nPara tubos de dimensão nominal de 100 milímetros, o caderno distingue os serviços 89714, em ramal; 89800, em prumada; e 89848, em subcoletor aéreo [CAIXA, 2023].",
+      "source": "P0009",
+      "target": "P0010",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0068",
+      "kind": "transition",
+      "start": 1904,
+      "end": 2335,
+      "line": 27,
+      "text": "Para tubos de dimensão nominal de 100 milímetros, o caderno distingue os serviços 89714, em ramal; 89800, em prumada; e 89848, em subcoletor aéreo [CAIXA, 2023].\n\nA descrição que usamos como exemplo não informa essa posição. Por isso, sua referência aceita alternativas, em vez de presumir um único código. Nossa proposta é representar explicitamente essas distinções e investigar seu uso na vinculação das descrições aos serviços.",
+      "source": "P0010",
+      "target": "P0011",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0069",
+      "kind": "transition",
+      "start": 2067,
+      "end": 2436,
+      "line": 29,
+      "text": "A descrição que usamos como exemplo não informa essa posição. Por isso, sua referência aceita alternativas, em vez de presumir um único código. Nossa proposta é representar explicitamente essas distinções e investigar seu uso na vinculação das descrições aos serviços.\n\n## Slide 04 — A ontologia organiza o que será consultado\n\nTempo-alvo: 55 segundos. Acumulado: 2:55.",
+      "source": "P0011",
+      "target": "P0012",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0070",
+      "kind": "transition",
+      "start": 2395,
+      "end": 2680,
+      "line": 33,
+      "text": "Tempo-alvo: 55 segundos. Acumulado: 2:55.\n\nComeçamos pelo modelo de representação. Nossa ontologia declara tipos de entidade e propriedades: distingue serviços, componentes, cadernos técnicos, atributos e valores. A partir desse esquema, registramos serviços concretos e suas relações.",
+      "source": "P0012",
+      "target": "P0013",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0071",
+      "kind": "transition",
+      "start": 2438,
+      "end": 2874,
+      "line": 35,
+      "text": "Começamos pelo modelo de representação. Nossa ontologia declara tipos de entidade e propriedades: distingue serviços, componentes, cadernos técnicos, atributos e valores. A partir desse esquema, registramos serviços concretos e suas relações.\n\nA distinção entre terminologia e asserções sobre instâncias é conhecida como TBox e ABox [Herman, 2005]. Aqui, ela separa esquema e registros, sem alegar uma axiomatização completa do domínio.",
+      "source": "P0013",
+      "target": "P0014",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0072",
+      "kind": "transition",
+      "start": 2682,
+      "end": 3128,
+      "line": 37,
+      "text": "A distinção entre terminologia e asserções sobre instâncias é conhecida como TBox e ABox [Herman, 2005]. Aqui, ela separa esquema e registros, sem alegar uma axiomatização completa do domínio.\n\nConservamos o componente original e o associamos a uma família normalizada. Selecionar a família TUBO preserva as variantes de instalação: organiza a navegação, sem declarar componentes iguais. Como preencher essa representação a partir dos documentos?",
+      "source": "P0014",
+      "target": "P0015",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0073",
+      "kind": "transition",
+      "start": 2876,
+      "end": 3211,
+      "line": 39,
+      "text": "Conservamos o componente original e o associamos a uma família normalizada. Selecionar a família TUBO preserva as variantes de instalação: organiza a navegação, sem declarar componentes iguais. Como preencher essa representação a partir dos documentos?\n\n## Slide 05 — Da documentação ao grafo\n\nTempo-alvo: 60 segundos. Acumulado: 3:55.",
+      "source": "P0015",
+      "target": "P0016",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0074",
+      "kind": "transition",
+      "start": 3170,
+      "end": 3428,
+      "line": 43,
+      "text": "Tempo-alvo: 60 segundos. Acumulado: 3:55.\n\nOs cadernos técnicos apresentam composições com código, descrição e árvores de fatores [CAIXA, 2023]. Extraímos imagens e usamos leitura multimodal para solicitar o caminho ativo, separado das alternativas visíveis.",
+      "source": "P0016",
+      "target": "P0017",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0075",
+      "kind": "transition",
+      "start": 3213,
+      "end": 3679,
+      "line": 45,
+      "text": "Os cadernos técnicos apresentam composições com código, descrição e árvores de fatores [CAIXA, 2023]. Extraímos imagens e usamos leitura multimodal para solicitar o caminho ativo, separado das alternativas visíveis.\n\nNa composição 89714, o caminho passa pelo componente instalado em ramal e pela dimensão nominal de 100 milímetros [CAIXA, 2023]. Reunimos caminhos com prefixos comuns e associamos as folhas aos códigos e às descrições extraídos do texto das páginas.",
+      "source": "P0017",
+      "target": "P0018",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0076",
+      "kind": "transition",
+      "start": 3430,
+      "end": 3857,
+      "line": 47,
+      "text": "Na composição 89714, o caminho passa pelo componente instalado em ramal e pela dimensão nominal de 100 milímetros [CAIXA, 2023]. Reunimos caminhos com prefixos comuns e associamos as folhas aos códigos e às descrições extraídos do texto das páginas.\n\nRepresentamos essas informações como entidades e relações, incorporando organização e normalização. Os registros mantêm documento, página e imagem de origem quando disponíveis.",
+      "source": "P0018",
+      "target": "P0019",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0077",
+      "kind": "transition",
+      "start": 3681,
+      "end": 4007,
+      "line": 49,
+      "text": "Representamos essas informações como entidades e relações, incorporando organização e normalização. Os registros mantêm documento, página e imagem de origem quando disponíveis.\n\nIsso permite localizar a origem, mas não garante leitura documental perfeita. A construção inclui decisões de curadoria e permanece sujeita a erros.",
+      "source": "P0019",
+      "target": "P0020",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0078",
+      "kind": "transition",
+      "start": 3859,
+      "end": 4094,
+      "line": 51,
+      "text": "Isso permite localizar a origem, mas não garante leitura documental perfeita. A construção inclui decisões de curadoria e permanece sujeita a erros.\n\n## Slide 06 — Um serviço concreto no grafo\n\nTempo-alvo: 45 segundos. Acumulado: 4:40.",
+      "source": "P0020",
+      "target": "P0021",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0079",
+      "kind": "transition",
+      "start": 4053,
+      "end": 4237,
+      "line": 55,
+      "text": "Tempo-alvo: 45 segundos. Acumulado: 4:40.\n\nO serviço 89714 está ligado ao caderno de esgoto, ao componente original instalado em ramal e ao valor de dimensão nominal de 100 milímetros.",
+      "source": "P0021",
+      "target": "P0022",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0080",
+      "kind": "transition",
+      "start": 4096,
+      "end": 4434,
+      "line": 57,
+      "text": "O serviço 89714 está ligado ao caderno de esgoto, ao componente original instalado em ramal e ao valor de dimensão nominal de 100 milímetros.\n\nUsamos RDF, um modelo de relações em triplas: sujeito, predicado e objeto [W3C, 2014]. Neste registro, uma dessas relações liga o serviço ao recurso de valor pela propriedade de dimensão nominal.",
+      "source": "P0022",
+      "target": "P0023",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0081",
+      "kind": "transition",
+      "start": 4239,
+      "end": 4622,
+      "line": 59,
+      "text": "Usamos RDF, um modelo de relações em triplas: sujeito, predicado e objeto [W3C, 2014]. Neste registro, uma dessas relações liga o serviço ao recurso de valor pela propriedade de dimensão nominal.\n\nO componente original aponta para a família TUBO. Selecionada a família, percorremos a relação no sentido inverso para recuperar os originais, preservando as variantes para a vinculação.",
+      "source": "P0023",
+      "target": "P0024",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0082",
+      "kind": "transition",
+      "start": 4436,
+      "end": 4714,
+      "line": 61,
+      "text": "O componente original aponta para a família TUBO. Selecionada a família, percorremos a relação no sentido inverso para recuperar os originais, preservando as variantes para a vinculação.\n\n## Slide 07 — Como a descrição percorre o grafo\n\nTempo-alvo: 70 segundos. Acumulado: 5:50.",
+      "source": "P0024",
+      "target": "P0025",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0083",
+      "kind": "transition",
+      "start": 4673,
+      "end": 4944,
+      "line": 65,
+      "text": "Tempo-alvo: 70 segundos. Acumulado: 5:50.\n\nA vinculação tem três movimentos: interpretar, consultar e selecionar. Na interpretação, o modelo recebe a descrição e opções obtidas do grafo. Suas decisões percorrem categoria, grupo funcional, caderno, componente e atributos.",
+      "source": "P0025",
+      "target": "P0026",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0084",
+      "kind": "transition",
+      "start": 4716,
+      "end": 5121,
+      "line": 67,
+      "text": "A vinculação tem três movimentos: interpretar, consultar e selecionar. Na interpretação, o modelo recebe a descrição e opções obtidas do grafo. Suas decisões percorrem categoria, grupo funcional, caderno, componente e atributos.\n\nNo exemplo, o percurso pode selecionar o contexto de esgoto, a família TUBO e a dimensão de 100 milímetros. Essa é uma explicação didática do mecanismo, não uma nova execução.",
+      "source": "P0026",
+      "target": "P0027",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0085",
+      "kind": "transition",
+      "start": 4946,
+      "end": 5418,
+      "line": 69,
+      "text": "No exemplo, o percurso pode selecionar o contexto de esgoto, a família TUBO e a dimensão de 100 milímetros. Essa é uma explicação didática do mecanismo, não uma nova execução.\n\nNa consulta, expandimos a família para os originais. Caderno, componente e grupo funcional informado delimitam os serviços. Coincidências de atributos somam pontos: não exigimos que todos coincidam. Reunimos resultados, removemos códigos duplicados, ordenamos e limitamos a lista a k candidatos.",
+      "source": "P0027",
+      "target": "P0028",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0086",
+      "kind": "transition",
+      "start": 5123,
+      "end": 5629,
+      "line": 71,
+      "text": "Na consulta, expandimos a família para os originais. Caderno, componente e grupo funcional informado delimitam os serviços. Coincidências de atributos somam pontos: não exigimos que todos coincidam. Reunimos resultados, removemos códigos duplicados, ordenamos e limitamos a lista a k candidatos.\n\nPedimos ao modelo até três códigos dessa lista. A instrução para copiar não garante, sozinha, sua validade. Separamos interpretação linguística de consulta e ordenação explícitas. Como avaliar essa combinação?",
+      "source": "P0028",
+      "target": "P0029",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0087",
+      "kind": "transition",
+      "start": 5420,
+      "end": 5719,
+      "line": 73,
+      "text": "Pedimos ao modelo até três códigos dessa lista. A instrução para copiar não garante, sozinha, sua validade. Separamos interpretação linguística de consulta e ordenação explícitas. Como avaliar essa combinação?\n\n## Slide 08 — Duas rotas, uma regra de acerto\n\nTempo-alvo: 60 segundos. Acumulado: 6:50.",
+      "source": "P0029",
+      "target": "P0030",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0088",
+      "kind": "transition",
+      "start": 5678,
+      "end": 6141,
+      "line": 77,
+      "text": "Tempo-alvo: 60 segundos. Acumulado: 6:50.\n\nComparamos a proposta com busca híbrida seguida de modelo de linguagem. O comparador combina uma representação vetorial densa com uma representação lexical esparsa, produzidas por Qwen3-Embedding e FastEmbed [Qwen3-Embedding; FastEmbed 0.8.0]. A fusão usa posições nas listas recuperadas, não uma soma direta das pontuações originais [Qdrant, s.d.]. Depois, o modelo recebe os candidatos para escolher até três serviços.",
+      "source": "P0030",
+      "target": "P0031",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0089",
+      "kind": "transition",
+      "start": 5721,
+      "end": 6315,
+      "line": 79,
+      "text": "Comparamos a proposta com busca híbrida seguida de modelo de linguagem. O comparador combina uma representação vetorial densa com uma representação lexical esparsa, produzidas por Qwen3-Embedding e FastEmbed [Qwen3-Embedding; FastEmbed 0.8.0]. A fusão usa posições nas listas recuperadas, não uma soma direta das pontuações originais [Qdrant, s.d.]. Depois, o modelo recebe os candidatos para escolher até três serviços.\n\nForam avaliadas 354 descrições com referência não vazia, de três projetos, em um recorte de 3.174 serviços. Usamos dois modelos e limites de cinco, dez e quinze candidatos.",
+      "source": "P0031",
+      "target": "P0032",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0090",
+      "kind": "transition",
+      "start": 6143,
+      "end": 6496,
+      "line": 81,
+      "text": "Foram avaliadas 354 descrições com referência não vazia, de três projetos, em um recorte de 3.174 serviços. Usamos dois modelos e limites de cinco, dez e quinze candidatos.\n\nA medida principal é Hit@3: uma descrição conta como acerto se pelo menos um dos códigos devolvidos pertence à referência. Isso não significa que todas as saídas estejam corretas.",
+      "source": "P0032",
+      "target": "P0033",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0091",
+      "kind": "transition",
+      "start": 6317,
+      "end": 6580,
+      "line": 83,
+      "text": "A medida principal é Hit@3: uma descrição conta como acerto se pelo menos um dos códigos devolvidos pertence à referência. Isso não significa que todas as saídas estejam corretas.\n\n## Slide 09 — O resultado da comparação\n\nTempo-alvo: 60 segundos. Acumulado: 7:50.",
+      "source": "P0033",
+      "target": "P0034",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0092",
+      "kind": "transition",
+      "start": 6539,
+      "end": 6767,
+      "line": 87,
+      "text": "Tempo-alvo: 60 segundos. Acumulado: 7:50.\n\nOs resultados comparam os mesmos 354 casos em seis pares de condições: dois modelos, cada um com três limites de candidatos. A proposta apresentou Hit@3 maior nos seis pares observados.",
+      "source": "P0034",
+      "target": "P0035",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0093",
+      "kind": "transition",
+      "start": 6582,
+      "end": 7013,
+      "line": 89,
+      "text": "Os resultados comparam os mesmos 354 casos em seis pares de condições: dois modelos, cada um com três limites de candidatos. A proposta apresentou Hit@3 maior nos seis pares observados.\n\nNa melhor condição da proposta, Gemini 3.1 Flash Lite com até quinze candidatos, o Hit@3 foi de 96,61%, contra 82,49% do comparador híbrido na mesma condição. São 342 descrições com acerto, contra 292, uma diferença de 14,12 pontos percentuais.",
+      "source": "P0035",
+      "target": "P0036",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0094",
+      "kind": "transition",
+      "start": 6769,
+      "end": 7203,
+      "line": 91,
+      "text": "Na melhor condição da proposta, Gemini 3.1 Flash Lite com até quinze candidatos, o Hit@3 foi de 96,61%, contra 82,49% do comparador híbrido na mesma condição. São 342 descrições com acerto, contra 292, uma diferença de 14,12 pontos percentuais.\n\nA comparação é entre implementações completas; não isola o efeito causal da ontologia. Observamos maior presença de pelo menos um código aceitável entre as saídas, nesse conjunto de casos.",
+      "source": "P0036",
+      "target": "P0037",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0095",
+      "kind": "transition",
+      "start": 7015,
+      "end": 7285,
+      "line": 93,
+      "text": "A comparação é entre implementações completas; não isola o efeito causal da ontologia. Observamos maior presença de pelo menos um código aceitável entre as saídas, nesse conjunto de casos.\n\n## Slide 10 — Contrapartida e alcance\n\nTempo-alvo: 40 segundos. Acumulado: 8:30.",
+      "source": "P0037",
+      "target": "P0038",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0096",
+      "kind": "transition",
+      "start": 7244,
+      "end": 7455,
+      "line": 97,
+      "text": "Tempo-alvo: 40 segundos. Acumulado: 8:30.\n\nNa mesma condição, Gemini com quinze candidatos, a proposta consumiu 2,64 vezes mais tokens médios atribuídos por descrição. Isso não é uma medida de preço ou latência.",
+      "source": "P0038",
+      "target": "P0039",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0097",
+      "kind": "transition",
+      "start": 7287,
+      "end": 7853,
+      "line": 99,
+      "text": "Na mesma condição, Gemini com quinze candidatos, a proposta consumiu 2,64 vezes mais tokens médios atribuídos por descrição. Isso não é uma medida de preço ou latência.\n\nO resultado está restrito a descrições com referência não vazia e a duas classes de instalações. A referência foi conferida por mim, engenheiro civil, com sugestões automáticas e consulta ao grafo e aos documentos SINAPI. Não há uma segunda anotação independente documentada. Portanto, não demonstramos aqui desempenho para rejeitar serviços incompatíveis nem para qualquer domínio da construção.",
+      "source": "P0039",
+      "target": "P0040",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0098",
+      "kind": "transition",
+      "start": 7457,
+      "end": 7940,
+      "line": 101,
+      "text": "O resultado está restrito a descrições com referência não vazia e a duas classes de instalações. A referência foi conferida por mim, engenheiro civil, com sugestões automáticas e consulta ao grafo e aos documentos SINAPI. Não há uma segunda anotação independente documentada. Portanto, não demonstramos aqui desempenho para rejeitar serviços incompatíveis nem para qualquer domínio da construção.\n\n## Slide 11 — Contribuições e encerramento\n\nTempo-alvo: 30 segundos. Acumulado: 9:00.",
+      "source": "P0040",
+      "target": "P0041",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0099",
+      "kind": "transition",
+      "start": 7899,
+      "end": 8298,
+      "line": 105,
+      "text": "Tempo-alvo: 30 segundos. Acumulado: 9:00.\n\nConstruímos uma representação que conecta serviços, documentos, componentes e características, e um método que utiliza essas relações na vinculação. No recorte avaliado, obtivemos Hit@3 maior que o comparador, com mais tokens na condição destacada. A contribuição reúne representação explícita, uso operacional e evidência comparativa delimitada. Obrigado.",
+      "source": "P0041",
+      "target": "P0042",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "D0001",
+      "kind": "document",
+      "start": 0,
+      "end": 8298,
+      "line": 1,
+      "text": "# Roteiro integral de fala — ENIAC\n\nVersão de trabalho para estudo e ensaio. A conferência científica desta redação está em andamento; os slides novos ainda não foram produzidos. Os tempos são metas editoriais, não um ensaio cronometrado. Leia em voz alta apenas os parágrafos de fala; títulos, tempos e chamadas bibliográficas são apoio de estudo. As referências ficam documentadas separadamente e não precisam ser pronunciadas.\n\n## Slide 01 — Título e autoria\n\nTempo-alvo: 20 segundos. Acumulado: 0:20.\n\nOlá, sou Renato Ramos, da UFSC. Este trabalho tem coautoria de Renato Fileto, também da UFSC, e Diego Calvetti, da Pontificia Universidad Católica de Chile. Investigamos a associação de descrições de projetos a serviços de referência, combinando modelos de linguagem e grafo de conhecimento.\n\n## Slide 02 — Da descrição ao serviço de referência\n\nTempo-alvo: 45 segundos. Acumulado: 1:05.\n\nO SINAPI é o Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil [IBGE, 2017]. Neste trabalho, queremos associar uma descrição de projeto a um serviço identificado por código nesse catálogo.\n\nVamos acompanhar um tubo de PVC para esgoto, com dimensão nominal de 100 milímetros. O alvo da associação não é simplesmente o material tubo: por exemplo, o serviço 89714 inclui seu fornecimento e sua instalação em uma condição específica [CAIXA, 2023].\n\nIdentificamos serviços, não calculamos um orçamento completo. A dificuldade é que a descrição pode omitir diferenças usadas pelo catálogo para distingui-los.\n\n## Slide 03 — O mesmo tubo, condições diferentes\n\nTempo-alvo: 55 segundos. Acumulado: 2:00.\n\nNo caderno de esgoto, os ramais são trechos horizontais que recebem o esgoto dos pontos de coleta [CAIXA, 2023]. As prumadas correspondem aos encaminhamentos verticais, enquanto os subcoletores aéreos recebem esses encaminhamentos e conduzem o esgoto até tubulações enterradas [CAIXA, 2023].\n\nPara tubos de dimensão nominal de 100 milímetros, o caderno distingue os serviços 89714, em ramal; 89800, em prumada; e 89848, em subcoletor aéreo [CAIXA, 2023].\n\nA descrição que usamos como exemplo não informa essa posição. Por isso, sua referência aceita alternativas, em vez de presumir um único código. Nossa proposta é representar explicitamente essas distinções e investigar seu uso na vinculação das descrições aos serviços.\n\n## Slide 04 — A ontologia organiza o que será consultado\n\nTempo-alvo: 55 segundos. Acumulado: 2:55.\n\nComeçamos pelo modelo de representação. Nossa ontologia declara tipos de entidade e propriedades: distingue serviços, componentes, cadernos técnicos, atributos e valores. A partir desse esquema, registramos serviços concretos e suas relações.\n\nA distinção entre terminologia e asserções sobre instâncias é conhecida como TBox e ABox [Herman, 2005]. Aqui, ela separa esquema e registros, sem alegar uma axiomatização completa do domínio.\n\nConservamos o componente original e o associamos a uma família normalizada. Selecionar a família TUBO preserva as variantes de instalação: organiza a navegação, sem declarar componentes iguais. Como preencher essa representação a partir dos documentos?\n\n## Slide 05 — Da documentação ao grafo\n\nTempo-alvo: 60 segundos. Acumulado: 3:55.\n\nOs cadernos técnicos apresentam composições com código, descrição e árvores de fatores [CAIXA, 2023]. Extraímos imagens e usamos leitura multimodal para solicitar o caminho ativo, separado das alternativas visíveis.\n\nNa composição 89714, o caminho passa pelo componente instalado em ramal e pela dimensão nominal de 100 milímetros [CAIXA, 2023]. Reunimos caminhos com prefixos comuns e associamos as folhas aos códigos e às descrições extraídos do texto das páginas.\n\nRepresentamos essas informações como entidades e relações, incorporando organização e normalização. Os registros mantêm documento, página e imagem de origem quando disponíveis.\n\nIsso permite localizar a origem, mas não garante leitura documental perfeita. A construção inclui decisões de curadoria e permanece sujeita a erros.\n\n## Slide 06 — Um serviço concreto no grafo\n\nTempo-alvo: 45 segundos. Acumulado: 4:40.\n\nO serviço 89714 está ligado ao caderno de esgoto, ao componente original instalado em ramal e ao valor de dimensão nominal de 100 milímetros.\n\nUsamos RDF, um modelo de relações em triplas: sujeito, predicado e objeto [W3C, 2014]. Neste registro, uma dessas relações liga o serviço ao recurso de valor pela propriedade de dimensão nominal.\n\nO componente original aponta para a família TUBO. Selecionada a família, percorremos a relação no sentido inverso para recuperar os originais, preservando as variantes para a vinculação.\n\n## Slide 07 — Como a descrição percorre o grafo\n\nTempo-alvo: 70 segundos. Acumulado: 5:50.\n\nA vinculação tem três movimentos: interpretar, consultar e selecionar. Na interpretação, o modelo recebe a descrição e opções obtidas do grafo. Suas decisões percorrem categoria, grupo funcional, caderno, componente e atributos.\n\nNo exemplo, o percurso pode selecionar o contexto de esgoto, a família TUBO e a dimensão de 100 milímetros. Essa é uma explicação didática do mecanismo, não uma nova execução.\n\nNa consulta, expandimos a família para os originais. Caderno, componente e grupo funcional informado delimitam os serviços. Coincidências de atributos somam pontos: não exigimos que todos coincidam. Reunimos resultados, removemos códigos duplicados, ordenamos e limitamos a lista a k candidatos.\n\nPedimos ao modelo até três códigos dessa lista. A instrução para copiar não garante, sozinha, sua validade. Separamos interpretação linguística de consulta e ordenação explícitas. Como avaliar essa combinação?\n\n## Slide 08 — Duas rotas, uma regra de acerto\n\nTempo-alvo: 60 segundos. Acumulado: 6:50.\n\nComparamos a proposta com busca híbrida seguida de modelo de linguagem. O comparador combina uma representação vetorial densa com uma representação lexical esparsa, produzidas por Qwen3-Embedding e FastEmbed [Qwen3-Embedding; FastEmbed 0.8.0]. A fusão usa posições nas listas recuperadas, não uma soma direta das pontuações originais [Qdrant, s.d.]. Depois, o modelo recebe os candidatos para escolher até três serviços.\n\nForam avaliadas 354 descrições com referência não vazia, de três projetos, em um recorte de 3.174 serviços. Usamos dois modelos e limites de cinco, dez e quinze candidatos.\n\nA medida principal é Hit@3: uma descrição conta como acerto se pelo menos um dos códigos devolvidos pertence à referência. Isso não significa que todas as saídas estejam corretas.\n\n## Slide 09 — O resultado da comparação\n\nTempo-alvo: 60 segundos. Acumulado: 7:50.\n\nOs resultados comparam os mesmos 354 casos em seis pares de condições: dois modelos, cada um com três limites de candidatos. A proposta apresentou Hit@3 maior nos seis pares observados.\n\nNa melhor condição da proposta, Gemini 3.1 Flash Lite com até quinze candidatos, o Hit@3 foi de 96,61%, contra 82,49% do comparador híbrido na mesma condição. São 342 descrições com acerto, contra 292, uma diferença de 14,12 pontos percentuais.\n\nA comparação é entre implementações completas; não isola o efeito causal da ontologia. Observamos maior presença de pelo menos um código aceitável entre as saídas, nesse conjunto de casos.\n\n## Slide 10 — Contrapartida e alcance\n\nTempo-alvo: 40 segundos. Acumulado: 8:30.\n\nNa mesma condição, Gemini com quinze candidatos, a proposta consumiu 2,64 vezes mais tokens médios atribuídos por descrição. Isso não é uma medida de preço ou latência.\n\nO resultado está restrito a descrições com referência não vazia e a duas classes de instalações. A referência foi conferida por mim, engenheiro civil, com sugestões automáticas e consulta ao grafo e aos documentos SINAPI. Não há uma segunda anotação independente documentada. Portanto, não demonstramos aqui desempenho para rejeitar serviços incompatíveis nem para qualquer domínio da construção.\n\n## Slide 11 — Contribuições e encerramento\n\nTempo-alvo: 30 segundos. Acumulado: 9:00.\n\nConstruímos uma representação que conecta serviços, documentos, componentes e características, e um método que utiliza essas relações na vinculação. No recorte avaliado, obtivemos Hit@3 maior que o comparador, com mais tokens na condição destacada. A contribuição reúne representação explícita, uso operacional e evidência comparativa delimitada. Obrigado.",
+      "scope": "document"
+    }
+  ],
+  "exclusions": [],
+  "risks": [
+    {
+      "id": "R0001",
+      "unit": "F0025",
+      "category": "reference",
+      "quote": "isso"
+    },
+    {
+      "id": "R0002",
+      "unit": "F0045",
+      "category": "scope",
+      "quote": "garante"
+    },
+    {
+      "id": "R0003",
+      "unit": "F0045",
+      "category": "reference",
+      "quote": "Isso"
+    },
+    {
+      "id": "R0004",
+      "unit": "F0063",
+      "category": "scope",
+      "quote": "todos"
+    },
+    {
+      "id": "R0005",
+      "unit": "F0066",
+      "category": "scope",
+      "quote": "garante"
+    },
+    {
+      "id": "R0006",
+      "unit": "F0078",
+      "category": "reference",
+      "quote": "Isso"
+    },
+    {
+      "id": "R0007",
+      "unit": "F0083",
+      "category": "precision",
+      "quote": "melhor"
+    },
+    {
+      "id": "R0008",
+      "unit": "F0083",
+      "category": "quantity",
+      "quote": "96,61%"
+    },
+    {
+      "id": "R0009",
+      "unit": "F0083",
+      "category": "quantity",
+      "quote": "82,49%"
+    },
+    {
+      "id": "R0010",
+      "unit": "F0090",
+      "category": "reference",
+      "quote": "Isso"
+    },
+    {
+      "id": "R0011",
+      "unit": "F0094",
+      "category": "scope",
+      "quote": "qualquer"
+    }
+  ],
+  "automatic_failures": []
+}

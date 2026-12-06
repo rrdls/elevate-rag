@@ -1,0 +1,77 @@
+{
+  "status": "T03_CURRENT_RECEIPTS_VERIFIED_NOT_DECK_APPROVAL",
+  "baseline_commit": "9f5cf3c9fe2cd6532f3d3dfb8cb704e4317589d5",
+  "review": {
+    "path": "apresentacoes/eniac-html/validacao/slides-review-v6.json",
+    "sha256": "22a4f4f64cb1e718a73cf9a1bf789031492785daa0612a83a083f12e76b18201"
+  },
+  "changed_pairs": [
+    "S001/T03",
+    "S002/T03",
+    "S003/T03",
+    "S004/T03",
+    "S005/T03",
+    "S006/T03",
+    "S007/T03",
+    "S008/T03",
+    "S009/T03",
+    "S010/T03",
+    "S011/T03",
+    "S012/T03",
+    "S013/T03",
+    "S014/T03",
+    "S015/T03",
+    "S016/T03",
+    "S017/T03",
+    "S018/T03",
+    "S019/T03",
+    "S020/T03",
+    "S021/T03",
+    "S022/T03",
+    "S023/T03",
+    "S024/T03",
+    "S025/T03",
+    "S026/T03",
+    "S027/T03",
+    "S028/T03",
+    "S029/T03",
+    "S030/T03",
+    "S031/T03",
+    "S032/T03",
+    "S033/T03",
+    "S034/T03",
+    "S035/T03",
+    "S036/T03",
+    "S037/T03",
+    "S038/T03",
+    "S039/T03",
+    "S040/T03",
+    "S041/T03",
+    "S042/T03",
+    "S043/T03",
+    "S044/T03",
+    "S045/T03",
+    "S046/T03"
+  ],
+  "other_judgments_preserved_literal_bytes": 511,
+  "gate": {
+    "decision": "REJECTED_RECORD",
+    "statuses": {
+      "PASS": 47,
+      "UNKNOWN": 510
+    },
+    "errors": 1530,
+    "evidence_references": 188,
+    "source_files": 217
+  },
+  "tests": {
+    "command": "node --test apresentacoes/eniac-html/planejamento/ferramentas/test-registrar-fontes-locais-v1.mjs",
+    "observed_pass": 4,
+    "observed_fail": 0,
+    "test_source_sha256": "e605255dc86aab6147b3fd7810e77373361a6fe79c5b03baac5341ba64cf18eb"
+  },
+  "limits": [
+    "Somente T03 nos46 slides foi aplicado, incluindo capa repetida e referências; os511 demais objetos de julgamento foram preservados.",
+    "Carregamento local e papéis de fontes não aprovam contraste, interpretação, números ou clareza científica."
+  ]
+}

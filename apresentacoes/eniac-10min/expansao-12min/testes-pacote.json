@@ -1,0 +1,73 @@
+{
+  "recorded_at": "2026-10-17T20:25:12.723Z",
+  "state": "PASS",
+  "scope": "Integração técnica da ampliação12min; gates científicos locais reexecutados, sem reaprovar o conteúdo das11telas preservadas.",
+  "results": [
+    {
+      "test": "SCIENTIFIC_GATE_CURRENT",
+      "input": "NOVAS-TELAS.md",
+      "state": "PASS",
+      "scope": "fragment",
+      "units": 84,
+      "checks": 1042,
+      "sha256": "bcb6828fd8709101e08c80d32982a02671c91b3b99400961155f297a164d23b3"
+    },
+    {
+      "test": "SCIENTIFIC_GATE_CURRENT",
+      "input": "OBJETOS-NOVOS.md",
+      "state": "PASS",
+      "scope": "fragment",
+      "units": 10,
+      "checks": 120,
+      "sha256": "4484023ac31ca879d6e381476e144ca65161bfaccf20d4cfdfd25f7d01a45a56"
+    },
+    {
+      "test": "ELEVEN_ORIGINAL_IMAGES_NOTES_CONTENT_AND_OLD_DELIVERIES_IDENTICAL",
+      "state": "PASS",
+      "originals": 11
+    },
+    {
+      "test": "EXACT_FROZEN_THIRTEEN_PAGE_NATIVE_VERSION",
+      "state": "PASS",
+      "versionId": "735d5195-0f0a-4d7d-ba90-f93ec136972a"
+    },
+    {
+      "test": "NEW_VISIBLE_COPY_AND_ALL_NEW_SPOKEN_PARAGRAPHS_EXACT",
+      "state": "PASS",
+      "indices": [
+        4,
+        5
+      ]
+    },
+    {
+      "test": "INTEGRATED_STUDY_SCRIPT_ALL_THIRTEEN_FULL_BODIES_MATCH_NATIVE_NOTES",
+      "state": "PASS",
+      "plannedSeconds": 660,
+      "marginSeconds": 60,
+      "slotSeconds": 720
+    },
+    {
+      "test": "THIRTEEN_PAGE_EXPORTS_EXACT_IMAGES_AND_FULL_NATIVE_NOTES",
+      "state": "PASS",
+      "files": [
+        {
+          "path": "entrega/eniac-sinapi-12min.pdf",
+          "sha256": "012797d93da9578a89aa959e7a2e81f96e10dec07be0638f18a7ccb2551b7a2b"
+        },
+        {
+          "path": "entrega/eniac-sinapi-12min.pptx",
+          "sha256": "760982aa7dcc34ec13522681f708989a45c497bc23bfaf95ea4ee555a0294788"
+        }
+      ]
+    },
+    {
+      "test": "WORKSPACE_FOCUS_AND_PLAY_SEQUENCE_VERIFIED_IN_INDEPENDENT_CHROMIUM",
+      "state": "PASS",
+      "internalBrowser": false
+    }
+  ],
+  "limitations": [
+    "Ensaio humano cronometrado e teste no projetor não executados.",
+    "Contadores e acumulados antigos são deliberadamente preservados."
+  ]
+}

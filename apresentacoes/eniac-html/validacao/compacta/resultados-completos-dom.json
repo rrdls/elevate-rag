@@ -1,0 +1,527 @@
+{
+  "status": "PASS",
+  "slides": [
+    {
+      "id": 26,
+      "kind": "stage-table",
+      "rows": [
+        [
+          "Classe SINAPI",
+          "F1",
+          "98,87%",
+          "99,72%"
+        ],
+        [
+          "Grupo funcional",
+          "Hit",
+          "93,79%",
+          "98,87%"
+        ],
+        [
+          "Documentação",
+          "Hit",
+          "90,68%",
+          "97,74%"
+        ],
+        [
+          "Componente normalizado",
+          "Hit",
+          "92,09%",
+          "98,31%"
+        ]
+      ],
+      "layout": [
+        {
+          "text": "n = 354 descrições por modelo · k = 5, 10 e 15.",
+          "px": 30,
+          "align": "start",
+          "bottom": 327.953125,
+          "footer": 947.75
+        },
+        {
+          "text": "Etapa",
+          "px": 22,
+          "align": "left",
+          "bottom": 416.546875,
+          "footer": 947.75
+        },
+        {
+          "text": "Métrica",
+          "px": 22,
+          "align": "right",
+          "bottom": 416.546875,
+          "footer": 947.75
+        },
+        {
+          "text": "GPT-5.4 nano",
+          "px": 22,
+          "align": "right",
+          "bottom": 416.546875,
+          "footer": 947.75
+        },
+        {
+          "text": "Gemini 3.1 Flash Lite",
+          "px": 22,
+          "align": "right",
+          "bottom": 416.546875,
+          "footer": 947.75
+        },
+        {
+          "text": "Classe SINAPI",
+          "px": 27,
+          "align": "start",
+          "bottom": 522.078125,
+          "footer": 947.75
+        },
+        {
+          "text": "F1",
+          "px": 27,
+          "align": "right",
+          "bottom": 522.078125,
+          "footer": 947.75
+        },
+        {
+          "text": "98,87%",
+          "px": 27,
+          "align": "right",
+          "bottom": 522.078125,
+          "footer": 947.75
+        },
+        {
+          "text": "99,72%",
+          "px": 27,
+          "align": "right",
+          "bottom": 522.078125,
+          "footer": 947.75
+        },
+        {
+          "text": "Grupo funcional",
+          "px": 27,
+          "align": "start",
+          "bottom": 628.28125,
+          "footer": 947.75
+        },
+        {
+          "text": "Hit",
+          "px": 27,
+          "align": "right",
+          "bottom": 628.28125,
+          "footer": 947.75
+        },
+        {
+          "text": "93,79%",
+          "px": 27,
+          "align": "right",
+          "bottom": 628.28125,
+          "footer": 947.75
+        },
+        {
+          "text": "98,87%",
+          "px": 27,
+          "align": "right",
+          "bottom": 628.28125,
+          "footer": 947.75
+        },
+        {
+          "text": "Documentação",
+          "px": 27,
+          "align": "start",
+          "bottom": 734.484375,
+          "footer": 947.75
+        },
+        {
+          "text": "Hit",
+          "px": 27,
+          "align": "right",
+          "bottom": 734.484375,
+          "footer": 947.75
+        },
+        {
+          "text": "90,68%",
+          "px": 27,
+          "align": "right",
+          "bottom": 734.484375,
+          "footer": 947.75
+        },
+        {
+          "text": "97,74%",
+          "px": 27,
+          "align": "right",
+          "bottom": 734.484375,
+          "footer": 947.75
+        },
+        {
+          "text": "Componente normalizado",
+          "px": 27,
+          "align": "start",
+          "bottom": 840.71875,
+          "footer": 947.75
+        },
+        {
+          "text": "Hit",
+          "px": 27,
+          "align": "right",
+          "bottom": 840.71875,
+          "footer": 947.75
+        },
+        {
+          "text": "92,09%",
+          "px": 27,
+          "align": "right",
+          "bottom": 840.71875,
+          "footer": 947.75
+        },
+        {
+          "text": "98,31%",
+          "px": 27,
+          "align": "right",
+          "bottom": 840.71875,
+          "footer": 947.75
+        },
+        {
+          "text": "Os quatro indicadores são iguais nos três valores de k de cada modelo.\nHit: ao menos uma alternativa compatível. F1 de classes: lista de rótulos, não primeira opção.",
+          "px": 24,
+          "align": "start",
+          "bottom": 928,
+          "footer": 947.75
+        }
+      ],
+      "overlaps": [],
+      "notes": true
+    },
+    {
+      "id": 27,
+      "kind": "attribute-table",
+      "rows": [
+        [
+          "GPT-5.4 nano",
+          "5",
+          "78,50%",
+          "348",
+          "84,90%",
+          "277"
+        ],
+        [
+          "10",
+          "79,07%",
+          "348",
+          "84,90%",
+          "277"
+        ],
+        [
+          "15",
+          "78,78%",
+          "348",
+          "84,90%",
+          "277"
+        ],
+        [
+          "Gemini 3.1 Flash Lite",
+          "5",
+          "91,61%",
+          "348",
+          "93,53%",
+          "325"
+        ],
+        [
+          "10",
+          "91,32%",
+          "348",
+          "93,22%",
+          "325"
+        ],
+        [
+          "15",
+          "91,32%",
+          "348",
+          "93,22%",
+          "325"
+        ]
+      ],
+      "layout": [
+        {
+          "text": "Geral: atributos na referência · Condicional: primeira opção de componente correta.",
+          "px": 30,
+          "align": "start",
+          "bottom": 327.953125,
+          "footer": 947.75
+        },
+        {
+          "text": "Modelo",
+          "px": 22,
+          "align": "left",
+          "bottom": 416.546875,
+          "footer": 947.75
+        },
+        {
+          "text": "k",
+          "px": 22,
+          "align": "right",
+          "bottom": 416.546875,
+          "footer": 947.75
+        },
+        {
+          "text": "F1 geral",
+          "px": 22,
+          "align": "right",
+          "bottom": 416.546875,
+          "footer": 947.75
+        },
+        {
+          "text": "n",
+          "px": 22,
+          "align": "right",
+          "bottom": 416.546875,
+          "footer": 947.75
+        },
+        {
+          "text": "F1 condicional",
+          "px": 22,
+          "align": "right",
+          "bottom": 416.546875,
+          "footer": 947.75
+        },
+        {
+          "text": "n",
+          "px": 22,
+          "align": "right",
+          "bottom": 416.546875,
+          "footer": 947.75
+        },
+        {
+          "text": "GPT-5.4 nano",
+          "px": 27,
+          "align": "left",
+          "bottom": 644.5,
+          "footer": 947.75
+        },
+        {
+          "text": "5",
+          "px": 27,
+          "align": "right",
+          "bottom": 491.921875,
+          "footer": 947.75
+        },
+        {
+          "text": "78,50%",
+          "px": 27,
+          "align": "right",
+          "bottom": 491.921875,
+          "footer": 947.75
+        },
+        {
+          "text": "348",
+          "px": 27,
+          "align": "right",
+          "bottom": 491.921875,
+          "footer": 947.75
+        },
+        {
+          "text": "84,90%",
+          "px": 27,
+          "align": "right",
+          "bottom": 491.921875,
+          "footer": 947.75
+        },
+        {
+          "text": "277",
+          "px": 27,
+          "align": "right",
+          "bottom": 491.921875,
+          "footer": 947.75
+        },
+        {
+          "text": "10",
+          "px": 27,
+          "align": "right",
+          "bottom": 567.90625,
+          "footer": 947.75
+        },
+        {
+          "text": "79,07%",
+          "px": 27,
+          "align": "right",
+          "bottom": 567.90625,
+          "footer": 947.75
+        },
+        {
+          "text": "348",
+          "px": 27,
+          "align": "right",
+          "bottom": 567.90625,
+          "footer": 947.75
+        },
+        {
+          "text": "84,90%",
+          "px": 27,
+          "align": "right",
+          "bottom": 567.90625,
+          "footer": 947.75
+        },
+        {
+          "text": "277",
+          "px": 27,
+          "align": "right",
+          "bottom": 567.90625,
+          "footer": 947.75
+        },
+        {
+          "text": "15",
+          "px": 27,
+          "align": "right",
+          "bottom": 644.5,
+          "footer": 947.75
+        },
+        {
+          "text": "78,78%",
+          "px": 27,
+          "align": "right",
+          "bottom": 644.5,
+          "footer": 947.75
+        },
+        {
+          "text": "348",
+          "px": 27,
+          "align": "right",
+          "bottom": 644.5,
+          "footer": 947.75
+        },
+        {
+          "text": "84,90%",
+          "px": 27,
+          "align": "right",
+          "bottom": 644.5,
+          "footer": 947.75
+        },
+        {
+          "text": "277",
+          "px": 27,
+          "align": "right",
+          "bottom": 644.5,
+          "footer": 947.75
+        },
+        {
+          "text": "Gemini 3.1 Flash Lite",
+          "px": 27,
+          "align": "left",
+          "bottom": 873.109375,
+          "footer": 947.75
+        },
+        {
+          "text": "5",
+          "px": 27,
+          "align": "right",
+          "bottom": 721.09375,
+          "footer": 947.75
+        },
+        {
+          "text": "91,61%",
+          "px": 27,
+          "align": "right",
+          "bottom": 721.09375,
+          "footer": 947.75
+        },
+        {
+          "text": "348",
+          "px": 27,
+          "align": "right",
+          "bottom": 721.09375,
+          "footer": 947.75
+        },
+        {
+          "text": "93,53%",
+          "px": 27,
+          "align": "right",
+          "bottom": 721.09375,
+          "footer": 947.75
+        },
+        {
+          "text": "325",
+          "px": 27,
+          "align": "right",
+          "bottom": 721.09375,
+          "footer": 947.75
+        },
+        {
+          "text": "10",
+          "px": 27,
+          "align": "right",
+          "bottom": 797.078125,
+          "footer": 947.75
+        },
+        {
+          "text": "91,32%",
+          "px": 27,
+          "align": "right",
+          "bottom": 797.078125,
+          "footer": 947.75
+        },
+        {
+          "text": "348",
+          "px": 27,
+          "align": "right",
+          "bottom": 797.078125,
+          "footer": 947.75
+        },
+        {
+          "text": "93,22%",
+          "px": 27,
+          "align": "right",
+          "bottom": 797.078125,
+          "footer": 947.75
+        },
+        {
+          "text": "325",
+          "px": 27,
+          "align": "right",
+          "bottom": 797.078125,
+          "footer": 947.75
+        },
+        {
+          "text": "15",
+          "px": 27,
+          "align": "right",
+          "bottom": 873.109375,
+          "footer": 947.75
+        },
+        {
+          "text": "91,32%",
+          "px": 27,
+          "align": "right",
+          "bottom": 873.109375,
+          "footer": 947.75
+        },
+        {
+          "text": "348",
+          "px": 27,
+          "align": "right",
+          "bottom": 873.109375,
+          "footer": 947.75
+        },
+        {
+          "text": "93,22%",
+          "px": 27,
+          "align": "right",
+          "bottom": 873.109375,
+          "footer": 947.75
+        },
+        {
+          "text": "325",
+          "px": 27,
+          "align": "right",
+          "bottom": 873.109375,
+          "footer": 947.75
+        },
+        {
+          "text": "F1 médio por descrição. Os subconjuntos condicionais diferem entre modelos; não demonstram efeito causal.",
+          "px": 24,
+          "align": "start",
+          "bottom": 928,
+          "footer": 947.75
+        }
+      ],
+      "overlaps": [],
+      "notes": true
+    }
+  ]
+}

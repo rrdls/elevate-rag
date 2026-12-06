@@ -1,0 +1,47 @@
+{
+  "created_at": "2026-10-18T03:39:15.458Z",
+  "status": "INTEGRITY_CHECK_PASSED_NOT_VISUAL_OR_SCIENTIFIC_APPROVAL",
+  "review": {
+    "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-hierarquia-contraste-funcao-v1.json",
+    "sha256": "1637c5aca26d56dc88386b361ec630d96824bd62570bd6ba03c995ae54015b51"
+  },
+  "markdown": {
+    "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-hierarquia-contraste-funcao-v1.md",
+    "sha256": "a83468f43a3706671258d246c31d616e0de8125791eb97b5699de53dac13a08a"
+  },
+  "measurements": {
+    "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-hierarquia-contraste-funcao-v1-evidencias/contrastes-computados-v2.json",
+    "sha256": "69e3d65246043831e8c2f512d67cfd5e56093bbfe3b310ecf35e103112dd0f0b",
+    "locator": "45 telas medidas, sem julgamento automático; versão v2 compõe opacidade das formas SVG"
+  },
+  "counts": {
+    "expected": 135,
+    "recorded": 135,
+    "PASS": 132,
+    "FAIL": 2,
+    "UNKNOWN": 1
+  },
+  "evidence_references_checked": 675,
+  "source_files_checked": 211,
+  "images_bound_to_inventory": 90,
+  "contrast_pairs_recorded": 1199,
+  "contrast_failures": [
+    {
+      "slide": 32,
+      "text": "82,49%",
+      "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > b:nth-of-type(1)",
+      "ratio": 4.4917401865512
+    },
+    {
+      "slide": 33,
+      "text": "83,05%",
+      "path": "div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > b:nth-of-type(1)",
+      "ratio": 4.4917401865512
+    }
+  ],
+  "independently_recomputed_blocking_ratio": 4.4917401865512,
+  "limits": [
+    "Este comando verifica integridade e cobertura dos juízos escritos; não decide a qualidade visual.",
+    "Nenhum registro canônico foi aberto para escrita; o gate integral continuará rejeitado enquanto houver FAIL/UNKNOWN."
+  ]
+}

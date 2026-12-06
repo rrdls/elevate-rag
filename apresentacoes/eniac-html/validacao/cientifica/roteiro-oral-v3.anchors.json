@@ -1,0 +1,18 @@
+[
+  {
+    "unit": "H0001",
+    "quote": "Roteiro oral — ENIAC, sem limite de tempo"
+  },
+  {
+    "unit": "F0024",
+    "quote": "O conceito central é vinculação de entidades, ou Entity Linking: estabelecer uma ligação entre uma menção no texto e uma entidade de uma base de referência [Sevgili et al., 2022]."
+  },
+  {
+    "unit": "F0134",
+    "quote": "Na condição destacada, Gemini com quinze candidatos, foram 342 acertos em 354 descrições: 96,61%, contra 82,49% do comparador."
+  },
+  {
+    "source": "ARTICLE",
+    "quote": "s. The gold standard is used only after prediction generation, for evaluation.\n\nThe dataset was built from publicly available reference projects for Brazilian public facilities: the Novo PAC Saúde \\textit{Unidade Básica de Saúde (UBS) Porte I}, the FNDE \\textit{Creche Pré-Escola Tipo 1}, and the Ministry of Culture \\textit{CEU da Cultura -- Núcleo Básico}. The selected spreadsheets cover hydrosanitary material lists, including cold-water supply and sanitary sewage systems, and electrical installation material lists. The extractor generated 813 service descriptions from seven spreadsheet sources; after exact-duplicate consolidation, while preserving project provenance, the dataset contained 683 unique descriptions.\n\nRows outside the evaluated SINAPI scope, lacking sufficient technical evidence, representing administrative or generic rows, or without compatible SINAPI items in the evaluated graph subset were excluded from the benchmark. The reported metrics are therefore restricted to 354 manually annotated service descriptions and 332 distinct valid target SINAPI codes.\n\nThe gold standard was manually curated from the deduplicated descriptions. Each entry records one SINAPI class; acceptable functional groups, technical documentation units, and normalized component groups when multiple compatible paths are sup"
+  }
+]

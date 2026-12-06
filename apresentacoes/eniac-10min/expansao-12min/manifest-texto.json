@@ -1,0 +1,836 @@
+{
+  "schema_version": 1,
+  "document_sha256": "bcb6828fd8709101e08c80d32982a02671c91b3b99400961155f297a164d23b3",
+  "catalog_sha256": "516a705a154bd207268f16d67149109cdd23bd9a7a0ff23c1243662d70f6f856",
+  "protocol_sha256": "6e88e0ee0de1d16a3e99f31aaccd71e5efe6611a0cf0604cea2f3322cff09571",
+  "format": "markdown",
+  "scope": "fragment",
+  "profile": {
+    "path": "/home/rrdls/eqm-code-renato-ramos/perfil-escrita.json",
+    "sha256": "115e7ff7e58d6cd0eed4578bdc927176d3d340bfca70e80b40c7f1ead89e700d",
+    "data": {
+      "schema_version": 1,
+      "language": "pt-BR",
+      "audience": "Banca de mestrado e pesquisadores de Ciência da Computação",
+      "discipline": "Ciência da Computação aplicada à construção civil",
+      "reader_context": {
+        "assumed_knowledge": [
+          "Fundamentos de Ciência da Computação"
+        ],
+        "not_assumed": [
+          "Engenharia Civil",
+          "Orçamentação de obras",
+          "SINAPI e seus catálogos e cadernos técnicos"
+        ],
+        "explanation_policy": "Definir os conceitos da construção civil antes de depender deles; explicar objeto, função, relações e consequência para a pesquisa. Não tratar familiaridade com Computação como domínio automático de toda técnica especializada."
+      },
+      "citation_policy": {
+        "external_sentence_citation": true,
+        "consulted_support_required": true,
+        "verified_reference_required": true,
+        "common_knowledge_exemption": false
+      }
+    },
+    "selection": "explicit"
+  },
+  "units": [
+    {
+      "id": "H0001",
+      "kind": "heading",
+      "start": 2,
+      "end": 42,
+      "line": 1,
+      "text": "Trabalhos relacionados — ampliação ENIAC",
+      "level": 1
+    },
+    {
+      "id": "H0002",
+      "kind": "heading",
+      "start": 47,
+      "end": 98,
+      "line": 3,
+      "text": "Tela 4 — Textos de custos: classificar e estruturar",
+      "level": 2
+    },
+    {
+      "id": "H0003",
+      "kind": "heading",
+      "start": 104,
+      "end": 117,
+      "line": 5,
+      "text": "Texto visível",
+      "level": 3
+    },
+    {
+      "id": "P0001",
+      "kind": "paragraph",
+      "start": 119,
+      "end": 147,
+      "line": 7,
+      "text": "Trabalhos relacionados · 1/2"
+    },
+    {
+      "id": "F0001",
+      "kind": "sentence",
+      "start": 119,
+      "end": 147,
+      "line": 7,
+      "text": "Trabalhos relacionados · 1/2",
+      "parent": "P0001"
+    },
+    {
+      "id": "P0002",
+      "kind": "paragraph",
+      "start": 149,
+      "end": 244,
+      "line": 9,
+      "text": "Descrições de custos → taxonomia de três níveis e extração de informações [Gatto et al., 2025]."
+    },
+    {
+      "id": "F0002",
+      "kind": "sentence",
+      "start": 149,
+      "end": 244,
+      "line": 9,
+      "text": "Descrições de custos → taxonomia de três níveis e extração de informações [Gatto et al., 2025].",
+      "parent": "P0002"
+    },
+    {
+      "id": "P0003",
+      "kind": "paragraph",
+      "start": 246,
+      "end": 353,
+      "line": 11,
+      "text": "Itens de contratação em português → conjunto rotulado para classificação multirrótulo [Sousa et al., 2025]."
+    },
+    {
+      "id": "F0003",
+      "kind": "sentence",
+      "start": 246,
+      "end": 353,
+      "line": 11,
+      "text": "Itens de contratação em português → conjunto rotulado para classificação multirrótulo [Sousa et al., 2025].",
+      "parent": "P0003"
+    },
+    {
+      "id": "P0004",
+      "kind": "paragraph",
+      "start": 355,
+      "end": 422,
+      "line": 13,
+      "text": "Ampliação do treinamento com dados sintéticos [Sousa et al., 2025]."
+    },
+    {
+      "id": "F0004",
+      "kind": "sentence",
+      "start": 355,
+      "end": 422,
+      "line": 13,
+      "text": "Ampliação do treinamento com dados sintéticos [Sousa et al., 2025].",
+      "parent": "P0004"
+    },
+    {
+      "id": "P0005",
+      "kind": "paragraph",
+      "start": 424,
+      "end": 486,
+      "line": 15,
+      "text": "Nosso alvo: descrição de projeto → códigos de serviços SINAPI."
+    },
+    {
+      "id": "F0005",
+      "kind": "sentence",
+      "start": 424,
+      "end": 486,
+      "line": 15,
+      "text": "Nosso alvo: descrição de projeto → códigos de serviços SINAPI.",
+      "parent": "P0005"
+    },
+    {
+      "id": "P0006",
+      "kind": "paragraph",
+      "start": 488,
+      "end": 568,
+      "line": 17,
+      "text": "Síntese visual autoral dos trabalhos citados; não reproduz amostras dos estudos."
+    },
+    {
+      "id": "F0006",
+      "kind": "sentence",
+      "start": 488,
+      "end": 568,
+      "line": 17,
+      "text": "Síntese visual autoral dos trabalhos citados; não reproduz amostras dos estudos.",
+      "parent": "P0006"
+    },
+    {
+      "id": "H0004",
+      "kind": "heading",
+      "start": 574,
+      "end": 592,
+      "line": 19,
+      "text": "Fala — 60 segundos",
+      "level": 3
+    },
+    {
+      "id": "P0007",
+      "kind": "paragraph",
+      "start": 594,
+      "end": 749,
+      "line": 21,
+      "text": "Antes de detalhar nossa representação, vou situar duas linhas de trabalhos relacionados. Na primeira, o foco está nos textos usados em processos de custos."
+    },
+    {
+      "id": "F0007",
+      "kind": "sentence",
+      "start": 594,
+      "end": 682,
+      "line": 21,
+      "text": "Antes de detalhar nossa representação, vou situar duas linhas de trabalhos relacionados.",
+      "parent": "P0007"
+    },
+    {
+      "id": "F0008",
+      "kind": "sentence",
+      "start": 683,
+      "end": 749,
+      "line": 21,
+      "text": "Na primeira, o foco está nos textos usados em processos de custos.",
+      "parent": "P0007"
+    },
+    {
+      "id": "T0001",
+      "kind": "transition",
+      "start": 594,
+      "end": 749,
+      "line": 21,
+      "text": "Antes de detalhar nossa representação, vou situar duas linhas de trabalhos relacionados. Na primeira, o foco está nos textos usados em processos de custos.",
+      "source": "F0007",
+      "target": "F0008",
+      "boundary": "sentence"
+    },
+    {
+      "id": "P0008",
+      "kind": "paragraph",
+      "start": 751,
+      "end": 1116,
+      "line": 23,
+      "text": "Gatto e colaboradores propõem classificar descrições de custos em uma taxonomia de três níveis e extrair informações para uma base de dados [Gatto et al., 2025]. Sousa e colaboradores apresentam um conjunto rotulado de tarefas de contratos públicos portugueses para classificação multirrótulo, com ampliação do treinamento por dados sintéticos [Sousa et al., 2025]."
+    },
+    {
+      "id": "F0009",
+      "kind": "sentence",
+      "start": 751,
+      "end": 912,
+      "line": 23,
+      "text": "Gatto e colaboradores propõem classificar descrições de custos em uma taxonomia de três níveis e extrair informações para uma base de dados [Gatto et al., 2025].",
+      "parent": "P0008"
+    },
+    {
+      "id": "F0010",
+      "kind": "sentence",
+      "start": 913,
+      "end": 1116,
+      "line": 23,
+      "text": "Sousa e colaboradores apresentam um conjunto rotulado de tarefas de contratos públicos portugueses para classificação multirrótulo, com ampliação do treinamento por dados sintéticos [Sousa et al., 2025].",
+      "parent": "P0008"
+    },
+    {
+      "id": "T0002",
+      "kind": "transition",
+      "start": 751,
+      "end": 1116,
+      "line": 23,
+      "text": "Gatto e colaboradores propõem classificar descrições de custos em uma taxonomia de três níveis e extrair informações para uma base de dados [Gatto et al., 2025]. Sousa e colaboradores apresentam um conjunto rotulado de tarefas de contratos públicos portugueses para classificação multirrótulo, com ampliação do treinamento por dados sintéticos [Sousa et al., 2025].",
+      "source": "F0009",
+      "target": "F0010",
+      "boundary": "sentence"
+    },
+    {
+      "id": "P0009",
+      "kind": "paragraph",
+      "start": 1118,
+      "end": 1396,
+      "line": 25,
+      "text": "No nosso estudo, categorias são decisões intermediárias: a saída pretendida são códigos de serviços SINAPI. O exemplo do tubo termina em serviços de fornecimento e instalação, não em uma categoria genérica. Esse é o alvo que orienta a representação e a consulta que vou mostrar."
+    },
+    {
+      "id": "F0011",
+      "kind": "sentence",
+      "start": 1118,
+      "end": 1225,
+      "line": 25,
+      "text": "No nosso estudo, categorias são decisões intermediárias: a saída pretendida são códigos de serviços SINAPI.",
+      "parent": "P0009"
+    },
+    {
+      "id": "F0012",
+      "kind": "sentence",
+      "start": 1226,
+      "end": 1324,
+      "line": 25,
+      "text": "O exemplo do tubo termina em serviços de fornecimento e instalação, não em uma categoria genérica.",
+      "parent": "P0009"
+    },
+    {
+      "id": "F0013",
+      "kind": "sentence",
+      "start": 1325,
+      "end": 1396,
+      "line": 25,
+      "text": "Esse é o alvo que orienta a representação e a consulta que vou mostrar.",
+      "parent": "P0009"
+    },
+    {
+      "id": "T0003",
+      "kind": "transition",
+      "start": 1118,
+      "end": 1324,
+      "line": 25,
+      "text": "No nosso estudo, categorias são decisões intermediárias: a saída pretendida são códigos de serviços SINAPI. O exemplo do tubo termina em serviços de fornecimento e instalação, não em uma categoria genérica.",
+      "source": "F0011",
+      "target": "F0012",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0004",
+      "kind": "transition",
+      "start": 1226,
+      "end": 1396,
+      "line": 25,
+      "text": "O exemplo do tubo termina em serviços de fornecimento e instalação, não em uma categoria genérica. Esse é o alvo que orienta a representação e a consulta que vou mostrar.",
+      "source": "F0012",
+      "target": "F0013",
+      "boundary": "sentence"
+    },
+    {
+      "id": "H0005",
+      "kind": "heading",
+      "start": 1401,
+      "end": 1455,
+      "line": 27,
+      "text": "Tela 5 — Grafos com modelos de linguagem: qual tarefa?",
+      "level": 2
+    },
+    {
+      "id": "H0006",
+      "kind": "heading",
+      "start": 1461,
+      "end": 1474,
+      "line": 29,
+      "text": "Texto visível",
+      "level": 3
+    },
+    {
+      "id": "P0010",
+      "kind": "paragraph",
+      "start": 1476,
+      "end": 1504,
+      "line": 31,
+      "text": "Trabalhos relacionados · 2/2"
+    },
+    {
+      "id": "F0014",
+      "kind": "sentence",
+      "start": 1476,
+      "end": 1504,
+      "line": 31,
+      "text": "Trabalhos relacionados · 2/2",
+      "parent": "P0010"
+    },
+    {
+      "id": "P0011",
+      "kind": "paragraph",
+      "start": 1506,
+      "end": 1619,
+      "line": 33,
+      "text": "Gestão de informações de ativos construídos: proposta com grafos e modelos de linguagem [Boscariol et al., 2024]."
+    },
+    {
+      "id": "F0015",
+      "kind": "sentence",
+      "start": 1506,
+      "end": 1619,
+      "line": 33,
+      "text": "Gestão de informações de ativos construídos: proposta com grafos e modelos de linguagem [Boscariol et al., 2024].",
+      "parent": "P0011"
+    },
+    {
+      "id": "P0012",
+      "kind": "paragraph",
+      "start": 1621,
+      "end": 1708,
+      "line": 35,
+      "text": "Consulta a propriedades e relações de modelos de edificações [Iranmanesh et al., 2025]."
+    },
+    {
+      "id": "F0016",
+      "kind": "sentence",
+      "start": 1621,
+      "end": 1708,
+      "line": 35,
+      "text": "Consulta a propriedades e relações de modelos de edificações [Iranmanesh et al., 2025].",
+      "parent": "P0012"
+    },
+    {
+      "id": "P0013",
+      "kind": "paragraph",
+      "start": 1710,
+      "end": 1812,
+      "line": 37,
+      "text": "Nosso recorte: descrição → decisões intermediárias e consultas ao grafo → candidatos → códigos SINAPI."
+    },
+    {
+      "id": "F0017",
+      "kind": "sentence",
+      "start": 1710,
+      "end": 1812,
+      "line": 37,
+      "text": "Nosso recorte: descrição → decisões intermediárias e consultas ao grafo → candidatos → códigos SINAPI.",
+      "parent": "P0013"
+    },
+    {
+      "id": "P0014",
+      "kind": "paragraph",
+      "start": 1814,
+      "end": 1869,
+      "line": 39,
+      "text": "Comparação de tarefas, não de desempenho entre estudos."
+    },
+    {
+      "id": "F0018",
+      "kind": "sentence",
+      "start": 1814,
+      "end": 1869,
+      "line": 39,
+      "text": "Comparação de tarefas, não de desempenho entre estudos.",
+      "parent": "P0014"
+    },
+    {
+      "id": "P0015",
+      "kind": "paragraph",
+      "start": 1871,
+      "end": 1945,
+      "line": 41,
+      "text": "Síntese visual autoral dos trabalhos citados; não reproduz seus diagramas."
+    },
+    {
+      "id": "F0019",
+      "kind": "sentence",
+      "start": 1871,
+      "end": 1945,
+      "line": 41,
+      "text": "Síntese visual autoral dos trabalhos citados; não reproduz seus diagramas.",
+      "parent": "P0015"
+    },
+    {
+      "id": "H0007",
+      "kind": "heading",
+      "start": 1951,
+      "end": 1969,
+      "line": 43,
+      "text": "Fala — 60 segundos",
+      "level": 3
+    },
+    {
+      "id": "P0016",
+      "kind": "paragraph",
+      "start": 1971,
+      "end": 2465,
+      "line": 45,
+      "text": "A segunda linha combina modelos de linguagem e grafos, redes de entidades e relações [Boscariol et al., 2024]. Boscariol e colaboradoras propõem usar modelos para extrair informações de documentos, organizá-las em um grafo e apoiar consultas na gestão de ativos construídos [Boscariol et al., 2024]. Iranmanesh e colaboradoras usam uma representação em grafo de modelos digitais de edificações para recuperar propriedades e relações por perguntas em linguagem natural [Iranmanesh et al., 2025]."
+    },
+    {
+      "id": "F0020",
+      "kind": "sentence",
+      "start": 1971,
+      "end": 2081,
+      "line": 45,
+      "text": "A segunda linha combina modelos de linguagem e grafos, redes de entidades e relações [Boscariol et al., 2024].",
+      "parent": "P0016"
+    },
+    {
+      "id": "F0021",
+      "kind": "sentence",
+      "start": 2082,
+      "end": 2270,
+      "line": 45,
+      "text": "Boscariol e colaboradoras propõem usar modelos para extrair informações de documentos, organizá-las em um grafo e apoiar consultas na gestão de ativos construídos [Boscariol et al., 2024].",
+      "parent": "P0016"
+    },
+    {
+      "id": "F0022",
+      "kind": "sentence",
+      "start": 2271,
+      "end": 2465,
+      "line": 45,
+      "text": "Iranmanesh e colaboradoras usam uma representação em grafo de modelos digitais de edificações para recuperar propriedades e relações por perguntas em linguagem natural [Iranmanesh et al., 2025].",
+      "parent": "P0016"
+    },
+    {
+      "id": "T0005",
+      "kind": "transition",
+      "start": 1971,
+      "end": 2270,
+      "line": 45,
+      "text": "A segunda linha combina modelos de linguagem e grafos, redes de entidades e relações [Boscariol et al., 2024]. Boscariol e colaboradoras propõem usar modelos para extrair informações de documentos, organizá-las em um grafo e apoiar consultas na gestão de ativos construídos [Boscariol et al., 2024].",
+      "source": "F0020",
+      "target": "F0021",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0006",
+      "kind": "transition",
+      "start": 2082,
+      "end": 2465,
+      "line": 45,
+      "text": "Boscariol e colaboradoras propõem usar modelos para extrair informações de documentos, organizá-las em um grafo e apoiar consultas na gestão de ativos construídos [Boscariol et al., 2024]. Iranmanesh e colaboradoras usam uma representação em grafo de modelos digitais de edificações para recuperar propriedades e relações por perguntas em linguagem natural [Iranmanesh et al., 2025].",
+      "source": "F0021",
+      "target": "F0022",
+      "boundary": "sentence"
+    },
+    {
+      "id": "P0017",
+      "kind": "paragraph",
+      "start": 2467,
+      "end": 2781,
+      "line": 47,
+      "text": "Não estou comparando os resultados numéricos desses estudos aos nossos. No nosso estudo, o alvo são os serviços SINAPI. O grafo oferece opções nas decisões intermediárias e permite consultar e ordenar candidatos antes da seleção final. O próximo passo é explicitar quais entidades e relações decidimos representar."
+    },
+    {
+      "id": "F0023",
+      "kind": "sentence",
+      "start": 2467,
+      "end": 2538,
+      "line": 47,
+      "text": "Não estou comparando os resultados numéricos desses estudos aos nossos.",
+      "parent": "P0017"
+    },
+    {
+      "id": "F0024",
+      "kind": "sentence",
+      "start": 2539,
+      "end": 2586,
+      "line": 47,
+      "text": "No nosso estudo, o alvo são os serviços SINAPI.",
+      "parent": "P0017"
+    },
+    {
+      "id": "F0025",
+      "kind": "sentence",
+      "start": 2587,
+      "end": 2702,
+      "line": 47,
+      "text": "O grafo oferece opções nas decisões intermediárias e permite consultar e ordenar candidatos antes da seleção final.",
+      "parent": "P0017"
+    },
+    {
+      "id": "F0026",
+      "kind": "sentence",
+      "start": 2703,
+      "end": 2781,
+      "line": 47,
+      "text": "O próximo passo é explicitar quais entidades e relações decidimos representar.",
+      "parent": "P0017"
+    },
+    {
+      "id": "T0007",
+      "kind": "transition",
+      "start": 2467,
+      "end": 2586,
+      "line": 47,
+      "text": "Não estou comparando os resultados numéricos desses estudos aos nossos. No nosso estudo, o alvo são os serviços SINAPI.",
+      "source": "F0023",
+      "target": "F0024",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0008",
+      "kind": "transition",
+      "start": 2539,
+      "end": 2702,
+      "line": 47,
+      "text": "No nosso estudo, o alvo são os serviços SINAPI. O grafo oferece opções nas decisões intermediárias e permite consultar e ordenar candidatos antes da seleção final.",
+      "source": "F0024",
+      "target": "F0025",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0009",
+      "kind": "transition",
+      "start": 2587,
+      "end": 2781,
+      "line": 47,
+      "text": "O grafo oferece opções nas decisões intermediárias e permite consultar e ordenar candidatos antes da seleção final. O próximo passo é explicitar quais entidades e relações decidimos representar.",
+      "source": "F0025",
+      "target": "F0026",
+      "boundary": "sentence"
+    },
+    {
+      "id": "S0001",
+      "kind": "section",
+      "start": 0,
+      "end": 2781,
+      "line": 1,
+      "text": "# Trabalhos relacionados — ampliação ENIAC\n\n## Tela 4 — Textos de custos: classificar e estruturar\n\n### Texto visível\n\nTrabalhos relacionados · 1/2\n\nDescrições de custos → taxonomia de três níveis e extração de informações [Gatto et al., 2025].\n\nItens de contratação em português → conjunto rotulado para classificação multirrótulo [Sousa et al., 2025].\n\nAmpliação do treinamento com dados sintéticos [Sousa et al., 2025].\n\nNosso alvo: descrição de projeto → códigos de serviços SINAPI.\n\nSíntese visual autoral dos trabalhos citados; não reproduz amostras dos estudos.\n\n### Fala — 60 segundos\n\nAntes de detalhar nossa representação, vou situar duas linhas de trabalhos relacionados. Na primeira, o foco está nos textos usados em processos de custos.\n\nGatto e colaboradores propõem classificar descrições de custos em uma taxonomia de três níveis e extrair informações para uma base de dados [Gatto et al., 2025]. Sousa e colaboradores apresentam um conjunto rotulado de tarefas de contratos públicos portugueses para classificação multirrótulo, com ampliação do treinamento por dados sintéticos [Sousa et al., 2025].\n\nNo nosso estudo, categorias são decisões intermediárias: a saída pretendida são códigos de serviços SINAPI. O exemplo do tubo termina em serviços de fornecimento e instalação, não em uma categoria genérica. Esse é o alvo que orienta a representação e a consulta que vou mostrar.\n\n## Tela 5 — Grafos com modelos de linguagem: qual tarefa?\n\n### Texto visível\n\nTrabalhos relacionados · 2/2\n\nGestão de informações de ativos construídos: proposta com grafos e modelos de linguagem [Boscariol et al., 2024].\n\nConsulta a propriedades e relações de modelos de edificações [Iranmanesh et al., 2025].\n\nNosso recorte: descrição → decisões intermediárias e consultas ao grafo → candidatos → códigos SINAPI.\n\nComparação de tarefas, não de desempenho entre estudos.\n\nSíntese visual autoral dos trabalhos citados; não reproduz seus diagramas.\n\n### Fala — 60 segundos\n\nA segunda linha combina modelos de linguagem e grafos, redes de entidades e relações [Boscariol et al., 2024]. Boscariol e colaboradoras propõem usar modelos para extrair informações de documentos, organizá-las em um grafo e apoiar consultas na gestão de ativos construídos [Boscariol et al., 2024]. Iranmanesh e colaboradoras usam uma representação em grafo de modelos digitais de edificações para recuperar propriedades e relações por perguntas em linguagem natural [Iranmanesh et al., 2025].\n\nNão estou comparando os resultados numéricos desses estudos aos nossos. No nosso estudo, o alvo são os serviços SINAPI. O grafo oferece opções nas decisões intermediárias e permite consultar e ordenar candidatos antes da seleção final. O próximo passo é explicitar quais entidades e relações decidimos representar.",
+      "heading": "H0001",
+      "level": 1
+    },
+    {
+      "id": "S0002",
+      "kind": "section",
+      "start": 44,
+      "end": 1396,
+      "line": 3,
+      "text": "## Tela 4 — Textos de custos: classificar e estruturar\n\n### Texto visível\n\nTrabalhos relacionados · 1/2\n\nDescrições de custos → taxonomia de três níveis e extração de informações [Gatto et al., 2025].\n\nItens de contratação em português → conjunto rotulado para classificação multirrótulo [Sousa et al., 2025].\n\nAmpliação do treinamento com dados sintéticos [Sousa et al., 2025].\n\nNosso alvo: descrição de projeto → códigos de serviços SINAPI.\n\nSíntese visual autoral dos trabalhos citados; não reproduz amostras dos estudos.\n\n### Fala — 60 segundos\n\nAntes de detalhar nossa representação, vou situar duas linhas de trabalhos relacionados. Na primeira, o foco está nos textos usados em processos de custos.\n\nGatto e colaboradores propõem classificar descrições de custos em uma taxonomia de três níveis e extrair informações para uma base de dados [Gatto et al., 2025]. Sousa e colaboradores apresentam um conjunto rotulado de tarefas de contratos públicos portugueses para classificação multirrótulo, com ampliação do treinamento por dados sintéticos [Sousa et al., 2025].\n\nNo nosso estudo, categorias são decisões intermediárias: a saída pretendida são códigos de serviços SINAPI. O exemplo do tubo termina em serviços de fornecimento e instalação, não em uma categoria genérica. Esse é o alvo que orienta a representação e a consulta que vou mostrar.",
+      "heading": "H0002",
+      "level": 2
+    },
+    {
+      "id": "S0003",
+      "kind": "section",
+      "start": 100,
+      "end": 568,
+      "line": 5,
+      "text": "### Texto visível\n\nTrabalhos relacionados · 1/2\n\nDescrições de custos → taxonomia de três níveis e extração de informações [Gatto et al., 2025].\n\nItens de contratação em português → conjunto rotulado para classificação multirrótulo [Sousa et al., 2025].\n\nAmpliação do treinamento com dados sintéticos [Sousa et al., 2025].\n\nNosso alvo: descrição de projeto → códigos de serviços SINAPI.\n\nSíntese visual autoral dos trabalhos citados; não reproduz amostras dos estudos.",
+      "heading": "H0003",
+      "level": 3
+    },
+    {
+      "id": "S0004",
+      "kind": "section",
+      "start": 570,
+      "end": 1396,
+      "line": 19,
+      "text": "### Fala — 60 segundos\n\nAntes de detalhar nossa representação, vou situar duas linhas de trabalhos relacionados. Na primeira, o foco está nos textos usados em processos de custos.\n\nGatto e colaboradores propõem classificar descrições de custos em uma taxonomia de três níveis e extrair informações para uma base de dados [Gatto et al., 2025]. Sousa e colaboradores apresentam um conjunto rotulado de tarefas de contratos públicos portugueses para classificação multirrótulo, com ampliação do treinamento por dados sintéticos [Sousa et al., 2025].\n\nNo nosso estudo, categorias são decisões intermediárias: a saída pretendida são códigos de serviços SINAPI. O exemplo do tubo termina em serviços de fornecimento e instalação, não em uma categoria genérica. Esse é o alvo que orienta a representação e a consulta que vou mostrar.",
+      "heading": "H0004",
+      "level": 3
+    },
+    {
+      "id": "S0005",
+      "kind": "section",
+      "start": 1398,
+      "end": 2781,
+      "line": 27,
+      "text": "## Tela 5 — Grafos com modelos de linguagem: qual tarefa?\n\n### Texto visível\n\nTrabalhos relacionados · 2/2\n\nGestão de informações de ativos construídos: proposta com grafos e modelos de linguagem [Boscariol et al., 2024].\n\nConsulta a propriedades e relações de modelos de edificações [Iranmanesh et al., 2025].\n\nNosso recorte: descrição → decisões intermediárias e consultas ao grafo → candidatos → códigos SINAPI.\n\nComparação de tarefas, não de desempenho entre estudos.\n\nSíntese visual autoral dos trabalhos citados; não reproduz seus diagramas.\n\n### Fala — 60 segundos\n\nA segunda linha combina modelos de linguagem e grafos, redes de entidades e relações [Boscariol et al., 2024]. Boscariol e colaboradoras propõem usar modelos para extrair informações de documentos, organizá-las em um grafo e apoiar consultas na gestão de ativos construídos [Boscariol et al., 2024]. Iranmanesh e colaboradoras usam uma representação em grafo de modelos digitais de edificações para recuperar propriedades e relações por perguntas em linguagem natural [Iranmanesh et al., 2025].\n\nNão estou comparando os resultados numéricos desses estudos aos nossos. No nosso estudo, o alvo são os serviços SINAPI. O grafo oferece opções nas decisões intermediárias e permite consultar e ordenar candidatos antes da seleção final. O próximo passo é explicitar quais entidades e relações decidimos representar.",
+      "heading": "H0005",
+      "level": 2
+    },
+    {
+      "id": "S0006",
+      "kind": "section",
+      "start": 1457,
+      "end": 1945,
+      "line": 29,
+      "text": "### Texto visível\n\nTrabalhos relacionados · 2/2\n\nGestão de informações de ativos construídos: proposta com grafos e modelos de linguagem [Boscariol et al., 2024].\n\nConsulta a propriedades e relações de modelos de edificações [Iranmanesh et al., 2025].\n\nNosso recorte: descrição → decisões intermediárias e consultas ao grafo → candidatos → códigos SINAPI.\n\nComparação de tarefas, não de desempenho entre estudos.\n\nSíntese visual autoral dos trabalhos citados; não reproduz seus diagramas.",
+      "heading": "H0006",
+      "level": 3
+    },
+    {
+      "id": "S0007",
+      "kind": "section",
+      "start": 1947,
+      "end": 2781,
+      "line": 43,
+      "text": "### Fala — 60 segundos\n\nA segunda linha combina modelos de linguagem e grafos, redes de entidades e relações [Boscariol et al., 2024]. Boscariol e colaboradoras propõem usar modelos para extrair informações de documentos, organizá-las em um grafo e apoiar consultas na gestão de ativos construídos [Boscariol et al., 2024]. Iranmanesh e colaboradoras usam uma representação em grafo de modelos digitais de edificações para recuperar propriedades e relações por perguntas em linguagem natural [Iranmanesh et al., 2025].\n\nNão estou comparando os resultados numéricos desses estudos aos nossos. No nosso estudo, o alvo são os serviços SINAPI. O grafo oferece opções nas decisões intermediárias e permite consultar e ordenar candidatos antes da seleção final. O próximo passo é explicitar quais entidades e relações decidimos representar.",
+      "heading": "H0007",
+      "level": 3
+    },
+    {
+      "id": "T0010",
+      "kind": "transition",
+      "start": 119,
+      "end": 244,
+      "line": 7,
+      "text": "Trabalhos relacionados · 1/2\n\nDescrições de custos → taxonomia de três níveis e extração de informações [Gatto et al., 2025].",
+      "source": "P0001",
+      "target": "P0002",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0011",
+      "kind": "transition",
+      "start": 149,
+      "end": 353,
+      "line": 9,
+      "text": "Descrições de custos → taxonomia de três níveis e extração de informações [Gatto et al., 2025].\n\nItens de contratação em português → conjunto rotulado para classificação multirrótulo [Sousa et al., 2025].",
+      "source": "P0002",
+      "target": "P0003",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0012",
+      "kind": "transition",
+      "start": 246,
+      "end": 422,
+      "line": 11,
+      "text": "Itens de contratação em português → conjunto rotulado para classificação multirrótulo [Sousa et al., 2025].\n\nAmpliação do treinamento com dados sintéticos [Sousa et al., 2025].",
+      "source": "P0003",
+      "target": "P0004",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0013",
+      "kind": "transition",
+      "start": 355,
+      "end": 486,
+      "line": 13,
+      "text": "Ampliação do treinamento com dados sintéticos [Sousa et al., 2025].\n\nNosso alvo: descrição de projeto → códigos de serviços SINAPI.",
+      "source": "P0004",
+      "target": "P0005",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0014",
+      "kind": "transition",
+      "start": 424,
+      "end": 568,
+      "line": 15,
+      "text": "Nosso alvo: descrição de projeto → códigos de serviços SINAPI.\n\nSíntese visual autoral dos trabalhos citados; não reproduz amostras dos estudos.",
+      "source": "P0005",
+      "target": "P0006",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0015",
+      "kind": "transition",
+      "start": 488,
+      "end": 749,
+      "line": 17,
+      "text": "Síntese visual autoral dos trabalhos citados; não reproduz amostras dos estudos.\n\n### Fala — 60 segundos\n\nAntes de detalhar nossa representação, vou situar duas linhas de trabalhos relacionados. Na primeira, o foco está nos textos usados em processos de custos.",
+      "source": "P0006",
+      "target": "P0007",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0016",
+      "kind": "transition",
+      "start": 594,
+      "end": 1116,
+      "line": 21,
+      "text": "Antes de detalhar nossa representação, vou situar duas linhas de trabalhos relacionados. Na primeira, o foco está nos textos usados em processos de custos.\n\nGatto e colaboradores propõem classificar descrições de custos em uma taxonomia de três níveis e extrair informações para uma base de dados [Gatto et al., 2025]. Sousa e colaboradores apresentam um conjunto rotulado de tarefas de contratos públicos portugueses para classificação multirrótulo, com ampliação do treinamento por dados sintéticos [Sousa et al., 2025].",
+      "source": "P0007",
+      "target": "P0008",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0017",
+      "kind": "transition",
+      "start": 751,
+      "end": 1396,
+      "line": 23,
+      "text": "Gatto e colaboradores propõem classificar descrições de custos em uma taxonomia de três níveis e extrair informações para uma base de dados [Gatto et al., 2025]. Sousa e colaboradores apresentam um conjunto rotulado de tarefas de contratos públicos portugueses para classificação multirrótulo, com ampliação do treinamento por dados sintéticos [Sousa et al., 2025].\n\nNo nosso estudo, categorias são decisões intermediárias: a saída pretendida são códigos de serviços SINAPI. O exemplo do tubo termina em serviços de fornecimento e instalação, não em uma categoria genérica. Esse é o alvo que orienta a representação e a consulta que vou mostrar.",
+      "source": "P0008",
+      "target": "P0009",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0018",
+      "kind": "transition",
+      "start": 1118,
+      "end": 1504,
+      "line": 25,
+      "text": "No nosso estudo, categorias são decisões intermediárias: a saída pretendida são códigos de serviços SINAPI. O exemplo do tubo termina em serviços de fornecimento e instalação, não em uma categoria genérica. Esse é o alvo que orienta a representação e a consulta que vou mostrar.\n\n## Tela 5 — Grafos com modelos de linguagem: qual tarefa?\n\n### Texto visível\n\nTrabalhos relacionados · 2/2",
+      "source": "P0009",
+      "target": "P0010",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0019",
+      "kind": "transition",
+      "start": 1476,
+      "end": 1619,
+      "line": 31,
+      "text": "Trabalhos relacionados · 2/2\n\nGestão de informações de ativos construídos: proposta com grafos e modelos de linguagem [Boscariol et al., 2024].",
+      "source": "P0010",
+      "target": "P0011",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0020",
+      "kind": "transition",
+      "start": 1506,
+      "end": 1708,
+      "line": 33,
+      "text": "Gestão de informações de ativos construídos: proposta com grafos e modelos de linguagem [Boscariol et al., 2024].\n\nConsulta a propriedades e relações de modelos de edificações [Iranmanesh et al., 2025].",
+      "source": "P0011",
+      "target": "P0012",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0021",
+      "kind": "transition",
+      "start": 1621,
+      "end": 1812,
+      "line": 35,
+      "text": "Consulta a propriedades e relações de modelos de edificações [Iranmanesh et al., 2025].\n\nNosso recorte: descrição → decisões intermediárias e consultas ao grafo → candidatos → códigos SINAPI.",
+      "source": "P0012",
+      "target": "P0013",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0022",
+      "kind": "transition",
+      "start": 1710,
+      "end": 1869,
+      "line": 37,
+      "text": "Nosso recorte: descrição → decisões intermediárias e consultas ao grafo → candidatos → códigos SINAPI.\n\nComparação de tarefas, não de desempenho entre estudos.",
+      "source": "P0013",
+      "target": "P0014",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0023",
+      "kind": "transition",
+      "start": 1814,
+      "end": 1945,
+      "line": 39,
+      "text": "Comparação de tarefas, não de desempenho entre estudos.\n\nSíntese visual autoral dos trabalhos citados; não reproduz seus diagramas.",
+      "source": "P0014",
+      "target": "P0015",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0024",
+      "kind": "transition",
+      "start": 1871,
+      "end": 2465,
+      "line": 41,
+      "text": "Síntese visual autoral dos trabalhos citados; não reproduz seus diagramas.\n\n### Fala — 60 segundos\n\nA segunda linha combina modelos de linguagem e grafos, redes de entidades e relações [Boscariol et al., 2024]. Boscariol e colaboradoras propõem usar modelos para extrair informações de documentos, organizá-las em um grafo e apoiar consultas na gestão de ativos construídos [Boscariol et al., 2024]. Iranmanesh e colaboradoras usam uma representação em grafo de modelos digitais de edificações para recuperar propriedades e relações por perguntas em linguagem natural [Iranmanesh et al., 2025].",
+      "source": "P0015",
+      "target": "P0016",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0025",
+      "kind": "transition",
+      "start": 1971,
+      "end": 2781,
+      "line": 45,
+      "text": "A segunda linha combina modelos de linguagem e grafos, redes de entidades e relações [Boscariol et al., 2024]. Boscariol e colaboradoras propõem usar modelos para extrair informações de documentos, organizá-las em um grafo e apoiar consultas na gestão de ativos construídos [Boscariol et al., 2024]. Iranmanesh e colaboradoras usam uma representação em grafo de modelos digitais de edificações para recuperar propriedades e relações por perguntas em linguagem natural [Iranmanesh et al., 2025].\n\nNão estou comparando os resultados numéricos desses estudos aos nossos. No nosso estudo, o alvo são os serviços SINAPI. O grafo oferece opções nas decisões intermediárias e permite consultar e ordenar candidatos antes da seleção final. O próximo passo é explicitar quais entidades e relações decidimos representar.",
+      "source": "P0016",
+      "target": "P0017",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "D0001",
+      "kind": "document",
+      "start": 0,
+      "end": 2781,
+      "line": 1,
+      "text": "# Trabalhos relacionados — ampliação ENIAC\n\n## Tela 4 — Textos de custos: classificar e estruturar\n\n### Texto visível\n\nTrabalhos relacionados · 1/2\n\nDescrições de custos → taxonomia de três níveis e extração de informações [Gatto et al., 2025].\n\nItens de contratação em português → conjunto rotulado para classificação multirrótulo [Sousa et al., 2025].\n\nAmpliação do treinamento com dados sintéticos [Sousa et al., 2025].\n\nNosso alvo: descrição de projeto → códigos de serviços SINAPI.\n\nSíntese visual autoral dos trabalhos citados; não reproduz amostras dos estudos.\n\n### Fala — 60 segundos\n\nAntes de detalhar nossa representação, vou situar duas linhas de trabalhos relacionados. Na primeira, o foco está nos textos usados em processos de custos.\n\nGatto e colaboradores propõem classificar descrições de custos em uma taxonomia de três níveis e extrair informações para uma base de dados [Gatto et al., 2025]. Sousa e colaboradores apresentam um conjunto rotulado de tarefas de contratos públicos portugueses para classificação multirrótulo, com ampliação do treinamento por dados sintéticos [Sousa et al., 2025].\n\nNo nosso estudo, categorias são decisões intermediárias: a saída pretendida são códigos de serviços SINAPI. O exemplo do tubo termina em serviços de fornecimento e instalação, não em uma categoria genérica. Esse é o alvo que orienta a representação e a consulta que vou mostrar.\n\n## Tela 5 — Grafos com modelos de linguagem: qual tarefa?\n\n### Texto visível\n\nTrabalhos relacionados · 2/2\n\nGestão de informações de ativos construídos: proposta com grafos e modelos de linguagem [Boscariol et al., 2024].\n\nConsulta a propriedades e relações de modelos de edificações [Iranmanesh et al., 2025].\n\nNosso recorte: descrição → decisões intermediárias e consultas ao grafo → candidatos → códigos SINAPI.\n\nComparação de tarefas, não de desempenho entre estudos.\n\nSíntese visual autoral dos trabalhos citados; não reproduz seus diagramas.\n\n### Fala — 60 segundos\n\nA segunda linha combina modelos de linguagem e grafos, redes de entidades e relações [Boscariol et al., 2024]. Boscariol e colaboradoras propõem usar modelos para extrair informações de documentos, organizá-las em um grafo e apoiar consultas na gestão de ativos construídos [Boscariol et al., 2024]. Iranmanesh e colaboradoras usam uma representação em grafo de modelos digitais de edificações para recuperar propriedades e relações por perguntas em linguagem natural [Iranmanesh et al., 2025].\n\nNão estou comparando os resultados numéricos desses estudos aos nossos. No nosso estudo, o alvo são os serviços SINAPI. O grafo oferece opções nas decisões intermediárias e permite consultar e ordenar candidatos antes da seleção final. O próximo passo é explicitar quais entidades e relações decidimos representar.",
+      "scope": "fragment"
+    },
+    {
+      "id": "G0001",
+      "kind": "fragment",
+      "start": 0,
+      "end": 2781,
+      "line": 1,
+      "text": "# Trabalhos relacionados — ampliação ENIAC\n\n## Tela 4 — Textos de custos: classificar e estruturar\n\n### Texto visível\n\nTrabalhos relacionados · 1/2\n\nDescrições de custos → taxonomia de três níveis e extração de informações [Gatto et al., 2025].\n\nItens de contratação em português → conjunto rotulado para classificação multirrótulo [Sousa et al., 2025].\n\nAmpliação do treinamento com dados sintéticos [Sousa et al., 2025].\n\nNosso alvo: descrição de projeto → códigos de serviços SINAPI.\n\nSíntese visual autoral dos trabalhos citados; não reproduz amostras dos estudos.\n\n### Fala — 60 segundos\n\nAntes de detalhar nossa representação, vou situar duas linhas de trabalhos relacionados. Na primeira, o foco está nos textos usados em processos de custos.\n\nGatto e colaboradores propõem classificar descrições de custos em uma taxonomia de três níveis e extrair informações para uma base de dados [Gatto et al., 2025]. Sousa e colaboradores apresentam um conjunto rotulado de tarefas de contratos públicos portugueses para classificação multirrótulo, com ampliação do treinamento por dados sintéticos [Sousa et al., 2025].\n\nNo nosso estudo, categorias são decisões intermediárias: a saída pretendida são códigos de serviços SINAPI. O exemplo do tubo termina em serviços de fornecimento e instalação, não em uma categoria genérica. Esse é o alvo que orienta a representação e a consulta que vou mostrar.\n\n## Tela 5 — Grafos com modelos de linguagem: qual tarefa?\n\n### Texto visível\n\nTrabalhos relacionados · 2/2\n\nGestão de informações de ativos construídos: proposta com grafos e modelos de linguagem [Boscariol et al., 2024].\n\nConsulta a propriedades e relações de modelos de edificações [Iranmanesh et al., 2025].\n\nNosso recorte: descrição → decisões intermediárias e consultas ao grafo → candidatos → códigos SINAPI.\n\nComparação de tarefas, não de desempenho entre estudos.\n\nSíntese visual autoral dos trabalhos citados; não reproduz seus diagramas.\n\n### Fala — 60 segundos\n\nA segunda linha combina modelos de linguagem e grafos, redes de entidades e relações [Boscariol et al., 2024]. Boscariol e colaboradoras propõem usar modelos para extrair informações de documentos, organizá-las em um grafo e apoiar consultas na gestão de ativos construídos [Boscariol et al., 2024]. Iranmanesh e colaboradoras usam uma representação em grafo de modelos digitais de edificações para recuperar propriedades e relações por perguntas em linguagem natural [Iranmanesh et al., 2025].\n\nNão estou comparando os resultados numéricos desses estudos aos nossos. No nosso estudo, o alvo são os serviços SINAPI. O grafo oferece opções nas decisões intermediárias e permite consultar e ordenar candidatos antes da seleção final. O próximo passo é explicitar quais entidades e relações decidimos representar."
+    }
+  ],
+  "exclusions": [],
+  "risks": [],
+  "automatic_failures": []
+}

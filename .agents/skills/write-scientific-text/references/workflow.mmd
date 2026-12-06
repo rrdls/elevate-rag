@@ -1,0 +1,19 @@
+flowchart TD
+    A["Contrato, público e fontes permitidas"] --> B["Rascunho completo ou texto sob revisão"]
+    B --> C["Inventário e revisão inicial de todas as unidades"]
+    C --> D["Buscar fontes e registrar necessidades"]
+    D --> E{"Consigo consultar a fonte necessária?"}
+    E -- "Sim" --> H["Ler e confrontar afirmações, citações e atribuição"]
+    E -- "Não; obra verificada" --> F["Gerar lista de arquivos pendentes para o usuário"]
+    F --> G["Usuário disponibiliza os arquivos"]
+    G --> H
+    E -- "Fonte ainda não identificada" --> D
+    H --> I{"O conteúdo sustenta o rascunho?"}
+    I -- "Não" --> J["Corrigir, restringir ou remover com justificativa"]
+    J --> R["Retomar com histórico e reconciliar pendências"]
+    R --> C
+    I -- "Sim" --> K["Revisão final e checkpoints com evidências"]
+    K --> L{"Gate atual: tudo validado e sem pendências?"}
+    L -- "Sim" --> M["Texto aprovado no escopo e registro preservado"]
+    L -- "Não" --> N["Rascunho não aprovado: tratar os bloqueios"]
+    N --> R

@@ -1,0 +1,5 @@
+Candidate Recall@k marca acerto quando ao menos um código aceitável está entre até k candidatos; Hit@3 marca acerto quando ao menos um aparece entre até três serviços finais; a referência é usada só na avaliação; no exemplo didático com referência {A}, candidatos {A, B, C} e resposta {B}, a recuperação acerta e a seleção final erra.
+
+Na proposta, Hit de roteamento verifica se ao menos um rótulo compatível foi preservado em cada etapa de grupo, caderno e componente; classes SINAPI e pares de atributo e valor têm F1 calculado por descrição e depois recebem médias separadas; precisão é a proporção de previsões corretas entre as produzidas, revocação é a proporção dos elementos esperados que foram recuperados e F1 é a média harmônica de precisão e revocação [Manning et al., 2008].
+
+Saídas vazias contam os casos sem código final; chamadas são a média de chamadas ao LLM por descrição; tokens são a média de tokens por descrição, apresentada em milhares; a razão divide tokens da proposta por tokens do comparador híbrido sob a mesma condição.

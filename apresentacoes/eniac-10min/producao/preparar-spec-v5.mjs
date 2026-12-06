@@ -1,0 +1,11 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import crypto from 'node:crypto';
+const base=path.dirname(new URL(import.meta.url).pathname),source=path.join(base,'slides-v4.json');
+const spec=JSON.parse(fs.readFileSync(source,'utf8'));
+spec.previous_spec_sha256=crypto.createHash('sha256').update(fs.readFileSync(source)).digest('hex');
+spec.slides[6].design+=' SCIENTIFIC DIAGRAM CORRECTION: do NOT draw a mini-RDF network with familyTUBOpointing directly to100MMor any anonymous nodes. Slide6already exposes the real RDF network. In slide7, show an explicitly PROCEDURAL mini-flow: famíliaTUBO → navegação inversa → componentes originais → consulta de serviços. These arrows are operation sequence, not invented RDF predicates. Keep the documented candidate excerpt alongside it, with didactic/not-observed caption. Add a compact readable input caption Descrição: tubo para esgoto, dimensão nominal100mm before the three macrooperations. Preserve five interpretation fields, score/dedupe/descending/kand request-up-to3and validity limitation. No new scores, observed selected code, confidence or guarantee.';
+spec.change_notes.push('Tela7: remover mini-rede com aresta inexistente família→dimensão; mostrar sequência operacional explicitamente processual e entrada legível.');
+spec.slides[6].design+=' The documented service-code identities are external: print[CAIXA,2023] visibly in the candidate-excerpt caption, alongside Excerto didático, não retorno observado. This credits the institutional code identities without pretending the list is an actual retrieval result.';
+fs.writeFileSync(path.join(base,'slides-v5.json'),JSON.stringify(spec,null,2)+'\n');
+console.log(JSON.stringify({created:'slides-v5.json',previous_sha256:spec.previous_spec_sha256}));

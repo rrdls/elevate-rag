@@ -1,0 +1,1455 @@
+{
+  "schema_version": 1,
+  "reviewer": "/root/html_skill_review_gate",
+  "state": "LOCAL_REPAIR_REVIEW_COMPLETED_WITH_MARGIN_FINDING_NOT_DECK_APPROVAL",
+  "pdf": {
+    "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-draft.pdf",
+    "sha256": "982ae018cd7d7e93fa883018af59e4fc889ab49ab9b4971bf868287acf3c7c3a"
+  },
+  "inventory": {
+    "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v3.json",
+    "sha256": "3e63496ae698473efcd0cd3d9d7223e8037e8060edd883484455e7779f23fb26"
+  },
+  "scope": {
+    "slide_ids": [
+      1,
+      19,
+      32,
+      33,
+      45
+    ],
+    "criteria": [
+      "T01",
+      "T02",
+      "T03",
+      "V01",
+      "V03",
+      "V04",
+      "V05"
+    ],
+    "excluded": [
+      "V02",
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "G01",
+      "G02",
+      "G03",
+      "G04",
+      "G05"
+    ]
+  },
+  "method": "Dez imagens atuais abertas individualmente; juízos localizados escritos pelo revisor, não produzidos por cálculo. Medição direta por navegador atual, CDP e pdf-lib; fontes e imagens atuais vinculadas por hashes.",
+  "measurements": {
+    "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/medicoes.json",
+    "sha256": "979df3eae854aa11f7de5a27a183a06c9067bdfdacc0af6d49bd678062cf324b",
+    "locator": "Cinco telas nas duas mídias; 396 pares de contraste, fontes efetivas e geometria"
+  },
+  "manual": {
+    "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/parecer-manual.json",
+    "sha256": "93503d985e2f3cf4687cbc5470b3d964fbcca79178858fe042040829c5fb4c8c",
+    "locator": "Juízos autorais atuais"
+  },
+  "catalog": {
+    "path": "/home/rrdls/eqm-code-renato-ramos/.agents/skills/create-html-slides/references/review-criteria.json",
+    "sha256": "7bd23eed9972cd2f6ea601a49b005474aee532562fafef6e222c04194a3bafac",
+    "locator": "Critérios vigentes"
+  },
+  "judgments": [
+    {
+      "unit": "S001",
+      "criterion": "T01",
+      "status": "PASS",
+      "reason": "Canvas atual 1600×900; MediaBox da página 1 relida com pdf-lib: 960×540 pt. Título, autoria, motivo e marcas ocupam a mesma composição no PNG do navegador e no raster PDF, sem redistribuição de linhas.",
+      "na_condition": null,
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-01.png",
+          "sha256": "6c6e302799f0c2ecb0d0664bc860a5cc47f3607b0e0819512af71d7a0cd9bd0a",
+          "locator": "Tela 1, imagem atual inteira aberta individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-01.png",
+          "sha256": "e3035ad856a2937b304d56495163b4f391c370473774d9d9ac50bacdabef6bb5",
+          "locator": "Página 1, raster PDF 982ae018… aberto individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/medicoes.json",
+          "sha256": "979df3eae854aa11f7de5a27a183a06c9067bdfdacc0af6d49bd678062cf324b",
+          "locator": "/slides/0; media_box, media/screen, media/print, fontes CDP, cores, fragmentos e comparação por identidade DOM"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/parecer-manual.json",
+          "sha256": "93503d985e2f3cf4687cbc5470b3d964fbcca79178858fe042040829c5fb4c8c",
+          "locator": "/slides/0/T01; juízo autoral"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v3.json",
+          "sha256": "3e63496ae698473efcd0cd3d9d7223e8037e8060edd883484455e7779f23fb26",
+          "locator": "/slides/0; fala e objetos da versão atual"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-pdf.json",
+          "sha256": "63a464cf88c83dc66c461484de009255cdf147120e551eba263131350a6ecad3",
+          "locator": "/pages/0; /raster_pages/0"
+        }
+      ]
+    },
+    {
+      "unit": "S001",
+      "criterion": "T02",
+      "status": "FAIL",
+      "reason": "Não há corte no canvas, mas Serviços SINAPI ultrapassa a margem direita nominal de 56 px: o Range termina em x=1547,984375 no screen e x=1547,9296875 no print normalizado, contra limite x=1544. A invasão é aproximadamente 4 px nas duas mídias. O achado foi comunicado ao coordenador; não foi corrigido nem dispensado por ausência de overflow automático.",
+      "na_condition": null,
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-01.png",
+          "sha256": "6c6e302799f0c2ecb0d0664bc860a5cc47f3607b0e0819512af71d7a0cd9bd0a",
+          "locator": "Tela 1, imagem atual inteira aberta individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-01.png",
+          "sha256": "e3035ad856a2937b304d56495163b4f391c370473774d9d9ac50bacdabef6bb5",
+          "locator": "Página 1, raster PDF 982ae018… aberto individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/medicoes.json",
+          "sha256": "979df3eae854aa11f7de5a27a183a06c9067bdfdacc0af6d49bd678062cf324b",
+          "locator": "/slides/0; media_box, media/screen, media/print, fontes CDP, cores, fragmentos e comparação por identidade DOM"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/parecer-manual.json",
+          "sha256": "93503d985e2f3cf4687cbc5470b3d964fbcca79178858fe042040829c5fb4c8c",
+          "locator": "/slides/0/T02; juízo autoral"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v3.json",
+          "sha256": "3e63496ae698473efcd0cd3d9d7223e8037e8060edd883484455e7779f23fb26",
+          "locator": "/slides/0; fala e objetos da versão atual"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-pdf.json",
+          "sha256": "63a464cf88c83dc66c461484de009255cdf147120e551eba263131350a6ecad3",
+          "locator": "/pages/0; /raster_pages/0"
+        }
+      ]
+    },
+    {
+      "unit": "S001",
+      "criterion": "T03",
+      "status": "PASS",
+      "reason": "CDP registrou Inter Variable nos glifos da tela e Scientific Sans Print Text/Display no print, todas fontes locais autorizadas. Os três arquivos institucionais estão carregados no recibo atual e aparecem completos nas duas imagens; pdffonts não encontrou fonte não declarada, não embutida ou Type3 no PDF atual.",
+      "na_condition": null,
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-01.png",
+          "sha256": "6c6e302799f0c2ecb0d0664bc860a5cc47f3607b0e0819512af71d7a0cd9bd0a",
+          "locator": "Tela 1, imagem atual inteira aberta individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-01.png",
+          "sha256": "e3035ad856a2937b304d56495163b4f391c370473774d9d9ac50bacdabef6bb5",
+          "locator": "Página 1, raster PDF 982ae018… aberto individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/medicoes.json",
+          "sha256": "979df3eae854aa11f7de5a27a183a06c9067bdfdacc0af6d49bd678062cf324b",
+          "locator": "/slides/0; media_box, media/screen, media/print, fontes CDP, cores, fragmentos e comparação por identidade DOM"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/parecer-manual.json",
+          "sha256": "93503d985e2f3cf4687cbc5470b3d964fbcca79178858fe042040829c5fb4c8c",
+          "locator": "/slides/0/T03; juízo autoral"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v3.json",
+          "sha256": "3e63496ae698473efcd0cd3d9d7223e8037e8060edd883484455e7779f23fb26",
+          "locator": "/slides/0; fala e objetos da versão atual"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-pdf.json",
+          "sha256": "63a464cf88c83dc66c461484de009255cdf147120e551eba263131350a6ecad3",
+          "locator": "/pages/0; /raster_pages/0"
+        }
+      ]
+    },
+    {
+      "unit": "S001",
+      "criterion": "V01",
+      "status": "PASS",
+      "reason": "O título original em quatro linhas continua dominante; autores e afiliações ficam à esquerda e o motivo menor à direita. Os rótulos novos em 24 px não viram um slogan concorrente; marcas e créditos permanecem subordinados. A pendência de margem está isolada em T02, não ocultada por esta aprovação de hierarquia.",
+      "na_condition": null,
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-01.png",
+          "sha256": "6c6e302799f0c2ecb0d0664bc860a5cc47f3607b0e0819512af71d7a0cd9bd0a",
+          "locator": "Tela 1, imagem atual inteira aberta individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-01.png",
+          "sha256": "e3035ad856a2937b304d56495163b4f391c370473774d9d9ac50bacdabef6bb5",
+          "locator": "Página 1, raster PDF 982ae018… aberto individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/medicoes.json",
+          "sha256": "979df3eae854aa11f7de5a27a183a06c9067bdfdacc0af6d49bd678062cf324b",
+          "locator": "/slides/0; media_box, media/screen, media/print, fontes CDP, cores, fragmentos e comparação por identidade DOM"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/parecer-manual.json",
+          "sha256": "93503d985e2f3cf4687cbc5470b3d964fbcca79178858fe042040829c5fb4c8c",
+          "locator": "/slides/0/V01; juízo autoral"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v3.json",
+          "sha256": "3e63496ae698473efcd0cd3d9d7223e8037e8060edd883484455e7779f23fb26",
+          "locator": "/slides/0; fala e objetos da versão atual"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-pdf.json",
+          "sha256": "63a464cf88c83dc66c461484de009255cdf147120e551eba263131350a6ecad3",
+          "locator": "/pages/0; /raster_pages/0"
+        }
+      ]
+    },
+    {
+      "unit": "S001",
+      "criterion": "V03",
+      "status": "PASS",
+      "reason": "Os novos rótulos navy #0F172A sobre branco têm 17,85253496:1 nas duas mídias; não dependem de cor para indicar papéis. Todos os pares textuais medidos na capa ficam acima de 4,5. Marcas oficiais foram inspecionadas como imagens próprias, sem recoloração para atingir a paleta.",
+      "na_condition": null,
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-01.png",
+          "sha256": "6c6e302799f0c2ecb0d0664bc860a5cc47f3607b0e0819512af71d7a0cd9bd0a",
+          "locator": "Tela 1, imagem atual inteira aberta individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-01.png",
+          "sha256": "e3035ad856a2937b304d56495163b4f391c370473774d9d9ac50bacdabef6bb5",
+          "locator": "Página 1, raster PDF 982ae018… aberto individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/medicoes.json",
+          "sha256": "979df3eae854aa11f7de5a27a183a06c9067bdfdacc0af6d49bd678062cf324b",
+          "locator": "/slides/0; media_box, media/screen, media/print, fontes CDP, cores, fragmentos e comparação por identidade DOM"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/parecer-manual.json",
+          "sha256": "93503d985e2f3cf4687cbc5470b3d964fbcca79178858fe042040829c5fb4c8c",
+          "locator": "/slides/0/V03; juízo autoral"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v3.json",
+          "sha256": "3e63496ae698473efcd0cd3d9d7223e8037e8060edd883484455e7779f23fb26",
+          "locator": "/slides/0; fala e objetos da versão atual"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-pdf.json",
+          "sha256": "63a464cf88c83dc66c461484de009255cdf147120e551eba263131350a6ecad3",
+          "locator": "/pages/0; /raster_pages/0"
+        }
+      ]
+    },
+    {
+      "unit": "S001",
+      "criterion": "V04",
+      "status": "PASS",
+      "reason": "Os três rótulos ficam abaixo dos respectivos desenhos, e as setas entre eles não passam por texto. Não observei colisão com autoria, marcas, título ou rodapé nas duas imagens atuais. A pequena invasão de margem do último rótulo é o FAIL T02, não uma colisão omitida.",
+      "na_condition": null,
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-01.png",
+          "sha256": "6c6e302799f0c2ecb0d0664bc860a5cc47f3607b0e0819512af71d7a0cd9bd0a",
+          "locator": "Tela 1, imagem atual inteira aberta individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-01.png",
+          "sha256": "e3035ad856a2937b304d56495163b4f391c370473774d9d9ac50bacdabef6bb5",
+          "locator": "Página 1, raster PDF 982ae018… aberto individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/medicoes.json",
+          "sha256": "979df3eae854aa11f7de5a27a183a06c9067bdfdacc0af6d49bd678062cf324b",
+          "locator": "/slides/0; media_box, media/screen, media/print, fontes CDP, cores, fragmentos e comparação por identidade DOM"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/parecer-manual.json",
+          "sha256": "93503d985e2f3cf4687cbc5470b3d964fbcca79178858fe042040829c5fb4c8c",
+          "locator": "/slides/0/V04; juízo autoral"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v3.json",
+          "sha256": "3e63496ae698473efcd0cd3d9d7223e8037e8060edd883484455e7779f23fb26",
+          "locator": "/slides/0; fala e objetos da versão atual"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-pdf.json",
+          "sha256": "63a464cf88c83dc66c461484de009255cdf147120e551eba263131350a6ecad3",
+          "locator": "/pages/0; /raster_pages/0"
+        }
+      ]
+    },
+    {
+      "unit": "S001",
+      "criterion": "V05",
+      "status": "PASS",
+      "reason": "Descrição, LLM + grafo e Serviços SINAPI agora estão nomeados sob os três elementos, retirando a inferência de catálogo feita no parecer anterior. O motivo funciona como síntese da tarefa na capa; o componente também o identifica como síntese, não fluxo detalhado. Não concluo daqui que as setas sejam etapas completas, predicados RDF ou garantias do programa.",
+      "na_condition": null,
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-01.png",
+          "sha256": "6c6e302799f0c2ecb0d0664bc860a5cc47f3607b0e0819512af71d7a0cd9bd0a",
+          "locator": "Tela 1, imagem atual inteira aberta individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-01.png",
+          "sha256": "e3035ad856a2937b304d56495163b4f391c370473774d9d9ac50bacdabef6bb5",
+          "locator": "Página 1, raster PDF 982ae018… aberto individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/medicoes.json",
+          "sha256": "979df3eae854aa11f7de5a27a183a06c9067bdfdacc0af6d49bd678062cf324b",
+          "locator": "/slides/0; media_box, media/screen, media/print, fontes CDP, cores, fragmentos e comparação por identidade DOM"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/parecer-manual.json",
+          "sha256": "93503d985e2f3cf4687cbc5470b3d964fbcca79178858fe042040829c5fb4c8c",
+          "locator": "/slides/0/V05; juízo autoral"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v3.json",
+          "sha256": "3e63496ae698473efcd0cd3d9d7223e8037e8060edd883484455e7779f23fb26",
+          "locator": "/slides/0; fala e objetos da versão atual"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-pdf.json",
+          "sha256": "63a464cf88c83dc66c461484de009255cdf147120e551eba263131350a6ecad3",
+          "locator": "/pages/0; /raster_pages/0"
+        }
+      ]
+    },
+    {
+      "unit": "S019",
+      "criterion": "T01",
+      "status": "PASS",
+      "reason": "Canvas 1600×900 e página 19 em 960×540 pt, relida do PDF atual. Os três painéis, sinal +, seta e duas ressalvas mantêm disposição e quebras entre navegador e raster, sem reflow detectado.",
+      "na_condition": null,
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-19.png",
+          "sha256": "f08801ebcb7917ab533373897a01ff1fd2e648e088c1f54b03e13c8fcd323abe",
+          "locator": "Tela 19, imagem atual inteira aberta individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-19.png",
+          "sha256": "e8d20024693f02f3d64aa79f8ca887c0e145341fb70bfe3b0a0300aaed5f63be",
+          "locator": "Página 19, raster PDF 982ae018… aberto individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/medicoes.json",
+          "sha256": "979df3eae854aa11f7de5a27a183a06c9067bdfdacc0af6d49bd678062cf324b",
+          "locator": "/slides/1; media_box, media/screen, media/print, fontes CDP, cores, fragmentos e comparação por identidade DOM"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/parecer-manual.json",
+          "sha256": "93503d985e2f3cf4687cbc5470b3d964fbcca79178858fe042040829c5fb4c8c",
+          "locator": "/slides/1/T01; juízo autoral"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v3.json",
+          "sha256": "3e63496ae698473efcd0cd3d9d7223e8037e8060edd883484455e7779f23fb26",
+          "locator": "/slides/18; fala e objetos da versão atual"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-pdf.json",
+          "sha256": "63a464cf88c83dc66c461484de009255cdf147120e551eba263131350a6ecad3",
+          "locator": "/pages/18; /raster_pages/18"
+        }
+      ]
+    },
+    {
+      "unit": "S019",
+      "criterion": "T02",
+      "status": "PASS",
+      "reason": "Amostra de opções cabe no painel central em uma linha; os chips 40/50/75/100 MM e a saída em duas linhas estão inteiros. As duas faixas inferiores terminam antes do rodapé e não há corte de texto, símbolo ou borda nas imagens atuais; o recibo DOM não registra overflow.",
+      "na_condition": null,
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-19.png",
+          "sha256": "f08801ebcb7917ab533373897a01ff1fd2e648e088c1f54b03e13c8fcd323abe",
+          "locator": "Tela 19, imagem atual inteira aberta individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-19.png",
+          "sha256": "e8d20024693f02f3d64aa79f8ca887c0e145341fb70bfe3b0a0300aaed5f63be",
+          "locator": "Página 19, raster PDF 982ae018… aberto individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/medicoes.json",
+          "sha256": "979df3eae854aa11f7de5a27a183a06c9067bdfdacc0af6d49bd678062cf324b",
+          "locator": "/slides/1; media_box, media/screen, media/print, fontes CDP, cores, fragmentos e comparação por identidade DOM"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/parecer-manual.json",
+          "sha256": "93503d985e2f3cf4687cbc5470b3d964fbcca79178858fe042040829c5fb4c8c",
+          "locator": "/slides/1/T02; juízo autoral"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v3.json",
+          "sha256": "3e63496ae698473efcd0cd3d9d7223e8037e8060edd883484455e7779f23fb26",
+          "locator": "/slides/18; fala e objetos da versão atual"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-pdf.json",
+          "sha256": "63a464cf88c83dc66c461484de009255cdf147120e551eba263131350a6ecad3",
+          "locator": "/pages/18; /raster_pages/18"
+        }
+      ]
+    },
+    {
+      "unit": "S019",
+      "criterion": "T03",
+      "status": "PASS",
+      "reason": "CDP confirmou Inter Variable no texto e JetBrains Mono no código da tela; print usa as instâncias Scientific Sans Print Text/Display e Scientific Mono Print. Todos os glifos medidos usam fontes personalizadas autorizadas, sem fallback silencioso; não há bitmap científico necessário neste slide.",
+      "na_condition": null,
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-19.png",
+          "sha256": "f08801ebcb7917ab533373897a01ff1fd2e648e088c1f54b03e13c8fcd323abe",
+          "locator": "Tela 19, imagem atual inteira aberta individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-19.png",
+          "sha256": "e8d20024693f02f3d64aa79f8ca887c0e145341fb70bfe3b0a0300aaed5f63be",
+          "locator": "Página 19, raster PDF 982ae018… aberto individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/medicoes.json",
+          "sha256": "979df3eae854aa11f7de5a27a183a06c9067bdfdacc0af6d49bd678062cf324b",
+          "locator": "/slides/1; media_box, media/screen, media/print, fontes CDP, cores, fragmentos e comparação por identidade DOM"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/parecer-manual.json",
+          "sha256": "93503d985e2f3cf4687cbc5470b3d964fbcca79178858fe042040829c5fb4c8c",
+          "locator": "/slides/1/T03; juízo autoral"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v3.json",
+          "sha256": "3e63496ae698473efcd0cd3d9d7223e8037e8060edd883484455e7779f23fb26",
+          "locator": "/slides/18; fala e objetos da versão atual"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-pdf.json",
+          "sha256": "63a464cf88c83dc66c461484de009255cdf147120e551eba263131350a6ecad3",
+          "locator": "/pages/18; /raster_pages/18"
+        }
+      ]
+    },
+    {
+      "unit": "S019",
+      "criterion": "V01",
+      "status": "PASS",
+      "reason": "Entrada à esquerda, amostra central e par estruturado à direita continuam o caminho de leitura. O novo título central tem 30 px e não desloca os chips ou compete com o título da tela; pedido do prompt e limite da limpeza permanecem em faixas separadas abaixo.",
+      "na_condition": null,
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-19.png",
+          "sha256": "f08801ebcb7917ab533373897a01ff1fd2e648e088c1f54b03e13c8fcd323abe",
+          "locator": "Tela 19, imagem atual inteira aberta individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-19.png",
+          "sha256": "e8d20024693f02f3d64aa79f8ca887c0e145341fb70bfe3b0a0300aaed5f63be",
+          "locator": "Página 19, raster PDF 982ae018… aberto individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/medicoes.json",
+          "sha256": "979df3eae854aa11f7de5a27a183a06c9067bdfdacc0af6d49bd678062cf324b",
+          "locator": "/slides/1; media_box, media/screen, media/print, fontes CDP, cores, fragmentos e comparação por identidade DOM"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/parecer-manual.json",
+          "sha256": "93503d985e2f3cf4687cbc5470b3d964fbcca79178858fe042040829c5fb4c8c",
+          "locator": "/slides/1/V01; juízo autoral"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v3.json",
+          "sha256": "3e63496ae698473efcd0cd3d9d7223e8037e8060edd883484455e7779f23fb26",
+          "locator": "/slides/18; fala e objetos da versão atual"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-pdf.json",
+          "sha256": "63a464cf88c83dc66c461484de009255cdf147120e551eba263131350a6ecad3",
+          "locator": "/pages/18; /raster_pages/18"
+        }
+      ]
+    },
+    {
+      "unit": "S019",
+      "criterion": "V03",
+      "status": "PASS",
+      "reason": "Amostra de opções é navy em #E7F1F1, razão 15,51476961:1. A saída azul em #EFF6FF conserva 4,74927528:1 e 100 MM branco em teal conserva 5,47325008:1. Valor escrito, chip preenchido e par estruturado tornam a escolha redundante, sem depender só da cor.",
+      "na_condition": null,
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-19.png",
+          "sha256": "f08801ebcb7917ab533373897a01ff1fd2e648e088c1f54b03e13c8fcd323abe",
+          "locator": "Tela 19, imagem atual inteira aberta individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-19.png",
+          "sha256": "e8d20024693f02f3d64aa79f8ca887c0e145341fb70bfe3b0a0300aaed5f63be",
+          "locator": "Página 19, raster PDF 982ae018… aberto individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/medicoes.json",
+          "sha256": "979df3eae854aa11f7de5a27a183a06c9067bdfdacc0af6d49bd678062cf324b",
+          "locator": "/slides/1; media_box, media/screen, media/print, fontes CDP, cores, fragmentos e comparação por identidade DOM"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/parecer-manual.json",
+          "sha256": "93503d985e2f3cf4687cbc5470b3d964fbcca79178858fe042040829c5fb4c8c",
+          "locator": "/slides/1/V03; juízo autoral"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v3.json",
+          "sha256": "3e63496ae698473efcd0cd3d9d7223e8037e8060edd883484455e7779f23fb26",
+          "locator": "/slides/18; fala e objetos da versão atual"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-pdf.json",
+          "sha256": "63a464cf88c83dc66c461484de009255cdf147120e551eba263131350a6ecad3",
+          "locator": "/pages/18; /raster_pages/18"
+        }
+      ]
+    },
+    {
+      "unit": "S019",
+      "criterion": "V04",
+      "status": "PASS",
+      "reason": "O texto central ampliado semanticamente não encosta no ícone ou nos chips; + e seta permanecem nas lacunas entre painéis. O código não atravessa a borda e as ressalvas não encobrem o fluxo, tanto na tela como no PDF atual.",
+      "na_condition": null,
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-19.png",
+          "sha256": "f08801ebcb7917ab533373897a01ff1fd2e648e088c1f54b03e13c8fcd323abe",
+          "locator": "Tela 19, imagem atual inteira aberta individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-19.png",
+          "sha256": "e8d20024693f02f3d64aa79f8ca887c0e145341fb70bfe3b0a0300aaed5f63be",
+          "locator": "Página 19, raster PDF 982ae018… aberto individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/medicoes.json",
+          "sha256": "979df3eae854aa11f7de5a27a183a06c9067bdfdacc0af6d49bd678062cf324b",
+          "locator": "/slides/1; media_box, media/screen, media/print, fontes CDP, cores, fragmentos e comparação por identidade DOM"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/parecer-manual.json",
+          "sha256": "93503d985e2f3cf4687cbc5470b3d964fbcca79178858fe042040829c5fb4c8c",
+          "locator": "/slides/1/V04; juízo autoral"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v3.json",
+          "sha256": "3e63496ae698473efcd0cd3d9d7223e8037e8060edd883484455e7779f23fb26",
+          "locator": "/slides/18; fala e objetos da versão atual"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-pdf.json",
+          "sha256": "63a464cf88c83dc66c461484de009255cdf147120e551eba263131350a6ecad3",
+          "locator": "/pages/18; /raster_pages/18"
+        }
+      ]
+    },
+    {
+      "unit": "S019",
+      "criterion": "V05",
+      "status": "PASS",
+      "reason": "O conjunto de quatro chips está agora explicitamente marcado Amostra de opções; a fala canônica também diz apenas uma amostra, não o conjunto completo. Descrição, opções e par tornam visível a função da figura, enquanto o aviso sobre limpeza evita transformá-la em selo de verificação integral do vocabulário. Isso é exame da representação e de sua ressalva, não aprovação científica da implementação.",
+      "na_condition": null,
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-19.png",
+          "sha256": "f08801ebcb7917ab533373897a01ff1fd2e648e088c1f54b03e13c8fcd323abe",
+          "locator": "Tela 19, imagem atual inteira aberta individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-19.png",
+          "sha256": "e8d20024693f02f3d64aa79f8ca887c0e145341fb70bfe3b0a0300aaed5f63be",
+          "locator": "Página 19, raster PDF 982ae018… aberto individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/medicoes.json",
+          "sha256": "979df3eae854aa11f7de5a27a183a06c9067bdfdacc0af6d49bd678062cf324b",
+          "locator": "/slides/1; media_box, media/screen, media/print, fontes CDP, cores, fragmentos e comparação por identidade DOM"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/parecer-manual.json",
+          "sha256": "93503d985e2f3cf4687cbc5470b3d964fbcca79178858fe042040829c5fb4c8c",
+          "locator": "/slides/1/V05; juízo autoral"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v3.json",
+          "sha256": "3e63496ae698473efcd0cd3d9d7223e8037e8060edd883484455e7779f23fb26",
+          "locator": "/slides/18; fala e objetos da versão atual"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-pdf.json",
+          "sha256": "63a464cf88c83dc66c461484de009255cdf147120e551eba263131350a6ecad3",
+          "locator": "/pages/18; /raster_pages/18"
+        }
+      ]
+    },
+    {
+      "unit": "S032",
+      "criterion": "T01",
+      "status": "PASS",
+      "reason": "Página 32 relida em 960×540 pt e canvas em 1600×900. Barras, legenda, escala e cartão Gemini/k=15 mantêm as mesmas posições e linhas nas imagens atuais das duas mídias; a comparação por identidade DOM não encontrou reflow.",
+      "na_condition": null,
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-32.png",
+          "sha256": "c8775fded87ad39cfe41c46912a278bcb850d517a0c23e4acb80f2151b8eb686",
+          "locator": "Tela 32, imagem atual inteira aberta individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-32.png",
+          "sha256": "e1550253fd23a7f1a2afbc99711fcc557961c521f83c95df7555138eeb8e597c",
+          "locator": "Página 32, raster PDF 982ae018… aberto individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/medicoes.json",
+          "sha256": "979df3eae854aa11f7de5a27a183a06c9067bdfdacc0af6d49bd678062cf324b",
+          "locator": "/slides/2; media_box, media/screen, media/print, fontes CDP, cores, fragmentos e comparação por identidade DOM"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/parecer-manual.json",
+          "sha256": "93503d985e2f3cf4687cbc5470b3d964fbcca79178858fe042040829c5fb4c8c",
+          "locator": "/slides/2/T01; juízo autoral"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v3.json",
+          "sha256": "3e63496ae698473efcd0cd3d9d7223e8037e8060edd883484455e7779f23fb26",
+          "locator": "/slides/31; fala e objetos da versão atual"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-pdf.json",
+          "sha256": "63a464cf88c83dc66c461484de009255cdf147120e551eba263131350a6ecad3",
+          "locator": "/pages/31; /raster_pages/31"
+        }
+      ]
+    },
+    {
+      "unit": "S032",
+      "criterion": "T02",
+      "status": "PASS",
+      "reason": "O novo azul do número HTML não introduziu corte ou redistribuição. Percentuais nas barras, grupos de modelo, k, escala, legenda e valores do cartão permanecem completos; cartão e legenda não invadem o rodapé nas duas imagens atuais.",
+      "na_condition": null,
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-32.png",
+          "sha256": "c8775fded87ad39cfe41c46912a278bcb850d517a0c23e4acb80f2151b8eb686",
+          "locator": "Tela 32, imagem atual inteira aberta individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-32.png",
+          "sha256": "e1550253fd23a7f1a2afbc99711fcc557961c521f83c95df7555138eeb8e597c",
+          "locator": "Página 32, raster PDF 982ae018… aberto individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/medicoes.json",
+          "sha256": "979df3eae854aa11f7de5a27a183a06c9067bdfdacc0af6d49bd678062cf324b",
+          "locator": "/slides/2; media_box, media/screen, media/print, fontes CDP, cores, fragmentos e comparação por identidade DOM"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/parecer-manual.json",
+          "sha256": "93503d985e2f3cf4687cbc5470b3d964fbcca79178858fe042040829c5fb4c8c",
+          "locator": "/slides/2/T02; juízo autoral"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v3.json",
+          "sha256": "3e63496ae698473efcd0cd3d9d7223e8037e8060edd883484455e7779f23fb26",
+          "locator": "/slides/31; fala e objetos da versão atual"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-pdf.json",
+          "sha256": "63a464cf88c83dc66c461484de009255cdf147120e551eba263131350a6ecad3",
+          "locator": "/pages/31; /raster_pages/31"
+        }
+      ]
+    },
+    {
+      "unit": "S032",
+      "criterion": "T03",
+      "status": "PASS",
+      "reason": "Inter Variable foi a família efetiva CDP de todos os textos da tela; print usa Scientific Sans Print Text/Display, incluindo o b de 48 px e os textos SVG. Não houve fallback de sistema, recurso externo ou ausência de glifo nas medições atuais; inventário PDF tem apenas fontes locais autorizadas.",
+      "na_condition": null,
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-32.png",
+          "sha256": "c8775fded87ad39cfe41c46912a278bcb850d517a0c23e4acb80f2151b8eb686",
+          "locator": "Tela 32, imagem atual inteira aberta individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-32.png",
+          "sha256": "e1550253fd23a7f1a2afbc99711fcc557961c521f83c95df7555138eeb8e597c",
+          "locator": "Página 32, raster PDF 982ae018… aberto individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/medicoes.json",
+          "sha256": "979df3eae854aa11f7de5a27a183a06c9067bdfdacc0af6d49bd678062cf324b",
+          "locator": "/slides/2; media_box, media/screen, media/print, fontes CDP, cores, fragmentos e comparação por identidade DOM"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/parecer-manual.json",
+          "sha256": "93503d985e2f3cf4687cbc5470b3d964fbcca79178858fe042040829c5fb4c8c",
+          "locator": "/slides/2/T03; juízo autoral"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v3.json",
+          "sha256": "3e63496ae698473efcd0cd3d9d7223e8037e8060edd883484455e7779f23fb26",
+          "locator": "/slides/31; fala e objetos da versão atual"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-pdf.json",
+          "sha256": "63a464cf88c83dc66c461484de009255cdf147120e551eba263131350a6ecad3",
+          "locator": "/pages/31; /raster_pages/31"
+        }
+      ]
+    },
+    {
+      "unit": "S032",
+      "criterion": "V01",
+      "status": "PASS",
+      "reason": "O gráfico de seis pares domina a esquerda e o cartão dá foco a Gemini/k=15 à direita. O azul mais escuro preserva o papel do comparador sem competir com o 96,61% teal ou com o título; denominador e legenda continuam no topo do corpo.",
+      "na_condition": null,
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-32.png",
+          "sha256": "c8775fded87ad39cfe41c46912a278bcb850d517a0c23e4acb80f2151b8eb686",
+          "locator": "Tela 32, imagem atual inteira aberta individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-32.png",
+          "sha256": "e1550253fd23a7f1a2afbc99711fcc557961c521f83c95df7555138eeb8e597c",
+          "locator": "Página 32, raster PDF 982ae018… aberto individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/medicoes.json",
+          "sha256": "979df3eae854aa11f7de5a27a183a06c9067bdfdacc0af6d49bd678062cf324b",
+          "locator": "/slides/2; media_box, media/screen, media/print, fontes CDP, cores, fragmentos e comparação por identidade DOM"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/parecer-manual.json",
+          "sha256": "93503d985e2f3cf4687cbc5470b3d964fbcca79178858fe042040829c5fb4c8c",
+          "locator": "/slides/2/V01; juízo autoral"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v3.json",
+          "sha256": "3e63496ae698473efcd0cd3d9d7223e8037e8060edd883484455e7779f23fb26",
+          "locator": "/slides/31; fala e objetos da versão atual"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-pdf.json",
+          "sha256": "63a464cf88c83dc66c461484de009255cdf147120e551eba263131350a6ecad3",
+          "locator": "/pages/31; /raster_pages/31"
+        }
+      ]
+    },
+    {
+      "unit": "S032",
+      "criterion": "V03",
+      "status": "PASS",
+      "reason": "O HTML 82,49% agora é rgb(29,78,216), token #1D4ED8, sobre #E7F1F1 opaco: 5,824050518354616:1 em screen e print. O rótulo SVG não foi escurecido indevidamente: #2563EB sobre o realce com opacidade 0,75 resulta em 4,655110243441632:1. Nomes de séries, ordem vertical repetida e valores diretos complementam a codificação por cor.",
+      "na_condition": null,
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-32.png",
+          "sha256": "c8775fded87ad39cfe41c46912a278bcb850d517a0c23e4acb80f2151b8eb686",
+          "locator": "Tela 32, imagem atual inteira aberta individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-32.png",
+          "sha256": "e1550253fd23a7f1a2afbc99711fcc557961c521f83c95df7555138eeb8e597c",
+          "locator": "Página 32, raster PDF 982ae018… aberto individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/medicoes.json",
+          "sha256": "979df3eae854aa11f7de5a27a183a06c9067bdfdacc0af6d49bd678062cf324b",
+          "locator": "/slides/2; media_box, media/screen, media/print, fontes CDP, cores, fragmentos e comparação por identidade DOM"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/parecer-manual.json",
+          "sha256": "93503d985e2f3cf4687cbc5470b3d964fbcca79178858fe042040829c5fb4c8c",
+          "locator": "/slides/2/V03; juízo autoral"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v3.json",
+          "sha256": "3e63496ae698473efcd0cd3d9d7223e8037e8060edd883484455e7779f23fb26",
+          "locator": "/slides/31; fala e objetos da versão atual"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-pdf.json",
+          "sha256": "63a464cf88c83dc66c461484de009255cdf147120e551eba263131350a6ecad3",
+          "locator": "/pages/31; /raster_pages/31"
+        }
+      ]
+    },
+    {
+      "unit": "S032",
+      "criterion": "V04",
+      "status": "PASS",
+      "reason": "O ajuste foi cromático no número HTML e não alterou suas caixas ou a posição dos conectores/legenda. Não observei sobreposição entre percentuais, barras, modelos, eixo ou cartão nas duas imagens; as interseções tipográficas do mesmo bloco permanecem apenas diagnósticos, não colisões entre objetos.",
+      "na_condition": null,
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-32.png",
+          "sha256": "c8775fded87ad39cfe41c46912a278bcb850d517a0c23e4acb80f2151b8eb686",
+          "locator": "Tela 32, imagem atual inteira aberta individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-32.png",
+          "sha256": "e1550253fd23a7f1a2afbc99711fcc557961c521f83c95df7555138eeb8e597c",
+          "locator": "Página 32, raster PDF 982ae018… aberto individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/medicoes.json",
+          "sha256": "979df3eae854aa11f7de5a27a183a06c9067bdfdacc0af6d49bd678062cf324b",
+          "locator": "/slides/2; media_box, media/screen, media/print, fontes CDP, cores, fragmentos e comparação por identidade DOM"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/parecer-manual.json",
+          "sha256": "93503d985e2f3cf4687cbc5470b3d964fbcca79178858fe042040829c5fb4c8c",
+          "locator": "/slides/2/V04; juízo autoral"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v3.json",
+          "sha256": "3e63496ae698473efcd0cd3d9d7223e8037e8060edd883484455e7779f23fb26",
+          "locator": "/slides/31; fala e objetos da versão atual"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-pdf.json",
+          "sha256": "63a464cf88c83dc66c461484de009255cdf147120e551eba263131350a6ecad3",
+          "locator": "/pages/31; /raster_pages/31"
+        }
+      ]
+    },
+    {
+      "unit": "S032",
+      "criterion": "V05",
+      "status": "PASS",
+      "reason": "As barras pareadas e o cartão têm função comparativa clara; escurecer somente o texto sobre tint não muda o significado das séries ou cria categoria nova. O cartão continua ampliando um dos pares já desenhados. Não foi aprovada aqui a correção dos valores, escala ou inferência causal, pertencentes ao escopo científico/C04.",
+      "na_condition": null,
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-32.png",
+          "sha256": "c8775fded87ad39cfe41c46912a278bcb850d517a0c23e4acb80f2151b8eb686",
+          "locator": "Tela 32, imagem atual inteira aberta individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-32.png",
+          "sha256": "e1550253fd23a7f1a2afbc99711fcc557961c521f83c95df7555138eeb8e597c",
+          "locator": "Página 32, raster PDF 982ae018… aberto individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/medicoes.json",
+          "sha256": "979df3eae854aa11f7de5a27a183a06c9067bdfdacc0af6d49bd678062cf324b",
+          "locator": "/slides/2; media_box, media/screen, media/print, fontes CDP, cores, fragmentos e comparação por identidade DOM"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/parecer-manual.json",
+          "sha256": "93503d985e2f3cf4687cbc5470b3d964fbcca79178858fe042040829c5fb4c8c",
+          "locator": "/slides/2/V05; juízo autoral"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v3.json",
+          "sha256": "3e63496ae698473efcd0cd3d9d7223e8037e8060edd883484455e7779f23fb26",
+          "locator": "/slides/31; fala e objetos da versão atual"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-pdf.json",
+          "sha256": "63a464cf88c83dc66c461484de009255cdf147120e551eba263131350a6ecad3",
+          "locator": "/pages/31; /raster_pages/31"
+        }
+      ]
+    },
+    {
+      "unit": "S033",
+      "criterion": "T01",
+      "status": "PASS",
+      "reason": "Página 33 relida em 960×540 pt e canvas em 1600×900. A grade de barras, legenda, rótulos e cartão mantém composição e topologia das linhas entre screen/print e os dois rasters atuais.",
+      "na_condition": null,
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-33.png",
+          "sha256": "7cb86770ff03dc5c528532dce4149184f9d73ba4663d50806283c3ceca3bc307",
+          "locator": "Tela 33, imagem atual inteira aberta individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-33.png",
+          "sha256": "a58cc090aac1138aafc864aed14e3fde03e79f9925169e3c1b3e176ab6c5e8a3",
+          "locator": "Página 33, raster PDF 982ae018… aberto individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/medicoes.json",
+          "sha256": "979df3eae854aa11f7de5a27a183a06c9067bdfdacc0af6d49bd678062cf324b",
+          "locator": "/slides/3; media_box, media/screen, media/print, fontes CDP, cores, fragmentos e comparação por identidade DOM"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/parecer-manual.json",
+          "sha256": "93503d985e2f3cf4687cbc5470b3d964fbcca79178858fe042040829c5fb4c8c",
+          "locator": "/slides/3/T01; juízo autoral"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v3.json",
+          "sha256": "3e63496ae698473efcd0cd3d9d7223e8037e8060edd883484455e7779f23fb26",
+          "locator": "/slides/32; fala e objetos da versão atual"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-pdf.json",
+          "sha256": "63a464cf88c83dc66c461484de009255cdf147120e551eba263131350a6ecad3",
+          "locator": "/pages/32; /raster_pages/32"
+        }
+      ]
+    },
+    {
+      "unit": "S033",
+      "criterion": "T02",
+      "status": "PASS",
+      "reason": "O número HTML 83,05% e os demais dados do cartão estão inteiros, inclusive a frase entre presença e seleção final na proposta em duas linhas. Não há corte de barras, eixo ou legenda, nem invasão do rodapé nas duas imagens atuais.",
+      "na_condition": null,
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-33.png",
+          "sha256": "7cb86770ff03dc5c528532dce4149184f9d73ba4663d50806283c3ceca3bc307",
+          "locator": "Tela 33, imagem atual inteira aberta individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-33.png",
+          "sha256": "a58cc090aac1138aafc864aed14e3fde03e79f9925169e3c1b3e176ab6c5e8a3",
+          "locator": "Página 33, raster PDF 982ae018… aberto individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/medicoes.json",
+          "sha256": "979df3eae854aa11f7de5a27a183a06c9067bdfdacc0af6d49bd678062cf324b",
+          "locator": "/slides/3; media_box, media/screen, media/print, fontes CDP, cores, fragmentos e comparação por identidade DOM"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/parecer-manual.json",
+          "sha256": "93503d985e2f3cf4687cbc5470b3d964fbcca79178858fe042040829c5fb4c8c",
+          "locator": "/slides/3/T02; juízo autoral"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v3.json",
+          "sha256": "3e63496ae698473efcd0cd3d9d7223e8037e8060edd883484455e7779f23fb26",
+          "locator": "/slides/32; fala e objetos da versão atual"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-pdf.json",
+          "sha256": "63a464cf88c83dc66c461484de009255cdf147120e551eba263131350a6ecad3",
+          "locator": "/pages/32; /raster_pages/32"
+        }
+      ]
+    },
+    {
+      "unit": "S033",
+      "criterion": "T03",
+      "status": "PASS",
+      "reason": "CDP confirmou Inter Variable para o texto da tela e Scientific Sans Print Text/Display no print; os textos SVG também usam essas fontes autorizadas. Não há fallback efetivo não declarado; o PDF atual tem fontes embutidas autorizadas e mapa Unicode, sem Type3.",
+      "na_condition": null,
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-33.png",
+          "sha256": "7cb86770ff03dc5c528532dce4149184f9d73ba4663d50806283c3ceca3bc307",
+          "locator": "Tela 33, imagem atual inteira aberta individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-33.png",
+          "sha256": "a58cc090aac1138aafc864aed14e3fde03e79f9925169e3c1b3e176ab6c5e8a3",
+          "locator": "Página 33, raster PDF 982ae018… aberto individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/medicoes.json",
+          "sha256": "979df3eae854aa11f7de5a27a183a06c9067bdfdacc0af6d49bd678062cf324b",
+          "locator": "/slides/3; media_box, media/screen, media/print, fontes CDP, cores, fragmentos e comparação por identidade DOM"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/parecer-manual.json",
+          "sha256": "93503d985e2f3cf4687cbc5470b3d964fbcca79178858fe042040829c5fb4c8c",
+          "locator": "/slides/3/T03; juízo autoral"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v3.json",
+          "sha256": "3e63496ae698473efcd0cd3d9d7223e8037e8060edd883484455e7779f23fb26",
+          "locator": "/slides/32; fala e objetos da versão atual"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-pdf.json",
+          "sha256": "63a464cf88c83dc66c461484de009255cdf147120e551eba263131350a6ecad3",
+          "locator": "/pages/32; /raster_pages/32"
+        }
+      ]
+    },
+    {
+      "unit": "S033",
+      "criterion": "V01",
+      "status": "PASS",
+      "reason": "A mesma gramática visual da tela 32 permite localizar os dois modelos e seus k; o cartão mantém 97,46%/83,05% e três casos em hierarquia distinta. O azul mais escuro melhora a leitura sem deslocar foco para uma série nova ou alterar o caminho esquerda→direita.",
+      "na_condition": null,
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-33.png",
+          "sha256": "7cb86770ff03dc5c528532dce4149184f9d73ba4663d50806283c3ceca3bc307",
+          "locator": "Tela 33, imagem atual inteira aberta individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-33.png",
+          "sha256": "a58cc090aac1138aafc864aed14e3fde03e79f9925169e3c1b3e176ab6c5e8a3",
+          "locator": "Página 33, raster PDF 982ae018… aberto individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/medicoes.json",
+          "sha256": "979df3eae854aa11f7de5a27a183a06c9067bdfdacc0af6d49bd678062cf324b",
+          "locator": "/slides/3; media_box, media/screen, media/print, fontes CDP, cores, fragmentos e comparação por identidade DOM"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/parecer-manual.json",
+          "sha256": "93503d985e2f3cf4687cbc5470b3d964fbcca79178858fe042040829c5fb4c8c",
+          "locator": "/slides/3/V01; juízo autoral"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v3.json",
+          "sha256": "3e63496ae698473efcd0cd3d9d7223e8037e8060edd883484455e7779f23fb26",
+          "locator": "/slides/32; fala e objetos da versão atual"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-pdf.json",
+          "sha256": "63a464cf88c83dc66c461484de009255cdf147120e551eba263131350a6ecad3",
+          "locator": "/pages/32; /raster_pages/32"
+        }
+      ]
+    },
+    {
+      "unit": "S033",
+      "criterion": "V03",
+      "status": "PASS",
+      "reason": "O HTML 83,05% usa #1D4ED8 sobre #E7F1F1 opaco: 5,824050518354616:1 nas duas mídias, resolvendo o FAIL anterior de 4,491740:1. No realce SVG semitransparente, o azul original conserva 4,655110243441632:1. Legenda nominal, posições repetidas e rótulos diretos evitam informação exclusivamente cromática.",
+      "na_condition": null,
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-33.png",
+          "sha256": "7cb86770ff03dc5c528532dce4149184f9d73ba4663d50806283c3ceca3bc307",
+          "locator": "Tela 33, imagem atual inteira aberta individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-33.png",
+          "sha256": "a58cc090aac1138aafc864aed14e3fde03e79f9925169e3c1b3e176ab6c5e8a3",
+          "locator": "Página 33, raster PDF 982ae018… aberto individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/medicoes.json",
+          "sha256": "979df3eae854aa11f7de5a27a183a06c9067bdfdacc0af6d49bd678062cf324b",
+          "locator": "/slides/3; media_box, media/screen, media/print, fontes CDP, cores, fragmentos e comparação por identidade DOM"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/parecer-manual.json",
+          "sha256": "93503d985e2f3cf4687cbc5470b3d964fbcca79178858fe042040829c5fb4c8c",
+          "locator": "/slides/3/V03; juízo autoral"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v3.json",
+          "sha256": "3e63496ae698473efcd0cd3d9d7223e8037e8060edd883484455e7779f23fb26",
+          "locator": "/slides/32; fala e objetos da versão atual"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-pdf.json",
+          "sha256": "63a464cf88c83dc66c461484de009255cdf147120e551eba263131350a6ecad3",
+          "locator": "/pages/32; /raster_pages/32"
+        }
+      ]
+    },
+    {
+      "unit": "S033",
+      "criterion": "V04",
+      "status": "PASS",
+      "reason": "A mudança de cor não gerou colisão com o denominador acima/abaixo do número ou com a chamada três casos. Os percentuais finais das barras, modelos e eixo estão separados nas duas imagens; não há texto coberto por outro objeto.",
+      "na_condition": null,
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-33.png",
+          "sha256": "7cb86770ff03dc5c528532dce4149184f9d73ba4663d50806283c3ceca3bc307",
+          "locator": "Tela 33, imagem atual inteira aberta individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-33.png",
+          "sha256": "a58cc090aac1138aafc864aed14e3fde03e79f9925169e3c1b3e176ab6c5e8a3",
+          "locator": "Página 33, raster PDF 982ae018… aberto individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/medicoes.json",
+          "sha256": "979df3eae854aa11f7de5a27a183a06c9067bdfdacc0af6d49bd678062cf324b",
+          "locator": "/slides/3; media_box, media/screen, media/print, fontes CDP, cores, fragmentos e comparação por identidade DOM"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/parecer-manual.json",
+          "sha256": "93503d985e2f3cf4687cbc5470b3d964fbcca79178858fe042040829c5fb4c8c",
+          "locator": "/slides/3/V04; juízo autoral"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v3.json",
+          "sha256": "3e63496ae698473efcd0cd3d9d7223e8037e8060edd883484455e7779f23fb26",
+          "locator": "/slides/32; fala e objetos da versão atual"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-pdf.json",
+          "sha256": "63a464cf88c83dc66c461484de009255cdf147120e551eba263131350a6ecad3",
+          "locator": "/pages/32; /raster_pages/32"
+        }
+      ]
+    },
+    {
+      "unit": "S033",
+      "criterion": "V05",
+      "status": "PASS",
+      "reason": "O desenho continua expondo presença de alvo na lista por estratégia/modelo/k, com um par destacado no cartão. O reparo cromático serve à leitura desse destaque, sem adicionar uma ilustração ou metáfora nova. A veracidade dos dados e da definição da métrica não é aprovada neste parecer visual.",
+      "na_condition": null,
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-33.png",
+          "sha256": "7cb86770ff03dc5c528532dce4149184f9d73ba4663d50806283c3ceca3bc307",
+          "locator": "Tela 33, imagem atual inteira aberta individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-33.png",
+          "sha256": "a58cc090aac1138aafc864aed14e3fde03e79f9925169e3c1b3e176ab6c5e8a3",
+          "locator": "Página 33, raster PDF 982ae018… aberto individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/medicoes.json",
+          "sha256": "979df3eae854aa11f7de5a27a183a06c9067bdfdacc0af6d49bd678062cf324b",
+          "locator": "/slides/3; media_box, media/screen, media/print, fontes CDP, cores, fragmentos e comparação por identidade DOM"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/parecer-manual.json",
+          "sha256": "93503d985e2f3cf4687cbc5470b3d964fbcca79178858fe042040829c5fb4c8c",
+          "locator": "/slides/3/V05; juízo autoral"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v3.json",
+          "sha256": "3e63496ae698473efcd0cd3d9d7223e8037e8060edd883484455e7779f23fb26",
+          "locator": "/slides/32; fala e objetos da versão atual"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-pdf.json",
+          "sha256": "63a464cf88c83dc66c461484de009255cdf147120e551eba263131350a6ecad3",
+          "locator": "/pages/32; /raster_pages/32"
+        }
+      ]
+    },
+    {
+      "unit": "S045",
+      "criterion": "T01",
+      "status": "PASS",
+      "reason": "A página 45 atual mede 960×540 pt e mantém o canvas 1600×900. A referência FastEmbed cabe em três linhas e os demais registros conservam a grade de duas colunas e suas quebras nas duas imagens, sem reflow detectado.",
+      "na_condition": null,
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-45.png",
+          "sha256": "e0ecfa529e10132488509f5044222a9d9ed312d8b8ea44c7f96bdee758e2a613",
+          "locator": "Tela 45, imagem atual inteira aberta individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-45.png",
+          "sha256": "1fc5a01e55da52801dc40472b90d289a0de2ae93ad3a6c5e41c9807131ab5856",
+          "locator": "Página 45, raster PDF 982ae018… aberto individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/medicoes.json",
+          "sha256": "979df3eae854aa11f7de5a27a183a06c9067bdfdacc0af6d49bd678062cf324b",
+          "locator": "/slides/4; media_box, media/screen, media/print, fontes CDP, cores, fragmentos e comparação por identidade DOM"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/parecer-manual.json",
+          "sha256": "93503d985e2f3cf4687cbc5470b3d964fbcca79178858fe042040829c5fb4c8c",
+          "locator": "/slides/4/T01; juízo autoral"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v3.json",
+          "sha256": "3e63496ae698473efcd0cd3d9d7223e8037e8060edd883484455e7779f23fb26",
+          "locator": "/slides/44; fala e objetos da versão atual"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-pdf.json",
+          "sha256": "63a464cf88c83dc66c461484de009255cdf147120e551eba263131350a6ecad3",
+          "locator": "/pages/44; /raster_pages/44"
+        }
+      ]
+    },
+    {
+      "unit": "S045",
+      "criterion": "T02",
+      "status": "PASS",
+      "reason": "Tag, ano, data de release e ressalva histórica do registro FastEmbed estão completos na coluna direita. O acréscimo não encosta na entrada seguinte nem ultrapassa a margem; a última referência à esquerda termina antes da régua de rodapé. Não há clipping no navegador ou no PDF atual.",
+      "na_condition": null,
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-45.png",
+          "sha256": "e0ecfa529e10132488509f5044222a9d9ed312d8b8ea44c7f96bdee758e2a613",
+          "locator": "Tela 45, imagem atual inteira aberta individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-45.png",
+          "sha256": "1fc5a01e55da52801dc40472b90d289a0de2ae93ad3a6c5e41c9807131ab5856",
+          "locator": "Página 45, raster PDF 982ae018… aberto individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/medicoes.json",
+          "sha256": "979df3eae854aa11f7de5a27a183a06c9067bdfdacc0af6d49bd678062cf324b",
+          "locator": "/slides/4; media_box, media/screen, media/print, fontes CDP, cores, fragmentos e comparação por identidade DOM"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/parecer-manual.json",
+          "sha256": "93503d985e2f3cf4687cbc5470b3d964fbcca79178858fe042040829c5fb4c8c",
+          "locator": "/slides/4/T02; juízo autoral"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v3.json",
+          "sha256": "3e63496ae698473efcd0cd3d9d7223e8037e8060edd883484455e7779f23fb26",
+          "locator": "/slides/44; fala e objetos da versão atual"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-pdf.json",
+          "sha256": "63a464cf88c83dc66c461484de009255cdf147120e551eba263131350a6ecad3",
+          "locator": "/pages/44; /raster_pages/44"
+        }
+      ]
+    },
+    {
+      "unit": "S045",
+      "criterion": "T03",
+      "status": "PASS",
+      "reason": "CDP registrou Inter Variable no texto bibliográfico e as instâncias Scientific Sans Print Text/Display no print. Não há fonte de sistema efetiva não declarada ou glifo ausente nas medições; o inventário de fontes PDF atual permanece embutido e autorizado.",
+      "na_condition": null,
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-45.png",
+          "sha256": "e0ecfa529e10132488509f5044222a9d9ed312d8b8ea44c7f96bdee758e2a613",
+          "locator": "Tela 45, imagem atual inteira aberta individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-45.png",
+          "sha256": "1fc5a01e55da52801dc40472b90d289a0de2ae93ad3a6c5e41c9807131ab5856",
+          "locator": "Página 45, raster PDF 982ae018… aberto individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/medicoes.json",
+          "sha256": "979df3eae854aa11f7de5a27a183a06c9067bdfdacc0af6d49bd678062cf324b",
+          "locator": "/slides/4; media_box, media/screen, media/print, fontes CDP, cores, fragmentos e comparação por identidade DOM"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/parecer-manual.json",
+          "sha256": "93503d985e2f3cf4687cbc5470b3d964fbcca79178858fe042040829c5fb4c8c",
+          "locator": "/slides/4/T03; juízo autoral"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v3.json",
+          "sha256": "3e63496ae698473efcd0cd3d9d7223e8037e8060edd883484455e7779f23fb26",
+          "locator": "/slides/44; fala e objetos da versão atual"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-pdf.json",
+          "sha256": "63a464cf88c83dc66c461484de009255cdf147120e551eba263131350a6ecad3",
+          "locator": "/pages/44; /raster_pages/44"
+        }
+      ]
+    },
+    {
+      "unit": "S045",
+      "criterion": "V01",
+      "status": "PASS",
+      "reason": "Título e cinco entradas numeradas preservam a grade bibliográfica. O acréscimo de 2026/release em corpo de 24 px não cria chamada gráfica ou escala nova; a referência FastEmbed continua subordinada ao título, como as outras quatro.",
+      "na_condition": null,
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-45.png",
+          "sha256": "e0ecfa529e10132488509f5044222a9d9ed312d8b8ea44c7f96bdee758e2a613",
+          "locator": "Tela 45, imagem atual inteira aberta individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-45.png",
+          "sha256": "1fc5a01e55da52801dc40472b90d289a0de2ae93ad3a6c5e41c9807131ab5856",
+          "locator": "Página 45, raster PDF 982ae018… aberto individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/medicoes.json",
+          "sha256": "979df3eae854aa11f7de5a27a183a06c9067bdfdacc0af6d49bd678062cf324b",
+          "locator": "/slides/4; media_box, media/screen, media/print, fontes CDP, cores, fragmentos e comparação por identidade DOM"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/parecer-manual.json",
+          "sha256": "93503d985e2f3cf4687cbc5470b3d964fbcca79178858fe042040829c5fb4c8c",
+          "locator": "/slides/4/V01; juízo autoral"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v3.json",
+          "sha256": "3e63496ae698473efcd0cd3d9d7223e8037e8060edd883484455e7779f23fb26",
+          "locator": "/slides/44; fala e objetos da versão atual"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-pdf.json",
+          "sha256": "63a464cf88c83dc66c461484de009255cdf147120e551eba263131350a6ecad3",
+          "locator": "/pages/44; /raster_pages/44"
+        }
+      ]
+    },
+    {
+      "unit": "S045",
+      "criterion": "V03",
+      "status": "PASS",
+      "reason": "O acréscimo é navy #0F172A em branco, 17,85253496:1; o link teal em branco conserva 5,47325008:1. Sublinhado e numeração reforçam a localização das ligações, sem depender somente da cor.",
+      "na_condition": null,
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-45.png",
+          "sha256": "e0ecfa529e10132488509f5044222a9d9ed312d8b8ea44c7f96bdee758e2a613",
+          "locator": "Tela 45, imagem atual inteira aberta individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-45.png",
+          "sha256": "1fc5a01e55da52801dc40472b90d289a0de2ae93ad3a6c5e41c9807131ab5856",
+          "locator": "Página 45, raster PDF 982ae018… aberto individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/medicoes.json",
+          "sha256": "979df3eae854aa11f7de5a27a183a06c9067bdfdacc0af6d49bd678062cf324b",
+          "locator": "/slides/4; media_box, media/screen, media/print, fontes CDP, cores, fragmentos e comparação por identidade DOM"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/parecer-manual.json",
+          "sha256": "93503d985e2f3cf4687cbc5470b3d964fbcca79178858fe042040829c5fb4c8c",
+          "locator": "/slides/4/V03; juízo autoral"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v3.json",
+          "sha256": "3e63496ae698473efcd0cd3d9d7223e8037e8060edd883484455e7779f23fb26",
+          "locator": "/slides/44; fala e objetos da versão atual"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-pdf.json",
+          "sha256": "63a464cf88c83dc66c461484de009255cdf147120e551eba263131350a6ecad3",
+          "locator": "/pages/44; /raster_pages/44"
+        }
+      ]
+    },
+    {
+      "unit": "S045",
+      "criterion": "V04",
+      "status": "PASS",
+      "reason": "As três linhas do registro FastEmbed não se sobrepõem à régua seguinte, ao registro do artigo ou à coluna esquerda. Links e linhas separadoras continuam legíveis e separados nas duas imagens atuais; não observei colisões entre objetos.",
+      "na_condition": null,
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-45.png",
+          "sha256": "e0ecfa529e10132488509f5044222a9d9ed312d8b8ea44c7f96bdee758e2a613",
+          "locator": "Tela 45, imagem atual inteira aberta individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-45.png",
+          "sha256": "1fc5a01e55da52801dc40472b90d289a0de2ae93ad3a6c5e41c9807131ab5856",
+          "locator": "Página 45, raster PDF 982ae018… aberto individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/medicoes.json",
+          "sha256": "979df3eae854aa11f7de5a27a183a06c9067bdfdacc0af6d49bd678062cf324b",
+          "locator": "/slides/4; media_box, media/screen, media/print, fontes CDP, cores, fragmentos e comparação por identidade DOM"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/parecer-manual.json",
+          "sha256": "93503d985e2f3cf4687cbc5470b3d964fbcca79178858fe042040829c5fb4c8c",
+          "locator": "/slides/4/V04; juízo autoral"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v3.json",
+          "sha256": "3e63496ae698473efcd0cd3d9d7223e8037e8060edd883484455e7779f23fb26",
+          "locator": "/slides/44; fala e objetos da versão atual"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-pdf.json",
+          "sha256": "63a464cf88c83dc66c461484de009255cdf147120e551eba263131350a6ecad3",
+          "locator": "/pages/44; /raster_pages/44"
+        }
+      ]
+    },
+    {
+      "unit": "S045",
+      "criterion": "V05",
+      "status": "PASS",
+      "reason": "Não há novo desenho nem ícone para representar a release: a informação permanece textual, junto da ressalva não é prova do ambiente histórico completo. Grade, números e réguas servem à consulta bibliográfica, sem sugerir uma execução experimental. A data de publicação/release e a fonte externa em si não são validadas por este juízo visual.",
+      "na_condition": null,
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/render/slide-45.png",
+          "sha256": "e0ecfa529e10132488509f5044222a9d9ed312d8b8ea44c7f96bdee758e2a613",
+          "locator": "Tela 45, imagem atual inteira aberta individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/pdf-render/slide-45.png",
+          "sha256": "1fc5a01e55da52801dc40472b90d289a0de2ae93ad3a6c5e41c9807131ab5856",
+          "locator": "Página 45, raster PDF 982ae018… aberto individualmente"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/medicoes.json",
+          "sha256": "979df3eae854aa11f7de5a27a183a06c9067bdfdacc0af6d49bd678062cf324b",
+          "locator": "/slides/4; media_box, media/screen, media/print, fontes CDP, cores, fragmentos e comparação por identidade DOM"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/revisao-reparos-visuais-v1-evidencias/parecer-manual.json",
+          "sha256": "93503d985e2f3cf4687cbc5470b3d964fbcca79178858fe042040829c5fb4c8c",
+          "locator": "/slides/4/V05; juízo autoral"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-inventory-v3.json",
+          "sha256": "3e63496ae698473efcd0cd3d9d7223e8037e8060edd883484455e7779f23fb26",
+          "locator": "/slides/44; fala e objetos da versão atual"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/exportacao-pdf.json",
+          "sha256": "63a464cf88c83dc66c461484de009255cdf147120e551eba263131350a6ecad3",
+          "locator": "/pages/44; /raster_pages/44"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "expected": 35,
+    "recorded": 35,
+    "PASS": 34,
+    "FAIL": 1,
+    "UNKNOWN": 0
+  },
+  "previous_findings": {
+    "S001/V05": "Resolvido no escopo visual: papéis agora nomeados; não equivale a aprovação científica de C03.",
+    "S032/V03": "Resolvido: contraste HTML 5,824050518354616:1.",
+    "S033/V03": "Resolvido: contraste HTML 5,824050518354616:1."
+  },
+  "new_finding": {
+    "unit": "S001",
+    "criterion": "T02",
+    "screen_right": 1547.984375,
+    "print_right_normalized": 1547.9296875,
+    "nominal_right_limit": 1544,
+    "not_canvas_clipping": true,
+    "disposition": "Comunicado ao coordenador; nenhum reparo aplicado pelo revisor."
+  },
+  "limits": [
+    "Escopo restrito às cinco telas e sete critérios declarados; os outros slides não foram reaprovados.",
+    "V02 não foi julgado como critério completo: fontes/tamanhos foram medidos, mas o parecer não transfere a aprovação anterior das exceções tipográficas.",
+    "C01–C04 e critérios de conjunto não são aprovados. A revisão científica do composto v5 é independente; não validei a data de release por inspeção visual.",
+    "Os diagnósticos de caixas tipográficas permanecem na medição; ausência de reflow/fallback não prova beleza ou pintura de cada glifo.",
+    "O gate integral não foi executado nem um canônico alterado; este é parecer parcial com FAIL, não registro de entrega aceita.",
+    "Uma correção futura da capa exigirá nova inspeção e reconciliação de hashes."
+  ]
+}

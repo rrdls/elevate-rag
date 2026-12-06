@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "review_type": "delegated_ai",
+  "delegated_by_user": true,
+  "human_review_performed": false,
+  "reviewer": {
+    "agent": "/root/aval_skill_identificadores",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "independent_from_editor": true
+  },
+  "delegation": {
+    "policy": ".agents/skills/AVAL-DELEGADO.md",
+    "assigned_by": "/root"
+  },
+  "reviewed_at": "2026-11-20T21:49:28.397580+00:00",
+  "scope": "Somente a cláusula nova simples reexame de investigações primárias sem perspectiva analítica definida, na célula Rejeitar quando/Motivo científico da síntese de opening-organization.md. Não aprova prosa, fontes científicas, corpus ou PDF.",
+  "sources": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "eadf38caa160a57901e3f6931c8f7752e9c69b011b46a6745e278fc01aa6192f"
+    },
+    {
+      "path": ".agents/skills/AVAL-DELEGADO.md",
+      "sha256": "376ea8caa13b8be0c83903ec9248a3fb233db696554e30f9db798c76df8e3aaa"
+    },
+    {
+      "path": ".agents/skills/write-scientific-text/SKILL.md",
+      "sha256": "4a09c03cf56191043a9ccf2bd55c313039fd4b35dd81f71240b5d6940c65ab86"
+    },
+    {
+      "path": ".agents/skills/write-scientific-text/references/opening-organization.md",
+      "sha256": "76000d7180875d7241c6294afc30da7c9b278d2fbc30660645b24484cbd1cf71"
+    },
+    {
+      "path": ".agents/skills/write-scientific-text/references/criteria.json",
+      "sha256": "708f797d786587a56437233364aa7377af029e0afb7a423caf05b4d57e518496"
+    }
+  ],
+  "reviewed_change": {
+    "git_head": "db6d0286097589242ab2938f3264326d5764386d",
+    "path": ".agents/skills/write-scientific-text/references/opening-organization.md",
+    "diff_sha256": "15e5ccaec3c5b3121a9ad2f88135f57339b74427807cf39c5bc670c23f498a66",
+    "head_file_sha256": "30982fbcdc8e3c483aa9be4b83e9da23ca7378b922eacd382c560369970bd92f",
+    "added_clause": "o simples reexame de investigações primárias sem perspectiva analítica definida"
+  },
+  "decision": "approved",
+  "mandatory_corrections": [],
+  "recommendation": "Integrar somente a cláusula localizada, mantendo a aplicação condicional à justificativa da síntese. Não é exigência de novidade absoluta nem veto à reanálise com perspectiva definida.",
+  "localized_decisions": [
+    {
+      "id": "V01",
+      "anchor": "simples reexame de investigações primárias sem perspectiva analítica definida",
+      "decision": "approve",
+      "reason": "Distingue meio de trabalho e contribuição: consultar primários não torna explícito que relações serão sintetizadas nem por que essa organização atende à pesquisa. O caso complementa a prova positiva exigida na mesma linha."
+    },
+    {
+      "id": "V02",
+      "anchor": "Motivo científico da síntese",
+      "decision": "approve",
+      "reason": "O ajuste opera no motivo da síntese, sem converter uma definição de método em justificativa do objetivo. Não obriga cada texto a afirmar superioridade, inexistência de revisão ou novidade absoluta."
+    },
+    {
+      "id": "V03",
+      "anchor": "Quando houver síntese, reconstruir por que a pesquisa precisa organizar, integrar, atualizar ou comparar aquelas evidências",
+      "decision": "approve",
+      "reason": "A condição e a formulação positivas já existentes são preservadas; a nova cláusula explicita um atalho distinto, o reexame sem perspectiva, sem criar outro teste ou auditor."
+    },
+    {
+      "id": "V04",
+      "anchor": "corpus de investigações primárias que excluiu estudos secundários",
+      "decision": "approve",
+      "reason": "A regra antiga bloqueia inferência inválida de inexistência de revisões; a nova bloqueia tratar uma operação de leitura como contribuição suficiente. São defeitos distintos, portanto não há duplicação de orientação ou checklist."
+    },
+    {
+      "id": "V05",
+      "anchor": "Escopo e proximidade; P02, S02/S03, D03",
+      "decision": "approve",
+      "reason": "As regras vigentes de recorte/proximidade e comparação por dimensões continuam intactas. A cláusula generaliza a necessidade de perspectiva analítica sem transportar SINAPI, número de obras, forma de parágrafo ou lista local de revisões para outros gêneros."
+    }
+  ],
+  "verification": [
+    {
+      "kind": "diff_inspection",
+      "result": "PASS",
+      "evidence": "Uma cláusula de rejeição foi acrescida à mesma linha; critérios, auditor e demais regras de corpus/proximidade não mudaram."
+    },
+    {
+      "kind": "existing_tests_output_inspected",
+      "path": "/tmp/testes-skill-perspectiva-20261120.txt",
+      "sha256": "3029803c6ad5f78ec468c53c664d6a6d9a89c7360cb04a522035305f4ac3083d",
+      "result": "PASS",
+      "evidence": "Saída existente inspecionada: Ran 206 tests in 2.330s; OK. O revisor não criou nem executou nova suíte."
+    },
+    {
+      "kind": "quick_validate",
+      "command": "/home/rrdls/miniconda3/bin/python3 /home/rrdls/.codex/skills/.system/skill-creator/scripts/quick_validate.py .agents/skills/write-scientific-text",
+      "result": "PASS",
+      "exit_code": 0,
+      "evidence": "Skill is valid! Executado pelo revisor nesta rodada."
+    }
+  ],
+  "limitations": [
+    "Aval delegado por IA distinta do autor, sem participação humana atribuída.",
+    "A prosa da rodada exige seu próprio reexame e gate sob o protocolo atual; este parecer não antecipa esse resultado."
+  ]
+}

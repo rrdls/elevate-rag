@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "review_type": "delegated_ai",
+  "delegated_by_user": true,
+  "human_review_performed": false,
+  "reviewer": {
+    "agent": "/root/validar_skill_metodo",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "independent_from_author": true
+  },
+  "reviewed_at": "2026-11-19T16:16:50.044943+00:00",
+  "scope": "Diff instrucional de consistência do relato metodológico: roteamento, referência nova e extensões F17/D03. Não revisa o capítulo nem o protocolo científico.",
+  "files": [
+    {
+      "path": ".agents/skills/write-scientific-text/SKILL.md",
+      "sha256": "8febe84a16ce98c4ace3eefab40b85f5c7ef1c5eb332ec475b95f471ea6cd534"
+    },
+    {
+      "path": ".agents/skills/write-scientific-text/references/method-reporting-consistency.md",
+      "sha256": "90210aaf3911862e2dddb842b672a88d3988af69250497146495f239517f0575"
+    },
+    {
+      "path": ".agents/skills/write-scientific-text/references/criteria.json",
+      "sha256": "e43f5892721acfefdc28ef3d01a9cda78c17bb848184df4935b5d63f2082a201"
+    }
+  ],
+  "consulted_context": [
+    ".agents/skills/AVAL-DELEGADO.md",
+    "/home/rrdls/.codex/skills/.system/skill-creator/SKILL.md",
+    ".agents/skills/write-scientific-text/references/evidence-and-reporting.md",
+    ".agents/skills/write-scientific-text/references/opening-organization.md"
+  ],
+  "decision": "approved",
+  "mandatory_corrections": [],
+  "localized_decisions": [
+    {
+      "anchor": "Aplicar ao redigir ou revisar objetivos, questões, operacionalização, procedimentos e relato de pesquisa já executada.",
+      "decision": "approve",
+      "reason": "A aplicabilidade está limitada a relato de pesquisa executada. Não impõe ao planejamento futuro a obrigação de preservar perguntas ainda não executadas."
+    },
+    {
+      "anchor": "Pergunta, operacionalização e execução",
+      "decision": "approve",
+      "reason": "A cadeia enunciado–subquestões–critérios–instrumento–análise torna verificável a diferença entre esclarecimento e expansão retrospectiva. A regra complementa G02/D03 em vez de criar gate concorrente."
+    },
+    {
+      "anchor": "Preservação da história",
+      "decision": "approve",
+      "reason": "Exige versões por etapa e permite harmonização declarada se sustentada, sem proibir reparos transparentes. Não exige aceitar uma versão incoerente apenas por ser histórica."
+    },
+    {
+      "anchor": "Função de cada bloco",
+      "decision": "approve",
+      "reason": "Distingue função científica dos números e definições sem impor subseções ou posição universal. Remissões e revisão bilateral dos deslocamentos evitam perda de definições."
+    },
+    {
+      "anchor": "Conceito e implementação",
+      "decision": "approve",
+      "reason": "A correspondência conceitual/Booleana é conferida como relação potencialmente compartilhada ou ausente. Não presume cinco blocos nem altera a expressão executada."
+    },
+    {
+      "anchor": "Papel das referências metodológicas",
+      "decision": "approve",
+      "reason": "Mantém consulta, uso parcial e conformidade como estados diferentes, sem acrescentar checklist retroativo."
+    },
+    {
+      "anchor": "Preservação e acesso",
+      "decision": "approve",
+      "reason": "Separa identificação e conservação local de registro prévio, disponibilidade e reprodução; todas dependem de evidências distintas."
+    },
+    {
+      "anchor": "Não impor essa ordem a todo gênero.",
+      "decision": "approve",
+      "reason": "A precedência expositiva das RQs fica como opção justificada, preservando a diferença entre ordem do texto e cronologia."
+    },
+    {
+      "anchor": "F17 e D03 verify",
+      "decision": "approve",
+      "reason": "As duas extensões apontam precisamente ao novo risco de relato retrospectivo e à rastreabilidade das perguntas. IDs, condições de aplicação e exigências de prova anteriores são preservados."
+    }
+  ],
+  "forward_tests": [
+    {
+      "case": "Trocar silenciosamente RQ histórica sobre NLP por pergunta que abrange novas tarefas sem campos correspondentes.",
+      "expected": "reject",
+      "observed": "reject",
+      "witness": "Primeira linha rejeita mudança de tarefa/população/saída/informação e alcance sem dados. Segunda rejeita reescrita silenciosa."
+    },
+    {
+      "case": "Manter RQ histórica abreviada e esclarecer métodos lexicais via subquestões, critérios e campos já usados.",
+      "expected": "accept_if_supported",
+      "observed": "accept_if_supported",
+      "witness": "Parágrafo após tabela permite explicitamente esclarecer o sentido operacional já sustentado; exige confronto localizado."
+    },
+    {
+      "case": "Arquivo chama-se PILOTO, mas execução tem etapas finais documentadas e snowballing não concluído.",
+      "expected": "report_per_stage",
+      "observed": "report_per_stage",
+      "witness": "Preservação da história rejeita ambas as inferências globais: nome de arquivo determina piloto; síntese determina conclusão de todas etapas."
+    },
+    {
+      "case": "Subseção de objetivos afirma objetivo de incluir 117 relatórios.",
+      "expected": "reject_as_objective",
+      "observed": "reject_as_objective",
+      "witness": "Função de cada bloco rejeita número de inclusões como objetivo, permitindo relatá-lo na seleção/síntese."
+    },
+    {
+      "case": "Tabela PICOC assume que P da consulta é População e métricas extraídas são requisito de recuperação.",
+      "expected": "reject",
+      "observed": "reject",
+      "witness": "Conceito e implementação nomeia os dois erros e exige correspondência efetiva com blocos."
+    },
+    {
+      "case": "Protocolo preservado em caminho local é declarado publicamente disponível e reprodutível.",
+      "expected": "reject",
+      "observed": "reject",
+      "witness": "Preservação e acesso afirma que caminho local só dá rastreabilidade local e rejeita reprodução demonstrada por arquivo/link."
+    },
+    {
+      "case": "Artigo primário sem PICOC ou busca sistemática revisa redação de método executado.",
+      "expected": "apply_only_material_tests",
+      "observed": "apply_only_material_tests",
+      "witness": "Roteamento aplica ao relato executado; testes de conceito/blocos são condicionados aos objetos presentes. Não exige introduzir PICOC nem criar busca."
+    }
+  ],
+  "duplication_review": {
+    "decision": "acceptable_local_specialization",
+    "reason": "Há sobreposição de princípio com F17/G02/D05 e evidências metodológicas anteriores, mas a nova referência fornece testes específicos de execução passada, deslocamento e acesso que não estavam operacionalizados juntos. Uma linha de roteamento e duas extensões verify mantêm descoberta barata; não duplica catálogo ou auditor."
+  },
+  "limitations": [
+    "Forward-tests são aplicações semânticas a casos sintéticos, não prova de comportamento futuro infalível.",
+    "Não foram editados arquivos da skill, capítulo ou protocolo. Validação estrutural e regressão técnica cabem ao coordenador."
+  ]
+}

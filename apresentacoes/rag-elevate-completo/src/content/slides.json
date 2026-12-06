@@ -1,0 +1,1264 @@
+[
+  {
+    "id": 1,
+    "module": 0,
+    "kind": "cover",
+    "section": "",
+    "title": "Retrieval-Augmented Generation",
+    "lead": "RAG, da preparação dos dados à recuperação de evidências",
+    "notes": "Apresente a aula do Elevate e explique que a turma vai acompanhar um assistente para documentação técnica, da motivação às estratégias de recuperação."
+  },
+  {
+    "id": 2,
+    "module": 0,
+    "kind": "profile",
+    "section": "",
+    "title": "Renato Ramos",
+    "lead": "Pesquisador de Inteligência Artificial",
+    "notes": "Apresente sua formação na UFSC, sua atuação em PLN e LLMs e sua participação no grupo de IA da Tech Leads Club. O LinkedIn está disponível na tela."
+  },
+  {
+    "id": 3,
+    "module": 0,
+    "kind": "agenda",
+    "section": "",
+    "title": "O percurso da aula",
+    "lead": "Quatro módulos · 80 minutos previstos",
+    "notes": "Mostre o mapa da aula e a distribuição de tempo do material. Abra G se precisar saltar para a capa de um módulo."
+  },
+  {
+    "id": 4,
+    "module": 1,
+    "kind": "divider",
+    "section": "",
+    "title": "Limitações e desafios dos LLMs",
+    "lead": "Como responder sobre conhecimento que está fora do modelo?",
+    "notes": "Abra com o problema do assistente para documentação interna. A definição de RAG vem no próximo módulo."
+  },
+  {
+    "id": 5,
+    "module": 1,
+    "kind": "question",
+    "section": "1.1",
+    "title": "O assistente da documentação interna",
+    "lead": "“Qual é a configuração de timeout e retry do Payment Service?”",
+    "items": [
+      [
+        "Demanda",
+        "Responder sobre APIs, regras de negócio, manuais e decisões de arquitetura."
+      ],
+      [
+        "Acervo",
+        "O conhecimento está em repositórios e sistemas diferentes."
+      ]
+    ],
+    "takeaway": "O que o modelo tem em mãos para responder a essa pergunta?",
+    "notes": "Peça que a turma diga quais fontes consultaria antes de responder. Payment Service é um microsserviço fictício usado ao longo da aula."
+  },
+  {
+    "id": 6,
+    "module": 1,
+    "kind": "flow",
+    "section": "1.2.1",
+    "title": "Como um LLM aprende padrões",
+    "lead": "No pré-treinamento autorregressivo, o modelo aprende a prever o próximo token.",
+    "items": [
+      [
+        "Corpus",
+        "A entrada é dividida em tokens.",
+        "file"
+      ],
+      [
+        "Predição",
+        "O modelo estima a distribuição do próximo token.",
+        "message"
+      ],
+      [
+        "Erro de previsão",
+        "A função de perda compara a previsão com o token observado.",
+        "chart"
+      ],
+      [
+        "Ajuste de pesos",
+        "A otimização ajusta os parâmetros para reduzir a perda.",
+        "layers"
+      ]
+    ],
+    "takeaway": "O aprendizado se distribui pelos parâmetros.",
+    "notes": "Use um prefixo curto de frase. Explique a diferença entre ajustar os pesos no treinamento e gerar tokens a partir de pesos já treinados durante a inferência."
+  },
+  {
+    "id": 7,
+    "module": 1,
+    "kind": "table",
+    "section": "1.2.2–1.2.3",
+    "title": "Parâmetros e registros são coisas diferentes",
+    "lead": "Cada sistema oferece uma maneira de acessar informação.",
+    "items": [
+      [
+        "Aspecto",
+        "LLM",
+        "Banco de dados"
+      ],
+      [
+        "Representação",
+        "Padrões distribuídos nos pesos",
+        "Campos e registros explícitos"
+      ],
+      [
+        "Operação",
+        "Geração de texto condicionada à entrada",
+        "Consulta aos dados armazenados"
+      ],
+      [
+        "Atualização",
+        "Intervenção nos parâmetros",
+        "Operação sobre os registros"
+      ],
+      [
+        "Rastreabilidade",
+        "A origem de uma afirmação pode ser difícil de identificar",
+        "A consulta pode apontar para o registro de origem"
+      ]
+    ],
+    "notes": "A comparação é conceitual. O modelo pode memorizar fatos e produzir sequências observadas, mas seus parâmetros não oferecem uma interface de consulta por registro."
+  },
+  {
+    "id": 8,
+    "module": 1,
+    "kind": "bands",
+    "section": "1.3",
+    "title": "De onde vêm as limitações?",
+    "lead": "O modelo pode produzir texto plausível mesmo sem evidência suficiente.",
+    "items": [
+      [
+        "Informação recente",
+        "Pode ter surgido depois da coleta dos dados de treinamento."
+      ],
+      [
+        "Informação privada",
+        "Pode nunca ter sido disponibilizada ao modelo."
+      ],
+      [
+        "Alucinação",
+        "A saída pode afirmar algo incorreto ou sem apoio no material fornecido."
+      ]
+    ],
+    "takeaway": "Confiança na redação e veracidade da afirmação são propriedades distintas.",
+    "notes": "Diferencie um dado ausente de uma resposta incorreta. Peça um caso de cada categoria. O limite temporal depende da versão, do treinamento e das fontes acessíveis durante a execução."
+  },
+  {
+    "id": 9,
+    "module": 1,
+    "kind": "compare",
+    "section": "1.4.1–1.4.2",
+    "title": "Contexto disponibiliza conhecimento na inferência",
+    "lead": "A pergunta pode vir acompanhada de instruções, histórico e trechos de referência.",
+    "items": [
+      [
+        "Paramétrico",
+        "Padrões codificados nos pesos do modelo.",
+        "layers"
+      ],
+      [
+        "Não paramétrico",
+        "Informação consultável fora dos pesos, como documentos e registros.",
+        "database"
+      ]
+    ],
+    "takeaway": "Acrescentar um trecho ao prompt muda a entrada da execução. Os pesos permanecem os mesmos.",
+    "notes": "Mostre que um documento pode ser atualizado na fonte sem retreinar o modelo. Para influenciar a próxima resposta, a versão correta precisa chegar ao contexto."
+  },
+  {
+    "id": 10,
+    "module": 1,
+    "kind": "grounding",
+    "section": "1.4.3–1.4.4",
+    "title": "A mesma pergunta, com e sem evidência",
+    "lead": "“Qual é a configuração de timeout e retry do Payment Service?”",
+    "notes": "Alterne os estados. Sem documento, a resposta ilustrativa inventa timeout e backoff. Com a documentação fictícia v2.1, a resposta usa 5 segundos de timeout, até 3 tentativas em falhas transitórias, intervalo de 2 segundos e a exceção de estorno. Grounding é fundamentar a resposta na evidência. Contexto incorreto ou mal utilizado ainda pode levar a erros."
+  },
+  {
+    "id": 11,
+    "module": 1,
+    "kind": "bars",
+    "section": "1.5.1",
+    "title": "O orçamento da janela de contexto",
+    "lead": "A entrada e a geração disputam o orçamento, conforme os limites do modelo.",
+    "items": [
+      [
+        "Base corporativa hipotética",
+        "1000000"
+      ],
+      [
+        "Janela hipotética de 128K",
+        "128000"
+      ],
+      [
+        "Janela hipotética de 32K",
+        "32000"
+      ]
+    ],
+    "takeaway": "Tokens são unidades do tokenizador. Instruções, histórico, documentos, pergunta e geração entram no planejamento do orçamento.",
+    "notes": "Use o exemplo de um milhão de tokens do material. A escala é linear e as capacidades são hipotéticas. A divisão exata em tokens depende do tokenizador."
+  },
+  {
+    "id": 12,
+    "module": 1,
+    "kind": "cost",
+    "section": "1.5.2",
+    "title": "O custo de enviar contexto a cada consulta",
+    "lead": "Estimativa de entrada documental para 30 dias",
+    "notes": "Comece com 110 mil contra 2 mil tokens de documentos por consulta, 1.000 consultas por dia e US$ 2 por milhão. Resultado de US$ 6.600 contra US$ 120. O preço é hipotético e considera que as entradas cabem no limite. O custo total da aplicação inclui outros componentes."
+  },
+  {
+    "id": 13,
+    "module": 1,
+    "kind": "flow",
+    "section": "1.5.3",
+    "title": "O contexto afeta o tempo de resposta",
+    "lead": "A inferência autorregressiva pode ser analisada em duas etapas.",
+    "items": [
+      [
+        "Prefill",
+        "Processa os tokens da entrada.",
+        "file"
+      ],
+      [
+        "Primeiro token",
+        "Tempo até iniciar a resposta percebida pelo usuário.",
+        "clock"
+      ],
+      [
+        "Decoding",
+        "Gera os tokens seguintes de forma autorregressiva.",
+        "message"
+      ]
+    ],
+    "takeaway": "Entradas maiores podem elevar o custo do prefill. O efeito depende do modelo, do hardware e do cache.",
+    "notes": "Diferencie tempo até o primeiro token e tempo total. Na aplicação completa, o tempo de recuperação também entra na latência fim a fim."
+  },
+  {
+    "id": 14,
+    "module": 1,
+    "kind": "position",
+    "section": "1.5.4–1.5.6",
+    "title": "A posição da evidência também importa",
+    "lead": "Mais conteúdo pode adicionar ruído, versões conflitantes e redundância.",
+    "takeaway": "Nas tarefas avaliadas por Liu et al., a evidência no meio do contexto frequentemente foi menos bem aproveitada.",
+    "reference": {
+      "label": "Liu et al. (2024)",
+      "url": "https://aclanthology.org/2024.tacl-1.9/"
+    },
+    "notes": "Explique que o desenho representa posições possíveis da mesma evidência. Ele não é um gráfico de desempenho nem implica que todos os modelos falhem do mesmo modo. Janela maior amplia a capacidade, mas não garante uso uniforme nem elimina custo, latência e ruído."
+  },
+  {
+    "id": 15,
+    "module": 1,
+    "kind": "flow",
+    "section": "1.6",
+    "title": "Da base inteira aos trechos úteis",
+    "lead": "Uma pergunta normalmente precisa de uma parte específica do acervo.",
+    "items": [
+      [
+        "Acervo",
+        "Documentos, APIs, manuais e histórico.",
+        "database"
+      ],
+      [
+        "Seleção",
+        "Encontrar trechos pertinentes à pergunta.",
+        "search"
+      ],
+      [
+        "Contexto",
+        "Fornecer as evidências úteis na entrada.",
+        "file"
+      ]
+    ],
+    "takeaway": "Próximo módulo · como recuperar e usar esses trechos na geração.",
+    "notes": "Recapitule a origem dos limites do modelo e por que copiar toda a base para o prompt não é a estratégia central. Deixe a turma formular o papel da seleção antes de nomear RAG."
+  },
+  {
+    "id": 16,
+    "module": 2,
+    "kind": "divider",
+    "section": "",
+    "title": "Introdução ao RAG e arquitetura",
+    "lead": "Como a evidência chega ao modelo no momento da pergunta?",
+    "notes": "Conecte a necessidade de seleção ao padrão arquitetural. O tempo indicado é o previsto no material."
+  },
+  {
+    "id": 17,
+    "module": 2,
+    "kind": "flow",
+    "section": "2.1",
+    "title": "O que é RAG?",
+    "lead": "Geração Aumentada por Recuperação combina busca externa e geração durante a inferência.",
+    "items": [
+      [
+        "Pergunta",
+        "O que o usuário quer saber.",
+        "message"
+      ],
+      [
+        "Busca",
+        "Consulta a uma fonte de conhecimento.",
+        "search"
+      ],
+      [
+        "Evidências",
+        "Trechos usados para compor a entrada do gerador.",
+        "file"
+      ],
+      [
+        "Resposta",
+        "Texto gerado a partir da pergunta e das evidências.",
+        "check"
+      ]
+    ],
+    "takeaway": "O trabalho de Lewis et al. combina memória paramétrica e não paramétrica. O fluxo acima ilustra uma aplicação convencional.",
+    "reference": {
+      "label": "Lewis et al. (2020)",
+      "url": "https://arxiv.org/abs/2005.11401"
+    },
+    "notes": "Diferencie o artigo original, com memória densa e formulações próprias, da arquitetura contemporânea apresentada para a aula. RAG não implica fine-tuning, acesso à web nem uso obrigatório de banco vetorial."
+  },
+  {
+    "id": 18,
+    "module": 2,
+    "kind": "flow",
+    "section": "2.2.1–2.2.3",
+    "title": "Retrieval, Augmentation e Generation",
+    "lead": "Cada etapa muda a representação que segue para a próxima.",
+    "items": [
+      [
+        "Retrieval",
+        "Consulta → trechos candidatos.",
+        "search"
+      ],
+      [
+        "Augmentation",
+        "Pergunta + instruções + trechos → entrada do modelo.",
+        "layers"
+      ],
+      [
+        "Generation",
+        "Entrada → resposta apoiada nas evidências disponíveis.",
+        "message"
+      ]
+    ],
+    "takeaway": "Se faltar evidência, a aplicação pode instruir o modelo a indicar a insuficiência.",
+    "notes": "Use a pergunta sobre retry. D1 informa o limite de tentativas, D2 o intervalo e D3 a exceção de estorno no corpus do módulo 4. Em augmentação, organize e atribua os trechos. Em geração, peça que a resposta explicite os limites do material."
+  },
+  {
+    "id": 19,
+    "module": 2,
+    "kind": "compare",
+    "section": "2.2.4",
+    "title": "Busca tradicional e uma aplicação RAG",
+    "lead": "A recuperação pode estar presente nas duas abordagens.",
+    "items": [
+      [
+        "Busca tradicional",
+        "Entrega uma lista de resultados. O usuário consulta e sintetiza o material.",
+        "search"
+      ],
+      [
+        "RAG",
+        "Usa resultados como contexto e entrega uma resposta gerada, com referências se a aplicação as preservar.",
+        "message"
+      ]
+    ],
+    "takeaway": "A geração acrescenta síntese. Relevância da busca e fidelidade da resposta são problemas distintos.",
+    "notes": "No cenário tradicional, a turma lê três entradas da documentação. Em RAG, a aplicação tenta reuni-las numa resposta. Uma síntese fluente não compensa uma fonte ausente ou incorreta."
+  },
+  {
+    "id": 20,
+    "module": 2,
+    "kind": "architecture",
+    "section": "2.3.1–2.3.3",
+    "title": "Dois pipelines, um índice",
+    "lead": "A indexação prepara o acervo. O pipeline de consulta busca e usa as evidências em tempo de execução.",
+    "notes": "Percorra as duas faixas. No desenho denso, o embedding da pergunta e o dos chunks precisam ser comparáveis. A comunicação entre pipelines acontece pelo índice e pelos vínculos para texto e metadados. Índices lexicais ou híbridos podem substituir ou complementar a recuperação densa."
+  },
+  {
+    "id": 21,
+    "module": 2,
+    "kind": "compare",
+    "section": "2.3.5–2.3.7",
+    "title": "O que muda quando o documento muda?",
+    "lead": "Atualização do acervo e atendimento da consulta têm responsabilidades próprias.",
+    "items": [
+      [
+        "Indexação",
+        "Detectar a nova fonte, extrair, dividir e atualizar as entradas consultáveis.",
+        "database"
+      ],
+      [
+        "Consulta",
+        "Recuperar a versão adequada, montar o prompt e devolver a resposta.",
+        "search"
+      ]
+    ],
+    "takeaway": "Falhas podem surgir no parsing, nos recortes, na recuperação, na montagem do contexto ou na geração.",
+    "notes": "Use a mudança de 5 tentativas na v1.0 para 3 na v2.1. Publicar o documento por si só não atualiza o índice. Se as duas versões coexistirem, filtros e metadados podem controlar a política de seleção."
+  },
+  {
+    "id": 22,
+    "module": 2,
+    "kind": "query",
+    "section": "2.3.4–2.3.5",
+    "title": "A consulta passo a passo",
+    "lead": "“Qual é a política de retry do Payment Service?”",
+    "notes": "Avance os passos e peça que a turma identifique os dados que entram e saem de cada etapa. O painel usa o texto e as evidências fictícias do curso. Não chama um LLM nem um motor de busca."
+  },
+  {
+    "kind": "code",
+    "title": "O RAG convencional em pseudocódigo",
+    "module": 2,
+    "section": "2.3.5",
+    "lead": "A aplicação organiza as etapas e conserva as referências.",
+    "items": [
+      [
+        "def responder(pergunta):",
+        "    trechos = recuperador.buscar(pergunta)",
+        "    contexto = montar_contexto(trechos)",
+        "    entrada = montar_prompt(pergunta, contexto)",
+        "    resposta = modelo.gerar(entrada)",
+        "    return resposta, fontes(trechos)"
+      ]
+    ],
+    "notes": "Leia a função de cima a baixo. buscar retorna candidatos, montar_contexto organiza conteúdo e metadados, e gerar retorna a resposta. Os trechos listados como fontes são os recuperados, não uma garantia de que cada frase esteja apoiada. Explique que os nomes são pseudocódigo e não pertencem a uma API particular.",
+    "takeaway": "Preservar os IDs dos trechos permite à aplicação apontar a origem da evidência.",
+    "id": 23
+  },
+  {
+    "id": 24,
+    "module": 2,
+    "kind": "table",
+    "section": "2.4",
+    "title": "RAG, fine-tuning e long context",
+    "lead": "As três abordagens atuam em pontos diferentes da aplicação.",
+    "items": [
+      [
+        "Abordagem",
+        "O que modifica",
+        "Quando considerar"
+      ],
+      [
+        "Fine-tuning",
+        "Os parâmetros ajustados no treinamento",
+        "Formato, comportamento ou tarefa recorrente"
+      ],
+      [
+        "Long context",
+        "A quantidade de material inserida na entrada",
+        "Conjunto de documentos conhecido e que cabe no orçamento"
+      ],
+      [
+        "RAG",
+        "A seleção de conhecimento externo por consulta",
+        "Acervo grande, especializado ou atualizado com frequência"
+      ]
+    ],
+    "takeaway": "As abordagens podem ser combinadas. Cada uma preserva seus próprios custos e limites.",
+    "notes": "Fine-tuning pode adaptar o comportamento, mas não substitui um mecanismo de atualização de fatos. Uma janela longa pode receber resultados recuperados. RAG pode usar um modelo ajustado para formato ou estilo."
+  },
+  {
+    "id": 25,
+    "module": 2,
+    "kind": "bands",
+    "section": "2.5",
+    "title": "Quando vale recuperar documentos?",
+    "lead": "Escolha a operação que resolve a necessidade da consulta.",
+    "items": [
+      [
+        "Cálculo determinístico",
+        "Use código para uma regra de cálculo, como juros definidos por fórmula."
+      ],
+      [
+        "Dado estruturado atualizado",
+        "Consulte o sistema de origem, por exemplo SQL ou API para o saldo atual."
+      ],
+      [
+        "Evidência textual em acervo",
+        "Considere RAG para explicar como uma política é descrita em vários documentos."
+      ]
+    ],
+    "takeaway": "Exercício · Qual abordagem você escolheria para valores exatos, estilo de resposta e políticas internas?",
+    "notes": "Peça justificativas pelo mecanismo. Respostas esperadas incluem consulta estruturada para o valor, fine-tuning quando o objetivo for adaptar comportamento de forma recorrente e recuperação de evidência para um acervo textual grande e mutável. Uma aplicação real pode orquestrar as três operações."
+  },
+  {
+    "id": 26,
+    "module": 2,
+    "kind": "bands",
+    "section": "2.6",
+    "title": "Onde a arquitetura ajuda",
+    "lead": "Em cada caso, a recuperação traz a fonte específica da pergunta.",
+    "items": [
+      [
+        "Documentação de engenharia",
+        "Manuais de API, ADRs, runbooks e procedimentos de operação."
+      ],
+      [
+        "Suporte e onboarding",
+        "Artigos de ajuda, políticas, guias e documentação de produto."
+      ],
+      [
+        "Normas e processos internos",
+        "Consulte as fontes autorizadas e preserve versão e procedência."
+      ]
+    ],
+    "takeaway": "Próximo módulo · preparar as fontes para que a busca encontre a unidade certa.",
+    "notes": "Escolha um caso da turma. Pergunte quais documentos precisariam entrar na base e qual unidade teria evidência suficiente sem trazer o acervo inteiro."
+  },
+  {
+    "id": 27,
+    "module": 3,
+    "kind": "divider",
+    "section": "",
+    "title": "Preparação e indexação dos dados",
+    "lead": "Como transformar documentos em evidências recuperáveis?",
+    "notes": "Retome a faixa de indexação do módulo anterior. O trabalho aqui é preparar unidades recuperáveis, com origem e conteúdo preservados."
+  },
+  {
+    "id": 28,
+    "module": 3,
+    "kind": "flow",
+    "section": "3.1",
+    "title": "O pipeline de indexação",
+    "lead": "Do documento original até uma representação adequada à busca.",
+    "items": [
+      [
+        "Ingestão",
+        "Obter a fonte e sua identificação.",
+        "database"
+      ],
+      [
+        "Parsing",
+        "Extrair texto, estrutura e metadados.",
+        "file"
+      ],
+      [
+        "Chunking",
+        "Criar unidades recuperáveis.",
+        "layers"
+      ],
+      [
+        "Embeddings",
+        "Representar cada unidade no caso da busca densa.",
+        "chart"
+      ],
+      [
+        "Índice",
+        "Guardar a representação ligada ao texto e aos metadados.",
+        "search"
+      ]
+    ],
+    "takeaway": "O texto continua necessário para compor o contexto.",
+    "notes": "Mostre que o índice pode conter o texto ou uma referência para recuperá-lo. Um índice lexical pode usar termos em vez de embeddings. Os próximos slides abrem os pontos onde erros de preparação surgem."
+  },
+  {
+    "id": 29,
+    "module": 3,
+    "kind": "bands",
+    "section": "3.2.1–3.2.3",
+    "title": "A qualidade começa na ingestão",
+    "lead": "As fontes têm estrutura e autoridades diferentes.",
+    "items": [
+      [
+        "Fontes",
+        "Markdown, páginas, PDFs, wikis, repositórios, APIs e registros estruturados."
+      ],
+      [
+        "Parsing",
+        "Preserve a hierarquia, os pares chave–valor, tabelas e blocos de código relevantes."
+      ],
+      [
+        "Limpeza",
+        "Remova ruído como cabeçalhos repetidos, preservando números, unidades e identificadores."
+      ]
+    ],
+    "takeaway": "Antes de indexar, compare a extração com a fonte.",
+    "notes": "Explique que PDF pode exigir OCR ou reconstrução de layout. Remover tudo o que parece formatação pode apagar relações. No próximo exemplo a ordem da extração muda o significado disponível."
+  },
+  {
+    "id": 30,
+    "module": 3,
+    "kind": "compare",
+    "section": "3.2.2",
+    "title": "Parsing precisa preservar relações",
+    "lead": "Tabela fictícia de configurações do Payment Service.",
+    "items": [
+      [
+        "Extração achatada",
+        "Timeout, Retry, Intervalo, 5 segundos, 3 tentativas, 2 segundos.",
+        "file"
+      ],
+      [
+        "Extração estruturada",
+        "Timeout = 5 segundos. Retry = até 3 tentativas. Intervalo = 2 segundos.",
+        "check"
+      ]
+    ],
+    "takeaway": "Cada valor deve permanecer associado ao seu parâmetro.",
+    "notes": "Mostre como uma tabela mal linearizada deixa de explicitar os pares. O problema surge antes do embedding e pode levar a trechos irrecuperáveis ou a uma interpretação incorreta."
+  },
+  {
+    "id": 31,
+    "module": 3,
+    "kind": "table",
+    "section": "3.2.4",
+    "title": "Metadados preservam versão e origem",
+    "lead": "Trechos parecidos podem descrever regras diferentes.",
+    "items": [
+      [
+        "Campo",
+        "Documento A",
+        "Documento B"
+      ],
+      [
+        "Serviço",
+        "Payment Service",
+        "Payment Service"
+      ],
+      [
+        "Versão e status",
+        "1.0 · descontinuada",
+        "2.1 · ativa"
+      ],
+      [
+        "Configuração ilustrativa",
+        "Timeout de 30 segundos",
+        "Timeout de 5 segundos"
+      ]
+    ],
+    "takeaway": "Identidade, origem, seção, data e versão ajudam no rastreamento e na seleção.",
+    "notes": "Use o contraste de timeout do módulo 3. Os valores de retry aparecem em outro exemplo. Metadados precisam ser corretos e acompanhar cada chunk. Políticas de acesso são uma responsabilidade da aplicação e da fonte."
+  },
+  {
+    "id": 32,
+    "module": 3,
+    "kind": "compare",
+    "section": "3.3.1–3.3.3",
+    "title": "Chunking dá granularidade à busca",
+    "lead": "Um chunk é uma unidade textual preparada para ser recuperada.",
+    "items": [
+      [
+        "Documento inteiro",
+        "Pode reunir timeout, retry, estorno e tópicos irrelevantes à mesma pergunta.",
+        "file"
+      ],
+      [
+        "Fragmento isolado",
+        "Pode conter “não possui retry automático” sem dizer que a exceção é de estorno.",
+        "scissors"
+      ]
+    ],
+    "takeaway": "Preserve evidência e referente na mesma unidade sempre que possível.",
+    "notes": "Mostre o problema da fragmentação. Dois trechos que contêm partes diferentes da regra só são suficientes se o mecanismo recuperar e reunir o que falta. Cabeçalhos ou marcadores de seção podem preservar o referente."
+  },
+  {
+    "id": 33,
+    "module": 3,
+    "kind": "flow",
+    "section": "3.3.4–3.3.5",
+    "title": "Tamanho fixo e sobreposição",
+    "lead": "Uma janela contém até size unidades. O avanço é size − overlap.",
+    "items": [
+      [
+        "Chunk 1",
+        "O Payment Service possui timeout de 5 segundos. Em caso",
+        "file"
+      ],
+      [
+        "Chunk 2",
+        "Em caso de falha transitória, permite até 3 tentativas. O",
+        "file"
+      ],
+      [
+        "Chunk 3",
+        "tentativas. O intervalo entre tentativas é de 2 segundos.",
+        "file"
+      ]
+    ],
+    "takeaway": "Exemplo por palavras · tamanho 10, overlap 2. A repetição preserva parte da fronteira e aumenta redundância.",
+    "notes": "A faixa ilustra os três primeiros recortes com avanço de oito palavras. O recorte final termina ao atingir o fim do documento. Em produção, unidades podem ser tokens medidos com o tokenizador apropriado. Mostre como uma frase ainda pode ser interrompida."
+  },
+  {
+    "id": 34,
+    "module": 3,
+    "kind": "chunk",
+    "section": "3.3.5",
+    "title": "Laboratório de chunking",
+    "lead": "Altere o tamanho e a sobreposição no mesmo documento.",
+    "notes": "Experimente 12 palavras com overlap de 3, depois diminua tamanho e aumente overlap. Compare o número de trechos e o volume total de palavras indexadas. A demonstração separa por espaços, não por um tokenizador de modelo."
+  },
+  {
+    "id": 35,
+    "module": 3,
+    "kind": "table",
+    "section": "3.3.6–3.3.9",
+    "title": "Três estratégias de chunking",
+    "lead": "A unidade deve combinar com estrutura, tipo de pergunta e orçamento.",
+    "items": [
+      [
+        "Estratégia",
+        "Onde divide",
+        "Consequência"
+      ],
+      [
+        "Fixed-size",
+        "Comprimento definido",
+        "Fácil de controlar, pode cortar frases e seções"
+      ],
+      [
+        "Recursiva",
+        "Prioriza separadores, descendo a unidades menores quando necessário",
+        "Aproveita estrutura e ainda opera com limite"
+      ],
+      [
+        "Semântica",
+        "Usa similaridade entre unidades vizinhas para identificar mudanças de assunto",
+        "Pode respeitar tópicos, adiciona cálculo e sensibilidade ao limiar"
+      ]
+    ],
+    "takeaway": "Chunks menores tendem a ter foco. Chunks maiores preservam mais contexto e podem trazer ruído.",
+    "notes": "Use as seções Timeout, Retry e Circuit Breaker para mostrar o splitter recursivo. Explique que semantic chunking pode representar sentenças em vetores e separar depois de uma queda de similaridade. Compare combinações com consultas reais da base antes de escolher."
+  },
+  {
+    "id": 36,
+    "module": 3,
+    "kind": "flow",
+    "section": "3.4.1–3.4.3",
+    "title": "De texto a embedding",
+    "lead": "Um embedding é um vetor produzido pelo modelo para representar uma unidade de texto.",
+    "items": [
+      [
+        "Texto",
+        "“Quantas vezes um pagamento pode ser repetido?”",
+        "file"
+      ],
+      [
+        "Tokenização",
+        "Transforma o texto em unidades e identificadores de entrada.",
+        "scissors"
+      ],
+      [
+        "Modelo de embeddings",
+        "Transforma a sequência em um vetor denso.",
+        "layers"
+      ],
+      [
+        "Comparação",
+        "Mede proximidade com vetores dos chunks.",
+        "chart"
+      ]
+    ],
+    "takeaway": "IDs de tokens e coordenadas de embeddings têm papéis diferentes.",
+    "notes": "A pergunta usa “repetido” e a resposta usa “tentativas”. Um modelo de embeddings pode aproximar os significados. Não apresente a proximidade como garantida. Os IDs do tokenizador não servem como medida de similaridade semântica."
+  },
+  {
+    "id": 37,
+    "module": 3,
+    "kind": "bands",
+    "section": "3.4.4–3.4.8",
+    "title": "O que torna os vetores comparáveis?",
+    "lead": "Use representações produzidas em espaços compatíveis para consultas e documentos.",
+    "items": [
+      [
+        "Aprendizado",
+        "Em treinamento contrastivo, pares positivos tendem a se aproximar e negativos a se separar no espaço."
+      ],
+      [
+        "Papéis",
+        "O modelo de embeddings produz vetores. O gerador produz tokens de saída."
+      ],
+      [
+        "Compatibilidade",
+        "Mesma dimensão é insuficiente. Siga a convenção do modelo para consultas e documentos."
+      ]
+    ],
+    "takeaway": "Consulte no mesmo espaço em que o acervo foi representado, inclusive se houver encoders distintos treinados em conjunto.",
+    "notes": "Fale de pares pergunta–passagem como exemplo de treinamento, sem afirmar que todo modelo usa a mesma técnica. Explique por que trocar o modelo pode exigir recalcular as representações do acervo.",
+    "reference": {
+      "label": "Wang et al. · E5 multilíngue",
+      "url": "https://arxiv.org/abs/2402.05672"
+    }
+  },
+  {
+    "id": 38,
+    "module": 3,
+    "kind": "table",
+    "section": "3.4.6 e 3.4.9",
+    "title": "Dimensão, custo e escolha do modelo",
+    "lead": "Estimativa de armazenamento bruto em float32.",
+    "items": [
+      [
+        "Quantidade",
+        "Cálculo",
+        "Total"
+      ],
+      [
+        "Um vetor",
+        "1.536 componentes × 4 bytes",
+        "6 KiB"
+      ],
+      [
+        "Um milhão de vetores",
+        "1.000.000 × 1.536 × 4 bytes",
+        "6,144 GB"
+      ]
+    ],
+    "takeaway": "A conta cobre os componentes dos vetores. Textos, índices, metadados, réplicas e compressão alteram o total.",
+    "notes": "Diferencie GB decimal de KiB binário. Não use dimensão como proxy garantido de qualidade. Avalie idioma, domínio, latência, custo, tamanho de entrada e desempenho na tarefa de recuperação."
+  },
+  {
+    "id": 39,
+    "module": 3,
+    "kind": "table",
+    "section": "3.5.1–3.5.3",
+    "title": "Três medidas para comparar vetores",
+    "lead": "A direção e a magnitude podem afetar o resultado de formas distintas.",
+    "items": [
+      [
+        "Métrica",
+        "Definição",
+        "Ordenação"
+      ],
+      [
+        "Cosseno",
+        "(A · B) / (‖A‖ ‖B‖), para vetores não nulos",
+        "Maior similaridade"
+      ],
+      [
+        "Euclidiana",
+        "‖A − B‖₂",
+        "Menor distância"
+      ],
+      [
+        "Produto escalar",
+        "Soma dos produtos das coordenadas correspondentes",
+        "Maior produto na busca por similaridade"
+      ]
+    ],
+    "takeaway": "Com ambos os vetores unitários, produto escalar = cosseno e distância² = 2 − 2 × cosseno.",
+    "reference": {
+      "label": "Sentence Transformers · Similaridade textual",
+      "url": "https://www.sbert.net/docs/sentence_transformer/usage/semantic_textual_similarity.html"
+    },
+    "notes": "Mostre que cosseno depende do ângulo, produto escalar também depende das normas, e a distância mede separação absoluta. A igualdade e a ordenação equivalente valem nas condições de normalização indicadas."
+  },
+  {
+    "id": 40,
+    "module": 3,
+    "kind": "vector",
+    "section": "3.5.4–3.5.5",
+    "title": "Laboratório de similaridade",
+    "lead": "Mude o ângulo e os comprimentos dos vetores.",
+    "notes": "Comece em 35 graus com normas 1. O cosseno e o produto são aproximadamente 0,819 e a distância 0,601. Fixe 60 graus e altere as magnitudes. Normalize os dois e faça a turma prever o resultado antes de olhar os números."
+  },
+  {
+    "id": 41,
+    "module": 3,
+    "kind": "flow",
+    "section": "3.5.6–3.6",
+    "title": "Do vetor até o texto recuperado",
+    "lead": "“Quantas vezes um pagamento pode ser repetido?”",
+    "items": [
+      [
+        "Codificar",
+        "A pergunta recebe um vetor comparável aos dos chunks.",
+        "chart"
+      ],
+      [
+        "Buscar",
+        "O índice ranqueia candidatos pela medida escolhida.",
+        "search"
+      ],
+      [
+        "Resolver",
+        "O identificador do resultado dá acesso ao texto e aos metadados.",
+        "file"
+      ]
+    ],
+    "takeaway": "Para multilingual-e5-base, use query: e passage: conforme o contrato de recuperação do modelo.",
+    "reference": {
+      "label": "intfloat · multilingual-e5-base",
+      "url": "https://huggingface.co/intfloat/multilingual-e5-base"
+    },
+    "notes": "Destaque que o exemplo de scores do material é ilustrativo. Um teste real depende do modelo e de versões de bibliotecas. Para esta aula, o foco é a relação consulta, representação, ranking e evidência recuperada, sem aprofundar algoritmos ou fornecedores de índice."
+  },
+  {
+    "kind": "code",
+    "title": "Uma consulta vetorial em Python",
+    "module": 3,
+    "section": "3.5.6",
+    "lead": "Exemplo com multilingual-e5-base e vetores normalizados.",
+    "items": [
+      [
+        "from sentence_transformers import SentenceTransformer",
+        "modelo = SentenceTransformer(\"intfloat/multilingual-e5-base\")",
+        "pergunta = \"query: Quantas vezes um pagamento pode ser repetido?\"",
+        "trechos = [\"passage: São permitidas até 3 tentativas em caso de falha.\",",
+        "           \"passage: O intervalo entre tentativas é de 2 segundos.\"]",
+        "q = modelo.encode(pergunta, normalize_embeddings=True)",
+        "D = modelo.encode(trechos, normalize_embeddings=True)",
+        "ordem = (D @ q).argsort()[::-1]"
+      ]
+    ],
+    "notes": "Mostre os prefixos mesmo em português. Os embeddings normalizados permitem usar produto escalar como cosseno. O exemplo mostra o cálculo que produziria uma ordenação, sem estimar previamente os scores da execução. Em uma aplicação, os embeddings de D normalmente seriam preparados antes da consulta.",
+    "takeaway": "O exemplo ilustra o procedimento. Seu ranking depende da execução do modelo.",
+    "reference": {
+      "label": "intfloat · multilingual-e5-base",
+      "url": "https://huggingface.co/intfloat/multilingual-e5-base"
+    },
+    "id": 42
+  },
+  {
+    "id": 43,
+    "module": 3,
+    "kind": "exercise",
+    "section": "3 · revisão",
+    "title": "Cheque sua indexação",
+    "lead": "Discuta antes de abrir as notas.",
+    "items": [
+      [
+        "Granularidade",
+        "Por que dividir os documentos e quando a sobreposição ajuda?"
+      ],
+      [
+        "Vetores",
+        "Dois vetores não nulos, de mesma direção e comprimentos distintos, têm qual cosseno?"
+      ],
+      [
+        "Compatibilidade",
+        "O que falta verificar se os dois modelos têm a mesma dimensão?"
+      ]
+    ],
+    "notes": "Respostas: chunks permitem recuperar evidências com granularidade. Overlap repete parte da fronteira. Semantic chunking usa mudanças de significado. Vetores não nulos de mesma direção têm cosseno 1. Mesma dimensão não garante compatibilidade do espaço. Ponte: agora precisamos escolher como ranquear e selecionar os chunks."
+  },
+  {
+    "id": 44,
+    "module": 4,
+    "kind": "divider",
+    "section": "",
+    "title": "Estratégias de recuperação de informações",
+    "lead": "Como encontrar, ranquear e selecionar a evidência certa?",
+    "notes": "Retome o acervo de chunks e os atributos de versão. A recuperação seleciona o que pode chegar à geração."
+  },
+  {
+    "id": 45,
+    "module": 4,
+    "kind": "flow",
+    "section": "4.1.1",
+    "title": "Recuperar é localizar e ranquear",
+    "lead": "Information Retrieval encontra documentos ou trechos relevantes a uma necessidade de informação.",
+    "items": [
+      [
+        "Consulta",
+        "Pergunta, palavras-chave ou identificador técnico.",
+        "message"
+      ],
+      [
+        "Retriever",
+        "Gera candidatos, atribui scores e ordena.",
+        "search"
+      ],
+      [
+        "Seleção",
+        "Restringe o contexto a resultados úteis e elegíveis.",
+        "check"
+      ]
+    ],
+    "takeaway": "Relevância depende da pergunta. A saída aqui é uma lista de evidências.",
+    "notes": "Diferencie recuperação e geração. As próximas telas comparam técnicas sobre o mesmo acervo fictício, incluindo termos exatos e referências a versões antigas."
+  },
+  {
+    "id": 46,
+    "module": 4,
+    "kind": "corpus",
+    "section": "4.1.2",
+    "title": "O acervo fictício do Payment Service",
+    "lead": "Oito trechos para comparar as técnicas de recuperação.",
+    "notes": "D1 a D6 são da versão 2.1 do Payment Service. D7 representa a versão antiga 1.0 e D8 pertence ao Inventory Service. Reuse os IDs em todos os exemplos de recuperação."
+  },
+  {
+    "id": 47,
+    "module": 4,
+    "kind": "flow",
+    "section": "4.2.1–4.2.2",
+    "title": "Da palavra ao índice invertido",
+    "lead": "Busca lexical prioriza correspondências entre termos da consulta e do acervo.",
+    "items": [
+      [
+        "Consulta",
+        "Payment Service timeout",
+        "message"
+      ],
+      [
+        "Termos e listas",
+        "O índice mapeia termos para IDs dos documentos que os contêm.",
+        "database"
+      ],
+      [
+        "Candidatos",
+        "Compare os documentos encontrados e atribua scores.",
+        "search"
+      ]
+    ],
+    "takeaway": "No exemplo, timeout → D4, PAY-042 → D5 e PAY-043 → D6. A análise precisa preservar o identificador.",
+    "notes": "Diferencie conversão em termos, índice invertido e ranking. Um termo presente em muitos documentos tem baixo poder discriminativo. Tokenização, normalização e sinônimos dependem do analisador. Introduza TF e IDF no slide seguinte."
+  },
+  {
+    "id": 48,
+    "module": 4,
+    "kind": "bands",
+    "section": "4.2.3",
+    "title": "O que o BM25 recompensa?",
+    "lead": "Cada termo da consulta contribui para o score do documento.",
+    "items": [
+      [
+        "TF com saturação",
+        "Mais ocorrências ajudam com ganhos marginais decrescentes."
+      ],
+      [
+        "IDF",
+        "Termos menos frequentes na coleção costumam receber peso maior."
+      ],
+      [
+        "Comprimento",
+        "Normaliza a vantagem que documentos longos teriam por acumular ocorrências."
+      ]
+    ],
+    "takeaway": "BM25 é um score lexical de ranking. Não é probabilidade calibrada de relevância.",
+    "reference": {
+      "label": "Manning et al. · Introduction to Information Retrieval",
+      "url": "https://nlp.stanford.edu/IR-book/html/htmledition/okapi-bm25-a-non-binary-model-1.html"
+    },
+    "notes": "Use “Payment Service” como termos comuns e PAY-042 como código menos frequente. Apresente comprimento em tokens após análise. Explique que k₁ rege a saturação e b a intensidade da normalização."
+  },
+  {
+    "id": 49,
+    "module": 4,
+    "kind": "bmformula",
+    "section": "4.2.4",
+    "title": "Como o BM25 calcula um score",
+    "lead": "Uma formulação comum com IDF positiva",
+    "notes": "Para cada termo da consulta, calcule a frequência no documento, normalize pelo comprimento e multiplique pela raridade na coleção. Some as contribuições. k₁ controla a saturação, b controla a normalização. Com b igual a zero, comprimento não afeta o fator. Explique que motores podem adotar outras opções de IDF e análise.",
+    "reference": {
+      "label": "BM25Similarity · formulação de IDF",
+      "url": "https://lucene.apache.org/core/10_2_2/core/org/apache/lucene/search/similarities/BM25Similarity.html"
+    }
+  },
+  {
+    "id": 50,
+    "module": 4,
+    "kind": "bm25",
+    "section": "4.2.4–4.2.6",
+    "title": "Laboratório de BM25",
+    "lead": "Altere a consulta e os parâmetros sobre os oito trechos fictícios.",
+    "notes": "Experimente PAY-042 e depois “quantas vezes um pagamento pode ser repetido”. A implementação local usa uma análise simples que preserva o hífen de identificadores, IDF positiva e a fórmula da tela anterior. Trata termos repetidos da consulta uma vez. Não equipare o resultado dessa implementação didática ao ranking de um motor de produção."
+  },
+  {
+    "id": 51,
+    "module": 4,
+    "kind": "flow",
+    "section": "4.3.1–4.3.4",
+    "title": "Busca semântica com vetores densos",
+    "lead": "A consulta e os documentos são comparados no espaço de embeddings.",
+    "items": [
+      [
+        "Consulta",
+        "“Quantas vezes um pagamento pode ser repetido?”",
+        "message"
+      ],
+      [
+        "Embedding da consulta",
+        "Habita espaço compatível com o dos chunks.",
+        "layers"
+      ],
+      [
+        "Ranking",
+        "Ordena os candidatos pela medida de proximidade escolhida.",
+        "chart"
+      ],
+      [
+        "Trecho",
+        "“São permitidas até 3 tentativas em caso de falhas transitórias.”",
+        "file"
+      ]
+    ],
+    "takeaway": "A relação entre “repetido” e “tentativas” é o que queremos encontrar.",
+    "reference": {
+      "label": "Karpukhin et al. (2020)",
+      "url": "https://aclanthology.org/2020.emnlp-main.550/"
+    },
+    "notes": "O trecho mostrado é uma evidência plausível para a pergunta, não um resultado medido. Dense retrieval pode aproximar paráfrases, mas a proximidade depende de domínio, modelo e representação."
+  },
+  {
+    "id": 52,
+    "module": 4,
+    "kind": "compare",
+    "section": "4.2.6 e 4.3.5–4.3.6",
+    "title": "Busca lexical ou semântica?",
+    "lead": "A forma da consulta costuma indicar onde cada abordagem ajuda.",
+    "items": [
+      [
+        "PAY-042",
+        "A correspondência exata separa o código de PAY-043 quando o analisador conserva a diferença.",
+        "search"
+      ],
+      [
+        "“Repetir um pagamento”",
+        "Embeddings podem aproximar a pergunta do trecho sobre tentativas sem coincidência literal.",
+        "layers"
+      ]
+    ],
+    "takeaway": "Similaridade temática não garante a versão correta, a regra correta nem a distinção entre códigos.",
+    "notes": "Peça que a turma indique riscos de cada técnica. BM25 pode perder sinônimos e paráfrases. Busca densa pode aproximar identificadores distintos ou regras incompatíveis. Metadados de serviço e versão continuam necessários no exemplo."
+  },
+  {
+    "id": 53,
+    "module": 4,
+    "kind": "hybrid",
+    "section": "4.4.1–4.4.3",
+    "title": "Busca híbrida combina sinais de recuperação",
+    "lead": "A mesma consulta passa por uma busca lexical e outra semântica.",
+    "takeaway": "Os scores brutos têm escalas e interpretações diferentes. A fusão pode operar pelas posições.",
+    "notes": "Explique paralelismo no desenho como arquitetura comum, não requisito lógico. Um score BM25 de 12,50 e um cosseno de 0,93 não se somam de maneira interpretável sem estratégia de calibração. RRF é uma opção de fusão baseada em ranking."
+  },
+  {
+    "id": 54,
+    "module": 4,
+    "kind": "rrf",
+    "section": "4.4.4–4.4.5",
+    "title": "Reciprocal Rank Fusion, posição por posição",
+    "lead": "Consulta ilustrativa · “Retry Payment Service: quantas vezes?”",
+    "notes": "Use os rankings hipotéticos do material e c = 60. D1 é terceiro na lista lexical e primeiro na semântica; o resultado é 1/63 + 1/61 ≈ 0,03227. D8 aparece só na lista lexical: 1/64 ≈ 0,01563. A constante c controla o peso das posições e é diferente do Top-K.",
+    "reference": {
+      "label": "Cormack, Clarke e Büttcher (2009)",
+      "url": "https://research.google/pubs/reciprocal-rank-fusion-outperforms-condorcet-and-individual-rank-learning-methods/"
+    }
+  },
+  {
+    "id": 55,
+    "module": 4,
+    "kind": "bands",
+    "section": "4.4.6",
+    "title": "Escolha e avalie a estratégia",
+    "lead": "Use exemplos da própria base para verificar onde cada método erra.",
+    "items": [
+      [
+        "Lexical",
+        "Identificadores e vocabulário explícito, como PAY-042."
+      ],
+      [
+        "Densa",
+        "Perguntas em linguagem natural e paráfrases, como “repetir um pagamento”."
+      ],
+      [
+        "Híbrida",
+        "Consultas com sinais dos dois tipos, como código e descrição da situação."
+      ]
+    ],
+    "takeaway": "Compare cobertura, relevância e latência sobre consultas com evidências anotadas.",
+    "notes": "A adequação é uma expectativa, não garantia de desempenho. Diferencie gerar candidatos de comprovar que a evidência certa está nos primeiros resultados."
+  },
+  {
+    "id": 56,
+    "module": 4,
+    "kind": "topk",
+    "section": "4.5.1–4.5.4",
+    "title": "Top-K e orçamento de contexto",
+    "lead": "Top-K limita quantos resultados passam da busca para a próxima etapa.",
+    "notes": "Comece com 3 × 500 = 1.500 tokens e compare com 12 × 1.000 = 12.000 tokens. A estimativa considera chunks uniformes e exclui instruções, pergunta, metadados e saída. K maior pode trazer mais evidência e mais ruído. K pequeno pode omitir o intervalo ou a exceção. Top-K não promete relevância nem necessariamente preenche o limite."
+  },
+  {
+    "id": 57,
+    "module": 4,
+    "kind": "table",
+    "section": "4.5.5–4.5.7",
+    "title": "Filtrar antes ou depois do Top-K?",
+    "lead": "Filtro do exemplo · Payment Service, versão 2.1, K = 3.",
+    "items": [
+      [
+        "Estratégia",
+        "Ordem das operações",
+        "Evidências retornadas"
+      ],
+      [
+        "Pré-filtro",
+        "Retira D7 e D8 antes do recorte do ranking",
+        "D1, D2, D3"
+      ],
+      [
+        "Pós-filtro",
+        "Recorta D7, D1 e D8 primeiro, depois exclui os inelegíveis",
+        "D1"
+      ]
+    ],
+    "takeaway": "O exemplo de pós-filtro não busca candidatos adicionais para repor as exclusões.",
+    "notes": "O ranking hipotético inicial é D7, D1, D8, D2, D3. D7 tem a regra antiga de 5 tentativas e D8 pertence a outro serviço. Antecipe o efeito de recuperar candidatos adicionais. Outros filtros podem usar status ou origem. Controles de autorização precisam ser aplicados conforme a política do sistema."
+  },
+  {
+    "id": 58,
+    "module": 4,
+    "kind": "retrieval",
+    "section": "4.6",
+    "title": "Laboratório de recuperação",
+    "lead": "Compare estratégias e filtros sobre a mesma coleção de exemplos.",
+    "notes": "Comece com a política completa em busca híbrida, K = 3, filtros de serviço e versão ligados. Confirme D1, D3 e D2. Reduza para K = 1, desative a versão e compare a busca lexical e a densa para PAY-042. As ordenações de entrada são predefinidas; filtro, fusão, seleção e cobertura são calculados. Não use os scores como medida de performance de um modelo real."
+  },
+  {
+    "id": 59,
+    "module": 4,
+    "kind": "exercise",
+    "section": "4 · revisão",
+    "title": "O que encontraria a evidência certa?",
+    "lead": "Teste cada hipótese antes de apresentar a resposta.",
+    "items": [
+      [
+        "Código ou paráfrase?",
+        "Para PAY-042, qual sinal de busca testaria primeiro?"
+      ],
+      [
+        "Ranking ou score?",
+        "Em que informação a fusão RRF se baseia?"
+      ],
+      [
+        "Quantidade ou cobertura?",
+        "K = 5 garante relevância? Como excluir documentos obsoletos?"
+      ]
+    ],
+    "notes": "Respostas: busca lexical é boa candidata para códigos exatos; IDF dá peso a termos raros; escalas de scores podem ser incompatíveis; RRF usa posições; Top-K não garante relevância; use metadados corretos de versão e status. Para avaliar de verdade, anote evidências esperadas e compare a cobertura."
+  },
+  {
+    "id": 60,
+    "module": 4,
+    "kind": "closing",
+    "section": "4 · síntese",
+    "title": "Da pergunta à evidência",
+    "lead": "Um RAG útil depende da qualidade das fontes, da recuperação e do uso dos trechos na resposta.",
+    "items": [
+      [
+        "Preparar",
+        "Texto estruturado, chunks e metadados.",
+        "layers"
+      ],
+      [
+        "Recuperar",
+        "Estratégia de busca, filtros e K avaliados por consulta.",
+        "search"
+      ],
+      [
+        "Fundamentar",
+        "Contexto útil e resposta coerente com as fontes.",
+        "check"
+      ]
+    ],
+    "takeaway": "Próximo passo de estudo · medir a qualidade da recuperação e das respostas.",
+    "notes": "Feche retomando as quatro perguntas da aula. A transição do material aponta para avaliação de RAG. Este deck cobre os quatro módulos fornecidos."
+  }
+]

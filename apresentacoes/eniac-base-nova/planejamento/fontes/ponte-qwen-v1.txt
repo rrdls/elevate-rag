@@ -1,0 +1,144 @@
+URL: https://arxiv.org/html/2506.05176v1
+
+Qwen3 Embedding: Advancing Text Embedding and Reranking Through Foundation Models
+
+The core idea behind embedding and reranking models is to evaluate relevance in a task-aware manner. Given a query qq and a document dd, embedding and reranking models assess their relevance based on a similarity criterion defined by instruction II. To enable the models for task-aware relevance estimation, training data is often organized as {Ii,qi,di+,di,1−,⋯,di,n−}\{I_{i},q_{i},d_{i}^{+},d_{i,1}^{-},\cdots,d_{i,n}^{-}\}, where di+d_{i}^{+} represents a positive (relevant) document for query qiq_{i}, and di,j−d_{i,j}^{-} are negative (irrelevant) documents. Training the model on diverse text pairs broadens its applicability to a range of downstream tasks, including retrieval, semantic textual similarity, classification, and clustering.
+
+Architecture
+
+The Qwen3 embedding and reranking models are built on the dense version of Qwen3 foundation models and are available in three sizes: 0.6B, 4B, and 8B parameters. We initialize these models using the Qwen3 foundation models to leverage their capabilities in text modeling and instruction following. The model layers, hidden size, and context length for each model configuration are detailed in Table 1.
+
+Embedding Models
+
+For text embeddings, we utilize LLMs with causal attention, appending an [EOS] token at the end of the input sequence. The final embedding is derived from the hidden state of the last layer corresponding to this [EOS] token.
+
+To ensure embeddings follow instructions during downstream tasks, we concatenate the instruction and the query into a single input context, while leaving the document unchanged before processing with LLMs. The input format for queries is as follows:
+
+{Instruction} {Query}<|endoftext|>
+
+Reranking Models
+
+To more accurately evaluate text similarity, we employ LLMs for point-wise reranking within a single context. Similar to the embedding model, to enable instruction-following capability, we include the instruction in the input context. We use the LLM chat template and frame the similarity assessment task as a binary classification problem. The input to LLMs adheres to the template shown below:
+
+<|im_start|>system
+
+Judge whether the Document meets the requirements based on the Query and the Instruct provided. Note that the answer can only be "yes" or "no".<|im_end|>
+
+<|im_start|>user
+
+<Instruct>: {Instruction}
+
+<Query>: {Query}
+
+<Document>: {Document}<|im_end|>
+
+<|im_start|>assistant
+
+<think>\n\n</think>\n\n
+
+To calculate the relevance score based on the given input, we assess the likelihood of the next token being ”yes” or ”no.” This is expressed mathematically as follows:
+
+score​(q,d)=eP⁡(yes|I,q,d)eP⁡(yes|I,q,d)+eP⁡(no|I,q,d)\textrm{score}(q,d)=\frac{e^{P(\text{yes}|I,q,d)}}{e^{P(\text{yes}|I,q,d)}+e^{P(\text{no}|I,q,d)}}
+
+Model Type
+Models
+Size
+Layers
+
+Sequence
+
+Length
+
+Embedding
+
+Dimension
+
+MRL
+
+Support
+
+Instruction
+
+Aware
+
+Text Embedding
+Qwen3-Embedding-0.6B
+0.6B
+28
+32K
+1024
+Yes
+Yes
+
+Qwen3-Embedding-4B
+4B
+36
+32K
+2560
+Yes
+Yes
+
+Qwen3-Embedding-8B
+8B
+36
+32K
+4096
+Yes
+Yes
+
+Text Reranking
+Qwen3-Reranker-0.6B
+0.6B
+28
+32K
+-
+-
+Yes
+
+Qwen3-Reranker-4B
+4B
+36
+32K
+-
+-
+Yes
+
+Qwen3-Reranker-8B
+8B
+36
+32K
+-
+-
+Yes
+
+Table 1: Model architecture of Qwen3 Embedding models. “MRL Support” indicates whether the embedding model supports custom dimensions for the final embedding. “Instruction Aware” notes whether the embedding or reranker model supports customizing the input instruction according to different tasks.
+
+ Refer to caption 
+Figure 2: Training pipeline of Qwen3 Embedding and Reranking models.
+
+
+
+Before introducing our training pipeline, we first outline the optimized loss functions used for the embedding and reranking models during the training process. For the embedding model, we utilize an improved contrastive loss based on the InfoNCE framework (Oord et al., 2018). Given a batch of NN training instances, the loss is defined as:
+
+Lembedding=−1N∑iNloge(s⁡(qi,di+)/τ)Zi,L_{\textrm{embedding}}=-\frac{1}{N}\sum_{i}^{N}\log\frac{e^{(s(q_{i},d_{i}^{+})/\tau)}}{Z_{i}},
+
+(1)
+
+where s⁡(⋅,⋅)s(\cdot,\cdot) is a similarity function (we use cosine similarity), τ\tau is a temperature parameter, and ZiZ_{i} is the normalization factor that aggregates the similarity scores of the positive pair against various negative pairs:
+
+Zi=e(s⁡(qi,di+)/τ)+∑kKmi​k​e(s⁡(qi,di,k−)/τ)+∑j≠imi​j​e(s⁡(qi,qj)/τ)+∑j≠imi​j​e(s⁡(di+,dj)/τ),Z_{i}=e^{(s(q_{i},d_{i}^{+})/\tau)}+\sum_{k}^{K}m_{ik}e^{(s(q_{i},d_{i,k}^{-})/\tau)}+\sum_{j\neq i}m_{ij}e^{(s(q_{i},q_{j})/\tau)}+\sum_{j\neq i}m_{ij}e^{(s(d_{i}^{+},d_{j})/\tau)},
+
+where these terms represent similarities with: (1) the positive document di+d_{i}^{+}, (2) KK hard negatives di,k−d_{i,k}^{-}, (3) other in-batch queries qjq_{j}, (4) other in-batch positive and negative documents djd_{j}. The mask factor mi​jm_{ij} is designed to mitigate the impact of false negatives and is defined as:
+
+mi​j={0if ​si​j>s⁡(qi,di+)+0.1​ or ​dj==di+,1otherwise,m_{ij}=\begin{cases}0&\text{if }s_{ij}>s(q_{i},d_{i}^{+})+0.1\text{ or }d_{j}==d_{i}^{+},\\
+1&\text{otherwise},\end{cases}
+
+among which si​js_{ij} is the corresponding score of qi,djq_{i},d_{j} or qi,qjq_{i},q_{j}.
+
+For the reranking model, we optimize the Supervised Fine-Tuning (SFT) loss defined as:
+
+Lreranking=−log⁡p⁡(l|𝒫⁡(q,d)),L_{\textrm{reranking}}=-\log p(l|\mathcal{P}(q,d)),
+
+(2)
+
+where p(⋅|∗)p(\cdot|*) denotes the probability assigned by LLM. The label ll is “yes” for positive documents and “no” for negatives. This loss function encourages the model to assign higher probabilities to correct labels, thereby improving the ranking performance.

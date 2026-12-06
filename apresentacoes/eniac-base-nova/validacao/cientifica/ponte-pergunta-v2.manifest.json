@@ -1,0 +1,442 @@
+{
+  "schema_version": 1,
+  "document_sha256": "1c5776059d0cda0601e234c6c698bb82809d75aa801c66dc9a38251fd3871e0d",
+  "catalog_sha256": "516a705a154bd207268f16d67149109cdd23bd9a7a0ff23c1243662d70f6f856",
+  "protocol_sha256": "b26e4e5f1b4a6d606b959bc4a0e1b90a54ab13f28953cd1e0b47d5821f84e1a0",
+  "format": "markdown",
+  "scope": "fragment",
+  "profile": {
+    "path": "/home/rrdls/eqm-code-renato-ramos/perfil-escrita.json",
+    "sha256": "115e7ff7e58d6cd0eed4578bdc927176d3d340bfca70e80b40c7f1ead89e700d",
+    "data": {
+      "schema_version": 1,
+      "language": "pt-BR",
+      "audience": "Banca de mestrado e pesquisadores de Ciência da Computação",
+      "discipline": "Ciência da Computação aplicada à construção civil",
+      "reader_context": {
+        "assumed_knowledge": [
+          "Fundamentos de Ciência da Computação"
+        ],
+        "not_assumed": [
+          "Engenharia Civil",
+          "Orçamentação de obras",
+          "SINAPI e seus catálogos e cadernos técnicos"
+        ],
+        "explanation_policy": "Definir os conceitos da construção civil antes de depender deles; explicar objeto, função, relações e consequência para a pesquisa. Não tratar familiaridade com Computação como domínio automático de toda técnica especializada."
+      },
+      "citation_policy": {
+        "external_sentence_citation": true,
+        "consulted_support_required": true,
+        "verified_reference_required": true,
+        "common_knowledge_exemption": false
+      }
+    },
+    "selection": "explicit"
+  },
+  "units": [
+    {
+      "id": "H0001",
+      "kind": "heading",
+      "start": 2,
+      "end": 33,
+      "line": 1,
+      "text": "Da descrição ao catálogo SINAPI",
+      "level": 1
+    },
+    {
+      "id": "O0001",
+      "kind": "object",
+      "start": 35,
+      "end": 830,
+      "line": 3,
+      "text": "```text\nVinculação de entidades: descrição → serviço do catálogo [Sevgili et al., 2022].\n\nGrande modelo de linguagem (LLM)\n\nInterpreta a descrição entre opções.\n\nTorneira cromada\nde mesa para lavatório.\n\nAcionamento não informado.\n\nLimite nesta tarefa\n\nInterpretar o texto não comprova compatibilidade técnica.\n\nopções do grafo\nescolhas para consultar\nGrafo de conhecimento\n\nOferece opções e recupera serviços.\n\nTORNEIRA\nOpções de acionamento\nSensor de presença\nFechamento automático\nAlavanca\n\nServiços e atributos: [CAIXA, 2026].\n\nO acionamento omitido continua indefinido.\n\nCOMPARAÇÃO\nSemântica + termos\nrecuperação híbrida\nServiços candidatos\nlista para a decisão\nEscolha pelo LLM\ndesambiguação\n\nEsquema didático do método; não é execução. Recuperação: [Qwen3-Embedding; FastEmbed 0.8.0].\n```",
+      "object_type": "code"
+    },
+    {
+      "id": "P0001",
+      "kind": "paragraph",
+      "start": 832,
+      "end": 1692,
+      "line": 46,
+      "text": "Vincular entidades é associar uma expressão textual a uma entidade de uma base de referência [Sevgili et al., 2022]. Aqui, ligamos a descrição a serviços SINAPI. Um grande modelo de linguagem, ou LLM, interpreta o texto, mas essa interpretação não comprova a compatibilidade técnica com o catálogo. Neste método, fornecemos ao LLM opções do grafo; suas escolhas orientam as consultas que recuperam candidatos. A torneira ilustra acabamento, instalação e tipo já informados, enquanto o acionamento continua ausente [CAIXA, 2026]. O grafo oferece alternativas, mas não revela esse acionamento omitido nem garante uma seleção correta. No comparador, recuperamos candidatos combinando semântica e termos [Qwen3-Embedding; FastEmbed 0.8.0] e o LLM escolhe entre eles: essa escolha é a desambiguação. A próxima tela formula a pergunta que avalia esses dois caminhos."
+    },
+    {
+      "id": "F0001",
+      "kind": "sentence",
+      "start": 832,
+      "end": 948,
+      "line": 46,
+      "text": "Vincular entidades é associar uma expressão textual a uma entidade de uma base de referência [Sevgili et al., 2022].",
+      "parent": "P0001"
+    },
+    {
+      "id": "F0002",
+      "kind": "sentence",
+      "start": 949,
+      "end": 993,
+      "line": 46,
+      "text": "Aqui, ligamos a descrição a serviços SINAPI.",
+      "parent": "P0001"
+    },
+    {
+      "id": "F0003",
+      "kind": "sentence",
+      "start": 994,
+      "end": 1130,
+      "line": 46,
+      "text": "Um grande modelo de linguagem, ou LLM, interpreta o texto, mas essa interpretação não comprova a compatibilidade técnica com o catálogo.",
+      "parent": "P0001"
+    },
+    {
+      "id": "F0004",
+      "kind": "sentence",
+      "start": 1131,
+      "end": 1241,
+      "line": 46,
+      "text": "Neste método, fornecemos ao LLM opções do grafo; suas escolhas orientam as consultas que recuperam candidatos.",
+      "parent": "P0001"
+    },
+    {
+      "id": "F0005",
+      "kind": "sentence",
+      "start": 1242,
+      "end": 1360,
+      "line": 46,
+      "text": "A torneira ilustra acabamento, instalação e tipo já informados, enquanto o acionamento continua ausente [CAIXA, 2026].",
+      "parent": "P0001"
+    },
+    {
+      "id": "F0006",
+      "kind": "sentence",
+      "start": 1361,
+      "end": 1463,
+      "line": 46,
+      "text": "O grafo oferece alternativas, mas não revela esse acionamento omitido nem garante uma seleção correta.",
+      "parent": "P0001"
+    },
+    {
+      "id": "F0007",
+      "kind": "sentence",
+      "start": 1464,
+      "end": 1626,
+      "line": 46,
+      "text": "No comparador, recuperamos candidatos combinando semântica e termos [Qwen3-Embedding; FastEmbed 0.8.0] e o LLM escolhe entre eles: essa escolha é a desambiguação.",
+      "parent": "P0001"
+    },
+    {
+      "id": "F0008",
+      "kind": "sentence",
+      "start": 1627,
+      "end": 1692,
+      "line": 46,
+      "text": "A próxima tela formula a pergunta que avalia esses dois caminhos.",
+      "parent": "P0001"
+    },
+    {
+      "id": "T0001",
+      "kind": "transition",
+      "start": 832,
+      "end": 993,
+      "line": 46,
+      "text": "Vincular entidades é associar uma expressão textual a uma entidade de uma base de referência [Sevgili et al., 2022]. Aqui, ligamos a descrição a serviços SINAPI.",
+      "source": "F0001",
+      "target": "F0002",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0002",
+      "kind": "transition",
+      "start": 949,
+      "end": 1130,
+      "line": 46,
+      "text": "Aqui, ligamos a descrição a serviços SINAPI. Um grande modelo de linguagem, ou LLM, interpreta o texto, mas essa interpretação não comprova a compatibilidade técnica com o catálogo.",
+      "source": "F0002",
+      "target": "F0003",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0003",
+      "kind": "transition",
+      "start": 994,
+      "end": 1241,
+      "line": 46,
+      "text": "Um grande modelo de linguagem, ou LLM, interpreta o texto, mas essa interpretação não comprova a compatibilidade técnica com o catálogo. Neste método, fornecemos ao LLM opções do grafo; suas escolhas orientam as consultas que recuperam candidatos.",
+      "source": "F0003",
+      "target": "F0004",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0004",
+      "kind": "transition",
+      "start": 1131,
+      "end": 1360,
+      "line": 46,
+      "text": "Neste método, fornecemos ao LLM opções do grafo; suas escolhas orientam as consultas que recuperam candidatos. A torneira ilustra acabamento, instalação e tipo já informados, enquanto o acionamento continua ausente [CAIXA, 2026].",
+      "source": "F0004",
+      "target": "F0005",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0005",
+      "kind": "transition",
+      "start": 1242,
+      "end": 1463,
+      "line": 46,
+      "text": "A torneira ilustra acabamento, instalação e tipo já informados, enquanto o acionamento continua ausente [CAIXA, 2026]. O grafo oferece alternativas, mas não revela esse acionamento omitido nem garante uma seleção correta.",
+      "source": "F0005",
+      "target": "F0006",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0006",
+      "kind": "transition",
+      "start": 1361,
+      "end": 1626,
+      "line": 46,
+      "text": "O grafo oferece alternativas, mas não revela esse acionamento omitido nem garante uma seleção correta. No comparador, recuperamos candidatos combinando semântica e termos [Qwen3-Embedding; FastEmbed 0.8.0] e o LLM escolhe entre eles: essa escolha é a desambiguação.",
+      "source": "F0006",
+      "target": "F0007",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0007",
+      "kind": "transition",
+      "start": 1464,
+      "end": 1692,
+      "line": 46,
+      "text": "No comparador, recuperamos candidatos combinando semântica e termos [Qwen3-Embedding; FastEmbed 0.8.0] e o LLM escolhe entre eles: essa escolha é a desambiguação. A próxima tela formula a pergunta que avalia esses dois caminhos.",
+      "source": "F0007",
+      "target": "F0008",
+      "boundary": "sentence"
+    },
+    {
+      "id": "H0002",
+      "kind": "heading",
+      "start": 1697,
+      "end": 1728,
+      "line": 48,
+      "text": "Fala de 30 segundos na compacta",
+      "level": 2
+    },
+    {
+      "id": "P0002",
+      "kind": "paragraph",
+      "start": 1730,
+      "end": 2184,
+      "line": 50,
+      "text": "Ligamos a descrição a serviços do catálogo: vinculação de entidades [Sevgili et al., 2022]. Um grande modelo de linguagem interpreta o texto, mas isso não comprova compatibilidade técnica. Fornecemos opções do grafo para orientar suas decisões e recuperar candidatos. O acionamento omitido continua indefinido. Comparamos esse método com recuperação por semântica e termos [Qwen3-Embedding; FastEmbed 0.8.0], seguida da escolha pelo LLM: a desambiguação."
+    },
+    {
+      "id": "F0009",
+      "kind": "sentence",
+      "start": 1730,
+      "end": 1821,
+      "line": 50,
+      "text": "Ligamos a descrição a serviços do catálogo: vinculação de entidades [Sevgili et al., 2022].",
+      "parent": "P0002"
+    },
+    {
+      "id": "F0010",
+      "kind": "sentence",
+      "start": 1822,
+      "end": 1918,
+      "line": 50,
+      "text": "Um grande modelo de linguagem interpreta o texto, mas isso não comprova compatibilidade técnica.",
+      "parent": "P0002"
+    },
+    {
+      "id": "F0011",
+      "kind": "sentence",
+      "start": 1919,
+      "end": 1997,
+      "line": 50,
+      "text": "Fornecemos opções do grafo para orientar suas decisões e recuperar candidatos.",
+      "parent": "P0002"
+    },
+    {
+      "id": "F0012",
+      "kind": "sentence",
+      "start": 1998,
+      "end": 2040,
+      "line": 50,
+      "text": "O acionamento omitido continua indefinido.",
+      "parent": "P0002"
+    },
+    {
+      "id": "F0013",
+      "kind": "sentence",
+      "start": 2041,
+      "end": 2184,
+      "line": 50,
+      "text": "Comparamos esse método com recuperação por semântica e termos [Qwen3-Embedding; FastEmbed 0.8.0], seguida da escolha pelo LLM: a desambiguação.",
+      "parent": "P0002"
+    },
+    {
+      "id": "T0008",
+      "kind": "transition",
+      "start": 1730,
+      "end": 1918,
+      "line": 50,
+      "text": "Ligamos a descrição a serviços do catálogo: vinculação de entidades [Sevgili et al., 2022]. Um grande modelo de linguagem interpreta o texto, mas isso não comprova compatibilidade técnica.",
+      "source": "F0009",
+      "target": "F0010",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0009",
+      "kind": "transition",
+      "start": 1822,
+      "end": 1997,
+      "line": 50,
+      "text": "Um grande modelo de linguagem interpreta o texto, mas isso não comprova compatibilidade técnica. Fornecemos opções do grafo para orientar suas decisões e recuperar candidatos.",
+      "source": "F0010",
+      "target": "F0011",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0010",
+      "kind": "transition",
+      "start": 1919,
+      "end": 2040,
+      "line": 50,
+      "text": "Fornecemos opções do grafo para orientar suas decisões e recuperar candidatos. O acionamento omitido continua indefinido.",
+      "source": "F0011",
+      "target": "F0012",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0011",
+      "kind": "transition",
+      "start": 1998,
+      "end": 2184,
+      "line": 50,
+      "text": "O acionamento omitido continua indefinido. Comparamos esse método com recuperação por semântica e termos [Qwen3-Embedding; FastEmbed 0.8.0], seguida da escolha pelo LLM: a desambiguação.",
+      "source": "F0012",
+      "target": "F0013",
+      "boundary": "sentence"
+    },
+    {
+      "id": "H0003",
+      "kind": "heading",
+      "start": 2188,
+      "end": 2212,
+      "line": 52,
+      "text": "Pergunta e contribuições",
+      "level": 1
+    },
+    {
+      "id": "P0003",
+      "kind": "paragraph",
+      "start": 2214,
+      "end": 2459,
+      "line": 54,
+      "text": "em que medida um método em etapas, combinando modelos de linguagem e um grafo de conhecimento, melhora a vinculação de descrições de serviços a itens SINAPI, em comparação com recuperação híbrida seguida de desambiguação por modelo de linguagem?"
+    },
+    {
+      "id": "F0014",
+      "kind": "sentence",
+      "start": 2214,
+      "end": 2459,
+      "line": 54,
+      "text": "em que medida um método em etapas, combinando modelos de linguagem e um grafo de conhecimento, melhora a vinculação de descrições de serviços a itens SINAPI, em comparação com recuperação híbrida seguida de desambiguação por modelo de linguagem?",
+      "parent": "P0003"
+    },
+    {
+      "id": "S0001",
+      "kind": "section",
+      "start": 0,
+      "end": 2184,
+      "line": 1,
+      "text": "# Da descrição ao catálogo SINAPI\n\n```text\nVinculação de entidades: descrição → serviço do catálogo [Sevgili et al., 2022].\n\nGrande modelo de linguagem (LLM)\n\nInterpreta a descrição entre opções.\n\nTorneira cromada\nde mesa para lavatório.\n\nAcionamento não informado.\n\nLimite nesta tarefa\n\nInterpretar o texto não comprova compatibilidade técnica.\n\nopções do grafo\nescolhas para consultar\nGrafo de conhecimento\n\nOferece opções e recupera serviços.\n\nTORNEIRA\nOpções de acionamento\nSensor de presença\nFechamento automático\nAlavanca\n\nServiços e atributos: [CAIXA, 2026].\n\nO acionamento omitido continua indefinido.\n\nCOMPARAÇÃO\nSemântica + termos\nrecuperação híbrida\nServiços candidatos\nlista para a decisão\nEscolha pelo LLM\ndesambiguação\n\nEsquema didático do método; não é execução. Recuperação: [Qwen3-Embedding; FastEmbed 0.8.0].\n```\n\nVincular entidades é associar uma expressão textual a uma entidade de uma base de referência [Sevgili et al., 2022]. Aqui, ligamos a descrição a serviços SINAPI. Um grande modelo de linguagem, ou LLM, interpreta o texto, mas essa interpretação não comprova a compatibilidade técnica com o catálogo. Neste método, fornecemos ao LLM opções do grafo; suas escolhas orientam as consultas que recuperam candidatos. A torneira ilustra acabamento, instalação e tipo já informados, enquanto o acionamento continua ausente [CAIXA, 2026]. O grafo oferece alternativas, mas não revela esse acionamento omitido nem garante uma seleção correta. No comparador, recuperamos candidatos combinando semântica e termos [Qwen3-Embedding; FastEmbed 0.8.0] e o LLM escolhe entre eles: essa escolha é a desambiguação. A próxima tela formula a pergunta que avalia esses dois caminhos.\n\n## Fala de 30 segundos na compacta\n\nLigamos a descrição a serviços do catálogo: vinculação de entidades [Sevgili et al., 2022]. Um grande modelo de linguagem interpreta o texto, mas isso não comprova compatibilidade técnica. Fornecemos opções do grafo para orientar suas decisões e recuperar candidatos. O acionamento omitido continua indefinido. Comparamos esse método com recuperação por semântica e termos [Qwen3-Embedding; FastEmbed 0.8.0], seguida da escolha pelo LLM: a desambiguação.",
+      "heading": "H0001",
+      "level": 1
+    },
+    {
+      "id": "S0002",
+      "kind": "section",
+      "start": 1694,
+      "end": 2184,
+      "line": 48,
+      "text": "## Fala de 30 segundos na compacta\n\nLigamos a descrição a serviços do catálogo: vinculação de entidades [Sevgili et al., 2022]. Um grande modelo de linguagem interpreta o texto, mas isso não comprova compatibilidade técnica. Fornecemos opções do grafo para orientar suas decisões e recuperar candidatos. O acionamento omitido continua indefinido. Comparamos esse método com recuperação por semântica e termos [Qwen3-Embedding; FastEmbed 0.8.0], seguida da escolha pelo LLM: a desambiguação.",
+      "heading": "H0002",
+      "level": 2
+    },
+    {
+      "id": "S0003",
+      "kind": "section",
+      "start": 2186,
+      "end": 2459,
+      "line": 52,
+      "text": "# Pergunta e contribuições\n\nem que medida um método em etapas, combinando modelos de linguagem e um grafo de conhecimento, melhora a vinculação de descrições de serviços a itens SINAPI, em comparação com recuperação híbrida seguida de desambiguação por modelo de linguagem?",
+      "heading": "H0003",
+      "level": 1
+    },
+    {
+      "id": "T0012",
+      "kind": "transition",
+      "start": 832,
+      "end": 2184,
+      "line": 46,
+      "text": "Vincular entidades é associar uma expressão textual a uma entidade de uma base de referência [Sevgili et al., 2022]. Aqui, ligamos a descrição a serviços SINAPI. Um grande modelo de linguagem, ou LLM, interpreta o texto, mas essa interpretação não comprova a compatibilidade técnica com o catálogo. Neste método, fornecemos ao LLM opções do grafo; suas escolhas orientam as consultas que recuperam candidatos. A torneira ilustra acabamento, instalação e tipo já informados, enquanto o acionamento continua ausente [CAIXA, 2026]. O grafo oferece alternativas, mas não revela esse acionamento omitido nem garante uma seleção correta. No comparador, recuperamos candidatos combinando semântica e termos [Qwen3-Embedding; FastEmbed 0.8.0] e o LLM escolhe entre eles: essa escolha é a desambiguação. A próxima tela formula a pergunta que avalia esses dois caminhos.\n\n## Fala de 30 segundos na compacta\n\nLigamos a descrição a serviços do catálogo: vinculação de entidades [Sevgili et al., 2022]. Um grande modelo de linguagem interpreta o texto, mas isso não comprova compatibilidade técnica. Fornecemos opções do grafo para orientar suas decisões e recuperar candidatos. O acionamento omitido continua indefinido. Comparamos esse método com recuperação por semântica e termos [Qwen3-Embedding; FastEmbed 0.8.0], seguida da escolha pelo LLM: a desambiguação.",
+      "source": "P0001",
+      "target": "P0002",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0013",
+      "kind": "transition",
+      "start": 1730,
+      "end": 2459,
+      "line": 50,
+      "text": "Ligamos a descrição a serviços do catálogo: vinculação de entidades [Sevgili et al., 2022]. Um grande modelo de linguagem interpreta o texto, mas isso não comprova compatibilidade técnica. Fornecemos opções do grafo para orientar suas decisões e recuperar candidatos. O acionamento omitido continua indefinido. Comparamos esse método com recuperação por semântica e termos [Qwen3-Embedding; FastEmbed 0.8.0], seguida da escolha pelo LLM: a desambiguação.\n\n# Pergunta e contribuições\n\nem que medida um método em etapas, combinando modelos de linguagem e um grafo de conhecimento, melhora a vinculação de descrições de serviços a itens SINAPI, em comparação com recuperação híbrida seguida de desambiguação por modelo de linguagem?",
+      "source": "P0002",
+      "target": "P0003",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "D0001",
+      "kind": "document",
+      "start": 0,
+      "end": 2459,
+      "line": 1,
+      "text": "# Da descrição ao catálogo SINAPI\n\n```text\nVinculação de entidades: descrição → serviço do catálogo [Sevgili et al., 2022].\n\nGrande modelo de linguagem (LLM)\n\nInterpreta a descrição entre opções.\n\nTorneira cromada\nde mesa para lavatório.\n\nAcionamento não informado.\n\nLimite nesta tarefa\n\nInterpretar o texto não comprova compatibilidade técnica.\n\nopções do grafo\nescolhas para consultar\nGrafo de conhecimento\n\nOferece opções e recupera serviços.\n\nTORNEIRA\nOpções de acionamento\nSensor de presença\nFechamento automático\nAlavanca\n\nServiços e atributos: [CAIXA, 2026].\n\nO acionamento omitido continua indefinido.\n\nCOMPARAÇÃO\nSemântica + termos\nrecuperação híbrida\nServiços candidatos\nlista para a decisão\nEscolha pelo LLM\ndesambiguação\n\nEsquema didático do método; não é execução. Recuperação: [Qwen3-Embedding; FastEmbed 0.8.0].\n```\n\nVincular entidades é associar uma expressão textual a uma entidade de uma base de referência [Sevgili et al., 2022]. Aqui, ligamos a descrição a serviços SINAPI. Um grande modelo de linguagem, ou LLM, interpreta o texto, mas essa interpretação não comprova a compatibilidade técnica com o catálogo. Neste método, fornecemos ao LLM opções do grafo; suas escolhas orientam as consultas que recuperam candidatos. A torneira ilustra acabamento, instalação e tipo já informados, enquanto o acionamento continua ausente [CAIXA, 2026]. O grafo oferece alternativas, mas não revela esse acionamento omitido nem garante uma seleção correta. No comparador, recuperamos candidatos combinando semântica e termos [Qwen3-Embedding; FastEmbed 0.8.0] e o LLM escolhe entre eles: essa escolha é a desambiguação. A próxima tela formula a pergunta que avalia esses dois caminhos.\n\n## Fala de 30 segundos na compacta\n\nLigamos a descrição a serviços do catálogo: vinculação de entidades [Sevgili et al., 2022]. Um grande modelo de linguagem interpreta o texto, mas isso não comprova compatibilidade técnica. Fornecemos opções do grafo para orientar suas decisões e recuperar candidatos. O acionamento omitido continua indefinido. Comparamos esse método com recuperação por semântica e termos [Qwen3-Embedding; FastEmbed 0.8.0], seguida da escolha pelo LLM: a desambiguação.\n\n# Pergunta e contribuições\n\nem que medida um método em etapas, combinando modelos de linguagem e um grafo de conhecimento, melhora a vinculação de descrições de serviços a itens SINAPI, em comparação com recuperação híbrida seguida de desambiguação por modelo de linguagem?",
+      "scope": "fragment"
+    },
+    {
+      "id": "G0001",
+      "kind": "fragment",
+      "start": 0,
+      "end": 2459,
+      "line": 1,
+      "text": "# Da descrição ao catálogo SINAPI\n\n```text\nVinculação de entidades: descrição → serviço do catálogo [Sevgili et al., 2022].\n\nGrande modelo de linguagem (LLM)\n\nInterpreta a descrição entre opções.\n\nTorneira cromada\nde mesa para lavatório.\n\nAcionamento não informado.\n\nLimite nesta tarefa\n\nInterpretar o texto não comprova compatibilidade técnica.\n\nopções do grafo\nescolhas para consultar\nGrafo de conhecimento\n\nOferece opções e recupera serviços.\n\nTORNEIRA\nOpções de acionamento\nSensor de presença\nFechamento automático\nAlavanca\n\nServiços e atributos: [CAIXA, 2026].\n\nO acionamento omitido continua indefinido.\n\nCOMPARAÇÃO\nSemântica + termos\nrecuperação híbrida\nServiços candidatos\nlista para a decisão\nEscolha pelo LLM\ndesambiguação\n\nEsquema didático do método; não é execução. Recuperação: [Qwen3-Embedding; FastEmbed 0.8.0].\n```\n\nVincular entidades é associar uma expressão textual a uma entidade de uma base de referência [Sevgili et al., 2022]. Aqui, ligamos a descrição a serviços SINAPI. Um grande modelo de linguagem, ou LLM, interpreta o texto, mas essa interpretação não comprova a compatibilidade técnica com o catálogo. Neste método, fornecemos ao LLM opções do grafo; suas escolhas orientam as consultas que recuperam candidatos. A torneira ilustra acabamento, instalação e tipo já informados, enquanto o acionamento continua ausente [CAIXA, 2026]. O grafo oferece alternativas, mas não revela esse acionamento omitido nem garante uma seleção correta. No comparador, recuperamos candidatos combinando semântica e termos [Qwen3-Embedding; FastEmbed 0.8.0] e o LLM escolhe entre eles: essa escolha é a desambiguação. A próxima tela formula a pergunta que avalia esses dois caminhos.\n\n## Fala de 30 segundos na compacta\n\nLigamos a descrição a serviços do catálogo: vinculação de entidades [Sevgili et al., 2022]. Um grande modelo de linguagem interpreta o texto, mas isso não comprova compatibilidade técnica. Fornecemos opções do grafo para orientar suas decisões e recuperar candidatos. O acionamento omitido continua indefinido. Comparamos esse método com recuperação por semântica e termos [Qwen3-Embedding; FastEmbed 0.8.0], seguida da escolha pelo LLM: a desambiguação.\n\n# Pergunta e contribuições\n\nem que medida um método em etapas, combinando modelos de linguagem e um grafo de conhecimento, melhora a vinculação de descrições de serviços a itens SINAPI, em comparação com recuperação híbrida seguida de desambiguação por modelo de linguagem?"
+    }
+  ],
+  "exclusions": [],
+  "risks": [
+    {
+      "id": "R0001",
+      "unit": "F0003",
+      "category": "scope",
+      "quote": "comprova"
+    },
+    {
+      "id": "R0002",
+      "unit": "F0006",
+      "category": "scope",
+      "quote": "garante"
+    },
+    {
+      "id": "R0003",
+      "unit": "F0010",
+      "category": "scope",
+      "quote": "comprova"
+    },
+    {
+      "id": "R0004",
+      "unit": "F0010",
+      "category": "reference",
+      "quote": "isso"
+    }
+  ],
+  "automatic_failures": []
+}

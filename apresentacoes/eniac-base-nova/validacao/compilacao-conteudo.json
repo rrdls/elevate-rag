@@ -1,0 +1,26 @@
+{
+  "compiled_at": "2026-10-19T00:09:28.488Z",
+  "source": "planejamento/ROTEIRO-MESTRE.md",
+  "source_sha256": "b2ffeb8fcbdcd13ad6b4ba84fc0686ca5be50173a8342673fb36ed1378cf43b7",
+  "compiler": {
+    "path": "scripts/compile-deck.mjs",
+    "sha256": "b6d7f43636202ef941e07b3076b66151b7e21236534cab1d3445e1ad3003dcba"
+  },
+  "article": {
+    "path": "../../artefatos-artigo/template-latex/sbc-template.tex",
+    "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+  },
+  "output_files": [
+    {
+      "path": "src/content/deck.json",
+      "sha256": "b92e3f108a25cad1bb37c033d7ae2a5373560ab50039b31ab775e4b20e7a7fb3"
+    },
+    {
+      "path": "src/content/results.json",
+      "sha256": "341df51c713987c1687b6c8395429782971451af9668d652413962b9b70cdd76"
+    }
+  ],
+  "slides": 54,
+  "state": "DRAFT_NOT_SCIENTIFICALLY_APPROVED",
+  "note": "Compilação de formato, não aprovação do conteúdo."
+}

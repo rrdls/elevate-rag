@@ -1,0 +1,396 @@
+{
+  "schema_version": 1,
+  "document_sha256": "bfb47e7ee0e3220e92b312abeca150c33860e7bf5c6cb6d7adbbadc82ff9d8b5",
+  "catalog_sha256": "516a705a154bd207268f16d67149109cdd23bd9a7a0ff23c1243662d70f6f856",
+  "protocol_sha256": "6e88e0ee0de1d16a3e99f31aaccd71e5efe6611a0cf0604cea2f3322cff09571",
+  "format": "markdown",
+  "scope": "fragment",
+  "profile": {
+    "path": "/home/rrdls/eqm-code-renato-ramos/perfil-escrita.json",
+    "sha256": "115e7ff7e58d6cd0eed4578bdc927176d3d340bfca70e80b40c7f1ead89e700d",
+    "data": {
+      "schema_version": 1,
+      "language": "pt-BR",
+      "audience": "Banca de mestrado e pesquisadores de Ciência da Computação",
+      "discipline": "Ciência da Computação aplicada à construção civil",
+      "reader_context": {
+        "assumed_knowledge": [
+          "Fundamentos de Ciência da Computação"
+        ],
+        "not_assumed": [
+          "Engenharia Civil",
+          "Orçamentação de obras",
+          "SINAPI e seus catálogos e cadernos técnicos"
+        ],
+        "explanation_policy": "Definir os conceitos da construção civil antes de depender deles; explicar objeto, função, relações e consequência para a pesquisa. Não tratar familiaridade com Computação como domínio automático de toda técnica especializada."
+      },
+      "citation_policy": {
+        "external_sentence_citation": true,
+        "consulted_support_required": true,
+        "verified_reference_required": true,
+        "common_knowledge_exemption": false
+      }
+    },
+    "selection": "explicit"
+  },
+  "units": [
+    {
+      "id": "H0001",
+      "kind": "heading",
+      "start": 2,
+      "end": 25,
+      "line": 1,
+      "text": "Do projeto ao orçamento",
+      "level": 1
+    },
+    {
+      "id": "H0002",
+      "kind": "heading",
+      "start": 30,
+      "end": 43,
+      "line": 3,
+      "text": "Texto visível",
+      "level": 2
+    },
+    {
+      "id": "P0001",
+      "kind": "paragraph",
+      "start": 45,
+      "end": 143,
+      "line": 5,
+      "text": "Orçamentar envolve identificar e quantificar serviços e avaliar seus custos unitários [TCU, 2014]."
+    },
+    {
+      "id": "F0001",
+      "kind": "sentence",
+      "start": 45,
+      "end": 143,
+      "line": 5,
+      "text": "Orçamentar envolve identificar e quantificar serviços e avaliar seus custos unitários [TCU, 2014].",
+      "parent": "P0001"
+    },
+    {
+      "id": "P0002",
+      "kind": "paragraph",
+      "start": 145,
+      "end": 237,
+      "line": 7,
+      "text": "Projeto → Serviços e quantidades → Custos de referência → Planilha orçamentária [TCU, 2014]."
+    },
+    {
+      "id": "F0002",
+      "kind": "sentence",
+      "start": 145,
+      "end": 237,
+      "line": 7,
+      "text": "Projeto → Serviços e quantidades → Custos de referência → Planilha orçamentária [TCU, 2014].",
+      "parent": "P0002"
+    },
+    {
+      "id": "P0003",
+      "kind": "paragraph",
+      "start": 239,
+      "end": 333,
+      "line": 9,
+      "text": "Esquema simplificado; síntese visual autoral baseada em TCU [2014, páginas 18, 20–21 e 37–38]."
+    },
+    {
+      "id": "F0003",
+      "kind": "sentence",
+      "start": 239,
+      "end": 333,
+      "line": 9,
+      "text": "Esquema simplificado; síntese visual autoral baseada em TCU [2014, páginas 18, 20–21 e 37–38].",
+      "parent": "P0003"
+    },
+    {
+      "id": "P0004",
+      "kind": "paragraph",
+      "start": 335,
+      "end": 384,
+      "line": 11,
+      "text": "Nosso recorte: descrição → serviço de referência."
+    },
+    {
+      "id": "F0004",
+      "kind": "sentence",
+      "start": 335,
+      "end": 384,
+      "line": 11,
+      "text": "Nosso recorte: descrição → serviço de referência.",
+      "parent": "P0004"
+    },
+    {
+      "id": "P0005",
+      "kind": "paragraph",
+      "start": 386,
+      "end": 422,
+      "line": 13,
+      "text": "Não calculamos o orçamento completo."
+    },
+    {
+      "id": "F0005",
+      "kind": "sentence",
+      "start": 386,
+      "end": 422,
+      "line": 13,
+      "text": "Não calculamos o orçamento completo.",
+      "parent": "P0005"
+    },
+    {
+      "id": "H0003",
+      "kind": "heading",
+      "start": 427,
+      "end": 431,
+      "line": 15,
+      "text": "Fala",
+      "level": 2
+    },
+    {
+      "id": "P0006",
+      "kind": "paragraph",
+      "start": 433,
+      "end": 519,
+      "line": 17,
+      "text": "Antes de falar em modelos e grafos, vamos situar a tarefa na orçamentação de uma obra."
+    },
+    {
+      "id": "F0006",
+      "kind": "sentence",
+      "start": 433,
+      "end": 519,
+      "line": 17,
+      "text": "Antes de falar em modelos e grafos, vamos situar a tarefa na orçamentação de uma obra.",
+      "parent": "P0006"
+    },
+    {
+      "id": "P0007",
+      "kind": "paragraph",
+      "start": 521,
+      "end": 821,
+      "line": 19,
+      "text": "O orçamento parte dos serviços previstos no projeto: é preciso identificar o que será executado, medir as quantidades e estimar os custos unitários [TCU, 2014]. O custo unitário é o custo de uma unidade de serviço, e a planilha reúne descrições, unidades, quantidades e valores dos itens [TCU, 2014]."
+    },
+    {
+      "id": "F0007",
+      "kind": "sentence",
+      "start": 521,
+      "end": 681,
+      "line": 19,
+      "text": "O orçamento parte dos serviços previstos no projeto: é preciso identificar o que será executado, medir as quantidades e estimar os custos unitários [TCU, 2014].",
+      "parent": "P0007"
+    },
+    {
+      "id": "F0008",
+      "kind": "sentence",
+      "start": 682,
+      "end": 821,
+      "line": 19,
+      "text": "O custo unitário é o custo de uma unidade de serviço, e a planilha reúne descrições, unidades, quantidades e valores dos itens [TCU, 2014].",
+      "parent": "P0007"
+    },
+    {
+      "id": "T0001",
+      "kind": "transition",
+      "start": 521,
+      "end": 821,
+      "line": 19,
+      "text": "O orçamento parte dos serviços previstos no projeto: é preciso identificar o que será executado, medir as quantidades e estimar os custos unitários [TCU, 2014]. O custo unitário é o custo de uma unidade de serviço, e a planilha reúne descrições, unidades, quantidades e valores dos itens [TCU, 2014].",
+      "source": "F0007",
+      "target": "F0008",
+      "boundary": "sentence"
+    },
+    {
+      "id": "P0008",
+      "kind": "paragraph",
+      "start": 823,
+      "end": 969,
+      "line": 21,
+      "text": "Nosso recorte é associar a descrição de um serviço à sua referência no catálogo. Não estimamos as quantidades nem calculamos o orçamento completo."
+    },
+    {
+      "id": "F0009",
+      "kind": "sentence",
+      "start": 823,
+      "end": 903,
+      "line": 21,
+      "text": "Nosso recorte é associar a descrição de um serviço à sua referência no catálogo.",
+      "parent": "P0008"
+    },
+    {
+      "id": "F0010",
+      "kind": "sentence",
+      "start": 904,
+      "end": 969,
+      "line": 21,
+      "text": "Não estimamos as quantidades nem calculamos o orçamento completo.",
+      "parent": "P0008"
+    },
+    {
+      "id": "T0002",
+      "kind": "transition",
+      "start": 823,
+      "end": 969,
+      "line": 21,
+      "text": "Nosso recorte é associar a descrição de um serviço à sua referência no catálogo. Não estimamos as quantidades nem calculamos o orçamento completo.",
+      "source": "F0009",
+      "target": "F0010",
+      "boundary": "sentence"
+    },
+    {
+      "id": "P0009",
+      "kind": "paragraph",
+      "start": 971,
+      "end": 1044,
+      "line": 23,
+      "text": "É essa associação que vamos acompanhar agora em um exemplo de instalação."
+    },
+    {
+      "id": "F0011",
+      "kind": "sentence",
+      "start": 971,
+      "end": 1044,
+      "line": 23,
+      "text": "É essa associação que vamos acompanhar agora em um exemplo de instalação.",
+      "parent": "P0009"
+    },
+    {
+      "id": "S0001",
+      "kind": "section",
+      "start": 0,
+      "end": 1044,
+      "line": 1,
+      "text": "# Do projeto ao orçamento\n\n## Texto visível\n\nOrçamentar envolve identificar e quantificar serviços e avaliar seus custos unitários [TCU, 2014].\n\nProjeto → Serviços e quantidades → Custos de referência → Planilha orçamentária [TCU, 2014].\n\nEsquema simplificado; síntese visual autoral baseada em TCU [2014, páginas 18, 20–21 e 37–38].\n\nNosso recorte: descrição → serviço de referência.\n\nNão calculamos o orçamento completo.\n\n## Fala\n\nAntes de falar em modelos e grafos, vamos situar a tarefa na orçamentação de uma obra.\n\nO orçamento parte dos serviços previstos no projeto: é preciso identificar o que será executado, medir as quantidades e estimar os custos unitários [TCU, 2014]. O custo unitário é o custo de uma unidade de serviço, e a planilha reúne descrições, unidades, quantidades e valores dos itens [TCU, 2014].\n\nNosso recorte é associar a descrição de um serviço à sua referência no catálogo. Não estimamos as quantidades nem calculamos o orçamento completo.\n\nÉ essa associação que vamos acompanhar agora em um exemplo de instalação.",
+      "heading": "H0001",
+      "level": 1
+    },
+    {
+      "id": "S0002",
+      "kind": "section",
+      "start": 27,
+      "end": 422,
+      "line": 3,
+      "text": "## Texto visível\n\nOrçamentar envolve identificar e quantificar serviços e avaliar seus custos unitários [TCU, 2014].\n\nProjeto → Serviços e quantidades → Custos de referência → Planilha orçamentária [TCU, 2014].\n\nEsquema simplificado; síntese visual autoral baseada em TCU [2014, páginas 18, 20–21 e 37–38].\n\nNosso recorte: descrição → serviço de referência.\n\nNão calculamos o orçamento completo.",
+      "heading": "H0002",
+      "level": 2
+    },
+    {
+      "id": "S0003",
+      "kind": "section",
+      "start": 424,
+      "end": 1044,
+      "line": 15,
+      "text": "## Fala\n\nAntes de falar em modelos e grafos, vamos situar a tarefa na orçamentação de uma obra.\n\nO orçamento parte dos serviços previstos no projeto: é preciso identificar o que será executado, medir as quantidades e estimar os custos unitários [TCU, 2014]. O custo unitário é o custo de uma unidade de serviço, e a planilha reúne descrições, unidades, quantidades e valores dos itens [TCU, 2014].\n\nNosso recorte é associar a descrição de um serviço à sua referência no catálogo. Não estimamos as quantidades nem calculamos o orçamento completo.\n\nÉ essa associação que vamos acompanhar agora em um exemplo de instalação.",
+      "heading": "H0003",
+      "level": 2
+    },
+    {
+      "id": "T0003",
+      "kind": "transition",
+      "start": 45,
+      "end": 237,
+      "line": 5,
+      "text": "Orçamentar envolve identificar e quantificar serviços e avaliar seus custos unitários [TCU, 2014].\n\nProjeto → Serviços e quantidades → Custos de referência → Planilha orçamentária [TCU, 2014].",
+      "source": "P0001",
+      "target": "P0002",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0004",
+      "kind": "transition",
+      "start": 145,
+      "end": 333,
+      "line": 7,
+      "text": "Projeto → Serviços e quantidades → Custos de referência → Planilha orçamentária [TCU, 2014].\n\nEsquema simplificado; síntese visual autoral baseada em TCU [2014, páginas 18, 20–21 e 37–38].",
+      "source": "P0002",
+      "target": "P0003",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0005",
+      "kind": "transition",
+      "start": 239,
+      "end": 384,
+      "line": 9,
+      "text": "Esquema simplificado; síntese visual autoral baseada em TCU [2014, páginas 18, 20–21 e 37–38].\n\nNosso recorte: descrição → serviço de referência.",
+      "source": "P0003",
+      "target": "P0004",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0006",
+      "kind": "transition",
+      "start": 335,
+      "end": 422,
+      "line": 11,
+      "text": "Nosso recorte: descrição → serviço de referência.\n\nNão calculamos o orçamento completo.",
+      "source": "P0004",
+      "target": "P0005",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0007",
+      "kind": "transition",
+      "start": 386,
+      "end": 519,
+      "line": 13,
+      "text": "Não calculamos o orçamento completo.\n\n## Fala\n\nAntes de falar em modelos e grafos, vamos situar a tarefa na orçamentação de uma obra.",
+      "source": "P0005",
+      "target": "P0006",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0008",
+      "kind": "transition",
+      "start": 433,
+      "end": 821,
+      "line": 17,
+      "text": "Antes de falar em modelos e grafos, vamos situar a tarefa na orçamentação de uma obra.\n\nO orçamento parte dos serviços previstos no projeto: é preciso identificar o que será executado, medir as quantidades e estimar os custos unitários [TCU, 2014]. O custo unitário é o custo de uma unidade de serviço, e a planilha reúne descrições, unidades, quantidades e valores dos itens [TCU, 2014].",
+      "source": "P0006",
+      "target": "P0007",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0009",
+      "kind": "transition",
+      "start": 521,
+      "end": 969,
+      "line": 19,
+      "text": "O orçamento parte dos serviços previstos no projeto: é preciso identificar o que será executado, medir as quantidades e estimar os custos unitários [TCU, 2014]. O custo unitário é o custo de uma unidade de serviço, e a planilha reúne descrições, unidades, quantidades e valores dos itens [TCU, 2014].\n\nNosso recorte é associar a descrição de um serviço à sua referência no catálogo. Não estimamos as quantidades nem calculamos o orçamento completo.",
+      "source": "P0007",
+      "target": "P0008",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0010",
+      "kind": "transition",
+      "start": 823,
+      "end": 1044,
+      "line": 21,
+      "text": "Nosso recorte é associar a descrição de um serviço à sua referência no catálogo. Não estimamos as quantidades nem calculamos o orçamento completo.\n\nÉ essa associação que vamos acompanhar agora em um exemplo de instalação.",
+      "source": "P0008",
+      "target": "P0009",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "D0001",
+      "kind": "document",
+      "start": 0,
+      "end": 1044,
+      "line": 1,
+      "text": "# Do projeto ao orçamento\n\n## Texto visível\n\nOrçamentar envolve identificar e quantificar serviços e avaliar seus custos unitários [TCU, 2014].\n\nProjeto → Serviços e quantidades → Custos de referência → Planilha orçamentária [TCU, 2014].\n\nEsquema simplificado; síntese visual autoral baseada em TCU [2014, páginas 18, 20–21 e 37–38].\n\nNosso recorte: descrição → serviço de referência.\n\nNão calculamos o orçamento completo.\n\n## Fala\n\nAntes de falar em modelos e grafos, vamos situar a tarefa na orçamentação de uma obra.\n\nO orçamento parte dos serviços previstos no projeto: é preciso identificar o que será executado, medir as quantidades e estimar os custos unitários [TCU, 2014]. O custo unitário é o custo de uma unidade de serviço, e a planilha reúne descrições, unidades, quantidades e valores dos itens [TCU, 2014].\n\nNosso recorte é associar a descrição de um serviço à sua referência no catálogo. Não estimamos as quantidades nem calculamos o orçamento completo.\n\nÉ essa associação que vamos acompanhar agora em um exemplo de instalação.",
+      "scope": "fragment"
+    },
+    {
+      "id": "G0001",
+      "kind": "fragment",
+      "start": 0,
+      "end": 1044,
+      "line": 1,
+      "text": "# Do projeto ao orçamento\n\n## Texto visível\n\nOrçamentar envolve identificar e quantificar serviços e avaliar seus custos unitários [TCU, 2014].\n\nProjeto → Serviços e quantidades → Custos de referência → Planilha orçamentária [TCU, 2014].\n\nEsquema simplificado; síntese visual autoral baseada em TCU [2014, páginas 18, 20–21 e 37–38].\n\nNosso recorte: descrição → serviço de referência.\n\nNão calculamos o orçamento completo.\n\n## Fala\n\nAntes de falar em modelos e grafos, vamos situar a tarefa na orçamentação de uma obra.\n\nO orçamento parte dos serviços previstos no projeto: é preciso identificar o que será executado, medir as quantidades e estimar os custos unitários [TCU, 2014]. O custo unitário é o custo de uma unidade de serviço, e a planilha reúne descrições, unidades, quantidades e valores dos itens [TCU, 2014].\n\nNosso recorte é associar a descrição de um serviço à sua referência no catálogo. Não estimamos as quantidades nem calculamos o orçamento completo.\n\nÉ essa associação que vamos acompanhar agora em um exemplo de instalação."
+    }
+  ],
+  "exclusions": [],
+  "risks": [],
+  "automatic_failures": []
+}

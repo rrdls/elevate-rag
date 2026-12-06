@@ -1,0 +1,701 @@
+{
+  "schema_version": 1,
+  "kind": "independent_article_coverage_delta",
+  "state": "FIVE_PRIOR_COVERAGE_ITEMS_RECONCILED_ONLY",
+  "reviewer": {
+    "id": "/root/html_article_coverage",
+    "independence": "Revisor distinto do autor das falas 29/39; não editou conteúdo nesta rodada. A matriz histórica v2 foi escrita por este mesmo revisor."
+  },
+  "checked_at": "2026-10-18T02:22:58.514Z",
+  "contract": {
+    "operation": "review",
+    "scope": "Rechecagem das pendências de cobertura A30/A32/A45 e disposição das sínteses A07/A36; não certificação das 45 telas.",
+    "language": "pt-BR",
+    "profile": "/home/rrdls/eqm-code-renato-ramos/perfil-escrita.json",
+    "profile_overrides": {
+      "audience": "Cientistas da Computação em apresentação de congresso",
+      "reader_context": "Não presumir domínio de Engenharia Civil/SINAPI. Artigo apresentado com detalhamento autorizado da dissertação/código, sem atribuição de novos experimentos ao artigo."
+    },
+    "permitted_sources": [
+      "Artigo ENIAC local completo",
+      "Roteiro e deck compilado atuais",
+      "Código-fonte do avaliador, proposta e comparador",
+      "Matriz v2 como histórico, não aprovação"
+    ],
+    "excluded_sources": [
+      "Resultados posteriores da dissertação como prova de resultados publicados",
+      "Nova avaliação bibliográfica exaustiva não executada",
+      "PDF novo ainda indisponível"
+    ],
+    "position": "embedded",
+    "read_context_slides": [
+      8,
+      9,
+      21,
+      28,
+      29,
+      30,
+      31,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+    ]
+  },
+  "source_files": [
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+      "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+      "sha256": "335d2e17d78cb905ddab5576b6c1f6c2536712dae94cb5d47268541bf2fa2c6d"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/deck.json",
+      "sha256": "4a1cc794c9843a66171cdae3101f14c75cb4b0ae414890c6801f732df5486ee2"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/src/content/results.json",
+      "sha256": "341df51c713987c1687b6c8395429782971451af9668d652413962b9b70cdd76"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/evaluation_kg/metrics.py",
+      "sha256": "3ad1e210598de0b12a97db003890326468e55e803e70ec36b3d75a21127db8ef"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/evaluation_kg/evaluator.py",
+      "sha256": "f3f70757b1292190bc03bb7ad42a3dedfd9f3102ba113cf10092f01c09135a59"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/pipeline.py",
+      "sha256": "0bae46d982ba579bdf60a548de5b9fd21dd7e6b890965095929f14f3fb0d16f8"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/semantic_baseline/pipeline.py",
+      "sha256": "515ccccd36c7e57d5134da788c3ab36e4b91377c145d76f29c3201948c91c2cb"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/cobertura-artigo-45-v2.json",
+      "sha256": "32faf50bcc7b587bd06c115229ce973bcdb4b1b2fee6e2c95f73c84184d4f2d1"
+    }
+  ],
+  "instruction_files": [
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/.agents/skills/create-html-slides/SKILL.md",
+      "sha256": "005628b3c61f5f03be80e73b53106dd31f347f60913f79ae92985278ae4ac469"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/.agents/skills/create-html-slides/references/review-criteria.json",
+      "sha256": "7bd23eed9972cd2f6ea601a49b005474aee532562fafef6e222c04194a3bafac"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/.agents/skills/create-html-slides/references/review-protocol.md",
+      "sha256": "9674de49a59e9725560855e431f0cf21becf1b8b6dc860f78b3746633d20a2af"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/.agents/skills/write-scientific-text/SKILL.md",
+      "sha256": "fb0a918315deab85117c42ecd24277ea83e5394c68bcee5d9dd1eb3a38631f11"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/.agents/skills/write-scientific-text/references/criteria.json",
+      "sha256": "516a705a154bd207268f16d67149109cdd23bd9a7a0ff23c1243662d70f6f856"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/.agents/skills/write-scientific-text/references/review-protocol.md",
+      "sha256": "08d3657338440204a38daf4f4bb2f716e8967a882dbaccb78591ec4fbb5edcfb"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/.agents/skills/write-scientific-text/references/draft-source-workflow.md",
+      "sha256": "819296c3c863159dadd8c884b4a3db7524a3700ac8c39fde4707037e6c62ae35"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/.agents/skills/write-scientific-text/references/evidence-and-reporting.md",
+      "sha256": "629c92bed89a2c72c00db563267c1798df385bedef7b693c403cc00436c9eb23"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/.agents/skills/write-scientific-text/references/attribution-and-references.md",
+      "sha256": "c9949a6bd38f83c32357caf82556ab0f1636cadce502b5182785ca931469988a"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/perfil-escrita.json",
+      "sha256": "115e7ff7e58d6cd0eed4578bdc927176d3d340bfca70e80b40c7f1ead89e700d"
+    }
+  ],
+  "version_comparison": {
+    "against_snapshot": "2026-10-18T02:15:08.763Z",
+    "changed_slides": [
+      {
+        "slide": 29,
+        "fields": [
+          "notes"
+        ]
+      },
+      {
+        "slide": 39,
+        "fields": [
+          "notes"
+        ]
+      }
+    ],
+    "unchanged": "Os outros 43 objetos de deck.json são idênticos, por comparação JSON de campos. As linhas projetadas de 29/39 também não mudaram. Isso demonstra o delta, não transfere aceitação científica/visual."
+  },
+  "findings": [
+    {
+      "id": "A32",
+      "previous_status": "NOT_EXPLICIT",
+      "disposition": "RESOLVED_LOCAL_COVERAGE",
+      "slides": [
+        29,
+        30,
+        31,
+        35
+      ],
+      "statement_status": "Procedimento próprio reportado, confrontado com código; exemplo de igualdade é didático, não resultado experimental novo.",
+      "claims": [
+        {
+          "id": "A32.1",
+          "quote": "Antes da comparação, normalizamos rótulos textuais para maiúsculas, removemos diacríticos e reduzimos sequências de espaços a um; nos valores de atributos, também retiramos os espaços internos.",
+          "status": "PASS",
+          "reason": "As duas transformações são separadas: _normalize aplica strip, upper, NFD/remoção de marcas e colapso de espaços; _normalize_attribute_value também remove os espaços. O momento declarado é a comparação de avaliação, não a recuperação.",
+          "evidence": [
+            {
+              "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+              "sha256": "335d2e17d78cb905ddab5576b6c1f6c2536712dae94cb5d47268541bf2fa2c6d",
+              "locator": "Slide 29 / Fala",
+              "quote": "Antes da comparação, normalizamos rótulos textuais para maiúsculas, removemos diacríticos e reduzimos sequências de espaços a um; nos valores de atributos, também retiramos os espaços internos."
+            },
+            {
+              "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+              "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d",
+              "locator": "Evaluation Metrics, linha 151",
+              "quote": "Before comparison, textual labels are normalized by converting them to uppercase, removing diacritics, and collapsing whitespace; attribute values are additionally normalized by removing internal spaces."
+            },
+            {
+              "path": "/home/rrdls/eqm-code-renato-ramos/src/evaluation_kg/metrics.py",
+              "sha256": "3ad1e210598de0b12a97db003890326468e55e803e70ec36b3d75a21127db8ef",
+              "locator": "18–32; 120–125"
+            }
+          ]
+        },
+        {
+          "id": "A32.2",
+          "quote": "Assim, os valores 100 MM e 100MM têm a mesma forma normalizada.",
+          "status": "PASS",
+          "reason": "Teste direto das funções produziu 100MM para ambos os valores de atributo e TP=1/FP=0/FN=0. Para rótulos gerais, o espaço interno é preservado: o exemplo não autoriza essa igualdade fora do valor de atributo.",
+          "evidence": [
+            {
+              "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+              "sha256": "335d2e17d78cb905ddab5576b6c1f6c2536712dae94cb5d47268541bf2fa2c6d",
+              "locator": "Slide 29 / Fala",
+              "quote": "Assim, os valores 100 MM e 100MM têm a mesma forma normalizada."
+            },
+            {
+              "path": "/home/rrdls/eqm-code-renato-ramos/src/evaluation_kg/metrics.py",
+              "sha256": "3ad1e210598de0b12a97db003890326468e55e803e70ec36b3d75a21127db8ef",
+              "locator": "18–32; extraction_metrics, 120–125"
+            }
+          ]
+        }
+      ],
+      "criteria": [
+        {
+          "catalog": "slides",
+          "id": "C01",
+          "status": "PASS",
+          "reason": "Há destino oral explícito do detalhe publicado, compatível com as funções consultadas."
+        },
+        {
+          "catalog": "slides",
+          "id": "C02",
+          "status": "PASS",
+          "reason": "Entrada 100 MM/100MM, operação de retirar espaços internos de valores e saída comum podem ser reconstruídas; a preparação vem antes das métricas nas telas 30–31/35."
+        },
+        {
+          "catalog": "scientific",
+          "ids": [
+            "F01",
+            "F06",
+            "F12",
+            "F16",
+            "F17",
+            "F19",
+            "S02"
+          ],
+          "status": "LOCAL_DIAGNOSTIC_SUPPORT",
+          "reason": "Proposições, momento, distinção rótulo/valor, exemplo e função na comparação foram examinados. Não é o preenchimento de todos os pares científicos do fragmento."
+        }
+      ]
+    },
+    {
+      "id": "A30",
+      "previous_status": "PARTIAL",
+      "disposition": "RESOLVED_AS_REPORTED_PROTOCOL_WITH_IMPLEMENTATION_QUALIFICATION",
+      "slides": [
+        21,
+        29,
+        30,
+        37,
+        39
+      ],
+      "statement_status": "Protocolo próprio relatado versus controles observados no código, explicitamente distinguidos.",
+      "claims": [
+        {
+          "id": "A30.1",
+          "quote": "Solicitamos saídas estruturadas quando o modelo e o provedor oferecem suporte.",
+          "status": "PASS",
+          "reason": "Preserva a condicional publicada na linha 144, sem prometer JSON nativo universal ou configuração interna idêntica. Não foi auditada nesta rodada a matriz histórica de suporte de todos os provedores.",
+          "evidence": [
+            {
+              "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+              "sha256": "335d2e17d78cb905ddab5576b6c1f6c2536712dae94cb5d47268541bf2fa2c6d",
+              "locator": "Slide 29 / Fala",
+              "quote": "Solicitamos saídas estruturadas quando o modelo e o provedor oferecem suporte."
+            },
+            {
+              "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+              "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d",
+              "locator": "Implementation and Model Configuration, linha 144",
+              "quote": "Structured outputs are used when supported by the selected model and provider."
+            }
+          ]
+        },
+        {
+          "id": "A30.2",
+          "quote": "No protocolo relatado, falhas de estrutura, respostas indisponíveis e rótulos inválidos são condições não resolvidas; isso não significa que todas as recepções executem os mesmos controles de validade.",
+          "status": "PASS",
+          "reason": "As classes ausentes foram acrescentadas e atribuídas ao protocolo relatado. A ressalva impede tratá-las como auditoria de uma validação uniforme. A proposição forte do artigo sobre códigos ausentes da lista não foi simplesmente repetida como garantia da proposta.",
+          "evidence": [
+            {
+              "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+              "sha256": "335d2e17d78cb905ddab5576b6c1f6c2536712dae94cb5d47268541bf2fa2c6d",
+              "locator": "Slide 29 / Fala",
+              "quote": "No protocolo relatado, falhas de estrutura, respostas indisponíveis e rótulos inválidos são condições não resolvidas; isso não significa que todas as recepções executem os mesmos controles de validade."
+            },
+            {
+              "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+              "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d",
+              "locator": "Implementation and Model Configuration, linha 144",
+              "quote": "Invalid structured outputs, unavailable responses, invalid intermediate labels, or final codes absent from the candidate list are marked as unresolved."
+            },
+            {
+              "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/pipeline.py",
+              "sha256": "0bae46d982ba579bdf60a548de5b9fd21dd7e6b890965095929f14f3fb0d16f8",
+              "locator": "333–389 (_invoke_structured); 1072–1092 (filtro de classes); 404–424 e 2184–2212 (recepção final)"
+            }
+          ]
+        },
+        {
+          "id": "A30.3",
+          "quote": "Mesmas entradas e limite final não significam pós-controles idênticos: como vimos na tela 21, o híbrido também confere pertencimento à lista, deduplica códigos e recupera as descrições oficiais, enquanto a recepção da proposta limita a quantidade.",
+          "status": "PASS",
+          "reason": "Baseline descarta código vazio, repetido ou fora do índice e retorna o registro candidato; a proposta usa max_length e corte da lista, sem teste de pertencimento nessa recepção. A conexão explícita à tela 21 conserva o limite de implementação.",
+          "evidence": [
+            {
+              "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+              "sha256": "335d2e17d78cb905ddab5576b6c1f6c2536712dae94cb5d47268541bf2fa2c6d",
+              "locator": "Slide 29 / Fala",
+              "quote": "Mesmas entradas e limite final não significam pós-controles idênticos: como vimos na tela 21, o híbrido também confere pertencimento à lista, deduplica códigos e recupera as descrições oficiais, enquanto a recepção da proposta limita a quantidade."
+            },
+            {
+              "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+              "sha256": "335d2e17d78cb905ddab5576b6c1f6c2536712dae94cb5d47268541bf2fa2c6d",
+              "locator": "Slide 21 / Fala",
+              "quote": "Na implementação da proposta, a recepção limita a quantidade, mas não confere explicitamente se todo código devolvido pertence aos candidatos."
+            },
+            {
+              "path": "/home/rrdls/eqm-code-renato-ramos/src/semantic_baseline/pipeline.py",
+              "sha256": "515ccccd36c7e57d5134da788c3ab36e4b91377c145d76f29c3201948c91c2cb",
+              "locator": "181–215"
+            },
+            {
+              "path": "/home/rrdls/eqm-code-renato-ramos/src/chain_kg/pipeline.py",
+              "sha256": "0bae46d982ba579bdf60a548de5b9fd21dd7e6b890965095929f14f3fb0d16f8",
+              "locator": "404–424; 2184–2212"
+            }
+          ]
+        }
+      ],
+      "criteria": [
+        {
+          "catalog": "slides",
+          "id": "C01",
+          "status": "PASS",
+          "reason": "Condição de suporte e categorias de falha têm destino oral explícito e origem no protocolo do artigo."
+        },
+        {
+          "catalog": "slides",
+          "id": "C03",
+          "status": "PASS",
+          "reason": "O texto separa instrução, protocolo reportado, filtro efetivo do baseline e ausência de pertencimento na recepção final da proposta; não apresenta prompt como garantia."
+        },
+        {
+          "catalog": "scientific",
+          "ids": [
+            "F01",
+            "F05",
+            "F06",
+            "F16",
+            "F17",
+            "F20",
+            "D06"
+          ],
+          "status": "LOCAL_DIAGNOSTIC_SUPPORT",
+          "reason": "Examinadas a força modal, as falhas e a fronteira entre procedimento reportado e código. Não foi repetida cada falha histórica nem validado todo backend."
+        }
+      ]
+    },
+    {
+      "id": "A45",
+      "previous_status": "PARTIAL",
+      "disposition": "RESOLVED_LOCAL_COVERAGE",
+      "slides": [
+        39,
+        40,
+        41
+      ],
+      "statement_status": "Caracterização do benchmark reportada no artigo e interpretação condicional; vantagem em narrativas permanece hipótese/futuro.",
+      "claims": [
+        {
+          "id": "A45.1",
+          "quote": "No benchmark, as descrições de planilha frequentemente são curtas e reúnem termos relevantes em um item.",
+          "status": "PASS",
+          "reason": "A caracterização permanece limitada ao benchmark, como na discussão do artigo; não vira afirmação sobre todas as planilhas ou todo SINAPI.",
+          "evidence": [
+            {
+              "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+              "sha256": "335d2e17d78cb905ddab5576b6c1f6c2536712dae94cb5d47268541bf2fa2c6d",
+              "locator": "Slide 39 / Fala",
+              "quote": "No benchmark, as descrições de planilha frequentemente são curtas e reúnem termos relevantes em um item."
+            },
+            {
+              "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+              "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d",
+              "locator": "Error Patterns and Limitations, linha 259",
+              "quote": "The benchmark is based on spreadsheet-derived descriptions, which are often short and concentrate relevant lexical evidence in a single item."
+            }
+          ]
+        },
+        {
+          "id": "A45.2",
+          "quote": "Esse formato pode favorecer a busca híbrida quando o serviço correto compartilha termos explícitos com a entrada e se permite uma lista candidata maior; é uma possibilidade discutida, não um efeito causal isolado por esta comparação.",
+          "status": "PASS",
+          "reason": "Preserva as condições de compartilhamento lexical e k maior e a modalidade de possibilidade. A continuação em 40 exige nova avaliação para narrativas longas, e 41 mantém a conclusão no recorte observado.",
+          "evidence": [
+            {
+              "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+              "sha256": "335d2e17d78cb905ddab5576b6c1f6c2536712dae94cb5d47268541bf2fa2c6d",
+              "locator": "Slide 39 / Fala",
+              "quote": "Esse formato pode favorecer a busca híbrida quando o serviço correto compartilha termos explícitos com a entrada e se permite uma lista candidata maior; é uma possibilidade discutida, não um efeito causal isolado por esta comparação."
+            },
+            {
+              "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+              "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d",
+              "locator": "Error Patterns and Limitations, linha 259",
+              "quote": "This setting can favor direct hybrid retrieval when the correct SINAPI service shares explicit terms with the source description and a larger candidate list is allowed."
+            },
+            {
+              "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+              "sha256": "335d2e17d78cb905ddab5576b6c1f6c2536712dae94cb5d47268541bf2fa2c6d",
+              "locator": "Slide 40 / Fala",
+              "quote": "verificar uma vantagem nesse cenário ainda exige outro desenho de avaliação."
+            },
+            {
+              "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+              "sha256": "335d2e17d78cb905ddab5576b6c1f6c2536712dae94cb5d47268541bf2fa2c6d",
+              "locator": "Slide 41 / Fala",
+              "quote": "no recorte avaliado, não geração de um orçamento completo nem garantia irrestrita de compatibilidade."
+            }
+          ]
+        }
+      ],
+      "criteria": [
+        {
+          "catalog": "slides",
+          "id": "C01",
+          "status": "PASS",
+          "reason": "A ressalva do artigo agora está exposta, sem acrescentar resultado da dissertação."
+        },
+        {
+          "catalog": "slides",
+          "id": "C02",
+          "status": "PASS",
+          "reason": "O contraste curto/concentrado versus longo/distribuído liga o benchmark atual à investigação futura."
+        },
+        {
+          "catalog": "scientific",
+          "ids": [
+            "F05",
+            "F06",
+            "F08",
+            "F10",
+            "F11",
+            "F17",
+            "S04"
+          ],
+          "status": "LOCAL_DIAGNOSTIC_SUPPORT",
+          "reason": "Caracterização, condições e interpretação foram separadas; não foi alegada identificação causal nem superioridade comprovada em narrativas."
+        }
+      ]
+    }
+  ],
+  "optional_syntheses": [
+    {
+      "id": "A07",
+      "previous_status": "PARTIAL_OPTIONAL_SYNTHESIS",
+      "disposition": "JUSTIFIED_NONEXHAUSTIVE_PRESENTATION_SYNTHESIS",
+      "status": "PASS_FOR_COVERAGE_CHOICE_ONLY",
+      "reason": "A função das telas 8–9 é situar tarefas e saídas, não reproduzir todas as obras da seção de literatura. Há custo/classificação/extração em 8 e KG+LLM para ativos/consulta de edificações em 9, seguidos do recorte de catálogo e decisões intermediárias. Product matching/Stellmacher é um terceiro exemplo da mesma família no artigo; omiti-lo da apresentação não remove método, resultado, limitação ou conclusão próprios. A fala não afirma busca exaustiva, exclusividade universal nem comparação de desempenho entre estudos.",
+      "not_authorized": "Esta escolha não aprova novamente as proposições atribuídas às quatro obras e não comprova ter lido Stellmacher. Se o novo roteiro passar a fazer comparação específica com product matching, será necessário consultar a fonte primária.",
+      "external_source_access_this_round": "NOT_REASSESSED",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d",
+          "locator": "Related Work, linhas 57–63"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "335d2e17d78cb905ddab5576b6c1f6c2536712dae94cb5d47268541bf2fa2c6d",
+          "locator": "Slide 8 / Fala",
+          "quote": "sem declarar que todo trabalho anterior se limita a classificar."
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "335d2e17d78cb905ddab5576b6c1f6c2536712dae94cb5d47268541bf2fa2c6d",
+          "locator": "Slide 9 / Fala",
+          "quote": "Não compararemos os números desses estudos com os nossos."
+        }
+      ]
+    },
+    {
+      "id": "A36",
+      "previous_status": "PARTIAL_OPTIONAL_DETAIL",
+      "disposition": "JUSTIFIED_SYNTHESIS_OF_REPORTED_OPERATIONAL_DIAGNOSTICS",
+      "status": "PASS_FOR_COVERAGE_CHOICE_ONLY",
+      "reason": "A apresentação mostra o trade-off efetivamente tabulado: chamadas/tokens em 36, saídas vazias em 37 e saídas rastreáveis em 38. Limites de candidatos e recuperação também têm destinos em 29/33, sem equiparar suas métricas às taxas operacionais apenas listadas. A lista do artigo menciona tamanho de candidatos, taxa de resolução/recuperação e tempo como diagnósticos coletados, mas não publica tabela de valores desses campos. Não enumerar todo campo de log é síntese de relato, não supressão de resultado desfavorável conhecido.",
+      "not_authorized": "Não converter os tokens em preço ou latência; não afirmar que todos os diagnósticos coletados foram apresentados; não inventar valores para os campos sem tabela publicada. A existência e os resultados de cada campo não foram recontados nesta rodada.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/artefatos-artigo/template-latex/sbc-template.tex",
+          "sha256": "fa2074767cfc51e895caa0bf47835b6d1960fdc26269b464f4f4a9e71629e77d",
+          "locator": "Implementation and Model Configuration, linha 140; Evaluation Metrics, linha 159; Table 3, linhas 226–250"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "335d2e17d78cb905ddab5576b6c1f6c2536712dae94cb5d47268541bf2fa2c6d",
+          "locator": "Slide 36 / Fala",
+          "quote": "Esses indicadores não medem preço, tempo de resposta ou custo integral de implantação."
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "335d2e17d78cb905ddab5576b6c1f6c2536712dae94cb5d47268541bf2fa2c6d",
+          "locator": "Slide 37 / Fala",
+          "quote": "os valores intermediários do comparador aqui mostrados vêm da conferência dos registros preservados."
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "335d2e17d78cb905ddab5576b6c1f6c2536712dae94cb5d47268541bf2fa2c6d",
+          "locator": "Slide 38 / Fala",
+          "quote": "Rastreabilidade é uma condição de inspeção, não prova automática de correção."
+        }
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "from": "21",
+      "to": "29",
+      "relation": "Retomada explícita dos pós-controles diferentes",
+      "status": "PASS",
+      "reason": "A ressalva de pertencimento da seleção precede e qualifica o protocolo; a frase nova não a revoga.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "335d2e17d78cb905ddab5576b6c1f6c2536712dae94cb5d47268541bf2fa2c6d",
+          "locator": "Slide 21 / Fala",
+          "quote": "não confere explicitamente se todo código devolvido pertence aos candidatos."
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "335d2e17d78cb905ddab5576b6c1f6c2536712dae94cb5d47268541bf2fa2c6d",
+          "locator": "Slide 29 / Fala",
+          "quote": "como vimos na tela 21"
+        }
+      ]
+    },
+    {
+      "from": "29 / normalização",
+      "to": "30–31 / métricas; 35 / atributos",
+      "relation": "Preparação antes da comparação",
+      "status": "PASS",
+      "reason": "A normalização é apresentada antes de Hit/Recall/F1 e antes dos subconjuntos; a igualdade 100MM não vira equivalência técnica entre serviços.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "335d2e17d78cb905ddab5576b6c1f6c2536712dae94cb5d47268541bf2fa2c6d",
+          "locator": "Slide 29 / Fala",
+          "quote": "nos valores de atributos, também retiramos os espaços internos."
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "335d2e17d78cb905ddab5576b6c1f6c2536712dae94cb5d47268541bf2fa2c6d",
+          "locator": "Slide 30 / Fala",
+          "quote": "As duas métricas observam momentos diferentes."
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "335d2e17d78cb905ddab5576b6c1f6c2536712dae94cb5d47268541bf2fa2c6d",
+          "locator": "Slide 31 / Fala",
+          "quote": "Nos resultados de atributos, calculamos o F1 de cada descrição"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "335d2e17d78cb905ddab5576b6c1f6c2536712dae94cb5d47268541bf2fa2c6d",
+          "locator": "Slide 35 / Fala",
+          "quote": "348 descrições com atributos na referência."
+        }
+      ]
+    },
+    {
+      "from": "38 / diagnóstico",
+      "to": "39 / alcance",
+      "relation": "Qualificação, não demonstração causal",
+      "status": "PASS",
+      "reason": "Saídas examináveis não revelam o raciocínio interno; a ressalva lexical não atribui causalidade ao desempenho observado.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "335d2e17d78cb905ddab5576b6c1f6c2536712dae94cb5d47268541bf2fa2c6d",
+          "locator": "Slide 38 / Fala",
+          "quote": "Não atribuímos uma causa comprovada a um caso real."
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "335d2e17d78cb905ddab5576b6c1f6c2536712dae94cb5d47268541bf2fa2c6d",
+          "locator": "Slide 39 / Fala",
+          "quote": "não um efeito causal isolado por esta comparação."
+        }
+      ]
+    },
+    {
+      "from": "39",
+      "to": "40–41",
+      "relation": "Limite do benchmark → investigação futura → síntese restrita",
+      "status": "PASS",
+      "reason": "A vantagem possível no formato curto não prova vantagem do grafo em narrativas. A fala 40 exige novo desenho e a conclusão 41 não incorpora experimento novo.",
+      "evidence": [
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "335d2e17d78cb905ddab5576b6c1f6c2536712dae94cb5d47268541bf2fa2c6d",
+          "locator": "Slide 39 / Fala",
+          "quote": "pode favorecer a busca híbrida"
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "335d2e17d78cb905ddab5576b6c1f6c2536712dae94cb5d47268541bf2fa2c6d",
+          "locator": "Slide 40 / Fala",
+          "quote": "ainda exige outro desenho de avaliação."
+        },
+        {
+          "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/ROTEIRO-MESTRE.md",
+          "sha256": "335d2e17d78cb905ddab5576b6c1f6c2536712dae94cb5d47268541bf2fa2c6d",
+          "locator": "Slide 41 / Fala",
+          "quote": "no recorte avaliado"
+        }
+      ]
+    }
+  ],
+  "direct_test": {
+    "kind": "local_function_test_not_experimental_rerun",
+    "input_pairs": [
+      [
+        "100 MM",
+        "100MM"
+      ]
+    ],
+    "label_normalization": [
+      "100 MM",
+      "100MM"
+    ],
+    "attribute_value_normalization": [
+      "100MM",
+      "100MM"
+    ],
+    "attribute_metrics": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    "additional_case": {
+      "input": "  dimensão   nominal  ",
+      "label": "DIMENSAO NOMINAL",
+      "attribute_value": "DIMENSAONOMINAL"
+    },
+    "source": {
+      "path": "/home/rrdls/eqm-code-renato-ramos/src/evaluation_kg/metrics.py",
+      "sha256": "3ad1e210598de0b12a97db003890326468e55e803e70ec36b3d75a21127db8ef",
+      "locator": "18–32; extraction_metrics, 120–125"
+    }
+  },
+  "automatic_inspection": {
+    "input": "Projeção temporária fiel das falas completas 29/39, sem afirmar que sejam slides adjacentes",
+    "temporary_directory": "/tmp/eniac-cobertura-v3-E0R7jR",
+    "input_sha256": "ff862868189bfea565abe5bb7fa1ab21b449feab9b4e9da293ce24dc3638d0ef",
+    "scan": {
+      "exit_code": 0,
+      "state": "NEEDS_REVIEW",
+      "automatic_failures": [],
+      "parser_units": 45,
+      "risks": 3
+    },
+    "risk_examination": [
+      {
+        "quote": "isso",
+        "reason": "O antecedente local é o protocolo relatado e suas classes de falha; a negação limita a inferência de controles uniformes."
+      },
+      {
+        "quote": "todos",
+        "reason": "Integra a negação de isolamento causal da ontologia em relação aos demais componentes; não afirma superioridade universal."
+      },
+      {
+        "quote": "relevantes",
+        "reason": "Termos da descrição que fornecem evidência lexical para o item; a frase seguinte explicita a condição de termos compartilhados com o serviço correto."
+      }
+    ],
+    "gate": {
+      "exit_code": 1,
+      "state": "REJECTED",
+      "reason": "Foi executado sobre o template temporário de diagnóstico ainda UNKNOWN, não sobre o registro científico canônico. Os 601 pares científicos não foram preenchidos nem declarados aceitos. Este parecer local não é aprovação do fragmento inteiro."
+    },
+    "projection_limit": "A transição mecânica entre os dois blocos da projeção não corresponde à sequência real 29→39. As conexões reais estão discriminadas separadamente."
+  },
+  "source_requests": {
+    "new_user_downloads": [],
+    "agent_work_remaining": [
+      "Integração das disposições no registro canônico pelo coordenador",
+      "Gate científico completo da versão atual",
+      "Exame das telas/páginas após novo PDF e estabilização técnica"
+    ]
+  },
+  "bounded_conclusion": {
+    "g01": "As três lacunas materiais de cobertura desta rodada foram fechadas no roteiro/fala; A07/A36 têm síntese proporcional explicitamente justificada. Isso não equivale ao gate G01 de todo o deck.",
+    "g02": "Conexões locais reexaminadas; não aprovação integral da narrativa.",
+    "scientific": "NOT_APPROVED_BY_THIS_DIAGNOSTIC",
+    "pdf": "UNKNOWN_NEW_EXPORT_NOT_EXAMINED",
+    "visual": "NOT_REVIEWED_THIS_ROUND"
+  },
+  "limits": [
+    "O artigo é a fonte do relato publicado. O código qualifica o mecanismo; não prova por si a execução histórica de todos os tipos de falha.",
+    "Nenhum dado, resultado, app, roteiro, registro canônico ou arquivo Git foi alterado. A v2 foi preservada.",
+    "Acesso e suporte de novas obras externas não foram reavaliados; não foi conduzida revisão bibliográfica exaustiva.",
+    "Os outros 44 tópicos da matriz v2 não receberam nova auditoria científica integral nesta rodada.",
+    "Alterações posteriores invalidam as unidades e conexões afetadas."
+  ]
+}

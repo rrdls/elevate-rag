@@ -1,0 +1,11 @@
+# Limpeza para chamadas vetoriais — slide04 compacto
+
+18/10/2026. Edição com a ferramenta integrada de imagem, sobre `01-torneira-v2-setas.png`, salva sem sobrescrever a arte aprovada. Saída: `01-torneira-v3-sem-anotacoes.png`, 1672×941. Usada somente no componente de contextualização; os outros slides continuam com a imagem v2. Rótulos, setas e códigos desta nova composição são texto/SVG nativo, não texto gerado na imagem.
+
+## Prompt executado
+
+Use case: precise-object-edit. Image 1 is the edit target, not a style reference. This is a surgical cleanup of an approved scientific illustration, not a redesign. Keep the exact three faucet products, their shapes, positions, relative sizes, perspective, chrome reflections, marble countertop and basin context completely unchanged. Keep the same landscape 16:9 canvas and composition: large sensor faucet on the left, pressure-button faucet upper-right, lever faucet lower-right. The black sensor window on the front of the left faucet MUST remain intact, the pressure push-button and lever must remain intact. Remove ALL text and all numbers everywhere, including heading, three service codes, bottom attribute panels, footer; remove the bottom attribute panels/icons and dividing rules entirely, replacing with the same plain white background. Remove ALL teal annotation boxes, curved callout arrows, and the teal radiating sensor-wave graphic. Fill removed areas seamlessly with the existing white background or marble texture. Do not invent any label, title, number, icon, arrow or extra object. No text anywhere. Preserve the original faucet geometries and mounting bases; do not add wall mounting or change their installation. Leave negative space around each original faucet for separate vector callouts to be overlaid in HTML. Output only the cleaned illustration sheet, no surrounding slide or UI.
+
+## Inspeção da base
+
+Conferidos visualmente: três torneiras, janela preta do sensor, botão de pressão, alavanca e fixação de mesa preservados; rótulos, números e painéis antigos ausentes. Ilustração esquemática, sem escala: bancada/lavatório são contexto, não componentes adicionais do serviço. A imagem não substitui o KG ou o caderno como fonte de atributos.

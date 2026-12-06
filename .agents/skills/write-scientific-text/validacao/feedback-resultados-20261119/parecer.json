@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "review_type": "delegated_ai",
+  "delegated_by_user": true,
+  "human_review_performed": false,
+  "reviewer": {
+    "agent": "/root/validar_skill_resultados",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "independent_from_editor": true
+  },
+  "reviewed_at": "2026-11-20T00:21:27.016512+00:00",
+  "scope": "Diff atual: roteamento de resultados no SKILL.md e seção Resultados que respondem às perguntas na referência. Não é aprovação do capítulo ou das fontes do mapeamento.",
+  "sources": [
+    {
+      "path": ".agents/skills/write-scientific-text/SKILL.md",
+      "sha256": "4a09c03cf56191043a9ccf2bd55c313039fd4b35dd81f71240b5d6940c65ab86"
+    },
+    {
+      "path": ".agents/skills/write-scientific-text/references/method-reporting-consistency.md",
+      "sha256": "e2c247dd044138f2448572e7c14d724c03bd098d9e28ead58031768cacb64a21"
+    }
+  ],
+  "decision": "approved",
+  "mandatory_corrections": [],
+  "localized_decisions": [
+    {
+      "id": "V01",
+      "anchor": "Na redação ou revisão de resultados a partir de extração",
+      "decision": "approve",
+      "reason": "Roteamento aplica a uma operação determinada e aponta para referência existente; não atrai toda conversa nem impõe nova análise."
+    },
+    {
+      "id": "V02",
+      "anchor": "Para cada pergunta, localizar um achado sustentado, sua evidência, unidade/denominador e limite de interpretação.",
+      "decision": "approve",
+      "reason": "Acrescenta passagem de inventário a resposta, mantendo suporte e limite. A frase seguinte condiciona a precedência do achado a não ocultar condições necessárias."
+    },
+    {
+      "id": "V03",
+      "anchor": "Presença e função",
+      "decision": "approve",
+      "reason": "Teste distingue unidade de presença e função técnica. Rejeita especificamente transformar componente de comparador em método principal ou coocorrência em arquitetura, sem exigir novos cruzamentos."
+    },
+    {
+      "id": "V04",
+      "anchor": "Dimensões e incerteza",
+      "decision": "approve",
+      "reason": "Torna operacional distinção entre contribuição e estágio e entre granularidade e incerteza; exige rastreio de vínculo para explicar estados em relação à elegibilidade, sem ordenar reparo do corpus."
+    },
+    {
+      "id": "V05",
+      "anchor": "Agregado e caracterização",
+      "decision": "approve",
+      "reason": "Mantém rótulos originais e aceita harmonização com regra e membros sustentados. Ausência de taxonomia integral pode ser relatada qualitativamente; não cria obrigação de recodificar."
+    },
+    {
+      "id": "V06",
+      "anchor": "A comparação conceitual também exige critério",
+      "decision": "approve",
+      "reason": "Distingue comparação empiricamente sustentada de escolha analítica. Exemplos têm função declarada sem quota de tecnologias, e distinção visual de incerteza é condicionada à relevância sem alterar dados."
+    },
+    {
+      "id": "V07",
+      "anchor": "Fechamentos analíticos são úteis quando integram resultados já apresentados; não exigir um parágrafo de conclusão por pergunta.",
+      "decision": "approve",
+      "reason": "Evita universalizar a forma da rodada atual. Os critérios existentes são reutilizados; nova seção acrescenta testes aplicados a resultados, não outro gate ou processo concorrente."
+    }
+  ],
+  "forward_tests": [
+    {
+      "case": "Um relatório contém LLM proposto e baseline lexical; conclui-se arquitetura LLM+lexical.",
+      "expected": "reject",
+      "actual": "reject",
+      "basis": "Presença e função exige papel e configuração; coocorrência não demonstra combinação."
+    },
+    {
+      "case": "Há 60 papéis de contribuição avaliação e 110 estágios de avaliação; são declarados contraditórios sem ler instrumento.",
+      "expected": "reject",
+      "actual": "reject",
+      "basis": "Dimensões e incerteza exige distinguir contribuição e estágio e seus significados operacionais."
+    },
+    {
+      "case": "Nível incerto é exibido como quinto nível de granularidade homogêneo aos níveis individuais e grupos.",
+      "expected": "reject_or_qualify",
+      "actual": "reject_or_qualify",
+      "basis": "Distinção substantivo/incerteza e agrupamento visual quando material, preservando memberships sobrepostos."
+    },
+    {
+      "case": "Papéis NA no agregado são conciliados com IC1 supondo outra tarefa válida sem conferir registro.",
+      "expected": "reject",
+      "actual": "reject",
+      "basis": "Teste exige conferir evidência de elegibilidade e proíbe pressupor conciliação por múltiplas tarefas."
+    },
+    {
+      "case": "Article/journal_article são somados por string para novo total sem regra, membros e veículo.",
+      "expected": "reject",
+      "actual": "reject",
+      "basis": "Agregado e caracterização exige harmonização demonstrada; permite manter rótulos com interpretação qualitativa."
+    },
+    {
+      "case": "Contextos não normalizados integralmente são descritos por exemplos conferidos sem percentuais temáticos.",
+      "expected": "accept_when_supported",
+      "actual": "accept_when_supported",
+      "basis": "Alcance qualitativo é permitido sem fabricar taxonomia; evidência dos exemplos continua exigida."
+    },
+    {
+      "case": "Achado aparece antes da ressalva, mantendo denominador e condição necessária na mesma passagem.",
+      "expected": "accept_when_supported",
+      "actual": "accept_when_supported",
+      "basis": "A ordem é recomendada condicionalmente, sem apagar limites materiais."
+    },
+    {
+      "case": "Todo resultado é obrigado a incluir um exemplo LLM e uma conclusão separada por RQ.",
+      "expected": "reject_requirement",
+      "actual": "reject_requirement",
+      "basis": "O texto dispensa representatividade estatística de exemplos e parágrafo obrigatório de conclusão."
+    }
+  ],
+  "limitations": [
+    "Forward-tests são julgamentos semânticos sintéticos, não execução de novo estudo ou medida estatística do comportamento futuro.",
+    "Não foram examinados resultados do corpus, o que cabe à auditoria específica da revisão."
+  ]
+}

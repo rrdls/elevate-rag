@@ -1,0 +1,6 @@
+interface:
+  display_name: "Escrita científica com testes"
+  short_description: "Escrita científica com critérios e testes de aceitação"
+  default_prompt: "Use $write-scientific-text para escrever ou revisar este trecho e executar seus testes de aceitação com evidências."
+policy:
+  allow_implicit_invocation: true

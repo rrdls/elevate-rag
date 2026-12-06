@@ -1,0 +1,109 @@
+{
+  "status": "SCOPED_SEMANTIC_DELTA_APPLIED_NOT_DECK_APPROVAL",
+  "created_at": "2026-10-18T11:31:37.852Z",
+  "coordinator": "/root",
+  "baseline_commit": "f203255733058905e808e42f0c60ce10db2d1f7f",
+  "review_before_sha256": "0e82c7d3af3571b012eddd13be84d781ec3cb20d1d72ee33656c19e929c76675",
+  "review": {
+    "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-review-v6.json",
+    "sha256": "7164a35149f376d64f1d45cbe6e51c7707c359116bbd4fda652856fa4fe2848b"
+  },
+  "changed_pairs": [
+    "S032/C02",
+    "S032/C03",
+    "S032/C04",
+    "S033/C02",
+    "S033/C03",
+    "S033/C04",
+    "S034/C02",
+    "S034/C03",
+    "S034/C04",
+    "S035/C02",
+    "S035/C03",
+    "S035/C04",
+    "S036/C02",
+    "S036/C03",
+    "S036/C04",
+    "S037/C02",
+    "S037/C03",
+    "S037/C04",
+    "S038/C02",
+    "S038/C03",
+    "S038/C04",
+    "S039/C02",
+    "S039/C03",
+    "S039/C04",
+    "S040/C02",
+    "S040/C03",
+    "S040/C04",
+    "S043/C02",
+    "S043/C03",
+    "S043/C04",
+    "S044/C02",
+    "S044/C03",
+    "S044/C04",
+    "S045/C02",
+    "S045/C03",
+    "S045/C04",
+    "S046/C02",
+    "S046/C03",
+    "S046/C04"
+  ],
+  "statuses_in_delta": {
+    "PASS": 30,
+    "NA": 9
+  },
+  "other_judgments_preserved_literal_bytes": 518,
+  "evidence": [
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/reconciliacao-semantica-resultados-v9/correspondencia.json",
+      "sha256": "1b3980380de817d9162984be10e42070ff9e0013eaa0662e6e72d05acff36d1e"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/reconciliacao-semantica-resultados-v9/REEXAME.md",
+      "sha256": "ac5054a3d5ec49f0985ba6fbf278a0d1488287d4c1555643a96181ede2e3f4c1"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/reconciliacao-semantica-resultados-v9/helper.mjs",
+      "sha256": "cb65da5d889e51ccf65d54d844faf417881a255a127b8266dc86086f8f06b3fc"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/reconciliacao-semantica-resultados-v9/test-helper.mjs",
+      "sha256": "7dca33206510dcc97c4926f765dcd631a072112343867014e7d676650e90a8a4"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/reconciliacao-semantica-resultados-v9/testes.txt",
+      "sha256": "c73b35029eac78f6a671f392c91537b1199810454537094cd19c2a2f7f6e1eac"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/reconciliacao-semantica-resultados-v9/apply.mjs",
+      "sha256": "a841cd8b1515eae9f1da4f6e8b1fe1cd8f263bc69dab097ff4339378788a1d3e"
+    }
+  ],
+  "tests": {
+    "passed": 7,
+    "failed": 0
+  },
+  "preflight": {
+    "decision": "REJECTED_RECORD",
+    "coverage": {
+      "slides": 46,
+      "expected_pairs": 557,
+      "recorded_judgments": 557,
+      "unique_expected_pairs": 557,
+      "statuses": {
+        "NA": 9,
+        "PASS": 123,
+        "UNKNOWN": 425
+      },
+      "evidence_references": 771,
+      "source_files": 217
+    },
+    "expected_incomplete_errors": 1275
+  },
+  "limitations": [
+    "C01, F21, deck e C04/15 não foram aprovados por este pacote.",
+    "Gate integral permanece rejeitado por 425 critérios ainda sem exame registrado.",
+    "Recontagem dos 4.248 arquivos é histórica; não houve novo experimento nem nova recontagem integral."
+  ]
+}

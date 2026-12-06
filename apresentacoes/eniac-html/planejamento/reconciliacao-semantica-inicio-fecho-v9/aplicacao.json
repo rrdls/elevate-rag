@@ -1,0 +1,135 @@
+{
+  "status": "SCOPED_INITIAL_AND_CLOSING_REVIEW_APPLIED_ONE_QUANTITATIVE_PENDING",
+  "created_at": "2026-10-18T11:55:40.917Z",
+  "coordinator": "/root",
+  "baseline_commit": "b363000b8792a817c6cf2afa9a86d894e3045d9c",
+  "review_before_sha256": "1fb6b6367559e1769667910ee43b93739f4261ea2a1535e4a44402af569fbcac",
+  "review": {
+    "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/validacao/slides-review-v6.json",
+    "sha256": "21758ee86af1f7217b9c439a5e9bc5a15c6c6750aeff367ca6e687fbd0121292"
+  },
+  "changed_pairs": [
+    "S001/C02",
+    "S001/C03",
+    "S001/C04",
+    "S002/C02",
+    "S002/C03",
+    "S002/C04",
+    "S003/C02",
+    "S003/C03",
+    "S003/C04",
+    "S004/C02",
+    "S004/C03",
+    "S004/C04",
+    "S005/C02",
+    "S005/C03",
+    "S005/C04",
+    "S006/C02",
+    "S006/C03",
+    "S006/C04",
+    "S007/C02",
+    "S007/C03",
+    "S007/C04",
+    "S008/C02",
+    "S008/C03",
+    "S008/C04",
+    "S009/C02",
+    "S009/C03",
+    "S009/C04",
+    "S010/C02",
+    "S010/C03",
+    "S010/C04",
+    "S011/C02",
+    "S011/C03",
+    "S011/C04",
+    "S012/C02",
+    "S012/C03",
+    "S012/C04",
+    "S013/C02",
+    "S013/C03",
+    "S013/C04",
+    "S014/C02",
+    "S014/C03",
+    "S014/C04",
+    "S015/C02",
+    "S015/C03",
+    "S015/C04",
+    "S016/C02",
+    "S016/C03",
+    "S016/C04",
+    "S041/C02",
+    "S041/C03",
+    "S041/C04",
+    "S042/C02",
+    "S042/C03",
+    "S042/C04"
+  ],
+  "delta_statuses": {
+    "PASS": 42,
+    "NA": 11,
+    "UNKNOWN": 1
+  },
+  "resolved_pairs": 53,
+  "informed_pending_pair": "S015/C04",
+  "other_judgments_preserved_literal_bytes": 503,
+  "tests": {
+    "passed": 8,
+    "failed": 0
+  },
+  "preflight": {
+    "decision": "REJECTED_RECORD",
+    "coverage": {
+      "slides": 46,
+      "expected_pairs": 557,
+      "recorded_judgments": 557,
+      "unique_expected_pairs": 557,
+      "statuses": {
+        "NA": 23,
+        "PASS": 207,
+        "UNKNOWN": 327
+      },
+      "evidence_references": 1604,
+      "source_files": 217
+    },
+    "expected_incomplete_errors": 979
+  },
+  "evidence": [
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/reconciliacao-semantica-inicio-fecho-v9/PLANO.md",
+      "sha256": "a646752a40460ac5482b7c2356c4ac242c1f59f01a29d8914f5806cc89f8b3be"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/reconciliacao-semantica-inicio-fecho-v9/REEXAME.md",
+      "sha256": "963281318239b3beca925422139037caa6ba7ba99f477bcdebc31dc87192dfe4"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/reconciliacao-semantica-inicio-fecho-v9/parecer-atual.mjs",
+      "sha256": "48597ec8f9eb8057aa733efbc8a89887562d862f11231b60118f24678ee968c7"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/reconciliacao-semantica-inicio-fecho-v9/helper.mjs",
+      "sha256": "9450344cfee2bf0cc9759e63f613c36e04a0143937a88f7916e1e7fa920b6324"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/reconciliacao-semantica-inicio-fecho-v9/test-helper.mjs",
+      "sha256": "e3726e1e8498ea1dc99642eae925052f39a72f5c70b2cb28c7ffbf469d56d351"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/reconciliacao-semantica-inicio-fecho-v9/testes.txt",
+      "sha256": "904879652a0ef9f8345d39a4a95a43271303510debd301f540f05fe675e35e76"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/reconciliacao-semantica-inicio-fecho-v9/correspondencia.json",
+      "sha256": "b3787b6a71ba68acd224d5f7cbcd9f6ebc8cf8b12bac818008b7766ee56118d9"
+    },
+    {
+      "path": "/home/rrdls/eqm-code-renato-ramos/apresentacoes/eniac-html/planejamento/reconciliacao-semantica-inicio-fecho-v9/apply.mjs",
+      "sha256": "793fba192eb521fbd5b09636fcef1f8e4d90e32ae5b750687f09c38eb130394d"
+    }
+  ],
+  "limits": [
+    "C04/15 permanece UNKNOWN com motivo e evidências, sem promover a hipótese 133/1.227 a origem demonstrada.",
+    "C01, F21, deck e revisão científica integral não foram aprovados.",
+    "Não houve mudança de conteúdo, PDF, dados, artigo ou dissertação neste pacote."
+  ]
+}

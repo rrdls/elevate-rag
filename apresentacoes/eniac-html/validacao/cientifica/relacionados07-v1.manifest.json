@@ -1,0 +1,559 @@
+{
+  "schema_version": 1,
+  "document_sha256": "7c1043f70d013f1b96b61d2b3483648a94eeb8dec84dd69f9a4114abd2811343",
+  "catalog_sha256": "516a705a154bd207268f16d67149109cdd23bd9a7a0ff23c1243662d70f6f856",
+  "protocol_sha256": "e879ffe4ec49d2503fd61e0a9b03a5637a3fabbd799a1018853f428eaf3c63c6",
+  "format": "markdown",
+  "scope": "fragment",
+  "profile": {
+    "path": "/home/rrdls/eqm-code-renato-ramos/perfil-escrita.json",
+    "sha256": "115e7ff7e58d6cd0eed4578bdc927176d3d340bfca70e80b40c7f1ead89e700d",
+    "data": {
+      "schema_version": 1,
+      "language": "pt-BR",
+      "audience": "Banca de mestrado e pesquisadores de Ciência da Computação",
+      "discipline": "Ciência da Computação aplicada à construção civil",
+      "reader_context": {
+        "assumed_knowledge": [
+          "Fundamentos de Ciência da Computação"
+        ],
+        "not_assumed": [
+          "Engenharia Civil",
+          "Orçamentação de obras",
+          "SINAPI e seus catálogos e cadernos técnicos"
+        ],
+        "explanation_policy": "Definir os conceitos da construção civil antes de depender deles; explicar objeto, função, relações e consequência para a pesquisa. Não tratar familiaridade com Computação como domínio automático de toda técnica especializada."
+      },
+      "citation_policy": {
+        "external_sentence_citation": true,
+        "consulted_support_required": true,
+        "verified_reference_required": true,
+        "common_knowledge_exemption": false
+      }
+    },
+    "selection": "explicit"
+  },
+  "units": [
+    {
+      "id": "H0001",
+      "kind": "heading",
+      "start": 3,
+      "end": 35,
+      "line": 1,
+      "text": "Trabalhos relacionados — ENIAC07",
+      "level": 2
+    },
+    {
+      "id": "P0001",
+      "kind": "paragraph",
+      "start": 37,
+      "end": 566,
+      "line": 3,
+      "text": "Para situar a proposta, vou organizar os antecedentes por seus objetivos, e não como uma lista de limitações individuais. Na primeira linha, há trabalhos voltados ao processamento de textos de custos e contratação: classificação hierárquica e extração de informações de descrições de custos [Gatto et al., 2025], além de dados em português para classificação multirrótulo, com ampliação sintética do treinamento [Sousa et al., 2025]. Nosso objetivo específico é associar uma descrição a serviços identificados por códigos SINAPI."
+    },
+    {
+      "id": "F0001",
+      "kind": "sentence",
+      "start": 37,
+      "end": 158,
+      "line": 3,
+      "text": "Para situar a proposta, vou organizar os antecedentes por seus objetivos, e não como uma lista de limitações individuais.",
+      "parent": "P0001"
+    },
+    {
+      "id": "F0002",
+      "kind": "sentence",
+      "start": 159,
+      "end": 470,
+      "line": 3,
+      "text": "Na primeira linha, há trabalhos voltados ao processamento de textos de custos e contratação: classificação hierárquica e extração de informações de descrições de custos [Gatto et al., 2025], além de dados em português para classificação multirrótulo, com ampliação sintética do treinamento [Sousa et al., 2025].",
+      "parent": "P0001"
+    },
+    {
+      "id": "F0003",
+      "kind": "sentence",
+      "start": 471,
+      "end": 566,
+      "line": 3,
+      "text": "Nosso objetivo específico é associar uma descrição a serviços identificados por códigos SINAPI.",
+      "parent": "P0001"
+    },
+    {
+      "id": "T0001",
+      "kind": "transition",
+      "start": 37,
+      "end": 470,
+      "line": 3,
+      "text": "Para situar a proposta, vou organizar os antecedentes por seus objetivos, e não como uma lista de limitações individuais. Na primeira linha, há trabalhos voltados ao processamento de textos de custos e contratação: classificação hierárquica e extração de informações de descrições de custos [Gatto et al., 2025], além de dados em português para classificação multirrótulo, com ampliação sintética do treinamento [Sousa et al., 2025].",
+      "source": "F0001",
+      "target": "F0002",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0002",
+      "kind": "transition",
+      "start": 159,
+      "end": 566,
+      "line": 3,
+      "text": "Na primeira linha, há trabalhos voltados ao processamento de textos de custos e contratação: classificação hierárquica e extração de informações de descrições de custos [Gatto et al., 2025], além de dados em português para classificação multirrótulo, com ampliação sintética do treinamento [Sousa et al., 2025]. Nosso objetivo específico é associar uma descrição a serviços identificados por códigos SINAPI.",
+      "source": "F0002",
+      "target": "F0003",
+      "boundary": "sentence"
+    },
+    {
+      "id": "P0002",
+      "kind": "paragraph",
+      "start": 568,
+      "end": 1123,
+      "line": 5,
+      "text": "Esse objetivo se enquadra na vinculação de entidades, ou Entity Linking, cuja organização pode distinguir geração de candidatos e ordenação ou desambiguação [Sevgili et al., 2022]. No nosso caso, os candidatos são serviços de um catálogo técnico. Portanto, a questão não é somente reconhecer a categoria do objeto ou extrair uma característica, mas usar essas informações para chegar aos registros de referência. A comparação experimental será feita entre estratégias para essa mesma tarefa; os estudos relacionados não são comparadores numéricos diretos."
+    },
+    {
+      "id": "F0004",
+      "kind": "sentence",
+      "start": 568,
+      "end": 748,
+      "line": 5,
+      "text": "Esse objetivo se enquadra na vinculação de entidades, ou Entity Linking, cuja organização pode distinguir geração de candidatos e ordenação ou desambiguação [Sevgili et al., 2022].",
+      "parent": "P0002"
+    },
+    {
+      "id": "F0005",
+      "kind": "sentence",
+      "start": 749,
+      "end": 814,
+      "line": 5,
+      "text": "No nosso caso, os candidatos são serviços de um catálogo técnico.",
+      "parent": "P0002"
+    },
+    {
+      "id": "F0006",
+      "kind": "sentence",
+      "start": 815,
+      "end": 980,
+      "line": 5,
+      "text": "Portanto, a questão não é somente reconhecer a categoria do objeto ou extrair uma característica, mas usar essas informações para chegar aos registros de referência.",
+      "parent": "P0002"
+    },
+    {
+      "id": "F0007",
+      "kind": "sentence",
+      "start": 981,
+      "end": 1123,
+      "line": 5,
+      "text": "A comparação experimental será feita entre estratégias para essa mesma tarefa; os estudos relacionados não são comparadores numéricos diretos.",
+      "parent": "P0002"
+    },
+    {
+      "id": "T0003",
+      "kind": "transition",
+      "start": 568,
+      "end": 814,
+      "line": 5,
+      "text": "Esse objetivo se enquadra na vinculação de entidades, ou Entity Linking, cuja organização pode distinguir geração de candidatos e ordenação ou desambiguação [Sevgili et al., 2022]. No nosso caso, os candidatos são serviços de um catálogo técnico.",
+      "source": "F0004",
+      "target": "F0005",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0004",
+      "kind": "transition",
+      "start": 749,
+      "end": 980,
+      "line": 5,
+      "text": "No nosso caso, os candidatos são serviços de um catálogo técnico. Portanto, a questão não é somente reconhecer a categoria do objeto ou extrair uma característica, mas usar essas informações para chegar aos registros de referência.",
+      "source": "F0005",
+      "target": "F0006",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0005",
+      "kind": "transition",
+      "start": 815,
+      "end": 1123,
+      "line": 5,
+      "text": "Portanto, a questão não é somente reconhecer a categoria do objeto ou extrair uma característica, mas usar essas informações para chegar aos registros de referência. A comparação experimental será feita entre estratégias para essa mesma tarefa; os estudos relacionados não são comparadores numéricos diretos.",
+      "source": "F0006",
+      "target": "F0007",
+      "boundary": "sentence"
+    },
+    {
+      "id": "P0003",
+      "kind": "paragraph",
+      "start": 1125,
+      "end": 1766,
+      "line": 7,
+      "text": "Na segunda linha, a combinação de grafos e grandes modelos de linguagem já está presente: há propostas para gestão de informações de ativos, incluindo criação do grafo e consultas [Boscariol et al., 2024]. Também há recuperação de propriedades e relações de modelos de edificações em IFC, um padrão de representação dessas informações [Iranmanesh et al., 2025]. E há seleção de produtos sustentáveis que estrutura informações e as relaciona a requisitos em um grafo [Stellmacher et al., 2025]. Por isso, não apresentamos a simples combinação de LLM e grafo como a novidade, nem afirmamos que os antecedentes não utilizam requisitos técnicos."
+    },
+    {
+      "id": "F0008",
+      "kind": "sentence",
+      "start": 1125,
+      "end": 1330,
+      "line": 7,
+      "text": "Na segunda linha, a combinação de grafos e grandes modelos de linguagem já está presente: há propostas para gestão de informações de ativos, incluindo criação do grafo e consultas [Boscariol et al., 2024].",
+      "parent": "P0003"
+    },
+    {
+      "id": "F0009",
+      "kind": "sentence",
+      "start": 1331,
+      "end": 1486,
+      "line": 7,
+      "text": "Também há recuperação de propriedades e relações de modelos de edificações em IFC, um padrão de representação dessas informações [Iranmanesh et al., 2025].",
+      "parent": "P0003"
+    },
+    {
+      "id": "F0010",
+      "kind": "sentence",
+      "start": 1487,
+      "end": 1618,
+      "line": 7,
+      "text": "E há seleção de produtos sustentáveis que estrutura informações e as relaciona a requisitos em um grafo [Stellmacher et al., 2025].",
+      "parent": "P0003"
+    },
+    {
+      "id": "F0011",
+      "kind": "sentence",
+      "start": 1619,
+      "end": 1766,
+      "line": 7,
+      "text": "Por isso, não apresentamos a simples combinação de LLM e grafo como a novidade, nem afirmamos que os antecedentes não utilizam requisitos técnicos.",
+      "parent": "P0003"
+    },
+    {
+      "id": "T0006",
+      "kind": "transition",
+      "start": 1125,
+      "end": 1486,
+      "line": 7,
+      "text": "Na segunda linha, a combinação de grafos e grandes modelos de linguagem já está presente: há propostas para gestão de informações de ativos, incluindo criação do grafo e consultas [Boscariol et al., 2024]. Também há recuperação de propriedades e relações de modelos de edificações em IFC, um padrão de representação dessas informações [Iranmanesh et al., 2025].",
+      "source": "F0008",
+      "target": "F0009",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0007",
+      "kind": "transition",
+      "start": 1331,
+      "end": 1618,
+      "line": 7,
+      "text": "Também há recuperação de propriedades e relações de modelos de edificações em IFC, um padrão de representação dessas informações [Iranmanesh et al., 2025]. E há seleção de produtos sustentáveis que estrutura informações e as relaciona a requisitos em um grafo [Stellmacher et al., 2025].",
+      "source": "F0009",
+      "target": "F0010",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0008",
+      "kind": "transition",
+      "start": 1487,
+      "end": 1766,
+      "line": 7,
+      "text": "E há seleção de produtos sustentáveis que estrutura informações e as relaciona a requisitos em um grafo [Stellmacher et al., 2025]. Por isso, não apresentamos a simples combinação de LLM e grafo como a novidade, nem afirmamos que os antecedentes não utilizam requisitos técnicos.",
+      "source": "F0010",
+      "target": "F0011",
+      "boundary": "sentence"
+    },
+    {
+      "id": "P0004",
+      "kind": "paragraph",
+      "start": 1768,
+      "end": 2481,
+      "line": 9,
+      "text": "A lacuna que delimitamos no artigo está no tratamento conjunto da vinculação a serviços padronizados e do uso operacional do conhecimento do catálogo nas etapas que antecedem a seleção final. Em nossa proposta, esse conhecimento é representado no grafo SINAPI: classes, cadernos técnicos, componentes e pares de atributo e valor oferecem opções para as decisões e permitem recuperar os serviços candidatos. Assim, a contribuição não é apenas consultar um grafo ao final ou trocar o nome de uma base por SINAPI, mas organizar essa interação ao longo da vinculação. A delimitação se refere ao recorte e às tarefas dos estudos examinados, não a uma afirmação de inexistência de toda solução semelhante na literatura."
+    },
+    {
+      "id": "F0012",
+      "kind": "sentence",
+      "start": 1768,
+      "end": 1959,
+      "line": 9,
+      "text": "A lacuna que delimitamos no artigo está no tratamento conjunto da vinculação a serviços padronizados e do uso operacional do conhecimento do catálogo nas etapas que antecedem a seleção final.",
+      "parent": "P0004"
+    },
+    {
+      "id": "F0013",
+      "kind": "sentence",
+      "start": 1960,
+      "end": 2174,
+      "line": 9,
+      "text": "Em nossa proposta, esse conhecimento é representado no grafo SINAPI: classes, cadernos técnicos, componentes e pares de atributo e valor oferecem opções para as decisões e permitem recuperar os serviços candidatos.",
+      "parent": "P0004"
+    },
+    {
+      "id": "F0014",
+      "kind": "sentence",
+      "start": 2175,
+      "end": 2331,
+      "line": 9,
+      "text": "Assim, a contribuição não é apenas consultar um grafo ao final ou trocar o nome de uma base por SINAPI, mas organizar essa interação ao longo da vinculação.",
+      "parent": "P0004"
+    },
+    {
+      "id": "F0015",
+      "kind": "sentence",
+      "start": 2332,
+      "end": 2481,
+      "line": 9,
+      "text": "A delimitação se refere ao recorte e às tarefas dos estudos examinados, não a uma afirmação de inexistência de toda solução semelhante na literatura.",
+      "parent": "P0004"
+    },
+    {
+      "id": "T0009",
+      "kind": "transition",
+      "start": 1768,
+      "end": 2174,
+      "line": 9,
+      "text": "A lacuna que delimitamos no artigo está no tratamento conjunto da vinculação a serviços padronizados e do uso operacional do conhecimento do catálogo nas etapas que antecedem a seleção final. Em nossa proposta, esse conhecimento é representado no grafo SINAPI: classes, cadernos técnicos, componentes e pares de atributo e valor oferecem opções para as decisões e permitem recuperar os serviços candidatos.",
+      "source": "F0012",
+      "target": "F0013",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0010",
+      "kind": "transition",
+      "start": 1960,
+      "end": 2331,
+      "line": 9,
+      "text": "Em nossa proposta, esse conhecimento é representado no grafo SINAPI: classes, cadernos técnicos, componentes e pares de atributo e valor oferecem opções para as decisões e permitem recuperar os serviços candidatos. Assim, a contribuição não é apenas consultar um grafo ao final ou trocar o nome de uma base por SINAPI, mas organizar essa interação ao longo da vinculação.",
+      "source": "F0013",
+      "target": "F0014",
+      "boundary": "sentence"
+    },
+    {
+      "id": "T0011",
+      "kind": "transition",
+      "start": 2175,
+      "end": 2481,
+      "line": 9,
+      "text": "Assim, a contribuição não é apenas consultar um grafo ao final ou trocar o nome de uma base por SINAPI, mas organizar essa interação ao longo da vinculação. A delimitação se refere ao recorte e às tarefas dos estudos examinados, não a uma afirmação de inexistência de toda solução semelhante na literatura.",
+      "source": "F0014",
+      "target": "F0015",
+      "boundary": "sentence"
+    },
+    {
+      "id": "P0005",
+      "kind": "paragraph",
+      "start": 2483,
+      "end": 2854,
+      "line": 11,
+      "text": "O procedimento também preserva saídas intermediárias para examinar em que etapa se perde a referência; isso é uma característica da nossa proposta, não uma alegação de que todos os outros trabalhos sejam desprovidos de rastreabilidade. No próximo slide, vou mostrar como essa organização aparece no fluxo completo, separando a preparação do grafo e seu uso na vinculação."
+    },
+    {
+      "id": "F0016",
+      "kind": "sentence",
+      "start": 2483,
+      "end": 2718,
+      "line": 11,
+      "text": "O procedimento também preserva saídas intermediárias para examinar em que etapa se perde a referência; isso é uma característica da nossa proposta, não uma alegação de que todos os outros trabalhos sejam desprovidos de rastreabilidade.",
+      "parent": "P0005"
+    },
+    {
+      "id": "F0017",
+      "kind": "sentence",
+      "start": 2719,
+      "end": 2854,
+      "line": 11,
+      "text": "No próximo slide, vou mostrar como essa organização aparece no fluxo completo, separando a preparação do grafo e seu uso na vinculação.",
+      "parent": "P0005"
+    },
+    {
+      "id": "T0012",
+      "kind": "transition",
+      "start": 2483,
+      "end": 2854,
+      "line": 11,
+      "text": "O procedimento também preserva saídas intermediárias para examinar em que etapa se perde a referência; isso é uma característica da nossa proposta, não uma alegação de que todos os outros trabalhos sejam desprovidos de rastreabilidade. No próximo slide, vou mostrar como essa organização aparece no fluxo completo, separando a preparação do grafo e seu uso na vinculação.",
+      "source": "F0016",
+      "target": "F0017",
+      "boundary": "sentence"
+    },
+    {
+      "id": "H0002",
+      "kind": "heading",
+      "start": 2859,
+      "end": 2892,
+      "line": 13,
+      "text": "Terminologia do recorte — ENIAC12",
+      "level": 2
+    },
+    {
+      "id": "P0006",
+      "kind": "paragraph",
+      "start": 2894,
+      "end": 3015,
+      "line": 15,
+      "text": "Nesse recorte, são 3.174 serviços, 35 cadernos técnicos, 307 grupos normalizados, 133 tipos de atributos e 1.227 valores."
+    },
+    {
+      "id": "F0018",
+      "kind": "sentence",
+      "start": 2894,
+      "end": 3015,
+      "line": 15,
+      "text": "Nesse recorte, são 3.174 serviços, 35 cadernos técnicos, 307 grupos normalizados, 133 tipos de atributos e 1.227 valores.",
+      "parent": "P0006"
+    },
+    {
+      "id": "H0003",
+      "kind": "heading",
+      "start": 3020,
+      "end": 3047,
+      "line": 17,
+      "text": "Lembrete de sigla — ENIAC16",
+      "level": 2
+    },
+    {
+      "id": "P0007",
+      "kind": "paragraph",
+      "start": 3049,
+      "end": 3101,
+      "line": 19,
+      "text": "RRF (Reciprocal Rank Fusion) [Cormack et al., 2009]."
+    },
+    {
+      "id": "F0019",
+      "kind": "sentence",
+      "start": 3049,
+      "end": 3101,
+      "line": 19,
+      "text": "RRF (Reciprocal Rank Fusion) [Cormack et al., 2009].",
+      "parent": "P0007"
+    },
+    {
+      "id": "S0001",
+      "kind": "section",
+      "start": 0,
+      "end": 2854,
+      "line": 1,
+      "text": "## Trabalhos relacionados — ENIAC07\n\nPara situar a proposta, vou organizar os antecedentes por seus objetivos, e não como uma lista de limitações individuais. Na primeira linha, há trabalhos voltados ao processamento de textos de custos e contratação: classificação hierárquica e extração de informações de descrições de custos [Gatto et al., 2025], além de dados em português para classificação multirrótulo, com ampliação sintética do treinamento [Sousa et al., 2025]. Nosso objetivo específico é associar uma descrição a serviços identificados por códigos SINAPI.\n\nEsse objetivo se enquadra na vinculação de entidades, ou Entity Linking, cuja organização pode distinguir geração de candidatos e ordenação ou desambiguação [Sevgili et al., 2022]. No nosso caso, os candidatos são serviços de um catálogo técnico. Portanto, a questão não é somente reconhecer a categoria do objeto ou extrair uma característica, mas usar essas informações para chegar aos registros de referência. A comparação experimental será feita entre estratégias para essa mesma tarefa; os estudos relacionados não são comparadores numéricos diretos.\n\nNa segunda linha, a combinação de grafos e grandes modelos de linguagem já está presente: há propostas para gestão de informações de ativos, incluindo criação do grafo e consultas [Boscariol et al., 2024]. Também há recuperação de propriedades e relações de modelos de edificações em IFC, um padrão de representação dessas informações [Iranmanesh et al., 2025]. E há seleção de produtos sustentáveis que estrutura informações e as relaciona a requisitos em um grafo [Stellmacher et al., 2025]. Por isso, não apresentamos a simples combinação de LLM e grafo como a novidade, nem afirmamos que os antecedentes não utilizam requisitos técnicos.\n\nA lacuna que delimitamos no artigo está no tratamento conjunto da vinculação a serviços padronizados e do uso operacional do conhecimento do catálogo nas etapas que antecedem a seleção final. Em nossa proposta, esse conhecimento é representado no grafo SINAPI: classes, cadernos técnicos, componentes e pares de atributo e valor oferecem opções para as decisões e permitem recuperar os serviços candidatos. Assim, a contribuição não é apenas consultar um grafo ao final ou trocar o nome de uma base por SINAPI, mas organizar essa interação ao longo da vinculação. A delimitação se refere ao recorte e às tarefas dos estudos examinados, não a uma afirmação de inexistência de toda solução semelhante na literatura.\n\nO procedimento também preserva saídas intermediárias para examinar em que etapa se perde a referência; isso é uma característica da nossa proposta, não uma alegação de que todos os outros trabalhos sejam desprovidos de rastreabilidade. No próximo slide, vou mostrar como essa organização aparece no fluxo completo, separando a preparação do grafo e seu uso na vinculação.",
+      "heading": "H0001",
+      "level": 2
+    },
+    {
+      "id": "S0002",
+      "kind": "section",
+      "start": 2856,
+      "end": 3015,
+      "line": 13,
+      "text": "## Terminologia do recorte — ENIAC12\n\nNesse recorte, são 3.174 serviços, 35 cadernos técnicos, 307 grupos normalizados, 133 tipos de atributos e 1.227 valores.",
+      "heading": "H0002",
+      "level": 2
+    },
+    {
+      "id": "S0003",
+      "kind": "section",
+      "start": 3017,
+      "end": 3101,
+      "line": 17,
+      "text": "## Lembrete de sigla — ENIAC16\n\nRRF (Reciprocal Rank Fusion) [Cormack et al., 2009].",
+      "heading": "H0003",
+      "level": 2
+    },
+    {
+      "id": "T0013",
+      "kind": "transition",
+      "start": 37,
+      "end": 1123,
+      "line": 3,
+      "text": "Para situar a proposta, vou organizar os antecedentes por seus objetivos, e não como uma lista de limitações individuais. Na primeira linha, há trabalhos voltados ao processamento de textos de custos e contratação: classificação hierárquica e extração de informações de descrições de custos [Gatto et al., 2025], além de dados em português para classificação multirrótulo, com ampliação sintética do treinamento [Sousa et al., 2025]. Nosso objetivo específico é associar uma descrição a serviços identificados por códigos SINAPI.\n\nEsse objetivo se enquadra na vinculação de entidades, ou Entity Linking, cuja organização pode distinguir geração de candidatos e ordenação ou desambiguação [Sevgili et al., 2022]. No nosso caso, os candidatos são serviços de um catálogo técnico. Portanto, a questão não é somente reconhecer a categoria do objeto ou extrair uma característica, mas usar essas informações para chegar aos registros de referência. A comparação experimental será feita entre estratégias para essa mesma tarefa; os estudos relacionados não são comparadores numéricos diretos.",
+      "source": "P0001",
+      "target": "P0002",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0014",
+      "kind": "transition",
+      "start": 568,
+      "end": 1766,
+      "line": 5,
+      "text": "Esse objetivo se enquadra na vinculação de entidades, ou Entity Linking, cuja organização pode distinguir geração de candidatos e ordenação ou desambiguação [Sevgili et al., 2022]. No nosso caso, os candidatos são serviços de um catálogo técnico. Portanto, a questão não é somente reconhecer a categoria do objeto ou extrair uma característica, mas usar essas informações para chegar aos registros de referência. A comparação experimental será feita entre estratégias para essa mesma tarefa; os estudos relacionados não são comparadores numéricos diretos.\n\nNa segunda linha, a combinação de grafos e grandes modelos de linguagem já está presente: há propostas para gestão de informações de ativos, incluindo criação do grafo e consultas [Boscariol et al., 2024]. Também há recuperação de propriedades e relações de modelos de edificações em IFC, um padrão de representação dessas informações [Iranmanesh et al., 2025]. E há seleção de produtos sustentáveis que estrutura informações e as relaciona a requisitos em um grafo [Stellmacher et al., 2025]. Por isso, não apresentamos a simples combinação de LLM e grafo como a novidade, nem afirmamos que os antecedentes não utilizam requisitos técnicos.",
+      "source": "P0002",
+      "target": "P0003",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0015",
+      "kind": "transition",
+      "start": 1125,
+      "end": 2481,
+      "line": 7,
+      "text": "Na segunda linha, a combinação de grafos e grandes modelos de linguagem já está presente: há propostas para gestão de informações de ativos, incluindo criação do grafo e consultas [Boscariol et al., 2024]. Também há recuperação de propriedades e relações de modelos de edificações em IFC, um padrão de representação dessas informações [Iranmanesh et al., 2025]. E há seleção de produtos sustentáveis que estrutura informações e as relaciona a requisitos em um grafo [Stellmacher et al., 2025]. Por isso, não apresentamos a simples combinação de LLM e grafo como a novidade, nem afirmamos que os antecedentes não utilizam requisitos técnicos.\n\nA lacuna que delimitamos no artigo está no tratamento conjunto da vinculação a serviços padronizados e do uso operacional do conhecimento do catálogo nas etapas que antecedem a seleção final. Em nossa proposta, esse conhecimento é representado no grafo SINAPI: classes, cadernos técnicos, componentes e pares de atributo e valor oferecem opções para as decisões e permitem recuperar os serviços candidatos. Assim, a contribuição não é apenas consultar um grafo ao final ou trocar o nome de uma base por SINAPI, mas organizar essa interação ao longo da vinculação. A delimitação se refere ao recorte e às tarefas dos estudos examinados, não a uma afirmação de inexistência de toda solução semelhante na literatura.",
+      "source": "P0003",
+      "target": "P0004",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0016",
+      "kind": "transition",
+      "start": 1768,
+      "end": 2854,
+      "line": 9,
+      "text": "A lacuna que delimitamos no artigo está no tratamento conjunto da vinculação a serviços padronizados e do uso operacional do conhecimento do catálogo nas etapas que antecedem a seleção final. Em nossa proposta, esse conhecimento é representado no grafo SINAPI: classes, cadernos técnicos, componentes e pares de atributo e valor oferecem opções para as decisões e permitem recuperar os serviços candidatos. Assim, a contribuição não é apenas consultar um grafo ao final ou trocar o nome de uma base por SINAPI, mas organizar essa interação ao longo da vinculação. A delimitação se refere ao recorte e às tarefas dos estudos examinados, não a uma afirmação de inexistência de toda solução semelhante na literatura.\n\nO procedimento também preserva saídas intermediárias para examinar em que etapa se perde a referência; isso é uma característica da nossa proposta, não uma alegação de que todos os outros trabalhos sejam desprovidos de rastreabilidade. No próximo slide, vou mostrar como essa organização aparece no fluxo completo, separando a preparação do grafo e seu uso na vinculação.",
+      "source": "P0004",
+      "target": "P0005",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0017",
+      "kind": "transition",
+      "start": 2483,
+      "end": 3015,
+      "line": 11,
+      "text": "O procedimento também preserva saídas intermediárias para examinar em que etapa se perde a referência; isso é uma característica da nossa proposta, não uma alegação de que todos os outros trabalhos sejam desprovidos de rastreabilidade. No próximo slide, vou mostrar como essa organização aparece no fluxo completo, separando a preparação do grafo e seu uso na vinculação.\n\n## Terminologia do recorte — ENIAC12\n\nNesse recorte, são 3.174 serviços, 35 cadernos técnicos, 307 grupos normalizados, 133 tipos de atributos e 1.227 valores.",
+      "source": "P0005",
+      "target": "P0006",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "T0018",
+      "kind": "transition",
+      "start": 2894,
+      "end": 3101,
+      "line": 15,
+      "text": "Nesse recorte, são 3.174 serviços, 35 cadernos técnicos, 307 grupos normalizados, 133 tipos de atributos e 1.227 valores.\n\n## Lembrete de sigla — ENIAC16\n\nRRF (Reciprocal Rank Fusion) [Cormack et al., 2009].",
+      "source": "P0006",
+      "target": "P0007",
+      "boundary": "paragraph"
+    },
+    {
+      "id": "D0001",
+      "kind": "document",
+      "start": 0,
+      "end": 3101,
+      "line": 1,
+      "text": "## Trabalhos relacionados — ENIAC07\n\nPara situar a proposta, vou organizar os antecedentes por seus objetivos, e não como uma lista de limitações individuais. Na primeira linha, há trabalhos voltados ao processamento de textos de custos e contratação: classificação hierárquica e extração de informações de descrições de custos [Gatto et al., 2025], além de dados em português para classificação multirrótulo, com ampliação sintética do treinamento [Sousa et al., 2025]. Nosso objetivo específico é associar uma descrição a serviços identificados por códigos SINAPI.\n\nEsse objetivo se enquadra na vinculação de entidades, ou Entity Linking, cuja organização pode distinguir geração de candidatos e ordenação ou desambiguação [Sevgili et al., 2022]. No nosso caso, os candidatos são serviços de um catálogo técnico. Portanto, a questão não é somente reconhecer a categoria do objeto ou extrair uma característica, mas usar essas informações para chegar aos registros de referência. A comparação experimental será feita entre estratégias para essa mesma tarefa; os estudos relacionados não são comparadores numéricos diretos.\n\nNa segunda linha, a combinação de grafos e grandes modelos de linguagem já está presente: há propostas para gestão de informações de ativos, incluindo criação do grafo e consultas [Boscariol et al., 2024]. Também há recuperação de propriedades e relações de modelos de edificações em IFC, um padrão de representação dessas informações [Iranmanesh et al., 2025]. E há seleção de produtos sustentáveis que estrutura informações e as relaciona a requisitos em um grafo [Stellmacher et al., 2025]. Por isso, não apresentamos a simples combinação de LLM e grafo como a novidade, nem afirmamos que os antecedentes não utilizam requisitos técnicos.\n\nA lacuna que delimitamos no artigo está no tratamento conjunto da vinculação a serviços padronizados e do uso operacional do conhecimento do catálogo nas etapas que antecedem a seleção final. Em nossa proposta, esse conhecimento é representado no grafo SINAPI: classes, cadernos técnicos, componentes e pares de atributo e valor oferecem opções para as decisões e permitem recuperar os serviços candidatos. Assim, a contribuição não é apenas consultar um grafo ao final ou trocar o nome de uma base por SINAPI, mas organizar essa interação ao longo da vinculação. A delimitação se refere ao recorte e às tarefas dos estudos examinados, não a uma afirmação de inexistência de toda solução semelhante na literatura.\n\nO procedimento também preserva saídas intermediárias para examinar em que etapa se perde a referência; isso é uma característica da nossa proposta, não uma alegação de que todos os outros trabalhos sejam desprovidos de rastreabilidade. No próximo slide, vou mostrar como essa organização aparece no fluxo completo, separando a preparação do grafo e seu uso na vinculação.\n\n## Terminologia do recorte — ENIAC12\n\nNesse recorte, são 3.174 serviços, 35 cadernos técnicos, 307 grupos normalizados, 133 tipos de atributos e 1.227 valores.\n\n## Lembrete de sigla — ENIAC16\n\nRRF (Reciprocal Rank Fusion) [Cormack et al., 2009].",
+      "scope": "fragment"
+    },
+    {
+      "id": "G0001",
+      "kind": "fragment",
+      "start": 0,
+      "end": 3101,
+      "line": 1,
+      "text": "## Trabalhos relacionados — ENIAC07\n\nPara situar a proposta, vou organizar os antecedentes por seus objetivos, e não como uma lista de limitações individuais. Na primeira linha, há trabalhos voltados ao processamento de textos de custos e contratação: classificação hierárquica e extração de informações de descrições de custos [Gatto et al., 2025], além de dados em português para classificação multirrótulo, com ampliação sintética do treinamento [Sousa et al., 2025]. Nosso objetivo específico é associar uma descrição a serviços identificados por códigos SINAPI.\n\nEsse objetivo se enquadra na vinculação de entidades, ou Entity Linking, cuja organização pode distinguir geração de candidatos e ordenação ou desambiguação [Sevgili et al., 2022]. No nosso caso, os candidatos são serviços de um catálogo técnico. Portanto, a questão não é somente reconhecer a categoria do objeto ou extrair uma característica, mas usar essas informações para chegar aos registros de referência. A comparação experimental será feita entre estratégias para essa mesma tarefa; os estudos relacionados não são comparadores numéricos diretos.\n\nNa segunda linha, a combinação de grafos e grandes modelos de linguagem já está presente: há propostas para gestão de informações de ativos, incluindo criação do grafo e consultas [Boscariol et al., 2024]. Também há recuperação de propriedades e relações de modelos de edificações em IFC, um padrão de representação dessas informações [Iranmanesh et al., 2025]. E há seleção de produtos sustentáveis que estrutura informações e as relaciona a requisitos em um grafo [Stellmacher et al., 2025]. Por isso, não apresentamos a simples combinação de LLM e grafo como a novidade, nem afirmamos que os antecedentes não utilizam requisitos técnicos.\n\nA lacuna que delimitamos no artigo está no tratamento conjunto da vinculação a serviços padronizados e do uso operacional do conhecimento do catálogo nas etapas que antecedem a seleção final. Em nossa proposta, esse conhecimento é representado no grafo SINAPI: classes, cadernos técnicos, componentes e pares de atributo e valor oferecem opções para as decisões e permitem recuperar os serviços candidatos. Assim, a contribuição não é apenas consultar um grafo ao final ou trocar o nome de uma base por SINAPI, mas organizar essa interação ao longo da vinculação. A delimitação se refere ao recorte e às tarefas dos estudos examinados, não a uma afirmação de inexistência de toda solução semelhante na literatura.\n\nO procedimento também preserva saídas intermediárias para examinar em que etapa se perde a referência; isso é uma característica da nossa proposta, não uma alegação de que todos os outros trabalhos sejam desprovidos de rastreabilidade. No próximo slide, vou mostrar como essa organização aparece no fluxo completo, separando a preparação do grafo e seu uso na vinculação.\n\n## Terminologia do recorte — ENIAC12\n\nNesse recorte, são 3.174 serviços, 35 cadernos técnicos, 307 grupos normalizados, 133 tipos de atributos e 1.227 valores.\n\n## Lembrete de sigla — ENIAC16\n\nRRF (Reciprocal Rank Fusion) [Cormack et al., 2009]."
+    }
+  ],
+  "exclusions": [],
+  "risks": [
+    {
+      "id": "R0001",
+      "unit": "F0011",
+      "category": "reference",
+      "quote": "isso"
+    },
+    {
+      "id": "R0002",
+      "unit": "F0016",
+      "category": "scope",
+      "quote": "todos"
+    },
+    {
+      "id": "R0003",
+      "unit": "F0016",
+      "category": "reference",
+      "quote": "isso"
+    }
+  ],
+  "automatic_failures": []
+}
