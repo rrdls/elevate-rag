@@ -4,16 +4,16 @@ Piloto independente em React, Vite, Tailwind e SVG. A versão anterior do Codex 
 
 ## Curso Elevate RAG
 
-A apresentação do curso ocupa a rota [`elevate.html`](http://127.0.0.1:4312/elevate.html) no servidor iniciado por `npm run dev`. São cinco módulos e 185 slides. O rodapé dos slides de conteúdo mostra o número e o título da seção, com a posição dentro do módulo à direita. Use `G` para abrir o índice e `N` para consultar as notas e a seção correspondente na plataforma. As atividades que abrem o RAG Lab usam o servidor do projeto de referência em `localhost:5173`.
+A apresentação do curso ocupa a rota [`elevate.html`](http://127.0.0.1:4312/elevate.html) no servidor iniciado por `npm run dev`. São cinco módulos e 136 slides. O rodapé dos slides de conteúdo mostra o número e o título da seção, com a posição dentro do módulo à direita. Use `G` para abrir o índice e `N` para consultar as notas e a seção correspondente na plataforma. As atividades que abrem o RAG Lab usam o servidor do projeto de referência em `localhost:5173`.
 
 | Módulo | PDF |
 | --- | --- |
 | 1 · Fundamentos de LLMs | [17 páginas](entrega/elevate-modulo-01.pdf) |
 | 2 · Arquitetura RAG | [12 páginas](entrega/elevate-modulo-02.pdf) |
-| 3 · Ingestão, Parsing e Chunking | [70 páginas](entrega/elevate-modulo-03.pdf) |
+| 3 · Ingestão, Parsing e Chunking | [21 páginas](entrega/elevate-modulo-03.pdf) |
 | 4 · Embeddings, representação e mecanismos de busca | [39 páginas](entrega/elevate-modulo-04.pdf) |
 | 5 · Retrieval e estratégias de recuperação | [47 páginas](entrega/elevate-modulo-05.pdf) |
-| Série completa | [185 páginas](entrega/elevate-serie.pdf) |
+| Série completa | [136 páginas](entrega/elevate-serie.pdf) |
 
 Para reexportar, execute `npm run build` e `node scripts/export-elevate.mjs serie`. Substitua `serie` pelo número de um módulo para exportar seu PDF individual. [Planejamento](PLANEJAMENTO-ELEVATE-SERIE.md) · [Revisão da série](REVISAO-ELEVATE-SERIE.md)
 

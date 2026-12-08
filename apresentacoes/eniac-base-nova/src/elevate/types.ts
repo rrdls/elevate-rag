@@ -12,6 +12,7 @@ export type CourseSlide = {
   lessons?: readonly Lesson[];
   module?: number;
   hiddenInPdf?: boolean;
+  opensSection?: boolean;
   accent?: string;
   lead?: string;
   body: ReactNode;

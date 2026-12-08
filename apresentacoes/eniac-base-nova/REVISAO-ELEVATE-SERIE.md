@@ -34,79 +34,31 @@ A versão revisada tem 17 slides, incluindo as aberturas. As seções 1.2 e 1.3 
 
 ## Módulo 3 · Ingestão, Parsing e Chunking
 
-A seção 3.0 abre o módulo com o diagrama de ingestão do Módulo 2 reaproveitado. Os slides usam listas de ícones e exemplos de extração, limpeza, chunking, metadados e indexação. O diagrama situa a etapa de representação. O Módulo 4 detalha embeddings. A seção 3.1 segue na sequência. O módulo atualizado tem 70 slides. [Arquitetura básica de ingestão](http://localhost:5173/capitulo-2#2-10-arquitetura-basica-de-ingestao)
-
-| Tela | Seção | Slide |
-| --- | --- | --- |
-| 02 | 3.0 | Arquitetura básica de ingestão |
-| 03 | 3.0 | Da fonte à base pesquisável |
-| 04 | 3.0.1 | De onde vêm os dados? |
-| 05 | 3.0.2 | Loading e parsing preservam a estrutura |
-| 06 | 3.0.3 | Limpeza remove ruído do conteúdo |
-| 07 | 3.0.4 | Chunking divide o documento em trechos |
-| 08 | 3.0.5 | Metadados acompanham o conteúdo |
-| 09 | 3.0.7 | Indexação torna o conteúdo pesquisável |
-
-### Revisão anterior à seção 3.0
-
-54 telas do visualizador e 54 páginas PDF em 16:9. Conferidos slide por slide os blocos, rótulos, setas, alinhamento, proporções e hierarquia. As 42 seções do percurso estão na sequência original. A revisão confirmou a relação de país, moeda e valor, a distinção entre OCR e texto extraível, os exemplos de identidade e vigência, a regra de compras com exceção e as janelas de 500 tokens com 100 de overlap. O visual de overlap tem controle web e um estado padrão legível no PDF. [Percurso do Módulo 3](http://localhost:5173/gravacao/capitulo-3)
+21 slides em 16:9, com 16 de conteúdo e cinco de abertura do módulo ou das seções. O diagrama da 3.1 abre o percurso e será retomado à medida que as etapas forem ensinadas. A versão compacta reaproveita as comparações de países e limites, OCR, limpeza da política, regra e exceção em chunking e o controle de overlap. O encerramento leva da prévia à publicação, manutenção e validação com as mesmas perguntas. [Arquitetura básica de ingestão](http://localhost:5173/capitulo-2#2-10-arquitetura-basica-de-ingestao) · [Percurso de gravação](http://localhost:5173/gravacao/capitulo-3)
 
 | Tela | Seção | Slide |
 | --- | --- | --- |
 | 01 | Abertura | Ingestão, Parsing e Chunking |
-| 02 | 3.1 | Da fonte à prévia de ingestão |
-| 03 | 3.1.1 | Onde a ingestão pode buscar conteúdo |
-| 04 | 3.1.2 | Uma unidade pronta para recuperar |
-| 05 | 3.1.2 | A unidade leva sua origem e suas condições |
-| 06 | 3.1.3 | Responsabilidades na preparação do conteúdo |
-| 07 | 3.1.4 | Loading · preservar a identidade da fonte |
-| 08 | 3.2 | Compare a extração antes de dividir |
-| 09 | 3.2.1 | Cada país precisa conservar seu limite |
-| 10 | 3.2.2 | Duas colunas podem virar uma ordem errada |
-| 11 | 3.2.3 | PDF textual, imagem e erro de OCR |
-| 12 | 3.2.4 | Encontre as quebras introduzidas na extração |
-| 13 | 3.2.5 | Use a hierarquia que a fonte oferece |
-| 14 | 3.3 | O que mudou entre original e limpo? |
-| 15 | 3.3.1 | Remova repetições sem apagar a regra |
-| 16 | 3.3.2 | Normalize espaços e preserve códigos |
-| 17 | 3.3.3 | Remover uma palavra pode inverter a regra |
-| 18 | 3.3.4 | Cinco resultados podem repetir a mesma política |
-| 19 | 3.4 | Metadados acompanham o trecho |
-| 20 | 3.4 | Volte do chunk à origem |
-| 21 | 3.4 | Identifique o texto usado como evidência |
-| 22 | 3.4.1 | A hierarquia dá assunto ao trecho |
-| 23 | 3.4.2 | Documento e chunk têm identidades próprias |
-| 24 | 3.4.3 | O que a busca representa e o que a geração usa |
-| 25 | 3.4.4 | Aplique autorização antes de enviar evidências |
-| 26 | 3.4.5 | Rastreie a resposta até a fonte |
-| 27 | 3.5 | Compare tamanhos no mesmo arquivo |
-| 28 | 3.5 | Mude só a sobreposição entre janelas |
-| 29 | 3.5.1 | Por que dividir um documento? |
-| 30 | 3.5.2 | Um corte também pode separar condições |
-| 31 | 3.5.3 | Overlap · veja onde os tokens se repetem |
-| 32 | 3.5.4 | Separe a regra da exceção e teste o resultado |
-| 33 | 3.5.4 | Recupere a regra com a exceção aplicável |
-| 34 | 3.6 | Veja onde o corte fixo cai |
-| 35 | 3.6 | Compare fronteiras com estrutura |
-| 36 | 3.6.1 | Três formas de escolher as fronteiras |
-| 37 | 3.6.1 | Do título à unidade estrutural |
-| 38 | 3.6.2 | Preserve linha, cabeçalho e valor |
-| 39 | 3.6.3 | Preserve a unidade lógica do código |
-| 40 | 3.6.4 | Quando faz sentido manter a unidade inteira? |
-| 41 | 3.7 | Documento, processamento e conteúdo |
-| 42 | 3.7 | Publique uma alteração controlada |
-| 43 | 3.7 | Repita a mesma publicação |
-| 44 | 3.7.1 | Do texto aos canais de busca |
-| 45 | 3.7.2 | Identifique de onde veio cada chunk |
-| 46 | 3.7.3 | Atualize os chunks usados na consulta |
-| 47 | 3.7.3 | Vigência, atualização e publicação |
-| 48 | 3.7.4 | A exclusão precisa chegar à busca |
-| 49 | 3.7.5 | Repetir a ingestão deve preservar a quantidade |
-| 50 | 3.8 | Inspecione o que ficou pesquisável |
-| 51 | 3.8 | Compare prévias e formule uma hipótese |
-| 52 | 3.8.1 | Se o valor de Portugal saiu errado |
-| 53 | 3.8.2 | Passe pela prévia antes de publicar |
-| 54 | 3.8.3 | Altere uma decisão e meça novamente |
+| 02 | 3.1 | Pipeline de ingestão |
+| 03 | 3.2 | Acesso, parsing e limpeza |
+| 04 | 3.2.1 | Fontes e identidade do documento |
+| 05 | 3.2.2 | Ordem de leitura e tabelas |
+| 06 | 3.2.3 | PDF textual e PDF digitalizado |
+| 07 | 3.2.4 | Limpeza e normalização |
+| 08 | 3.3 | Estrutura e metadados |
+| 09 | 3.3.1 | A hierarquia dá contexto ao trecho |
+| 10 | 3.3.2 | Metadados para localizar e filtrar |
+| 11 | 3.3.3 | Do resultado à fonte |
+| 12 | 3.4 | Chunking |
+| 13 | 3.4.1 | Tamanho e fronteiras do chunk |
+| 14 | 3.4.2 | Overlap entre chunks |
+| 15 | 3.4.3 | Estratégias de corte |
+| 16 | 3.4.4 | Unidades por tipo de conteúdo |
+| 17 | 3.5 | Indexação e manutenção |
+| 18 | 3.5.1 | Da prévia à publicação |
+| 19 | 3.5.2 | Índice lexical e índice vetorial |
+| 20 | 3.5.3 | Atualização, exclusão e repetição |
+| 21 | 3.5.4 | Valide com as mesmas perguntas |
 
 ## Módulo 4 · Embeddings, representação e mecanismos de busca
 

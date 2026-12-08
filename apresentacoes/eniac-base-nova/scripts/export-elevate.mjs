@@ -15,7 +15,7 @@ const screenshotDir = process.env.ELEVATE_SCREENSHOTS;
 const expectedSections = {
   1: ['1.1','1.1.1','1.1.2','1.1.3','1.2','1.2.1','1.2.2','1.2.3','1.3'],
   2: ['2.1','2.1.1','2.1.2','2.1.3','2.2','2.2.1','2.2.2','2.2.3','2.2.4','2.2.5'],
-  3: ['3.0', '3.0.1', '3.0.2', '3.0.3', '3.0.4', '3.0.5', '3.0.7', '3.1', '3.1.1', '3.1.2', '3.1.3', '3.1.4', '3.2', '3.2.1', '3.2.2', '3.2.3', '3.2.4', '3.2.5', '3.3', '3.3.1', '3.3.2', '3.3.3', '3.3.4', '3.4', '3.4.1', '3.4.2', '3.4.3', '3.4.4', '3.4.5', '3.5', '3.5.1', '3.5.2', '3.5.3', '3.5.4', '3.6', '3.6.1', '3.6.2', '3.6.3', '3.6.4', '3.7', '3.7.1', '3.7.2', '3.7.3', '3.7.4', '3.7.5', '3.8', '3.8.1', '3.8.2', '3.8.3'],
+  3: ['3.1', '3.2', '3.2.1', '3.2.2', '3.2.3', '3.2.4', '3.3', '3.3.1', '3.3.2', '3.3.3', '3.4', '3.4.1', '3.4.2', '3.4.3', '3.4.4', '3.5', '3.5.1', '3.5.2', '3.5.3', '3.5.4'],
   4: ['4.1', '4.1.1', '4.1.2', '4.1.3', '4.1.4', '4.1.5', '4.2', '4.2.1', '4.2.2', '4.2.3', '4.2.4', '4.2.5', '4.2.6', '4.3', '4.3.1', '4.3.2', '4.3.3', '4.3.4', '4.4', '4.4.1', '4.4.2', '4.4.3', '4.4.4', '4.5', '4.5.1', '4.5.2', '4.5.3', '4.5.4'],
   5: ['5.1', '5.1.1', '5.1.2', '5.1.3', '5.2', '5.2.1', '5.2.2', '5.2.3', '5.2.4', '5.3', '5.3.1', '5.3.2', '5.3.3', '5.3.4', '5.4', '5.4.1', '5.4.2', '5.4.3', '5.4.4', '5.5', '5.5.1', '5.5.2', '5.5.3', '5.6', '5.6.1', '5.6.2', '5.6.3', '5.6.4', '5.7', '5.7.1', '5.7.2', '5.7.3', '5.7.4'],
 };
@@ -92,11 +92,13 @@ try {
   const chosen = module ? deck.filter(s=>s.module===module) : deck;
   const counts = Object.groupBy(deck, slide => slide.module);
   assert.deepEqual(Object.entries(counts).map(([number, slides])=>[Number(number), slides.length]),
-    [[1,17],[2,12],[3,70],[4,39],[5,47]]);
+    [[1,17],[2,12],[3,21],[4,39],[5,47]]);
   const lessonLabels = new Map(await page.locator('.e-lesson-index-module a strong').allTextContents()
     .then(labels=>labels.map(label=>label.match(/^(\d+\.\d+) (.+)$/).slice(1))));
   const openers = deck.filter(slide=>slide.layout==='section-opening');
-  assert.deepEqual(openers.map(slide=>[slide.section,slide.title]),[...lessonLabels.entries()]);
+  assert.deepEqual(openers.map(slide=>[slide.section,slide.title]),
+    [...lessonLabels].filter(([section])=>section!=='3.1'));
+  assert.deepEqual(deck.filter(slide=>slide.section==='3.1').map(slide=>slide.title),['Pipeline de ingestão']);
   for (const opener of openers) {
     const first = deck.find(slide=>slide.section?.split('.').slice(0,2).join('.')===opener.section);
     const following = deck[opener.id];
@@ -176,8 +178,8 @@ try {
     await opening.locator(`.e-lesson-index a[href="#secao=${firstSection}"]`).click();
     await page.locator(`.current [data-section="${firstSection}"]`).waitFor();
   }
-  if (deck.some(s=>s.section==='3.5.3')) {
-    const overlap=await go(deck.find(s=>s.section==='3.5.3').id);
+  if (deck.some(s=>s.section==='3.4.2')) {
+    const overlap=await go(deck.find(s=>s.section==='3.4.2').id);
     const range=overlap.getByRole('slider',{name:'Overlap em tokens'});
     assert.match(await overlap.locator('.e-window-lab').textContent(), /401–900/);
     await range.focus();

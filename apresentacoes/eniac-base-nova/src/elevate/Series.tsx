@@ -39,6 +39,7 @@ export function withSectionOpenings(pages: CoursePage[]) {
 
     const [number,title,description,Icon,sourceSlug] = lesson;
     opened.add(number);
+    if (page.opensSection) return [page];
     const opening: CoursePage = {
       title,
       module: page.module,
@@ -75,8 +76,8 @@ export function modulePages(number: number, lessons: readonly Lesson[], headings
     const heading=headings[id];
     const lessonSource=lesson?.[4] ?? (lesson && '#' + slug(lesson[0]+' '+lesson[1]));
     const anchor=sourceAnchor ?? (heading && slug(id+' '+heading));
-    const source=new URL(lessonSource ?? '',base);
-    if (anchor) source.hash += '/' + anchor;
+    const source=new URL(anchor?.startsWith('/') ? anchor : lessonSource ?? '',base);
+    if (anchor && !anchor.startsWith('/')) source.hash += '/' + anchor;
     return { module:number,section,lesson:lesson && [lesson[0], lesson[1]],title,accent,body,notes,lead,source:source.href };
   }
   return { opening, page };
