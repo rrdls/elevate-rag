@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import {
-  ArrowRight, BookOpen, BrainCircuit, Cloud, Code2, Copy, Database, FileCode, FileText, Files, Fingerprint, FolderOpen,
+  BookOpen, Cloud, Code2, Copy, Database, FileCode, FileText, Files, Fingerprint, FolderOpen,
   GitBranch, Globe, History, Image, Layers, ListChecks, ListFilter, Menu, ScanText, Search, ShieldCheck, Table2, Ticket, Wrench,
 } from 'lucide-react';
 import { IngestionFlow } from './Diagrams';
@@ -142,17 +142,6 @@ export const module03 = [
     </Columns>
   </>,'Metadados são informações armazenadas junto com o conteúdo. Mostre como identificar a política, seu departamento, a versão, a vigência e o idioma. Esses campos podem apoiar filtros e regras da aplicação.',
     undefined,'2-10-5-metadados'),
-  page('3.0.6','Embeddings representam texto em vetores','texto em vetores',<>
-    <div className="e-embedding-transform">
-      <Panel icon={FileText} title="Texto de entrada"><p>Política para reembolso de notebook</p></Panel>
-      <ArrowRight size={34} strokeWidth={1.8} aria-hidden/>
-      <Panel icon={BrainCircuit} title="Modelo de embedding" tone="dark"><p>Transforma o texto em um vetor.</p></Panel>
-      <ArrowRight size={34} strokeWidth={1.8} aria-hidden/>
-      <Panel icon={Layers} title="Vetor de saída" tone="teal"><Code>[0.12, -0.83, 0.29, …, 0.41]</Code></Panel>
-    </div>
-    <Note>Vetor ilustrativo. A busca compara vetores para encontrar textos semanticamente semelhantes.</Note>
-  </>,'Mostre primeiro a frase e depois o vetor produzido pelo modelo. Leia alguns números para deixar a ideia concreta. O Módulo 4 aprofunda embeddings e busca vetorial.',
-    undefined,'2-10-6-embeddings'),
   page('3.0.7','Indexação torna o conteúdo pesquisável','torna o conteúdo pesquisável',<>
     <div className="e-ingestion-stages"><Flow label="Do conhecimento bruto ao conhecimento pesquisável" steps={[
       {icon:Files,title:'Conhecimento bruto',description:'Documentos e dados das fontes.'},
