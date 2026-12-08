@@ -8,6 +8,8 @@ export const seriesTitles = [
   'Ingestão, Parsing e Chunking',
   'Embeddings, representação e mecanismos de busca',
   'Retrieval e Estratégias de Recuperação',
+  'Arquiteturas Avançadas',
+  'Avaliação de Sistemas RAG',
 ];
 
 export function LessonIndex({lessons, mode='module'}: {lessons: readonly Lesson[]; mode?: 'module' | 'agenda' | 'print'}) {

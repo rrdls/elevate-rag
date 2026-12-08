@@ -7,7 +7,7 @@ import { launchBrowser } from './browser.mjs';
 import { startServer } from './server.mjs';
 
 const selection = process.argv[2] ?? '1';
-assert.match(selection, /^(?:[1-5]|serie)$/);
+assert.match(selection, /^(?:[1-7]|serie)$/);
 const browser = await launchBrowser();
 const server = await startServer();
 const module = selection === 'serie' ? 0 : Number(selection);
@@ -18,6 +18,8 @@ const expectedSections = {
   3: ['3.1', '3.2', '3.2.1', '3.2.2', '3.2.3', '3.2.4', '3.3', '3.3.1', '3.3.2', '3.3.3', '3.4', '3.4.1', '3.4.2', '3.4.3', '3.4.4', '3.5', '3.5.1', '3.5.2', '3.5.3', '3.5.4'],
   4: ['4.1', '4.1.1', '4.1.2', '4.1.3', '4.2', '4.2.1', '4.2.2', '4.2.3', '4.3', '4.3.1', '4.3.2', '4.3.3'],
   5: ['5.1', '5.2', '5.2.1', '5.2.2', '5.2.3', '5.3', '5.3.1', '5.3.2', '5.3.3', '5.3.4', '5.4', '5.4.1', '5.4.2', '5.4.3', '5.5', '5.5.1', '5.5.2', '5.5.3'],
+  6: ['6.1','6.2','6.2.1','6.2.2','6.2.3','6.3','6.3.1','6.3.2','6.4','6.4.1','6.4.2','6.4.3','6.5','6.5.1','6.5.2'],
+  7: ['7.1','7.2','7.2.1','7.2.2','7.3','7.3.1','7.3.2','7.4','7.4.1','7.4.2','7.5','7.5.1','7.5.2','7.5.3'],
 };
 const viewport = { width: 1664, height: 1088 };
 const url = server.url + '/elevate.html';
@@ -92,12 +94,12 @@ try {
   const chosen = module ? deck.filter(s=>s.module===module) : deck;
   const counts = Object.groupBy(deck, slide => slide.module);
   assert.deepEqual(Object.entries(counts).map(([number, slides])=>[Number(number), slides.length]),
-    [[1,17],[2,12],[3,21],[4,15],[5,19]]);
+    [[1,17],[2,12],[3,21],[4,15],[5,19],[6,16],[7,15]]);
   const lessonLabels = new Map(await page.locator('.e-lesson-index-module a strong').allTextContents()
     .then(labels=>labels.map(label=>label.match(/^(\d+\.\d+) (.+)$/).slice(1))));
   const openers = deck.filter(slide=>slide.layout==='section-opening');
   assert.deepEqual(openers.map(slide=>[slide.section,slide.title]),
-    [...lessonLabels].filter(([section])=>section!=='3.1' && section!=='5.1'));
+    [...lessonLabels].filter(([section])=>section!=='3.1' && section!=='5.1' && section!=='6.1' && section!=='7.1'));
   assert.deepEqual(deck.filter(slide=>slide.section==='3.1').map(slide=>slide.title),['Pipeline de ingestão']);
   assert.deepEqual(deck.filter(slide=>slide.section==='5.1').map(slide=>slide.title),['Pipeline de recuperação']);
   for (const opener of openers) {
@@ -115,7 +117,7 @@ try {
       `${String(index+1).padStart(2,'0')} / ${slides.length}`]];
   })));
   const agenda = await page.locator('.e-agenda-module').evaluateAll(links=>links.map(link=>link.getAttribute('href')));
-  assert.deepEqual(agenda, ['#slide=4','#modulo=2','#modulo=3','#modulo=4','#modulo=5']);
+  assert.deepEqual(agenda, ['#slide=4','#modulo=2','#modulo=3','#modulo=4','#modulo=5','#modulo=6','#modulo=7']);
   for (const [number, expected] of Object.entries(expectedSections)) {
     const moduleSlides = deck.filter(s=>s.module===Number(number));
     if (!moduleSlides.length) continue;
@@ -141,6 +143,10 @@ try {
   await page.keyboard.press('End');
   await page.locator(`.current [data-course-slide="${deck.length}"]`).waitFor();
   const agendaSlide = await go(3);
+  const optionalLinks = await agendaSlide.locator('.e-agenda [data-complementary] .e-agenda-module')
+    .evaluateAll(links=>links.map(link=>link.hash));
+  assert.deepEqual(optionalLinks,['#modulo=6','#modulo=7']);
+  await checkFrame(agendaSlide,'índice');
   const toggles = agendaSlide.locator('.e-agenda-toggle');
   assert.equal(await toggles.count(),Object.keys(counts).length);
   for (const [index,toggle] of (await toggles.all()).entries()) {
@@ -255,6 +261,21 @@ try {
     await topK.press('End');
     assert.match(await chart.textContent(), /5 de 5 candidatos retornados/);
     assert.match(await limitDocument.textContent(), /Retornado/);
+  }
+  const incident=await go(deck.find(slide=>slide.section==='6.5.1').id);
+  for (const [label,expected] of [
+    ['Consultar ticket',/Payments API/],
+    ['Buscar runbook',/RUNBOOK-PAYMENTS-04/],
+    ['Responder com fontes',/INC-9218 está aberto/],
+  ]) {
+    await incident.getByRole('button',{name:label,exact:true}).press('Enter');
+    assert.match(await incident.locator('.e-incident-state').textContent(),expected);
+  }
+  const evaluation=await go(deck.find(slide=>slide.section==='7.2.1').id);
+  for (const [top,precision,recall] of [[3,'2/3 · 66,7%','2/4 · 50%'],[5,'3/5 · 60%','3/4 · 75%'],[6,'4/6 · 66,7%','4/4 · 100%']]) {
+    await evaluation.getByRole('button',{name:`K = ${top}`,exact:true}).click();
+    assert.deepEqual(await evaluation.locator('dl dd').allTextContents(),[precision,recall]);
+    await checkFrame(evaluation,`métricas com K = ${top}`);
   }
   await page.close();
 

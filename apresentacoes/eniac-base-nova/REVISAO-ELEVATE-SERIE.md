@@ -108,7 +108,15 @@ A versão revisada tem 17 slides, incluindo as aberturas. As seções 1.2 e 1.3 
 | 18 | 5.5.2 | Latência e custo por etapa |
 | 19 | 5.5.3 | Compare uma mudança por vez |
 
-## Conferência da edição compactada
+## Módulos complementares
+
+O Módulo 6, Arquiteturas Avançadas, adapta o Capítulo 7 da gravação. O fluxo parte de uma falha observada no baseline e percorre transformações da consulta, preparação do contexto, escolha das fontes e execução adaptativa. O caso fictício INC-9218 liga busca em etapas, seleção de ferramentas e evidência. Os diagramas de ramificação, roteamento e relações e a demonstração por etapas foram adaptados do material arquivado.
+
+O Módulo 7, Avaliação de Sistemas RAG, adapta o Capítulo 6 da gravação. O fluxo vai do que medir às métricas de recuperação, à qualidade da resposta e das citações e, então, à preparação do dataset e à escolha dos avaliadores. Fecha com diagnóstico, regressões e avaliação em produção. O controle reaproveitado de Precision@K e Recall@K permite comparar três cortes do mesmo ranking.
+
+Os módulos 6 e 7 entram em âmbar no percurso. Seus 31 slides foram conferidos na web e no PDF quanto a texto, conectores e espaço até o rodapé. O exportador verificou navegação, rodapés, as três etapas do caso INC-9218 e os cálculos em K igual a 3, 5 e 6. A série tem 115 páginas em 16:9 e os sete PDFs individuais têm o mesmo texto dos trechos correspondentes. Entre as primeiras 84 páginas, só a renderização do percurso mudou.
+
+## Conferência da edição compactada de cinco módulos
 
 A série tem 84 slides e 84 páginas em 16:9. A revisão visual cobriu as 19 telas do Módulo 5, o percurso atualizado, os conectores, os rótulos e o espaço até o rodapé. A comparação das imagens renderizadas confirmou que as outras 64 páginas dos módulos anteriores coincidem com a edição anterior. A verificação automatizada cobriu navegação, o controle de Top-K, rodapés e impressão. O conteúdo extraído dos PDFs individuais coincide com o da série.
 

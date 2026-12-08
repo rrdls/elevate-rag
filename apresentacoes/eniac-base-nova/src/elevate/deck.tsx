@@ -1,5 +1,5 @@
 import {
-  ArrowRight, BookOpen, BrainCircuit, Braces, Code2,
+  ArrowRight, BookOpen, BrainCircuit, Braces, ChartBar, Code2,
   Database, ExternalLink, Files, FileText,
   GraduationCap, History, Layers, ListChecks, Network,
   PanelsTopLeft, ScanText, Search, ShieldCheck, SlidersHorizontal, TextCursor, type LucideIcon,
@@ -15,6 +15,8 @@ import { module02 } from './module-02';
 import { module03 } from './module-03';
 import { module04 } from './module-04';
 import { module05 } from './module-05';
+import { module06 } from './module-06';
+import { module07 } from './module-07';
 
 const base = 'http://localhost:5173/gravacao/capitulo-1';
 const lessons = [
@@ -23,10 +25,12 @@ const lessons = [
   ['1.3','Principais limitações de LLMs','Acesso à informação, limites da chamada e confiança na resposta.',ShieldCheck,'/capitulo-1#1-6-principais-limitacoes-de-llms'],
 ] as const;
 
-const modules: readonly (readonly [string, LucideIcon])[] = [
+const modules: readonly (readonly [string, LucideIcon, boolean?])[] = [
   ['Fundamentos de LLMs',BrainCircuit], ['Arquitetura RAG: do contexto à resposta',Network],
   ['Ingestão, Parsing e Chunking',Files], ['Embeddings, representação e mecanismos de busca',Database],
   ['Retrieval e Estratégias de Recuperação',Search],
+  ['Arquiteturas Avançadas',Network,true],
+  ['Avaliação de Sistemas RAG',ChartBar,true],
 ];
 
 const asset = (name: string) => `${import.meta.env.BASE_URL}elevate/${name}`;
@@ -55,20 +59,21 @@ function Profile() {
 
 function Agenda() {
   const [expanded,setExpanded] = useState<number | null>(null);
-  const entries = modules.map(([title,Icon],index)=>{
+  const entries = modules.map(([title,Icon,complementary],index)=>{
     const number = index+1;
     const opening = deck.find(slide=>(slide.module ?? 1)===number && slide.layout==='opening');
-    return { title, Icon, number, lessons:opening?.lessons ?? [], href:number===1?'#slide=4':`#modulo=${number}` };
+    return { title, Icon, number, complementary, lessons:opening?.lessons ?? [], href:number===1?'#slide=4':`#modulo=${number}` };
   });
   return <>
     <ol className="e-agenda e-live">
-      {entries.map(({title,Icon,number,lessons,href})=>{
+      {entries.map(({title,Icon,number,complementary,lessons,href})=>{
         const isOpen = expanded===number;
         const panel = `e-agenda-module-${number}`;
-        return <li key={number}>
+        return <li key={number} data-complementary={complementary}>
           <div className="e-agenda-row">
             <button type="button" className="e-agenda-toggle"
-              aria-controls={panel} aria-expanded={isOpen} onClick={()=>setExpanded(isOpen?null:number)}>
+              aria-controls={panel} aria-expanded={isOpen} aria-label={complementary?`${title} · módulo complementar`:undefined}
+              onClick={()=>setExpanded(isOpen?null:number)}>
               <span>{String(number).padStart(2,'0')}</span><Icon size={30} strokeWidth={1.65} aria-hidden/>
               <strong>{title}</strong>
             </button>
@@ -83,8 +88,8 @@ function Agenda() {
       })}
     </ol>
     <div className="e-paper">
-      <ol className="e-agenda-print">{entries.map(({title,Icon,number,lessons,href})=>
-        <li key={number}>
+      <ol className="e-agenda-print">{entries.map(({title,Icon,number,complementary,lessons,href})=>
+        <li key={number} data-complementary={complementary}>
           <h3><a href={href}><Icon size={24} aria-hidden/>{String(number).padStart(2,'0')} · {title}</a></h3>
           <LessonIndex lessons={lessons} mode="print"/>
         </li>
@@ -105,7 +110,7 @@ function ModuleOpening() {
 export const opening: CoursePage[] = [
   {title:'Retrieval-Augmented Generation (RAG)',layout:'cover',body:<Cover/>,notes:'Apresente a trilha de RAG do Elevate.'},
   {title:'Renato Ramos',layout:'profile',body:<Profile/>,notes:'Apresente sua atuação em PLN, LLMs e no grupo de IA do Tech Leads Club.'},
-  {title:'Percurso do curso',accent:'curso',layout:'index',body:<Agenda/>,notes:'Mostre a sequência dos cinco módulos, dos fundamentos de LLMs à recuperação de evidências.'},
+  {title:'Percurso do curso',accent:'curso',layout:'index',body:<Agenda/>,notes:'Mostre a sequência da trilha. Os módulos marcados em âmbar são complementares para o tempo de aula disponível.'},
   {title:'Fundamentos de LLMs',layout:'opening',body:<ModuleOpening/>,source:base,lessons,notes:'O primeiro módulo apresenta o funcionamento de LLMs, a janela de contexto e as principais limitações do modelo.'},
 ];
 
@@ -203,4 +208,4 @@ const moduleOne: CoursePage[] = [
   </>,'Use a versão atual do serviço de pagamentos para mostrar por que a aplicação precisa de uma fonte interna e atualizada. Retome o equilíbrio da seção anterior. No exemplo de envio de 200 páginas ou três trechos, a seleção só vale se preservar o que sustenta a resposta. Feche com a afirmação “A empresa possui 90 dias para contestar a cobrança”. Peça a origem e pergunte se o trecho realmente sustenta o prazo.'),
 ];
 
-export const deck: CourseSlide[] = withSectionOpenings([...opening, ...moduleOne, ...module02, ...module03, ...module04, ...module05]).map((slide,index)=>({...slide,id:index+1}));
+export const deck: CourseSlide[] = withSectionOpenings([...opening, ...moduleOne, ...module02, ...module03, ...module04, ...module05, ...module06, ...module07]).map((slide,index)=>({...slide,id:index+1}));
