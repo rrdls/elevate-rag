@@ -27,8 +27,13 @@ function SlideView({ slide }: { slide: CourseSlide; total: number }) {
   const footerLabel = slide.layout==='cover' ? 'Elevate' : slide.lesson?.join(' · ') ?? 'Renato Ramos · Elevate';
   const opening = ['cover','profile','opening','section-opening'].includes(slide.layout ?? '');
   const start = slide.accent ? slide.title.lastIndexOf(slide.accent) : -1;
+  const brand = <><i aria-hidden/>Elevate <b>· Tech Leads Club</b></>;
   return <article className="slide e-slide" data-course-slide={slide.id} data-module={module} data-section={slide.section} data-layout={slide.layout} aria-label={`Slide ${slide.id} · ${slide.title}`}>
-    <header className="slide-header"><span><i/>Elevate <b>· Tech Leads Club</b></span><span>{slide.id>=4?`Módulo ${String(module).padStart(2,'0')} · ${seriesTitle}`:'Trilha de RAG'}</span></header>
+    <header className="slide-header">
+      <a className="e-home e-live" href="#slide=1" aria-label="Elevate · Tech Leads Club — ir para a capa">{brand}</a>
+      <span className="e-paper">{brand}</span>
+      <span>{slide.id>=4?`Módulo ${String(module).padStart(2,'0')} · ${seriesTitle}`:'Trilha de RAG'}</span>
+    </header>
     {opening ? <><h1 className="sr-only">{slide.title}</h1>{slide.body}</> : <>
       <h1 className="slide-title">{start>=0 ? <>{slide.title.slice(0,start)}<em>{slide.accent}</em>{slide.title.slice(start+slide.accent!.length)}</> : slide.title}</h1>
       <div className="slide-body e-body">{slide.lead && <p className="e-lead">{slide.lead}</p>}{slide.body}</div>
