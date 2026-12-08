@@ -69,12 +69,15 @@ export function modulePages(number: number, lessons: readonly Lesson[], headings
       <LessonIndex lessons={lessons}/>
     </div>,
   };
-  function page(section: string, title: string, accent: string, body: ReactNode, notes: string, lead?: string): CoursePage {
+  function page(section: string, title: string, accent: string, body: ReactNode, notes: string, lead?: string, sourceAnchor?: string): CoursePage {
     const id=section.split(' ')[0];
     const lesson=lessons.find(([num])=>id===num||id.startsWith(num+'.'));
     const heading=headings[id];
-    const link=lesson?`#${slug(lesson[0]+' '+lesson[1])}${heading?'/'+slug(id+' '+heading):''}`:'';
-    return { module:number,section,lesson:lesson && [lesson[0], lesson[1]],title,accent,body,notes,lead,source:base+link };
+    const lessonSource=lesson?.[4] ?? (lesson && '#' + slug(lesson[0]+' '+lesson[1]));
+    const anchor=sourceAnchor ?? (heading && slug(id+' '+heading));
+    const source=new URL(lessonSource ?? '',base);
+    if (anchor) source.hash += '/' + anchor;
+    return { module:number,section,lesson:lesson && [lesson[0], lesson[1]],title,accent,body,notes,lead,source:source.href };
   }
   return { opening, page };
 }

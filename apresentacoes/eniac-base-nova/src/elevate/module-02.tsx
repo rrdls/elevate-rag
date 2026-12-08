@@ -1,27 +1,22 @@
 import {
-  ArrowRight, BookOpen, BrainCircuit, CircleHelp, Clock3, Database, FileCheck2, FileQuestion, Files, FileSearch,
-  FileText, GitBranch, History, Layers, ListChecks, ListFilter, LockKeyhole, MessageSquare, Network, PanelsTopLeft,
-  ScanText, Search, ShieldAlert, SlidersHorizontal, TextCursor, UserRound, Wrench,
+  BookOpen, BrainCircuit, CircleHelp, Database, FileCheck2, Files, FileSearch,
+  FileText, Layers, ListChecks, ListFilter, MessageSquare, Network, PanelsTopLeft,
+  ScanText, Search, ShieldAlert, SlidersHorizontal, TextCursor, Wrench,
 } from 'lucide-react';
 import { Columns, Demo, Diagram, Edge, Flow, Items, Matrix, Node, Note, Panel, Quote } from './Primitives';
 import { modulePages } from './Series';
 
 const lessons = [
-  ['2.1','Por que fornecer conhecimento externo?','Dados privados, atualização e grounding.',LockKeyhole],
+  ['2.1','O conceito de Retrieval-Augmented Generation','Compare a geração direta com RAG e acompanhe um exemplo de resposta com evidência.',Network,
+    '/capitulo-2#2-7-o-conceito-de-retrieval-augmented-generation'],
   ['2.2','O que RAG acrescenta ao LLM?','Recuperação, geração e estratégias de adaptação.',BrainCircuit],
   ['2.3','Um RAG do início ao fim','Da política de home office à resposta com fonte.',FileCheck2],
   ['2.4','Dois pipelines: preparar e consultar','Ingestão, consulta e localização de falhas.',Network],
 ] as const;
 const headings = {
-  '2.1.1':'O problema: o LLM não conhece meus dados',
-  '2.1.2':'Conhecimento aprendido e informação fornecida',
-  '2.1.3':'Atualização do conhecimento e data cutoff',
-  '2.1.4':'Responder com evidências: grounding',
   '2.2.1':'Da base disponível à recuperação de informação',
   '2.2.2':'Selecionar evidências, não uma resposta pronta',
-  '2.2.3':'O que RAG acrescenta à geração',
   '2.2.4':'Prompt engineering, fine-tuning e RAG',
-  '2.2.5':'Exemplo complementar: devolução de equipamentos',
   '2.3.1':'Preparar a política e receber a pergunta',
   '2.3.2':'Dos candidatos ao contexto selecionado',
   '2.3.3':'Montar o prompt e conferir a resposta',
@@ -89,64 +84,56 @@ function Consolidated() {
 
 export const module02 = [
   opening,
-  page('2.1','Por que fornecer conhecimento externo?','conhecimento externo',<>
-    <Columns><Panel icon={BrainCircuit} title="O que veio do treinamento"><p>Padrões de linguagem e representações incorporados ao modelo.</p></Panel><Panel icon={Files} title="O que vem da aplicação" tone="teal"><p>Dados privados e informações atualizadas que entram como evidência.</p></Panel></Columns>
-    <Note>A resposta depende do acesso à fonte que sustenta a afirmação.</Note>
-  </>,'Retome a geração e a plausibilidade do Módulo 1. Introduza o caso dos dados privados.'),
-  page('2.1.1','A pergunta depende da política da empresa','política da empresa',<>
-    <Quote>Qual é o limite atual de reembolso para equipamentos de home office?</Quote>
-    <Columns><Panel icon={FileText} title="Política RH-042 · ACME" tone="teal"><p>Até <strong>R$ 1.200</strong> para equipamentos de home office a cada <strong>24 meses</strong>.</p></Panel><Panel icon={CircleHelp} title="Sem acesso ao documento"><p>O modelo pode reconhecer a falta de informação, dar uma resposta genérica ou produzir um valor plausível sem suporte.</p></Panel></Columns>
-    <Note>Exemplo fictício. O conhecimento geral sobre RH não comprova a regra da ACME.</Note>
-  </>,'Preserve valor, intervalo e o fato de a política não estar disponível na primeira tentativa.'),
-  page('2.1.1','Uma pergunta sobre dados do usuário','dados do usuário',<>
-    <Quote>Quanto gastei com restaurantes no mês passado?</Quote>
-    <Flow steps={[{icon:MessageSquare,title:'Pergunta do usuário'},{icon:Database,title:'Consultar as transações'},{icon:FileCheck2,title:'Fornecer os dados da consulta',tone:'teal'}]}/>
-  </>,'O aplicativo precisa consultar as transações e disponibilizá-las. A competência do modelo em lidar com a pergunta é diferente do acesso ao extrato.'),
-  page('2.1.2','Conhecimento aprendido e informação fornecida','informação fornecida',<>
-    <Columns><Panel icon={BrainCircuit} title="Conhecimento paramétrico"><p>Padrões incorporados aos parâmetros do modelo durante o treinamento.</p></Panel><Panel icon={Files} title="Informação fornecida em runtime" tone="teal"><p>Conteúdo incluído no contexto da chamada, como a política RH-042.</p></Panel></Columns>
-    <Matrix headers={['Componente','Responsabilidade']} rows={[
-      ['Fonte externa','Disponibilizar fatos, documentos e informações atualizadas.'],
-      ['Aplicação','Consultar a fonte apropriada e incluir os dados necessários no contexto.'],
-      ['LLM','Interpretar, sintetizar, explicar e gerar texto.'],
-    ]}/>
-  </>,'A inferência usa a política no contexto sem atualizar pesos. A regra precisa estar nas chamadas que dependem dela.'),
-  page('2.1.2','A aplicação conecta modelo e fonte','modelo e fonte',<>
-    <Diagram height={244} label="Fonte externa e LLM alimentam a aplicação, que entrega a resposta.">
-      <Node x={25} y={12} w={330} h={86} icon={Database} lines={['Fonte externa']}/>
-      <Node x={25} y={137} w={330} h={86} icon={BrainCircuit} lines={['LLM']} tone="dark"/>
-      <Edge d="M355 55 H475 V95 H578"/>
-      <Edge d="M355 180 H475 V140 H578"/>
-      <Node x={591} y={70} w={336} h={94} icon={Wrench} lines={['Aplicação']}/>
-      <Edge d="M927 117 H1063"/>
-      <Node x={1076} y={70} w={386} h={94} icon={FileCheck2} lines={['Resposta']} tone="teal"/>
+  page('2.1.1','Antes de RAG','RAG',<>
+    <Diagram height={365} label="A pergunta vai diretamente ao LLM, que gera a resposta.">
+      <Node x={76} y={100} w={350} h={124} icon={MessageSquare} lines={['Pergunta']}/>
+      <Edge d="M426 162 H556"/>
+      <Node x={569} y={100} w={350} h={124} icon={BrainCircuit} lines={['LLM']} tone="dark"/>
+      <Edge d="M919 162 H1049"/>
+      <Node x={1062} y={100} w={350} h={124} icon={FileCheck2} lines={['Resposta']}/>
     </Diagram>
-    <Panel icon={Files} title="Fontes possíveis"><div className="e-terms">{['Documentação','Políticas internas','Manuais','Contratos','Tickets','Catálogos','Bancos de dados','CRMs','ERPs','Wikis','E-mails','APIs','Sistemas internos'].map(text=><span key={text}>{text}</span>)}</div></Panel>
-  </>,'O site coloca o LLM como capacidade de linguagem e a fonte como conhecimento atualizado; a aplicação coordena como os dados chegam à resposta.'),
-  page('2.1.3','Os dados mudam depois do treinamento','depois do treinamento',<>
-    <Flow steps={[{icon:Files,title:'Dados disponíveis no treinamento'},{icon:BrainCircuit,title:'Treinamento',tone:'dark'},{icon:FileCheck2,title:'Modelo pronto'},{icon:History,title:'Novos eventos, políticas e produtos',description:'Com a passagem do tempo',tone:'blue'}]}/>
-    <Columns><Panel icon={Clock3} title="Antes do corte"><p>O conjunto pode conter lacunas e erros.</p></Panel><Panel icon={History} title="Depois do corte" tone="teal"><p>Eventos posteriores ficam fora daquele conjunto. Uma fonte atual pode entrar no contexto.</p></Panel></Columns>
-  </>,'Defina data cutoff como corte temporal do conjunto de treino. Nem todo fato anterior foi aprendido. A passagem do tempo não atualiza automaticamente os parâmetros.'),
-  page('2.1.3','Qual é o preço vigente do plano Enterprise?','plano Enterprise?',<>
-    <Columns><Panel icon={History} title="Valor no treinamento"><p className="e-big-value">R$ 999</p><p>por mês</p></Panel><Panel icon={Database} title="Valor atualizado pela empresa" tone="teal"><p className="e-big-value">R$ 1.299</p><p>por mês</p></Panel></Columns>
-    <Note>Exemplo fictício. A aplicação precisa consultar a fonte vigente e manter a base preparada atualizada.</Note>
-  </>,'A nova informação entra no contexto sem alterar pesos. RAG depende da atualização da fonte e da preparação da base.'),
-  page('2.1.3','Outras informações que mudam','mudam',<Matrix headers={['Fonte','Mudança ilustrativa']} rows={[
-    ['Catálogo de produtos','Preço, disponibilidade, descrição e especificações.'],
-    ['Documentação técnica','Uma função presente na versão 2.0 pode ter sido removida da 3.0.'],
-    ['Legislação','Normas podem ser alteradas ou revogadas.'],
-    ['Políticas internas','Reembolso passa de R$ 800 em 2025 a R$ 1.200 em 2026.'],
-    ['Tickets',<code>OPEN → IN_PROGRESS → RESOLVED</code>],
-  ]}/>,'Projete os cinco tipos de mudança preservados do modal.'),
-  page('2.1.4','Grounding · responder com evidências','evidências',<>
-    <Quote>Qual é o prazo da política FIN-028 para prestação de contas após uma viagem?</Quote>
-    <Columns><Panel icon={CircleHelp} title="Sem acesso à fonte" tone="warn"><p>“O prazo é de <strong>10 dias úteis</strong>.”</p><p className="e-secondary">Resposta hipotética, sem fonte.</p></Panel><Panel icon={FileCheck2} title="Com a política FIN-028" tone="teal"><p>A prestação de contas deve ser enviada em até <strong>7 dias corridos após o retorno</strong> da viagem.</p></Panel></Columns>
+  </>,'Siga a pergunta até o modelo e depois a resposta. Retome o que o modelo aprendeu durante o treinamento. No próximo slide, a aplicação também busca informações para a chamada.',
+    'A pergunta vai direto ao modelo, que gera a resposta com base no que recebeu e no que aprendeu.','2-7-1-antes-de-rag'),
+  page('2.1.2','Com RAG','RAG',<>
+    <Diagram height={385} label="A pergunta orienta a busca em fontes externas. O contexto recuperado e a pergunta se encontram no prompt final, que o LLM usa para gerar a resposta.">
+      <Node x={191} y={15} w={314} h={83} icon={Database} lines={['Conhecimento','externo']}/>
+      <Edge d="M348 98 V141" dashed/>
+      <Node x={10} y={154} w={187} h={112} icon={MessageSquare} lines={['Pergunta']}/>
+      <Edge d="M197 210 H230"/>
+      <Node x={243} y={154} w={210} h={112} icon={Search} lines={['Retrieval']} tone="dark"/>
+      <Edge d="M453 210 H486"/>
+      <Node x={499} y={154} w={255} h={112} icon={Files} lines={['Contexto','recuperado']} tone="teal"/>
+      <Edge d="M754 210 H787"/>
+      <Node x={800} y={154} w={242} h={112} icon={PanelsTopLeft} lines={['Prompt final']}/>
+      <Edge d="M1042 210 H1075"/>
+      <Node x={1088} y={154} w={139} h={112} icon={BrainCircuit} lines={['LLM']} tone="dark"/>
+      <Edge d="M1227 210 H1260"/>
+      <Node x={1273} y={154} w={205} h={112} icon={FileCheck2} lines={['Resposta']} tone="teal"/>
+      <Edge d="M103 266 V341 H921 V279" dashed/>
+      <text x="514" y="327" className="e-svg-small" textAnchor="middle">A pergunta também entra no prompt</text>
+    </Diagram>
+    <Note>Retrieval recupera a informação. Augmented generation usa essa informação para gerar a resposta.</Note>
+  </>,'A pergunta orienta a busca e também chega ao prompt final. A arquitetura pode fornecer o contexto antes ou durante a geração. Aponte as duas entradas do prompt e o papel do modelo na resposta.',
+    'RAG recupera informações relevantes de fontes externas e as usa como contexto antes ou durante a geração.','2-7-2-com-rag'),
+  page('2.1.3','De onde saiu o prazo de devolução?','prazo de devolução?',<>
+    <Quote>Qual é o prazo para devolução de equipamentos após o desligamento?</Quote>
+    <Columns columns={3}>
+      <Panel icon={FileText} title="Trecho recuperado">
+        <p><strong>RH-OFFBOARDING-04</strong></p>
+        <p>Todos os equipamentos corporativos deverão ser devolvidos em até cinco dias úteis após o encerramento do vínculo.</p>
+      </Panel>
+      <Panel icon={PanelsTopLeft} title="Prompt final">
+        <p><strong>Instrução</strong><br/>Use o contexto para responder.</p>
+        <p><strong>Contexto</strong><br/>Trecho recuperado da política.</p>
+        <p><strong>Pergunta</strong><br/>Prazo de devolução após o desligamento.</p>
+      </Panel>
+      <Panel icon={FileCheck2} title="Resposta" tone="teal">
+        <p>Os equipamentos devem ser devolvidos em até <strong>cinco dias úteis</strong> após o <strong>encerramento do vínculo</strong>.</p>
+      </Panel>
+    </Columns>
     <Note>Exemplo fictício de política corporativa.</Note>
-  </>,'Grounding fundamenta a geração nas informações do contexto. Compare dias úteis com corridos e preserve o momento inicial da contagem. O exemplo FIN-028 é fictício.'),
-  page('2.1.4','A evidência muda o caminho da resposta','caminho da resposta',<div className="e-stack">
-    <Flow label="Sem evidência específica" steps={[{icon:MessageSquare,title:'Pergunta'},{icon:BrainCircuit,title:'LLM',tone:'dark'},{icon:FileQuestion,title:'Resposta baseada nos pesos'}]}/>
-    <Flow label="Com a fonte recuperada" steps={[{icon:MessageSquare,title:'Pergunta'},{icon:Search,title:'Recuperar política'},{icon:FileText,title:'Política FIN-028',tone:'teal'},{icon:BrainCircuit,title:'LLM',tone:'dark'},{icon:FileCheck2,title:'Resposta com evidência',tone:'teal'}]}/>
-    <Note>Confira o prazo e as condições na fonte. A interpretação pode falhar mesmo com o trecho disponível.</Note>
-  </div>,'Compare as instruções exibidas no modal: “Responda usando o que você sabe” e “Responda utilizando estas evidências”.'),
+  </>,'Mostre o que o retrieval encontrou, depois a instrução, o trecho e a pergunta que compõem o prompt. Feche com a resposta gerada pelo LLM. Preserve a unidade em dias úteis e o encerramento do vínculo como evento que inicia a contagem.',
+    undefined,'2-7-3-exemplo'),
   page('2.2','A primeira resposta apoiada em documentos','em documentos',<Demo title="Home office no Brasil" task="Carregue o corpus ACME. No chat, escolha Busca lexical · BM25 e pergunte o limite de home office no Brasil." observation="Abra as evidências e relacione os trechos com a resposta extrativa e as fontes." limit="O preset inicial não chama um LLM. Os valores ACME são fictícios. Geração com modelo exige autorização e pode consumir créditos." href={chat}/>,'Abra a demonstração pelo link do projeto, na mesma rota indicada no site. Qualquer autorização de geração pertence à interface do laboratório.'),
   page('2.2.1','Da base disponível ao retrieval','retrieval',<>
     <Columns><Panel icon={Files} title="Base pequena · hipótese"><Items items={[
@@ -170,26 +157,6 @@ export const module02 = [
     <Columns><Panel icon={FileText} title="Regra recuperada · exemplo fictício" tone="teal"><p>Até R$ 1.200 para equipamentos de home office a cada 24 meses.</p></Panel><Panel icon={BrainCircuit} title="Aplicar a regra"><p>Avaliar elegibilidade, saldo e intervalo. O preço de R$ 900 é só uma das condições.</p></Panel></Columns>
     <Note>A recuperação encontra a regra. O modelo formula a resposta para o caso consultado.</Note>
   </>,'A frase de resposta sobre o monitor pode não estar armazenada. O preço abaixo do teto não prova que o reembolso é devido.'),
-  page('2.2.3','O que RAG acrescenta à geração','à geração',<>
-    <Diagram height={405} label="A pergunta orienta retrieval. A fonte externa alimenta a recuperação. Os trechos recuperados são combinados com a pergunta no prompt, que entra no LLM para gerar a resposta.">
-      <Node x={191} y={15} w={314} h={83} icon={Database} lines={['Conhecimento','externo']} />
-      <Edge d="M348 98 V141" dashed/>
-      <Node x={10} y={154} w={187} h={112} icon={MessageSquare} lines={['Pergunta']}/>
-      <Edge d="M197 210 H230"/>
-      <Node x={243} y={154} w={210} h={112} icon={Search} lines={['Retrieval']} tone="dark"/>
-      <Edge d="M453 210 H486"/>
-      <Node x={499} y={154} w={255} h={112} icon={Files} lines={['Contexto','recuperado']} tone="teal"/>
-      <Edge d="M754 210 H787"/>
-      <Node x={800} y={154} w={242} h={112} icon={PanelsTopLeft} lines={['Prompt final']}/>
-      <Edge d="M1042 210 H1075"/>
-      <Node x={1088} y={154} w={139} h={112} icon={BrainCircuit} lines={['LLM']} tone="dark"/>
-      <Edge d="M1227 210 H1260"/>
-      <Node x={1273} y={154} w={205} h={112} icon={FileCheck2} lines={['Resposta']} tone="teal"/>
-      <Edge d="M103 266 V341 H921 V279" dashed/>
-      <text x="514" y="327" className="e-svg-small" textAnchor="middle">A pergunta também entra no prompt</text>
-    </Diagram>
-    <Note>Retrieval encontra informação externa. A geração usa os trechos recuperados no contexto.</Note>
-  </>,'Mostre a diferença entre recuperar evidências e gerar texto. Os pesos continuam os mesmos durante a inferência.'),
   page('2.2.4','Prompt engineering, fine-tuning e RAG','fine-tuning e RAG',<Matrix headers={['Abordagem','O que muda','Exemplo da fonte']} rows={[
     ['Prompt engineering','Instruções e exemplos no contexto. Few-shot demonstra o comportamento esperado.','Responder em português, objetivamente ou em JSON.'],
     ['Fine-tuning','Parâmetros por treinamento adicional.','Adaptar estilo, classificação recorrente ou comportamento especializado.'],
@@ -199,11 +166,6 @@ export const module02 = [
     <Panel icon={SlidersHorizontal} title="Exemplo de instruções"><Items items={[{icon:MessageSquare,text:'Responda em português.'},{icon:TextCursor,text:'Utilize linguagem objetiva.'},{icon:CircleHelp,text:'Declare quando a informação for insuficiente.'},{icon:FileCheck2,text:'Cite o documento utilizado.'}]}/></Panel>
     <Panel icon={Layers} title="Composição possível" tone="teal"><div className="e-terms">{['Modelo especializado','System prompt','Exemplos few-shot','Contexto recuperado via RAG'].map(s=><span key={s}>{s}</span>)}</div></Panel>
   </Columns>,'Os quatro componentes podem servir à mesma aplicação e não são passos consecutivos de treinamento. Pedir citações não comprova suporte.'),
-  page('2.2.5','Exemplo complementar · devolução de equipamentos','devolução de equipamentos',<>
-    <Quote>Qual é o prazo para devolução de equipamentos após o desligamento?</Quote>
-    <Columns><Panel icon={FileText} title="Contexto no prompt"><p>RH-OFFBOARDING-04 · Todos os equipamentos corporativos devem ser devolvidos em até cinco dias úteis após o encerramento do vínculo.</p></Panel><Panel icon={FileCheck2} title="Resposta com prazo e condição" tone="teal"><p>Os equipamentos devem ser devolvidos em até <strong>cinco dias úteis</strong> após o <strong>encerramento do vínculo</strong>.</p></Panel></Columns>
-    <Note>Exemplo fictício. A instrução pede que a resposta use o contexto fornecido.</Note>
-  </>,'Preserve o prazo de cinco dias úteis e o evento que inicia a contagem.'),
   page('2.3','Acompanhe a pergunta até a resposta','até a resposta',<Demo title="Do corpus à resposta" task="Execute a consulta de home office. Abra os resultados da busca e o fluxo configurado/executado." observation="Acompanhe consulta, candidatos, contexto selecionado e resposta." limit="A execução do projeto é real. A reserva desta aula pertence a outro cenário didático." href={chat}/>,'Mostre que resultado recuperado pode não ser evidência efetivamente enviada.'),
   page('2.3','O que a geração recebe?','geração recebe?',<Demo title="Contexto da execução" task="Após consultar o corpus, abra o contexto da execução. Para testar geração, autorize o modelo na interface." observation="Compare trechos enviados, resposta e fontes. Localize condições que a resposta precisa preservar." limit="A resposta extrativa difere de uma geração com LLM. Uma citação, por si só, não comprova suporte." href={chat}/>,'O site cita OpenRouter como opção de geração. O slide apenas liga ao laboratório.'),
   page('2.3.1','Do PDF da política ao índice','ao índice',<>
