@@ -1,7 +1,16 @@
 import {
-  BookOpen, BrainCircuit, Clock3, Coins, FileCheck2, FileText, GitBranch, ListChecks, MessageSquare, SlidersHorizontal, TextCursor,
+  BookOpen, BrainCircuit, Clock3, Coins, Database, FileCheck2, FileText, Files, GitBranch, Layers, ListChecks,
+  MessageSquare, ScanText, Search, SlidersHorizontal, TextCursor, Wrench,
 } from 'lucide-react';
-import { Diagram, Edge, Node } from './Primitives';
+import { Diagram, Edge, Flow, Node } from './Primitives';
+
+export function IngestionFlow() {
+  return <Flow label="Da fonte à base pesquisável" steps={[
+    {icon:Files,title:'Fontes'}, {icon:ScanText,title:'Loading / parsing'}, {icon:Wrench,title:'Limpeza'},
+    {icon:FileText,title:'Chunking'}, {icon:BookOpen,title:'Metadados'}, {icon:Layers,title:'Representar'},
+    {icon:Database,title:'Indexar'}, {icon:Search,title:'Base pesquisável',tone:'teal'},
+  ]}/>;
+}
 
 export function TrainAndInfer() {
   return <Diagram height={455} label="O treinamento ajusta os parâmetros a partir de grandes volumes de texto. Na inferência o prompt entra no modelo treinado, que gera a resposta.">

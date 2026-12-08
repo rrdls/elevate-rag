@@ -34,6 +34,7 @@
 .e-agenda-panel { padding: 4px 22px 10px; background: white; border-bottom: 1px solid var(--line); }
 .e-agenda-panel .e-lesson-index { border-top: 0; }
 .e-agenda-panel .e-lesson-index a { grid-template-columns: 34px minmax(0,1fr) 24px; gap: 12px; padding: 8px 0; font-size: 22px; }
+.e-agenda-panel:has(.e-lesson-index a:nth-child(9)) .e-lesson-index a { padding-block: 4px; }
 .e-agenda-panel .e-lesson-index small { margin-top: 2px; font-size: 19px; }
 .e-agenda-print { columns: 2; column-gap: 24px; list-style: none; padding: 0; }
 .e-agenda-print li { break-inside: avoid; padding: 9px 15px 6px; margin-bottom: 10px; border: 1px solid var(--line); border-radius: 10px; }
@@ -93,6 +94,8 @@
 .e-flow-box strong { font-size: 26px; font-weight: 690; }
 .e-flow-box span { font-size: 24px; }
 .e-history-flow .e-flow-box { align-content: start; min-height: 190px; padding: 24px; }
+.e-ingestion-stages .e-flow-box { align-content: start; padding-top: 24px; }
+.e-ingestion-example { display: grid; gap: 12px; }
 
 .e-bars { display: grid; gap: 7px; }
 .e-bars > div { display: grid; grid-template-columns: minmax(115px,.51fr) minmax(0,1fr) 75px; gap: 12px; align-items: center; font-size: 23px; }

@@ -15,7 +15,7 @@ const screenshotDir = process.env.ELEVATE_SCREENSHOTS;
 const expectedSections = {
   1: ['1.1','1.1.1','1.1.2','1.1.3','1.2','1.2.1','1.2.2','1.2.3','1.3'],
   2: ['2.1','2.1.1','2.1.2','2.1.3','2.2','2.2.1','2.2.2','2.2.3','2.2.4','2.2.5'],
-  3: ['3.1', '3.1.1', '3.1.2', '3.1.3', '3.1.4', '3.2', '3.2.1', '3.2.2', '3.2.3', '3.2.4', '3.2.5', '3.3', '3.3.1', '3.3.2', '3.3.3', '3.3.4', '3.4', '3.4.1', '3.4.2', '3.4.3', '3.4.4', '3.4.5', '3.5', '3.5.1', '3.5.2', '3.5.3', '3.5.4', '3.6', '3.6.1', '3.6.2', '3.6.3', '3.6.4', '3.7', '3.7.1', '3.7.2', '3.7.3', '3.7.4', '3.7.5', '3.8', '3.8.1', '3.8.2', '3.8.3'],
+  3: ['3.0', '3.0.1', '3.0.2', '3.0.3', '3.0.4', '3.0.5', '3.0.6', '3.0.7', '3.1', '3.1.1', '3.1.2', '3.1.3', '3.1.4', '3.2', '3.2.1', '3.2.2', '3.2.3', '3.2.4', '3.2.5', '3.3', '3.3.1', '3.3.2', '3.3.3', '3.3.4', '3.4', '3.4.1', '3.4.2', '3.4.3', '3.4.4', '3.4.5', '3.5', '3.5.1', '3.5.2', '3.5.3', '3.5.4', '3.6', '3.6.1', '3.6.2', '3.6.3', '3.6.4', '3.7', '3.7.1', '3.7.2', '3.7.3', '3.7.4', '3.7.5', '3.8', '3.8.1', '3.8.2', '3.8.3'],
   4: ['4.1', '4.1.1', '4.1.2', '4.1.3', '4.1.4', '4.1.5', '4.2', '4.2.1', '4.2.2', '4.2.3', '4.2.4', '4.2.5', '4.2.6', '4.3', '4.3.1', '4.3.2', '4.3.3', '4.3.4', '4.4', '4.4.1', '4.4.2', '4.4.3', '4.4.4', '4.5', '4.5.1', '4.5.2', '4.5.3', '4.5.4'],
   5: ['5.1', '5.1.1', '5.1.2', '5.1.3', '5.2', '5.2.1', '5.2.2', '5.2.3', '5.2.4', '5.3', '5.3.1', '5.3.2', '5.3.3', '5.3.4', '5.4', '5.4.1', '5.4.2', '5.4.3', '5.4.4', '5.5', '5.5.1', '5.5.2', '5.5.3', '5.6', '5.6.1', '5.6.2', '5.6.3', '5.6.4', '5.7', '5.7.1', '5.7.2', '5.7.3', '5.7.4'],
 };
@@ -92,7 +92,7 @@ try {
   const chosen = module ? deck.filter(s=>s.module===module) : deck;
   const counts = Object.groupBy(deck, slide => slide.module);
   assert.deepEqual(Object.entries(counts).map(([number, slides])=>[Number(number), slides.length]),
-    [[1,17],[2,12],[3,62],[4,39],[5,47]]);
+    [[1,17],[2,12],[3,71],[4,39],[5,47]]);
   const lessonLabels = new Map(await page.locator('.e-lesson-index-module a strong').allTextContents()
     .then(labels=>labels.map(label=>label.match(/^(\d+\.\d+) (.+)$/).slice(1))));
   const openers = deck.filter(slide=>slide.layout==='section-opening');
@@ -172,8 +172,9 @@ try {
     await page.evaluate(n=>{location.hash=`modulo=${n}`;},number);
     const opening = page.locator(`.current [data-module="${number}"]:not([data-section])`);
     await opening.waitFor();
-    await opening.locator('.e-lesson-index a').first().click();
-    await page.locator(`.current [data-section="${number}.1"]`).waitFor();
+    const firstSection = expectedSections[number][0];
+    await opening.locator(`.e-lesson-index a[href="#secao=${firstSection}"]`).click();
+    await page.locator(`.current [data-section="${firstSection}"]`).waitFor();
   }
   if (deck.some(s=>s.section==='3.5.3')) {
     const overlap=await go(deck.find(s=>s.section==='3.5.3').id);
@@ -188,8 +189,8 @@ try {
     const range=metrics.getByRole('slider',{name:'Magnitude de B'});
     await range.focus();
     await page.keyboard.press('Home');
-    assert.match(await metrics.locator('.e-live').textContent(), /B = \[0,5; 0\]/);
-    assert.deepEqual(await metrics.locator('.e-live dd').allTextContents(),['1','0,5','0,5']);
+    assert.match(await metrics.locator('.e-window-lab').textContent(), /B = \[0,5; 0\]/);
+    assert.deepEqual(await metrics.locator('.e-window-lab dd').allTextContents(),['1','0,5','0,5']);
     const fusion=await go(deck.find(s=>s.section==='4.4.3').id);
     await fusion.getByRole('button',{name:'Só Dense'}).click();
     assert.deepEqual(await fusion.locator('.e-live .e-ranking').last().locator('li').allTextContents(),['D3','D1','D4']);
@@ -199,12 +200,12 @@ try {
   if (deck.some(s=>s.section==='5.3.3')) {
     const threshold=await go(deck.find(s=>s.section==='5.3.3').id);
     const range=threshold.getByRole('slider',{name:'Limiar de score'});
-    assert.match(await threshold.locator('.e-live').textContent(), /3 de 5 passam/);
+    assert.match(await threshold.locator('.e-window-lab').textContent(), /3 de 5 passam/);
     await range.focus();
     await page.keyboard.press('End');
-    assert.match(await threshold.locator('.e-live').textContent(), /0 de 5 passam/);
+    assert.match(await threshold.locator('.e-window-lab').textContent(), /0 de 5 passam/);
     await page.keyboard.press('Home');
-    assert.match(await threshold.locator('.e-live').textContent(), /5 de 5 passam/);
+    assert.match(await threshold.locator('.e-window-lab').textContent(), /5 de 5 passam/);
   }
   await page.close();
 

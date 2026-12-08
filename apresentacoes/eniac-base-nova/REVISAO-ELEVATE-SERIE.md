@@ -34,6 +34,22 @@ A versão revisada tem 17 slides, incluindo as aberturas. As seções 1.2 e 1.3 
 
 ## Módulo 3 · Ingestão, Parsing e Chunking
 
+A seção 3.0 abre o módulo com o diagrama de ingestão do Módulo 2 reaproveitado. Cada uma das sete subseções da plataforma ganha um slide, com listas de ícones, comparações de extração e limpeza, o exemplo do manual de RH, metadados, texto convertido em vetor e indexação. A seção 3.1 continua na sequência, com o conteúdo original. O módulo atualizado tem 71 slides. [Arquitetura básica de ingestão](http://localhost:5173/capitulo-2#2-10-arquitetura-basica-de-ingestao)
+
+| Tela | Seção | Slide |
+| --- | --- | --- |
+| 02 | 3.0 | Arquitetura básica de ingestão |
+| 03 | 3.0 | Da fonte à base pesquisável |
+| 04 | 3.0.1 | De onde vêm os dados? |
+| 05 | 3.0.2 | Loading e parsing preservam a estrutura |
+| 06 | 3.0.3 | Limpeza remove ruído do conteúdo |
+| 07 | 3.0.4 | Chunking divide o documento em trechos |
+| 08 | 3.0.5 | Metadados acompanham o conteúdo |
+| 09 | 3.0.6 | Embeddings representam texto em vetores |
+| 10 | 3.0.7 | Indexação torna o conteúdo pesquisável |
+
+### Revisão anterior à seção 3.0
+
 54 telas do visualizador e 54 páginas PDF em 16:9. Conferidos slide por slide os blocos, rótulos, setas, alinhamento, proporções e hierarquia. As 42 seções do percurso estão na sequência original. A revisão confirmou a relação de país, moeda e valor, a distinção entre OCR e texto extraível, os exemplos de identidade e vigência, a regra de compras com exceção e as janelas de 500 tokens com 100 de overlap. O visual de overlap tem controle web e um estado padrão legível no PDF. [Percurso do Módulo 3](http://localhost:5173/gravacao/capitulo-3)
 
 | Tela | Seção | Slide |

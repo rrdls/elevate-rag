@@ -1,10 +1,16 @@
 import { useState } from 'react';
-import { BookOpen, Database, FileCode, FileText, Files, Fingerprint, History, Layers, ListChecks, ScanText, Search, ShieldCheck, Wrench } from 'lucide-react';
-import { Columns, Note, Panel, Quote } from './Primitives';
+import {
+  ArrowRight, BookOpen, BrainCircuit, Cloud, Code2, Copy, Database, FileCode, FileText, Files, Fingerprint, FolderOpen,
+  GitBranch, Globe, History, Image, Layers, ListChecks, ListFilter, Menu, ScanText, Search, ShieldCheck, Table2, Ticket, Wrench,
+} from 'lucide-react';
+import { IngestionFlow } from './Diagrams';
+import { Columns, Flow, Items, Note, Panel, Quote } from './Primitives';
 import { Code, Compare, Practice, Sheet, Steps } from './Teaching';
 import { modulePages } from './Series';
 
 const lessons = [
+  ['3.0','Arquitetura básica de ingestão','Da fonte à base pesquisável.',Database,
+    '/capitulo-2#2-10-arquitetura-basica-de-ingestao'],
   ['3.1','Preparar conhecimento e acessar fontes','Da origem ao conteúdo pesquisável.',Files],
   ['3.2','Parsing e preservação das relações','Ordem, tabelas e estrutura.',ScanText],
   ['3.3','Limpeza e normalização sem destruir evidência','Ruído e significado.',Wrench],
@@ -61,6 +67,101 @@ function Overlap() {
 
 export const module03 = [
   opening,
+  page('3.0','Da fonte à base pesquisável','base pesquisável',<>
+    <div className="e-ingestion-stages"><IngestionFlow/></div>
+    <Note>A preparação transforma documentos em trechos com metadados e representações que podem ser encontrados no índice.</Note>
+  </>,'Percorra o fluxo da esquerda para a direita. A representação pode usar embeddings ou outros sinais de busca. Os próximos slides retomam cada etapa.'),
+  page('3.0.1','De onde vêm os dados?','vêm os dados?',<>
+    <Columns columns={3}>
+      <Panel icon={Files} title="Arquivos"><Items items={[
+        {icon:FileText,text:'PDF'},{icon:FileText,text:'DOCX'},{icon:Globe,text:'HTML'},{icon:FileCode,text:'Markdown'},
+      ]}/></Panel>
+      <Panel icon={BookOpen} title="Bases de conhecimento e drives" tone="teal"><Items items={[
+        {icon:BookOpen,text:'Confluence'},{icon:BookOpen,text:'Notion'},{icon:Cloud,text:'Google Drive'},{icon:FolderOpen,text:'SharePoint'},
+      ]}/></Panel>
+      <Panel icon={Database} title="Sistemas e desenvolvimento"><Items items={[
+        {icon:Database,text:'Bancos de dados'},{icon:Code2,text:'APIs'},{icon:GitBranch,text:'Repositórios Git'},{icon:Ticket,text:'Tickets'},
+      ]}/></Panel>
+    </Columns>
+    <Note>A ingestão começa pelo acesso aos dados em cada fonte.</Note>
+  </>,'Use o catálogo como conjunto de exemplos de fontes. A etapa de acesso depende da origem dos dados.',
+    undefined,'2-10-1-data-sources'),
+  page('3.0.2','Loading e parsing preservam a estrutura','preservam a estrutura',<>
+    <Columns>
+      <Panel icon={FileText} title="O que pode vir em um PDF" tone="teal"><Items items={[
+        {icon:FileText,text:'Título e parágrafos'},{icon:Table2,text:'Tabelas'},
+        {icon:Layers,text:'Cabeçalhos e rodapés'},{icon:Image,text:'Imagens'},{icon:BookOpen,text:'Notas'},
+      ]}/></Panel>
+      <Panel icon={ScanText} title="Exemplo de extração">
+        <div className="e-ingestion-example"><Items items={[
+          {icon:FileText,text:'Na origem: “Prazo para pagamento: 30 dias”'},
+        ]}/><Code>{'Prazo pagamento\n30\ndias\nPágina 18\nConfidencial'}</Code></div>
+      </Panel>
+    </Columns>
+    <Note>Uma extração ruim separa os 30 dias da regra de pagamento e mistura o conteúdo com a paginação.</Note>
+  </>,'Loading carrega o arquivo. Parsing extrai o conteúdo e o organiza em uma estrutura que as etapas seguintes podem usar. No exemplo, confira a ligação entre o prazo de pagamento e os 30 dias.',
+    undefined,'2-10-2-loading-e-parsing'),
+  page('3.0.3','Limpeza remove ruído do conteúdo','remove ruído',<>
+    <Columns>
+      <Panel icon={Wrench} title="O que pode ser removido" tone="teal"><Items items={[
+        {icon:Layers,text:'Cabeçalhos repetidos e rodapés'},{icon:Menu,text:'Menus e elementos de navegação'},
+        {icon:FileCode,text:'Caracteres incorretos'},{icon:Copy,text:'Conteúdo duplicado'},
+      ]}/></Panel>
+      <Panel icon={FileText} title="Exemplo · política de viagens">
+        <div className="e-ingestion-example">
+          <div><strong>Antes</strong><Code>{'CONFIDENCIAL — ACME\nPolítica de viagens\nO prazo para prestação de contas é de sete dias.\nPágina 18 de 42\nCONFIDENCIAL — ACME'}</Code></div>
+          <div><strong>Depois</strong><Code>{'Política de viagens\nO prazo para prestação de contas é de sete dias.'}</Code></div>
+        </div>
+      </Panel>
+    </Columns>
+  </>,'No exemplo, o processo retira as marcas repetidas e a paginação. O título e a regra dos sete dias continuam juntos.',
+    undefined,'2-10-3-limpeza'),
+  page('3.0.4','Chunking divide o documento em trechos','divide o documento em trechos',<>
+    <Columns>
+      <Panel icon={BookOpen} title="Manual de RH · 400 páginas"><Items items={[
+        {icon:FileText,text:'Férias'},{icon:FileText,text:'Benefícios'},{icon:FileText,text:'Desligamento'},
+        {icon:FileText,text:'Equipamentos'},{icon:FileText,text:'Viagens'},
+      ]}/></Panel>
+      <Panel icon={Search} title="Consulta sobre férias" tone="teal">
+        <p>A busca pode recuperar o trecho sobre <strong>férias</strong> como uma unidade do manual.</p>
+      </Panel>
+    </Columns>
+    <Note>Chunks são partes menores do documento que podem ser recuperadas separadamente.</Note>
+  </>,'Mostre a passagem do manual inteiro para unidades menores. Para a pergunta sobre férias, a região relevante pode ser localizada sem devolver as 400 páginas. O tema será aprofundado na seção de chunking.',
+    undefined,'2-10-4-chunking'),
+  page('3.0.5','Metadados acompanham o conteúdo','acompanham o conteúdo',<>
+    <Columns>
+      <Panel icon={Fingerprint} title="Registro ilustrativo">
+        <Code>{JSON.stringify({document_id:'RH-042',title:'Política de Home Office',department:'RH',version:'3',valid_from:'2026-01-01',language:'pt-BR'},null,2)}</Code>
+      </Panel>
+      <Panel icon={ListChecks} title="O que os metadados permitem" tone="teal"><Items items={[
+        {icon:ListFilter,text:'Filtrar resultados'},{icon:FolderOpen,text:'Organizar documentos'},
+        {icon:ShieldCheck,text:'Controlar permissões'},{icon:History,text:'Identificar versões'},
+        {icon:FileText,text:'Fornecer citações'},
+      ]}/></Panel>
+    </Columns>
+  </>,'Metadados são informações armazenadas junto com o conteúdo. Mostre como identificar a política, seu departamento, a versão, a vigência e o idioma. Esses campos podem apoiar filtros e regras da aplicação.',
+    undefined,'2-10-5-metadados'),
+  page('3.0.6','Embeddings representam texto em vetores','texto em vetores',<>
+    <div className="e-embedding-transform">
+      <Panel icon={FileText} title="Texto de entrada"><p>Política para reembolso de notebook</p></Panel>
+      <ArrowRight size={34} strokeWidth={1.8} aria-hidden/>
+      <Panel icon={BrainCircuit} title="Modelo de embedding" tone="dark"><p>Transforma o texto em um vetor.</p></Panel>
+      <ArrowRight size={34} strokeWidth={1.8} aria-hidden/>
+      <Panel icon={Layers} title="Vetor de saída" tone="teal"><Code>[0.12, -0.83, 0.29, …, 0.41]</Code></Panel>
+    </div>
+    <Note>Vetor ilustrativo. A busca compara vetores para encontrar textos semanticamente semelhantes.</Note>
+  </>,'Mostre primeiro a frase e depois o vetor produzido pelo modelo. Leia alguns números para deixar a ideia concreta. O Módulo 4 aprofunda embeddings e busca vetorial.',
+    undefined,'2-10-6-embeddings'),
+  page('3.0.7','Indexação torna o conteúdo pesquisável','torna o conteúdo pesquisável',<>
+    <div className="e-ingestion-stages"><Flow label="Do conhecimento bruto ao conhecimento pesquisável" steps={[
+      {icon:Files,title:'Conhecimento bruto',description:'Documentos e dados das fontes.'},
+      {icon:Layers,title:'Conhecimento preparado',description:'Trechos, metadados e representações.'},
+      {icon:Search,title:'Conhecimento pesquisável',description:'Unidades disponíveis para a busca no índice.',tone:'teal'},
+    ]}/></div>
+    <Note>O índice organiza o material para encontrar os trechos relevantes de forma eficiente.</Note>
+  </>,'Retome o diagrama inicial e situe a indexação no fim da ingestão. A próxima seção volta ao acesso e à preparação das fontes.',
+    undefined,'2-10-7-indexacao'),
   page('3.1','Da fonte à prévia de ingestão','prévia de ingestão',<Practice title="Veja cada estágio da preparação" task="Envie um Markdown descartável. Gere a prévia e abra Original, Limpo, Blocos, Chunks e Metadados." see="Associe cada aba à transformação que preparou a evidência." scope="A prévia pode ser revisada antes de publicar no índice."/>,'Retome a separação do capítulo 2. O módulo 4 aprofunda as representações.'),
   page('3.1.1','Onde a ingestão pode buscar conteúdo','buscar conteúdo',<>
     <Sheet headers={['Origem','Exemplos']} rows={[

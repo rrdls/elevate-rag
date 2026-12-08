@@ -1,9 +1,10 @@
 import {
-  BookOpen, BrainCircuit, Database, FileCheck2, Files,
+  BrainCircuit, Database, FileCheck2, Files,
   FileText, Layers, ListChecks, ListFilter, MessageSquare, Network, PanelsTopLeft,
-  ScanText, Search, ShieldAlert, Wrench,
+  ScanText, Search, ShieldAlert,
 } from 'lucide-react';
-import { Columns, Demo, Diagram, Edge, Flow, Node, Note, Panel, Quote } from './Primitives';
+import { IngestionFlow } from './Diagrams';
+import { Columns, Demo, Diagram, Edge, Node, Note, Panel, Quote } from './Primitives';
 import { modulePages } from './Series';
 
 const lessons = [
@@ -14,12 +15,6 @@ const lessons = [
 ] as const;
 const {opening,page} = modulePages(2,lessons,{});
 const ingest = 'http://localhost:5173/laboratorio#ingestao';
-
-const ingestSteps = [
-  {icon:Files,title:'Fontes'}, {icon:ScanText,title:'Loading / parsing'}, {icon:Wrench,title:'Limpeza'},
-  {icon:FileText,title:'Chunking'}, {icon:BookOpen,title:'Metadados'}, {icon:Layers,title:'Representar'},
-  {icon:Database,title:'Indexar'}, {icon:Search,title:'Base pesquisável',tone:'teal' as const},
-];
 
 function IndexedQuery() {
   return <Diagram height={390} label="A busca consulta o índice para recuperar candidatos. O ranking e a seleção levam ao contexto final.">
@@ -118,7 +113,7 @@ export const module02 = [
     <Note>A ingestão pode acessar fontes remotas e rodar continuamente, sem reprocessar toda a base a cada pergunta.</Note>
   </>,'Distinga offline como etapa de preparação, e não como ausência de conexão.'),
   page('2.2.2','Ingestão · preparar e publicar conhecimento','publicar conhecimento',<>
-    <Flow steps={ingestSteps}/>
+    <IngestionFlow/>
     <Panel icon={ShieldAlert} title="Falhas antes da busca"><p>Arquivo ausente, tabela corrompida ou regra fragmentada exigem revisar a preparação.</p><p>Preserve origem, identidade e atualização ao publicar no índice.</p></Panel>
   </>,'O passo de representação pode produzir embeddings ou outro sinal pesquisável.',undefined,'2-9-1-fluxo-de-ingestao'),
   page('2.2.2','Preparar é diferente de consultar','de consultar',<Demo title="Prévia e publicação" task="Envie um arquivo de ensaio e gere a prévia. Confira os chunks antes de usar Publicar no índice." observation="O arquivo só fica pesquisável depois de publicado." limit="A publicação muda o índice local. Use um arquivo de ensaio adequado para demonstração." href={ingest}/>,'A demonstração usa a interface de ingestão do laboratório.',undefined,'2-9-1-fluxo-de-ingestao'),
