@@ -17,7 +17,7 @@ const expectedSections = {
   2: ['2.1','2.1.1','2.1.2','2.1.3','2.2','2.2.1','2.2.2','2.2.3','2.2.4','2.2.5'],
   3: ['3.1', '3.2', '3.2.1', '3.2.2', '3.2.3', '3.2.4', '3.3', '3.3.1', '3.3.2', '3.3.3', '3.4', '3.4.1', '3.4.2', '3.4.3', '3.4.4', '3.5', '3.5.1', '3.5.2', '3.5.3', '3.5.4'],
   4: ['4.1', '4.1.1', '4.1.2', '4.1.3', '4.2', '4.2.1', '4.2.2', '4.2.3', '4.3', '4.3.1', '4.3.2', '4.3.3'],
-  5: ['5.1', '5.1.1', '5.1.2', '5.1.3', '5.2', '5.2.1', '5.2.2', '5.2.3', '5.2.4', '5.3', '5.3.1', '5.3.2', '5.3.3', '5.3.4', '5.4', '5.4.1', '5.4.2', '5.4.3', '5.4.4', '5.5', '5.5.1', '5.5.2', '5.5.3', '5.6', '5.6.1', '5.6.2', '5.6.3', '5.6.4', '5.7', '5.7.1', '5.7.2', '5.7.3', '5.7.4'],
+  5: ['5.1', '5.2', '5.2.1', '5.2.2', '5.2.3', '5.3', '5.3.1', '5.3.2', '5.3.3', '5.3.4', '5.4', '5.4.1', '5.4.2', '5.4.3', '5.5', '5.5.1', '5.5.2', '5.5.3'],
 };
 const viewport = { width: 1664, height: 1088 };
 const url = server.url + '/elevate.html';
@@ -92,13 +92,14 @@ try {
   const chosen = module ? deck.filter(s=>s.module===module) : deck;
   const counts = Object.groupBy(deck, slide => slide.module);
   assert.deepEqual(Object.entries(counts).map(([number, slides])=>[Number(number), slides.length]),
-    [[1,17],[2,12],[3,21],[4,15],[5,47]]);
+    [[1,17],[2,12],[3,21],[4,15],[5,19]]);
   const lessonLabels = new Map(await page.locator('.e-lesson-index-module a strong').allTextContents()
     .then(labels=>labels.map(label=>label.match(/^(\d+\.\d+) (.+)$/).slice(1))));
   const openers = deck.filter(slide=>slide.layout==='section-opening');
   assert.deepEqual(openers.map(slide=>[slide.section,slide.title]),
-    [...lessonLabels].filter(([section])=>section!=='3.1'));
+    [...lessonLabels].filter(([section])=>section!=='3.1' && section!=='5.1'));
   assert.deepEqual(deck.filter(slide=>slide.section==='3.1').map(slide=>slide.title),['Pipeline de ingestão']);
+  assert.deepEqual(deck.filter(slide=>slide.section==='5.1').map(slide=>slide.title),['Pipeline de recuperação']);
   for (const opener of openers) {
     const first = deck.find(slide=>slide.section?.split('.').slice(0,2).join('.')===opener.section);
     const following = deck[opener.id];
@@ -239,13 +240,26 @@ try {
   }
   if (deck.some(s=>s.section==='5.3.3')) {
     const threshold=await go(deck.find(s=>s.section==='5.3.3').id);
-    const range=threshold.getByRole('slider',{name:'Limiar de score'});
-    assert.match(await threshold.locator('.e-window-lab').textContent(), /3 de 5 passam/);
-    await range.focus();
-    await page.keyboard.press('End');
-    assert.match(await threshold.locator('.e-window-lab').textContent(), /0 de 5 passam/);
-    await page.keyboard.press('Home');
-    assert.match(await threshold.locator('.e-window-lab').textContent(), /5 de 5 passam/);
+    const minScore=threshold.getByRole('slider',{name:'Limiar de score'});
+    const topK=threshold.getByRole('slider',{name:'Top-K',exact:true});
+    const chart=threshold.locator('.e-live .e-threshold-chart');
+    const limitDocument=chart.locator('[data-document="D82"]');
+    assert.match(await chart.textContent(), /3 de 5 passam/);
+    assert.match(await limitDocument.textContent(), /Passa/);
+
+    await topK.fill('2');
+    assert.match(await chart.textContent(), /2 de 2 passam/);
+    assert.equal(await minScore.inputValue(),'75');
+    assert.match(await limitDocument.textContent(), /Fora do Top-K/);
+
+    await topK.fill('5');
+    await minScore.fill('82');
+    assert.match(await chart.textContent(), /2 de 5 passam/);
+    assert.match(await limitDocument.textContent(), /Abaixo do limiar/);
+    await minScore.press('End');
+    assert.match(await chart.textContent(), /0 de 5 passam/);
+    await minScore.press('Home');
+    assert.match(await chart.textContent(), /5 de 5 passam/);
   }
   await page.close();
 
