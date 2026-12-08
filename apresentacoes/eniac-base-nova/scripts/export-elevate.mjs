@@ -178,15 +178,15 @@ try {
     await opening.locator(`.e-lesson-index a[href="#secao=${firstSection}"]`).click();
     await page.locator(`.current [data-section="${firstSection}"]`).waitFor();
   }
-  if (deck.some(s=>s.section==='3.4.2')) {
-    const overlap=await go(deck.find(s=>s.section==='3.4.2').id);
+  if (deck.some(s=>s.section==='3.4.3')) {
+    const overlap=await go(deck.find(s=>s.section==='3.4.3').id);
     const range=overlap.getByRole('slider',{name:'Overlap em tokens'});
     assert.match(await overlap.locator('.e-window-lab').textContent(), /401–900/);
     await range.focus();
     await page.keyboard.press('Home');
     assert.match(await overlap.locator('.e-window-lab').textContent(), /501–1000/);
   }
-  const strategySlide = deck.find(slide=>slide.section==='3.4.3');
+  const strategySlide = deck.find(slide=>slide.section==='3.4.2');
   if (strategySlide) {
     const comparison = await go(strategySlide.id);
     const result = comparison.locator('.e-chunk-result');

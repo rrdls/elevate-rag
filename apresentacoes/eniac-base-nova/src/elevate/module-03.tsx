@@ -147,7 +147,8 @@ function ChunkStrategyComparison() {
         </Panel>)}
       </div>
     </div>
-    <Note>Exemplo didático com o mesmo texto. As fronteiras semânticas foram escolhidas manualmente.</Note>
+    <Note>Com chunks de 16 palavras e overlap de 4, o segundo chunk começa na palavra 13.<br/>
+      Exemplo didático. Os cortes semânticos foram marcados manualmente.</Note>
   </>;
 }
 
@@ -254,12 +255,12 @@ export const module03 = [
     <Note>Para uma despesa emergencial de R$ 10.000 em um incidente crítico, a exceção muda a resposta.</Note>
   </>,'Chunk é a unidade que a busca recupera. Trechos menores podem ser mais específicos. Trechos maiores podem conservar condições relacionadas, com mais texto para processar. Use a regra de compras para mostrar por que testar as fronteiras. Informe a unidade de tamanho, como tokens ou caracteres.',
     undefined,sources.chunking),
-  page('3.4.2','Overlap entre chunks','Overlap',<Overlap/>,
-    'Mostre janelas de 500 tokens. Com 100 tokens de overlap, as três faixas começam em 1, 401 e 801. Use o controle para comparar com zero e observar a repetição. A unidade da prévia do laboratório é caracteres.',
-    undefined,sources.chunking+'/3-5-3-overlap-continuidade-e-repeticao'),
-  page('3.4.3','Estratégias de corte','de corte',<ChunkStrategyComparison/>,
-    'Troque a estratégia sem mudar o texto. O corte fixo segue a contagem e pode dividir uma frase. O recursivo começa por parágrafos e tenta separadores menores quando precisa. O estrutural reúne o conteúdo das seções a partir da hierarquia. O semântico pode detectar uma mudança de assunto dentro do parágrafo e custar mais processamento. Os resultados são didáticos. Para uma comparação real, use os mesmos documentos, parâmetros comparáveis e perguntas de teste.',
+  page('3.4.2','Estratégias de corte','de corte',<ChunkStrategyComparison/>,
+    'Troque a estratégia sem mudar o texto. O corte fixo segue a contagem e pode dividir uma frase. O recursivo começa por parágrafos e tenta separadores menores quando precisa. O estrutural reúne o conteúdo das seções a partir da hierarquia. O semântico pode detectar uma mudança de assunto dentro do parágrafo e custar mais processamento. Os resultados são didáticos. Feche com a pergunta: se o próximo chunk repetir as últimas quatro palavras do primeiro, em qual palavra ele começa?',
     undefined,sources.strategies),
+  page('3.4.3','Overlap entre chunks','Overlap',<Overlap/>,
+    'Retome o avanço de 12 palavras do exemplo anterior. Neste visual, o tamanho é de 500 tokens. Com 100 tokens de overlap, o avanço é de 400 e as três faixas começam em 1, 401 e 801. Use o controle para comparar com zero. Overlap é um parâmetro que pode acompanhar diferentes estratégias. A prévia do laboratório usa caracteres.',
+    'Overlap repete o fim de um chunk no início do próximo.',sources.chunking+'/3-5-3-overlap-continuidade-e-repeticao'),
   page('3.4.4','Unidades por tipo de conteúdo','tipo de conteúdo',<>
     <Columns columns={3}>
       <Panel icon={Table2} title="Tabela"><p>Conserve cada linha junto do cabeçalho para manter o significado dos valores.</p></Panel>
