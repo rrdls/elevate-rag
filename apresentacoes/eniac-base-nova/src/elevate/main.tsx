@@ -15,7 +15,7 @@ const visibleDeck = printModule > 0 ? deck.map(s=>({...s,hiddenInPdf:moduleOf(s)
 const resolveHash = (hash: string) => {
   const match = hash.match(/^#(modulo|secao)=(.+)$/);
   if (!match) return undefined;
-  const slide = match[1]==='modulo' ? deck.find(s=>moduleOf(s)===Number(match[2])) : deck.find(s=>s.section?.split(' · ').includes(match[2]));
+  const slide = match[1]==='modulo' ? deck.find(s=>moduleOf(s)===Number(match[2])) : deck.find(s=>s.lesson?.[0]===match[2] || s.section?.split(' · ').includes(match[2]));
   return slide?.id;
 };
 
@@ -24,6 +24,7 @@ function SlideView({ slide }: { slide: CourseSlide; total: number }) {
   const chapterSlides = deck.filter(s=>moduleOf(s)===module);
   const numberInModule = chapterSlides.findIndex(s=>s.id===slide.id)+1;
   const seriesTitle = seriesTitles[module-1];
+  const footerLabel = slide.lesson?.join(' · ') ?? 'Renato Ramos · Elevate';
   const opening = ['cover','profile','opening'].includes(slide.layout ?? '');
   const start = slide.accent ? slide.title.lastIndexOf(slide.accent) : -1;
   return <article className="slide e-slide" data-course-slide={slide.id} data-module={module} data-section={slide.section} aria-label={`Slide ${slide.id} · ${slide.title}`}>
@@ -32,7 +33,7 @@ function SlideView({ slide }: { slide: CourseSlide; total: number }) {
       <h1 className="slide-title">{start>=0 ? <>{slide.title.slice(0,start)}<em>{slide.accent}</em>{slide.title.slice(start+slide.accent!.length)}</> : slide.title}</h1>
       <div className="slide-body e-body">{slide.lead && <p className="e-lead">{slide.lead}</p>}{slide.body}</div>
     </>}
-    <footer className="slide-footer"><div>{slide.section ? `${slide.section} · ${seriesTitle}` : 'Renato Ramos · Elevate'}</div><span>{String(numberInModule).padStart(2,'0')} / {chapterSlides.length}</span></footer>
+    <footer className="slide-footer"><div>{footerLabel}</div><span>{String(numberInModule).padStart(2,'0')} / {chapterSlides.length}</span></footer>
   </article>;
 }
 

@@ -13,7 +13,7 @@ const server = await startServer();
 const module = selection === 'serie' ? 0 : Number(selection);
 const screenshotDir = process.env.ELEVATE_SCREENSHOTS;
 const expectedSections = {
-  1: ['1.1','1.1.1','1.1.2','1.1.3','1.2.1','1.2.2','1.2.3','1.2.3.1','1.2.3.2','1.2.3.3','1.2.4','1.3.1','1.3.2','1.3.3','1.3.4','1.3.5','1.3.6','1.3.7'],
+  1: ['1.1','1.1.1','1.1.2','1.1.3','1.2.1','1.2.2','1.2.3.1','1.2.3.2','1.2.3.3','1.2.4','1.3.1','1.3.2','1.3.3','1.3.4','1.3.5','1.3.6','1.3.7'],
   2: ['2.1','2.1.1','2.1.2','2.1.3','2.1.4','2.2','2.2.1','2.2.2','2.2.3','2.2.4','2.2.5','2.3','2.3.1','2.3.2','2.3.3','2.3.4','2.3.5','2.3.6','2.4','2.4.1','2.4.2','2.4.3','2.4.4','2.4.5'],
   3: ['3.1', '3.1.1', '3.1.2', '3.1.3', '3.1.4', '3.2', '3.2.1', '3.2.2', '3.2.3', '3.2.4', '3.2.5', '3.3', '3.3.1', '3.3.2', '3.3.3', '3.3.4', '3.4', '3.4.1', '3.4.2', '3.4.3', '3.4.4', '3.4.5', '3.5', '3.5.1', '3.5.2', '3.5.3', '3.5.4', '3.6', '3.6.1', '3.6.2', '3.6.3', '3.6.4', '3.7', '3.7.1', '3.7.2', '3.7.3', '3.7.4', '3.7.5', '3.8', '3.8.1', '3.8.2', '3.8.3'],
   4: ['4.1', '4.1.1', '4.1.2', '4.1.3', '4.1.4', '4.1.5', '4.2', '4.2.1', '4.2.2', '4.2.3', '4.2.4', '4.2.5', '4.2.6', '4.3', '4.3.1', '4.3.2', '4.3.3', '4.3.4', '4.4', '4.4.1', '4.4.2', '4.4.3', '4.4.4', '4.5', '4.5.1', '4.5.2', '4.5.3', '4.5.4'],
@@ -38,6 +38,23 @@ async function prepare(page, suffix = '') {
   });
 }
 
+async function checkFooter(slide, expectedLabel, expectedCount) {
+  const footer = slide.locator('.slide-footer');
+  assert.equal(await footer.locator('div').textContent(),expectedLabel);
+  assert.equal(await footer.locator('span').textContent(),expectedCount);
+  const layout = await footer.evaluate(element => {
+    const labelText = document.createRange();
+    labelText.selectNodeContents(element.firstElementChild);
+    const counter = element.lastElementChild.getBoundingClientRect();
+    return {
+      lines: labelText.getClientRects().length,
+      gap: counter.left - labelText.getBoundingClientRect().right,
+    };
+  });
+  assert.equal(layout.lines,1,`Rodapé em mais de uma linha: ${expectedLabel}`);
+  assert.ok(layout.gap>=12,`Rodapé sem folga para o contador: ${expectedLabel}`);
+}
+
 async function checkFrame(s, mode) {
   const clipped = await s.evaluate(el => {
     const frame = el.getBoundingClientRect();
@@ -53,7 +70,7 @@ async function checkFrame(s, mode) {
       return Math.min(left,right)<11 || Math.min(top,bottom)<7
         ? [{name:text.textContent, inset:{left,right,top,bottom}}] : [];
     });
-    return nodeLabels.concat([...el.querySelectorAll('.e-body, .e-body > *, .e-panel, .e-panel > *, .e-quote, .e-flow-box strong, .e-matrix td, .e-matrix th, .e-diagram text, .e-agenda li, .e-lesson-index a, img')]
+    return nodeLabels.concat([...el.querySelectorAll('.e-body, .e-body > *, .e-panel, .e-panel > *, .e-quote, .e-flow-box strong, .e-matrix td, .e-matrix th, .e-diagram text, .e-agenda li, .e-agenda-print li, .e-lesson-index a, img')]
       .filter(n => !n.closest('.e-paper') || getComputedStyle(n.closest('.e-paper')).display !== 'none')
       .flatMap(n => {
         const b = n.getBoundingClientRect();
@@ -75,8 +92,17 @@ try {
   const chosen = module ? deck.filter(s=>s.module===module) : deck;
   const counts = Object.groupBy(deck, slide => slide.module);
   assert.deepEqual(Object.entries(counts).map(([number, slides])=>[Number(number), slides.length]),
-    [[1,30],[2,35],[3,54],[4,34],[5,40]]);
-  const agenda = await page.locator('.e-agenda a').evaluateAll(links=>links.map(link=>link.getAttribute('href')));
+    [[1,28],[2,35],[3,54],[4,34],[5,40]]);
+  const lessonLabels = new Map(await page.locator('.e-lesson-index-module a strong').allTextContents()
+    .then(labels=>labels.map(label=>label.match(/^(\d+\.\d+) (.+)$/).slice(1))));
+  const footers = new Map(Object.values(counts).flatMap(slides=>slides.map((slide,index)=>{
+    const lesson = slide.section?.split('.').slice(0,2).join('.');
+    const title = lessonLabels.get(lesson);
+    if (lesson) assert.ok(title,`Aula ausente no índice para a seção ${slide.section}`);
+    return [slide.id,[lesson?`${lesson} · ${title}`:'Renato Ramos · Elevate',
+      `${String(index+1).padStart(2,'0')} / ${slides.length}`]];
+  })));
+  const agenda = await page.locator('.e-agenda-module').evaluateAll(links=>links.map(link=>link.getAttribute('href')));
   assert.deepEqual(agenda, ['#slide=4','#modulo=2','#modulo=3','#modulo=4','#modulo=5']);
   for (const [number, expected] of Object.entries(expectedSections)) {
     const moduleSlides = deck.filter(s=>s.module===Number(number));
@@ -93,6 +119,7 @@ try {
   for (const slide of chosen) {
     const current=await go(slide.id);
     await checkFrame(current,'tela');
+    await checkFooter(current,...footers.get(slide.id));
     if(screenshotDir) await current.screenshot({path:path.join(screenshotDir,`tela-${String(slide.id).padStart(2,'0')}.png`)});
   }
   await page.keyboard.press('Home');
@@ -101,20 +128,34 @@ try {
   await page.locator('.current [data-course-slide="2"]').waitFor();
   await page.keyboard.press('End');
   await page.locator(`.current [data-course-slide="${deck.length}"]`).waitFor();
-  const token = await go(deck.find(s=>s.title==='Uma resposta, um token por vez').id);
+  const agendaSlide = await go(3);
+  const toggles = agendaSlide.locator('.e-agenda-toggle');
+  assert.equal(await toggles.count(),Object.keys(counts).length);
+  for (const [index,toggle] of (await toggles.all()).entries()) {
+    await toggle.press('Enter');
+    const panel = agendaSlide.locator('.e-agenda-panel:visible');
+    assert.equal(await panel.count(),1);
+    assert.equal(await toggle.getAttribute('aria-expanded'),'true');
+    const links = await panel.locator('a').all();
+    const expectedLessons = [...lessonLabels.keys()].filter(id=>id.startsWith(`${index+1}.`));
+    assert.deepEqual(await panel.locator('a').evaluateAll(anchors=>anchors.map(a=>a.hash)),expectedLessons.map(id=>`#secao=${id}`));
+    await checkFrame(agendaSlide,'índice expandido');
+    for (const [lessonIndex,link] of links.entries()) {
+      const lesson = expectedLessons[lessonIndex];
+      const expectedSlide = deck.find(s=>s.section?.split('.').slice(0,2).join('.')===lesson);
+      await link.click();
+      await page.locator(`.current [data-course-slide="${expectedSlide.id}"]`).waitFor();
+      await go(3);
+    }
+  }
+  await toggles.last().press('Enter');
+  assert.equal(await agendaSlide.locator('.e-agenda-panel:visible').count(),0);
+  const token = await go(deck.find(s=>s.title==='Gere uma resposta token a token').id);
   for (let i=0;i<7;i++) await token.getByRole('button',{name:'Gerar próximo token'}).click();
   assert.match(await token.locator('.e-transcript').textContent(), /A capital do Brasil é Brasília\./);
   assert.ok(await token.getByRole('button',{name:'Gerar próximo token'}).isDisabled());
   await token.getByRole('button',{name:'Reiniciar geração'}).click();
   assert.match(await token.locator('.e-transcript').textContent(), /Resposta ainda vazia/);
-  const budget = await go(deck.find(s=>s.section==='1.2.3').id);
-  assert.match(await budget.locator('.e-budget-count').textContent(), /20\.000 \/ 20\.000 tokens/);
-  await budget.getByRole('slider',{name:'Quantidade de tokens de documentos'}).focus();
-  await page.keyboard.press('End');
-  assert.match(await budget.getByRole('status').textContent(), /15\.000 tokens além do limite/);
-  await page.keyboard.press('Home');
-  assert.match(await budget.getByRole('status').textContent(), /12\.000 tokens livres/);
-  await budget.getByRole("slider").blur();
   await page.keyboard.press('n');
   assert.ok(await page.getByRole('link',{name:'Ver seção no material de gravação'}).isVisible());
   for (const number of new Set(deck.map(slide=>slide.module))) {
@@ -163,7 +204,15 @@ try {
   await prepare(print,`?print=1${module?`&modulo=${module}`:''}`);
   assert.equal(await print.locator('[data-course-slide]:visible').count(),chosen.length);
   assert.equal(await print.locator('.no-print:visible, .e-live:visible').count(),0);
-  for (const slide of chosen) await checkFrame(print.locator(`[data-course-slide="${slide.id}"]`),'PDF');
+  if (chosen.some(s=>s.id===3)) {
+    assert.deepEqual(await print.locator('.e-agenda-print .e-lesson-index a:visible').evaluateAll(links=>links.map(link=>link.hash)),
+      [...lessonLabels.keys()].map(id=>`#secao=${id}`));
+  }
+  for (const slide of chosen) {
+    const printed = print.locator(`[data-course-slide="${slide.id}"]`);
+    await checkFrame(printed,'PDF');
+    await checkFooter(printed,...footers.get(slide.id));
+  }
   assert.deepEqual(faults,[]);
   if(geometry.length) console.table(geometry.map(e=>({...e,clipped:JSON.stringify(e.clipped)})));
   assert.deepEqual(geometry,[]);

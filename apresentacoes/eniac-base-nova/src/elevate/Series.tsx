@@ -1,6 +1,6 @@
-import { ArrowRight, BookOpen, type LucideIcon } from 'lucide-react';
+import { ArrowRight, BookOpen } from 'lucide-react';
 import type { ReactNode } from 'react';
-import type { CoursePage } from './types';
+import type { CoursePage, Lesson } from './types';
 
 export const seriesTitles = [
   'Fundamentos de LLMs',
@@ -10,7 +10,18 @@ export const seriesTitles = [
   'Retrieval e Estratégias de Recuperação',
 ];
 
-type Lesson = readonly [number: string, title: string, description: string, icon: LucideIcon];
+export function LessonIndex({lessons, mode='module'}: {lessons: readonly Lesson[]; mode?: 'module' | 'agenda' | 'print'}) {
+  const grid = mode==='agenda' || (mode==='module' && lessons.length>4);
+  return <div className={`e-lesson-index e-lesson-index-${mode}${grid?' e-lesson-index-grid':''}`}>
+    {lessons.map(([id,name,description,Icon])=>
+      <a key={id} href={`#secao=${id}`}>
+        <Icon size={mode==='module'?34:mode==='agenda'?26:20} aria-hidden/>
+        <span><strong>{id} {name}</strong>{mode!=='print' && description && <small>{description}</small>}</span>
+        {mode!=='print' && <ArrowRight size={mode==='module'?25:21} aria-hidden/>}
+      </a>
+    )}
+  </div>;
+}
 
 const slug = (text: string) => text.normalize('NFD').replace(/\p{Diacritic}/gu,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 
@@ -18,14 +29,12 @@ export function modulePages(number: number, lessons: readonly Lesson[], headings
   const base = `http://localhost:5173/gravacao/capitulo-${number}`;
   const title = seriesTitles[number-1];
   const opening: CoursePage = {
-    title, layout: 'opening', module: number, source: base,
+    title, layout: 'opening', module: number, source: base, lessons,
     notes: 'Apresente a sequência das aulas deste módulo na ordem do percurso de gravação.',
     body: <div className="e-opening e-module-opening">
       <p className="e-kicker"><BookOpen size={28} aria-hidden/> Módulo {String(number).padStart(2,'0')}</p>
       <p className="e-opening-title">{title}</p>
-      <div className={`e-lesson-index${lessons.length>4?' e-lesson-index-grid':''}`}>{lessons.map(([id,name,description,Icon])=>
-        <a key={id} href={`#secao=${id}`}><Icon size={34} aria-hidden/><span><strong>{id} {name}</strong>{description && <small>{description}</small>}</span><ArrowRight size={25} aria-hidden/></a>
-      )}</div>
+      <LessonIndex lessons={lessons}/>
     </div>,
   };
   function page(section: string, title: string, accent: string, body: ReactNode, notes: string, lead?: string): CoursePage {
@@ -33,7 +42,7 @@ export function modulePages(number: number, lessons: readonly Lesson[], headings
     const lesson=lessons.find(([num])=>id===num||id.startsWith(num+'.'));
     const heading=headings[id];
     const link=lesson?`#${slug(lesson[0]+' '+lesson[1])}${heading?'/'+slug(id+' '+heading):''}`:'';
-    return { module:number,section,title,accent,body,notes,lead,source:base+link };
+    return { module:number,section,lesson:lesson && [lesson[0], lesson[1]],title,accent,body,notes,lead,source:base+link };
   }
   return { opening, page };
 }

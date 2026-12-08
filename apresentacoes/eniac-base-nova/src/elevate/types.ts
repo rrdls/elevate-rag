@@ -1,10 +1,15 @@
+import type { LucideIcon } from 'lucide-react';
 import type { ReactNode } from 'react';
+
+export type Lesson = readonly [number: string, title: string, description: string, icon: LucideIcon, sourceSlug?: string];
 
 export type CourseSlide = {
   id: number;
   title: string;
   notes: string;
   section?: string;
+  lesson?: readonly [number: string, title: string];
+  lessons?: readonly Lesson[];
   module?: number;
   hiddenInPdf?: boolean;
   accent?: string;

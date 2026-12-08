@@ -52,3 +52,19 @@ Passada em sequência das 30 telas e páginas já produzidas. Revisão independe
 ## Segunda conferência da tela 22
 
 A observação do Renato apontou a seta do ramo “Não” em “Da pergunta à continuação plausível”. A ponta começava sobre a curva porque o trecho vertical final era curto. A segunda linha de blocos ganhou espaço, a curva recebeu cantos arredondados e o trecho vertical agora aponta para o centro do bloco “Modelo ainda prevê uma continuação”, com a mesma folga usada nas outras entradas. Conferido visualmente no HTML e no PDF reexportado.
+
+## Remoção do slide de aplicações de LLM
+
+A edição atual tem 29 telas no Módulo 1 e 192 na série. A tela “Treinamento e inferência” passou a ocupar a posição 07. A transição pela seta do teclado e a exportação em 16:9 foram conferidas.
+
+## Remoção do exercício de limite de tokens
+
+A edição tem 28 telas no Módulo 1 e 191 na série. A tela 12 mantém a explicação de que a entrada e a reserva precisam caber na janela. A tela 13 passa diretamente ao exemplo de custo de uma chamada. As duas exportações passaram pela verificação de ordem e dimensões.
+
+## Revisão dos títulos
+
+Os 28 títulos foram revisados e 22 foram reescritos para expressar o assunto ou a pergunta do slide. A comparação do texto extraído confirmou que as alterações se concentram nos títulos. O visualizador e os PDFs foram conferidos, incluindo o exercício de geração com o novo título.
+
+## Conferência dos rodapés
+
+Foram conferidos os números das telas, os rótulos de seção e a folga entre o rótulo e o contador. A tela 12 exibe a seção principal 1.2.1 e também abre pelo endereço da seção 1.2.2. Nos PDFs, a comparação de texto identificou apenas a mudança desse rodapé.

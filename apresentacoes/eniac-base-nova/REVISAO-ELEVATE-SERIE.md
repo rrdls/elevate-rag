@@ -196,3 +196,11 @@
 O visualizador vai do Módulo 1 ao 5. A série exportada tem 193 páginas em 16:9. Foram conferidos o índice e os fechamentos dos módulos 3, 4 e 5 nas telas globais 3, 119, 153 e 193. A comparação entre as renderizações das duas edições confirmou essas quatro alterações entre os slides mantidos. Os textos extraídos dos cinco PDFs individuais coincidem com o texto da série. Build, navegação, exportação e os 80 testes existentes passaram.
 
 A versão com sete módulos, os arquivos editáveis e os PDFs dos módulos 6 e 7 estão preservados na tag `backup/elevate-rag-modulos-6-e-7`.
+
+## Padronização dos rodapés
+
+Os slides de conteúdo exibem número e título da aula no rodapé. A seção detalhada continua disponível para a navegação. O exportador verifica a correspondência com o índice da aula, a posição dentro do módulo, a legibilidade em uma linha e a folga até o contador, no visualizador e na impressão. Foram reexportados os cinco módulos e a série de 191 páginas. A comparação com o PDF anterior confirmou que as alterações de texto se restringem ao rodapé.
+
+## Seções no percurso do curso
+
+O slide 03 tem links para as aberturas dos módulos e controles para mostrar as seções de um módulo por vez. A lista expandida reutiliza os títulos, descrições, ícones e links dos índices de abertura. A exportação apresenta as 27 seções em duas colunas. Os cinco estados expandidos e os 27 destinos foram conferidos no navegador, com navegação dos controles por teclado e conferência de espaço antes do rodapé.
