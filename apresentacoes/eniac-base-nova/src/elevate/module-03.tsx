@@ -278,6 +278,6 @@ export const module03 = [
   page('3.8.3','Altere uma decisão e meça novamente','meça novamente',<>
     <Steps label="Comparação controlada" titles={['Hipótese','Mesma fonte e perguntas','Uma mudança','Reindexar','Medir']}/>
     <Note>Confira significado, origem, elegibilidade, versões e exclusões. Use snapshots distintos para comparar ingestões.</Note>
-    <Note>Módulo 4: representações e busca. Módulo 5: filtros e contexto. Módulo 6: métricas de avaliação.</Note>
+    <Note>Módulo 4: representações e busca. Módulo 5: filtros e contexto.</Note>
   </>,'Mudanças ilustrativas não medem ganho real. Retome as hipóteses quando houver perguntas de avaliação.'),
 ];

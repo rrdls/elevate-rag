@@ -8,8 +8,6 @@ export const seriesTitles = [
   'Ingestão, Parsing e Chunking',
   'Embeddings, representação e mecanismos de busca',
   'Retrieval e Estratégias de Recuperação',
-  'Avaliação de Sistemas RAG',
-  'Arquiteturas Avançadas de RAG',
 ];
 
 type Lesson = readonly [number: string, title: string, description: string, icon: LucideIcon];

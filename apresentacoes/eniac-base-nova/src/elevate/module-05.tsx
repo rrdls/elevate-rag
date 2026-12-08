@@ -100,7 +100,7 @@ export const module05 = [
   page('5.1.3','O pool vem antes da seleção de contexto','antes da seleção de contexto',<>
     <Steps titles={['Usuário','Query','Retrieval','Resultados','Selecionar contexto','LLM','Resposta']} icons={[MessageSquare,ScanText,Search,Files,Filter,BrainCircuit,FileText]}/>
     <Note>Um guia de ergonomia pode mencionar cadeira e deixar de fora sua regra de reembolso. Confira conteúdo e aplicabilidade.</Note>
-  </>,'Este módulo define cortes e seleção. O próximo ensina o diagnóstico.'),
+  </>,'Use o rastreio para distinguir candidatos recuperados de evidências enviadas.'),
   page('5.2','Confira a aplicabilidade antes de executar','antes de executar',<Practice title="Benefício em Portugal" task="Consulte o benefício em Portugal no corpus ACME. Confira país e domínio nos ajustes." see="Abra os metadados dos resultados, além dos textos mais próximos." scope="Filtros de demonstração ilustram elegibilidade. Autorização de produção depende da política de acesso." target="chat"/>,'Use a mesma situação do capítulo 4 para analisar o conjunto permitido.'),
   page('5.2','Veja quais candidatos o filtro exclui','candidatos o filtro exclui',<Practice title="Filtros antes de selecionar evidência" task="Confira país, domínio e vigência no chat. Execute e inspecione os metadados." see="Observe o conjunto que restou e se alguma informação útil foi excluída." scope="O app demonstra filtros específicos. A posição pre/post depende do backend e do plano de busca." target="chat"/>,'Mostre o filtro efetivamente executado.'),
   page('5.2.1','Defina o universo elegível da consulta','universo elegível da consulta',<Sheet headers={['Função','Exemplo de restrição']} rows={[
@@ -256,6 +256,6 @@ export const module05 = [
   ]} note="Score baixo e retorno vazio orientam investigação. A evidência de referência vem da avaliação."/>,'Evite atribuir uma causa só a partir de um indicador.'),
   page('5.7.4','De uma execução à avaliação sistemática','à avaliação sistemática',<>
     <Steps titles={['Definir referências','Avaliar recuperação','Avaliar contexto','Avaliar resposta','Comparar mudanças']} icons={[FileText,Search,Layers,MessageSquare,ChartBar]}/>
-    <Note>Uma demonstração fornece um caso observado. No Módulo 6, compare qualidade e operação com as mesmas referências.</Note>
+    <Note>Para avaliar mudanças no pipeline, compare versões com as mesmas perguntas e referências.</Note>
   </>,'Retome os requisitos de evidência aplicável, qualidade, tempo e custo.'),
 ];

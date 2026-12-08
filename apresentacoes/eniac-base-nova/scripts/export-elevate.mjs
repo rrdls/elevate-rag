@@ -6,10 +6,10 @@ import { PDFDocument } from 'pdf-lib';
 import { launchBrowser } from './browser.mjs';
 import { startServer } from './server.mjs';
 
+const selection = process.argv[2] ?? '1';
+assert.match(selection, /^(?:[1-5]|serie)$/);
 const browser = await launchBrowser();
 const server = await startServer();
-const selection = process.argv[2] ?? '1';
-assert.match(selection, /^(?:[1-7]|serie)$/);
 const module = selection === 'serie' ? 0 : Number(selection);
 const screenshotDir = process.env.ELEVATE_SCREENSHOTS;
 const expectedSections = {
@@ -18,8 +18,6 @@ const expectedSections = {
   3: ['3.1', '3.1.1', '3.1.2', '3.1.3', '3.1.4', '3.2', '3.2.1', '3.2.2', '3.2.3', '3.2.4', '3.2.5', '3.3', '3.3.1', '3.3.2', '3.3.3', '3.3.4', '3.4', '3.4.1', '3.4.2', '3.4.3', '3.4.4', '3.4.5', '3.5', '3.5.1', '3.5.2', '3.5.3', '3.5.4', '3.6', '3.6.1', '3.6.2', '3.6.3', '3.6.4', '3.7', '3.7.1', '3.7.2', '3.7.3', '3.7.4', '3.7.5', '3.8', '3.8.1', '3.8.2', '3.8.3'],
   4: ['4.1', '4.1.1', '4.1.2', '4.1.3', '4.1.4', '4.1.5', '4.2', '4.2.1', '4.2.2', '4.2.3', '4.2.4', '4.2.5', '4.2.6', '4.3', '4.3.1', '4.3.2', '4.3.3', '4.3.4', '4.4', '4.4.1', '4.4.2', '4.4.3', '4.4.4', '4.5', '4.5.1', '4.5.2', '4.5.3', '4.5.4'],
   5: ['5.1', '5.1.1', '5.1.2', '5.1.3', '5.2', '5.2.1', '5.2.2', '5.2.3', '5.2.4', '5.3', '5.3.1', '5.3.2', '5.3.3', '5.3.4', '5.4', '5.4.1', '5.4.2', '5.4.3', '5.4.4', '5.5', '5.5.1', '5.5.2', '5.5.3', '5.6', '5.6.1', '5.6.2', '5.6.3', '5.6.4', '5.7', '5.7.1', '5.7.2', '5.7.3', '5.7.4'],
-  6: ['6.1', '6.1.1', '6.1.2', '6.2', '6.2.1', '6.2.2', '6.2.3', '6.2.4', '6.2.5', '6.2.6', '6.3', '6.3.1', '6.3.2', '6.3.3', '6.3.4', '6.3.5', '6.4', '6.4.1', '6.4.2', '6.4.3', '6.4.4', '6.5', '6.5.1', '6.5.2', '6.5.3', '6.5.4', '6.5.5', '6.5.6', '6.5.7', '6.5.8', '6.6', '6.6.1', '6.6.2', '6.6.3', '6.6.4', '6.6.5', '6.6.6', '6.7', '6.7.1', '6.7.2', '6.7.3', '6.7.4', '6.7.5', '6.7.6', '6.7.7', '6.8', '6.8.1', '6.8.2'],
-  7: ['7.1', '7.1.1', '7.1.2', '7.2', '7.2.1', '7.2.2', '7.2.3', '7.2.4', '7.3', '7.3.1', '7.3.2', '7.3.3', '7.4', '7.4.1', '7.4.2', '7.5', '7.5.1', '7.5.2', '7.5.3', '7.5.4', '7.6', '7.6.1', '7.6.2', '7.7', '7.7.1', '7.7.2', '7.8', '7.8.1', '7.8.2', '7.9', '7.9.1', '7.9.2', '7.9.3', '7.9.4', '7.10', '7.10.1', '7.10.2', '7.11', '7.11.1', '7.11.2', '7.11.3'],
 };
 const viewport = { width: 1664, height: 1088 };
 const url = server.url + '/elevate.html';
@@ -75,7 +73,11 @@ try {
   })));
   assert.deepEqual(deck.slice(0,4).map(s=>s.title),['Retrieval-Augmented Generation','Renato Ramos','Percurso do curso','Fundamentos de LLMs']);
   const chosen = module ? deck.filter(s=>s.module===module) : deck;
-  assert.ok(chosen.length > 0);
+  const counts = Object.groupBy(deck, slide => slide.module);
+  assert.deepEqual(Object.entries(counts).map(([number, slides])=>[Number(number), slides.length]),
+    [[1,30],[2,35],[3,54],[4,34],[5,40]]);
+  const agenda = await page.locator('.e-agenda a').evaluateAll(links=>links.map(link=>link.getAttribute('href')));
+  assert.deepEqual(agenda, ['#slide=4','#modulo=2','#modulo=3','#modulo=4','#modulo=5']);
   for (const [number, expected] of Object.entries(expectedSections)) {
     const moduleSlides = deck.filter(s=>s.module===Number(number));
     if (!moduleSlides.length) continue;
@@ -153,20 +155,6 @@ try {
     assert.match(await threshold.locator('.e-live').textContent(), /0 de 5 passam/);
     await page.keyboard.press('Home');
     assert.match(await threshold.locator('.e-live').textContent(), /5 de 5 passam/);
-  }
-  if (deck.some(s=>s.section==='6.2.3')) {
-    const cut=await go(deck.find(s=>s.section==='6.2.3').id);
-    assert.deepEqual(await cut.locator('.e-live dd').allTextContents(),['2/3 · 66,7%','2/4 · 50%']);
-    await cut.getByRole('button',{name:'K = 6'}).click();
-    assert.deepEqual(await cut.locator('.e-live dd').allTextContents(),['4/6 · 66,7%','4/4 · 100%']);
-  }
-  if (deck.some(s=>s.section==='7.8.1')) {
-    const agent=await go(deck.find(s=>s.section==='7.8.1').id);
-    assert.match(await agent.locator('.e-live').textContent(), /status = OPEN/);
-    await agent.getByRole('button',{name:'Buscar documentação'}).click();
-    assert.match(await agent.locator('.e-live').textContent(), /RUNBOOK-PAYMENTS-04/);
-    await agent.getByRole('button',{name:'Responder com as duas fontes'}).click();
-    assert.match(await agent.locator('.e-live').textContent(), /continua aberto|está aberto/);
   }
   await page.close();
 

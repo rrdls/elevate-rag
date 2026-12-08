@@ -282,5 +282,5 @@ export const module04 = [
     ['Aplicabilidade','País, versão e acesso.'],
     ['Ordenação','Significado, direção e escala do score.'],
     ['Contexto','Quais candidatos chegaram ao modelo?'],
-  ]} note="Módulo 5: query, filtros, refinamento e contexto. Módulo 6: avaliação sistemática."/>,'Mais resultados e maior proximidade podem não melhorar a resposta.'),
+  ]} note="Módulo 5: query, filtros, refinamento e contexto."/>,'Mais resultados e maior proximidade podem não melhorar a resposta.'),
 ];

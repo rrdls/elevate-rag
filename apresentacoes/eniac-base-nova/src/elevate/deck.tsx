@@ -14,8 +14,6 @@ import { module02 } from './module-02';
 import { module03 } from './module-03';
 import { module04 } from './module-04';
 import { module05 } from './module-05';
-import { module06 } from './module-06';
-import { module07 } from './module-07';
 
 const base = 'http://localhost:5173/gravacao/capitulo-1';
 const lessons = [
@@ -27,8 +25,7 @@ const lessons = [
 const modules: readonly (readonly [string, LucideIcon])[] = [
   ['Fundamentos de LLMs',BrainCircuit], ['Arquitetura RAG: do contexto à resposta',Network],
   ['Ingestão, Parsing e Chunking',Files], ['Embeddings, representação e mecanismos de busca',Database],
-  ['Retrieval e Estratégias de Recuperação',Search], ['Avaliação de Sistemas RAG',ListChecks],
-  ['Arquiteturas Avançadas de RAG',Layers],
+  ['Retrieval e Estratégias de Recuperação',Search],
 ];
 
 const asset = (name: string) => `${import.meta.env.BASE_URL}elevate/${name}`;
@@ -79,7 +76,7 @@ function ModuleOpening() {
 export const opening: CoursePage[] = [
   {title:'Retrieval-Augmented Generation',layout:'cover',body:<Cover/>,notes:'Apresente a trilha de RAG do Elevate.'},
   {title:'Renato Ramos',layout:'profile',body:<Profile/>,notes:'Apresente sua atuação em PLN, LLMs e no grupo de IA do Tech Leads Club.'},
-  {title:'Percurso do curso',accent:'curso',layout:'index',body:<Agenda/>,notes:'Mostre a ordem dos sete módulos do percurso. Esta apresentação acompanha o primeiro.'},
+  {title:'Percurso do curso',accent:'curso',layout:'index',body:<Agenda/>,notes:'Mostre a sequência dos cinco módulos, dos fundamentos de LLMs à recuperação de evidências.'},
   {title:'Fundamentos de LLMs',layout:'opening',body:<ModuleOpening/>,source:base,notes:'O primeiro módulo reúne três aulas: modelo e geração, contexto e orçamento, alucinações e rastreabilidade.'},
 ];
 
@@ -265,5 +262,5 @@ const moduleOne: CoursePage[] = [
   </>,'Conclua com os seis domínios citados na seção. Volte à pergunta “de onde veio a afirmação?” e indique que o Módulo 2 vai tratar do caminho do contexto à resposta.'),
 ];
 
-export const deck: CourseSlide[] = [...opening, ...moduleOne, ...module02, ...module03, ...module04, ...module05, ...module06, ...module07].map((slide,index)=>({...slide,id:index+1}));
+export const deck: CourseSlide[] = [...opening, ...moduleOne, ...module02, ...module03, ...module04, ...module05].map((slide,index)=>({...slide,id:index+1}));
 const moduleStarts = lessons.map(([section])=>deck.find(slide=>slide.section?.startsWith(section))?.id ?? 4);

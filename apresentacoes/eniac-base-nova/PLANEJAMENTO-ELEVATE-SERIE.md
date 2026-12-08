@@ -1,10 +1,10 @@
-# Elevate · produção dos módulos 2–7
+# Elevate · produção dos módulos 2–5
 
 Fonte autorizada: [percurso de gravação do RAG Lab](http://localhost:5173/gravacao), na ordem publicada. Usar os resumos de **Apresentar seção**, as demonstrações associadas e os exemplos complementares identificados no próprio percurso. Manter dados e condições desses exemplos. Adaptar a apresentação para projeção em português, para o mesmo público desenvolvedor do Módulo 1. A duração de aula depende do ensaio.
 
 Identidade: copiar a moldura ENIAC já adotada no Elevate, com Inter, JetBrains Mono, contraste navy/teal e ícones Lucide. Redesenhar os grafos como figuras vetoriais, com rótulos legíveis e significado explícito nas arestas. As evidências e os controles disponíveis no laboratório da fonte terão atalhos de demonstração.
 
-Ordem de entrega: **2 Arquitetura RAG**, **3 Ingestão**, **4 Embeddings**, **5 Retrieval**, **6 Avaliação**, **7 Arquiteturas avançadas**. A cada módulo, revisar o visualizador e as páginas PDF, registrar a cobertura e confirmar o commit em `origin/main`. No fim, revisar a consistência da série inteira.
+Ordem de entrega: **2 Arquitetura RAG**, **3 Ingestão**, **4 Embeddings**, **5 Retrieval**. A cada módulo, revisar o visualizador e as páginas PDF, registrar a cobertura e confirmar o commit em `origin/main`. No fim, revisar a consistência da série inteira.
 
 ## Módulo 2 · Arquitetura RAG
 
@@ -54,39 +54,6 @@ Os vetores numéricos e o mapa 2D serão rotulados como ilustrações. A geometr
 | 5.4 | Reranking real no projeto, métodos, ranking antes/depois com os mesmos IDs e curvas de custo hipotéticas. |
 | 5.5 | Orçamento no laboratório, seleção, exceções, evidência complementar e soma de tokens. |
 | 5.6 | Trace, tipos de pergunta, abstenção e caso de cadeira ergonômica do corpus ao contexto. |
-| 5.7 | Configuração efetiva, tempos, escala, logs e ponte para avaliação. |
+| 5.7 | Configuração efetiva, tempos, escala, logs e fechamento da recuperação. |
 
 Os diagramas distinguem filtros, caminhos de busca, reordenação e montagem. Os números ilustrativos mantêm as unidades e os limites da fonte.
-
-## Módulo 6 · Avaliação de Sistemas RAG
-
-| Aula | Sequência planejada |
-| --- | --- |
-| 6.1 | O critério detecta o valor trocado; separar recuperação, contexto e geração. |
-| 6.2 | Referência de relevância, precision/recall, cortes interativos, MRR, relevância graduada e duas configurações. A apresentação da seção 6.2.1 incorpora o cálculo de 6.2.2, que ganha tela própria. |
-| 6.3 | Atendimento, correção, suporte por afirmação, completude e citação. |
-| 6.4 | Casos respondível e sem resposta, categorias, composição e revisão das referências. |
-| 6.5 | Rubrica, regras determinísticas, juiz e sua validação, combinação e mapa das avaliações. |
-| 6.6 | Falhas por estágio, trace de Portugal, árvore de diagnóstico, offboarding, parsing, filtros, fronteiras e evidência insuficiente. |
-| 6.7 | Baseline, experimento e regressão por categoria, exemplos com embedding, ranking, geração e dois sistemas. |
-| 6.8 | Sinais de produção, caso da cadeira e ciclo de revisão do dataset. |
-
-Manter numeradores e denominadores visíveis junto das métricas. Dar telas separadas para o trace, a árvore de decisão e o resultado real de uma execução sempre que um único slide comprimir rótulos ou apagar a distinção entre objetos de avaliação.
-
-## Módulo 7 · Arquiteturas Avançadas de RAG
-
-| Aula | Sequência planejada |
-| --- | --- |
-| 7.1 | Baseline e sinais de falha, decisões por módulo e mudança mensurável. |
-| 7.2 | Demonstrações de rewrite, multi-query e HyDE, com preservação de Portugal, tempo de empresa e equipamento usado. |
-| 7.3 | Decomposição independente, cadeia INC-8492, iteração limitada, descobertas INC-8429 e referência SEC-42. |
-| 7.4 | Demonstrações de compressão, bloco pai e vizinhos, exceção de temporários e chunks 83–85. |
-| 7.5 | Roteamento, operações apropriadas, federação, INC-9218 e casos de SQL/API/lookup. |
-| 7.6 | Seleção por níveis, risco de exclusão e caminho de viagens internacionais à passagem. |
-| 7.7 | Entidades e relações rotuladas, aplicação, custo, proveniência e exemplos em quatro domínios. |
-| 7.8 | Agente, ferramentas e observações, exemplo INC-9218 e limites de autorização, orçamento e trace. |
-| 7.9 | Esforço adaptativo, Self-RAG publicado, correção local e preservação de “equipamento usado”. |
-| 7.10 | Escopo multimodal, Figura 7 citada, vínculo ao original e tabela Brasil/Portugal. |
-| 7.11 | Evolução do projeto, comparação, composição de incidente e runbook e encerramento do ciclo de avaliação. |
-
-Redesenhar os ramos e as dependências, incluindo a passagem de Payments API para a consulta do runbook. Usar o mesmo caso fictício de incidente no roteamento, no agente e na composição. O visualizador permitirá seguir as decisões desse caso sem chamadas externas. O PDF preservará os estados necessários para narrar a execução.
