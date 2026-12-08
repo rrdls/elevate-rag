@@ -88,7 +88,7 @@ try {
   const deck = await page.locator('[data-course-slide]').evaluateAll(slides=>slides.map(el=>({
     id:Number(el.dataset.courseSlide), module:Number(el.dataset.module), section:el.dataset.section, layout:el.dataset.layout, title:el.querySelector('h1').textContent,
   })));
-  assert.deepEqual(deck.slice(0,4).map(s=>s.title),['Retrieval-Augmented Generation','Renato Ramos','Percurso do curso','Fundamentos de LLMs']);
+  assert.deepEqual(deck.slice(0,4).map(s=>s.title),['Retrieval-Augmented Generation (RAG)','Renato Ramos','Percurso do curso','Fundamentos de LLMs']);
   const chosen = module ? deck.filter(s=>s.module===module) : deck;
   const counts = Object.groupBy(deck, slide => slide.module);
   assert.deepEqual(Object.entries(counts).map(([number, slides])=>[Number(number), slides.length]),
@@ -108,7 +108,7 @@ try {
     const lesson = slide.section?.split('.').slice(0,2).join('.');
     const title = lessonLabels.get(lesson);
     if (lesson) assert.ok(title,`Aula ausente no índice para a seção ${slide.section}`);
-    return [slide.id,[lesson?`${lesson} · ${title}`:'Renato Ramos · Elevate',
+    return [slide.id,[slide.layout==='cover'?'Elevate':lesson?`${lesson} · ${title}`:'Renato Ramos · Elevate',
       `${String(index+1).padStart(2,'0')} / ${slides.length}`]];
   })));
   const agenda = await page.locator('.e-agenda-module').evaluateAll(links=>links.map(link=>link.getAttribute('href')));

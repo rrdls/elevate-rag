@@ -33,9 +33,7 @@ const asset = (name: string) => `${import.meta.env.BASE_URL}elevate/${name}`;
 function Cover() {
   return <div className="e-cover">
     <span className="e-kicker">Aula do Elevate</span>
-    <p className="e-cover-title">Retrieval-Augmented<br/><em>Generation</em></p>
-    <p className="e-cover-description">Fundamentos de LLMs e RAG</p>
-    <div className="e-author"><strong>Renato Ramos</strong><span>Pesquisador de Inteligência Artificial</span></div>
+    <p className="e-cover-title">Retrieval-Augmented<br/><em>Generation (RAG)</em></p>
     <div className="e-logo"><img src={asset('tech-leads-club.png')} alt="Tech Leads Club" width="643" height="122"/></div>
   </div>;
 }
@@ -105,7 +103,7 @@ function ModuleOpening() {
 }
 
 export const opening: CoursePage[] = [
-  {title:'Retrieval-Augmented Generation',layout:'cover',body:<Cover/>,notes:'Apresente a trilha de RAG do Elevate.'},
+  {title:'Retrieval-Augmented Generation (RAG)',layout:'cover',body:<Cover/>,notes:'Apresente a trilha de RAG do Elevate.'},
   {title:'Renato Ramos',layout:'profile',body:<Profile/>,notes:'Apresente sua atuação em PLN, LLMs e no grupo de IA do Tech Leads Club.'},
   {title:'Percurso do curso',accent:'curso',layout:'index',body:<Agenda/>,notes:'Mostre a sequência dos cinco módulos, dos fundamentos de LLMs à recuperação de evidências.'},
   {title:'Fundamentos de LLMs',layout:'opening',body:<ModuleOpening/>,source:base,lessons,notes:'O primeiro módulo apresenta o funcionamento de LLMs, a janela de contexto e as principais limitações do modelo.'},

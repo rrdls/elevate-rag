@@ -9,12 +9,8 @@
 .e-secondary { color: var(--muted); font-size: 25px; }
 .e-kicker { display: flex; align-items: center; gap: 14px; color: var(--teal); font-size: 23px; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase; }
 
-.e-cover { padding-top: 63px; position: relative; flex: 1; }
-.e-cover .e-cover-title { font-size: 101px; font-weight: 750; letter-spacing: -4.8px; line-height: 1.01; margin: 25px 0; }
-.e-cover .e-cover-description { font-size: 35px; color: var(--muted); }
-.e-author { margin-top: 64px; display: grid; gap: 6px; }
-.e-author strong { font-size: 32px; }
-.e-author span { color: var(--muted); font-size: 27px; }
+.e-cover { position: relative; display: flex; flex: 1; flex-direction: column; justify-content: center; gap: 24px; padding-bottom: 100px; }
+.e-cover .e-cover-title { font-size: 101px; font-weight: 750; letter-spacing: -4.8px; line-height: 1.01; }
 .e-logo { position: absolute; right: 0; bottom: 32px; background: #152A36; width: 278px; padding: 15px 19px; border-radius: 10px; }
 .e-logo img { display: block; width: 100%; height: auto; }
 .e-profile { grid-template-columns: 1fr 490px; gap: 70px; flex: 1; height: auto; padding: 16px 30px 0 0; }

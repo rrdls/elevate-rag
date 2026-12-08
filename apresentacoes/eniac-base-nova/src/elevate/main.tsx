@@ -24,7 +24,7 @@ function SlideView({ slide }: { slide: CourseSlide; total: number }) {
   const chapterSlides = deck.filter(s=>moduleOf(s)===module);
   const numberInModule = chapterSlides.findIndex(s=>s.id===slide.id)+1;
   const seriesTitle = seriesTitles[module-1];
-  const footerLabel = slide.lesson?.join(' · ') ?? 'Renato Ramos · Elevate';
+  const footerLabel = slide.layout==='cover' ? 'Elevate' : slide.lesson?.join(' · ') ?? 'Renato Ramos · Elevate';
   const opening = ['cover','profile','opening','section-opening'].includes(slide.layout ?? '');
   const start = slide.accent ? slide.title.lastIndexOf(slide.accent) : -1;
   return <article className="slide e-slide" data-course-slide={slide.id} data-module={module} data-section={slide.section} data-layout={slide.layout} aria-label={`Slide ${slide.id} · ${slide.title}`}>
