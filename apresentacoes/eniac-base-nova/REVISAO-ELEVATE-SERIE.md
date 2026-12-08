@@ -34,7 +34,7 @@ A versão revisada tem 17 slides, incluindo as aberturas. As seções 1.2 e 1.3 
 
 ## Módulo 3 · Ingestão, Parsing e Chunking
 
-21 slides em 16:9, com 16 de conteúdo e cinco de abertura do módulo ou das seções. O diagrama da 3.1 abre o percurso e será retomado à medida que as etapas forem ensinadas. A versão compacta reaproveita as comparações de países e limites, OCR, limpeza da política, regra e exceção em chunking e o controle de overlap. O encerramento leva da prévia à publicação, manutenção e validação com as mesmas perguntas. [Arquitetura básica de ingestão](http://localhost:5173/capitulo-2#2-10-arquitetura-basica-de-ingestao) · [Percurso de gravação](http://localhost:5173/gravacao/capitulo-3)
+21 slides em 16:9, com 17 de conteúdo e quatro dedicados à abertura do módulo ou das seções. O diagrama da 3.1 abre o percurso e será retomado à medida que as etapas forem ensinadas. A versão compacta reaproveita as comparações de países e limites, OCR, limpeza da política, regra e exceção em chunking e o controle de overlap. O encerramento leva da prévia à publicação, manutenção e validação com as mesmas perguntas. [Arquitetura básica de ingestão](http://localhost:5173/capitulo-2#2-10-arquitetura-basica-de-ingestao) · [Percurso de gravação](http://localhost:5173/gravacao/capitulo-3)
 
 | Tela | Seção | Slide |
 | --- | --- | --- |
@@ -49,7 +49,7 @@ A versão revisada tem 17 slides, incluindo as aberturas. As seções 1.2 e 1.3 
 | 09 | 3.3.1 | A hierarquia dá contexto ao trecho |
 | 10 | 3.3.2 | Metadados para localizar e filtrar |
 | 11 | 3.3.3 | Do resultado à fonte |
-| 12 | 3.4 | Chunking |
+| 12 | 3.4 | Por que dividir documentos? · manual de RH versus passagem aplicável, limite do modelo de embeddings e custo da geração |
 | 13 | 3.4.1 | Tamanho e fronteiras do chunk |
 | 14 | 3.4.2 | Estratégias de corte · comparador no visualizador e quatro cortes no PDF |
 | 15 | 3.4.3 | Overlap entre chunks · texto de cada chunk com palavras repetidas em âmbar |

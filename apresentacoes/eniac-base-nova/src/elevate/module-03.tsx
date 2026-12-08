@@ -267,6 +267,22 @@ export const module03 = [
     <Note>Confira na fonte que o limite é total e vale por 24 meses.</Note>
   </>,'Use documento, seção e página para voltar à evidência. Em um resultado real, bloco e intervalo também podem ajudar. Título, termos de busca e outros sinais auxiliam a recuperação. A passagem da fonte sustenta o valor e as condições.',
     undefined,sources.metadata+'/3-4-5-do-resultado-a-fonte-original'),
+  {
+    ...page('3.4','Por que dividir documentos?','dividir documentos?',<>
+      <Quote>Posso pedir reembolso de uma cadeira ergonômica?</Quote>
+      <Compare cards={[
+        ['Busca por documento',<><p><strong>Manual de RH</strong> · Férias, viagens e home office.</p><p>A busca retorna o manual inteiro.</p></>,Files],
+        ['Busca por trecho',<><p><strong>Home office</strong> · Cadeira ergonômica é elegível.</p><p>{limit}</p></>,Search],
+      ]}/>
+      <Compare cards={[
+        ['Ingestão · limite do embedding','O modelo limita os tokens por entrada. Dividir faz cada parte caber e dá à busca um vetor por trecho.',Ruler],
+        ['Geração · contexto e custo','Os trechos úteis ocupam menos espaço no prompt. Com cobrança por token, isso pode baratear a resposta.',BookOpen,'neutral'],
+      ]}/>
+      <Note>Escolha um trecho específico para a busca e completo o suficiente para responder.</Note>
+    </>,'Comece pela unidade que a busca retorna. Se o índice tem um item por manual, a busca devolve o manual. Se tem itens por trecho, pode recuperar a política aplicável separadamente. Na busca vetorial, um único vetor para férias, viagens e home office pode dificultar a recuperação de um tema específico, até quando o documento cabe no modelo de embedding. Distinga o limite de tokens por entrada do embedding da janela de contexto do LLM. Menos tokens de entrada podem reduzir o custo da chamada quando há cobrança por token. O custo total inclui a indexação, que pode crescer com mais chunks e overlap. Mostre que a passagem conserva o período de 24 meses e passe ao exemplo de regra e exceção.',
+    undefined,sources.chunking+'/3-5-1-por-que-dividir-documentos'),
+    opensSection:true,
+  },
   page('3.4.1','Tamanho e fronteiras do chunk','fronteiras do chunk',<>
     <Compare cards={[
       ['Regra separada da exceção',<><p>{approval}</p><p className="e-secondary">A exceção ficou em outro chunk.</p></>,Layers,'warn'],
