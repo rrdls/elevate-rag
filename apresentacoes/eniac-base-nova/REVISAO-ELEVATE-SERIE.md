@@ -84,7 +84,7 @@ A versão revisada tem 17 slides, incluindo as aberturas. As seções 1.2 e 1.3 
 
 ## Módulo 5 · Retrieval e Estratégias de Recuperação
 
-19 slides em 16:9, com 14 de conteúdo. O caso da cadeira ergonômica no Brasil percorre consulta, filtros, cortes, reordenação e contexto. O comparador distingue a exclusão por posição da exclusão por score. O diagrama de reranking acompanha os mesmos IDs antes e depois. O exercício de rastreio no laboratório fecha o caso e prepara a comparação controlada de configurações. [Percurso do Módulo 5](http://localhost:5173/gravacao/capitulo-5)
+19 slides em 16:9, com 14 de conteúdo. O caso da cadeira ergonômica no Brasil percorre consulta, filtros, cortes, reordenação e contexto. O comparador mostra como Top-K altera os candidatos retornados. O diagrama de reranking acompanha os mesmos IDs antes e depois. O exercício de rastreio no laboratório fecha o caso e prepara a comparação controlada de configurações. [Percurso do Módulo 5](http://localhost:5173/gravacao/capitulo-5)
 
 | Tela | Seção | Slide |
 | --- | --- | --- |
@@ -97,7 +97,7 @@ A versão revisada tem 17 slides, incluindo as aberturas. As seções 1.2 e 1.3 
 | 07 | 5.3 | Candidatos, scores e reranking |
 | 08 | 5.3.1 | Busca exata e busca aproximada |
 | 09 | 5.3.2 | O que o score mede |
-| 10 | 5.3.3 | Top-K e limiar de score |
+| 10 | 5.3.3 | Top-K limita quantos candidatos retornam |
 | 11 | 5.3.4 | Reranking muda a ordem do pool |
 | 12 | 5.4 | Seleção de contexto |
 | 13 | 5.4.1 | Selecione evidências complementares |
@@ -110,7 +110,7 @@ A versão revisada tem 17 slides, incluindo as aberturas. As seções 1.2 e 1.3 
 
 ## Conferência da edição compactada
 
-A série tem 84 slides e 84 páginas em 16:9. A revisão visual cobriu as 19 telas do Módulo 5, o percurso atualizado, os conectores, os rótulos e o espaço até o rodapé. A comparação das imagens renderizadas confirmou que as outras 64 páginas dos módulos anteriores coincidem com a edição anterior. A verificação automatizada cobriu navegação, os dois controles de corte, rodapés e impressão. O conteúdo extraído dos PDFs individuais coincide com o da série.
+A série tem 84 slides e 84 páginas em 16:9. A revisão visual cobriu as 19 telas do Módulo 5, o percurso atualizado, os conectores, os rótulos e o espaço até o rodapé. A comparação das imagens renderizadas confirmou que as outras 64 páginas dos módulos anteriores coincidem com a edição anterior. A verificação automatizada cobriu navegação, o controle de Top-K, rodapés e impressão. O conteúdo extraído dos PDFs individuais coincide com o da série.
 
 ## Revisão da edição de cinco módulos
 

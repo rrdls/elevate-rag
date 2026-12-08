@@ -49,37 +49,32 @@ function QuerySignals() {
   </Diagram>;
 }
 
-function ThresholdChart({topK,threshold}: {topK:number; threshold:number}) {
-  const count=pool.slice(0,topK).filter(({score})=>score>=threshold).length;
-  return <div className="e-threshold-chart" aria-label={`K igual a ${topK} e limiar ${decimal(threshold)}. ${count} passam no corte.`}>
-    <div className="e-threshold-heading"><strong>K = {topK}</strong><strong>Limiar = {decimal(threshold)}</strong><strong>{count} de {topK} passam</strong></div>
+const defaultTopK = 3;
+
+function TopKChart({topK}: {topK:number}) {
+  return <div className="e-top-k-chart" aria-label="Candidatos ordenados por score">
+    <div className="e-top-k-heading"><strong>K = {topK}</strong><strong>{topK} de {pool.length} candidatos retornados</strong></div>
     {pool.map(({id,title,score},index)=>{
-      const status=index>=topK ? 'Fora do Top-K' : score<threshold ? 'Abaixo do limiar' : 'Passa';
-      const style=index>=topK ? 'outside' : score<threshold ? 'discarded' : 'retained';
-      return <div className="e-threshold-row" key={id} data-document={id}>
-        <span className="e-threshold-document"><strong>{index+1}º · {id}</strong><small>{title}</small></span>
-        <div className="e-threshold-track" aria-hidden>
-          <span className={style} style={{width:`${score}%`}}/>
-          <span className="e-threshold-marker" style={{left:`${threshold}%`}}/>
+      const returned=index<topK;
+      return <div className="e-top-k-row" key={id} data-document={id}>
+        <span className="e-top-k-document"><strong>{index+1}º · {id}</strong><small>{title}</small></span>
+        <div className="e-top-k-track" aria-hidden>
+          <span className={returned?'retained':'outside'} style={{width:`${score}%`}}/>
         </div>
-        <strong>{decimal(score)}</strong><span>{status}</span>
+        <strong>{decimal(score)}</strong><span>{returned?'Retornado':'Fora do Top-K'}</span>
       </div>;
     })}
   </div>;
 }
-function ThresholdLab() {
-  const [topK,setTopK]=useState<number>(pool.length);
-  const [threshold,setThreshold]=useState(75);
+function TopKLab() {
+  const [topK,setTopK]=useState(defaultTopK);
   return <>
     <div className="e-live e-window-lab">
-      <div className="e-threshold-controls">
-        <label>Top-K <input type="range" min={1} max={pool.length} value={topK} onChange={e=>setTopK(Number(e.currentTarget.value))}/></label>
-        <label>Limiar de score <input type="range" min={60} max={95} value={threshold} aria-valuetext={decimal(threshold)} onChange={e=>setThreshold(Number(e.currentTarget.value))}/></label>
-      </div>
-      <div aria-live="polite"><ThresholdChart topK={topK} threshold={threshold}/></div>
+      <label>Top-K <input type="range" min={1} max={pool.length} value={topK} onChange={e=>setTopK(Number(e.currentTarget.value))}/></label>
+      <div aria-live="polite"><TopKChart topK={topK}/></div>
     </div>
-    <div className="e-paper"><ThresholdChart topK={pool.length} threshold={75}/></div>
-    <Note>Top-K limita posições. O limiar exige um score mínimo. Confira se D82, que traz o limite da política, passou.</Note>
+    <div className="e-paper"><TopKChart topK={defaultTopK}/></div>
+    <Note>Top-K seleciona as primeiras posições. D82 traz o limite da política e entra a partir de K = 3.</Note>
   </>;
 }
 
@@ -174,9 +169,9 @@ export const module05 = [
     <Note>Os três valores são ilustrativos e usam escalas próprias. Interprete o score pelo mecanismo que o produziu.</Note>
   </>,'Retome o cosseno do Módulo 4. No canal vetorial do exemplo, 0,81 é a similaridade entre vetores. O score lexical e o do reranker respondem a cálculos diferentes. Use a evidência original e critérios de avaliação para interpretar o resultado.',
     undefined,sources.scores),
-  page('5.3.3','Top-K e limiar de score','limiar de score',<ThresholdLab/>,
-    'Comece com K igual a cinco e limiar 0,75. Reduza apenas K para dois e mostre D82 fora das posições escolhidas. Volte K para cinco e suba apenas o limiar para 0,82. D82 agora fica abaixo do score mínimo. Para a próxima demonstração, considere o pool completo de cinco candidatos.',
-    undefined,sources.scores+'/5-3-3-combinar-quantidade-e-corte'),
+  page('5.3.3','Top-K limita quantos candidatos retornam','quantos candidatos retornam',<TopKLab/>,
+    'Comece com K igual a três. Reduza K para dois e mostre D82 fora das posições escolhidas. Os scores permanecem iguais. Volte K para cinco para retomar o pool completo na demonstração de reranking.',
+    undefined,sources.scores+'/5-3-1-limites-por-etapa-pool-reranking-e-contexto'),
   page('5.3.4','Reranking muda a ordem do pool','muda a ordem do pool',<>
     <Rerank/>
     <Note>Com os cinco candidatos disponíveis, D82 sobe de terceiro para primeiro porque traz o limite da política.</Note>

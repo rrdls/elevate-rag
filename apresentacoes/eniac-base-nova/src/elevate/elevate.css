@@ -206,17 +206,14 @@
 .e-embedding-transform > svg { place-self: center; color: #475569; }
 .e-embedding-transform .e-panel { display: flex; flex-direction: column; justify-content: center; min-height: 215px; }
 
-.e-threshold-chart { padding: 20px 32px; border: 1px solid #CBD5E1; border-radius: 16px; background: #F8FAFC; }
-.e-threshold-controls { display: flex; flex-wrap: wrap; gap: 24px 44px; margin-bottom: 16px; }
-.e-threshold-heading { display: flex; gap: 30px; margin-bottom: 18px; color: #0F766E; }
-.e-threshold-row { display: grid; grid-template-columns: 270px minmax(0,1fr) 70px 190px; align-items: center; gap: 20px; margin: 10px 0; font-size: 22px; font-variant-numeric: tabular-nums; }
-.e-threshold-document small { display: block; color: var(--muted); font-size: 18px; }
-.e-threshold-track { position: relative; height: 25px; border-radius: 6px; background: #E2E8F0; }
-.e-threshold-track > span:first-child { display: block; height: 100%; border-radius: 6px; }
-.e-threshold-track .retained { background: #0F766E; }
-.e-threshold-track .discarded { background: #D4A369; }
-.e-threshold-track .outside { background: #B4C0CF; }
-.e-threshold-marker { position: absolute; top: -7px; height: 39px; border-left: 3px dashed #0F172A; }
+.e-top-k-chart { padding: 20px 32px; border: 1px solid #CBD5E1; border-radius: 16px; background: #F8FAFC; }
+.e-top-k-heading { display: flex; gap: 30px; margin-bottom: 18px; color: #0F766E; }
+.e-top-k-row { display: grid; grid-template-columns: 270px minmax(0,1fr) 70px 170px; align-items: center; gap: 20px; margin: 10px 0; font-size: 22px; font-variant-numeric: tabular-nums; }
+.e-top-k-document small { display: block; color: var(--muted); font-size: 18px; }
+.e-top-k-track { position: relative; height: 25px; border-radius: 6px; background: #E2E8F0; }
+.e-top-k-track > span:first-child { display: block; height: 100%; border-radius: 6px; }
+.e-top-k-track .retained { background: #0F766E; }
+.e-top-k-track .outside { background: #B4C0CF; }
 .e-retrieval-timing { display: grid; gap: 11px; }
 .e-retrieval-timing > div { display: grid; grid-template-columns: 200px 90px minmax(0,1fr); align-items: center; gap: 16px; font-size: 23px; }
 .e-retrieval-timing dd { font-weight: 650; text-align: right; font-variant-numeric: tabular-nums; }

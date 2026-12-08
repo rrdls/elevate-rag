@@ -239,27 +239,22 @@ try {
     assert.deepEqual(await combinedIds(),['D1','D4','D2','D3']);
   }
   if (deck.some(s=>s.section==='5.3.3')) {
-    const threshold=await go(deck.find(s=>s.section==='5.3.3').id);
-    const minScore=threshold.getByRole('slider',{name:'Limiar de score'});
-    const topK=threshold.getByRole('slider',{name:'Top-K',exact:true});
-    const chart=threshold.locator('.e-live .e-threshold-chart');
+    const slide=await go(deck.find(s=>s.section==='5.3.3').id);
+    const topK=slide.getByRole('slider',{name:'Top-K',exact:true});
+    assert.equal(await slide.getByRole('slider').count(),1);
+    const chart=slide.locator('.e-live .e-top-k-chart');
     const limitDocument=chart.locator('[data-document="D82"]');
-    assert.match(await chart.textContent(), /3 de 5 passam/);
-    assert.match(await limitDocument.textContent(), /Passa/);
+    assert.match(await chart.textContent(), /3 de 5 candidatos retornados/);
+    assert.match(await limitDocument.textContent(), /Retornado/);
 
     await topK.fill('2');
-    assert.match(await chart.textContent(), /2 de 2 passam/);
-    assert.equal(await minScore.inputValue(),'75');
+    assert.match(await chart.textContent(), /2 de 5 candidatos retornados/);
     assert.match(await limitDocument.textContent(), /Fora do Top-K/);
+    assert.match(await limitDocument.textContent(), /0,81/);
 
-    await topK.fill('5');
-    await minScore.fill('82');
-    assert.match(await chart.textContent(), /2 de 5 passam/);
-    assert.match(await limitDocument.textContent(), /Abaixo do limiar/);
-    await minScore.press('End');
-    assert.match(await chart.textContent(), /0 de 5 passam/);
-    await minScore.press('Home');
-    assert.match(await chart.textContent(), /5 de 5 passam/);
+    await topK.press('End');
+    assert.match(await chart.textContent(), /5 de 5 candidatos retornados/);
+    assert.match(await limitDocument.textContent(), /Retornado/);
   }
   await page.close();
 
