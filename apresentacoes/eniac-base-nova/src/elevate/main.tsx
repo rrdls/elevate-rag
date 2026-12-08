@@ -30,7 +30,7 @@ function SlideView({ slide }: { slide: CourseSlide; total: number }) {
   const brand = <><i aria-hidden/>Elevate <b>· Tech Leads Club</b></>;
   return <article className="slide e-slide" data-course-slide={slide.id} data-module={module} data-section={slide.section} data-layout={slide.layout} aria-label={`Slide ${slide.id} · ${slide.title}`}>
     <header className="slide-header">
-      <a className="e-home e-live" href="#slide=1" aria-label="Elevate · Tech Leads Club — ir para a capa">{brand}</a>
+      <a className="e-home e-live" href="#slide=3" aria-label="Elevate · Tech Leads Club — ir para o percurso do curso">{brand}</a>
       <span className="e-paper">{brand}</span>
       <span>{slide.id>=4?`Módulo ${String(module).padStart(2,'0')} · ${seriesTitle}`:'Trilha de RAG'}</span>
     </header>
