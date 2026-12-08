@@ -189,7 +189,7 @@ const moduleOne: CoursePage[] = [
   page('1.3','Sete limitações de LLMs na prática','na prática',<>
     <Columns columns={3}>
       <Panel icon={Database} title="Acesso à informação">
-        <p><strong>Conhecimento desatualizado</strong><br/>O modelo pode refletir uma versão antiga.</p>
+        <p><strong>Conhecimento desatualizado</strong><br/><em>Data cutoff</em> é a data de corte dos dados de treino. Eventos posteriores ficam fora desse conjunto.</p>
         <p><strong>Dados privados</strong><br/>A aplicação precisa dar acesso às fontes internas.</p>
       </Panel>
       <Panel icon={PanelsTopLeft} title="Limites da chamada">

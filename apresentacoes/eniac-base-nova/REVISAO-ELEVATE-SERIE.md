@@ -11,7 +11,7 @@ A versão revisada tem 17 slides, incluindo as aberturas. As seções 1.2 e 1.3 
 | 14 | Histórico e memória | Setas entre os três estados, cartões alinhados e pesos diferenciados do contexto |
 | 15 | Custo, latência e qualidade | Ícones e textos nos três pilares, conectores e título explícito |
 | 16 | Abertura das limitações | Hierarquia de seção e descrição no índice |
-| 17 | Sete limitações em três blocos | Sete nomes legíveis, sem cortes, com o exemplo dos 90 dias nas notas |
+| 17 | Sete limitações em três blocos | Sete nomes legíveis, definição de data cutoff no bloco de conhecimento desatualizado e exemplo dos 90 dias nas notas |
 
 ## Módulo 2 · Arquitetura RAG
 
