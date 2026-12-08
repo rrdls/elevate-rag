@@ -15,7 +15,7 @@ A versão revisada tem 17 slides, incluindo as aberturas. As seções 1.2 e 1.3 
 
 ## Módulo 2 · Arquitetura RAG
 
-30 telas no visualizador e 30 páginas em 16:9. A seção 2.1 segue a versão regular da plataforma. Os fluxos Antes de RAG e Com RAG aparecem em slides dedicados. O exemplo de devolução explicita a instrução, o trecho recuperado e a pergunta no prompt. O LLM preserva o prazo de cinco dias úteis após o encerramento do vínculo. [Conceito de RAG na plataforma](http://localhost:5173/capitulo-2#2-7-o-conceito-de-retrieval-augmented-generation)
+12 telas no visualizador e 12 páginas em 16:9. A seção 2.1 segue o conceito de RAG da versão regular da plataforma. Os fluxos Antes de RAG e Com RAG aparecem em slides dedicados, seguidos pelo exemplo da devolução de equipamentos. A seção 2.2 reaproveita os slides dos dois fluxos, com o índice como ligação entre ingestão e consulta. A demonstração de publicação vem depois do fluxo de ingestão. [Conceito de RAG](http://localhost:5173/capitulo-2#2-7-o-conceito-de-retrieval-augmented-generation) · [Os dois grandes fluxos de um sistema RAG](http://localhost:5173/capitulo-2#2-9-os-dois-grandes-fluxos-de-um-sistema-rag)
 
 | Tela | Seção | Slide |
 | --- | --- | --- |
@@ -24,31 +24,13 @@ A versão revisada tem 17 slides, incluindo as aberturas. As seções 1.2 e 1.3 
 | 03 | 2.1.1 | Antes de RAG |
 | 04 | 2.1.2 | Com RAG |
 | 05 | 2.1.3 | De onde saiu o prazo de devolução? |
-| 06 | 2.2 | O que RAG acrescenta ao LLM? |
-| 07 | 2.2 | A primeira resposta apoiada em documentos |
-| 08 | 2.2.1 | Da base disponível ao retrieval |
-| 09 | 2.2.2 | Quais documentos ajudam a acessar a rede? |
-| 10 | 2.2.2 | A evidência sustenta a resposta |
-| 11 | 2.2.4 | Prompt engineering, fine-tuning e RAG |
-| 12 | 2.2.4 | Instruções, exemplos e evidências podem coexistir |
-| 13 | 2.3 | Um RAG do início ao fim |
-| 14 | 2.3 | Acompanhe a pergunta até a resposta |
-| 15 | 2.3 | O que a geração recebe? |
-| 16 | 2.3.1 | Do PDF da política ao índice |
-| 17 | 2.3.1 | Separe os trechos, mantenha a origem |
-| 18 | 2.3.2 | Dos candidatos ao contexto selecionado |
-| 19 | 2.3.3 | Montar o prompt · context assembly |
-| 20 | 2.3.3 | Conferir a resposta e a fonte |
-| 21 | 2.3.4 | Quando a evidência é insuficiente |
-| 22 | 2.3.5 | Exemplo complementar · cancelamento de reserva |
-| 23 | 2.3.6 | Template · contexto e pergunta em runtime |
-| 24 | 2.4 | Dois pipelines: preparar e consultar |
-| 25 | 2.4 | Preparar é diferente de consultar |
-| 26 | 2.4.1 | Dois fluxos de um sistema RAG |
-| 27 | 2.4.2 | Ingestão · preparar e publicar conhecimento |
-| 28 | 2.4.3 | Consulta · dos candidatos ao contexto final |
-| 29 | 2.4.4 | Localize a falha por etapa |
-| 30 | 2.4.5 | Arquitetura consolidada do RAG |
+| 06 | 2.2 | Os dois grandes fluxos de um sistema RAG |
+| 07 | 2.2.1 | Dois fluxos de um sistema RAG |
+| 08 | 2.2.2 | Ingestão · preparar e publicar conhecimento |
+| 09 | 2.2.2 | Preparar é diferente de consultar |
+| 10 | 2.2.3 | Consulta · dos candidatos ao contexto final |
+| 11 | 2.2.4 | Localize a falha por etapa |
+| 12 | 2.2.5 | Arquitetura consolidada do RAG |
 
 ## Módulo 3 · Ingestão, Parsing e Chunking
 
