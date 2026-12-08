@@ -135,8 +135,8 @@ const moduleOne: CoursePage[] = [
   page('1.1','O que é um Large Language Model?','Large Language Model?',<>
     <Quote>Modelo treinado com grandes volumes de texto para aprender padrões de linguagem.</Quote>
     <Columns>
-      <Panel icon={BrainCircuit} title="“Grande” em quê?" tone="teal"><Items items={[{icon:Database,text:'Dados'},{icon:SlidersHorizontal,text:'Parâmetros'},{icon:Code2,text:'Computação'}]}/></Panel>
       <Panel icon={BookOpen} title="Processamento de Linguagem Natural"><p>Como computadores processam e geram linguagem humana.</p></Panel>
+      <Panel icon={BrainCircuit} title="“Grande” em quê?" tone="teal"><Items items={[{icon:Database,text:'Dados'},{icon:SlidersHorizontal,text:'Parâmetros'},{icon:Code2,text:'Computação'}]}/></Panel>
     </Columns>
   </>,'Comece pela definição da apresentação da seção. Aponte os três aspectos de escala e situe LLMs no PLN.'),
   page('1.1.1','Treinamento e inferência','inferência',<><TrainAndInfer/><Note>Enviar informação em um prompt é parte da inferência. Os parâmetros continuam os do modelo treinado.</Note></>,
