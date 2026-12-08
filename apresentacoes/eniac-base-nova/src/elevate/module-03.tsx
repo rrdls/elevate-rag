@@ -61,35 +61,6 @@ function IngestionOverview() {
   </Diagram>;
 }
 
-function Windows({overlap}: {overlap:number}) {
-  const stride=500-overlap;
-  const extent=1500;
-  return <div className="e-window-plot" aria-label="Posição das janelas de 500 tokens">
-    {[0,1,2].map(index=>{
-      const start=1+index*stride;
-      return <div className="e-window-row" key={index}>
-        <strong>Chunk {index+1}</strong>
-        <div className="e-window-track">
-          <div className="e-window-range" style={{left:`${100*(start-1)/extent}%`,width:`${100*500/extent}%`}}>
-            {index>0&&overlap>0&&<span className="e-window-shared" style={{width:`${overlap/5}%`}} aria-hidden/>}
-            <span>{start}–{start+499}</span>
-            {index<2&&overlap>0&&<span className="e-window-shared e-window-shared-end" style={{width:`${overlap/5}%`}} aria-hidden/>}
-          </div>
-        </div>
-      </div>;
-    })}
-    <p>Janela de <strong>500 tokens</strong> · Avanço de <strong>{stride}</strong> · <strong>{overlap} tokens</strong> em comum entre vizinhos</p>
-  </div>;
-}
-function Overlap() {
-  const [value,setValue]=useState(100);
-  return <>
-    <div className="e-live e-window-lab"><label>Overlap em tokens <input type="range" min={0} max={150} step={50} value={value} onChange={e=>setValue(Number(e.currentTarget.value))}/></label><div aria-live="polite"><Windows overlap={value}/></div></div>
-    <div className="e-paper"><Windows overlap={100}/></div>
-    <Note>A área âmbar mostra a repetição. Mais overlap aumenta armazenamento e processamento. Uma exceção distante ainda pode ficar fora do chunk.</Note>
-  </>;
-}
-
 const lodging = 'Hospedagem\nO teto é de R$ 300 por noite. Guarde a nota fiscal.';
 const reimbursement = 'Reembolso\nEnvie o pedido em até sete dias. Anexe o comprovante da hospedagem.';
 const costCenter = 'Informe o centro de custo.';
@@ -101,6 +72,55 @@ const words = strategyExample.match(/\S+\s*/g) ?? [];
 const fixedSize = 16;
 const fixedChunks = Array.from({length:Math.ceil(words.length/fixedSize)}, (_, index)=>
   words.slice(index*fixedSize,(index+1)*fixedSize).join('').trim());
+
+const defaultOverlap = 4;
+
+function OverlapChunks({overlap}: {overlap:number}) {
+  const stride = fixedSize-overlap;
+  const ranges: {start:number; end:number}[] = [];
+  for (let start=0; start<words.length; start+=stride) {
+    const end = Math.min(start+fixedSize,words.length);
+    ranges.push({start,end});
+    if (end===words.length) break;
+  }
+  return <>
+    <ol className="e-overlap-chunks" aria-label="Texto de cada chunk e intervalo de palavras">
+      {ranges.map(({start,end},index)=>{
+        const leading = index===0 ? 0 : overlap;
+        const trailing = index===ranges.length-1 ? 0 : overlap;
+        const before = words.slice(start,start+leading).join('').trim();
+        const middle = words.slice(start+leading,end-trailing).join('').trim();
+        const after = words.slice(end-trailing,end).join('').trim();
+        return <li key={index}>
+          <div className="e-overlap-label">
+            <strong>Chunk {index+1}</strong>
+            <span>Palavras {start+1}–{end}</span>
+          </div>
+          <p>
+            {before && <><mark>{before}</mark>{' '}</>}
+            {middle}
+            {after && <>{' '}<mark>{after}</mark></>}
+          </p>
+        </li>;
+      })}
+    </ol>
+    <p className="e-overlap-summary">
+      Tamanho <strong>{fixedSize} palavras</strong> · Avanço de <strong>{stride}</strong> · Overlap de <strong>{overlap}</strong>
+    </p>
+  </>;
+}
+
+function Overlap() {
+  const [value,setValue]=useState(defaultOverlap);
+  return <>
+    <div className="e-live e-window-lab">
+      <label>Overlap em palavras <input type="range" min={0} max={fixedSize/2} value={value} onChange={e=>setValue(Number(e.currentTarget.value))}/></label>
+      <div aria-live="polite"><OverlapChunks overlap={value}/></div>
+    </div>
+    <div className="e-paper"><OverlapChunks overlap={defaultOverlap}/></div>
+    <Note>O destaque em âmbar marca as palavras em comum entre chunks vizinhos.</Note>
+  </>;
+}
 
 const cuttingStrategies = [
   {name:'Tamanho fixo', icon:Ruler, summary:'Corta a cada 16 palavras.', chunks:fixedChunks},
@@ -259,7 +279,7 @@ export const module03 = [
     'Troque a estratégia sem mudar o texto. O corte fixo segue a contagem e pode dividir uma frase. O recursivo começa por parágrafos e tenta separadores menores quando precisa. O estrutural reúne o conteúdo das seções a partir da hierarquia. O semântico pode detectar uma mudança de assunto dentro do parágrafo e custar mais processamento. Os resultados são didáticos. Feche com a pergunta: se o próximo chunk repetir as últimas quatro palavras do primeiro, em qual palavra ele começa?',
     undefined,sources.strategies),
   page('3.4.3','Overlap entre chunks','Overlap',<Overlap/>,
-    'Retome o avanço de 12 palavras do exemplo anterior. Neste visual, o tamanho é de 500 tokens. Com 100 tokens de overlap, o avanço é de 400 e as três faixas começam em 1, 401 e 801. Use o controle para comparar com zero. Overlap é um parâmetro que pode acompanhar diferentes estratégias. A prévia do laboratório usa caracteres.',
+    'Retome a política de viagens do slide anterior. Os chunks têm até 16 palavras neste exemplo, contadas por espaços. Com overlap de quatro, o avanço é de 12 e os chunks começam nas palavras 1, 13 e 25. Compare com zero para mostrar quando o texto deixa de se repetir. Mais overlap aumenta redundância, armazenamento e processamento. A unidade depende da implementação. O laboratório usa caracteres.',
     'Overlap repete o fim de um chunk no início do próximo.',sources.chunking+'/3-5-3-overlap-continuidade-e-repeticao'),
   page('3.4.4','Unidades por tipo de conteúdo','tipo de conteúdo',<>
     <Columns columns={3}>

@@ -180,11 +180,22 @@ try {
   }
   if (deck.some(s=>s.section==='3.4.3')) {
     const overlap=await go(deck.find(s=>s.section==='3.4.3').id);
-    const range=overlap.getByRole('slider',{name:'Overlap em tokens'});
-    assert.match(await overlap.locator('.e-window-lab').textContent(), /401–900/);
+    const range=overlap.getByRole('slider',{name:'Overlap em palavras'});
+    const chunks=overlap.locator('.e-live .e-overlap-chunks li');
+    assert.match(await chunks.nth(1).textContent(), /13–28/);
+    const repeated='fiscal. Reembolso Envie o';
+    assert.equal((await chunks.nth(0).locator('mark').textContent()).replace(/\s+/g,' '),repeated);
+    assert.equal(await chunks.nth(1).locator('mark').first().textContent(),await chunks.nth(0).locator('mark').textContent());
     await range.focus();
     await page.keyboard.press('Home');
-    assert.match(await overlap.locator('.e-window-lab').textContent(), /501–1000/);
+    assert.match(await chunks.nth(1).textContent(), /17–32/);
+    assert.match(await chunks.nth(1).locator('p').textContent(), /^pedido/);
+    assert.equal(await chunks.locator('mark').count(),0);
+    await page.keyboard.press('End');
+    assert.equal(await chunks.count(),4);
+    assert.match(await chunks.last().textContent(), /25–37/);
+    const lastOverlap=await chunks.nth(2).locator('mark').last().textContent();
+    assert.equal(await chunks.last().locator('mark').textContent(),lastOverlap);
   }
   const strategySlide = deck.find(slide=>slide.section==='3.4.2');
   if (strategySlide) {
