@@ -52,7 +52,7 @@ A versão revisada tem 17 slides, incluindo as aberturas. As seções 1.2 e 1.3 
 | 12 | 3.4 | Chunking |
 | 13 | 3.4.1 | Tamanho e fronteiras do chunk |
 | 14 | 3.4.2 | Overlap entre chunks |
-| 15 | 3.4.3 | Estratégias de corte |
+| 15 | 3.4.3 | Estratégias de corte · comparador no visualizador e quatro cortes no PDF |
 | 16 | 3.4.4 | Unidades por tipo de conteúdo |
 | 17 | 3.5 | Indexação e manutenção |
 | 18 | 3.5.1 | Da prévia à publicação |

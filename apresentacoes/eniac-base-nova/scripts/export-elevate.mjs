@@ -186,6 +186,23 @@ try {
     await page.keyboard.press('Home');
     assert.match(await overlap.locator('.e-window-lab').textContent(), /501–1000/);
   }
+  const strategySlide = deck.find(slide=>slide.section==='3.4.3');
+  if (strategySlide) {
+    const comparison = await go(strategySlide.id);
+    const result = comparison.locator('.e-chunk-result');
+    const fragments = () => result.locator('.e-chunk-examples p').allTextContents();
+    const fixed = await fragments();
+    const text = parts => parts.join(' ').replace(/\s+/g,' ').trim();
+    assert.deepEqual(fixed.map(chunk=>text([chunk]).split(' ').length),[16,16,5]);
+    for (const [name,count] of [['Recursiva',3],['Estrutural',2],['Semântica',3]]) {
+      await comparison.getByRole('button',{name:new RegExp('^'+name)}).press('Enter');
+      assert.equal(await result.getByRole('heading',{name}).count(),1);
+      const chunks=await fragments();
+      assert.equal(chunks.length,count);
+      assert.equal(text(chunks),text(fixed));
+      if (name==='Semântica') assert.match(chunks.at(-1),/^Adiantamentos/);
+    }
+  }
   if (deck.some(s=>s.section==='4.2.2')) {
     const metrics=await go(deck.find(s=>s.section==='4.2.2').id);
     const range=metrics.getByRole('slider',{name:'Magnitude de B'});
@@ -216,6 +233,11 @@ try {
   await prepare(print,`?print=1${module?`&modulo=${module}`:''}`);
   assert.equal(await print.locator('[data-course-slide]:visible').count(),chosen.length);
   assert.equal(await print.locator('.no-print:visible, .e-live:visible').count(),0);
+  if (chosen.includes(strategySlide)) {
+    const printable = print.locator(`[data-course-slide="${strategySlide.id}"]`);
+    assert.deepEqual(await printable.locator('.e-chunk-comparison-print h3:visible').allTextContents(),
+      ['Tamanho fixo','Recursiva','Estrutural','Semântica']);
+  }
   if (chosen.some(s=>s.id===3)) {
     assert.deepEqual(await print.locator('.e-agenda-print .e-lesson-index a:visible').evaluateAll(links=>links.map(link=>link.hash)),
       [...lessonLabels.keys()].map(id=>`#secao=${id}`));

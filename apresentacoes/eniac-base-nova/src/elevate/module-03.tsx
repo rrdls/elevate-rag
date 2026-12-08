@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import {
   BookOpen, BrainCircuit, Database, FileCode, FileText, Files, Fingerprint, History, Layers, ListChecks, ListFilter,
-  ScanText, Search, ShieldCheck, Table2, Wrench,
+  Ruler, ScanText, Search, ShieldCheck, Table2, Wrench,
 } from 'lucide-react';
 import { Columns, Diagram, Edge, Items, Node, Note, Panel, Quote } from './Primitives';
 import { Code, Compare, Practice, Sheet, Steps } from './Teaching';
@@ -87,6 +87,67 @@ function Overlap() {
     <div className="e-live e-window-lab"><label>Overlap em tokens <input type="range" min={0} max={150} step={50} value={value} onChange={e=>setValue(Number(e.currentTarget.value))}/></label><div aria-live="polite"><Windows overlap={value}/></div></div>
     <div className="e-paper"><Windows overlap={100}/></div>
     <Note>A área âmbar mostra a repetição. Mais overlap aumenta armazenamento e processamento. Uma exceção distante ainda pode ficar fora do chunk.</Note>
+  </>;
+}
+
+const lodging = 'Hospedagem\nO teto é de R$ 300 por noite. Guarde a nota fiscal.';
+const reimbursement = 'Reembolso\nEnvie o pedido em até sete dias. Anexe o comprovante da hospedagem.';
+const costCenter = 'Informe o centro de custo.';
+const advance = 'Adiantamentos têm prestação de contas própria.';
+const lastParagraph = costCenter + ' ' + advance;
+const strategyExample = [lodging, reimbursement, lastParagraph].join('\n\n');
+
+const words = strategyExample.match(/\S+\s*/g) ?? [];
+const fixedSize = 16;
+const fixedChunks = Array.from({length:Math.ceil(words.length/fixedSize)}, (_, index)=>
+  words.slice(index*fixedSize,(index+1)*fixedSize).join('').trim());
+
+const cuttingStrategies = [
+  {name:'Tamanho fixo', icon:Ruler, summary:'Corta a cada 16 palavras.', chunks:fixedChunks},
+  {name:'Recursiva', icon:Layers, summary:'Mantém os parágrafos que cabem em 16 palavras.', chunks:[lodging,reimbursement,lastParagraph]},
+  {name:'Estrutural', icon:BookOpen, summary:'Usa os títulos para separar as seções.', chunks:[lodging,reimbursement+'\n\n'+lastParagraph]},
+  {name:'Semântica', icon:BrainCircuit, summary:'Separa a mudança de assunto em “Adiantamentos”.', chunks:[lodging,reimbursement+'\n\n'+costCenter,advance]},
+];
+
+function ChunkExamples({chunks}: {chunks:string[]}) {
+  return <ol className="e-chunk-examples" aria-label="Trechos resultantes">{chunks.map((chunk,index)=>
+    <li key={chunk}>
+      <span>Chunk {index+1}</span>
+      <p>{chunk.split(/(Hospedagem\n|Reembolso\n)/).map((part,position)=>
+        position%2 ? <strong key={position}>{part}</strong> : part)}</p>
+    </li>
+  )}</ol>;
+}
+
+function ChunkStrategyComparison() {
+  const [selected,setSelected]=useState(0);
+  const active=cuttingStrategies[selected];
+  return <>
+    <div className="e-live">
+      <div className="e-chunk-comparison">
+        <div className="e-chunk-controls" role="group" aria-label="Estratégias de corte">
+          {cuttingStrategies.map(({name,icon:Icon,summary},index)=><button
+            key={name} type="button" aria-pressed={index===selected} onClick={()=>setSelected(index)}>
+            <Icon size={30} strokeWidth={1.7} aria-hidden/>
+            <span><strong>{name}</strong><small>{summary}</small></span>
+          </button>)}
+        </div>
+        <div className="e-chunk-result" aria-live="polite">
+          <Panel icon={active.icon} title={active.name}>
+            <ChunkExamples chunks={active.chunks}/>
+          </Panel>
+        </div>
+      </div>
+    </div>
+    <div className="e-paper">
+      <div className="e-chunk-comparison-print">
+        {cuttingStrategies.map(({name,icon,summary,chunks})=><Panel key={name} icon={icon} title={name}>
+          <p className="e-chunk-rule">{summary}</p>
+          <ChunkExamples chunks={chunks}/>
+        </Panel>)}
+      </div>
+    </div>
+    <Note>Exemplo didático com o mesmo texto. As fronteiras semânticas foram escolhidas manualmente.</Note>
   </>;
 }
 
@@ -196,14 +257,8 @@ export const module03 = [
   page('3.4.2','Overlap entre chunks','Overlap',<Overlap/>,
     'Mostre janelas de 500 tokens. Com 100 tokens de overlap, as três faixas começam em 1, 401 e 801. Use o controle para comparar com zero e observar a repetição. A unidade da prévia do laboratório é caracteres.',
     undefined,sources.chunking+'/3-5-3-overlap-continuidade-e-repeticao'),
-  page('3.4.3','Estratégias de corte','de corte',
-    <Sheet headers={['Estratégia','Como define a fronteira','O que conferir']} rows={[
-      ['Tamanho fixo','Usa um tamanho em caracteres ou tokens.','O corte separa uma regra de sua condição?'],
-      ['Recursiva','Tenta separadores progressivamente menores.','Parágrafos e frases ficaram juntos quando cabiam?'],
-      ['Estrutural','Segue títulos, seções e blocos.','O parser recuperou a hierarquia?'],
-      ['Semântica','Procura mudanças de assunto.','A mudança de tema justifica o custo adicional?'],
-    ]}/>,
-    'Compare as estratégias sobre a mesma fonte e com perguntas reais. A implementação estrutural usa a organização do documento. A estratégia semântica pode exigir representações e processamento adicionais.',
+  page('3.4.3','Estratégias de corte','de corte',<ChunkStrategyComparison/>,
+    'Troque a estratégia sem mudar o texto. O corte fixo segue a contagem e pode dividir uma frase. O recursivo começa por parágrafos e tenta separadores menores quando precisa. O estrutural reúne o conteúdo das seções a partir da hierarquia. O semântico pode detectar uma mudança de assunto dentro do parágrafo e custar mais processamento. Os resultados são didáticos. Para uma comparação real, use os mesmos documentos, parâmetros comparáveis e perguntas de teste.',
     undefined,sources.strategies),
   page('3.4.4','Unidades por tipo de conteúdo','tipo de conteúdo',<>
     <Columns columns={3}>
