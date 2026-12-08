@@ -13,7 +13,7 @@ const server = await startServer();
 const module = selection === 'serie' ? 0 : Number(selection);
 const screenshotDir = process.env.ELEVATE_SCREENSHOTS;
 const expectedSections = {
-  1: ['1.1','1.1.1','1.1.2','1.1.3','1.2.1','1.2.2','1.2.3.1','1.2.3.2','1.2.3.3','1.2.4','1.3.1','1.3.2','1.3.3','1.3.4','1.3.5','1.3.6','1.3.7'],
+  1: ['1.1','1.1.1','1.1.2','1.1.3','1.2','1.2.1','1.2.2','1.2.3','1.3'],
   2: ['2.1','2.1.1','2.1.2','2.1.3','2.1.4','2.2','2.2.1','2.2.2','2.2.3','2.2.4','2.2.5','2.3','2.3.1','2.3.2','2.3.3','2.3.4','2.3.5','2.3.6','2.4','2.4.1','2.4.2','2.4.3','2.4.4','2.4.5'],
   3: ['3.1', '3.1.1', '3.1.2', '3.1.3', '3.1.4', '3.2', '3.2.1', '3.2.2', '3.2.3', '3.2.4', '3.2.5', '3.3', '3.3.1', '3.3.2', '3.3.3', '3.3.4', '3.4', '3.4.1', '3.4.2', '3.4.3', '3.4.4', '3.4.5', '3.5', '3.5.1', '3.5.2', '3.5.3', '3.5.4', '3.6', '3.6.1', '3.6.2', '3.6.3', '3.6.4', '3.7', '3.7.1', '3.7.2', '3.7.3', '3.7.4', '3.7.5', '3.8', '3.8.1', '3.8.2', '3.8.3'],
   4: ['4.1', '4.1.1', '4.1.2', '4.1.3', '4.1.4', '4.1.5', '4.2', '4.2.1', '4.2.2', '4.2.3', '4.2.4', '4.2.5', '4.2.6', '4.3', '4.3.1', '4.3.2', '4.3.3', '4.3.4', '4.4', '4.4.1', '4.4.2', '4.4.3', '4.4.4', '4.5', '4.5.1', '4.5.2', '4.5.3', '4.5.4'],
@@ -70,7 +70,7 @@ async function checkFrame(s, mode) {
       return Math.min(left,right)<11 || Math.min(top,bottom)<7
         ? [{name:text.textContent, inset:{left,right,top,bottom}}] : [];
     });
-    return nodeLabels.concat([...el.querySelectorAll('.e-body, .e-body > *, .e-panel, .e-panel > *, .e-quote, .e-flow-box strong, .e-matrix td, .e-matrix th, .e-diagram text, .e-agenda li, .e-agenda-print li, .e-lesson-index a, img')]
+    return nodeLabels.concat([...el.querySelectorAll('.e-body, .e-body > *, .e-panel, .e-panel > *, .e-quote, .e-flow-box strong, .e-matrix td, .e-matrix th, .e-diagram text, .e-agenda li, .e-agenda-print li, .e-section-opening, .e-section-opening > *, .e-lesson-index a, img')]
       .filter(n => !n.closest('.e-paper') || getComputedStyle(n.closest('.e-paper')).display !== 'none')
       .flatMap(n => {
         const b = n.getBoundingClientRect();
@@ -86,15 +86,24 @@ try {
   const page = await browser.newPage({viewport});
   await prepare(page);
   const deck = await page.locator('[data-course-slide]').evaluateAll(slides=>slides.map(el=>({
-    id:Number(el.dataset.courseSlide), module:Number(el.dataset.module), section:el.dataset.section, title:el.querySelector('h1').textContent,
+    id:Number(el.dataset.courseSlide), module:Number(el.dataset.module), section:el.dataset.section, layout:el.dataset.layout, title:el.querySelector('h1').textContent,
   })));
   assert.deepEqual(deck.slice(0,4).map(s=>s.title),['Retrieval-Augmented Generation','Renato Ramos','Percurso do curso','Fundamentos de LLMs']);
   const chosen = module ? deck.filter(s=>s.module===module) : deck;
   const counts = Object.groupBy(deck, slide => slide.module);
   assert.deepEqual(Object.entries(counts).map(([number, slides])=>[Number(number), slides.length]),
-    [[1,28],[2,35],[3,54],[4,34],[5,40]]);
+    [[1,17],[2,39],[3,62],[4,39],[5,47]]);
   const lessonLabels = new Map(await page.locator('.e-lesson-index-module a strong').allTextContents()
     .then(labels=>labels.map(label=>label.match(/^(\d+\.\d+) (.+)$/).slice(1))));
+  const openers = deck.filter(slide=>slide.layout==='section-opening');
+  assert.deepEqual(openers.map(slide=>[slide.section,slide.title]),[...lessonLabels.entries()]);
+  for (const opener of openers) {
+    const first = deck.find(slide=>slide.section?.split('.').slice(0,2).join('.')===opener.section);
+    const following = deck[opener.id];
+    assert.equal(first.id,opener.id);
+    assert.equal(following.section?.split('.').slice(0,2).join('.'),opener.section);
+    assert.notEqual(following.layout,'section-opening');
+  }
   const footers = new Map(Object.values(counts).flatMap(slides=>slides.map((slide,index)=>{
     const lesson = slide.section?.split('.').slice(0,2).join('.');
     const title = lessonLabels.get(lesson);
@@ -157,7 +166,7 @@ try {
   await token.getByRole('button',{name:'Reiniciar geração'}).click();
   assert.match(await token.locator('.e-transcript').textContent(), /Resposta ainda vazia/);
   await page.keyboard.press('n');
-  assert.ok(await page.getByRole('link',{name:'Ver seção no material de gravação'}).isVisible());
+  assert.ok(await page.getByRole('link',{name:'Ver seção na plataforma'}).isVisible());
   for (const number of new Set(deck.map(slide=>slide.module))) {
     if (number===1) continue;
     await page.evaluate(n=>{location.hash=`modulo=${n}`;},number);

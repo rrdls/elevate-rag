@@ -1,5 +1,18 @@
 # Elevate · revisão visual da série
 
+## Módulo 1 · Janela de contexto e limitações de LLMs
+
+A versão revisada tem 17 slides, incluindo as aberturas. As seções 1.2 e 1.3 usam a versão regular do capítulo na plataforma. [Janela de contexto](http://localhost:5173/capitulo-1#1-3-janela-de-contexto) · [Principais limitações de LLMs](http://localhost:5173/capitulo-1#1-6-principais-limitacoes-de-llms)
+
+| Tela | Conteúdo | Conferência visual e de conteúdo |
+| --- | --- | --- |
+| 12 | Abertura da janela de contexto | Hierarquia de seção e descrição no índice |
+| 13 | Definição e componentes da janela | Oito fontes de contexto, ícones alinhados e limite de resposta explicado |
+| 14 | Histórico e memória | Setas entre os três estados, cartões alinhados e pesos diferenciados do contexto |
+| 15 | Custo, latência e qualidade | Ícones e textos nos três pilares, conectores e título explícito |
+| 16 | Abertura das limitações | Hierarquia de seção e descrição no índice |
+| 17 | Sete limitações em três blocos | Sete nomes legíveis, sem cortes, com o exemplo dos 90 dias nas notas |
+
 ## Módulo 2 · Arquitetura RAG
 
 35 telas do visualizador e 35 páginas PDF em 16:9. Conferidos o enquadramento, os espaços internos dos blocos, a direção e a consistência das setas, a legibilidade dos rótulos e a proporção da composição. A revisão independente confrontou os slides com os modais do percurso de gravação. Foram ajustados o grafo da aplicação, a indicação de tempo após o treinamento, os avisos de exemplos fictícios, as ligações da pergunta ao prompt e os rótulos do pipeline de ingestão. As notas preservam as referências às seções e aos exemplos complementares. [Percurso do Módulo 2](http://localhost:5173/gravacao/capitulo-2)
@@ -204,3 +217,7 @@ Os slides de conteúdo exibem número e título da aula no rodapé. A seção de
 ## Seções no percurso do curso
 
 O slide 03 tem links para as aberturas dos módulos e controles para mostrar as seções de um módulo por vez. A lista expandida reutiliza os títulos, descrições, ícones e links dos índices de abertura. A exportação apresenta as 27 seções em duas colunas. Os cinco estados expandidos e os 27 destinos foram conferidos no navegador, com navegação dos controles por teclado e conferência de espaço antes do rodapé.
+
+## Aberturas de seção
+
+Foram adicionadas 27 telas de abertura, uma por seção listada no índice dos cinco módulos. Título, ícone e descrição vêm do índice do módulo, com escala visual menor que a da abertura do módulo. O exportador confere a correspondência com todos os destinos do índice, a posição imediatamente antes do primeiro slide de conteúdo e o espaço disponível em tela e em impressão. As 27 aberturas foram inspecionadas no visualizador e no PDF. A série tem 217 slides.

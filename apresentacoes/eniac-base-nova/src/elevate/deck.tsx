@@ -1,14 +1,14 @@
 import {
-  ArrowRight, BookOpen, BrainCircuit, Braces, CircleHelp, Clock3, Code2,
-  Coins, Database, ExternalLink, FileCheck2, FileQuestion, Files, FileText,
-  Fingerprint, GitBranch, GraduationCap, History, Layers, ListChecks, MessageSquare, Network,
-  PanelsTopLeft, ScanText, Search, ShieldAlert, SlidersHorizontal, TextCursor, type LucideIcon,
+  ArrowRight, BookOpen, BrainCircuit, Braces, Code2,
+  Database, ExternalLink, Files, FileText,
+  GraduationCap, History, Layers, ListChecks, Network,
+  PanelsTopLeft, ScanText, Search, ShieldCheck, SlidersHorizontal, TextCursor, type LucideIcon,
   UserRound, UsersRound, Wrench,
 } from 'lucide-react';
 import { useState, type ReactNode } from 'react';
-import { AttentionIllustration, Autoregression, DocumentIllustration, FluencyAndEvidence, Plausibility, PromptEvidence, Tradeoff, TrainAndInfer } from './Diagrams';
+import { Autoregression, ContextTradeoff, TrainAndInfer } from './Diagrams';
 import { TokenLab } from './Labs';
-import { LessonIndex } from './Series';
+import { LessonIndex, withSectionOpenings } from './Series';
 import { Bars, Columns, Flow, Items, Note, Panel, Quote } from './Primitives';
 import type { CoursePage, CourseSlide } from './types';
 import { module02 } from './module-02';
@@ -19,8 +19,8 @@ import { module05 } from './module-05';
 const base = 'http://localhost:5173/gravacao/capitulo-1';
 const lessons = [
   ['1.1','O que é um Large Language Model','Definição, treinamento, tokens e geração de respostas.',BrainCircuit,'1-1-o-que-e-um-large-language-model'],
-  ['1.2','Contexto, histórico e custos','Dimensionamento do contexto, custo, latência e relevância.',PanelsTopLeft,'1-2-contexto-historico-e-custos'],
-  ['1.3','Alucinações, evidência e rastreabilidade','Causas de erro e origem das afirmações.',ShieldAlert,'1-3-alucinacoes-evidencia-e-rastreabilidade'],
+  ['1.2','Janela de contexto','O que cabe em uma chamada, como o histórico entra e qual é o impacto do contexto.',PanelsTopLeft,'/capitulo-1#1-3-janela-de-contexto'],
+  ['1.3','Principais limitações de LLMs','Acesso à informação, limites da chamada e confiança na resposta.',ShieldCheck,'/capitulo-1#1-6-principais-limitacoes-de-llms'],
 ] as const;
 
 const modules: readonly (readonly [string, LucideIcon])[] = [
@@ -108,28 +108,25 @@ export const opening: CoursePage[] = [
   {title:'Retrieval-Augmented Generation',layout:'cover',body:<Cover/>,notes:'Apresente a trilha de RAG do Elevate.'},
   {title:'Renato Ramos',layout:'profile',body:<Profile/>,notes:'Apresente sua atuação em PLN, LLMs e no grupo de IA do Tech Leads Club.'},
   {title:'Percurso do curso',accent:'curso',layout:'index',body:<Agenda/>,notes:'Mostre a sequência dos cinco módulos, dos fundamentos de LLMs à recuperação de evidências.'},
-  {title:'Fundamentos de LLMs',layout:'opening',body:<ModuleOpening/>,source:base,lessons,notes:'O primeiro módulo reúne três aulas: modelo e geração, contexto e orçamento, alucinações e rastreabilidade.'},
+  {title:'Fundamentos de LLMs',layout:'opening',body:<ModuleOpening/>,source:base,lessons,notes:'O primeiro módulo apresenta o funcionamento de LLMs, a janela de contexto e as principais limitações do modelo.'},
 ];
 
 const sourceSlug = (title:string) => title.normalize('NFD').replace(/\p{Diacritic}/gu,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const sourceTitles: Record<string,string> = {
   '1.1.1':'Treinamento e inferência', '1.1.2':'Tokens e tokenização', '1.1.3':'Predição do próximo token',
-  '1.2.1':'Uma janela finita para cada chamada', '1.2.2':'O que pode entrar no contexto?',
-  '1.2.3.1':'Custo','1.2.3.2':'Latência','1.2.3.3':'Qualidade','1.2.4':'Equilíbrio entre custo, latência e qualidade',
-  '1.3.1':'Uma resposta plausível pode não ter suporte','1.3.2':'Ausência de informação','1.3.3':'Contexto insuficiente',
-  '1.3.4':'Ambiguidade','1.3.5':'Conflito entre informações','1.3.6':'Instruções ajudam, mas não criam evidência','1.3.7':'Rastreabilidade: de onde veio a afirmação?',
 };
 
-function page(section: string, title: string, accent: string, body: ReactNode, notes: string, lead?: string): CoursePage {
+function page(section: string, title: string, accent: string, body: ReactNode, notes: string, lead?: string, sourceAnchor?: string): CoursePage {
   const lesson = lessons.find(([s]) => section===s || section.startsWith(s+'.'));
   const firstSection = section.split(' ')[0];
   const specificTitle = sourceTitles[firstSection];
   const sectionHash = specificTitle ? '/' + sourceSlug(firstSection + ' ' + specificTitle) : '';
-  return { section, lesson: lesson && [lesson[0], lesson[1]], title, accent, body, notes, lead, source: lesson ? `${base}#${lesson[4]}${sectionHash}` : base };
+  const source = lesson ? new URL(lesson[4].startsWith('/') ? lesson[4] : `#${lesson[4]}${sectionHash}`, base) : new URL(base);
+  if (sourceAnchor) source.hash += '/' + sourceAnchor;
+  return { section, lesson: lesson && [lesson[0], lesson[1]], title, accent, body, notes, lead, source: source.href };
 }
 
 const tokenCandidates = [['Brasília',92],['São',3],['Rio',2],['uma',1],['outros',2]] as const;
-const question = 'Qual é a política ACME-RH-482 sobre viagens internacionais?';
 
 const moduleOne: CoursePage[] = [
   page('1.1','O que é um Large Language Model?','Large Language Model?',<>
@@ -139,14 +136,6 @@ const moduleOne: CoursePage[] = [
       <Panel icon={BookOpen} title="Processamento de Linguagem Natural"><p>Como computadores processam e geram linguagem humana.</p></Panel>
     </Columns>
   </>,'Comece pela definição da apresentação da seção. Aponte os três aspectos de escala e situe LLMs no PLN.'),
-  page('1.1','A atenção no Transformer (2017)','atenção no Transformer',<>
-    <div className="e-feature">
-      <AttentionIllustration/>
-      <div><h3>Arquitetura baseada em atenção</h3><p>Base para muitos LLMs.</p>
-        <a href="https://arxiv.org/abs/1706.03762" target="_blank" rel="noreferrer">Attention Is All You Need · Vaswani e colaboradores <ExternalLink size={24} aria-hidden/></a></div>
-    </div>
-    <Note>PLN e atenção já existiam antes.</Note>
-  </>,'Apresente o marco de 2017 como no material de gravação. O crédito em tela leva ao artigo citado no site.'),
   page('1.1.1','Treinamento e inferência','inferência',<><TrainAndInfer/><Note>Enviar informação em um prompt é parte da inferência. Os parâmetros continuam os do modelo treinado.</Note></>,
     'Compare as duas faixas. No treinamento, os parâmetros mudam para aprender padrões. Na inferência, o modelo já treinado usa esses parâmetros para produzir a resposta. Retome por que isso importa para dados privados e atualizados.'),
   page('1.1.2','Como o texto vira tokens','vira tokens',<>
@@ -169,7 +158,7 @@ const moduleOne: CoursePage[] = [
     'Percorra o ciclo autorregressivo e siga a seta de retorno ao contexto. Uma geração real pode parar por marcador de fim ou por limite configurado.'),
   page('1.1.3','Gere uma resposta token a token','token a token',<TokenLab/>,
     'Demonstração associada à seção na página da aula. Avance e mostre como a pergunta do usuário e os tokens já gerados formam o contexto de cada nova previsão. O exercício é predefinido.'),
-  page('1.2.1 · 1.2.2','O que cabe na janela de contexto?','janela de contexto?',<>
+  page('1.2.1','O que cabe na janela de contexto?','janela de contexto?',<>
     <Columns>
       <Panel icon={PanelsTopLeft} title="O que pode entrar no contexto?" tone="teal"><Items items={[
         {icon:ListChecks,text:'Instruções de sistema'},{icon:UserRound,text:'Prompt do usuário'},
@@ -181,109 +170,39 @@ const moduleOne: CoursePage[] = [
       ]}/></Panel>
     </Columns>
     <Note>Entrada e reserva precisam caber nos limites aplicáveis. Os detalhes variam conforme o modelo e a API.</Note>
-  </>,'Na gravação, 1.2.2 integra a apresentação de 1.2.1. Liste as oito fontes e explique que alguns sistemas compartilham um limite total, enquanto outros têm limites relacionados.','A janela limita quantos tokens cabem em uma chamada.'),
-  page('1.2.3.1','Quantos tokens uma chamada consome?','uma chamada consome?',<Columns>
-    <Panel icon={Coins} title="Exemplo de consumo">
-      <dl className="e-metrics">{[['System prompt','500'],['Histórico','2.000'],['Documentos','10.000'],['Pergunta','100'],['Resposta','1.500']].map(([k,v])=><div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
-    </Panel>
-    <Panel icon={ListChecks} title="Total hipotético" tone="teal"><p className="e-big-value">14.100 tokens</p><p>12.600 de entrada + 1.500 de saída.</p><p>As tarifas de entrada e saída podem ser diferentes.</p></Panel>
-  </Columns>, 'Entrada e saída são processadas e muitas APIs cobram pelo consumo. Este exemplo calcula tokens, sem aplicar um preço de API.'),
-  page('1.2.3.1','Enviar 200 páginas ou 3 trechos?','200 páginas ou 3 trechos?',<>
-    <Columns>
-      <Panel icon={Files} title="Aplicação A"><p className="e-big-value">200 páginas</p><p>Enviadas em todas as perguntas.</p></Panel>
-      <Panel icon={Search} title="Aplicação B" tone="teal"><p className="e-big-value">3 trechos</p><p>Selecionados antes de chamar o LLM.</p></Panel>
-    </Columns>
-    <Note>Se ambas respondem corretamente, B pode ser mais eficiente. Avalie também o custo da busca.</Note>
-  </>,'Compare as duas formas de montar contexto preservando a condição da fonte: ambas precisam responder corretamente.'),
-  page('1.2.3.2','Onde a aplicação gasta tempo?','gasta tempo?',<>
-    <Flow label="Latência ao longo da resposta" steps={[
-      {icon:MessageSquare,title:'Receber pergunta'},{icon:Files,title:'Preparar contexto'},{icon:BrainCircuit,title:'Chamar modelo',tone:'dark'},
-      {icon:TextCursor,title:'Gerar tokens'},{icon:FileCheck2,title:'Retornar resposta',tone:'teal'},
-    ]}/>
-    <Note>Mais contexto ou uma resposta maior pode aumentar o tempo. Meça o fluxo na aplicação real.</Note>
-  </>,'O tempo depende do modelo, da infraestrutura e da implementação. Em uma aplicação interativa, alguns segundos a mais podem afetar a experiência. As caixas mostram etapas, sem representar duração.'),
-  page('1.2.3.3','Qual documento responde à pergunta?','responde à pergunta?',<>
-    <Quote>Qual é o prazo para solicitar reembolso de viagem internacional?</Quote>
-    <Columns>
-      <Panel icon={FileCheck2} title="Pode responder à pergunta" tone="teal"><p>Documento 1 · Política de viagens</p><DocumentIllustration/></Panel>
-      <Panel icon={Files} title="Outros documentos da base">
-        <p>Manual de benefícios, política de férias, manual de segurança, catálogo de equipamentos e política de contratação.</p><p>… 500 · Relatório financeiro antigo.</p>
+  </>,'Defina a janela e percorra as oito fontes. Explique que alguns sistemas compartilham um limite total e outros têm limites relacionados de entrada e saída.',
+    'A janela de contexto é o limite de tokens que o modelo consegue considerar em uma chamada.','1-3-1-o-que-pode-entrar-no-contexto'),
+  page('1.2.2','Qual histórico chega ao modelo?','chega ao modelo?',<>
+    <div className="e-history-flow"><Flow label="Do histórico salvo ao contexto da chamada" steps={[
+      {icon:History,title:'Histórico salvo',description:'A aplicação guarda as mensagens.'},
+      {icon:ListChecks,title:'Mensagens selecionadas',description:'A aplicação escolhe o que reenviar.'},
+      {icon:PanelsTopLeft,title:'Contexto da chamada',description:'O modelo recebe as mensagens incluídas.',tone:'teal'},
+    ]}/></div>
+    <Note>O contexto vale para a chamada atual. Salvar ou reenviar uma mensagem não altera os pesos do modelo.</Note>
+  </>,'Use o exemplo do Atlas na fala. No início da conversa, o usuário diz que o projeto se chama Atlas. Quando pergunta pelo nome mais tarde, a aplicação pode reenviar essa mensagem ou recuperar o nome de um armazenamento externo. Separadamente, expor ao modelo a política de férias de 28 dias permite usá-la na chamada atual. Para reutilizá-la, a aplicação precisa disponibilizá-la novamente.',
+    'A aplicação pode guardar mais mensagens do que envia ao modelo.','1-3-3-janela-de-contexto-e-historico-de-conversa'),
+  page('1.2.3','Impacto do contexto em custo, latência e qualidade','custo, latência e qualidade',<>
+    <ContextTradeoff/>
+    <Note>Selecione o menor contexto que ainda traga informação relevante e suficiente para responder.</Note>
+  </>,'Compare os três efeitos. Mais tokens podem aumentar o custo e o tempo de processamento. Informação útil pode melhorar a resposta. Material desnecessário, repetido ou conflitante pode piorá-la.',
+    undefined,'1-3-5-impacto-do-contexto-em-custo-latencia-e-qualidade'),
+  page('1.3','Sete limitações de LLMs na prática','na prática',<>
+    <Columns columns={3}>
+      <Panel icon={Database} title="Acesso à informação">
+        <p><strong>Conhecimento desatualizado</strong><br/>O modelo pode refletir uma versão antiga.</p>
+        <p><strong>Dados privados</strong><br/>A aplicação precisa dar acesso às fontes internas.</p>
+      </Panel>
+      <Panel icon={PanelsTopLeft} title="Limites da chamada">
+        <p><strong>Contexto limitado</strong><br/>É preciso selecionar o que enviar.</p>
+        <p><strong>Custo</strong><br/>Mais tokens podem encarecer a chamada.</p>
+        <p><strong>Latência</strong><br/>Preparar o contexto e gerar a resposta levam tempo.</p>
+      </Panel>
+      <Panel icon={ShieldCheck} title="Confiança na resposta" tone="teal">
+        <p><strong>Alucinação</strong><br/>Uma resposta fluente pode trazer uma afirmação falsa.</p>
+        <p><strong>Rastreabilidade</strong><br/>A fonte permite verificar se a evidência sustenta a afirmação.</p>
       </Panel>
     </Columns>
-    <Note>Preserve as regras, condições e exceções que mudam a resposta.</Note>
-  </>,'Explique por que informação desnecessária, repetida ou conflitante pode atrapalhar apesar de caber na janela. A política de viagens é o trecho potencialmente relevante.'),
-  page('1.2.4','Equilíbrio entre custo, latência e qualidade','qualidade',<><Tradeoff/><Note>Reduzir custo ou tempo só faz sentido se a resposta continuar atendendo à tarefa.</Note></>,
-    'Apresente o gráfico como relação de compromisso entre objetivos. O site não fornece uma fórmula nem promete que métricas sempre crescem juntas.'),
-  page('1.3.1','Uma resposta plausível sem evidência','sem evidência',<>
-    <Quote>{question}</Quote>
-    <Columns>
-      <Panel icon={MessageSquare} title="Resposta hipotética, sem acesso à fonte" tone="warn"><p>Viagens internacionais precisam de aprovação do gestor e do departamento financeiro com antecedência mínima de <strong>15 dias</strong>.</p></Panel>
-      <Panel icon={FileQuestion} title="Por que parece convincente?"><Items items={[{icon:TextCursor,text:'Vocabulário corporativo'},{icon:ListChecks,text:'Processo razoável'},{icon:Fingerprint,text:'Detalhes específicos'},{icon:FileText,text:'Estrutura coerente'}]}/></Panel>
-    </Columns>
-    <Note>Exemplo fictício. A política ACME-RH-482 pode nem existir.</Note>
-  </>,'Use a resposta hipotética com as duas aprovações e 15 dias. Peça que a turma identifique o que precisaria consultar para verificar a resposta.','Alucinação: afirmação plausível sem suporte factual adequado.'),
-  page('1.3.1','O que a pergunta assume sobre a política?','assume sobre a política?',<>
-    <Quote>Segundo a política ACME-RH-482, qual é o prazo para…</Quote>
-    <Columns columns={3}>
-      <Panel icon={FileQuestion} title="Existência"><p>A política existe.</p></Panel>
-      <Panel icon={ListChecks} title="Regra"><p>A política possui uma regra para o caso.</p></Panel>
-      <Panel icon={Clock3} title="Prazo" tone="warn"><p>Existe algum prazo aplicável.</p></Panel>
-    </Columns>
-    <Note>Mesmo com evidência insuficiente, o modelo ainda pode completar o padrão.</Note>
-  </>,'Aponte as três suposições da própria pergunta. O modelo estima continuações condicionadas ao contexto.'),
-  page('1.3.1','Como o modelo pode alucinar','pode alucinar',<><Plausibility/><Note>Fluxo conceitual. A pergunta sobre informação suficiente representa a análise da evidência, e não um verificador embutido.</Note></>,
-    'Passe pelo fluxo do site. Sem evidência adequada, o modelo ainda precisa prever uma continuação. Padrões plausíveis podem produzir uma resposta convincente e sem sustentação.'),
-  page('1.3.1','Uma resposta fluente pode estar errada','pode estar errada',<>
-    <FluencyAndEvidence/>
-    <Note>Sistemas que dependem de factualidade precisam de controle, evidência e avaliação.</Note>
-  </>,'Feche a seção com o diagrama de comparação: fluência e confiança não garantem factualidade.'),
-  page('1.3.2','O modelo tem acesso ao contrato?','acesso ao contrato?',<>
-    <Quote>Qual o número do contrato assinado entre nossa empresa e o fornecedor XPTO em março?</Quote>
-    <Columns>
-      <Panel icon={ShieldAlert} title="Identificador inventado" tone="warn"><p><code>CT-2025-0318</code></p><p>O modelo não acessou o sistema de contratos.</p></Panel>
-      <Panel icon={MessageSquare} title="Resposta de insuficiência" tone="teal"><p>“Não tenho informações suficientes para determinar o número do contrato.”</p></Panel>
-    </Columns>
-  </>,'Use o identificador fictício original. O modelo nem sempre declara espontaneamente que lhe falta informação.'),
-  page('1.3.3','O trecho traz o valor do SLA?','valor do SLA?',<>
-    <Quote>Qual é o SLA do plano Enterprise?</Quote>
-    <Columns>
-      <Panel icon={FileText} title="Trecho fornecido"><p>Os clientes do plano Enterprise possuem SLA específico. Consulte o Anexo B para os valores aplicáveis.</p></Panel>
-      <Panel icon={FileQuestion} title="Evidência ausente" tone="warn"><p>O Anexo B está fora do contexto.</p><p>O trecho não sustenta um valor de SLA.</p></Panel>
-    </Columns>
-  </>,'Diferencie um documento presente de evidência suficiente. A afirmação baseada em um número seria uma extrapolação.'),
-  page('1.3.4','Qual plano Pro?','plano Pro?',<>
-    <Quote>Quanto custa o plano Pro?</Quote>
-    <Panel icon={CircleHelp} title="O que falta especificar?" tone="blue">
-      <div className="e-terms">{['Produto','Região','Moeda','Cobrança mensal ou anual','Período'].map(t=><span key={t}>{t}</span>)}</div>
-    </Panel>
-    <Note>Se a interpretação altera a resposta, esclareça a pergunta antes de assumir um significado.</Note>
-  </>,'Diferentes interpretações podem levar a respostas diferentes. Ambiguidade, por si só, não implica alucinação.'),
-  page('1.3.5','Qual documento prevalece?','documento prevalece?',<>
-    <Columns><Panel icon={FileText} title="Documento A"><p className="e-big-value">R$ 500</p></Panel>
-    <Panel icon={FileText} title="Documento B" tone="blue"><p className="e-big-value">R$ 800</p></Panel></Columns>
-    <Panel icon={History} title="O que resolve a divergência?"><div className="e-terms">{['Versão mais recente','Vigência','A quem se aplica','Possível revogação'].map(t=><span key={t}>{t}</span>)}</div></Panel>
-    <Note>Exemplo fictício. A comparação dos valores não estabelece qual documento prevalece.</Note>
-  </>,'Cheque metadados, versão, vigência e pessoas às quais a política se aplica. Documentos presentes não garantem correção.'),
-  page('1.3.6','Como o prompt orienta a resposta','orienta a resposta',<>
-    <Quote>Responda apenas com base no contexto. Se não houver informação suficiente, diga isso explicitamente. Não invente fatos.</Quote>
-    <PromptEvidence/>
-  </>,'Leia as três instruções e siga as duas relações do desenho. Melhorar o comportamento por prompting e buscar informação são responsabilidades diferentes.'),
-  page('1.3.7','De onde veio a afirmação?','veio a afirmação?',<>
-    <Quote>A empresa possui 90 dias para contestar a cobrança.</Quote>
-    <Columns>
-      <Panel icon={GitBranch} title="Possíveis origens"><Items items={[
-        {icon:BrainCircuit,text:'Parâmetros do modelo'},{icon:FileText,text:'Documento fornecido'},
-        {icon:FileQuestion,text:'Interpretação incorreta'},{icon:History,text:'Padrão semelhante aprendido'},
-        {icon:CircleHelp,text:'Suposição'},
-      ]}/></Panel>
-      <Panel icon={FileCheck2} title="Atribuição verificável" tone="teal"><p>Indique a fonte e a passagem que sustenta a afirmação.</p><p>Confira se a fonte existe e se a passagem de fato dá suporte à resposta.</p></Panel>
-    </Columns>
-  </>,'Use o exemplo dos 90 dias para perguntar qual origem pode ser conferida. A presença de uma citação não garante que ela sustente a afirmação.'),
-  page('1.3.7','Como verificar a evidência de uma resposta','verificar a evidência',<>
-    <Quote>“A resposta é X, com base nestas evidências.”</Quote>
-    <Flow steps={[{icon:MessageSquare,title:'Afirmação'},{icon:Files,title:'Fonte'},{icon:FileCheck2,title:'Passagem que sustenta a resposta',tone:'teal'}]}/>
-    <p className="e-secondary">Jurídico · financeiro · compliance · suporte técnico · políticas corporativas · pesquisa</p>
-  </>,'Conclua com os seis domínios citados na seção. Volte à pergunta “de onde veio a afirmação?” e indique que o Módulo 2 vai tratar do caminho do contexto à resposta.'),
+  </>,'Use a versão atual do serviço de pagamentos para mostrar por que a aplicação precisa de uma fonte interna e atualizada. Retome o equilíbrio da seção anterior. No exemplo de envio de 200 páginas ou três trechos, a seleção só vale se preservar o que sustenta a resposta. Feche com a afirmação “A empresa possui 90 dias para contestar a cobrança”. Peça a origem e pergunte se o trecho realmente sustenta o prazo.'),
 ];
 
-export const deck: CourseSlide[] = [...opening, ...moduleOne, ...module02, ...module03, ...module04, ...module05].map((slide,index)=>({...slide,id:index+1}));
+export const deck: CourseSlide[] = withSectionOpenings([...opening, ...moduleOne, ...module02, ...module03, ...module04, ...module05]).map((slide,index)=>({...slide,id:index+1}));

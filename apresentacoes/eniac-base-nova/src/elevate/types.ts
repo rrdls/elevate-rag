@@ -16,7 +16,7 @@ export type CourseSlide = {
   lead?: string;
   body: ReactNode;
   source?: string;
-  layout?: 'cover' | 'profile' | 'index' | 'opening';
+  layout?: 'cover' | 'profile' | 'index' | 'opening' | 'section-opening';
 };
 
 export type CoursePage = Omit<CourseSlide, 'id'>;

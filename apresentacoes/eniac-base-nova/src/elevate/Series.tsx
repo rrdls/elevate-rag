@@ -25,6 +25,38 @@ export function LessonIndex({lessons, mode='module'}: {lessons: readonly Lesson[
 
 const slug = (text: string) => text.normalize('NFD').replace(/\p{Diacritic}/gu,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 
+export function withSectionOpenings(pages: CoursePage[]) {
+  let lessons: readonly Lesson[] = [];
+  let moduleSource: string | undefined;
+  const opened = new Set<string>();
+  return pages.flatMap(page=>{
+    if (page.layout==='opening') {
+      lessons = page.lessons ?? [];
+      moduleSource = page.source;
+    }
+    const lesson = lessons.find(([number])=>number===page.lesson?.[0]);
+    if (!lesson || opened.has(lesson[0])) return [page];
+
+    const [number,title,description,Icon,sourceSlug] = lesson;
+    opened.add(number);
+    const opening: CoursePage = {
+      title,
+      module: page.module,
+      section: number,
+      lesson: [number,title],
+      layout: 'section-opening',
+      source: moduleSource && new URL(sourceSlug?.startsWith('/') ? sourceSlug : `#${sourceSlug ?? slug(number+' '+title)}`, moduleSource).href,
+      notes: description,
+      body: <div className="e-section-opening">
+        <p className="e-section-kicker"><Icon size={28} strokeWidth={1.7} aria-hidden/> Seção {number}</p>
+        <p className="e-section-title">{title}</p>
+        <p className="e-section-description">{description}</p>
+      </div>,
+    };
+    return [opening,page];
+  });
+}
+
 export function modulePages(number: number, lessons: readonly Lesson[], headings: Record<string,string>) {
   const base = `http://localhost:5173/gravacao/capitulo-${number}`;
   const title = seriesTitles[number-1];
