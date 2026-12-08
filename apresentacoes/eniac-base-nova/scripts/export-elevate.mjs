@@ -16,7 +16,7 @@ const expectedSections = {
   1: ['1.1','1.1.1','1.1.2','1.1.3','1.2','1.2.1','1.2.2','1.2.3','1.3'],
   2: ['2.1','2.1.1','2.1.2','2.1.3','2.2','2.2.1','2.2.2','2.2.3','2.2.4','2.2.5'],
   3: ['3.1', '3.2', '3.2.1', '3.2.2', '3.2.3', '3.2.4', '3.3', '3.3.1', '3.3.2', '3.3.3', '3.4', '3.4.1', '3.4.2', '3.4.3', '3.4.4', '3.5', '3.5.1', '3.5.2', '3.5.3', '3.5.4'],
-  4: ['4.1', '4.1.1', '4.1.2', '4.1.3', '4.1.4', '4.1.5', '4.2', '4.2.1', '4.2.2', '4.2.3', '4.2.4', '4.2.5', '4.2.6', '4.3', '4.3.1', '4.3.2', '4.3.3', '4.3.4', '4.4', '4.4.1', '4.4.2', '4.4.3', '4.4.4', '4.5', '4.5.1', '4.5.2', '4.5.3', '4.5.4'],
+  4: ['4.1', '4.1.1', '4.1.2', '4.1.3', '4.2', '4.2.1', '4.2.2', '4.2.3', '4.3', '4.3.1', '4.3.2', '4.3.3'],
   5: ['5.1', '5.1.1', '5.1.2', '5.1.3', '5.2', '5.2.1', '5.2.2', '5.2.3', '5.2.4', '5.3', '5.3.1', '5.3.2', '5.3.3', '5.3.4', '5.4', '5.4.1', '5.4.2', '5.4.3', '5.4.4', '5.5', '5.5.1', '5.5.2', '5.5.3', '5.6', '5.6.1', '5.6.2', '5.6.3', '5.6.4', '5.7', '5.7.1', '5.7.2', '5.7.3', '5.7.4'],
 };
 const viewport = { width: 1664, height: 1088 };
@@ -92,7 +92,7 @@ try {
   const chosen = module ? deck.filter(s=>s.module===module) : deck;
   const counts = Object.groupBy(deck, slide => slide.module);
   assert.deepEqual(Object.entries(counts).map(([number, slides])=>[Number(number), slides.length]),
-    [[1,17],[2,12],[3,21],[4,39],[5,47]]);
+    [[1,17],[2,12],[3,21],[4,15],[5,47]]);
   const lessonLabels = new Map(await page.locator('.e-lesson-index-module a strong').allTextContents()
     .then(labels=>labels.map(label=>label.match(/^(\d+\.\d+) (.+)$/).slice(1))));
   const openers = deck.filter(slide=>slide.layout==='section-opening');
@@ -214,18 +214,28 @@ try {
       if (name==='Semântica') assert.match(chunks.at(-1),/^Adiantamentos/);
     }
   }
-  if (deck.some(s=>s.section==='4.2.2')) {
-    const metrics=await go(deck.find(s=>s.section==='4.2.2').id);
-    const range=metrics.getByRole('slider',{name:'Magnitude de B'});
-    await range.focus();
-    await page.keyboard.press('Home');
-    assert.match(await metrics.locator('.e-window-lab').textContent(), /B = \[0,5; 0\]/);
-    assert.deepEqual(await metrics.locator('.e-window-lab dd').allTextContents(),['1','0,5','0,5']);
-    const fusion=await go(deck.find(s=>s.section==='4.4.3').id);
-    await fusion.getByRole('button',{name:'Só Dense'}).click();
-    assert.deepEqual(await fusion.locator('.e-live .e-ranking').last().locator('li').allTextContents(),['D3','D1','D4']);
+  const cosineSlide=deck.find(slide=>slide.title==='O cosseno compara a direção dos vetores');
+  if (cosineSlide) {
+    const cosine=await go(cosineSlide.id);
+    const range=cosine.getByRole('slider',{name:'Ângulo entre A e B'});
+    const result=cosine.locator('.e-angle-result');
+    await range.fill('60');
+    assert.deepEqual(await result.locator('dd').allTextContents(),['60°','0,5']);
+    for (const [degrees,label,value] of [['0°','Mesma direção','1'],['90°','Ortogonal','0'],['180°','Direções opostas','−1']]) {
+      await cosine.getByRole('button',{name:degrees,exact:true}).press('Enter');
+      assert.equal(await result.getByRole('heading',{name:label}).count(),1);
+      assert.deepEqual(await result.locator('dd').allTextContents(),[degrees,value]);
+    }
+
+    const fusion=await go(deck.find(s=>s.section==='4.3.2').id);
+    const combinedIds=()=>fusion.locator('.e-live .e-ranking').last().locator('li')
+      .evaluateAll(items=>items.map(item=>item.dataset.document));
+    await fusion.getByRole('button',{name:'Só semântica'}).click();
+    assert.deepEqual(await combinedIds(),['D2','D1']);
+    await fusion.getByRole('button',{name:'Só BM25'}).click();
+    assert.deepEqual(await combinedIds(),['D4','D1','D3']);
     await fusion.getByRole('button',{name:'Ambos'}).click();
-    assert.deepEqual(await fusion.locator('.e-live .e-ranking').last().locator('li').allTextContents(),['D1','D3','D2','D4']);
+    assert.deepEqual(await combinedIds(),['D1','D4','D2','D3']);
   }
   if (deck.some(s=>s.section==='5.3.3')) {
     const threshold=await go(deck.find(s=>s.section==='5.3.3').id);
@@ -248,6 +258,10 @@ try {
     const printable = print.locator(`[data-course-slide="${strategySlide.id}"]`);
     assert.deepEqual(await printable.locator('.e-chunk-comparison-print h3:visible').allTextContents(),
       ['Tamanho fixo','Recursiva','Estrutural','Semântica']);
+  }
+  if (chosen.includes(cosineSlide)) {
+    assert.deepEqual(await print.locator(`[data-course-slide="${cosineSlide.id}"] .e-paper h3:visible`).allTextContents(),
+      ['Mesma direção','Ortogonal','Direções opostas']);
   }
   if (chosen.some(s=>s.id===3)) {
     assert.deepEqual(await print.locator('.e-agenda-print .e-lesson-index a:visible').evaluateAll(links=>links.map(link=>link.hash)),

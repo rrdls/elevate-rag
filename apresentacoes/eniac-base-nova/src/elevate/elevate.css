@@ -197,6 +197,10 @@
 .e-segment button { padding: 10px 20px; color: #0F172A; background: #F8FAFC; border: 1px solid #CBD5E1; border-radius: 9px; font: 650 21px/1.2 var(--font-sans); cursor: pointer; }
 .e-segment button[aria-pressed="true"] { color: white; border-color: #0F766E; background: #0F766E; }
 .e-segment button:focus-visible { outline: 3px solid #0F766E; outline-offset: 3px; }
+.e-angle-controls { display: flex; gap: 28px; align-items: center; flex-wrap: wrap; }
+.e-angle-controls .e-segment { margin: 0; }
+.e-angle-result { margin-top: 16px; }
+.e-vpn-ranking { font-size: 24px; }
 
 .e-embedding-transform { display: grid; grid-template-columns: 1fr 43px 1fr 43px 1.18fr; gap: 11px; align-items: stretch; }
 .e-embedding-transform > svg { place-self: center; color: #475569; }
