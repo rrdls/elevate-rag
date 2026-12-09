@@ -2,6 +2,8 @@ import { ArrowUp, BookOpen, ChartNoAxesColumnIncreasing, Database, MessageSquare
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { createRoot } from 'react-dom/client';
 import Markdown from 'react-markdown';
+import remarkGfm from 'remark-gfm';
+import { ChatModelPicker } from './chat-model-picker';
 import { KnowledgeBase } from './knowledge';
 import { Modal } from './modal';
 import { OriginalDownload } from './original-download';
@@ -48,6 +50,7 @@ function App() {
   const [chatId, setChatId] = useState<string>(() => crypto.randomUUID());
   const [turns, setTurns] = useState<Turn[]>([]);
   const [mode, setMode] = useState<Mode>('hybrid');
+  const [chatModel, setChatModel] = useState('');
   const [filters, setFilters] = useState<SearchFilters>({});
   const [topKInput, setTopKInput] = useState(String(DEFAULT_TOP_K));
   const topK = Number(topKInput);
@@ -110,7 +113,7 @@ function App() {
     try {
       const turn = await api<Turn>('/chats/' + chatId + '/turns', {
         method: 'POST', headers: {'Content-Type':'application/json'},
-        body: JSON.stringify({question, mode: searchMode, top_k: rankingLimit, filters: searchFilters}),
+        body: JSON.stringify({question, mode: searchMode, top_k: rankingLimit, filters: searchFilters, model: chatModel || undefined}),
       });
       setTurns(history => [...history, turn]);
       void refresh();
@@ -161,8 +164,11 @@ function App() {
             <div className="question">{turn.question}</div>
             <div className="response">
               <div className="response-title"><span className="response-mark"/><strong>Elevate</strong><span className="tag">{labels[turn.mode]} · Top‑K {turn.top_k ?? DEFAULT_TOP_K}</span></div>
+              {turn.model && <p className="response-model" title="Modelo informado pelo OpenRouter">{turn.model}</p>}
               {turn.error ? <p className="feedback" role="alert">{turn.error} <button className="text-link" disabled={!!pending} onClick={() => void ask(turn.question, turn.mode, turn.top_k ?? DEFAULT_TOP_K, turn.filters)}>Tentar novamente</button></p>
-                : <div className="answer"><Markdown>{turn.answer}</Markdown></div>}
+                : <div className="answer"><Markdown remarkPlugins={[remarkGfm]} components={{
+                    table: ({children}) => <div className="answer-table"><table>{children}</table></div>,
+                  }}>{turn.answer}</Markdown></div>}
               <div className="response-actions">
                 {turn.retrieval?.context.filter(hit => turn.citations.includes(hit.id)).map(hit => <button className="secondary source" key={hit.id} onClick={() => setSource({hit, version: turn.retrieval?.version})}><BookOpen size={15}/>{sourceName(hit)}</button>)}
                 {turn.retrieval && <button className="secondary" onClick={() => setRankings(turn)}><ChartNoAxesColumnIncreasing size={16}/> Ver rankings</button>}
@@ -184,6 +190,7 @@ function App() {
           <div className="composer-controls">
             <div className="mode" role="group" aria-label="Modo de busca">{modes.map(value => <button key={value} type="button"
               onClick={() => setMode(value)} className={value === mode ? 'selected' : ''} aria-pressed={value === mode}>{labels[value]}</button>)}</div>
+            <ChatModelPicker value={chatModel} onChange={setChatModel}/>
             <div className="composer-send">
               <label className="top-k">
                 Top‑K

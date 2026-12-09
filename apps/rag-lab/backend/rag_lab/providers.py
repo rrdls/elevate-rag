@@ -1,5 +1,6 @@
 import asyncio
 import os
+from time import monotonic
 
 import httpx
 import tiktoken
@@ -8,6 +9,9 @@ from langchain_openrouter import ChatOpenRouter
 from pydantic import BaseModel
 
 from .config import CHAT_MODEL
+
+_catalog: dict[str, str] = {}
+_catalog_expires = 0.0
 
 
 class Reply(BaseModel):
@@ -36,11 +40,11 @@ def conversation_messages(turns):
     return [message for pair in reversed(pairs) for message in pair]
 
 
-async def rewrite_query(question, history):
+async def rewrite_query(question, history, model_id=CHAT_MODEL):
     if not history:
         return question
     try:
-        model = chat().with_structured_output(SearchQuery, method="json_schema", strict=True)
+        model = chat(model_id).with_structured_output(SearchQuery, method="json_schema", strict=True)
         async with asyncio.timeout(8):
             result = await model.ainvoke([
                 SystemMessage(content=(
@@ -64,6 +68,28 @@ def key():
     return value
 
 
+async def chat_models():
+    global _catalog, _catalog_expires
+    if monotonic() < _catalog_expires:
+        return _catalog, True
+    try:
+        async with httpx.AsyncClient(timeout=6) as client:
+            response = await client.get(
+                "https://openrouter.ai/api/v1/models/user", headers={"Authorization": f"Bearer {key()}"},
+            )
+            response.raise_for_status()
+        models = {item["id"]: item["name"] for item in response.json()["data"]
+                  if "structured_outputs" in item["supported_parameters"]
+                  and "text" in item["architecture"]["input_modalities"]
+                  and "text" in item["architecture"]["output_modalities"]}
+    except (httpx.HTTPError, RuntimeError, ValueError, KeyError, TypeError):
+        return _catalog or {CHAT_MODEL: CHAT_MODEL}, False
+    _catalog = {CHAT_MODEL: models.pop(CHAT_MODEL, CHAT_MODEL),
+                **dict(sorted(models.items(), key=lambda item: item[1].casefold()))}
+    _catalog_expires = monotonic() + 300
+    return _catalog, True
+
+
 def embeddings(texts, model):
     token = key()
     try:
@@ -81,9 +107,9 @@ def embeddings(texts, model):
         raise RuntimeError(f"OpenRouter embeddings respondeu HTTP {exc.response.status_code}.") from None
 
 
-def chat():
+def chat(model_id=CHAT_MODEL):
     return ChatOpenRouter(
-        model=CHAT_MODEL, api_key=key(), temperature=0, timeout=45_000,
+        model=model_id, api_key=key(), temperature=0, timeout=45_000,
         max_retries=0, max_tokens=1200, app_title="Elevate RAG Lab",
         openrouter_provider={"require_parameters": True},
     )

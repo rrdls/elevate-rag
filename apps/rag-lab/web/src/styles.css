@@ -48,14 +48,29 @@ main{min-width:0;display:flex;flex-direction:column;min-height:0}
 .response{min-width:0}
 .response-title{display:flex;align-items:center;gap:9px;font-size:13px}
 .response-mark{width:14px;height:4px}
+.response-model{margin:4px 0 0 23px;font-size:11px;color:var(--muted);overflow-wrap:anywhere}
 .answer{margin:12px 0;line-height:1.65;overflow-wrap:anywhere}
 .answer p+p{margin-top:10px}
 .answer pre{overflow:auto;padding:8px;background:#eef3f6}
+.answer-table{max-width:100%;overflow-x:auto;margin:12px 0;border:1px solid var(--line);border-radius:8px}
+.answer-table table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.45;overflow-wrap:normal}
+.answer-table th,.answer-table td{padding:8px 12px;text-align:left;vertical-align:top}
+.answer-table th{background:var(--tint);color:#075953}
+.answer-table td{border-top:1px solid var(--line)}
+.answer-table tr:nth-child(even){background:#f8fafc}
 .response-actions,.badges{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
 .source{text-align:left;max-width:100%;overflow-wrap:anywhere}
 .composer{width:min(760px,calc(100% - 48px));margin:0 auto 18px;border-radius:15px;border:1px solid var(--line);background:white;padding:10px 12px;box-shadow:0 8px 24px #0f172a0c}
 .composer textarea{width:100%;resize:vertical;max-height:28vh;min-height:57px;border:0;padding:9px 6px;background:transparent;color:var(--ink)}
 .composer-controls{display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap}
+.chat-model{display:flex;align-items:center;gap:5px;min-width:0;color:var(--muted);font-size:12px}
+.chat-model-trigger{min-width:0;max-width:clamp(140px,30vw,260px);padding:6px 8px}
+.chat-model-trigger span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.chat-model-trigger svg,.chat-model-options svg{flex:none}
+.chat-model-options{display:grid;gap:6px;max-height:min(380px,52dvh);overflow:auto;margin-top:10px;padding:4px}
+.chat-model-options button{justify-content:space-between;text-align:left;color:var(--ink)}
+.chat-model-options button[aria-pressed=true]{border-color:#5b9d93;background:var(--tint);color:#075953}
+.chat-model-options code{display:block;margin-top:3px;color:var(--muted)}
 .composer-send{display:flex;align-items:center;gap:8px;margin-left:auto}
 .top-k{display:flex;align-items:center;gap:5px;color:var(--muted);font-size:12px;white-space:nowrap}
 .top-k input{width:47px;height:30px;border:1px solid var(--line);border-radius:6px;background:var(--white);color:var(--ink);padding:4px 5px}

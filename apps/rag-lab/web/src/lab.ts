@@ -23,8 +23,10 @@ export type Retrieval = {
 export type Turn = {
   id: string; question: string; mode: Mode; query: string; answer: string;
   citations: string[]; sent?: string[]; retrieval: Retrieval | null; error: string | null; top_k?: number; filters?: SearchFilters;
+  model?: string;
 };
 export type Chat = {id: string; title: string};
+export type ChatModelCatalog = {default: string; current: boolean; models: {id: string; name: string}[]};
 
 export async function api<T>(path: string, init?: RequestInit): Promise<T> {
   const response = await fetch('/api' + path, init);
