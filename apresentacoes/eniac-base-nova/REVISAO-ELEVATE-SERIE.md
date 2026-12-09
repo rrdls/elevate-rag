@@ -38,34 +38,38 @@ A versão revisada tem 17 slides, incluindo as aberturas. As seções 1.2 e 1.3 
 
 ## Módulo 3 · Ingestão, Parsing e Chunking
 
-22 slides em 16:9, com 17 de conteúdo e cinco dedicados à abertura do módulo ou das seções. O diagrama da 3.1 abre o percurso e será retomado à medida que as etapas forem ensinadas. A versão compacta reaproveita as comparações de países e limites, OCR, limpeza da política, regra e exceção em chunking e o controle de overlap. O encerramento leva da prévia à publicação, manutenção e validação com as mesmas perguntas. [Arquitetura básica de ingestão](http://localhost:5173/capitulo-2#2-10-arquitetura-basica-de-ingestao) · [Percurso de gravação](http://localhost:5173/gravacao/capitulo-3)
+28 slides em 16:9, nas páginas 34 a 61 da série. A sequência vai da fonte ao registro publicado, usando a política fictícia de Home Office e retomando a política de viagens para demonstrar chunking. Os seis novos slides aprofundam layout, metadados, fronteiras semânticas, redundância, identidade e versionamento. O comparador continua interativo no navegador, com os quatro cortes em 2 × 2 no PDF. O controle de overlap e o destino do laboratório foram preservados. [Arquitetura básica de ingestão](http://localhost:5173/capitulo-2#2-10-arquitetura-basica-de-ingestao) · [Percurso de gravação](http://localhost:5173/gravacao/capitulo-3)
 
-| Tela | Seção | Slide |
+| Tela | Seção | Conferência visual e didática |
 | --- | --- | --- |
-| 01 | Abertura | Ingestão, Parsing e Chunking |
-| 02 | 3.1 | Pipeline de ingestão |
-| 03 | 3.2 | Acesso, parsing e limpeza |
-| 04 | 3.2.1 | Fontes e identidade do documento |
-| 05 | 3.2.2 | Ordem de leitura e tabelas |
-| 06 | 3.2.3 | PDF textual e PDF digitalizado |
-| 07 | 3.2.4 | Limpeza e normalização |
-| 08 | 3.3 | Estrutura e metadados |
-| 09 | 3.3.1 | A hierarquia dá contexto ao trecho |
-| 10 | 3.3.2 | Metadados para localizar e filtrar |
-| 11 | 3.3.3 | Do resultado à fonte |
-| 12 | 3.4 | Chunking · abertura da seção |
-| 13 | 3.4 | Por que criar chunks? · definição, sete motivos técnicos, trade-off e objetivo |
-| 14 | 3.4.1 | Tamanho e fronteiras do chunk |
-| 15 | 3.4.2 | Estratégias de corte · comparador no visualizador e quatro cortes no PDF |
-| 16 | 3.4.3 | Overlap entre chunks · texto de cada chunk com palavras repetidas em âmbar |
-| 17 | 3.4.4 | Unidades por tipo de conteúdo |
-| 18 | 3.5 | Indexação e manutenção |
-| 19 | 3.5.1 | Da prévia à publicação |
-| 20 | 3.5.2 | Índice lexical e índice vetorial |
-| 21 | 3.5.3 | Atualização, exclusão e repetição |
-| 22 | 3.5.4 | Valide com as mesmas perguntas |
-
-Após a abertura da seção, “Por que criar chunks?” reúne os sete motivos técnicos em uma tela. As notas distinguem o limite de entrada do embedding do orçamento da geração e atribuem o volume do prompt à seleção de passagens. [Material da gravação](http://localhost:5173/gravacao/capitulo-3#3-5-chunking-tamanho-fronteiras-e-overlap/3-5-1-por-que-dividir-documentos) · [Limites e representação dos trechos](https://learn.microsoft.com/en-us/azure/search/vector-search-how-to-chunk-documents) · [Lost in the Middle](https://aclanthology.org/2024.tacl-1.9/) · [Cobrança por tokens de entrada](https://help.openai.com/en/articles/4936856-understanding-and-counting-tokens) · [RAGTruth](https://aclanthology.org/2024.acl-long.585/)
+| 01 | Abertura | Índice das cinco seções com destinos atualizados |
+| 02 | 3.1 | Diagrama em duas faixas preservado e seis artefatos da política de Home Office |
+| 03 | 3.2 | Divisor e descrição de acesso, interpretação e preparação |
+| 04 | 3.2.1 | Fontes, identidade estável na renomeação e loading incremental |
+| 05 | 3.2.2 | País, moeda e valor na comparação da tabela original |
+| 06 | 3.2.3 | PDF textual, PDF digitalizado e erro ilustrativo de OCR |
+| 07 | 3.2.4 | Ordem das duas colunas, tabela e saída estruturada |
+| 08 | 3.2.5 | Política de viagens antes e depois, metadados preservados e efeito da negação |
+| 09 | 3.3 | Divisor de estrutura e metadados |
+| 10 | 3.3.1 | Caminho de hospedagem e comparação entre trecho isolado e contextualizado |
+| 11 | 3.3.2 | JSON da política e finalidades de campos de metadados |
+| 12 | 3.3.3 | Três chunks com atributos herdados e filtro que deixa D2 elegível |
+| 13 | 3.3.4 | ID, página e seção; resposta preserva elegibilidade, teto e periodicidade |
+| 14 | 3.4 | Divisor de chunking |
+| 15 | 3.4 | Sete motivações, diluição semântica e equilíbrio de granularidade |
+| 16 | 3.4.1 | Regra de R$ 5.000, pergunta de R$ 10.000 e efeito da exceção |
+| 17 | 3.4.2 | Quatro estratégias sobre o mesmo corpus de 37 palavras |
+| 18 | 3.4.3 | Cinco scores hipotéticos, limiar de 0,60 e três grupos de sentenças |
+| 19 | 3.4.4 | Limites 1–16, 13–28 e 25–37 no exemplo, com palavras repetidas em âmbar |
+| 20 | 3.4.5 | 4 ÷ 16 = 25% de overlap e 8 ÷ 37 ≈ 21,6% de volume adicional |
+| 21 | 3.4.6 | Linha com moeda e cabeçalhos, função completa e FAQ com periodicidade |
+| 22 | 3.5 | Divisor de indexação e manutenção |
+| 23 | 3.5.1 | Dois canais de representação e indexação antes da atividade |
+| 24 | 3.5.2 | Botão original da prévia e checklist de inspeção |
+| 25 | 3.5.3 | Cinco identificadores, três execuções e comparação de repetição idempotente |
+| 26 | 3.5.4 | Atualização de R$ 800 para R$ 1.200 e tratamento dos chunks C4 e C5 |
+| 27 | 3.5.5 | V1 ativa durante a construção de V2, troca após validação e rollback |
+| 28 | 3.5.6 | Artefatos e evidências avaliados em uma comparação controlada e hipotética |
 
 ## Módulo 4 · Embeddings, representação e mecanismos de busca
 

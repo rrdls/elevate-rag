@@ -15,7 +15,7 @@ const screenshotDir = process.env.ELEVATE_SCREENSHOTS;
 const expectedSections = {
   1: ['1.1','1.1.1','1.1.2','1.1.3','1.2','1.2.1','1.2.2','1.2.3','1.3'],
   2: ['2.1','2.1.1','2.1.2','2.1.3','2.1.4','2.1.5','2.1.6','2.2','2.2.1','2.2.2','2.2.3','2.2.4','2.2.5','2.2.6','2.2.7'],
-  3: ['3.1', '3.2', '3.2.1', '3.2.2', '3.2.3', '3.2.4', '3.3', '3.3.1', '3.3.2', '3.3.3', '3.4', '3.4.1', '3.4.2', '3.4.3', '3.4.4', '3.5', '3.5.1', '3.5.2', '3.5.3', '3.5.4'],
+  3: ['3.1', '3.2', '3.2.1', '3.2.2', '3.2.3', '3.2.4', '3.2.5', '3.3', '3.3.1', '3.3.2', '3.3.3', '3.3.4', '3.4', '3.4.1', '3.4.2', '3.4.3', '3.4.4', '3.4.5', '3.4.6', '3.5', '3.5.1', '3.5.2', '3.5.3', '3.5.4', '3.5.5', '3.5.6'],
   4: ['4.1', '4.1.1', '4.1.2', '4.1.3', '4.2', '4.2.1', '4.2.2', '4.2.3', '4.3', '4.3.1', '4.3.2', '4.3.3'],
   5: ['5.1', '5.2', '5.2.1', '5.2.2', '5.2.3', '5.3', '5.3.1', '5.3.2', '5.3.3', '5.3.4', '5.4', '5.4.1', '5.4.2', '5.4.3', '5.5', '5.5.1', '5.5.2', '5.5.3'],
   6: ['6.1','6.2','6.2.1','6.2.2','6.2.3','6.3','6.3.1','6.3.2','6.4','6.4.1','6.4.2','6.4.3','6.5','6.5.1','6.5.2'],
@@ -94,7 +94,7 @@ try {
   const chosen = module ? deck.filter(s=>s.module===module) : deck;
   const counts = Object.groupBy(deck, slide => slide.module);
   assert.deepEqual(Object.entries(counts).map(([number, slides])=>[Number(number), slides.length]),
-    [[1,17],[2,16],[3,22],[4,21],[5,27],[6,16],[7,15]]);
+    [[1,17],[2,16],[3,28],[4,21],[5,27],[6,16],[7,15]]);
   const lessonLabels = new Map(await page.locator('.e-lesson-index-module a strong').allTextContents()
     .then(labels=>labels.map(label=>label.match(/^(\d+\.\d+) (.+)$/).slice(1))));
   const openers = deck.filter(slide=>slide.layout==='section-opening');
@@ -125,6 +125,16 @@ try {
     'Os dois grandes fluxos de um sistema RAG','Dois fluxos de um sistema RAG','Ingestão: preparar e publicar conhecimento',
     'Fonte, Knowledge Store e índice','Preparar é diferente de consultar','Consulta: dos candidatos ao contexto final',
     'Localize a falha por etapa','Arquitetura consolidada do RAG',
+  ]);
+  assert.deepEqual(counts[3].map(slide=>slide.title),[
+    'Ingestão, Parsing e Chunking','Pipeline de ingestão','Acesso, parsing e limpeza',
+    'Fontes, loading e identidade do documento','Parsing: ordem de leitura e tabelas','PDF textual e PDF digitalizado',
+    'Análise de layout e representação do documento','Limpeza e normalização','Estrutura e metadados',
+    'A hierarquia dá contexto ao trecho','Metadados para localizar e filtrar','Metadados: herança e filtragem','Do resultado à fonte',
+    'Chunking','Por que criar chunks?','Tamanho e fronteiras do chunk','Estratégias de corte',
+    'Como funciona o chunking semântico?','Overlap entre chunks','Overlap: preservação de contexto versus redundância',
+    'Unidades por tipo de conteúdo','Indexação e manutenção','Índice lexical e índice vetorial','Da prévia à publicação',
+    'Identidade, hash e idempotência','Atualização, exclusão e repetição','Reindexação e versionamento','Valide com as mesmas perguntas',
   ]);
   assert.deepEqual(counts[5].map(slide=>slide.title),[
     'Retrieval e Estratégias de Recuperação','Pipeline de recuperação','Similaridade não garante relevância',
@@ -206,6 +216,9 @@ try {
   const ingestionDemo = await go(deck.find(s=>s.title==='Preparar é diferente de consultar').id);
   assert.equal(await ingestionDemo.getByRole('link',{name:'Abrir laboratório'}).getAttribute('href'),
     'http://localhost:5173/laboratorio#ingestao');
+  const publishingDemo = await go(deck.find(s=>s.title==='Da prévia à publicação').id);
+  assert.equal(await publishingDemo.getByRole('link',{name:'Abrir laboratório'}).getAttribute('href'),
+    'http://localhost:5173/laboratorio#ingestao');
   const token = await go(deck.find(s=>s.title==='Gere uma resposta token a token').id);
   for (let i=0;i<7;i++) await token.getByRole('button',{name:'Gerar próximo token'}).click();
   assert.match(await token.locator('.e-transcript').textContent(), /A capital do Brasil é Brasília\./);
@@ -223,8 +236,8 @@ try {
     await opening.locator(`.e-lesson-index a[href="#secao=${firstSection}"]`).click();
     await page.locator(`.current [data-section="${firstSection}"]`).waitFor();
   }
-  if (deck.some(s=>s.section==='3.4.3')) {
-    const overlap=await go(deck.find(s=>s.section==='3.4.3').id);
+  if (deck.some(s=>s.title==='Overlap entre chunks')) {
+    const overlap=await go(deck.find(s=>s.title==='Overlap entre chunks').id);
     const range=overlap.getByRole('slider',{name:'Overlap em palavras'});
     const chunks=overlap.locator('.e-live .e-overlap-chunks li');
     assert.match(await chunks.nth(1).textContent(), /13–28/);
