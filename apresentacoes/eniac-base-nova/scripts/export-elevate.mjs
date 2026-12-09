@@ -94,7 +94,7 @@ try {
   const chosen = module ? deck.filter(s=>s.module===module) : deck;
   const counts = Object.groupBy(deck, slide => slide.module);
   assert.deepEqual(Object.entries(counts).map(([number, slides])=>[Number(number), slides.length]),
-    [[1,17],[2,12],[3,22],[4,21],[5,19],[6,16],[7,15]]);
+    [[1,17],[2,12],[3,22],[4,21],[5,27],[6,16],[7,15]]);
   const lessonLabels = new Map(await page.locator('.e-lesson-index-module a strong').allTextContents()
     .then(labels=>labels.map(label=>label.match(/^(\d+\.\d+) (.+)$/).slice(1))));
   const openers = deck.filter(slide=>slide.layout==='section-opening');
@@ -117,7 +117,18 @@ try {
     'Busca híbrida','Busca híbrida: uma consulta, dois sinais','Como combinar scores de mecanismos diferentes?',
     'RRF: fusão pelas posições dos rankings','Qual resultado atende à consulta?',
   ]);
-  assert.deepEqual(deck.filter(slide=>slide.section==='5.1').map(slide=>slide.title),['Pipeline de recuperação']);
+  assert.deepEqual(deck.filter(slide=>slide.section==='5.1').map(slide=>slide.title),['Pipeline de recuperação','Similaridade não garante relevância']);
+  assert.deepEqual(counts[5].map(slide=>slide.title),[
+    'Retrieval e Estratégias de Recuperação','Pipeline de recuperação','Similaridade não garante relevância',
+    'Consulta e filtros','Da pergunta à consulta executada','Filtros: aplicabilidade, vigência e autorização',
+    'Filtros obrigatórios e preferências de ranking','Pre-filtering versus Post-filtering',
+    'Candidatos, scores e reranking','Da coleção ao pool de candidatos','Busca exata e busca aproximada',
+    'Índices aproximados: HNSW e IVF','O que o score mede','Top-K e Score Threshold','Bi-Encoder versus Cross-Encoder',
+    'Reranking muda a ordem do pool','Seleção de contexto','Seleção de evidências complementares',
+    'MMR: relevância versus diversidade','Seleção dentro do orçamento','Quando a evidência é suficiente?',
+    'Rastreio e avaliação','Observabilidade em sistemas RAG','Onde a evidência se perdeu?',
+    'Encontre a perda no trace','Latência e custo por etapa','Baseline: compare uma mudança por vez',
+  ]);
   for (const opener of openers) {
     const first = deck.find(slide=>slide.section?.split('.').slice(0,2).join('.')===opener.section);
     const following = deck[opener.id];
@@ -271,6 +282,8 @@ try {
     const chart=slide.locator('.e-live .e-top-k-chart');
     const limitDocument=chart.locator('[data-document="D82"]');
     assert.match(await chart.textContent(), /3 de 5 candidatos retornados/);
+    assert.deepEqual(await slide.locator('.e-live .e-m5-cut-results p').allTextContents(),
+      ['Top-3 · D17 · D51 · D82','Threshold ≥ 0,85 · D17 · D51','Ambos os cortes · D17 · D51']);
     assert.match(await limitDocument.textContent(), /Retornado/);
 
     await topK.fill('2');

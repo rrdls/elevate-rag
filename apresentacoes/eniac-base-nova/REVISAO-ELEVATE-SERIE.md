@@ -99,29 +99,40 @@ Os três diagramas geométricos de cosseno, o mapa 2D e a transformação texto-
 
 ## Módulo 5 · Retrieval e Estratégias de Recuperação
 
-19 slides em 16:9, com 14 de conteúdo. O caso da cadeira ergonômica no Brasil percorre consulta, filtros, cortes, reordenação e contexto. O comparador mostra como Top-K altera os candidatos retornados. O diagrama de reranking acompanha os mesmos IDs antes e depois. O exercício de rastreio no laboratório fecha o caso e prepara a comparação controlada de configurações. [Percurso do Módulo 5](http://localhost:5173/gravacao/capitulo-5)
+27 slides em 16:9. A sequência parte da distinção entre similaridade e relevância, atravessa elegibilidade, busca e refinamento, e termina com seleção, diagnóstico e avaliação. A seção 5.1 abre direto no pipeline. As seções 5.2 a 5.5 mantêm seus divisores. Os oito acréscimos fundamentam relevância, filtros obrigatórios, pool, índices aproximados, encoders, MMR, observabilidade e diagnóstico. [Percurso do Módulo 5](http://localhost:5173/gravacao/capitulo-5)
 
 | Tela | Seção | Slide |
 | --- | --- | --- |
 | 01 | Abertura | Retrieval e Estratégias de Recuperação |
 | 02 | 5.1 | Pipeline de recuperação |
-| 03 | 5.2 | Consulta e filtros |
-| 04 | 5.2.1 | Da pergunta à consulta executada |
-| 05 | 5.2.2 | Aplicabilidade, vigência e acesso |
-| 06 | 5.2.3 | Filtro antes ou depois da busca |
-| 07 | 5.3 | Candidatos, scores e reranking |
-| 08 | 5.3.1 | Busca exata e busca aproximada |
-| 09 | 5.3.2 | O que o score mede |
-| 10 | 5.3.3 | Top-K limita quantos candidatos retornam |
-| 11 | 5.3.4 | Reranking muda a ordem do pool |
-| 12 | 5.4 | Seleção de contexto |
-| 13 | 5.4.1 | Selecione evidências complementares |
-| 14 | 5.4.2 | Seleção dentro do orçamento |
-| 15 | 5.4.3 | Quando a evidência é suficiente? |
-| 16 | 5.5 | Rastreio e avaliação |
-| 17 | 5.5.1 | Encontre a perda no trace |
-| 18 | 5.5.2 | Latência e custo por etapa |
-| 19 | 5.5.3 | Compare uma mudança por vez |
+| 03 | 5.1 | Similaridade não garante relevância |
+| 04 | 5.2 | Consulta e filtros |
+| 05 | 5.2.1 | Da pergunta à consulta executada |
+| 06 | 5.2.2 | Filtros: aplicabilidade, vigência e autorização |
+| 07 | 5.2.2 | Filtros obrigatórios e preferências de ranking |
+| 08 | 5.2.3 | Pre-filtering versus Post-filtering |
+| 09 | 5.3 | Candidatos, scores e reranking |
+| 10 | 5.3.1 | Da coleção ao pool de candidatos |
+| 11 | 5.3.1 | Busca exata e busca aproximada |
+| 12 | 5.3.1 | Índices aproximados: HNSW e IVF |
+| 13 | 5.3.2 | O que o score mede |
+| 14 | 5.3.3 | Top-K e Score Threshold |
+| 15 | 5.3.4 | Bi-Encoder versus Cross-Encoder |
+| 16 | 5.3.4 | Reranking muda a ordem do pool |
+| 17 | 5.4 | Seleção de contexto |
+| 18 | 5.4.1 | Seleção de evidências complementares |
+| 19 | 5.4.1 | MMR: relevância versus diversidade |
+| 20 | 5.4.2 | Seleção dentro do orçamento |
+| 21 | 5.4.3 | Quando a evidência é suficiente? |
+| 22 | 5.5 | Rastreio e avaliação |
+| 23 | 5.5.1 | Observabilidade em sistemas RAG |
+| 24 | 5.5.1 | Onde a evidência se perdeu? |
+| 25 | 5.5.1 | Encontre a perda no trace |
+| 26 | 5.5.2 | Latência e custo por etapa |
+| 27 | 5.5.3 | Baseline: compare uma mudança por vez |
+
+O corte de score é um exemplo fixo de cosseno em 0,85. O controle existente de Top-K continua interativo. Os diagramas de HNSW e IVF são esquemas conceituais. Os valores de MMR são independentes dos scores do pool. Os tempos e resultados do baseline são hipotéticos. [HNSW](https://arxiv.org/abs/1603.09320) · [Índices Faiss](https://github.com/facebookresearch/faiss/wiki/Faiss-indexes) · [Retrieve & Re-Rank](https://sbert.net/examples/sentence_transformer/applications/retrieve_rerank/README.html) · [MMR](https://aclanthology.org/X98-1025/) · [Traces e spans](https://opentelemetry.io/docs/concepts/signals/traces/) · [Lost in the Middle](https://aclanthology.org/2024.tacl-1.9/)
+
 
 ## Módulos complementares
 
