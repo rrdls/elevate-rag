@@ -1,21 +1,43 @@
 # Elevate · revisão visual da série
 
-## Módulo 1 · Janela de contexto e limitações de LLMs
+## Módulo 1 · Fundamentos de LLMs
 
-A versão revisada tem 17 slides, incluindo as aberturas. As seções 1.2 e 1.3 usam a versão regular do capítulo na plataforma. [Janela de contexto](http://localhost:5173/capitulo-1#1-3-janela-de-contexto) · [Principais limitações de LLMs](http://localhost:5173/capitulo-1#1-6-principais-limitacoes-de-llms)
+O PDF do módulo tem 28 páginas, contando as três aberturas da série. O módulo começa na página 4. O material de estudo fornecido pelo instrutor orientou a sequência em três seções. O laboratório de tokens foi preservado e o orçamento de contexto está em formato estático. Derivações completas, código Python e quiz continuam no material de estudo. As notas do apresentador dão apoio aos aprofundamentos. [Transformer](https://arxiv.org/abs/1706.03762) · [Lost in the Middle](https://aclanthology.org/2024.tacl-1.9/)
 
-| Tela | Conteúdo | Conferência visual e de conteúdo |
+| Tela | Conteúdo | Conferência visual e didática |
 | --- | --- | --- |
-| 12 | Abertura da janela de contexto | Hierarquia de seção e descrição no índice |
-| 13 | Definição e componentes da janela | Oito fontes de contexto, ícones alinhados e limite de resposta explicado |
-| 14 | Histórico e memória | Setas entre os três estados, cartões alinhados e pesos diferenciados do contexto |
-| 15 | Custo, latência e qualidade | Ícones e textos nos três pilares, conectores e título explícito |
-| 16 | Abertura das limitações | Hierarquia de seção e descrição no índice |
-| 17 | Sete limitações em três blocos | Sete nomes legíveis, definição de data cutoff no bloco de conhecimento desatualizado e exemplo dos 90 dias nas notas |
+| 01 | Capa | Título e identificação da turma preservados |
+| 02 | Perfil | Imagem, dados e link preservados |
+| 03 | Percurso | Links e expansão das seções |
+| 04 | Fundamentos de LLMs | Abertura e os três destinos do módulo |
+| 05 | Divisor 1.1 | Transição para a geração de linguagem |
+| 06 | O que é um LLM | Exemplo de continuação, PLN, ambiguidade e padrões |
+| 07 | Dados, parâmetros e computação | Pesos e hiperparâmetros comparados com exemplo resolvido |
+| 08 | Treinamento e inferência | Duas faixas do diagrama e diferença entre pesos ajustados e fixos |
+| 09 | Aprendizado da continuação | Prefixos, alvos, perda e etapas de treinamento |
+| 10 | Tokens | Cartões com espaços preservados e correspondência entre palavras e tokens |
+| 11 | Do token ao vetor | Token, ID, vetor e função distinta da busca |
+| 12 | Transformer e atenção | Máscara causal, legenda e papéis de Q, K e V |
+| 13 | Previsão do próximo token | Barras somam 100% e distinguem probabilidade e correção |
+| 14 | Logits e softmax | Fórmula fracionária e probabilidades dos quatro logits |
+| 15 | Escolha do token | Greedy, sampling e efeito de T sobre uma distribuição fixa |
+| 16 | Top-K e Top-P | Conjuntos mantidos, massa original e probabilidades renormalizadas |
+| 17 | Geração autorregressiva | Seta de retorno e critérios de parada |
+| 18 | Laboratório de tokens | Sequência predefinida de sete passos, estado final e reinício |
+| 19 | Prefill, decode e KV Cache | Ordem das fases e uso de memória |
+| 20 | Divisor 1.2 | Transição para o limite da chamada |
+| 21 | O que entra na janela | Oito fontes de contexto e definição dos termos |
+| 22 | Orçamento de tokens | Segmentos proporcionais e contas de entrada e evidências |
+| 23 | Histórico disponível | Três estados da seleção, exemplo de prazo e estratégias |
+| 24 | Custo, latência e qualidade | Diagrama original e números hipotéticos com unidades |
+| 25 | Suficiência e ruído | Três versões do contexto e Lost in the Middle |
+| 26 | Divisor 1.3 | Transição para as limitações |
+| 27 | Sete limitações | Três categorias, data cutoff explícito e exemplo datado |
+| 28 | Motivação para RAG | Sete contribuições possíveis e política fictícia comum ao módulo 2 |
 
 ## Módulo 2 · Arquitetura RAG
 
-16 slides em 16:9 nas páginas 18 a 33 da série. A política fictícia RH-OFFBOARDING-04 mantém o prazo de cinco dias úteis após o encerramento do vínculo. As notas do apresentador acompanham a progressão do módulo. [Conceito de RAG](http://localhost:5173/capitulo-2#2-7-o-conceito-de-retrieval-augmented-generation) · [Os dois grandes fluxos de um sistema RAG](http://localhost:5173/capitulo-2#2-9-os-dois-grandes-fluxos-de-um-sistema-rag)
+16 slides em 16:9 nas páginas 29 a 44 da série. A política fictícia RH-OFFBOARDING-04 mantém o prazo de cinco dias úteis após o encerramento do vínculo. As notas do apresentador acompanham a progressão do módulo. [Conceito de RAG](http://localhost:5173/capitulo-2#2-7-o-conceito-de-retrieval-augmented-generation) · [Os dois grandes fluxos de um sistema RAG](http://localhost:5173/capitulo-2#2-9-os-dois-grandes-fluxos-de-um-sistema-rag)
 
 | Tela | Seção | Conferência visual e didática |
 | --- | --- | --- |

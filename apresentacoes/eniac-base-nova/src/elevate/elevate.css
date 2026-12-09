@@ -477,3 +477,54 @@ dl.e-postings > div { grid-template-columns: 245px 1fr; }
 .e-slide[data-section="2.2.5"] .e-body { gap: 10px; }
 .e-slide[data-section="2.2.5"] .slide-title { margin-bottom: 20px; }
 .e-slide[data-section="2.2.5"] .e-note { padding-block: 9px; }
+
+/* Fundamentos de LLMs */
+.e-slide[data-module="1"][data-section] .e-body { gap: 17px; }
+.e-slide[data-module="1"][data-section] .e-panel { padding: 18px 22px; font-size: 26px; }
+.e-slide[data-module="1"][data-section] .e-panel h3 { margin-bottom: 12px; }
+.e-slide[data-module="1"][data-section] .e-matrix :is(th,td) { padding: 9px 15px; }
+.e-slide[data-module="1"][data-section] .e-note { font-size: 24px; }
+.e-m1-learning { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); align-items: stretch; gap: 24px; }
+.e-m1-equation, .e-m1-variants {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 18px;
+  padding: 15px 20px;
+  align-items: center;
+  background: var(--tint);
+  border-radius: 12px;
+  font-size: 24px;
+}
+.e-m1-equation code { font-size: 25px; }
+.e-slide[data-section="1.1.4"] .e-m1-variants { grid-template-columns: repeat(3,minmax(0,1fr)); }
+.e-m1-causal .e-matrix th { min-width: 0; }
+.e-m1-causal .e-matrix :is(td,thead th) { text-align: center; }
+.e-slide[data-section="1.1.4"] .e-m1-causal .e-matrix td { padding: 3px 8px; }
+.e-m1-causal .e-matrix td span {
+  display: block;
+  padding: 5px 12px;
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--muted);
+}
+.e-m1-causal .e-matrix td .allowed { color: var(--teal); background: white; font-weight: 700; }
+.e-m1-formula { display: flex; align-items: center; gap: 16px; padding-block: 12px; font: 670 30px var(--font-mono); }
+.e-m1-fraction { display: grid; text-align: center; }
+.e-m1-fraction > span { padding: 2px 8px; }
+.e-m1-fraction > span:first-child { border-bottom: 2px solid currentColor; }
+.e-m1-budget { padding: 22px 20px; border: 2px solid var(--line); border-radius: 16px; background: var(--surface); }
+.e-m1-budget-bar { display: flex; height: 55px; overflow: hidden; border-radius: 9px; gap: 3px; }
+.e-m1-budget-bar span { background: #c4d5e3; }
+.e-m1-budget-bar span:nth-child(2) { background: #527baa; }
+.e-m1-budget-bar span:nth-child(3) { background: #0f172a; }
+.e-m1-budget-bar span:nth-child(4) { background: var(--teal); }
+.e-m1-budget-bar span:nth-child(5) { background: #e8b987; }
+.e-m1-budget dl { display: grid; grid-template-columns: repeat(5,1fr); gap: 14px; margin-top: 16px; }
+.e-m1-budget dl > div { border-top: 4px solid #c4d5e3; padding-top: 6px; font-size: 23px; }
+.e-m1-budget dl > div:nth-child(2) { border-color: #527baa; }
+.e-m1-budget dl > div:nth-child(3) { border-color: #0f172a; }
+.e-m1-budget dl > div:nth-child(4) { border-color: var(--teal); color: var(--teal); }
+.e-m1-budget dl > div:nth-child(5) { border-color: #e8b987; }
+.e-m1-budget dd { font-weight: 690; }
+.e-slide[data-section="1.2.4"] .e-diagram { width: 80%; align-self: center; }
+.e-slide[data-section="1.3"] .e-matrix :is(th,td) { padding-block: 8px; }
