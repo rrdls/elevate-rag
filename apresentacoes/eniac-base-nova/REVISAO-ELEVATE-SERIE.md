@@ -34,7 +34,7 @@ A versão revisada tem 17 slides, incluindo as aberturas. As seções 1.2 e 1.3 
 
 ## Módulo 3 · Ingestão, Parsing e Chunking
 
-21 slides em 16:9, com 17 de conteúdo e quatro dedicados à abertura do módulo ou das seções. O diagrama da 3.1 abre o percurso e será retomado à medida que as etapas forem ensinadas. A versão compacta reaproveita as comparações de países e limites, OCR, limpeza da política, regra e exceção em chunking e o controle de overlap. O encerramento leva da prévia à publicação, manutenção e validação com as mesmas perguntas. [Arquitetura básica de ingestão](http://localhost:5173/capitulo-2#2-10-arquitetura-basica-de-ingestao) · [Percurso de gravação](http://localhost:5173/gravacao/capitulo-3)
+22 slides em 16:9, com 17 de conteúdo e cinco dedicados à abertura do módulo ou das seções. O diagrama da 3.1 abre o percurso e será retomado à medida que as etapas forem ensinadas. A versão compacta reaproveita as comparações de países e limites, OCR, limpeza da política, regra e exceção em chunking e o controle de overlap. O encerramento leva da prévia à publicação, manutenção e validação com as mesmas perguntas. [Arquitetura básica de ingestão](http://localhost:5173/capitulo-2#2-10-arquitetura-basica-de-ingestao) · [Percurso de gravação](http://localhost:5173/gravacao/capitulo-3)
 
 | Tela | Seção | Slide |
 | --- | --- | --- |
@@ -49,18 +49,19 @@ A versão revisada tem 17 slides, incluindo as aberturas. As seções 1.2 e 1.3 
 | 09 | 3.3.1 | A hierarquia dá contexto ao trecho |
 | 10 | 3.3.2 | Metadados para localizar e filtrar |
 | 11 | 3.3.3 | Do resultado à fonte |
-| 12 | 3.4 | Por que criar chunks? · definição, sete motivos técnicos, trade-off e objetivo |
-| 13 | 3.4.1 | Tamanho e fronteiras do chunk |
-| 14 | 3.4.2 | Estratégias de corte · comparador no visualizador e quatro cortes no PDF |
-| 15 | 3.4.3 | Overlap entre chunks · texto de cada chunk com palavras repetidas em âmbar |
-| 16 | 3.4.4 | Unidades por tipo de conteúdo |
-| 17 | 3.5 | Indexação e manutenção |
-| 18 | 3.5.1 | Da prévia à publicação |
-| 19 | 3.5.2 | Índice lexical e índice vetorial |
-| 20 | 3.5.3 | Atualização, exclusão e repetição |
-| 21 | 3.5.4 | Valide com as mesmas perguntas |
+| 12 | 3.4 | Chunking · abertura da seção |
+| 13 | 3.4 | Por que criar chunks? · definição, sete motivos técnicos, trade-off e objetivo |
+| 14 | 3.4.1 | Tamanho e fronteiras do chunk |
+| 15 | 3.4.2 | Estratégias de corte · comparador no visualizador e quatro cortes no PDF |
+| 16 | 3.4.3 | Overlap entre chunks · texto de cada chunk com palavras repetidas em âmbar |
+| 17 | 3.4.4 | Unidades por tipo de conteúdo |
+| 18 | 3.5 | Indexação e manutenção |
+| 19 | 3.5.1 | Da prévia à publicação |
+| 20 | 3.5.2 | Índice lexical e índice vetorial |
+| 21 | 3.5.3 | Atualização, exclusão e repetição |
+| 22 | 3.5.4 | Valide com as mesmas perguntas |
 
-A abertura reúne os sete motivos técnicos em uma tela. As notas distinguem o limite de entrada do embedding do orçamento da geração e atribuem o volume do prompt à seleção de passagens. [Material da gravação](http://localhost:5173/gravacao/capitulo-3#3-5-chunking-tamanho-fronteiras-e-overlap/3-5-1-por-que-dividir-documentos) · [Limites e representação dos trechos](https://learn.microsoft.com/en-us/azure/search/vector-search-how-to-chunk-documents) · [Lost in the Middle](https://aclanthology.org/2024.tacl-1.9/) · [Cobrança por tokens de entrada](https://help.openai.com/en/articles/4936856-understanding-and-counting-tokens) · [RAGTruth](https://aclanthology.org/2024.acl-long.585/)
+Após a abertura da seção, “Por que criar chunks?” reúne os sete motivos técnicos em uma tela. As notas distinguem o limite de entrada do embedding do orçamento da geração e atribuem o volume do prompt à seleção de passagens. [Material da gravação](http://localhost:5173/gravacao/capitulo-3#3-5-chunking-tamanho-fronteiras-e-overlap/3-5-1-por-que-dividir-documentos) · [Limites e representação dos trechos](https://learn.microsoft.com/en-us/azure/search/vector-search-how-to-chunk-documents) · [Lost in the Middle](https://aclanthology.org/2024.tacl-1.9/) · [Cobrança por tokens de entrada](https://help.openai.com/en/articles/4936856-understanding-and-counting-tokens) · [RAGTruth](https://aclanthology.org/2024.acl-long.585/)
 
 ## Módulo 4 · Embeddings, representação e mecanismos de busca
 

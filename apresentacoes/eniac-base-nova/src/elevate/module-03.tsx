@@ -267,26 +267,23 @@ export const module03 = [
     <Note>Confira na fonte que o limite é total e vale por 24 meses.</Note>
   </>,'Use documento, seção e página para voltar à evidência. Em um resultado real, bloco e intervalo também podem ajudar. Título, termos de busca e outros sinais auxiliam a recuperação. A passagem da fonte sustenta o valor e as condições.',
     undefined,sources.metadata+'/3-4-5-do-resultado-a-fonte-original'),
-  {
-    ...page('3.4','Por que criar chunks?','criar chunks?',<>
-      <div className="e-chunk-reasons">
-        <Sheet headers={['Problema','Como a chunkização ajuda']} rows={[
-          ['Diluição semântica','Um embedding por trecho evita concentrar vários assuntos em um único vetor.'],
-          ['Baixa precisão na recuperação','A busca pode recuperar a passagem relevante do documento.'],
-          ['Limite de tokens','Ajuda a respeitar o limite do embedding e o orçamento de contexto do LLM.'],
-          ['Ruído contextual','Selecionar as passagens úteis reduz o texto irrelevante enviado ao LLM.'],
-          ['Lost in the Middle','Um prompt mais curto pode ajudar o LLM a perceber evidências no meio.'],
-          ['Custo computacional','Enviar menos tokens reduz o volume de texto que o LLM processa na geração.'],
-          ['Alucinações','Dá evidência para responder. O LLM ainda pode inventar informações.'],
-        ]}/>
-      </div>
-      <Note><strong>Trade-off</strong> · Trechos curtos podem perder contexto e relações. Trechos longos podem diluir a relevância e trazer ruído.<br/>
-        <strong>Objetivo</strong> · Recuperar evidência relevante equilibrando granularidade, coerência e eficiência.</Note>
-    </>,'Separe os dois limites. O primeiro vale para o texto usado para gerar cada embedding. O segundo vale para o prompt do LLM, que inclui instruções, pergunta e evidências e compartilha a janela com a resposta. Dividir cria as unidades de busca. Selecionar e limitar as passagens é o que reduz o volume do prompt. O efeito Lost in the Middle depende do modelo, da tarefa e da posição da evidência. Evidência relevante favorece a fundamentação, e ainda podem ocorrer alucinações. A economia na geração depende dos tokens enviados. O custo total também inclui indexação e busca.',
-    'Chunkização divide documentos em trechos menores para indexar, recuperar e dar contexto ao LLM.',
-    sources.chunking+'/3-5-1-por-que-dividir-documentos'),
-    opensSection:true,
-  },
+  page('3.4','Por que criar chunks?','criar chunks?',<>
+    <div className="e-chunk-reasons">
+      <Sheet headers={['Problema','Como a chunkização ajuda']} rows={[
+        ['Diluição semântica','Um embedding por trecho evita concentrar vários assuntos em um único vetor.'],
+        ['Baixa precisão na recuperação','A busca pode recuperar a passagem relevante do documento.'],
+        ['Limite de tokens','Ajuda a respeitar o limite do embedding e o orçamento de contexto do LLM.'],
+        ['Ruído contextual','Selecionar as passagens úteis reduz o texto irrelevante enviado ao LLM.'],
+        ['Lost in the Middle','Um prompt mais curto pode ajudar o LLM a perceber evidências no meio.'],
+        ['Custo computacional','Enviar menos tokens reduz o volume de texto que o LLM processa na geração.'],
+        ['Alucinações','Dá evidência para responder. O LLM ainda pode inventar informações.'],
+      ]}/>
+    </div>
+    <Note><strong>Trade-off</strong> · Trechos curtos podem perder contexto e relações. Trechos longos podem diluir a relevância e trazer ruído.<br/>
+      <strong>Objetivo</strong> · Recuperar evidência relevante equilibrando granularidade, coerência e eficiência.</Note>
+  </>,'Separe os dois limites. O primeiro vale para o texto usado para gerar cada embedding. O segundo vale para o prompt do LLM, que inclui instruções, pergunta e evidências e compartilha a janela com a resposta. Dividir cria as unidades de busca. Selecionar e limitar as passagens é o que reduz o volume do prompt. O efeito Lost in the Middle depende do modelo, da tarefa e da posição da evidência. Evidência relevante favorece a fundamentação, e ainda podem ocorrer alucinações. A economia na geração depende dos tokens enviados. O custo total também inclui indexação e busca.',
+  'Chunkização divide documentos em trechos menores para indexar, recuperar e dar contexto ao LLM.',
+  sources.chunking+'/3-5-1-por-que-dividir-documentos'),
   page('3.4.1','Tamanho e fronteiras do chunk','fronteiras do chunk',<>
     <Compare cards={[
       ['Regra separada da exceção',<><p>{approval}</p><p className="e-secondary">A exceção ficou em outro chunk.</p></>,Layers,'warn'],

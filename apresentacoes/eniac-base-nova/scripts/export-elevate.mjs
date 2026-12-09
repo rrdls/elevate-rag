@@ -94,15 +94,15 @@ try {
   const chosen = module ? deck.filter(s=>s.module===module) : deck;
   const counts = Object.groupBy(deck, slide => slide.module);
   assert.deepEqual(Object.entries(counts).map(([number, slides])=>[Number(number), slides.length]),
-    [[1,17],[2,12],[3,21],[4,15],[5,19],[6,16],[7,15]]);
+    [[1,17],[2,12],[3,22],[4,15],[5,19],[6,16],[7,15]]);
   const lessonLabels = new Map(await page.locator('.e-lesson-index-module a strong').allTextContents()
     .then(labels=>labels.map(label=>label.match(/^(\d+\.\d+) (.+)$/).slice(1))));
   const openers = deck.filter(slide=>slide.layout==='section-opening');
-  const sectionsOpenedByContent = new Set(['3.1','3.4','5.1','6.1','7.1']);
+  const sectionsOpenedByContent = new Set(['3.1','5.1','6.1','7.1']);
   assert.deepEqual(openers.map(slide=>[slide.section,slide.title]),
     [...lessonLabels].filter(([section])=>!sectionsOpenedByContent.has(section)));
   assert.deepEqual(deck.filter(slide=>slide.section==='3.1').map(slide=>slide.title),['Pipeline de ingestão']);
-  assert.deepEqual(deck.filter(slide=>slide.section==='3.4').map(slide=>slide.title),['Por que criar chunks?']);
+  assert.deepEqual(deck.filter(slide=>slide.section==='3.4').map(slide=>slide.title),['Chunking','Por que criar chunks?']);
   assert.deepEqual(deck.filter(slide=>slide.section==='5.1').map(slide=>slide.title),['Pipeline de recuperação']);
   for (const opener of openers) {
     const first = deck.find(slide=>slide.section?.split('.').slice(0,2).join('.')===opener.section);
