@@ -36,7 +36,7 @@ const modules: readonly (readonly [string, LucideIcon, boolean?])[] = [
 const asset = (name: string) => `${import.meta.env.BASE_URL}elevate/${name}`;
 function Cover() {
   return <div className="e-cover">
-    <span className="e-kicker">Aula do Elevate</span>
+    <span className="e-kicker">Aula 11 · Turma 3</span>
     <p className="e-cover-title">Retrieval-Augmented<br/><em>Generation (RAG)</em></p>
     <div className="e-logo"><img src={asset('tech-leads-club.png')} alt="Tech Leads Club" width="643" height="122"/></div>
   </div>;

@@ -8,8 +8,9 @@ import './pdf-visibility.css';
 
 type ViewerSlide = { id: number; title: string; notes: string; hiddenInPdf?: boolean };
 
-export function PresentationViewer<T extends ViewerSlide>({ deck, brand, caption, renderSlide, source, resolveHash }: {
+export function PresentationViewer<T extends ViewerSlide>({ deck, brand, brandHref = '#slide=1', brandLabel = 'Ir à capa', caption, renderSlide, source, resolveHash }: {
   deck: T[]; brand: ReactNode; caption: ReactNode;
+  brandHref?: string; brandLabel?: string;
   renderSlide: (slide: T, total: number) => ReactNode; source?: (slide: T) => string | undefined; resolveHash?: (hash: string) => number | undefined;
 }) {
   const slides = deck;
@@ -50,7 +51,7 @@ export function PresentationViewer<T extends ViewerSlide>({ deck, brand, caption
   const scale = Math.max(0.1, Math.min((size.width - (clean ? 0 : 64) - (notes && size.width >= 1100 ? 380 : 0)) / 1600, (size.height - (clean ? 0 : 196)) / 900));
   return <div className={`app ${clean ? 'clean' : ''} ${print ? 'print-view' : ''}`}>
     <header className="app-header no-print">
-      <a className="app-brand" href="#slide=1" aria-label="Ir à capa"><span className="brand-mark" />{brand}</a>
+      <a className="app-brand" href={brandHref} aria-label={brandLabel}><span className="brand-mark" />{brand}</a>
       {caption}
       <div className="toolbar">
         <button onClick={() => setOverview(v => !v)} aria-label="Visão geral" title="Visão geral (G)"><Grid2X2 size={19} /></button>
