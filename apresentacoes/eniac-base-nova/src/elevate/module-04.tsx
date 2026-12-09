@@ -153,7 +153,7 @@ function FusionLab() {
       <div aria-live="polite"><FusionLists channel={channel}/></div>
     </div>
     <div className="e-paper"><FusionLists channel="both"/></div>
-    <Note>RRF soma contribuições por posição. Como D1 está em 2º nos dois canais, recebe <strong>1/(60+2) + 1/(60+2)</strong> e fica no topo.</Note>
+    <Note><strong>Reciprocal Rank Fusion (RRF)</strong> soma contribuições por posição. D1 está em 2º nos dois canais e fica no topo com <strong>1/(60+2) + 1/(60+2)</strong>.</Note>
   </>;
 }
 function HybridFlow() {
