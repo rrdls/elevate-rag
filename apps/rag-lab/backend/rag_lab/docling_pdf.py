@@ -53,7 +53,7 @@ def convert_pdf(name, raw, options):
     structure = document.get("json_content")
     if result.get("status") not in {"success", "partial_success"} or not isinstance(structure, dict):
         raise DoclingError("O Docling não retornou a estrutura do documento.")
-    page_map = normalize_pages(structure, options.tables)
+    page_map, removed_margins = normalize_pages(structure, options.tables)
     markdown = document.get("md_content") or ""
     page_content = markdown.split(PAGE_BREAK)
     if len(page_content) == len(page_map):
@@ -62,7 +62,7 @@ def convert_pdf(name, raw, options):
     return {
         "options": options.model_dump(), "status": result["status"],
         "seconds": result.get("processing_time") or monotonic() - start,
-        "markdown": markdown.replace(PAGE_BREAK, "\n\n"), "pages": page_map,
+        "markdown": markdown.replace(PAGE_BREAK, "\n\n"), "pages": page_map, "removed_margins": removed_margins,
     }
 
 
@@ -115,12 +115,17 @@ def markdown_table(rows):
 
 def normalize_pages(document, tables_enabled):
     pages = {int(number): [] for number in document.get("pages", {})}
+    removed_margins = set()
     last_page = min(pages, default=1)
     for item in source_items(document, document.get("body", {})):
+        label = item.get("label")
+        if label in {"page_header", "page_footer"}:
+            if text := (item.get("text") or "").strip():
+                removed_margins.add(text)
+            continue
         provenance = sorted({point["page_no"] for point in item.get("prov", []) if point.get("page_no")})
         page = provenance[0] if provenance else last_page
         last_page = page
-        label = item.get("label")
         rows = table_matrix(item.get("data") or {}) if label == "table" else []
         if tables_enabled and any(any(row) for row in rows):
             block = {"kind": "table", "text": table_text(rows), "markdown": markdown_table(rows), "rows": rows}
@@ -134,11 +139,12 @@ def normalize_pages(document, tables_enabled):
             else:
                 block = {"kind": "text", "text": text, "markdown": text}
         pages.setdefault(page, []).append({**block, "pages": provenance or [page]})
-    return [
+    normalized = [
         {"page": number, "markdown": "\n\n".join(block["markdown"] for block in blocks),
          "tables": [block["rows"] for block in blocks if block["kind"] == "table"], "blocks": blocks}
         for number, blocks in sorted(pages.items())
     ]
+    return normalized, sorted(removed_margins)
 
 
 def section_blocks(pages):

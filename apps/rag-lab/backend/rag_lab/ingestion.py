@@ -106,9 +106,10 @@ def semantic_pieces(text, threshold):
     return [(text[start:end], start) for start, end in zip(cuts, cuts[1:] + [len(text)])], decisions
 
 
-def preview(name, raw, config, metadata=None, clean=False, pdf_parser="plain", docling_options=None):
+def preview(name, raw, config, metadata=None, clean=False, pdf_parser=None, docling_options=None):
     metadata = (metadata or DocumentMetadata()).model_dump(mode="json", exclude_none=True)
     extension = Path(name).suffix.lower()
+    pdf_parser = pdf_parser or ("docling" if extension == ".pdf" else "plain")
     use_docling = extension == ".pdf" and pdf_parser == "docling"
     docling = None
     if config.strategy == "structural" and extension != ".md" and not use_docling:
@@ -185,7 +186,8 @@ def preview(name, raw, config, metadata=None, clean=False, pdf_parser="plain", d
         processing["docling"] = docling["options"]
     return {"name": name, "config": config.model_dump(), "metadata": metadata,
             "processing": processing, "chunks": chunks, "blocks": blocks, "extracted": extracted,
-            "removed_margins": sorted(margins), "semantic_boundaries": boundaries,
+            "removed_margins": docling["removed_margins"] if docling else sorted(margins),
+            "semantic_boundaries": boundaries,
             **({"docling": comparison_view(docling)} if docling else {})}
 
 

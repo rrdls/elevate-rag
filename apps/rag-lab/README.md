@@ -27,11 +27,11 @@ Para uma demonstração mais longa, use o [Manual interno da Aurora](examples/ma
 
 ### Prática do módulo 3 com um único manual
 
-1. Abra **Ingestão** e use o [PDF do manual Aurora](examples/manual-corporativo-aurora.pdf). Gere a prévia com **Texto corrido** e depois com **Layout e tabelas**. Compare a tabela de reembolso em **Extraído**, **Preparado** e **Blocos**. Ative a limpeza para ver as margens repetidas removidas. O PDF de demonstração tem camada de texto.
+1. Abra **Ingestão** e use o [PDF do manual Aurora](examples/manual-corporativo-aurora.pdf). Gere a prévia e confira a tabela de reembolso em **Comparar extrações**. Alterne o reconhecimento de tabelas para observar a diferença. O PDF de demonstração tem camada de texto.
 2. Abra o [mesmo manual em Markdown](examples/manual-corporativo-aurora.md). Preencha o ID na fonte se quiser reutilizar uma identidade mesmo ao trocar o nome do arquivo. Gere a prévia e abra **Metadados**. País, revisão e datas declarados nas seções sobrepõem os campos herdados do documento. A anotação `<!-- rag: {"country":"BR","revision":"v3","valid_from":"2026-07-01"} -->` fica logo depois do título e não entra no texto indexado.
 3. Publique o Markdown e, no chat, pergunte **Qual era o limite de equipamentos no Brasil em 2024?**. Compare a evidência antes e depois de definir **País → Brasil** e **Vigente em → 15/06/2024**. **Ver rankings** mostra os filtros usados. A filtragem por data inclui registros com vigência declarada e aplica-se aos três rankings.
 4. Em **Documentos**, use **Reindexar** e gere uma prévia com a mesma configuração. A publicação informa quando o arquivo já está ativo e mantém a versão. Em seguida, altere apenas a estratégia ou envie o mesmo arquivo com uma alteração intencional, preservando o ID na fonte ou o nome. Compare **Antes** e **Depois** em **Versões da base**. **Retirar da base** publica uma nova versão sem o documento e preserva o histórico.
-5. Gere uma prévia do Markdown com a estratégia **Semântico**. Em **Chunks → Fronteiras semânticas**, procure **Notas de operação da equipe** e compare o cosseno entre os parágrafos e a decisão de corte. A prévia semântica usa embeddings reais do OpenRouter. As tabelas detectadas no modo de layout preservam a associação de cada linha com seus cabeçalhos.
+5. Gere uma prévia do Markdown com a estratégia **Semântico**. Em **Chunks → Fronteiras semânticas**, procure **Notas de operação da equipe** e compare o cosseno entre os parágrafos e a decisão de corte. A prévia semântica usa embeddings reais do OpenRouter.
 
 O upload processa PDF, Markdown e TXT. PDFs digitalizados precisam da opção OCR no Docling. A estratégia Estrutural corta pelos títulos das seções e subseções. Fixo e Recursivo usam tamanho e overlap em caracteres. Uma publicação diferente ativa uma nova versão da base. Publicar outra prévia com o mesmo ID na fonte ou, quando ele estiver ausente, o mesmo nome substitui o documento. As prévias e conversas ficam no SQLite em `.runtime/`, e os pontos ficam no volume do Qdrant.
 
@@ -39,9 +39,9 @@ O upload processa PDF, Markdown e TXT. PDFs digitalizados precisam da opção OC
 
 ### Comparar extrações do Docling
 
-Na pasta `apps/rag-lab`, inicie o serviço local com `docker compose --profile docling up -d --build`. A primeira execução baixa a imagem CPU. A variável `RAG_DOCLING_URL` permite apontar a API para outra instalação local do Docling Serve.
+Na pasta `apps/rag-lab`, inicie o laboratório com `docker compose up -d --build`. O Docling é o parser padrão para PDF e sobe junto com os demais serviços. A primeira execução baixa a imagem CPU. A variável `RAG_DOCLING_URL` permite apontar a API para outra instalação local do Docling Serve.
 
-1. Use o [PDF textual da Aurora](examples/manual-corporativo-aurora.pdf), selecione **Docling** em **Parsing do PDF** e gere a prévia com **Reconhecer tabelas** ligado. Com esse parser, a estratégia **Estrutural** também fica disponível para PDF. A prévia e as fontes do chat mostram as páginas dos trechos.
+1. Use o [PDF textual da Aurora](examples/manual-corporativo-aurora.pdf) e gere a prévia com **Reconhecer tabelas** ligado. Para dividir pelos títulos identificados pelo Docling, selecione **Estrutural**. A prévia e as fontes do chat mostram as páginas dos trechos.
 2. Em **Comparar extrações**, escolha a página 3 e alterne **Reconhecimento de tabelas**. Compare o Markdown e as tabelas da referência e da alternativa. Você também pode comparar os modos Rápido e Preciso. O tempo exibido corresponde à conversão do PDF inteiro.
 3. Para demonstrar OCR, use a [página 3 digitalizada](examples/manual-corporativo-aurora-p3-digitalizado.pdf). Gere uma prévia com **OCR** desligado e compare com **Alternar OCR**. Para publicar a extração alternativa, aplique a configuração desejada no formulário e gere uma nova prévia.
 

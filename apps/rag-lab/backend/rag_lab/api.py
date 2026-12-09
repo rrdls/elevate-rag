@@ -70,7 +70,7 @@ def create_preview(
     file: UploadFile = File(), strategy: str = Form(),
     size: int | None = Form(None), overlap: int | None = Form(None),
     similarity: float = Form(0.55), metadata: str = Form("{}"), clean: bool = Form(False),
-    pdf_parser: Literal["plain", "layout", "docling"] = Form("plain"),
+    pdf_parser: Literal["plain", "layout", "docling"] | None = Form(None),
     docling_options: str = Form("{}"),
 ):
     raw = file.file.read(10 * 1024 * 1024 + 1)

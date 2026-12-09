@@ -1,7 +1,6 @@
 services:
   docling:
     image: ghcr.io/docling-project/docling-serve-cpu@sha256:4aa5cf04cd973a27af3e220fdc3b2b13b673250faf3b7afa4712a839bd95c000
-    profiles: ["docling"]
     environment:
       DOCLING_SERVE_MAX_SYNC_WAIT: "240"
       DOCLING_SERVE_LOAD_MODELS_AT_BOOT: "false"

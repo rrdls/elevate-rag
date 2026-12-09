@@ -1,16 +1,16 @@
 import { ChevronRight, FileText, UploadCloud } from 'lucide-react';
 import { useEffect, useRef, useState, type FormEvent } from 'react';
-import { api, sourceName } from './lab';
+import { api } from './lab';
 import { OriginalDownload } from './original-download';
 import { Modal } from './modal';
-import { DocumentMetadataFields, MetadataDetails, type Metadata } from './document-metadata';
+import { ChunkMetadataDetails, DocumentMetadataFields, type Metadata } from './document-metadata';
 import { IngestPreview, type Chunk, type ChunkConfig, type Preview, type Processing } from './ingest-preview';
 import { SelectField } from './select-field';
 import { VersionHistory, type DocumentEntry } from './version-history';
 import { DoclingFields, DOCLING_DEFAULTS } from './docling-comparison';
 
 type FormConfig = Required<ChunkConfig>;
-type RecordMeta = Chunk & {id: string; source: string; document_id: string; number: number; embedding_model: string; config: ChunkConfig};
+type RecordMeta = Chunk & {id: string; source: string; document_id: string; number: number; embedding_model: string; config: ChunkConfig; has_original?: boolean};
 type RecordDetail = RecordMeta & {vectors: {dense: number[]; lexical?: {indices: number[]; values: number[]}}};
 type Catalog = {id: string; dimension: number; model: string; documents: DocumentEntry[]};
 type RecordPage = {items: RecordMeta[]; cursor: string | null};
@@ -23,7 +23,7 @@ export function KnowledgeBase() {
   const [file, setFile] = useState<File>();
   const [config, setConfig] = useState<FormConfig>({strategy: 'structural', size: 800, overlap: 100, similarity: 0.55});
   const [metadata, setMetadata] = useState<Metadata>({});
-  const [processing, setProcessing] = useState<Processing>({clean: false, pdf_parser: 'plain'});
+  const [processing, setProcessing] = useState<Pick<Processing, 'clean' | 'docling'>>({clean: false});
   const [preview, setPreview] = useState<Preview>();
   const [document, setDocument] = useState('');
   const [records, setRecords] = useState<RecordPage>();
@@ -37,8 +37,7 @@ export function KnowledgeBase() {
   const isStructural = config.strategy === 'structural';
   const isSemantic = config.strategy === 'semantic';
   const isPdf = !!file && /\.pdf$/i.test(file.name);
-  const isDocling = isPdf && processing.pdf_parser === 'docling';
-  const supportsStructural = !file || /\.md$/i.test(file.name) || isDocling;
+  const supportsStructural = !file || /\.(md|pdf)$/i.test(file.name);
 
   async function refresh() {
     const [catalog, info] = await Promise.all([api<Catalog | null>('/base'), api<{qdrant: string}>('/health')]);
@@ -57,8 +56,7 @@ export function KnowledgeBase() {
     data.set('strategy', config.strategy);
     data.set('metadata', JSON.stringify(metadata));
     data.set('clean', String(processing.clean));
-    data.set('pdf_parser', processing.pdf_parser);
-    if (isDocling) data.set('docling_options', JSON.stringify(processing.docling ?? DOCLING_DEFAULTS));
+    if (isPdf) data.set('docling_options', JSON.stringify(processing.docling ?? DOCLING_DEFAULTS));
     if (isSemantic) data.set('similarity', String(config.similarity));
     if (!isStructural && !isSemantic) {
       data.set('size', String(config.size));
@@ -91,9 +89,10 @@ export function KnowledgeBase() {
       const response = await fetch('/api/base/' + base.id + '/documents/' + item.id + '/original');
       if (!response.ok) throw new Error('O arquivo original está indisponível. Faça um novo upload.');
       setFile(new File([await response.blob()], item.name));
-      setConfig({strategy: item.config.strategy === 'structural' && !/\.md$/i.test(item.name) && item.processing?.pdf_parser !== 'docling' ? 'recursive' : item.config.strategy,
+      setConfig({strategy: item.config.strategy === 'structural' && !/\.(md|pdf)$/i.test(item.name) ? 'recursive' : item.config.strategy,
         size: item.config.size ?? 800, overlap: item.config.overlap ?? 100, similarity: item.config.similarity ?? 0.55});
-      setMetadata(item.metadata ?? {}); setProcessing(item.processing?.pdf_parser ? item.processing : {clean: false, pdf_parser: 'plain'});
+      setMetadata(item.metadata ?? {});
+      setProcessing({clean: item.processing?.clean ?? false, docling: item.processing?.docling});
       setPreview(undefined); setTab('ingest');
     } catch (err) { setError((err as Error).message); }
     finally { setBusy(false); }
@@ -194,21 +193,13 @@ export function KnowledgeBase() {
           <input ref={fileInput} type="file" hidden accept=".pdf,.md,.txt" disabled={busy} onChange={event => {
             const nextFile = event.target.files?.[0];
             setFile(nextFile);
-            if (nextFile && !/\.md$/i.test(nextFile.name) && isStructural &&
-                !(/\.pdf$/i.test(nextFile.name) && processing.pdf_parser === 'docling')) {
+            if (nextFile && !/\.(md|pdf)$/i.test(nextFile.name) && isStructural) {
               setConfig({...config, strategy: 'recursive'});
             }
             setPreview(undefined); setStatus('');
           }}/>
         </div>
-        <div className={'fields' + (isPdf && !isStructural && !isSemantic ? ' fields-pdf' : '')}>
-          {isPdf && <SelectField label="Parsing do PDF" disabled={busy} value={processing.pdf_parser}
-            options={[['plain', 'Texto corrido'], ['layout', 'Layout e tabelas'], ['docling', 'Docling']]} onChange={value => {
-              const mode = value === 'docling' || value === 'layout' ? value : 'plain';
-              setProcessing({...processing, pdf_parser: mode});
-              if (mode !== 'docling' && isStructural) setConfig({...config, strategy: 'recursive'});
-              setPreview(undefined);
-            }}/>}
+        <div className="fields">
           <SelectField label="Estratégia" disabled={busy} value={config.strategy}
             options={Object.entries(strategies).filter(([strategy]) => supportsStructural || strategy !== 'structural')}
             onChange={strategy => changeConfig({...config, strategy})}/>
@@ -221,10 +212,10 @@ export function KnowledgeBase() {
           {isSemantic && <label>Limiar de similaridade<input className="field-control" type="number" required min={0} max={1} step={0.01}
             value={config.similarity} disabled={busy} onChange={event => changeConfig({...config, similarity: event.target.valueAsNumber || 0})}/></label>}
         </div>
-        {isDocling && <DoclingFields options={processing.docling ?? DOCLING_DEFAULTS} disabled={busy}
+        {isPdf && <DoclingFields options={processing.docling ?? DOCLING_DEFAULTS} disabled={busy}
           onChange={docling => { setProcessing({...processing, docling}); setPreview(undefined); }}/>}
         <label className="clean-option"><input type="checkbox" checked={processing.clean} disabled={busy}
-          onChange={event => { setProcessing({...processing, clean: event.target.checked}); setPreview(undefined); }}/>{isDocling ? 'Normalizar espaços' : 'Limpar espaços e margens repetidas'}</label>
+          onChange={event => { setProcessing({...processing, clean: event.target.checked}); setPreview(undefined); }}/> Normalizar espaços</label>
         <details className="metadata-editor"><summary>Metadados do documento</summary>
           <DocumentMetadataFields value={metadata} disabled={busy} onChange={next => { setMetadata(next); setPreview(undefined); }}/>
         </details>
@@ -247,16 +238,11 @@ export function KnowledgeBase() {
       </div>
       <div className="panel"><h2>Registro no Qdrant</h2>
         {!record ? <p>Selecione um trecho para abrir seus dados.</p> : <>
-          <p><strong>{sourceName(record)}</strong></p><code className="break">{record.id}</code>
           <p className="verbatim">{record.text}</p>
           {base?.documents.some(item => item.id === record.document_id && item.original_preview)
             ? <OriginalDownload collection={base.id} documentId={record.document_id}/>
             : <p><small>Reenvie o documento para disponibilizar o arquivo original.</small></p>}
-          <dl><dt>Estratégia</dt><dd>{strategies[record.config.strategy]}</dd>
-            {record.config.size != null && record.config.overlap != null &&
-              <><dt>Tamanho e overlap</dt><dd>{record.config.size} / {record.config.overlap}</dd></>}
-            <dt>Posição no bloco</dt><dd>{record.offset ?? '—'}</dd><dt>Modelo de embedding</dt><dd>{record.embedding_model}</dd></dl>
-          <details><summary>Metadados herdados</summary><MetadataDetails metadata={record.metadata}/></details>
+          <details open><summary>Metadados do trecho</summary><ChunkMetadataDetails chunk={record} config={record.config}/></details>
           <details><summary>Vetor semântico · {record.vectors.dense.length} dimensões</summary><pre>{JSON.stringify(record.vectors.dense)}</pre></details>
           <details><summary>Vetor lexical · {record.vectors.lexical?.indices.length ?? 0} posições</summary><pre>{JSON.stringify(record.vectors.lexical ?? null, null, 2)}</pre></details>
         </>}

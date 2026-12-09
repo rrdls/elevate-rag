@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { MetadataDetails, type Metadata } from './document-metadata';
+import { ChunkMetadataDetails, MetadataDetails, type Metadata } from './document-metadata';
 import { DoclingComparison, ParsedTable, type DoclingExtraction, type DoclingOptions } from './docling-comparison';
 import { pageLabel } from './lab';
 
@@ -56,7 +56,9 @@ export function IngestPreview({ preview, file, busy, publish }: {
     {view === 'Extraído' && (preview.docling ? <pre className="inspect-text">{preview.docling.markdown || 'Nenhum texto extraído.'}</pre> : preview.extracted.map(({text, page}, index) => <details key={index} open={index === 0}>
       <summary>{page ? 'Página ' + page : 'Texto extraído'}</summary><pre className="inspect-text">{text}</pre></details>))}
     {view === 'Preparado' && <>
-      {preview.removed_margins.length > 0 && <p className="notice">Linhas de margem removidas: {preview.removed_margins.join(' · ')}</p>}
+      {preview.removed_margins.length > 0 && <p className="notice">
+        {preview.docling ? 'Cabeçalhos e rodapés foram removidos antes do chunking.' : 'Linhas de margem removidas: ' + preview.removed_margins.join(' · ')}
+      </p>}
       <pre className="inspect-text">{preview.blocks.map(block => block.text).join('\n\n')}</pre>
     </>}
     {view === 'Blocos' && preview.blocks.map(block => <details key={block.id} open={block.id === 1 || block.kind === 'table'}>
@@ -81,8 +83,8 @@ export function IngestPreview({ preview, file, busy, publish }: {
     {view === 'Metadados' && <>
       <h3>Metadados do documento</h3><MetadataDetails metadata={preview.metadata}/>
       {preview.chunks.map((chunk, index) => <details key={index}>
-        <summary>Trecho {index + 1}{chunk.section ? ' · ' + chunk.section : ''}{chunk.page ? ' · p. ' + chunk.page : ''}</summary>
-        <MetadataDetails metadata={chunk.metadata}/>
+        <summary>Trecho {index + 1}</summary>
+        <ChunkMetadataDetails chunk={{...chunk, number: index + 1, source: preview.name}} config={preview.config}/>
       </details>)}
     </>}
   </section>;
