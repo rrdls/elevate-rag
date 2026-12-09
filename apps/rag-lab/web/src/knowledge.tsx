@@ -1,55 +1,29 @@
-import * as Select from '@radix-ui/react-select';
-import { Check, ChevronDown, ChevronRight, FileText, UploadCloud } from 'lucide-react';
-import { useEffect, useId, useRef, useState, type FormEvent } from 'react';
+import { ChevronRight, FileText, UploadCloud } from 'lucide-react';
+import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { api, sourceName } from './lab';
 import { OriginalDownload } from './original-download';
+import { Modal } from './modal';
+import { DocumentMetadataFields, MetadataDetails, type Metadata } from './document-metadata';
+import { IngestPreview, type Chunk, type ChunkConfig, type Preview, type Processing } from './ingest-preview';
+import { SelectField } from './select-field';
+import { VersionHistory, type DocumentEntry } from './version-history';
+import { DoclingFields, DOCLING_DEFAULTS } from './docling-comparison';
 
-type Config = {strategy: string; size?: number; overlap?: number};
-type FormConfig = Required<Config>;
-type Chunk = {text: string; page?: number; section?: string; offset?: number};
-type Preview = {id: string; name: string; config: Config; chunks: Chunk[]};
-type RecordMeta = Chunk & {id: string; source: string; document_id: string; number: number; embedding_model: string; config: Config};
+type FormConfig = Required<ChunkConfig>;
+type RecordMeta = Chunk & {id: string; source: string; document_id: string; number: number; embedding_model: string; config: ChunkConfig};
 type RecordDetail = RecordMeta & {vectors: {dense: number[]; lexical?: {indices: number[]; values: number[]}}};
-type Catalog = {id: string; dimension: number; model: string; documents: {id: string; name: string; count: number; config: Config; original_preview?: string | null}[]};
+type Catalog = {id: string; dimension: number; model: string; documents: DocumentEntry[]};
 type RecordPage = {items: RecordMeta[]; cursor: string | null};
-const strategies: Record<string, string> = {structural: 'Estrutural', recursive: 'Recursivo', fixed: 'Fixo'};
-
-function SelectField({ label, value, disabled, options, placeholder, onChange }: {
-  label: string;
-  value: string;
-  disabled: boolean;
-  options: [string, string][];
-  placeholder?: string;
-  onChange: (value: string) => void;
-}) {
-  const id = useId();
-  return <div className="select-field">
-    <label htmlFor={id}>{label}</label>
-    <Select.Root value={value} disabled={disabled} onValueChange={onChange}>
-      <Select.Trigger id={id} className="field-control select-trigger">
-        <Select.Value placeholder={placeholder}/>
-        <Select.Icon asChild><ChevronDown size={16} aria-hidden/></Select.Icon>
-      </Select.Trigger>
-      <Select.Portal>
-        <Select.Content className="select-menu" position="popper" sideOffset={5}>
-          <Select.Viewport>
-            {options.map(([option, text]) => <Select.Item key={option} value={option} className="select-item">
-              <Select.ItemText>{text}</Select.ItemText>
-              <Select.ItemIndicator><Check size={16} aria-hidden/></Select.ItemIndicator>
-            </Select.Item>)}
-          </Select.Viewport>
-        </Select.Content>
-      </Select.Portal>
-    </Select.Root>
-  </div>;
-}
+const strategies: Record<string, string> = {structural: 'Estrutural', recursive: 'Recursivo', fixed: 'Fixo', semantic: 'Semântico'};
 
 export function KnowledgeBase() {
-  const [tab, setTab] = useState<'documents' | 'ingest' | 'records'>('documents');
+  const [tab, setTab] = useState<'documents' | 'ingest' | 'records' | 'versions'>('documents');
   const [base, setBase] = useState<Catalog | null>(null);
   const [health, setHealth] = useState<string>();
   const [file, setFile] = useState<File>();
-  const [config, setConfig] = useState<FormConfig>({strategy: 'structural', size: 800, overlap: 100});
+  const [config, setConfig] = useState<FormConfig>({strategy: 'structural', size: 800, overlap: 100, similarity: 0.55});
+  const [metadata, setMetadata] = useState<Metadata>({});
+  const [processing, setProcessing] = useState<Processing>({clean: false, pdf_parser: 'plain'});
   const [preview, setPreview] = useState<Preview>();
   const [document, setDocument] = useState('');
   const [records, setRecords] = useState<RecordPage>();
@@ -57,9 +31,14 @@ export function KnowledgeBase() {
   const [status, setStatus] = useState('');
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
+  const [deleteTarget, setDeleteTarget] = useState<DocumentEntry | 'all' | null>(null);
+  const [deleteError, setDeleteError] = useState('');
   const fileInput = useRef<HTMLInputElement>(null);
-  const supportsStructural = !file || /\.md$/i.test(file.name);
   const isStructural = config.strategy === 'structural';
+  const isSemantic = config.strategy === 'semantic';
+  const isPdf = !!file && /\.pdf$/i.test(file.name);
+  const isDocling = isPdf && processing.pdf_parser === 'docling';
+  const supportsStructural = !file || /\.md$/i.test(file.name) || isDocling;
 
   async function refresh() {
     const [catalog, info] = await Promise.all([api<Catalog | null>('/base'), api<{qdrant: string}>('/health')]);
@@ -76,7 +55,12 @@ export function KnowledgeBase() {
     const data = new FormData();
     data.set('file', file);
     data.set('strategy', config.strategy);
-    if (!isStructural) {
+    data.set('metadata', JSON.stringify(metadata));
+    data.set('clean', String(processing.clean));
+    data.set('pdf_parser', processing.pdf_parser);
+    if (isDocling) data.set('docling_options', JSON.stringify(processing.docling ?? DOCLING_DEFAULTS));
+    if (isSemantic) data.set('similarity', String(config.similarity));
+    if (!isStructural && !isSemantic) {
       data.set('size', String(config.size));
       data.set('overlap', String(config.overlap));
     }
@@ -89,12 +73,49 @@ export function KnowledgeBase() {
     if (!preview || busy) return;
     setBusy(true); setError(''); setStatus('Indexando nos dois índices…');
     try {
-      await api('/previews/' + preview.id + '/publish', {method: 'POST'});
-      setPreview(undefined); setFile(undefined);
+      const result = await api<{action: string}>('/previews/' + preview.id + '/publish', {method: 'POST'});
+      setPreview(undefined); setFile(undefined); setMetadata({});
+      setRecords(undefined); setDocument(''); setRecord(undefined);
       await refresh();
-      setStatus('Documento publicado nos índices lexical e semântico.');
+      setStatus(result.action === 'unchanged' ? 'Documento e configuração já publicados. Nenhuma versão foi criada.'
+        : 'Nova versão publicada nos índices lexical e semântico.');
       setTab('documents');
     } catch (err) { setStatus(''); setError((err as Error).message); }
+    finally { setBusy(false); }
+  }
+
+  async function reindex(item: DocumentEntry) {
+    if (!base || busy) return;
+    setBusy(true); setError(''); setStatus('');
+    try {
+      const response = await fetch('/api/base/' + base.id + '/documents/' + item.id + '/original');
+      if (!response.ok) throw new Error('O arquivo original está indisponível. Faça um novo upload.');
+      setFile(new File([await response.blob()], item.name));
+      setConfig({strategy: item.config.strategy === 'structural' && !/\.md$/i.test(item.name) && item.processing?.pdf_parser !== 'docling' ? 'recursive' : item.config.strategy,
+        size: item.config.size ?? 800, overlap: item.config.overlap ?? 100, similarity: item.config.similarity ?? 0.55});
+      setMetadata(item.metadata ?? {}); setProcessing(item.processing?.pdf_parser ? item.processing : {clean: false, pdf_parser: 'plain'});
+      setPreview(undefined); setTab('ingest');
+    } catch (err) { setError((err as Error).message); }
+    finally { setBusy(false); }
+  }
+
+  async function removeFromBase() {
+    if (!base || busy || !deleteTarget) return;
+    setBusy(true); setDeleteError(''); setError(''); setStatus('');
+    try {
+      if (deleteTarget === 'all') {
+        const result = await api<{deleted_collections: number; pending_collections: number}>('/base/' + base.id, {method: 'DELETE'});
+        setStatus(result.pending_collections
+          ? 'A busca foi esvaziada. Algumas coleções ficaram pendentes no Qdrant. Use Limpar base novamente para concluir.'
+          : 'Base limpa. ' + result.deleted_collections + ' coleções removidas do Qdrant.');
+      } else {
+        await api('/base/' + base.id + '/documents/' + deleteTarget.id, {method: 'DELETE'});
+        setStatus('Documento retirado da base ativa.');
+      }
+      setRecords(undefined); setDocument(''); setRecord(undefined);
+      await refresh();
+      setDeleteTarget(null);
+    } catch (err) { setDeleteError((err as Error).message); }
     finally { setBusy(false); }
   }
 
@@ -121,7 +142,11 @@ export function KnowledgeBase() {
 
   return <section className="knowledge">
     <div className="page-heading"><div><h1>Base de conhecimento</h1><p>Prepare documentos e inspecione o que ficou indexado.</p></div>
-      {tab !== 'ingest' && <button className="primary" disabled={busy} onClick={() => { setTab('ingest'); setStatus(''); }}><UploadCloud size={17}/> Adicionar documento</button>}
+      {tab !== 'ingest' && <div className="document-actions">
+        {base && <button type="button" className="secondary clear-base" disabled={busy}
+          onClick={() => { setDeleteError(''); setDeleteTarget('all'); }}>Limpar base</button>}
+        <button className="primary" disabled={busy} onClick={() => { setTab('ingest'); setStatus(''); }}><UploadCloud size={17}/> Adicionar documento</button>
+      </div>}
     </div>
     <nav className="base-tabs" aria-label="Base de conhecimento">
       <button disabled={busy} className={tab === 'documents' ? 'current' : ''} onClick={() => setTab('documents')}>Documentos</button>
@@ -130,22 +155,27 @@ export function KnowledgeBase() {
         if (base?.documents.length && !records) void openDocument(base.documents[0].id);
         else setTab('records');
       }}>Registros</button>
+      <button disabled={busy} className={tab === 'versions' ? 'current' : ''} onClick={() => setTab('versions')}>Versões da base</button>
     </nav>
     {error && <p className="feedback" role="alert">{error}</p>}
     {status && <p className="notice" role="status">{status}</p>}
     {tab === 'documents' && <>
       <div className="base-index">
-        <div><strong>Lexical</strong><span>BM25 · {health === 'unavailable' ? 'indisponível' : base ? 'indexado' : 'vazio'}</span></div>
-        <div><strong>Semântico</strong><span>{health === 'unavailable' ? 'indisponível' : base ? base.dimension + ' dimensões · indexado' : 'vazio'}</span></div>
+        <div><strong>Lexical</strong><span>BM25 · {health === 'unavailable' ? 'indisponível' : base?.documents.length ? 'indexado' : 'vazio'}</span></div>
+        <div><strong>Semântico</strong><span>{health === 'unavailable' ? 'indisponível' : base?.documents.length ? base.dimension + ' dimensões · indexado' : 'vazio'}</span></div>
         <div><strong>Híbrido</strong><span>Fusão dos rankings por RRF</span></div>
       </div>
       <div className="panel document-list"><h2>Documentos{base ? ' · ' + base.documents.length : ''}</h2>
-        {!base && <p>Nenhum documento publicado. Adicione um arquivo para começar.</p>}
+        {!base?.documents.length && <p>Nenhum documento publicado. Adicione um arquivo para começar.</p>}
         {base?.documents.map(item => <div className="document-row" key={item.id}>
-          <button disabled={busy} onClick={() => void openDocument(item.id)}>
+          <button className="document-open" disabled={busy} onClick={() => void openDocument(item.id)}>
             <FileText size={19}/><span><strong>{item.name}</strong><small>{item.count} trechos · {strategies[item.config.strategy]}</small></span><ChevronRight size={17}/>
           </button>
-          {item.original_preview && <OriginalDownload collection={base.id} documentId={item.id}/>}
+          <div className="document-actions">
+            {item.original_preview && <><OriginalDownload collection={base.id} documentId={item.id}/>
+              <button type="button" className="secondary" disabled={busy} onClick={() => void reindex(item)}>Reindexar</button></>}
+            <button type="button" className="secondary" disabled={busy} onClick={() => { setDeleteError(''); setDeleteTarget(item); }}>Retirar da base</button>
+          </div>
         </div>)}
       </div>
     </>}
@@ -164,32 +194,45 @@ export function KnowledgeBase() {
           <input ref={fileInput} type="file" hidden accept=".pdf,.md,.txt" disabled={busy} onChange={event => {
             const nextFile = event.target.files?.[0];
             setFile(nextFile);
-            if (nextFile && !/\.md$/i.test(nextFile.name) && isStructural) {
+            if (nextFile && !/\.md$/i.test(nextFile.name) && isStructural &&
+                !(/\.pdf$/i.test(nextFile.name) && processing.pdf_parser === 'docling')) {
               setConfig({...config, strategy: 'recursive'});
             }
             setPreview(undefined); setStatus('');
           }}/>
         </div>
-        <div className="fields">
+        <div className={'fields' + (isPdf && !isStructural && !isSemantic ? ' fields-pdf' : '')}>
+          {isPdf && <SelectField label="Parsing do PDF" disabled={busy} value={processing.pdf_parser}
+            options={[['plain', 'Texto corrido'], ['layout', 'Layout e tabelas'], ['docling', 'Docling']]} onChange={value => {
+              const mode = value === 'docling' || value === 'layout' ? value : 'plain';
+              setProcessing({...processing, pdf_parser: mode});
+              if (mode !== 'docling' && isStructural) setConfig({...config, strategy: 'recursive'});
+              setPreview(undefined);
+            }}/>}
           <SelectField label="Estratégia" disabled={busy} value={config.strategy}
             options={Object.entries(strategies).filter(([strategy]) => supportsStructural || strategy !== 'structural')}
             onChange={strategy => changeConfig({...config, strategy})}/>
-          {!isStructural && <>
+          {!isStructural && !isSemantic && <>
             <label>Tamanho (caracteres)<input className="field-control" type="number" required min={100} max={4000} value={config.size} disabled={busy}
               onChange={event => changeConfig({...config, size: event.target.valueAsNumber || 0})}/></label>
             <label>Overlap (caracteres)<input className="field-control" type="number" required min={0} max={1000} value={config.overlap} disabled={busy}
               onChange={event => changeConfig({...config, overlap: event.target.valueAsNumber || 0})}/></label>
           </>}
+          {isSemantic && <label>Limiar de similaridade<input className="field-control" type="number" required min={0} max={1} step={0.01}
+            value={config.similarity} disabled={busy} onChange={event => changeConfig({...config, similarity: event.target.valueAsNumber || 0})}/></label>}
         </div>
+        {isDocling && <DoclingFields options={processing.docling ?? DOCLING_DEFAULTS} disabled={busy}
+          onChange={docling => { setProcessing({...processing, docling}); setPreview(undefined); }}/>}
+        <label className="clean-option"><input type="checkbox" checked={processing.clean} disabled={busy}
+          onChange={event => { setProcessing({...processing, clean: event.target.checked}); setPreview(undefined); }}/>{isDocling ? 'Normalizar espaços' : 'Limpar espaços e margens repetidas'}</label>
+        <details className="metadata-editor"><summary>Metadados do documento</summary>
+          <DocumentMetadataFields value={metadata} disabled={busy} onChange={next => { setMetadata(next); setPreview(undefined); }}/>
+        </details>
         <button type="submit" className="primary" disabled={busy || !file}>{busy && !preview ? 'Preparando…' : 'Gerar prévia'}</button>
       </form>
-      {preview && <div className="panel preview"><header><div><h2>Prévia · {preview.chunks.length} trechos</h2>
-          <p>Publicar prepara os índices lexical e semântico, usados também na busca híbrida.</p></div>
-          <button className="primary" disabled={busy} onClick={() => void publish()}>Publicar</button></header>
-        {preview.chunks.map((chunk, index) => <details key={index} open={index === 0}><summary>Trecho {index + 1} · {chunk.text.length} caracteres{chunk.page ? ' · p. ' + chunk.page : ''}{chunk.section ? ' · ' + chunk.section : ''}</summary>
-          <p className="verbatim">{chunk.text}</p>{chunk.offset != null && <small>Posição inicial no bloco: {chunk.offset}</small>}</details>)}
-      </div>}
+      {preview && file && <IngestPreview key={preview.id} preview={preview} file={file} busy={busy} publish={() => void publish()}/>}
     </>}
+    {tab === 'versions' && <VersionHistory active={base?.id}/>}
     {tab === 'records' && <div className="record-layout">
       <div className="panel">
         <h2>Trechos indexados</h2>
@@ -213,10 +256,23 @@ export function KnowledgeBase() {
             {record.config.size != null && record.config.overlap != null &&
               <><dt>Tamanho e overlap</dt><dd>{record.config.size} / {record.config.overlap}</dd></>}
             <dt>Posição no bloco</dt><dd>{record.offset ?? '—'}</dd><dt>Modelo de embedding</dt><dd>{record.embedding_model}</dd></dl>
+          <details><summary>Metadados herdados</summary><MetadataDetails metadata={record.metadata}/></details>
           <details><summary>Vetor semântico · {record.vectors.dense.length} dimensões</summary><pre>{JSON.stringify(record.vectors.dense)}</pre></details>
           <details><summary>Vetor lexical · {record.vectors.lexical?.indices.length ?? 0} posições</summary><pre>{JSON.stringify(record.vectors.lexical ?? null, null, 2)}</pre></details>
         </>}
       </div>
     </div>}
+    {deleteTarget && <Modal title={deleteTarget === 'all' ? 'Limpar base' : 'Retirar documento'}
+      close={() => { if (!busy) setDeleteTarget(null); }}>
+      {deleteTarget === 'all' ? <p>Remover todos os índices lexicais e vetoriais do laboratório, incluindo os de versões anteriores? Os chats e arquivos originais serão preservados.</p>
+        : <p>Retirar <strong>{deleteTarget.name}</strong> da busca ativa? O original e as versões anteriores serão preservados.</p>}
+      {deleteError && <p className="feedback" role="alert">{deleteError}</p>}
+      <div className="dialog-actions">
+        <button type="button" className="secondary" disabled={busy} onClick={() => setDeleteTarget(null)}>Cancelar</button>
+        <button type="button" className="danger-button" disabled={busy} onClick={() => void removeFromBase()}>
+          {busy ? 'Processando…' : deleteTarget === 'all' ? 'Confirmar limpeza' : 'Confirmar retirada'}
+        </button>
+      </div>
+    </Modal>}
   </section>;
 }

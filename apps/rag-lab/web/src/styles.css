@@ -107,13 +107,13 @@ main{min-width:0;display:flex;flex-direction:column;min-height:0}
 .panel h2{font-size:17px}
 .base-index,.fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:15px}
 .base-index span,.document-list small,.record-list span{display:block;margin-top:4px;color:var(--muted);font-size:12px}
-.document-list button,.record-list button{display:flex;align-items:center;gap:9px;width:100%;padding:13px 3px;border:0;border-bottom:1px solid var(--line);background:none;color:var(--ink);text-align:left}
-.document-list button span{flex:1;overflow-wrap:anywhere}
+.document-list .document-open,.record-list button{display:flex;align-items:center;gap:9px;width:100%;padding:13px 3px;border:0;border-bottom:1px solid var(--line);background:none;color:var(--ink);text-align:left}
+.document-open span{flex:1;overflow-wrap:anywhere}
 .document-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:3px 0;border-bottom:1px solid var(--line)}
-.document-row button{flex:1 1 180px;min-width:0;border-bottom:0}
+.document-row .document-open{flex:1 1 250px;min-width:0;border-bottom:0}
 .download-original{text-decoration:none;flex:none}
 .source-note{color:var(--muted);font-size:13px}
-.record-list button:hover,.document-list button:hover,.record-list button[aria-pressed=true]{background:var(--tint)}
+.record-list button:hover,.document-open:hover,.record-list button[aria-pressed=true]{background:var(--tint)}
 .record-list button{display:block;overflow:hidden}
 .record-list span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .record-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:14px}
@@ -161,4 +161,44 @@ dd{margin:0}dt{color:var(--muted)}
   .topbar{padding:10px 15px}
   .thread{padding:15px}
   .composer{width:calc(100% - 22px);margin-bottom:10px}
+}
+.document-actions{display:flex;gap:6px;flex-wrap:wrap;align-items:center;padding:4px 0}
+.clear-base:hover:not(:disabled){background:#fff1ec;color:#962d21}
+.panel .clean-option{display:flex;align-items:center;gap:7px}
+.clean-option input{accent-color:var(--teal)}
+.metadata-editor{margin-bottom:13px}
+.metadata-fields{margin:5px 0 9px;padding:0;border:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(135px,100%),1fr));gap:8px 12px}
+.metadata-fields label{display:grid;gap:5px;color:var(--muted);font-size:13px}
+.metadata-fields .select-field{margin:0;align-self:start}
+.metadata-fields .select-field label{margin:0}
+.metadata-fields .field-control{min-height:36px;font-size:13px}
+.metadata-row{display:contents}
+.chat-filters{margin:0 0 8px;padding:5px 6px 2px;font-size:12px}
+.chat-filters>summary{width:fit-content}
+.chat-filters .metadata-fields{margin-top:8px}
+.preview-tabs{overflow:auto;white-space:nowrap}
+.original-pdf{display:block;width:100%;height:min(66vh,650px);border:1px solid var(--line);border-radius:8px}
+.panel .inspect-text{max-height:440px;margin:8px 0;line-height:1.6;padding:13px;background:#f8fafc;border:1px solid var(--line);border-radius:8px}
+.table-scroll{overflow:auto}
+.preview-table{border-collapse:collapse;width:100%;font-size:13px;margin-top:9px}
+.preview-table th,.preview-table td{text-align:left;padding:9px;border-bottom:1px solid var(--line)}
+.preview-table th{background:var(--tint);color:#075953}
+.version-diff{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:10px;margin-top:12px}
+.version-diff>section{border:1px solid var(--line);border-radius:8px;padding:10px;min-width:0;background:#f8fafc}
+.version-diff h4{margin:0;color:var(--teal)}
+@media(min-width:1100px){
+  .fields-pdf{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+.docling-controls{display:flex;align-items:center;gap:10px 21px;flex-wrap:wrap;border:1px solid var(--line);border-radius:8px;background:#f8fafc;padding:7px 12px;margin:8px 0 12px}
+.docling-controls legend{font-size:13px;font-weight:650;color:var(--teal);padding:0 4px}
+.docling-controls .select-field{margin:0;min-width:130px}
+.docling-comparison-controls{display:grid;grid-template-columns:minmax(100px,1fr) minmax(160px,2fr) auto;gap:12px;align-items:end;margin-bottom:14px}
+.docling-comparison-controls .select-field{margin:0}
+.extraction-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.extraction-panel{min-width:0;padding:12px;border:1px solid var(--line);border-radius:8px}
+.extraction-panel h3{font-size:15px}
+.extraction-panel h4{font-size:13px;margin:12px 0 5px}
+.extraction-panel>p{margin:7px 0;font-size:13px}
+@media(max-width:720px){
+  .extraction-grid,.docling-comparison-controls{grid-template-columns:minmax(0,1fr)}
 }

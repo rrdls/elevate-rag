@@ -1,22 +1,13 @@
-import { ArrowUp, BookOpen, ChartNoAxesColumnIncreasing, Database, MessageSquare, Plus, Trash2, X } from 'lucide-react';
-import { useEffect, useRef, useState, type FormEvent, type ReactNode } from 'react';
+import { ArrowUp, BookOpen, ChartNoAxesColumnIncreasing, Database, MessageSquare, Plus, Trash2 } from 'lucide-react';
+import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { createRoot } from 'react-dom/client';
 import Markdown from 'react-markdown';
 import { KnowledgeBase } from './knowledge';
+import { Modal } from './modal';
 import { OriginalDownload } from './original-download';
-import { api, DEFAULT_TOP_K, MAX_TOP_K, labels, metrics, modes, sourceName, type Chat, type Hit, type Mode, type Turn } from './lab';
+import { MetadataDetails, SearchFilterFields } from './document-metadata';
+import { api, DEFAULT_TOP_K, MAX_TOP_K, filtersLabel, labels, metrics, modes, sourceName, type Chat, type Hit, type Mode, type SearchFilters, type Turn } from './lab';
 import './styles.css';
-
-export function Modal({ title, children, close, wide = false }: {
-  title: string; children: ReactNode; close: () => void; wide?: boolean;
-}) {
-  const ref = useRef<HTMLDialogElement>(null);
-  useEffect(() => { ref.current?.showModal(); }, []);
-  return <dialog ref={ref} className={wide ? 'modal wide' : 'modal'} onCancel={event => { event.preventDefault(); close(); }} aria-label={title}>
-    <header><h2>{title}</h2><button className="icon" onClick={close} aria-label="Fechar"><X size={20}/></button></header>
-    <div className="modal-body">{children}</div>
-  </dialog>;
-}
 
 function Rankings({ turn, close, openSource }: { turn: Turn; close: () => void; openSource: (hit: Hit) => void }) {
   const [tab, setTab] = useState(turn.mode);
@@ -25,6 +16,7 @@ function Rankings({ turn, close, openSource }: { turn: Turn; close: () => void; 
   return <Modal title="Rankings da recuperação" close={close} wide>
     <div className="comparison-query">
       <span>Consulta executada · Top‑K {retrieval.top_k ?? DEFAULT_TOP_K}</span><p>{retrieval.query}</p>
+      {filtersLabel(retrieval.filters) && <span>Filtros aplicados · {filtersLabel(retrieval.filters)}</span>}
     </div>
     <div className="ranking-tabs" aria-label="Ranking em exibição">
       {modes.map(mode => <button type="button" className={tab === mode ? 'selected' : ''} key={mode}
@@ -56,6 +48,7 @@ function App() {
   const [chatId, setChatId] = useState<string>(() => crypto.randomUUID());
   const [turns, setTurns] = useState<Turn[]>([]);
   const [mode, setMode] = useState<Mode>('hybrid');
+  const [filters, setFilters] = useState<SearchFilters>({});
   const [topKInput, setTopKInput] = useState(String(DEFAULT_TOP_K));
   const topK = Number(topKInput);
   const topKValid = Number.isInteger(topK) && topK >= 1 && topK <= MAX_TOP_K;
@@ -111,13 +104,13 @@ function App() {
     } catch (err) { setDeleteError((err as Error).message); }
     finally { setDeletingChat(false); }
   }
-  async function ask(question: string, searchMode: Mode, rankingLimit: number) {
+  async function ask(question: string, searchMode: Mode, rankingLimit: number, searchFilters?: SearchFilters) {
     if (pending || loadingChat || !question.trim()) return;
     setPending(question.trim()); setError(''); setDraft('');
     try {
       const turn = await api<Turn>('/chats/' + chatId + '/turns', {
         method: 'POST', headers: {'Content-Type':'application/json'},
-        body: JSON.stringify({question, mode: searchMode, top_k: rankingLimit}),
+        body: JSON.stringify({question, mode: searchMode, top_k: rankingLimit, filters: searchFilters}),
       });
       setTurns(history => [...history, turn]);
       void refresh();
@@ -126,7 +119,7 @@ function App() {
   }
   function submit(event: FormEvent) {
     event.preventDefault();
-    if (topKValid) void ask(draft, mode, topK);
+    if (topKValid) void ask(draft, mode, topK, filters);
   }
 
   return <div className="app">
@@ -168,7 +161,7 @@ function App() {
             <div className="question">{turn.question}</div>
             <div className="response">
               <div className="response-title"><span className="response-mark"/><strong>Elevate</strong><span className="tag">{labels[turn.mode]} · Top‑K {turn.top_k ?? DEFAULT_TOP_K}</span></div>
-              {turn.error ? <p className="feedback" role="alert">{turn.error} <button className="text-link" disabled={!!pending} onClick={() => void ask(turn.question, turn.mode, turn.top_k ?? DEFAULT_TOP_K)}>Tentar novamente</button></p>
+              {turn.error ? <p className="feedback" role="alert">{turn.error} <button className="text-link" disabled={!!pending} onClick={() => void ask(turn.question, turn.mode, turn.top_k ?? DEFAULT_TOP_K, turn.filters)}>Tentar novamente</button></p>
                 : <div className="answer"><Markdown>{turn.answer}</Markdown></div>}
               <div className="response-actions">
                 {turn.retrieval?.context.filter(hit => turn.citations.includes(hit.id)).map(hit => <button className="secondary source" key={hit.id} onClick={() => setSource({hit, version: turn.retrieval?.version})}><BookOpen size={15}/>{sourceName(hit)}</button>)}
@@ -184,6 +177,10 @@ function App() {
           <textarea rows={2} required maxLength={2000} aria-label="Sua pergunta" placeholder="Pergunte sobre seus documentos…"
             value={draft} onChange={event => setDraft(event.target.value)}
             onKeyDown={event => { if (event.key === 'Enter' && !event.shiftKey && !event.nativeEvent.isComposing) { event.preventDefault(); event.currentTarget.form?.requestSubmit(); } }}/>
+          <details className="chat-filters"><summary>Filtros da base{filtersLabel(filters) && ' · ' + filtersLabel(filters)}</summary>
+            <SearchFilterFields value={filters} onChange={setFilters}/>
+            {filtersLabel(filters) && <button type="button" className="text-link" onClick={() => setFilters({})}>Limpar filtros</button>}
+          </details>
           <div className="composer-controls">
             <div className="mode" role="group" aria-label="Modo de busca">{modes.map(value => <button key={value} type="button"
               onClick={() => setMode(value)} className={value === mode ? 'selected' : ''} aria-pressed={value === mode}>{labels[value]}</button>)}</div>
@@ -216,6 +213,7 @@ function App() {
     {rankings && !source && <Rankings turn={rankings} close={() => setRankings(null)} openSource={hit => setSource({hit, version: rankings.retrieval?.version})}/>}
     {source && <Modal title="Trecho da fonte" close={() => setSource(null)}>
       <h3>{sourceName(source.hit)}</h3><code>{source.hit.id}</code><p className="verbatim">{source.hit.text}</p>
+      {source.hit.metadata && Object.keys(source.hit.metadata).length > 0 && <MetadataDetails metadata={source.hit.metadata}/>}
       {source.version && source.hit.document_id && source.hit.has_original
         ? <OriginalDownload collection={source.version} documentId={source.hit.document_id}/>
         : <p className="source-note">O arquivo original desta versão não foi guardado.</p>}

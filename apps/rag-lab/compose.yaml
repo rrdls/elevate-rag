@@ -1,4 +1,12 @@
 services:
+  docling:
+    image: ghcr.io/docling-project/docling-serve-cpu@sha256:4aa5cf04cd973a27af3e220fdc3b2b13b673250faf3b7afa4712a839bd95c000
+    profiles: ["docling"]
+    environment:
+      DOCLING_SERVE_MAX_SYNC_WAIT: "240"
+      DOCLING_SERVE_LOAD_MODELS_AT_BOOT: "false"
+      DOCLING_SERVE_OPTIONS_CACHE_SIZE: "1"
+      OMP_NUM_THREADS: "2"
   qdrant:
     image: qdrant/qdrant:v1.18.2
     ports:
@@ -25,6 +33,7 @@ services:
     environment:
       <<: *rag_environment
       RAG_MCP_URL: http://mcp:8026/mcp
+      RAG_DOCLING_URL: ${RAG_DOCLING_URL:-http://docling:5001}
     ports:
       - "127.0.0.1:8025:8025"
     volumes:

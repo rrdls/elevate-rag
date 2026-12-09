@@ -4,18 +4,25 @@ export const labels: Record<Mode, string> = {lexical: 'Lexical', semantic: 'Sem�
 export const metrics: Record<Mode, string> = {lexical: 'BM25', semantic: 'Cosseno', hybrid: 'RRF'};
 export const DEFAULT_TOP_K = 12;
 export const MAX_TOP_K = 50;
+export type SearchFilters = {country?: 'BR' | 'PT' | null; revision?: string | null; valid_on?: string | null};
+
+export function filtersLabel(filters?: SearchFilters) {
+  return [filters?.country === 'BR' ? 'Brasil' : filters?.country === 'PT' ? 'Portugal' : null,
+    filters?.revision, filters?.valid_on].filter(Boolean).join(' · ');
+}
 
 export type Hit = {
   id: string; rank: number; score: number; text: string; source: string;
-  page?: number; section?: string; document_id?: string | null; has_original?: boolean;
+  page?: number; pages?: number[]; section?: string; document_id?: string | null; has_original?: boolean;
+  metadata?: import('./document-metadata').Metadata;
 };
 export type Retrieval = {
   query: string; version: string | null; mode: Mode; rankings: Record<Mode, Hit[]>;
-  states: Record<Mode, 'ok' | 'unavailable'>; context: Hit[]; top_k?: number;
+  states: Record<Mode, 'ok' | 'unavailable'>; context: Hit[]; top_k?: number; filters?: SearchFilters;
 };
 export type Turn = {
   id: string; question: string; mode: Mode; query: string; answer: string;
-  citations: string[]; sent?: string[]; retrieval: Retrieval | null; error: string | null; top_k?: number;
+  citations: string[]; sent?: string[]; retrieval: Retrieval | null; error: string | null; top_k?: number; filters?: SearchFilters;
 };
 export type Chat = {id: string; title: string};
 
@@ -28,6 +35,11 @@ export async function api<T>(path: string, init?: RequestInit): Promise<T> {
   return response.json();
 }
 
-export function sourceName(hit: Pick<Hit, 'source' | 'page' | 'section'>) {
-  return [hit.source, hit.page ? 'p. ' + hit.page : null, hit.section].filter(Boolean).join(' · ');
+export function pageLabel(page?: number, pages?: number[]) {
+  if (pages && pages.length > 1) return 'p. ' + pages.join(', ');
+  return page ? 'p. ' + page : null;
+}
+
+export function sourceName(hit: Pick<Hit, 'source' | 'page' | 'pages' | 'section'>) {
+  return [hit.source, pageLabel(hit.page, hit.pages), hit.section].filter(Boolean).join(' · ');
 }

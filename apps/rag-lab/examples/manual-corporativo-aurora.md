@@ -70,11 +70,15 @@ Os ajustes dependem da altura da pessoa, da posição da mesa e das tarefas exec
 
 ### 3.3 Limite vigente no Brasil · RH-BR-042 v3
 
+<!-- rag: {"country":"BR","revision":"v3","valid_from":"2026-07-01"} -->
+
 Desde 1º de julho de 2026, a **política RH-BR-042 v3** estabelece um limite total de **R$ 1.200 a cada 24 meses** para equipamentos elegíveis no Brasil. A janela começa na data do primeiro reembolso aprovado no período. O Portal de Pessoas mostra a data de início, o saldo restante e a data prevista para renovação.
 
 A norma vigente é aplicada pela data de emissão da nota fiscal. O saldo indica quanto pode ser solicitado naquele período. Uma compra com valor superior ao saldo pode receber reembolso parcial, limitado ao valor disponível.
 
 ### 3.4 Limite vigente em Portugal · RH-PT-017 v2
+
+<!-- rag: {"country":"PT","revision":"v2","valid_from":"2026-07-01"} -->
 
 Desde 1º de julho de 2026, a **política RH-PT-017 v2** estabelece um limite total de **€ 300 a cada 24 meses** para equipamentos elegíveis em Portugal. A janela começa na data do primeiro reembolso aprovado no período. O recibo precisa identificar o fornecedor, a data e o equipamento adquirido.
 
@@ -86,6 +90,13 @@ O teto é compartilhado entre todos os equipamentos elegíveis dentro da mesma j
 
 Para confirmar o valor disponível, abra **Portal de Pessoas → Benefícios → Equipamentos remotos → Extrato**. O extrato separa pagamentos concluídos e pedidos em análise. Ao planejar outra compra, considere também o valor reservado por pedidos que ainda não foram aprovados.
 
+#### Resumo das regras de reembolso
+
+| País | Teto | Janela | Regra em vigor desde |
+| --- | --- | --- | --- |
+| Brasil | R$ 1.200 | 24 meses | 1º de julho de 2026 |
+| Portugal | € 300 | 24 meses | 1º de julho de 2026 |
+
 ### 3.6 Como solicitar reembolso
 
 Envie a solicitação pelo **Portal de Pessoas → Benefícios → Equipamentos remotos**, em até **30 dias corridos** após a emissão da nota ou recibo. O pedido precisa incluir a descrição do item, o comprovante da compra e o identificador da conta de trabalho.
@@ -94,9 +105,13 @@ Pedidos incompletos são devolvidos para correção. Depois que o solicitante an
 
 ### 3.7 Arquivo histórico · Brasil em 2024
 
+<!-- rag: {"country":"BR","revision":"v1","valid_from":"2024-01-01","valid_to":"2024-12-31"} -->
+
 A versão **RH-BR-042 v1** vigorou de 1º de janeiro a 31 de dezembro de 2024. Ela previa **R$ 800 a cada 24 meses** para equipamentos elegíveis. Consulte essa versão ao responder perguntas sobre compras feitas naquele ano. Compras da edição vigente devem ser analisadas pela regra que estava em vigor na data da nota.
 
 ### 3.8 Arquivo histórico · Brasil no primeiro semestre de 2026
+
+<!-- rag: {"country":"BR","revision":"v2","valid_from":"2025-01-01","valid_to":"2026-06-30"} -->
 
 A versão **RH-BR-042 v2** vigorou de 1º de janeiro de 2025 a 30 de junho de 2026. O limite era de **R$ 1.000 a cada 24 meses**. A mudança de julho de 2026 alterou o valor do teto, com as novas solicitações submetidas à regra correspondente à data do comprovante.
 
@@ -157,3 +172,14 @@ Em viagens aprovadas, despesas de deslocamento entre aeroporto, hospedagem e loc
 ### 6.3 Compra emergencial durante viagem
 
 Quando um equipamento quebra durante uma viagem, registre primeiro um chamado de manutenção. O gestor pode aprovar uma compra emergencial pelo formulário **VIA-006**. Inclua o número do chamado e a justificativa. A aprovação define o limite da compra e a documentação de prestação de contas.
+
+
+## 7. Notas de operação da equipe
+
+A central de suporte reúne as solicitações relativas a computadores gerenciados. Em uma falha de conexão doméstica, o atendimento verifica a última tentativa de abertura do túnel da VPN, a versão do Aurora Connect e o horário anotado. Uma sessão recusada por certificado vencido exige renovar a credencial do dispositivo e repetir a conexão.
+
+Quando o túnel corporativo abre, as aplicações internas ficam acessíveis na intranet. O indicador de sessão ativa aparece no cliente Aurora Connect. Se a intranet continuar indisponível, o chamado deve indicar o serviço acessado e o horário da tentativa.
+
+No fechamento financeiro das viagens, a equipe confere datas de hospedagem, quantidade de diárias e valor por noite. O recibo do hotel registra as diárias e identifica o fornecedor. Despesas de deslocamento usam outra categoria e exigem comprovante próprio.
+
+Na análise de recibos, o centro de custo da viagem recebe a despesa aprovada. A documentação da hospedagem fica vinculada ao identificador da viagem. A prestação de contas discrimina cada cobrança com o respectivo comprovante.

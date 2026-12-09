@@ -18,6 +18,9 @@ def db(*, write=False):
                 CREATE TABLE IF NOT EXISTS originals(preview TEXT PRIMARY KEY, content BLOB NOT NULL);
                 CREATE TABLE IF NOT EXISTS versions(id TEXT PRIMARY KEY, model TEXT NOT NULL,
                   dimension INTEGER NOT NULL, documents TEXT NOT NULL);
+                CREATE TABLE IF NOT EXISTS version_events(version TEXT PRIMARY KEY, data TEXT NOT NULL,
+                  created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP);
+                CREATE TABLE IF NOT EXISTS purged_versions(version TEXT PRIMARY KEY);
                 CREATE TABLE IF NOT EXISTS publications(preview TEXT PRIMARY KEY, version TEXT NOT NULL);
                 CREATE TABLE IF NOT EXISTS chats(id TEXT PRIMARY KEY, title TEXT NOT NULL);
                 CREATE TABLE IF NOT EXISTS turns(id TEXT PRIMARY KEY, chat TEXT NOT NULL, data TEXT NOT NULL);
