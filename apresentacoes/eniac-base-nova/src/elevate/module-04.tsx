@@ -485,7 +485,7 @@ export const module04 = [
   page('4.2.2','Análise lexical: do texto aos termos','do texto aos termos',<>
     <div className="e-lexical-analysis">
       <div className="e-embedding-transform">
-        <Panel icon={MessageSquare} title="Consulta"><p>Erro VPN-403</p></Panel>
+        <Panel icon={MessageSquare} title="Consulta"><p><strong>O</strong> erro VPN-403</p></Panel>
         <ArrowRight size={34} strokeWidth={1.8} aria-hidden/>
         <Panel icon={Hash} title="Analisador lexical" tone="dark"><p>Separa e transforma os termos conforme as regras configuradas.</p></Panel>
         <ArrowRight size={34} strokeWidth={1.8} aria-hidden/>
@@ -494,14 +494,14 @@ export const module04 = [
       <Sheet headers={['Operação','Função','Exemplo']} rows={[
         ['Tokenização','Divide o texto em termos.','rede corporativa → rede, corporativa'],
         ['Normalização','Padroniza formas, como minúsculas.','VPN → vpn'],
-        ['Filtro de stop words','Remove palavras selecionadas.','a, o, de → removidas'],
+        ['Filtro de stop words','Remove palavras selecionadas, como a, o e de.','“O” da consulta → removido'],
         ['Stemming / lematização','Reduz a radicais / busca a forma base.','Lematização · conectado → conectar'],
       ]}/>
       <div className="e-lexical-code-pair"><p><strong>Preservando</strong> · <code>erro · vpn-403</code></p>
         <p><strong>Separando</strong> · <code>erro · vpn · 403</code></p></div>
     </div>
     <Note>Aplique análise compatível a documentos e consultas. As operações dependem da configuração.</Note>
-  </>,'Compare a caixa e o hífen antes e depois. Tokenização delimita unidades. Lowercasing é um exemplo de normalização. Remoção de palavras frequentes, stemming e lematização dependem da configuração e do idioma. Stemming reduz formas a radicais, que podem não corresponder a uma palavra. Lematização procura a forma lexical básica. A quebra de códigos muda quais termos podem corresponder.',
+  </>,'Mostre que o filtro remove o artigo “o” depois da conversão para minúsculas. O exemplo preserva o hífen do código. Tokenização delimita unidades. Lowercasing é um exemplo de normalização. Remoção de palavras frequentes, stemming e lematização dependem da configuração e do idioma. Stemming reduz formas a radicais, que podem não corresponder a uma palavra. Lematização procura a forma lexical básica. A quebra de códigos muda quais termos podem corresponder.',
     'O analisador transforma textos em termos de indexação e busca por meio de tokenização e normalização.',
     sources.lexical+'/4-3-3-o-analisador-muda-o-que-corresponde'),
   page('4.2.2','Índice invertido: dos termos aos documentos','dos termos aos documentos',<InvertedIndexExample/>,
