@@ -13,7 +13,7 @@ const server = await startServer();
 const module = selection === 'serie' ? 0 : Number(selection);
 const screenshotDir = process.env.ELEVATE_SCREENSHOTS;
 const expectedSections = {
-  1: ['1.1','1.1.1','1.1.2','1.1.3','1.1.4','1.1.5','1.1.6','1.1.7','1.2','1.2.1','1.2.2','1.2.3','1.2.4','1.3'],
+  1: ['1.1','1.1.1','1.1.2','1.1.3','1.2','1.2.1','1.2.2','1.2.3','1.3'],
   2: ['2.1','2.1.1','2.1.2','2.1.3','2.1.4','2.1.5','2.1.6','2.2','2.2.1','2.2.2','2.2.3','2.2.4','2.2.5','2.2.6','2.2.7'],
   3: ['3.1', '3.2', '3.2.1', '3.2.2', '3.2.3', '3.2.4', '3.3', '3.3.1', '3.3.2', '3.3.3', '3.4', '3.4.1', '3.4.2', '3.4.3', '3.4.4', '3.5', '3.5.1', '3.5.2', '3.5.3', '3.5.4'],
   4: ['4.1', '4.1.1', '4.1.2', '4.1.3', '4.2', '4.2.1', '4.2.2', '4.2.3', '4.3', '4.3.1', '4.3.2', '4.3.3'],
@@ -94,7 +94,7 @@ try {
   const chosen = module ? deck.filter(s=>s.module===module) : deck;
   const counts = Object.groupBy(deck, slide => slide.module);
   assert.deepEqual(Object.entries(counts).map(([number, slides])=>[Number(number), slides.length]),
-    [[1,28],[2,16],[3,22],[4,21],[5,27],[6,16],[7,15]]);
+    [[1,17],[2,16],[3,22],[4,21],[5,27],[6,16],[7,15]]);
   const lessonLabels = new Map(await page.locator('.e-lesson-index-module a strong').allTextContents()
     .then(labels=>labels.map(label=>label.match(/^(\d+\.\d+) (.+)$/).slice(1))));
   const openers = deck.filter(slide=>slide.layout==='section-opening');
