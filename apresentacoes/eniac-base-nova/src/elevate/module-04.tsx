@@ -275,6 +275,35 @@ export const module04 = [
     <Note>O aprendizado contrastivo é uma das estratégias de treinamento. As relações aprendidas dependem dos dados e do objetivo.</Note>
   </>,'Durante o treinamento, o modelo aprende representações que favorecem relações úteis entre textos. Use os três exemplos para mostrar qual relação o objetivo recompensa. Os pontos e deslocamentos são ilustrativos. A definição descreve o efeito desejado segundo o critério de treinamento. Outros modelos podem empregar estratégias diferentes.',
     'Aprendizado contrastivo aproxima representações relacionadas e afasta exemplos negativos, conforme o objetivo de treinamento.'),
+  page('4.1.1','Modelo de embedding versus LLM generativo','versus LLM generativo',<>
+    <Columns>
+      <Panel icon={Layers} title="Modelo de embedding">
+        <div className="e-model-io">
+          <p><strong>Entrada</strong><br/>{remoteQuery}</p>
+          <ArrowRight size={30} aria-hidden/>
+          <p><strong>Saída · vetor ilustrativo</strong><br/><code>[0.12, -0.83, …]</code></p>
+        </div>
+        <p className="e-secondary">Representa a informação para comparação e recuperação.</p>
+      </Panel>
+      <Panel icon={MessageSquare} title="LLM generativo" tone="teal">
+        <div className="e-model-io">
+          <p><strong>Entrada</strong><br/>Pergunta + contexto do trecho D2</p>
+          <ArrowRight size={30} aria-hidden/>
+          <p><strong>Saída · texto</strong><br/>Configure o cliente VPN.</p>
+        </div>
+        <p className="e-secondary">Usa o contexto disponível para gerar uma resposta.</p>
+      </Panel>
+    </Columns>
+    <div className="e-model-comparison">
+      <Sheet headers={['Característica','Modelo de embedding','LLM generativo']} rows={[
+        ['Saída','Vetor numérico','Tokens que formam o texto'],
+        ['Objetivo no RAG','Representação','Geração'],
+        ['Etapa','Ingestão e recuperação','Geração da resposta'],
+      ]}/>
+    </div>
+    <Note>O modelo de embedding ajuda a encontrar a informação. O LLM usa as evidências recuperadas para formular a resposta.</Note>
+  </>,'Retome a previsão do próximo token do Módulo 1 e os dois fluxos do RAG do Módulo 2. Na ingestão, o modelo de embedding representa os trechos. Na recuperação, representa a pergunta para a comparação. Na geração, o LLM recebe a pergunta e o texto selecionado e produz tokens que formam a resposta. O vetor e a resposta são ilustrativos.',
+    'Em um sistema RAG, modelos de embedding e LLMs generativos desempenham funções complementares de representação da informação e geração da resposta.'),
   page('4.1.2','Textos diferentes, sentidos próximos','sentidos próximos',<>
     <SemanticMap/>
     <p className="e-secondary"><strong>Espaço vetorial</strong> · Espaço matemático em que os vetores são organizados e comparados.</p>

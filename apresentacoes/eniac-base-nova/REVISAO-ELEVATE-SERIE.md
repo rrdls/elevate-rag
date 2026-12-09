@@ -65,7 +65,7 @@ Após a abertura da seção, “Por que criar chunks?” reúne os sete motivos 
 
 ## Módulo 4 · Embeddings, representação e mecanismos de busca
 
-17 slides em 16:9. A seção 4.1 tem oito telas, incluindo o divisor. A sequência segue do embedding e do aprendizado contrastivo até a busca vetorial, com VPN e acesso remoto como exemplo comum. O comparador de ângulos usa 0°, 90° e 180° como referências, com os três estados reunidos no PDF. A consulta ilustrativa sobre VPN-403 conecta identificação lexical, BM25, fusão por RRF e leitura dos primeiros resultados. O índice de slides aponta para as seções correspondentes do material gravado. [Percurso do Módulo 4](http://localhost:5173/gravacao/capitulo-4)
+18 slides em 16:9. A seção 4.1 tem nove telas, incluindo o divisor. A sequência segue do embedding e do aprendizado contrastivo até a busca vetorial, com VPN e acesso remoto como exemplo comum. O comparador de ângulos usa 0°, 90° e 180° como referências, com os três estados reunidos no PDF. A consulta ilustrativa sobre VPN-403 conecta identificação lexical, BM25, fusão por RRF e leitura dos primeiros resultados. O índice de slides aponta para as seções correspondentes do material gravado. [Percurso do Módulo 4](http://localhost:5173/gravacao/capitulo-4)
 
 | Tela | Seção | Slide |
 | --- | --- | --- |
@@ -73,19 +73,20 @@ Após a abertura da seção, “Por que criar chunks?” reúne os sete motivos 
 | 02 | 4.1 | Similaridade semântica |
 | 03 | 4.1.1 | Embeddings: do texto ao vetor |
 | 04 | 4.1.1 | Como o modelo aprende representações? |
-| 05 | 4.1.2 | Textos diferentes, sentidos próximos |
-| 06 | 4.1.2 | Similaridade de cosseno |
-| 07 | 4.1.3 | Consulta e documento no mesmo espaço vetorial |
-| 08 | 4.1.3 | O que acompanha o vetor |
-| 09 | 4.1.3 | Como funciona a busca vetorial? |
-| 10 | 4.2 | Similaridade lexical |
-| 11 | 4.2.1 | Termos e identificadores exatos |
-| 12 | 4.2.2 | Como o analisador prepara a consulta |
-| 13 | 4.2.3 | O que conta no BM25 |
-| 14 | 4.3 | Busca híbrida |
-| 15 | 4.3.1 | Uma consulta, dois sinais |
-| 16 | 4.3.2 | RRF combina posições nas listas |
-| 17 | 4.3.3 | Qual resultado atende à consulta? |
+| 05 | 4.1.1 | Modelo de embedding versus LLM generativo |
+| 06 | 4.1.2 | Textos diferentes, sentidos próximos |
+| 07 | 4.1.2 | Similaridade de cosseno |
+| 08 | 4.1.3 | Consulta e documento no mesmo espaço vetorial |
+| 09 | 4.1.3 | O que acompanha o vetor |
+| 10 | 4.1.3 | Como funciona a busca vetorial? |
+| 11 | 4.2 | Similaridade lexical |
+| 12 | 4.2.1 | Termos e identificadores exatos |
+| 13 | 4.2.2 | Como o analisador prepara a consulta |
+| 14 | 4.2.3 | O que conta no BM25 |
+| 15 | 4.3 | Busca híbrida |
+| 16 | 4.3.1 | Uma consulta, dois sinais |
+| 17 | 4.3.2 | RRF combina posições nas listas |
+| 18 | 4.3.3 | Qual resultado atende à consulta? |
 
 Os três diagramas geométricos de cosseno, o mapa 2D e a transformação texto-vetor reaproveitam as composições existentes. Os vetores, as posições e os scores do exemplo são didáticos. O aprendizado contrastivo tem referência no SimCSE. A busca por cosseno e a noção de encoders compatíveis se apoiam no material da gravação e na literatura de recuperação vetorial. [SimCSE](https://aclanthology.org/2021.emnlp-main.552/) · [Cosseno e produto escalar](https://nlp.stanford.edu/IR-book/html/htmledition/dot-products-1.html) · [Dense Passage Retrieval](https://aclanthology.org/2020.emnlp-main.550/)
 
