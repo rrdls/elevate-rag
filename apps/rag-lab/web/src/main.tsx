@@ -3,7 +3,8 @@ import { useEffect, useRef, useState, type FormEvent, type ReactNode } from 'rea
 import { createRoot } from 'react-dom/client';
 import Markdown from 'react-markdown';
 import { KnowledgeBase } from './knowledge';
-import { api, labels, metrics, modes, sourceName, type Chat, type Hit, type Mode, type Turn } from './lab';
+import { OriginalDownload } from './original-download';
+import { api, DEFAULT_TOP_K, MAX_TOP_K, labels, metrics, modes, sourceName, type Chat, type Hit, type Mode, type Turn } from './lab';
 import './styles.css';
 
 export function Modal({ title, children, close, wide = false }: {
@@ -22,7 +23,9 @@ function Rankings({ turn, close, openSource }: { turn: Turn; close: () => void; 
   const retrieval = turn.retrieval!;
   const sent = new Set(turn.sent ?? (turn.error ? [] : retrieval.context.map(hit => hit.id)));
   return <Modal title="Rankings da recuperação" close={close} wide>
-    <div className="comparison-query"><span>Consulta executada</span><p>{retrieval.query}</p></div>
+    <div className="comparison-query">
+      <span>Consulta executada · Top‑K {retrieval.top_k ?? DEFAULT_TOP_K}</span><p>{retrieval.query}</p>
+    </div>
     <div className="ranking-tabs" aria-label="Ranking em exibição">
       {modes.map(mode => <button type="button" className={tab === mode ? 'selected' : ''} key={mode}
         onClick={() => setTab(mode)} aria-pressed={tab === mode}>{labels[mode]}</button>)}
@@ -53,11 +56,14 @@ function App() {
   const [chatId, setChatId] = useState<string>(() => crypto.randomUUID());
   const [turns, setTurns] = useState<Turn[]>([]);
   const [mode, setMode] = useState<Mode>('hybrid');
+  const [topKInput, setTopKInput] = useState(String(DEFAULT_TOP_K));
+  const topK = Number(topKInput);
+  const topKValid = Number.isInteger(topK) && topK >= 1 && topK <= MAX_TOP_K;
   const [draft, setDraft] = useState('');
   const [pending, setPending] = useState('');
   const [error, setError] = useState('');
   const [rankings, setRankings] = useState<Turn | null>(null);
-  const [source, setSource] = useState<Hit | null>(null);
+  const [source, setSource] = useState<{hit: Hit; version?: string | null} | null>(null);
   const end = useRef<HTMLDivElement>(null);
 
   const refresh = () => api<Chat[]>('/chats').then(setChats).catch(err => setError(err.message));
@@ -79,20 +85,23 @@ function App() {
       setChatId(id); setTurns(result.turns); setDraft(''); setError(''); go('chat');
     } catch (err) { setError((err as Error).message); }
   }
-  async function ask(question: string, searchMode: Mode) {
+  async function ask(question: string, searchMode: Mode, rankingLimit: number) {
     if (pending || !question.trim()) return;
     setPending(question.trim()); setError(''); setDraft('');
     try {
       const turn = await api<Turn>('/chats/' + chatId + '/turns', {
         method: 'POST', headers: {'Content-Type':'application/json'},
-        body: JSON.stringify({question, mode: searchMode}),
+        body: JSON.stringify({question, mode: searchMode, top_k: rankingLimit}),
       });
       setTurns(history => [...history, turn]);
       void refresh();
     } catch (err) { setError((err as Error).message); setDraft(question); }
     finally { setPending(''); }
   }
-  function submit(event: FormEvent) { event.preventDefault(); void ask(draft, mode); }
+  function submit(event: FormEvent) {
+    event.preventDefault();
+    if (topKValid) void ask(draft, mode, topK);
+  }
 
   return <div className="app">
     <aside className="sidebar">
@@ -120,11 +129,11 @@ function App() {
           {turns.map(turn => <section key={turn.id} className="exchange">
             <div className="question">{turn.question}</div>
             <div className="response">
-              <div className="response-title"><span className="response-mark"/><strong>Elevate</strong><span className="tag">{labels[turn.mode]}</span></div>
-              {turn.error ? <p className="feedback" role="alert">{turn.error} <button className="text-link" disabled={!!pending} onClick={() => void ask(turn.question, turn.mode)}>Tentar novamente</button></p>
+              <div className="response-title"><span className="response-mark"/><strong>Elevate</strong><span className="tag">{labels[turn.mode]} · Top‑K {turn.top_k ?? DEFAULT_TOP_K}</span></div>
+              {turn.error ? <p className="feedback" role="alert">{turn.error} <button className="text-link" disabled={!!pending} onClick={() => void ask(turn.question, turn.mode, turn.top_k ?? DEFAULT_TOP_K)}>Tentar novamente</button></p>
                 : <div className="answer"><Markdown>{turn.answer}</Markdown></div>}
               <div className="response-actions">
-                {turn.retrieval?.context.filter(hit => turn.citations.includes(hit.id)).map(hit => <button className="secondary source" key={hit.id} onClick={() => setSource(hit)}><BookOpen size={15}/>{sourceName(hit)}</button>)}
+                {turn.retrieval?.context.filter(hit => turn.citations.includes(hit.id)).map(hit => <button className="secondary source" key={hit.id} onClick={() => setSource({hit, version: turn.retrieval?.version})}><BookOpen size={15}/>{sourceName(hit)}</button>)}
                 {turn.retrieval && <button className="secondary" onClick={() => setRankings(turn)}><ChartNoAxesColumnIncreasing size={16}/> Ver rankings</button>}
               </div>
             </div>
@@ -136,17 +145,30 @@ function App() {
           {error && <p className="feedback" role="alert">{error}</p>}
           <textarea rows={2} required maxLength={2000} aria-label="Sua pergunta" placeholder="Pergunte sobre seus documentos…"
             value={draft} onChange={event => setDraft(event.target.value)}
-            onKeyDown={event => { if (event.key === 'Enter' && !event.shiftKey && !event.nativeEvent.isComposing) { event.preventDefault(); void ask(draft, mode); } }}/>
+            onKeyDown={event => { if (event.key === 'Enter' && !event.shiftKey && !event.nativeEvent.isComposing) { event.preventDefault(); event.currentTarget.form?.requestSubmit(); } }}/>
           <div className="composer-controls">
             <div className="mode" role="group" aria-label="Modo de busca">{modes.map(value => <button key={value} type="button"
               onClick={() => setMode(value)} className={value === mode ? 'selected' : ''} aria-pressed={value === mode}>{labels[value]}</button>)}</div>
-            <button className="send" type="submit" aria-label="Enviar pergunta" disabled={!!pending || !draft.trim()}><ArrowUp size={19}/></button>
+            <div className="composer-send">
+              <label className="top-k">
+                Top‑K
+                <input type="number" min={1} max={MAX_TOP_K} required inputMode="numeric" value={topKInput}
+                  title="Quantidade máxima de resultados por ranking"
+                  onChange={event => setTopKInput(event.target.value)}/>
+              </label>
+              <button className="send" type="submit" aria-label="Enviar pergunta" disabled={!!pending || !draft.trim() || !topKValid}><ArrowUp size={19}/></button>
+            </div>
           </div>
         </form>
       </div>}
     </main>
-    {rankings && !source && <Rankings turn={rankings} close={() => setRankings(null)} openSource={setSource}/>}
-    {source && <Modal title="Trecho da fonte" close={() => setSource(null)}><h3>{sourceName(source)}</h3><code>{source.id}</code><p className="verbatim">{source.text}</p></Modal>}
+    {rankings && !source && <Rankings turn={rankings} close={() => setRankings(null)} openSource={hit => setSource({hit, version: rankings.retrieval?.version})}/>}
+    {source && <Modal title="Trecho da fonte" close={() => setSource(null)}>
+      <h3>{sourceName(source.hit)}</h3><code>{source.hit.id}</code><p className="verbatim">{source.hit.text}</p>
+      {source.version && source.hit.document_id && source.hit.has_original
+        ? <OriginalDownload collection={source.version} documentId={source.hit.document_id}/>
+        : <p className="source-note">O arquivo original desta versão não foi guardado.</p>}
+    </Modal>}
   </div>;
 }
 

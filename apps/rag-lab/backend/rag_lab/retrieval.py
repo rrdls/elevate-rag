@@ -9,11 +9,10 @@ import tiktoken
 from qdrant_client import QdrantClient, models
 
 from .config import EMBEDDING_MODEL, QDRANT_URL
-from .contract import MODES
+from .contract import DEFAULT_TOP_K, MODES
 from .providers import embeddings
 from .store import active, db, dump, version
 
-TOP_K = 12
 CONTEXT_TOKENS = 2200
 qdrant = QdrantClient(url=QDRANT_URL, timeout=45)
 
@@ -42,7 +41,11 @@ def publish(preview_id):
         collection = "elevate_" + preview_id
         catalog = list(previous["documents"]) if previous else []
         catalog = [doc for doc in catalog if doc["id"] != document_id]
-        catalog.append({"id": document_id, "name": new["name"], "count": len(new["chunks"]), "config": new["config"]})
+        original = connection.execute("SELECT 1 FROM originals WHERE preview = ?", (preview_id,)).fetchone()
+        catalog.append({
+            "id": document_id, "name": new["name"], "count": len(new["chunks"]), "config": new["config"],
+            "original_preview": preview_id if original else None,
+        })
         records = []
         if previous:
             cursor = None
@@ -54,7 +57,7 @@ def publish(preview_id):
                     break
         records.extend((str(uuid5(NAMESPACE_URL, f"{preview_id}/{index}")), {
             **chunk, "document_id": document_id, "source": new["name"], "number": index,
-            "config": new["config"], "embedding_model": EMBEDDING_MODEL,
+            "config": new["config"], "embedding_model": EMBEDDING_MODEL, "has_original": original is not None,
         }, None) for index, chunk in enumerate(new["chunks"], start=1))
         average = max(1.0, sum(len(terms(payload["text"])) for _, payload, _ in records) / len(records))
         if qdrant.collection_exists(collection):
@@ -90,18 +93,18 @@ def publish(preview_id):
     return {"version": collection}
 
 
-def search(collection, name, vector):
-    hits = qdrant.query_points(collection, using=name, query=vector, limit=TOP_K, with_payload=True).points
+def search(collection, name, vector, top_k):
+    hits = qdrant.query_points(collection, using=name, query=vector, limit=top_k, with_payload=True).points
     return [dict(item.payload, id=str(item.id), score=item.score, rank=index)
             for index, item in enumerate(hits, start=1)]
 
 
-def semantic(snapshot, query):
+def semantic(snapshot, query, top_k):
     vector = embeddings([query], snapshot["model"])[0]
-    return search(snapshot["id"], "dense", vector)
+    return search(snapshot["id"], "dense", vector, top_k)
 
 
-def fuse(lexical, semantic_hits):
+def fuse(lexical, semantic_hits, top_k):
     scores = defaultdict(float)
     records = {}
     for hit in [*lexical, *semantic_hits]:
@@ -109,17 +112,18 @@ def fuse(lexical, semantic_hits):
         records[hit["id"]] = hit
     order = sorted(scores, key=lambda hit_id: (-scores[hit_id], hit_id))
     return [dict(records[hit_id], score=scores[hit_id], rank=index)
-            for index, hit_id in enumerate(order[:TOP_K], start=1)]
+            for index, hit_id in enumerate(order[:top_k], start=1)]
 
 
-def retrieve(query, mode):
+def retrieve(query, mode, top_k=DEFAULT_TOP_K):
     snapshot = version()
     ranks = {name: [] for name in MODES}
     states = {name: "ok" for name in MODES}
     if snapshot:
         with ThreadPoolExecutor(max_workers=2) as executor:
-            lexical = executor.submit(search, snapshot["id"], "lexical", lexical_document(query, 1.0)) if terms(query) else None
-            dense = executor.submit(semantic, snapshot, query)
+            lexical = (executor.submit(search, snapshot["id"], "lexical", lexical_document(query, 1.0), top_k)
+                       if terms(query) else None)
+            dense = executor.submit(semantic, snapshot, query, top_k)
             for name, pending in (("lexical", lexical), ("semantic", dense)):
                 if pending is not None:
                     try:
@@ -127,7 +131,7 @@ def retrieve(query, mode):
                     except Exception:
                         states[name] = "unavailable"
         if all(states[name] == "ok" for name in ("lexical", "semantic")):
-            ranks["hybrid"] = fuse(ranks["lexical"], ranks["semantic"])
+            ranks["hybrid"] = fuse(ranks["lexical"], ranks["semantic"], top_k)
         else:
             states["hybrid"] = "unavailable"
     encoder = tiktoken.get_encoding("cl100k_base")
@@ -140,5 +144,5 @@ def retrieve(query, mode):
             remaining -= size
         if len(context) == 5:
             break
-    return {"query": query, "version": snapshot["id"] if snapshot else None, "mode": mode,
+    return {"query": query, "version": snapshot["id"] if snapshot else None, "mode": mode, "top_k": top_k,
             "rankings": ranks, "states": states, "context": context}

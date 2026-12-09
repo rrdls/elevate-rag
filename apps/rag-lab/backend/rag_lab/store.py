@@ -15,6 +15,7 @@ def db(*, write=False):
         with connection:
             connection.executescript("""
                 CREATE TABLE IF NOT EXISTS previews(id TEXT PRIMARY KEY, data TEXT NOT NULL);
+                CREATE TABLE IF NOT EXISTS originals(preview TEXT PRIMARY KEY, content BLOB NOT NULL);
                 CREATE TABLE IF NOT EXISTS versions(id TEXT PRIMARY KEY, model TEXT NOT NULL,
                   dimension INTEGER NOT NULL, documents TEXT NOT NULL);
                 CREATE TABLE IF NOT EXISTS publications(preview TEXT PRIMARY KEY, version TEXT NOT NULL);
@@ -28,10 +29,11 @@ def db(*, write=False):
         connection.close()
 
 
-def save_preview(data):
+def save_preview(data, original):
     key = uuid4().hex
     with db() as connection:
         connection.execute("INSERT INTO previews VALUES (?, ?)", (key, dump(data)))
+        connection.execute("INSERT INTO originals VALUES (?, ?)", (key, original))
     return key
 
 

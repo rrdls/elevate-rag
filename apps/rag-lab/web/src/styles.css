@@ -49,7 +49,11 @@ main{min-width:0;display:flex;flex-direction:column;min-height:0}
 .source{text-align:left;max-width:100%;overflow-wrap:anywhere}
 .composer{width:min(760px,calc(100% - 48px));margin:0 auto 18px;border-radius:15px;border:1px solid var(--line);background:white;padding:10px 12px;box-shadow:0 8px 24px #0f172a0c}
 .composer textarea{width:100%;resize:vertical;max-height:28vh;min-height:57px;border:0;padding:9px 6px;background:transparent;color:var(--ink)}
-.composer-controls{display:flex;align-items:center;justify-content:space-between;gap:9px}
+.composer-controls{display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap}
+.composer-send{display:flex;align-items:center;gap:8px;margin-left:auto}
+.top-k{display:flex;align-items:center;gap:5px;color:var(--muted);font-size:12px;white-space:nowrap}
+.top-k input{width:47px;height:30px;border:1px solid var(--line);border-radius:6px;background:var(--white);color:var(--ink);padding:4px 5px}
+.top-k input:invalid{border-color:#ad513b}
 .mode,.ranking-tabs{display:inline-flex;gap:3px;padding:3px;border-radius:8px;background:#eef2f5}
 .mode button,.ranking-tabs button{border:0;border-radius:6px;background:none;padding:6px 9px;color:var(--muted);font-size:12px}
 .mode .selected,.ranking-tabs .selected{background:var(--tint);color:#075c55;box-shadow:0 0 0 1px #9ac5be;font-weight:700}
@@ -96,6 +100,10 @@ main{min-width:0;display:flex;flex-direction:column;min-height:0}
 .base-index span,.document-list small,.record-list span{display:block;margin-top:4px;color:var(--muted);font-size:12px}
 .document-list button,.record-list button{display:flex;align-items:center;gap:9px;width:100%;padding:13px 3px;border:0;border-bottom:1px solid var(--line);background:none;color:var(--ink);text-align:left}
 .document-list button span{flex:1;overflow-wrap:anywhere}
+.document-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:3px 0;border-bottom:1px solid var(--line)}
+.document-row button{flex:1 1 180px;min-width:0;border-bottom:0}
+.download-original{text-decoration:none;flex:none}
+.source-note{color:var(--muted);font-size:13px}
 .record-list button:hover,.document-list button:hover,.record-list button[aria-pressed=true]{background:var(--tint)}
 .record-list button{display:block;overflow:hidden}
 .record-list span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}

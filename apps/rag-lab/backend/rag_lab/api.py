@@ -1,10 +1,11 @@
 import asyncio
 import json
 from pathlib import Path
+from urllib.parse import quote
 from uuid import uuid4
 
 import httpx
-from fastapi import FastAPI, File, Form, HTTPException, UploadFile
+from fastapi import FastAPI, File, Form, HTTPException, Response, UploadFile
 from langchain_core.messages import HumanMessage, SystemMessage
 from mcp import ClientSession
 from mcp.client.streamable_http import streamable_http_client
@@ -13,7 +14,7 @@ from pydantic import BaseModel, Field, ValidationError
 from .config import CHAT_MODEL, EMBEDDING_MODEL, MCP_URL
 from .ingestion import ChunkConfig, preview
 from .providers import Reply, chat
-from .contract import MODES, Mode, Retrieval
+from .contract import DEFAULT_TOP_K, MODES, Mode, Retrieval, TopK
 from .retrieval import publish, qdrant
 from .store import db, dump, save_preview, version
 
@@ -23,20 +24,25 @@ app = FastAPI(title="Laboratório RAG do Elevate")
 class Question(BaseModel):
     question: str = Field(min_length=1, max_length=2000)
     mode: Mode
+    top_k: TopK = DEFAULT_TOP_K
 
 
-async def call_mcp(query, mode):
+async def call_mcp(query, mode, top_k=DEFAULT_TOP_K):
     async with httpx.AsyncClient(timeout=90) as http:
         async with streamable_http_client(MCP_URL, http_client=http) as (reader, writer, _):
             async with ClientSession(reader, writer) as session:
                 await session.initialize()
-                result = await session.call_tool("retrieve_evidence", {"query": query, "mode": mode})
+                result = await session.call_tool(
+                    "retrieve_evidence", {"query": query, "mode": mode, "top_k": top_k},
+                )
     if result.isError or not result.structuredContent:
         raise ValueError("Falha na ferramenta MCP.")
     raw = result.structuredContent
     output = Retrieval.model_validate(raw.get("result", raw))
-    if (output.query != query or output.mode != mode or set(output.rankings) != set(MODES)
+    if (output.query != query or output.mode != mode or output.top_k != top_k
+            or set(output.rankings) != set(MODES)
             or set(output.states) != set(MODES)
+            or any(len(ranking) > top_k for ranking in output.rankings.values())
             or any(state not in {"ok", "unavailable"} for state in output.states.values())
             or any(hit not in output.rankings[mode] for hit in output.context)):
         raise ValueError("Resultado MCP incompatível com a pergunta.")
@@ -65,7 +71,7 @@ def create_preview(file: UploadFile = File(), strategy: str = Form(), size: int 
         raise HTTPException(422, "Use tamanho entre 100 e 4.000 e overlap menor que o tamanho, de até 1.000.") from None
     except ValueError as exc:
         raise HTTPException(422, str(exc)) from None
-    return {**data, "id": save_preview(data)}
+    return {**data, "id": save_preview(data, raw)}
 
 
 @app.post("/api/previews/{preview_id}/publish")
@@ -83,6 +89,25 @@ def activate(preview_id: str):
 @app.get("/api/base")
 def base():
     return version()
+
+
+@app.get("/api/base/{collection}/documents/{document_id}/original")
+def download_original(collection: str, document_id: str):
+    with db() as connection:
+        row = connection.execute("SELECT documents FROM versions WHERE id = ?", (collection,)).fetchone()
+        document = next((item for item in json.loads(row["documents"]) if item["id"] == document_id), None) if row else None
+        original = None
+        if document and document.get("original_preview"):
+            original = connection.execute(
+                "SELECT content FROM originals WHERE preview = ?", (document["original_preview"],),
+            ).fetchone()
+    if not original or not document:
+        raise HTTPException(404, "Arquivo original indisponível. Reenvie o documento pela ingestão.")
+    filename = quote(document["name"], safe="")
+    return Response(original["content"], media_type="application/octet-stream", headers={
+        "Content-Disposition": f"attachment; filename*=UTF-8''{filename}",
+        "X-Content-Type-Options": "nosniff",
+    })
 
 
 @app.get("/api/base/{collection}/records")
@@ -145,10 +170,10 @@ async def ask(chat_id: str, request: Question):
     query = question
     if previous and len(question.split()) <= 7 and question.lower().startswith(("e ", "qual ", "quanto ", "como assim")):
         query = (question + " " + previous[0]["query"])[:2000]
-    turn = {"id": uuid4().hex, "question": question, "mode": request.mode, "query": query,
+    turn = {"id": uuid4().hex, "question": question, "mode": request.mode, "query": query, "top_k": request.top_k,
             "answer": "", "citations": [], "sent": [], "retrieval": None, "error": None}
     try:
-        retrieved = await call_mcp(query, request.mode)
+        retrieved = await call_mcp(query, request.mode, request.top_k)
     except Exception:
         turn["error"] = "O MCP de recuperação está indisponível. Tente novamente."
     else:

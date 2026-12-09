@@ -27,7 +27,7 @@ O upload processa PDF com texto, Markdown e TXT. Cada publicação ativa uma nov
 
 ## MCP
 
-A API chama `retrieve_evidence` uma vez por pergunta. A ferramenta recebe `query` e `mode` (`lexical`, `semantic` ou `hybrid`) e devolve os rankings, seus estados e o contexto selecionado. A API chama o modelo em seguida e valida os IDs das fontes citadas.
+A API chama `retrieve_evidence` uma vez por pergunta. A ferramenta recebe `query`, `mode` (`lexical`, `semantic` ou `hybrid`) e `top_k` (1 a 50, padrão 12). Ela aplica o limite aos três rankings e devolve seus estados e o contexto selecionado. O contexto continua limitado a cinco trechos e ao orçamento de tokens. A API chama o modelo em seguida e valida os IDs das fontes citadas.
 
 Para inspecionar o serviço local, use `docker compose logs -f mcp`. O SDK Python acessa o endpoint com transporte Streamable HTTP. Em outro contêiner na rede do Compose, use a URL `http://mcp:8026/mcp`.
 

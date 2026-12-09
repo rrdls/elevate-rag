@@ -2,13 +2,14 @@ import * as Select from '@radix-ui/react-select';
 import { Check, ChevronDown, ChevronRight, FileText, UploadCloud } from 'lucide-react';
 import { useEffect, useId, useRef, useState, type FormEvent } from 'react';
 import { api, sourceName } from './lab';
+import { OriginalDownload } from './original-download';
 
 type Config = {strategy: string; size: number; overlap: number};
 type Chunk = {text: string; page?: number; section?: string; offset?: number};
 type Preview = {id: string; name: string; config: Config; chunks: Chunk[]};
-type RecordMeta = Chunk & {id: string; source: string; number: number; embedding_model: string; config: Config};
+type RecordMeta = Chunk & {id: string; source: string; document_id: string; number: number; embedding_model: string; config: Config};
 type RecordDetail = RecordMeta & {vectors: {dense: number[]; lexical?: {indices: number[]; values: number[]}}};
-type Catalog = {id: string; dimension: number; model: string; documents: {id: string; name: string; count: number; config: Config}[]};
+type Catalog = {id: string; dimension: number; model: string; documents: {id: string; name: string; count: number; config: Config; original_preview?: string | null}[]};
 type RecordPage = {items: RecordMeta[]; cursor: string | null};
 const strategies: Record<string, string> = {structural: 'Estrutural', recursive: 'Recursivo', fixed: 'Fixo'};
 
@@ -133,9 +134,12 @@ export function KnowledgeBase() {
       </div>
       <div className="panel document-list"><h2>Documentos{base ? ' · ' + base.documents.length : ''}</h2>
         {!base && <p>Nenhum documento publicado. Adicione um arquivo para começar.</p>}
-        {base?.documents.map(item => <button key={item.id} disabled={busy} onClick={() => void openDocument(item.id)}>
-          <FileText size={19}/><span><strong>{item.name}</strong><small>{item.count} trechos · {strategies[item.config.strategy]}</small></span><ChevronRight size={17}/>
-        </button>)}
+        {base?.documents.map(item => <div className="document-row" key={item.id}>
+          <button disabled={busy} onClick={() => void openDocument(item.id)}>
+            <FileText size={19}/><span><strong>{item.name}</strong><small>{item.count} trechos · {strategies[item.config.strategy]}</small></span><ChevronRight size={17}/>
+          </button>
+          {item.original_preview && <OriginalDownload collection={base.id} documentId={item.id}/>}
+        </div>)}
       </div>
     </>}
     {tab === 'ingest' && <>
@@ -187,6 +191,9 @@ export function KnowledgeBase() {
         {!record ? <p>Selecione um trecho para abrir seus dados.</p> : <>
           <p><strong>{sourceName(record)}</strong></p><code className="break">{record.id}</code>
           <p className="verbatim">{record.text}</p>
+          {base?.documents.some(item => item.id === record.document_id && item.original_preview)
+            ? <OriginalDownload collection={base.id} documentId={record.document_id}/>
+            : <p><small>Reenvie o documento para disponibilizar o arquivo original.</small></p>}
           <dl><dt>Estratégia</dt><dd>{strategies[record.config.strategy]}</dd><dt>Tamanho e overlap</dt><dd>{record.config.size} / {record.config.overlap}</dd>
             <dt>Posição no bloco</dt><dd>{record.offset ?? '—'}</dd><dt>Modelo de embedding</dt><dd>{record.embedding_model}</dd></dl>
           <details><summary>Vetor semântico · {record.vectors.dense.length} dimensões</summary><pre>{JSON.stringify(record.vectors.dense)}</pre></details>
