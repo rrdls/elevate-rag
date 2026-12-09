@@ -1,7 +1,7 @@
 import { useId, useState } from 'react';
-import { ArrowRight, BookOpen, BrainCircuit, Database, FileText, GitMerge, Hash, Layers, ListChecks, MessageSquare, Search } from 'lucide-react';
+import { ArrowRight, BookOpen, BrainCircuit, Database, FileText, Files, GitMerge, Hash, Layers, ListChecks, MessageSquare, Search } from 'lucide-react';
 import { Columns, Diagram, Edge, Items, Node, Note, Panel, Quote } from './Primitives';
-import { Code, Compare } from './Teaching';
+import { Code, Compare, Sheet } from './Teaching';
 import { modulePages } from './Series';
 
 const recording = '/gravacao/capitulo-4#';
@@ -14,12 +14,14 @@ const sources = {
 };
 
 const lessons = [
-  ['4.1','Similaridade semântica','Do texto ao vetor e à comparação por direção.',BrainCircuit,sources.embeddings],
+  ['4.1','Similaridade semântica','Recuperação de informações com base na proximidade de significado, mesmo quando os textos utilizam palavras diferentes.',BrainCircuit,sources.embeddings],
   ['4.2','Similaridade lexical','Termos, identificadores e pontuação com BM25.',Hash,sources.lexical],
   ['4.3','Busca híbrida','Sinais complementares e fusão de rankings.',GitMerge,sources.hybrid],
 ] as const;
 const {opening,page}=modulePages(4,lessons,{});
 
+const remoteQuery = 'Como conectar de casa?';
+const sampleEmbedding = '[0.12, -0.83, 0.29, …, 0.41]';
 const vpnQuery = 'Como corrigir o erro VPN-403 ao conectar de casa?';
 const corpus = {
   D1: {title:'VPN-403 e acesso remoto', text:'VPN-403: o cliente VPN rejeitou o certificado. Renove o certificado para recuperar o acesso remoto.'},
@@ -31,6 +33,7 @@ const corpus = {
 function SemanticMap() {
   return <Diagram height={330} label="Mapa conceitual. A frase conectar de casa aparece perto de acessar a rede fora do escritório. O texto sobre despesas de hotel aparece em outra região.">
     <rect x={1} y={1} width={1486} height={325} rx={22} fill="#F8FAFC" stroke="#CBD5E1" strokeWidth={2}/>
+    <text x={75} y={50} className="e-svg-small">Espaço vetorial · representação ilustrativa em 2D</text>
     <path d="M46 291 H1440 M46 291 V28" fill="none" stroke="#94A3B8" strokeWidth={2}/>
     <ellipse cx={438} cy={169} rx={336} ry={108} fill="#E7F1F1" stroke="#0F766E" strokeDasharray="7 7" opacity=".83"/>
     <ellipse cx={1119} cy={157} rx={225} ry={85} fill="#EFF6FF" stroke="#245585" strokeDasharray="7 7" opacity=".83"/>
@@ -118,7 +121,15 @@ function CosineLab() {
       <Compare cards={anglePresets.map(([degrees,label])=>[label,
         <><AngleSketch angle={degrees}/><p><strong>{degrees}° · cosseno {formatCosine(degrees)}</strong></p></>,Layers])}/>
     </div>
-    <Note>Se B mudar de comprimento e continuar apontando na mesma direção, o cosseno fica igual.</Note>
+    <div className="e-cosine-definition">
+      <div className="e-cosine-equation" role="math" aria-label="Cosseno de A e B igual ao produto escalar de A e B dividido pelo produto das normas de A e B">
+        <span>cos(A, B) =</span>
+        <span className="e-cosine-fraction"><span>A · B</span><span>‖A‖ × ‖B‖</span></span>
+      </div>
+      <p><strong>A · B</strong> · produto escalar, a soma dos produtos das coordenadas correspondentes.<br/>
+        <strong>‖A‖ e ‖B‖</strong> · normas euclidianas, os comprimentos dos vetores.</p>
+    </div>
+    <Note>De −1 a 1, independentemente do comprimento. O score mede similaridade vetorial, sem indicar chance de acerto.</Note>
   </>;
 }
 
@@ -172,42 +183,139 @@ function HybridFlow() {
   </Diagram>;
 }
 
+function ContrastiveEffect() {
+  return <svg className="e-contrastive-effect" viewBox="0 0 650 290" role="img"
+    aria-label="A âncora está à esquerda. Uma seta mostra o exemplo positivo se aproximando da âncora. Outra mostra o exemplo negativo se afastando. Esquema ilustrativo.">
+    <path d="M88 32 V254" fill="none" stroke="#94A3B8" strokeWidth={2} strokeDasharray="5 6"/>
+    <circle cx={88} cy={143} r={10} fill="#0F172A"/>
+    <text x={88} y={178} textAnchor="middle" className="e-svg-label">Âncora</text>
+    <text x={172} y={44} className="e-svg-label">Positivo se aproxima</text>
+    <circle cx={365} cy={88} r={8} fill="#F8FAFC" stroke="#0F766E" strokeWidth={3}/>
+    <Edge d="M352 88 H180"/>
+    <circle cx={164} cy={88} r={9} fill="#0F766E"/>
+    <text x={172} y={205} className="e-svg-label">Negativo se afasta</text>
+    <circle cx={365} cy={246} r={8} fill="#F8FAFC" stroke="#245585" strokeWidth={3}/>
+    <Edge d="M378 246 H566"/>
+    <circle cx={582} cy={246} r={9} fill="#245585"/>
+  </svg>;
+}
+
+const semanticScores = [['D2', '0,91'], ['D1', '0,85'], ['D3', '0,49']] as const;
+
+function CompatibleEmbeddings() {
+  return <Diagram height={292} label="O mesmo modelo processa a consulta e o documento em duas entradas separadas. Os dois vetores compatíveis são comparados pelo cosseno. Score ilustrativo de 0,91.">
+    <Node x={5} y={13} w={423} h={113} icon={MessageSquare} lines={['Pergunta do usuário','Como conectar de casa?']}/>
+    <Node x={5} y={141} w={423} h={145} icon={FileText} lines={[
+      'Trecho D2','Para usar a rede corporativa','fora do escritório, configure','o cliente VPN.',
+    ]}/>
+    <Edge d="M428 69 H455"/><Edge d="M428 213 H455"/>
+    <Node x={468} y={25} w={263} h={88} icon={BrainCircuit} lines={['Modelo de','embedding']} tone="dark"/>
+    <Node x={468} y={169} w={263} h={88} icon={BrainCircuit} lines={['Modelo de','embedding']} tone="dark"/>
+    <Edge d="M731 69 H763"/><Edge d="M731 213 H763"/>
+    <Node x={776} y={25} w={272} h={88} icon={Layers} lines={['Vetor','da consulta']} tone="blue"/>
+    <Node x={776} y={169} w={272} h={88} icon={Layers} lines={['Vetor','do documento']} tone="blue"/>
+    <Edge d="M1048 69 H1090 V116 H1142"/>
+    <Edge d="M1048 213 H1090 V155 H1142"/>
+    <Node x={1155} y={78} w={328} h={116} icon={ListChecks} lines={['Similaridade','de cosseno',semanticScores[0][1]+' · ilustrativo']} tone="teal"/>
+  </Diagram>;
+}
+
+function VectorSearchFlow() {
+  return <Diagram height={262} label="Offline, o modelo transforma chunks em vetores organizados no índice. Online, o modelo transforma a pergunta em vetor. A busca consulta o índice, compara vetores e retorna um ranking.">
+    <text x={12} y={26} className="e-svg-label">Offline · Ingestão</text>
+    <Node x={12} y={42} w={288} h={79} icon={Files} lines={['Chunks dos','documentos']}/>
+    <Edge d="M300 82 H324"/>
+    <Node x={337} y={42} w={310} h={79} icon={BrainCircuit} lines={['Modelo de','embedding']} tone="dark"/>
+    <Edge d="M647 82 H673"/>
+    <Node x={686} y={42} w={334} h={79} icon={Database} lines={['Índice vetorial']} tone="teal"/>
+    <text x={1040} y={72} className="e-svg-small">Organiza os vetores para</text>
+    <text x={1040} y={99} className="e-svg-small">recuperar candidatos com eficiência.</text>
+    <Edge d="M853 121 V170"/>
+    <text x={12} y={165} className="e-svg-label">Online · Consulta</text>
+    <Node x={12} y={183} w={288} h={79} icon={MessageSquare} lines={['Pergunta','do usuário']}/>
+    <Edge d="M300 223 H324"/>
+    <Node x={337} y={183} w={310} h={79} icon={BrainCircuit} lines={['Modelo de','embedding']} tone="dark"/>
+    <Edge d="M647 223 H673"/>
+    <Node x={686} y={183} w={334} h={79} icon={Search} lines={['Busca por','similaridade']} tone="blue"/>
+    <Edge d="M1020 223 H1051"/>
+    <Node x={1064} y={183} w={412} h={79} icon={ListChecks} lines={['Ranking de candidatos']} tone="teal"/>
+  </Diagram>;
+}
+
 export const module04 = [
   opening,
-  page('4.1.1','Do texto ao vetor','texto ao vetor',<>
+  page('4.1.1','Embeddings: do texto ao vetor','do texto ao vetor',<>
     <div className="e-embedding-transform">
       <Panel icon={FileText} title="Texto de entrada"><p>{corpus.D2.text}</p></Panel>
       <ArrowRight size={34} strokeWidth={1.8} aria-hidden/>
-      <Panel icon={BrainCircuit} title="Modelo de embedding" tone="dark"><p>Transforma o texto em coordenadas aprendidas.</p></Panel>
+      <Panel icon={BrainCircuit} title="Modelo de embedding" tone="dark"><p>Transforma o texto em uma representação vetorial aprendida.</p></Panel>
       <ArrowRight size={34} strokeWidth={1.8} aria-hidden/>
-      <Panel icon={Layers} title="Vetor de saída" tone="teal"><Code>[0.12, -0.83, 0.29, …, 0.41]</Code></Panel>
+      <Panel icon={Layers} title="Vetor de saída" tone="teal"><Code>{sampleEmbedding}</Code></Panel>
     </div>
-    <Note>Vetor ilustrativo. A dimensão é o número de valores produzidos pelo modelo.</Note>
-  </>,'Mostre o texto de entrada e leia alguns valores de saída. O exemplo mostra o formato de um embedding, sem representar uma execução medida.'),
-  page('4.1.1','O que acompanha o vetor','acompanha o vetor',<Columns>
-    <Panel icon={Database} title="Registro ilustrativo">
-      <Code>{'id: "D2"\nvetor: [0.12, -0.83, 0.29, …, 0.41]\ntexto: "'+corpus.D2.text+'"\nmetadados: { fonte: "Guia de acesso remoto" }'}</Code>
-    </Panel>
-    <Panel icon={BookOpen} title="O papel de cada campo" tone="teal"><Items items={[
-      {icon:Hash,text:'ID identifica o trecho.'},{icon:Layers,text:'Vetor permite comparar representações.'},
-      {icon:FileText,text:'Texto contém a evidência original.'},{icon:BookOpen,text:'Metadados ajudam a localizar a fonte.'},
-    ]}/></Panel>
-  </Columns>,'Use o D2 que acabou de virar vetor. O registro é um esquema didático. Em uma implementação, o texto e os metadados podem ser armazenados junto do vetor ou acessados pelo ID.',
-    undefined,sources.cosine),
+    <Compare cards={[
+      ['Vetor','Sequência ordenada de valores numéricos.',Layers],
+      ['Dimensionalidade','Quantidade de coordenadas. Em modelos reais, pode chegar a centenas ou milhares.',Hash,'neutral'],
+    ]}/>
+    <Note>Vetor ilustrativo. O significado é representado pelo conjunto das coordenadas. Cada dimensão pode ter uma interpretação difícil de isolar.</Note>
+  </>,'Mostre o texto e leia alguns valores do vetor ilustrativo. Um modelo de embedding produz coordenadas para comparação. Um LLM de geração produz texto. Se for útil, mencione tokenização, encoder e pooling como etapas possíveis. Compare dimensionalidade, qualidade medida na tarefa e custo de memória sem supor que vetores maiores sempre recuperam melhor.',
+    'Um embedding é uma representação numérica aprendida de uma informação, expressa como um vetor em um espaço de representação.'),
+  page('4.1.1','Como o modelo aprende representações?','aprende representações?',<>
+    <Columns>
+      <Panel icon={FileText} title="Exemplos de treinamento">
+        <Items items={[
+          {icon:MessageSquare,text:<span><strong>Âncora · referência</strong><br/>{remoteQuery}</span>},
+          {icon:FileText,text:<span><strong>Positivo · texto relacionado</strong><br/>{corpus.D2.text}</span>},
+          {icon:FileText,text:<span><strong>Negativo · texto não relacionado</strong><br/>O limite de reembolso de hospedagem é de R$ 300 por diária.</span>},
+        ]}/>
+      </Panel>
+      <Panel icon={Layers} title="Efeito desejado nos embeddings" tone="teal">
+        <ContrastiveEffect/>
+      </Panel>
+    </Columns>
+    <Note>O aprendizado contrastivo é uma das estratégias de treinamento. As relações aprendidas dependem dos dados e do objetivo.</Note>
+  </>,'Durante o treinamento, o modelo aprende representações que favorecem relações úteis entre textos. Use os três exemplos para mostrar qual relação o objetivo recompensa. Os pontos e deslocamentos são ilustrativos. A definição descreve o efeito desejado segundo o critério de treinamento. Outros modelos podem empregar estratégias diferentes.',
+    'Aprendizado contrastivo aproxima representações relacionadas e afasta exemplos negativos, conforme o objetivo de treinamento.'),
   page('4.1.2','Textos diferentes, sentidos próximos','sentidos próximos',<>
     <SemanticMap/>
-    <Note>Mapa 2D ilustrativo. A proximidade depende de como o modelo representa cada texto.</Note>
-  </>,'A consulta usa “conectar de casa” e o guia D2 diz “acessar a rede fora do escritório”. Aponte a ideia compartilhada com vocabulário diferente. O desenho não é a projeção de vetores reais.'),
-  page('4.1.2','O cosseno compara a direção dos vetores','direção dos vetores',<CosineLab/>,
-    'Fixe o vetor A e gire B. Compare 0°, 90° e 180° com seus cossenos 1, 0 e −1. Use o marcador de ângulo reto para introduzir ortogonalidade. O cosseno é definido para vetores não nulos e depende da direção. Um score de similaridade não mede certeza factual.',
+    <p className="e-secondary"><strong>Espaço vetorial</strong> · Espaço matemático em que os vetores são organizados e comparados.</p>
+    <Note>Textos relacionados tendem a ter maior similaridade segundo a métrica utilizada. O mapa 2D é ilustrativo.</Note>
+  </>,'A consulta diz “conectar de casa” e o guia D2 diz “acessar a rede fora do escritório”. Aponte a ideia compartilhada com vocabulário diferente. A organização depende do modelo e da métrica. O esquema 2D não projeta vetores reais e outros textos podem ocupar regiões sobrepostas.',
+    'Similaridade semântica é o grau de proximidade de significado entre informações.'),
+  page('4.1.2','Similaridade de cosseno','cosseno',<CosineLab/>,
+    'Compare 0°, 90° e 180° com cossenos 1, 0 e −1. Calcule com A = [1, 2] e B = [2, 1]. O produto escalar é 1 × 2 + 2 × 1 = 4 e as duas normas são √5. O cosseno é 4/5 = 0,8. Uma mudança de escala positiva preserva a direção e o cosseno. Para vetores unitários, cosseno e produto escalar coincidem. A interpretação de valores e cortes depende do modelo, da métrica e dos dados.',
+    'Métrica que compara a direção de dois vetores não nulos pelo cosseno do ângulo entre eles.',sources.cosine),
+  page('4.1.3','Consulta e documento no mesmo espaço vetorial','mesmo espaço vetorial',<>
+    <CompatibleEmbeddings/>
+    <p className="e-secondary">Cada entrada é processada separadamente. Os vetores e o score do exemplo são ilustrativos.</p>
+    <Note>Ter a mesma quantidade de dimensões é insuficiente. Use o mesmo modelo ou encoders treinados para compartilhar um espaço de representação.</Note>
+  </>,'Mostre os dois caminhos até o cosseno. Alguns modelos usam instruções ou formatos distintos para consultas e documentos. Siga o contrato do modelo e a métrica recomendada. Uma troca de modelo pode exigir novos embeddings para os documentos e reindexação. O score é hipotético e será reutilizado no ranking.',
+    'Para comparar a consulta com o documento, seus embeddings precisam pertencer a um espaço de representação compatível.'),
+  page('4.1.3','O que acompanha o vetor','acompanha o vetor',<>
+    <Columns>
+      <Panel icon={Database} title="Registro ilustrativo">
+        <Code>{'id: "D2"\nvetor: '+sampleEmbedding+'\ntexto: "'+corpus.D2.text+'"\nmetadados: { fonte: "Guia de acesso remoto" }'}</Code>
+      </Panel>
+      <Panel icon={BookOpen} title="O papel de cada campo" tone="teal"><Items items={[
+        {icon:Hash,text:'ID identifica a unidade de recuperação.'},
+        {icon:Layers,text:'Vetor permite comparar o trecho com a consulta.'},
+        {icon:FileText,text:'Texto contém a evidência original que pode ser enviada ao LLM.'},
+        {icon:BookOpen,text:'Metadados ajudam a localizar, filtrar e rastrear a fonte.'},
+      ]}/></Panel>
+    </Columns>
+    <Note>O embedding ajuda a encontrar a informação. O texto original fornece a evidência para a resposta.</Note>
+  </>,'O registro é lógico. O texto e os metadados podem estar em outro sistema e ser recuperados pelo ID. O volume de memória depende da quantidade de vetores, das dimensões e do tipo numérico. O banco pode gerir registros e metadados, enquanto o índice organiza os vetores para a busca.',
     undefined,sources.cosine),
-  page('4.1.3','Pergunta e trecho no mesmo espaço','no mesmo espaço',<>
-    <Compare cards={[
-      ['Pergunta',<p>“Como conectar de casa?” vira um vetor de consulta.</p>,MessageSquare],
-      ['Trecho',<p>O guia D2 tem um vetor criado com uma representação compatível.</p>,Layers],
-    ]}/>
-    <Note>Para comparar os vetores, use o mesmo espaço. Ter o mesmo número de dimensões, por si só, é insuficiente.</Note>
-  </>,'Use o mesmo modelo ou codificadores de consulta e documento treinados para o mesmo espaço. Siga os formatos de entrada e a métrica recomendada. A troca do modelo pode exigir gerar novos vetores para o corpus.'),
+  page('4.1.3','Como funciona a busca vetorial?','busca vetorial?',<>
+    <VectorSearchFlow/>
+    <div className="e-semantic-examples">
+      <p><strong>Consulta</strong> · {remoteQuery} <span>Scores hipotéticos</span></p>
+      <Sheet headers={['Posição','Documento','Cosseno']} rows={semanticScores.map(([id, score], index)=>[
+        (index+1)+'º',id+' — '+corpus[id].title,score,
+      ])}/>
+    </div>
+    <Note>A métrica ordena os candidatos. Confira se o texto recuperado contém a evidência necessária.</Note>
+  </>,'Na ingestão, o modelo representa os chunks e o índice organiza os vetores. Na consulta, um encoder compatível produz o vetor que o mecanismo usa para buscar e atribuir scores. No exemplo, o maior cosseno vem primeiro. Recupere o texto original pelo registro ou ID para verificar a evidência e montar o contexto que vai ao LLM. O ranking e os scores são ilustrativos.',
+    'Busca vetorial recupera registros pela similaridade ou distância entre os vetores da consulta e do índice.',sources.cosine),
   page('4.2.1','Termos e identificadores exatos','identificadores exatos',<>
     <Quote>{vpnQuery}</Quote>
     <Compare cards={[

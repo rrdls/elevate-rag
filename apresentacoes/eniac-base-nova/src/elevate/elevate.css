@@ -215,6 +215,16 @@
 .e-embedding-transform { display: grid; grid-template-columns: 1fr 43px 1fr 43px 1.18fr; gap: 11px; align-items: stretch; }
 .e-embedding-transform > svg { place-self: center; color: #475569; }
 .e-embedding-transform .e-panel { display: flex; flex-direction: column; justify-content: center; min-height: 215px; }
+.e-contrastive-effect { display: block; width: 100%; }
+.e-body:has(.e-cosine-definition, .e-semantic-examples) { gap: 14px; }
+.e-cosine-definition { display: grid; grid-template-columns: 380px 1fr; align-items: center; gap: 26px; font-size: 25px; }
+.e-cosine-equation { display: flex; align-items: center; justify-content: center; gap: 14px; padding: 4px 15px; font-size: 30px; font-weight: 650; background: var(--surface); border-radius: 12px; }
+.e-cosine-fraction { display: grid; text-align: center; }
+.e-cosine-fraction span:first-child { border-bottom: 2px solid var(--ink); }
+.e-semantic-examples > p { display: flex; gap: 12px; align-items: baseline; margin-bottom: 8px; font-size: 24px; }
+.e-semantic-examples > p span { margin-left: auto; color: var(--muted); }
+.e-semantic-examples .e-matrix :is(th,td) { padding: 5px 16px; }
+
 
 .e-top-k-chart { padding: 20px 32px; border: 1px solid #CBD5E1; border-radius: 16px; background: #F8FAFC; }
 .e-top-k-heading { display: flex; gap: 30px; margin-bottom: 18px; color: #0F766E; }
