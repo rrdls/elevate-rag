@@ -31,14 +31,14 @@ A versão revisada tem 17 slides, incluindo as aberturas. As seções 1.2 e 1.3 
 | 10 | 2.2.1 | Entradas, saídas e momentos de execução nos dois cartões, com quatro motivos para separar os fluxos |
 | 11 | 2.2.2 | Oito nós do pipeline de ingestão preservados e legenda de responsabilidades |
 | 12 | 2.2.3 | Fonte, registros e índice diferenciados, com caminhos de preparação e recuperação |
-| 13 | 2.2.4 | Blocos e destino do laboratório preservados, com os três estados do documento |
+| 13 | 2.2.4 | Três estados do documento, da preparação à disponibilidade para busca |
 | 14 | 2.2.5 | Índice ligado à busca, etapas da consulta explícitas e seleção ilustrada pelo exemplo fictício |
 | 15 | 2.2.6 | Quatro cartões com o ponto de perda ou alteração da evidência e a etapa a investigar |
 | 16 | 2.2.7 | Arquitetura em duas faixas, citações, permissões e relação com os próximos módulos |
 
 ## Módulo 3 · Ingestão, Parsing e Chunking
 
-28 slides em 16:9, nas páginas 34 a 61 da série. A sequência vai da fonte ao registro publicado, usando a política fictícia de Home Office e retomando a política de viagens para demonstrar chunking. Os seis novos slides aprofundam layout, metadados, fronteiras semânticas, redundância, identidade e versionamento. O comparador continua interativo no navegador, com os quatro cortes em 2 × 2 no PDF. O controle de overlap e o destino do laboratório foram preservados. [Arquitetura básica de ingestão](http://localhost:5173/capitulo-2#2-10-arquitetura-basica-de-ingestao) · [Percurso de gravação](http://localhost:5173/gravacao/capitulo-3)
+28 slides em 16:9, nas páginas 34 a 61 da série. A sequência vai da fonte ao registro publicado, usando a política fictícia de Home Office e retomando a política de viagens para demonstrar chunking. Os seis novos slides aprofundam layout, metadados, fronteiras semânticas, redundância, identidade e versionamento. O comparador continua interativo no navegador, com os quatro cortes em 2 × 2 no PDF. O controle de overlap permanece disponível no navegador. [Arquitetura básica de ingestão](http://localhost:5173/capitulo-2#2-10-arquitetura-basica-de-ingestao) · [Percurso de gravação](http://localhost:5173/gravacao/capitulo-3)
 
 | Tela | Seção | Conferência visual e didática |
 | --- | --- | --- |
@@ -65,7 +65,7 @@ A versão revisada tem 17 slides, incluindo as aberturas. As seções 1.2 e 1.3 
 | 21 | 3.4.6 | Linha com moeda e cabeçalhos, função completa e FAQ com periodicidade |
 | 22 | 3.5 | Divisor de indexação e manutenção |
 | 23 | 3.5.1 | Dois canais de representação e indexação antes da atividade |
-| 24 | 3.5.2 | Botão original da prévia e checklist de inspeção |
+| 24 | 3.5.2 | Estados da publicação e checklist de inspeção |
 | 25 | 3.5.3 | Cinco identificadores, três execuções e comparação de repetição idempotente |
 | 26 | 3.5.4 | Atualização de R$ 800 para R$ 1.200 e tratamento dos chunks C4 e C5 |
 | 27 | 3.5.5 | V1 ativa durante a construção de V2, troca após validação e rollback |

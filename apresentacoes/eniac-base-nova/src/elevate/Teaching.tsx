@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
 import { BookOpen, FileText, Layers, Search, ShieldCheck, type LucideIcon } from 'lucide-react';
-import { Columns, Demo, Flow, Matrix, Note, Panel, type Tone } from './Primitives';
+import { Columns, Flow, Matrix, Note, Panel, type Tone } from './Primitives';
 
 type Comparison = readonly [title: string, body: ReactNode, icon?: LucideIcon, tone?: Tone];
 
@@ -25,10 +25,4 @@ export function Steps({titles, label, icons}: {titles:string[]; label?:string; i
 
 export function Sheet({headers,rows,note}: {headers:string[]; rows: ReactNode[][]; note?: ReactNode}) {
   return <><Matrix headers={headers} rows={rows}/>{note&&<Note>{note}</Note>}</>;
-}
-
-export function Practice({title,task,see,scope,target='ingestao'}: {
-  title:string;task:string;see:string;scope:string;target?:string;
-}) {
-  return <Demo title={title} task={task} observation={see} limit={scope} href={`http://localhost:5173/laboratorio#${target}`}/>;
 }

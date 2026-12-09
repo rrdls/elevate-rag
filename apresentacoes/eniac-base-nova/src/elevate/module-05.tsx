@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Activity, ArrowRight, BookOpen, BrainCircuit, ChartBar, Database, Files, FileText, Filter, Hash, Layers, ListChecks, MessageSquare, ScanText, Search, ShieldCheck } from 'lucide-react';
 import { Columns, Diagram, Edge, Items, Node, Note, Panel, Quote } from './Primitives';
-import { Compare, Practice, Sheet, Steps } from './Teaching';
+import { Compare, Sheet, Steps } from './Teaching';
 import { modulePages } from './Series';
 import { ContextWindowBar, HnswSketch, IvfSketch, NeighborSketch, TraceWaterfall } from './RetrievalDiagrams';
 
@@ -388,7 +388,7 @@ export const module05 = [
       </Panel>
     </Columns>
     <Note>Inclua evidência suficiente e evite tokens desnecessários. Contextos longos podem dificultar o uso de evidências no meio (Lost in the Middle).</Note>
-  </>,'A janela total de 12.000 inclui instruções, histórico, pergunta, evidências e reserva de saída. A aplicação destinou 4.000 às evidências. Com 2.900 selecionados, sobram 1.100 e o restante do pool fica de fora. O laboratório mede o orçamento em caracteres. O efeito de posição depende do modelo e da tarefa.',
+  </>,'A janela total de 12.000 inclui instruções, histórico, pergunta, evidências e reserva de saída. A aplicação destinou 4.000 às evidências. Com 2.900 selecionados, sobram 1.100 e o restante do pool fica de fora. O efeito de posição depende do modelo e da tarefa.',
     'Orçamento de contexto é a parte da janela reservada pela aplicação para incluir evidências no prompt.',
     sources.context+'/5-5-3-caber-no-limite-e-ainda-ser-suficiente'),
   page('5.4.3','Quando a evidência é suficiente?','evidência é suficiente?',<>
@@ -415,7 +415,7 @@ export const module05 = [
     <p className="e-secondary"><strong>Trace · recorte sequencial da recuperação.</strong> Abaixo do span pai, cada operação é um span filho.</p>
     <TraceWaterfall stages={stageTimes} total={totalTime}/>
     <Note>Tempos hipotéticos deste recorte. Registre IDs, configuração, decisões e tempos com o mínimo de dados sensíveis.</Note>
-  </>,'Logs descrevem eventos. Métricas quantificam comportamento. Traces correlacionam operações da mesma execução. Um span tem início e fim e pode ter filhos. O recorte simulado soma 295 ms em série e exclui processamento inicial, seleção e geração. D82 descartado neste cartão é um exemplo de evento, não um resultado do laboratório.',
+  </>,'Logs descrevem eventos. Métricas quantificam comportamento. Traces correlacionam operações da mesma execução. Um span tem início e fim e pode ter filhos. O recorte simulado soma 295 ms em série e exclui processamento inicial, seleção e geração. O descarte de D82 no cartão é um exemplo de evento.',
     'Observabilidade é compreender o comportamento interno do sistema pelos sinais produzidos durante a execução.',sources.evaluation),
   page('5.5.1','Onde a evidência se perdeu?','evidência se perdeu?',<>
     <Quote>Evidência esperada · D82, limite vigente no Brasil.</Quote>
@@ -445,11 +445,10 @@ export const module05 = [
     <div className="e-m5-trace-labels">
       <span>Consulta executada e filtros</span><span>IDs, scores e posições</span><span>Novos scores e posições</span><span>Motivo da exclusão</span><span>Evidências e tokens</span>
     </div>
-    <Practice title="Rastreie o trecho do limite" task={scenario+' Execute a consulta no corpus de ensaio e abra “O que foi configurado e o que foi executado?”.'}
-      see="Siga o ID da passagem do limite. Veja se ela ficou fora do pool, caiu no ranking ou foi descartada antes do contexto."
-      scope="Use os IDs reais exibidos na execução. Os IDs D17 e D82 dos exemplos são didáticos." target="chat"/>
-    <Note>Compare a configuração pedida com a efetiva. Siga a evidência pelo ID real para localizar a perda.</Note>
-  </>,'Confirme consulta, preset e filtros efetivos. Abra os candidatos, compare a ordem e confira o contexto usado. O trace é o da execução local. Proteja conteúdo e dados sensíveis ao registrar sinais para diagnóstico.',
+    <Quote>{scenario}</Quote>
+    <p className="e-secondary"><strong>Exemplo hipotético</strong> · D82 aparece no pool e na ordem após reranking. O trace registra o descarte por orçamento. A evidência ficou de fora na seleção de contexto.</p>
+    <Note>Compare a configuração pedida com a efetiva. Siga a evidência pelo ID registrado para localizar a perda.</Note>
+  </>,'Use o exemplo ilustrativo para separar recuperação, reranking e seleção. Confira a consulta executada, os filtros, a ordem e o motivo de descarte. Proteja conteúdo e dados sensíveis ao registrar sinais para diagnóstico.',
     undefined,sources.trace+'/5-6-4-do-pool-a-resposta-inspecionar-o-trace'),
   page('5.5.2','Latência e custo por etapa','custo por etapa',<>
     <Columns>

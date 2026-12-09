@@ -4,7 +4,7 @@ Piloto independente em React, Vite, Tailwind e SVG. A versão anterior do Codex 
 
 ## Curso Elevate RAG
 
-A apresentação do curso ocupa a rota [`elevate.html`](http://127.0.0.1:4312/elevate.html) no servidor iniciado por `npm run dev`. São sete módulos e 140 slides. O percurso destaca os módulos complementares 6 e 7 em âmbar. O rodapé dos slides de conteúdo mostra o número e o título da seção, com a posição dentro do módulo à direita. Use `G` para abrir o índice e `N` para consultar as notas e a seção correspondente na plataforma. As atividades que abrem o RAG Lab usam o servidor do projeto de referência em `localhost:5173`.
+A apresentação do curso ocupa a rota [`elevate.html`](http://127.0.0.1:4312/elevate.html) no servidor iniciado por `npm run dev`. São sete módulos e 140 slides. O percurso destaca os módulos complementares 6 e 7 em âmbar. O rodapé dos slides de conteúdo mostra o número e o título da seção, com a posição dentro do módulo à direita. Use `G` para abrir o índice e `N` para consultar as notas e a seção correspondente na plataforma.
 
 | Módulo | PDF |
 | --- | --- |

@@ -196,7 +196,7 @@ export const module06 = [
       ['Tabela',<Sheet headers={['Plano','Brasil','Portugal']} rows={ [['Basic','500','400'],['Pro','1.200','900']]}/>,Table2],
     ]}/>
     <Note>Preserve arquivo, página e elemento. Na tabela, mantenha ligados plano, país e valor.</Note>
-  </>,'Buscar por descrições é uma opção. Outra usa representações multimodais compatíveis. O demo da plataforma usa descrição manual ligada ao PDF. Uma tabela textual também pode ser recuperada por parsing que preserve sua estrutura.',
+  </>,'Buscar por descrições é uma opção. Outra usa representações multimodais compatíveis. Uma tabela textual também pode ser recuperada por parsing que preserve sua estrutura.',
     undefined,sources.multimodal),
   page('6.5.1','O agente escolhe a próxima ação','próxima ação',<IncidentLab/>,
     'Percorra seleção de ferramenta, argumento, observação e resposta. O ticket revela o serviço para a busca do runbook. Um fluxo programado também pode resolver este caso. Valide ferramentas permitidas, argumentos, orçamento e condição de parada na aplicação.',

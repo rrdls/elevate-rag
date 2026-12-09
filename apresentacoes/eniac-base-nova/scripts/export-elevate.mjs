@@ -213,12 +213,7 @@ try {
   }
   await toggles.last().press('Enter');
   assert.equal(await agendaSlide.locator('.e-agenda-panel:visible').count(),0);
-  const ingestionDemo = await go(deck.find(s=>s.title==='Preparar é diferente de consultar').id);
-  assert.equal(await ingestionDemo.getByRole('link',{name:'Abrir laboratório'}).getAttribute('href'),
-    'http://localhost:5173/laboratorio#ingestao');
-  const publishingDemo = await go(deck.find(s=>s.title==='Da prévia à publicação').id);
-  assert.equal(await publishingDemo.getByRole('link',{name:'Abrir laboratório'}).getAttribute('href'),
-    'http://localhost:5173/laboratorio#ingestao');
+  assert.equal(await page.locator('[data-course-slide] a[href*="/laboratorio"]').count(),0);
   const token = await go(deck.find(s=>s.title==='Gere uma resposta token a token').id);
   for (let i=0;i<7;i++) await token.getByRole('button',{name:'Gerar próximo token'}).click();
   assert.match(await token.locator('.e-transcript').textContent(), /A capital do Brasil é Brasília\./);

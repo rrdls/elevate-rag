@@ -83,13 +83,3 @@ export function Matrix({ headers, rows }: { headers: string[]; rows: ReactNode[]
     <tbody>{rows.map(([key,...fields],i)=><tr key={i}><th scope="row">{key}</th>{fields.map((value,j)=><td key={j}>{value}</td>)}</tr>)}</tbody>
   </table>;
 }
-
-export function Demo({ title, task, observation, limit, href }: { title: string; task: string; observation: string; limit: string; href: string }) {
-  return <section className="e-demo">
-    <div className="e-demo-summary">
-      <h3>{title}</h3>
-      <a href={href} target="_blank" rel="noreferrer">Abrir laboratório <ArrowRight size={23} aria-hidden/></a>
-    </div>
-    <dl><div><dt>Faça</dt><dd>{task}</dd></div><div><dt>Observe</dt><dd>{observation}</dd></div><div><dt>Limite da demonstração</dt><dd>{limit}</dd></div></dl>
-  </section>;
-}

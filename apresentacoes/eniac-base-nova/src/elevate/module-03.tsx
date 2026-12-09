@@ -4,7 +4,7 @@ import {
   Ruler, ScanText, Search, ShieldCheck, Table2, Wrench,
 } from 'lucide-react';
 import { Columns, Diagram, Edge, Flow, Items, Node, Note, Panel, Quote } from './Primitives';
-import { Code, Compare, Practice, Sheet, Steps } from './Teaching';
+import { Code, Compare, Sheet, Steps } from './Teaching';
 import { modulePages } from './Series';
 
 const recording = '/gravacao/capitulo-3#';
@@ -485,7 +485,7 @@ export const module03 = [
     'Passe da sequência de sentenças aos embeddings e aos scores adjacentes. Em τ = 0,60, as quedas de 0,43 e 0,37 criam as duas fronteiras. As similaridades são hipotéticas. Os títulos podem acompanhar os grupos como contexto estrutural, mas não entram nesses cinco pares.',
     'Chunking semântico usa relações de significado para detectar mudanças de assunto. O exemplo compara sentenças vizinhas.',sources.strategies),
   page('3.4.4','Overlap entre chunks','Overlap',<Overlap/>,
-    'Retome a política de viagens. O tamanho é de até 16 palavras. Overlap de quatro dá stride 12 e os inícios 1, 13 e 25. Zere o overlap para mostrar a perda de continuidade na frase de envio. O laboratório do curso usa caracteres.',
+    'Retome a política de viagens. O tamanho é de até 16 palavras. Overlap de quatro dá stride 12 e os inícios 1, 13 e 25. Zere o overlap para mostrar a perda de continuidade na frase de envio.',
     'Overlap repete parte do conteúdo entre chunks vizinhos. Stride é o avanço entre seus inícios.',
     sources.chunking+'/3-5-3-overlap-continuidade-e-repeticao'),
   page('3.4.5','Overlap: preservação de contexto versus redundância','contexto versus redundância',<OverlapCost/>,
@@ -525,17 +525,15 @@ export const module03 = [
     'Representação transforma o texto em formato de busca. Indexação organiza os registros e suas representações em índices, estruturas que facilitam a recuperação.',
     sources.index+'/3-7-1-publicar-representacoes-no-indice'),
   page('3.5.2','Da prévia à publicação','à publicação',<>
-    <Practice title="Conferir o conteúdo antes de publicar"
-      task="Gere a prévia de um arquivo de ensaio e percorra Original, Limpo, Blocos, Chunks e Metadados."
-      see="Compare com a fonte, confira regras e condições e publique. Consulte o índice para confirmar que a evidência ficou pesquisável."
-      scope="Use um arquivo descartável. A prévia fica disponível para inspeção e a publicação grava no índice."/>
+    <Steps label="Estados do conhecimento" titles={['Processado','Persistido','Pesquisável','Validado']}
+      icons={[ScanText,Database,Search,ListChecks]}/>
     <Details items={[
       ['Original','Informações na fonte.'],['Limpo','Valores e condições.'],['Blocos','Títulos, tabelas e relações.'],
       ['Chunks','Tamanho, fronteiras e completude.'],['Metadados','Identidade, origem e versão.'],
     ]}/>
-    <p className="e-m3-inline e-teal"><strong>Processado → Persistido → Pesquisável → Validado</strong> · A visibilidade após a gravação depende do mecanismo.</p>
+    <p className="e-m3-inline e-teal">A visibilidade após a gravação depende do mecanismo de armazenamento e indexação.</p>
     <Note>Após publicar, consulte a base para confirmar o trecho correto e verificar a passagem original.</Note>
-  </>,'Use o laboratório conforme a atividade existente. A prévia é uma oportunidade para inspecionar os artefatos; a consulta valida a visibilidade da evidência.',
+  </>,'Use a prévia para explicar a inspeção dos artefatos. A consulta após a publicação confirma que a evidência correta está disponível.',
     'Publicação disponibiliza o conhecimento preparado para o fluxo de recuperação.',
     sources.validation+'/3-8-2-conferir-a-previa-antes-de-publicar'),
   page('3.5.3','Identidade, hash e idempotência','hash e idempotência',<>

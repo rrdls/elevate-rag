@@ -4,7 +4,7 @@ import {
   ScanText, Search, ShieldAlert, SlidersHorizontal,
 } from 'lucide-react';
 import { IngestionFlow } from './Diagrams';
-import { Columns, Demo, Diagram, Edge, Flow, Matrix, Node, Note, Panel, Quote } from './Primitives';
+import { Columns, Diagram, Edge, Flow, Matrix, Node, Note, Panel, Quote } from './Primitives';
 import { modulePages } from './Series';
 
 const lessons = [
@@ -14,7 +14,6 @@ const lessons = [
     '/capitulo-2#2-9-os-dois-grandes-fluxos-de-um-sistema-rag', 'A ingestão prepara o conhecimento. A consulta recupera evidências. Essa separação facilita a manutenção e o diagnóstico.'],
 ] as const;
 const {opening,page} = modulePages(2,lessons,{});
-const ingest = 'http://localhost:5173/laboratorio#ingestao';
 const question = 'Qual é o prazo para devolução dos equipamentos corporativos após o desligamento?';
 const policy = 'RH-OFFBOARDING-04';
 const deadline = <><strong>cinco dias úteis</strong> após o <strong>encerramento do vínculo</strong></>;
@@ -262,15 +261,14 @@ export const module02 = [
   </>,'Diferencie o conjunto de informações de referência, onde os registros são mantidos e como são localizados. Use o exemplo lógico de registro, pois o armazenamento e o índice não precisam ficar em bancos separados.',
     'A base de conhecimento (Knowledge Base) é o conjunto organizado de informações de referência do sistema.'),
   page('2.2.4','Preparar é diferente de consultar','de consultar',<>
-    <Demo title="Prévia e publicação" task="Envie um arquivo de ensaio e gere a prévia. Confira os chunks antes de usar Publicar no índice." observation="O arquivo só fica pesquisável depois de publicado." limit="A publicação muda o índice local. Use um arquivo de ensaio adequado para demonstração." href={ingest}/>
-    <Flow label="Estados do documento no laboratório" steps={[
+    <Flow label="Estados do documento da preparação à consulta" steps={[
       {icon:Files,title:'Arquivo carregado',description:'Original disponível. Ainda fora da busca.'},
       {icon:ScanText,title:'Prévia processada',description:'Texto, chunks e metadados visíveis. Ainda fora da busca.'},
       {icon:Database,title:'Conteúdo publicado',description:'Registros disponíveis para recuperação.',tone:'teal'},
     ]}/>
     <Note>Confira regras, valores e condições na prévia. Após publicar, faça uma busca para verificar o documento.</Note>
-  </>,'Use um arquivo de ensaio. Mostre o que já se pode inspecionar na prévia e execute uma consulta de verificação após publicar. A existência de uma prévia é uma escolha do laboratório.',
-    undefined,'2-9-1-fluxo-de-ingestao'),
+  </>,'Mostre o que já pode ser inspecionado na prévia. Uma consulta após a publicação confirma se o documento ficou disponível para recuperação.',
+    'A prévia permite inspecionar o conteúdo preparado. A publicação disponibiliza os registros para busca.','2-9-1-fluxo-de-ingestao'),
   page('2.2.5','Consulta: dos candidatos ao contexto final','ao contexto final',<>
     <IndexedQuery/>
     <Definitions entries={[
