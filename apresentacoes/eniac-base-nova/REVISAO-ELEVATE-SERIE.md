@@ -15,22 +15,26 @@ A versão revisada tem 17 slides, incluindo as aberturas. As seções 1.2 e 1.3 
 
 ## Módulo 2 · Arquitetura RAG
 
-12 telas no visualizador e 12 páginas em 16:9. A seção 2.1 segue o conceito de RAG da versão regular da plataforma. Os fluxos Antes de RAG e Com RAG aparecem em slides dedicados, seguidos pelo exemplo da devolução de equipamentos. A seção 2.2 reaproveita os slides dos dois fluxos, com o índice como ligação entre ingestão e consulta. A demonstração de publicação vem depois do fluxo de ingestão. [Conceito de RAG](http://localhost:5173/capitulo-2#2-7-o-conceito-de-retrieval-augmented-generation) · [Os dois grandes fluxos de um sistema RAG](http://localhost:5173/capitulo-2#2-9-os-dois-grandes-fluxos-de-um-sistema-rag)
+16 slides em 16:9 nas páginas 18 a 33 da série. A política fictícia RH-OFFBOARDING-04 mantém o prazo de cinco dias úteis após o encerramento do vínculo. As notas do apresentador acompanham a progressão do módulo. [Conceito de RAG](http://localhost:5173/capitulo-2#2-7-o-conceito-de-retrieval-augmented-generation) · [Os dois grandes fluxos de um sistema RAG](http://localhost:5173/capitulo-2#2-9-os-dois-grandes-fluxos-de-um-sistema-rag)
 
-| Tela | Seção | Slide |
+| Tela | Seção | Conferência visual e didática |
 | --- | --- | --- |
-| 01 | Abertura | Arquitetura RAG: do contexto à resposta |
-| 02 | 2.1 | O conceito de Retrieval-Augmented Generation |
-| 03 | 2.1.1 | Antes de RAG |
-| 04 | 2.1.2 | Com RAG |
-| 05 | 2.1.3 | De onde saiu o prazo de devolução? |
-| 06 | 2.2 | Os dois grandes fluxos de um sistema RAG |
-| 07 | 2.2.1 | Dois fluxos de um sistema RAG |
-| 08 | 2.2.2 | Ingestão · preparar e publicar conhecimento |
-| 09 | 2.2.2 | Preparar é diferente de consultar |
-| 10 | 2.2.3 | Consulta · dos candidatos ao contexto final |
-| 11 | 2.2.4 | Localize a falha por etapa |
-| 12 | 2.2.5 | Arquitetura consolidada do RAG |
+| 01 | Abertura | Duas seções com descrições e links atualizados |
+| 02 | 2.1 | Divisor com subtítulo sobre conhecimento aprendido e recuperado |
+| 03 | 2.1.1 | Diagrama direto preservado, com hipótese de 30 dias marcada e três motivos para buscar informação |
+| 04 | 2.1.2 | Comparação da origem do conhecimento e atualização fictícia de 10 para 5 dias úteis |
+| 05 | 2.1.3 | Conexões de conhecimento externo e pergunta ao prompt preservadas, com a sigla explicada abaixo |
+| 06 | 2.1.4 | Três cartões que ligam trecho, prompt aumentado e resposta, com unidade e marco temporal destacados |
+| 07 | 2.1.5 | Comparação entre resposta fundamentada, alteração da unidade e condição sem suporte |
+| 08 | 2.1.6 | Três abordagens, comparação de volume com unidades explícitas e implicações arquiteturais |
+| 09 | 2.2 | Divisor com subtítulo sobre o papel de cada fluxo |
+| 10 | 2.2.1 | Entradas, saídas e momentos de execução nos dois cartões, com quatro motivos para separar os fluxos |
+| 11 | 2.2.2 | Oito nós do pipeline de ingestão preservados e legenda de responsabilidades |
+| 12 | 2.2.3 | Fonte, registros e índice diferenciados, com caminhos de preparação e recuperação |
+| 13 | 2.2.4 | Blocos e destino do laboratório preservados, com os três estados do documento |
+| 14 | 2.2.5 | Índice ligado à busca, etapas da consulta explícitas e seleção ilustrada pelo exemplo fictício |
+| 15 | 2.2.6 | Quatro cartões com o ponto de perda ou alteração da evidência e a etapa a investigar |
+| 16 | 2.2.7 | Arquitetura em duas faixas, citações, permissões e relação com os próximos módulos |
 
 ## Módulo 3 · Ingestão, Parsing e Chunking
 
