@@ -311,15 +311,20 @@ const b = 0.75;
 const documentCount = lexicalDocuments.length;
 const avgdl = lexicalDocuments.reduce((total,doc)=>total+doc.terms.length,0)/documentCount;
 const df = invertedIndex.get(lexicalCode)?.length ?? 0;
-const idf = Math.log1p((documentCount-df+0.5)/(df+0.5));
 
-function bm25Frequency(frequency: number, length: number) {
-  return frequency*(k1+1)/(frequency+k1*(1-b+b*length/avgdl));
+function bm25Idf(documentFrequency: number) {
+  return Math.log1p((documentCount-documentFrequency+0.5)/(documentFrequency+0.5));
+}
+
+const idf = bm25Idf(df);
+
+function bm25Frequency(frequency: number, lengthRatio: number) {
+  return frequency*(k1+1)/(frequency+k1*(1-b+b*lengthRatio));
 }
 
 const bm25Example = lexicalDocuments.flatMap(({id,terms})=>{
   const tf = terms.filter(term=>term===lexicalCode).length;
-  return tf ? [{id,tf,length:terms.length,score:idf*bm25Frequency(tf,terms.length)}] : [];
+  return tf ? [{id,tf,length:terms.length,score:idf*bm25Frequency(tf,terms.length/avgdl)}] : [];
 }).sort((a,b)=>b.score-a.score);
 const lexicalNumber = (value: number, digits: number)=>value.toLocaleString('pt-BR',{
   minimumFractionDigits:digits,maximumFractionDigits:digits,
@@ -357,33 +362,56 @@ function InvertedIndexExample() {
 }
 
 function SaturationChart() {
-  const points=Array.from({length:61},(_,index)=>{
-    const tf=index/10;
-    return [49+tf*44,119-bm25Frequency(tf,avgdl)*47].join(',');
-  }).join(' ');
-  return <svg className="e-tf-chart" viewBox="0 0 375 163" role="img"
-    aria-label="A contribuição da frequência cresce cada vez menos conforme aumentam as ocorrências. Curva calculada com comprimento na média da coleção.">
-    <text x={11} y={19} className="e-tf-axis">Contribuição</text>
-    <path d="M49 33 V119 H329" fill="none" stroke="#94A3B8" strokeWidth="2"/>
-    <polyline points={points} fill="none" stroke="#0F766E" strokeWidth="3.5"/>
-    <text x={315} y={151} textAnchor="end" className="e-tf-axis">Ocorrências</text>
-  </svg>;
+  const baseline=143;
+  const x=(tf: number)=>44+tf*14.7;
+  const y=(tf: number)=>baseline-bm25Frequency(tf,1)*47;
+  const curve=Array.from({length:101},(_,index)=>[x(index/5),y(index/5)].join(',')).join(' ');
+  const examples=[[1,'A'],[5,'B'],[20,'C']] as const;
+  return <figure className="e-bm25-visual e-tf-example">
+    <svg className="e-tf-chart" viewBox="0 0 375 193" role="img"
+      aria-label={'Contribuição da frequência de VPN nos documentos hipotéticos. '+examples.map(([tf,name])=>
+        `${name}: ${tf} ocorrências, contribuição ${lexicalNumber(bm25Frequency(tf,1),2)}.`).join(' ')}>
+      <text x={10} y={19} className="e-tf-axis">Contribuição TF</text>
+      <path d="M44 31 V143 H349" fill="none" stroke="#94A3B8" strokeWidth="2"/>
+      <polyline points={curve} fill="none" stroke="#0F766E" strokeWidth="3.5"/>
+      {examples.map(([tf,name])=><g key={name}>
+        <path d={`M${x(tf)} ${y(tf)} V${baseline}`} fill="none" stroke="#94A3B8" strokeWidth="1.5" strokeDasharray="4 4"/>
+        <circle cx={x(tf)} cy={y(tf)} r={5} fill="#0F766E" stroke="white" strokeWidth={2}/>
+        <text x={tf===20?x(tf):x(tf)+10} y={y(tf)+(tf===1?18:-12)} textAnchor={tf===20?'end':'start'} className="e-tf-point">
+          {name} · {lexicalNumber(bm25Frequency(tf,1),2)}
+        </text>
+        <text x={x(tf)} y={165} textAnchor="middle" className="e-tf-axis">{tf}</text>
+      </g>)}
+      <text x={193} y={189} textAnchor="middle" className="e-tf-axis">Ocorrências de VPN</text>
+    </svg>
+    <figcaption>k₁ = {lexicalNumber(k1,1)} · 30 termos cada (média) · sem IDF</figcaption>
+  </figure>;
 }
 
 function DocumentFrequencyBars() {
-  return <ul className="e-df-bars" aria-label="Frequência documental no corpus">
-    {lexicalTerms.slice(0,3).map(term=>{
-      const count=invertedIndex.get(term)?.length ?? 0;
-      return <li key={term}><code>{term}</code><span aria-hidden><i style={{width:count/documentCount*100+'%'}}/></span><strong>{count}/{documentCount}</strong></li>;
-    })}
-  </ul>;
+  return <div className="e-bm25-visual e-df-example">
+    <div className="e-df-head"><span>Termo</span><span>DF</span><span>Peso IDF</span></div>
+    <ul className="e-df-bars" aria-label="Frequência documental e peso IDF no corpus">
+      {lexicalTerms.slice(0,3).map(term=>{
+        const count=invertedIndex.get(term)?.length ?? 0;
+        return <li key={term}><code>{term}</code><span aria-hidden><i style={{width:count/documentCount*100+'%'}}/></span>
+          <span><strong>{count}/{documentCount}</strong></span><strong>{lexicalNumber(bm25Idf(count),3)}</strong></li>;
+      })}
+    </ul>
+    <small>DF · documentos com o termo. IDF · variante do Lucene.</small>
+  </div>;
 }
 
 function DocumentLengthBars() {
-  return <ul className="e-length-bars" aria-label="Dois documentos ilustrativos de 8 e 15 termos, com uma ocorrência de vpn-403 cada">
-    {([[8,'A'],[15,'B']] as const).map(([length,label])=>
-      <li key={label}><strong>{label}</strong><span className="e-length-track" style={{width:length/15*100+'%'}}><code>vpn-403</code></span><span>{length} termos</span></li>)}
-  </ul>;
+  const maxLength=Math.max(...bm25Example.map(({length})=>length));
+  return <div className="e-bm25-visual e-length-example">
+    <ul className="e-length-bars" aria-label="Comprimento e frequência do termo VPN-403 em D4 e D1">
+      {bm25Example.map(({id,length,tf})=>
+        <li key={id}><strong>{id}</strong><span className="e-length-track" style={{width:length/maxLength*100+'%'}}><code>vpn-403</code></span>
+          <span>{length} termos<br/><small>TF = {tf}</small></span></li>)}
+    </ul>
+    <small>Em destaque, a ocorrência de VPN-403.</small>
+  </div>;
 }
 
 function BM25Calculation() {
@@ -569,22 +597,22 @@ export const module04 = [
         <Panel icon={Hash} title="Frequência do termo (TF)">
           <p>Número de ocorrências do termo no documento.</p>
           <SaturationChart/>
-          <p><strong>Saturação</strong> · cada repetição rende um ganho menor.</p>
+          <p><strong>Saturação</strong> · mais ocorrências, ganhos cada vez menores.</p>
         </Panel>
         <Panel icon={Search} title="Frequência inversa de documentos (IDF)" tone="teal">
           <p>Peso inversamente relacionado à frequência documental do termo.</p>
           <DocumentFrequencyBars/>
-          <p><strong>Raridade</strong> · termos em menos documentos recebem maior peso.</p>
+          <p><strong>Raridade</strong> · quanto menor a DF, maior o peso IDF.</p>
         </Panel>
         <Panel icon={FileText} title="Normalização por comprimento">
           <p>Ajuste pelo comprimento em relação à média da coleção.</p>
           <DocumentLengthBars/>
-          <p><strong>Mesmo TF</strong> · a ocorrência no trecho curto pode contribuir mais.</p>
+          <p><strong>Mesmo TF</strong> · o termo pode contribuir mais no documento curto.</p>
         </Panel>
       </Columns>
     </div>
     <Note>BM25 combina frequência saturada, raridade e ajuste por comprimento para estimar relevância lexical.</Note>
-  </>,'A curva usa o fator de frequência da fórmula seguinte e fixa o comprimento na média da coleção. As barras de frequência documental contam quantos documentos contêm o termo, não o número de ocorrências. As duas barras de comprimento são ilustrativas. Com os demais fatores iguais e b positivo, o ajuste favorece a mesma ocorrência em um texto menor.',
+  </>,'A, B e C são documentos hipotéticos de uma coleção com média de 30 termos. Cada um tem 30 termos. Na curva, passe de 1 para 5 e depois para 20 ocorrências de VPN. A contribuição passa de 1,00 para 1,77 e depois para 2,08, antes de aplicar o IDF. As barras de DF contam documentos que contêm o termo. O IDF de VPN-404 é maior, mas esse peso só entra no cálculo quando VPN-404 é um termo da consulta. D4 e D1 têm a mesma TF de VPN-403. Com os demais fatores iguais e b positivo, a mesma ocorrência no documento mais curto recebe maior contribuição.',
     'BM25 (Best Matching 25) é uma função de ranking que estima a relevância lexical de um documento para uma consulta.',
     sources.lexical+'/4-3-4-bm25-interpretar-o-ranking'),
   page('4.2.3','BM25: dos fatores ao score','dos fatores ao score',<>
