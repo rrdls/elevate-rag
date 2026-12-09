@@ -18,7 +18,7 @@ const expectedSections = {
   3: ['3.1', '3.2', '3.2.1', '3.2.2', '3.2.3', '3.2.4', '3.2.5', '3.3', '3.3.1', '3.3.2', '3.3.3', '3.3.4', '3.4', '3.4.1', '3.4.2', '3.4.3', '3.4.4', '3.4.5', '3.4.6', '3.5', '3.5.1', '3.5.2', '3.5.3', '3.5.4', '3.5.5', '3.5.6'],
   4: ['4.1', '4.1.1', '4.1.2', '4.1.3', '4.2', '4.2.1', '4.2.2', '4.2.3', '4.3', '4.3.1', '4.3.2', '4.3.3'],
   5: ['5.1', '5.2', '5.2.1', '5.2.2', '5.2.3', '5.3', '5.3.1', '5.3.2', '5.3.3', '5.3.4', '5.4', '5.4.1', '5.4.2', '5.4.3', '5.5', '5.5.1', '5.5.2', '5.5.3'],
-  6: ['6.1','6.2','6.2.1','6.2.2','6.2.3','6.3','6.3.1','6.3.2','6.4','6.4.1','6.4.2','6.4.3','6.5','6.5.1','6.5.2'],
+  6: ['6.1','6.2','6.2.1','6.2.2','6.2.3','6.2.4','6.3','6.3.1','6.3.2','6.3.3','6.4','6.4.1','6.4.2','6.4.3','6.4.4','6.4.5','6.5','6.5.1','6.5.2','6.5.3','6.5.4','6.5.5','6.5.6'],
   7: ['7.1','7.2','7.2.1','7.2.2','7.2.3','7.2.4','7.2.5','7.3','7.3.1','7.3.2','7.3.3','7.3.4','7.4','7.4.1','7.4.2','7.4.3','7.4.4','7.5','7.5.1','7.5.2','7.5.3','7.5.4','7.5.5'],
 };
 const viewport = { width: 1664, height: 1088 };
@@ -94,7 +94,7 @@ try {
   const chosen = module ? deck.filter(s=>s.module===module) : deck;
   const counts = Object.groupBy(deck, slide => slide.module);
   assert.deepEqual(Object.entries(counts).map(([number, slides])=>[Number(number), slides.length]),
-    [[1,17],[2,16],[3,28],[4,21],[5,27],[6,16],[7,24]]);
+    [[1,17],[2,16],[3,28],[4,21],[5,27],[6,24],[7,24]]);
   const lessonLabels = new Map(await page.locator('.e-lesson-index-module a strong').allTextContents()
     .then(labels=>labels.map(label=>label.match(/^(\d+\.\d+) (.+)$/).slice(1))));
   const openers = deck.filter(slide=>slide.layout==='section-opening');
@@ -146,6 +146,16 @@ try {
     'MMR: relevância versus diversidade','Seleção dentro do orçamento','Quando a evidência é suficiente?',
     'Rastreio e avaliação','Observabilidade em sistemas RAG','Onde a evidência se perdeu?',
     'Encontre a perda no trace','Latência e custo por etapa','Baseline: compare uma mudança por vez',
+  ]);
+  assert.deepEqual(counts[6].map(slide=>slide.title),[
+    'Arquiteturas Avançadas','Quando evoluir o RAG','Transformações da consulta','Reescrita e expansão da consulta',
+    'Multi-Query: múltiplas formulações e fusão','HyDE: da hipótese às fontes','Query Decomposition e Multi-Hop',
+    'Expansão e compressão','Expansão e compressão do contexto','Parent-Child e Neighbor Expansion',
+    'Recuperação hierárquica e RAPTOR','Roteamento e fontes','Query Routing e Federated Retrieval',
+    'Dados estruturados: SQL e APIs','Graph RAG: recuperação por relações','Graph RAG: construção e recuperação',
+    'Multimodal RAG: imagens e tabelas','Agentes e recuperação adaptativa','Agentic RAG: arquitetura e ciclo de execução',
+    'O agente escolhe a próxima ação','Adaptive-RAG: escolha do esforço de recuperação',
+    'Self-RAG: recuperação e reflexão aprendida','Corrective RAG: avaliação e correção','Adapte, verifique e corrija a busca',
   ]);
   assert.deepEqual(counts[7].map(slide=>slide.title),[
     'Avaliação de Sistemas RAG','O que avaliar','Métricas de recuperação','Precision@K e Recall@K',
@@ -324,7 +334,7 @@ try {
     assert.match(await chart.textContent(), /5 de 5 candidatos retornados/);
     assert.match(await limitDocument.textContent(), /Retornado/);
   }
-  const incident=await go(deck.find(slide=>slide.section==='6.5.1').id);
+  const incident=await go(deck.find(slide=>slide.title==='O agente escolhe a próxima ação').id);
   for (const [label,expected] of [
     ['Consultar ticket',/Payments API/],
     ['Buscar runbook',/RUNBOOK-PAYMENTS-04/],

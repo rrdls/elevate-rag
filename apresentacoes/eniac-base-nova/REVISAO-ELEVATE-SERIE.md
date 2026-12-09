@@ -142,9 +142,43 @@ Os três diagramas geométricos de cosseno, o mapa 2D e a transformação texto-
 O corte de score é um exemplo fixo de cosseno em 0,85. O controle existente de Top-K continua interativo. Os diagramas de HNSW e IVF são esquemas conceituais. Os valores de MMR são independentes dos scores do pool. Os tempos e resultados do baseline são hipotéticos. [HNSW](https://arxiv.org/abs/1603.09320) · [Índices Faiss](https://github.com/facebookresearch/faiss/wiki/Faiss-indexes) · [Retrieve & Re-Rank](https://sbert.net/examples/sentence_transformer/applications/retrieve_rerank/README.html) · [MMR](https://aclanthology.org/X98-1025/) · [Traces e spans](https://opentelemetry.io/docs/concepts/signals/traces/) · [Lost in the Middle](https://aclanthology.org/2024.tacl-1.9/)
 
 
+## Módulo 6 · Arquiteturas Avançadas
+
+24 slides em 16:9, nas páginas 110 a 133 da série. Os exemplos de reembolso, incidentes e relações entre entidades conectam as estratégias de consulta, contexto e escolha de fontes. O percurso interativo do INC-9218 na web e a tabela de execução no PDF usam as mesmas ações e evidências. [Percurso de gravação](http://localhost:5173/gravacao/capitulo-7)
+
+| Tela | Seção | Conferência visual e didática |
+| --- | --- | --- |
+| 01 | Abertura | Cinco seções e navegação do módulo |
+| 02 | 6.1 | Diagrama original de diagnóstico e relação entre falhas e famílias de técnicas |
+| 03 | 6.2 | Divisor de transformações da consulta |
+| 04 | 6.2.1 | Reescrita, termos relacionados e desvio da intenção |
+| 05 | 6.2.2 | Duas formulações, candidatos distintos e fusão por RRF |
+| 06 | 6.2.3 | Fluxo original do HyDE e representação usada na busca |
+| 07 | 6.2.4 | Decomposição Brasil/Portugal e busca dependente do serviço no ticket |
+| 08 | 6.3 | Divisor de expansão e compressão |
+| 09 | 6.3.1 | Regra de temporários, compressão extrativa e abstrativa e volumes |
+| 10 | 6.3.2 | Seção pai, vizinhos e janela de sentenças |
+| 11 | 6.3.3 | Hierarquia documental em duas direções e árvore RAPTOR |
+| 12 | 6.4 | Divisor de roteamento e fontes |
+| 13 | 6.4.1 | Quatro rotas originais e federação de evidências |
+| 14 | 6.4.2 | Tabela com datas, agregação SQL e consulta à API |
+| 15 | 6.4.3 | Caminho original em grafo e proveniência de cada relação |
+| 16 | 6.4.4 | Construção do grafo, resolução de entidades e recuperação |
+| 17 | 6.4.5 | Figura 7, tabela Basic/Pro e representações para busca |
+| 18 | 6.5 | Divisor de agentes e recuperação adaptativa |
+| 19 | 6.5.1 | Ciclo do agente, ferramentas permitidas, estado e saída por insuficiência |
+| 20 | 6.5.2 | Chamadas, observações, atualização de estado e fontes do INC-9218 |
+| 21 | 6.5.3 | Classificador de complexidade, três rotas e custo médio |
+| 22 | 6.5.4 | Treinamento e inferência com tokens de reflexão |
+| 23 | 6.5.5 | Avaliação de evidências e três ações corretivas |
+| 24 | 6.5.6 | Comparação dos métodos e transição para avaliação |
+
+Os rankings e scores de Multi-Query, os volumes da compressão, os custos de Adaptive-RAG e os limiares do fluxo corretivo são hipotéticos. A decisão corretiva e os exemplos de tokens ilustram responsabilidades dos componentes. As notas trazem distinções entre os métodos publicados e suas aplicações. [HyDE](https://aclanthology.org/2023.acl-long.99/) · [RAPTOR](https://arxiv.org/abs/2401.18059) · [GraphRAG](https://www.microsoft.com/en-us/research/publication/from-local-to-global-a-graph-rag-approach-to-query-focused-summarization/) · [ReAct](https://arxiv.org/abs/2210.03629) · [Adaptive-RAG](https://aclanthology.org/2024.naacl-long.389/) · [Self-RAG](https://arxiv.org/abs/2310.11511) · [Corrective RAG](https://arxiv.org/abs/2401.15884)
+
+
 ## Módulo 7 · Avaliação de Sistemas RAG
 
-24 slides em 16:9, nas páginas 126 a 149 da série. O exemplo fictício da política de reembolso liga recuperação, suficiência contextual, correção e citações. Os rankings originais foram preservados. O seletor de K segue interativo e o PDF apresenta os três cortes. As convenções e os denominadores têm apoio nos slides e nas notas. [Percurso de gravação](http://localhost:5173/gravacao/capitulo-6)
+24 slides em 16:9, nas páginas 134 a 157 da série. O exemplo fictício da política de reembolso liga recuperação, suficiência contextual, correção e citações. Os rankings originais foram preservados. O seletor de K segue interativo e o PDF apresenta os três cortes. As convenções e os denominadores têm apoio nos slides e nas notas. [Percurso de gravação](http://localhost:5173/gravacao/capitulo-6)
 
 | Tela | Seção | Conferência visual e didática |
 | --- | --- | --- |
