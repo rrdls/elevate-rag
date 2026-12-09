@@ -4,7 +4,8 @@ import { useEffect, useId, useRef, useState, type FormEvent } from 'react';
 import { api, sourceName } from './lab';
 import { OriginalDownload } from './original-download';
 
-type Config = {strategy: string; size: number; overlap: number};
+type Config = {strategy: string; size?: number; overlap?: number};
+type FormConfig = Required<Config>;
 type Chunk = {text: string; page?: number; section?: string; offset?: number};
 type Preview = {id: string; name: string; config: Config; chunks: Chunk[]};
 type RecordMeta = Chunk & {id: string; source: string; document_id: string; number: number; embedding_model: string; config: Config};
@@ -48,7 +49,7 @@ export function KnowledgeBase() {
   const [base, setBase] = useState<Catalog | null>(null);
   const [health, setHealth] = useState<string>();
   const [file, setFile] = useState<File>();
-  const [config, setConfig] = useState<Config>({strategy: 'structural', size: 800, overlap: 100});
+  const [config, setConfig] = useState<FormConfig>({strategy: 'structural', size: 800, overlap: 100});
   const [preview, setPreview] = useState<Preview>();
   const [document, setDocument] = useState('');
   const [records, setRecords] = useState<RecordPage>();
@@ -57,6 +58,8 @@ export function KnowledgeBase() {
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
   const fileInput = useRef<HTMLInputElement>(null);
+  const supportsStructural = !file || /\.md$/i.test(file.name);
+  const isStructural = config.strategy === 'structural';
 
   async function refresh() {
     const [catalog, info] = await Promise.all([api<Catalog | null>('/base'), api<{qdrant: string}>('/health')]);
@@ -64,7 +67,7 @@ export function KnowledgeBase() {
   }
   useEffect(() => { void refresh().catch((err: Error) => setError(err.message)); }, []);
 
-  function changeConfig(next: Config) { setConfig(next); setPreview(undefined); setStatus(''); }
+  function changeConfig(next: FormConfig) { setConfig(next); setPreview(undefined); setStatus(''); }
 
   async function prepare(event: FormEvent) {
     event.preventDefault();
@@ -72,7 +75,11 @@ export function KnowledgeBase() {
     setError(''); setStatus(''); setPreview(undefined); setBusy(true);
     const data = new FormData();
     data.set('file', file);
-    for (const [key, value] of Object.entries(config)) data.set(key, String(value));
+    data.set('strategy', config.strategy);
+    if (!isStructural) {
+      data.set('size', String(config.size));
+      data.set('overlap', String(config.overlap));
+    }
     try { setPreview(await api<Preview>('/previews', {method: 'POST', body: data})); }
     catch (err) { setError((err as Error).message); }
     finally { setBusy(false); }
@@ -155,16 +162,24 @@ export function KnowledgeBase() {
             <UploadCloud size={16} aria-hidden/>{file ? 'Trocar arquivo' : 'Selecionar arquivo'}
           </button>
           <input ref={fileInput} type="file" hidden accept=".pdf,.md,.txt" disabled={busy} onChange={event => {
-            setFile(event.target.files?.[0]); setPreview(undefined); setStatus('');
+            const nextFile = event.target.files?.[0];
+            setFile(nextFile);
+            if (nextFile && !/\.md$/i.test(nextFile.name) && isStructural) {
+              setConfig({...config, strategy: 'recursive'});
+            }
+            setPreview(undefined); setStatus('');
           }}/>
         </div>
         <div className="fields">
-          <SelectField label="Estratégia" disabled={busy} value={config.strategy} options={Object.entries(strategies)}
+          <SelectField label="Estratégia" disabled={busy} value={config.strategy}
+            options={Object.entries(strategies).filter(([strategy]) => supportsStructural || strategy !== 'structural')}
             onChange={strategy => changeConfig({...config, strategy})}/>
-          <label>Tamanho (caracteres)<input className="field-control" type="number" required min={100} max={4000} value={config.size} disabled={busy}
-            onChange={event => changeConfig({...config, size: event.target.valueAsNumber || 0})}/></label>
-          <label>Overlap (caracteres)<input className="field-control" type="number" required min={0} max={1000} value={config.overlap} disabled={busy}
-            onChange={event => changeConfig({...config, overlap: event.target.valueAsNumber || 0})}/></label>
+          {!isStructural && <>
+            <label>Tamanho (caracteres)<input className="field-control" type="number" required min={100} max={4000} value={config.size} disabled={busy}
+              onChange={event => changeConfig({...config, size: event.target.valueAsNumber || 0})}/></label>
+            <label>Overlap (caracteres)<input className="field-control" type="number" required min={0} max={1000} value={config.overlap} disabled={busy}
+              onChange={event => changeConfig({...config, overlap: event.target.valueAsNumber || 0})}/></label>
+          </>}
         </div>
         <button type="submit" className="primary" disabled={busy || !file}>{busy && !preview ? 'Preparando…' : 'Gerar prévia'}</button>
       </form>
@@ -194,7 +209,9 @@ export function KnowledgeBase() {
           {base?.documents.some(item => item.id === record.document_id && item.original_preview)
             ? <OriginalDownload collection={base.id} documentId={record.document_id}/>
             : <p><small>Reenvie o documento para disponibilizar o arquivo original.</small></p>}
-          <dl><dt>Estratégia</dt><dd>{strategies[record.config.strategy]}</dd><dt>Tamanho e overlap</dt><dd>{record.config.size} / {record.config.overlap}</dd>
+          <dl><dt>Estratégia</dt><dd>{strategies[record.config.strategy]}</dd>
+            {record.config.size != null && record.config.overlap != null &&
+              <><dt>Tamanho e overlap</dt><dd>{record.config.size} / {record.config.overlap}</dd></>}
             <dt>Posição no bloco</dt><dd>{record.offset ?? '—'}</dd><dt>Modelo de embedding</dt><dd>{record.embedding_model}</dd></dl>
           <details><summary>Vetor semântico · {record.vectors.dense.length} dimensões</summary><pre>{JSON.stringify(record.vectors.dense)}</pre></details>
           <details><summary>Vetor lexical · {record.vectors.lexical?.indices.length ?? 0} posições</summary><pre>{JSON.stringify(record.vectors.lexical ?? null, null, 2)}</pre></details>

@@ -23,7 +23,11 @@ Abra [o laboratório](http://127.0.0.1:4325/). A API usa a porta 8025 e a interf
 4. Abra **Ver rankings**. Troque o modo no chat e repita a pergunta para ver qual ranking passa a alimentar a resposta. Os modos e os rankings anteriores ficam no histórico.
 5. Clique em uma fonte para ler o trecho citado. No painel, o selo de contexto identifica os trechos enviados ao modelo.
 
-O upload processa PDF com texto, Markdown e TXT. Cada publicação ativa uma nova versão completa da base. Publicar outra prévia com o mesmo nome substitui o documento na versão nova. As prévias e conversas ficam no SQLite em `.runtime/`, e os pontos ficam no volume do Qdrant.
+Para uma demonstração mais longa, use o [Manual interno da Aurora](examples/manual-corporativo-aurora.md). Ele inclui códigos de acesso, regras por país e versões históricas.
+
+O upload processa PDF com texto, Markdown e TXT. A estratégia Estrutural corta Markdown pelos títulos das seções e subseções. Fixo e Recursivo usam tamanho e overlap em caracteres. Cada publicação ativa uma nova versão completa da base. Publicar outra prévia com o mesmo nome substitui o documento na versão nova. As prévias e conversas ficam no SQLite em `.runtime/`, e os pontos ficam no volume do Qdrant.
+
+O SQLite preserva a conversa inteira. Para cada chamada ao modelo, o chat envia as perguntas e respostas que cabem no orçamento de 16 mil tokens de histórico, priorizando os turnos mais recentes. A consulta ao MCP pode ser reescrita a partir desse histórico.
 
 ## MCP
 

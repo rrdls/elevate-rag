@@ -1,4 +1,4 @@
-import { ArrowUp, BookOpen, ChartNoAxesColumnIncreasing, Database, MessageSquare, Plus, X } from 'lucide-react';
+import { ArrowUp, BookOpen, ChartNoAxesColumnIncreasing, Database, MessageSquare, Plus, Trash2, X } from 'lucide-react';
 import { useEffect, useRef, useState, type FormEvent, type ReactNode } from 'react';
 import { createRoot } from 'react-dom/client';
 import Markdown from 'react-markdown';
@@ -12,7 +12,7 @@ export function Modal({ title, children, close, wide = false }: {
 }) {
   const ref = useRef<HTMLDialogElement>(null);
   useEffect(() => { ref.current?.showModal(); }, []);
-  return <dialog ref={ref} className={wide ? 'modal wide' : 'modal'} onCancel={close} aria-label={title}>
+  return <dialog ref={ref} className={wide ? 'modal wide' : 'modal'} onCancel={event => { event.preventDefault(); close(); }} aria-label={title}>
     <header><h2>{title}</h2><button className="icon" onClick={close} aria-label="Fechar"><X size={20}/></button></header>
     <div className="modal-body">{children}</div>
   </dialog>;
@@ -62,6 +62,10 @@ function App() {
   const [draft, setDraft] = useState('');
   const [pending, setPending] = useState('');
   const [error, setError] = useState('');
+  const [loadingChat, setLoadingChat] = useState(false);
+  const [deleteTarget, setDeleteTarget] = useState<Chat | 'all' | null>(null);
+  const [deletingChat, setDeletingChat] = useState(false);
+  const [deleteError, setDeleteError] = useState('');
   const [rankings, setRankings] = useState<Turn | null>(null);
   const [source, setSource] = useState<{hit: Hit; version?: string | null} | null>(null);
   const end = useRef<HTMLDivElement>(null);
@@ -76,17 +80,39 @@ function App() {
   useEffect(() => { end.current?.scrollIntoView({block: 'end'}); }, [turns, pending]);
 
   function go(next: 'base' | 'chat') { location.hash = next; setPage(next); }
+  function resetConversation() {
+    setChatId(crypto.randomUUID()); setTurns([]); setDraft(''); setError('');
+  }
   function newChat() {
-    setChatId(crypto.randomUUID()); setTurns([]); setDraft(''); setError(''); go('chat');
+    resetConversation(); go('chat');
   }
   async function load(id: string) {
+    setLoadingChat(true);
     try {
       const result = await api<Chat & {turns: Turn[]}>('/chats/' + id);
       setChatId(id); setTurns(result.turns); setDraft(''); setError(''); go('chat');
     } catch (err) { setError((err as Error).message); }
+    finally { setLoadingChat(false); }
+  }
+  async function removeConversation() {
+    if (!deleteTarget || deletingChat) return;
+    setDeletingChat(true); setDeleteError('');
+    try {
+      if (deleteTarget === 'all') {
+        await api('/chats', {method: 'DELETE'});
+        setChats([]);
+        resetConversation();
+      } else {
+        await api('/chats/' + encodeURIComponent(deleteTarget.id), {method: 'DELETE'});
+        setChats(items => items.filter(item => item.id !== deleteTarget.id));
+        if (deleteTarget.id === chatId) resetConversation();
+      }
+      setDeleteTarget(null);
+    } catch (err) { setDeleteError((err as Error).message); }
+    finally { setDeletingChat(false); }
   }
   async function ask(question: string, searchMode: Mode, rankingLimit: number) {
-    if (pending || !question.trim()) return;
+    if (pending || loadingChat || !question.trim()) return;
     setPending(question.trim()); setError(''); setDraft('');
     try {
       const turn = await api<Turn>('/chats/' + chatId + '/turns', {
@@ -107,14 +133,26 @@ function App() {
     <aside className="sidebar">
       <a className="brand" href="#chat"><i/><span><strong>Elevate</strong><small>Tech Leads Club</small></span></a>
       <nav aria-label="Laboratório">
-        <button className="primary" onClick={newChat} disabled={!!pending}><Plus size={17}/> Nova conversa</button>
+        <button className="primary" onClick={newChat} disabled={!!pending || loadingChat}><Plus size={17}/> Nova conversa</button>
         <button className="nav-button" onClick={() => go('chat')} aria-current={page === 'chat' ? 'page' : undefined}><MessageSquare size={17}/> Chat</button>
         <button className="nav-button" onClick={() => go('base')} aria-current={page === 'base' ? 'page' : undefined}><Database size={17}/> Base de conhecimento</button>
       </nav>
-      {chats.length > 0 && <div className="history"><h2>Conversas</h2>{chats.map(item =>
-        <button key={item.id} title={item.title} disabled={!!pending}
-          aria-current={item.id === chatId ? 'true' : undefined} onClick={() => void load(item.id)}>
-          {item.title}</button>)}</div>}
+      {chats.length > 0 && <div className="history">
+        <div className="history-heading">
+          <h2>Conversas</h2>
+          <button type="button" className="history-clear" disabled={!!pending || loadingChat}
+            onClick={() => { setDeleteError(''); setDeleteTarget('all'); }}>Limpar histórico</button>
+        </div>
+        {chats.map(item =>
+        <div key={item.id} className="history-row">
+          <button className="history-title" title={item.title} disabled={!!pending || loadingChat}
+            aria-current={item.id === chatId ? 'true' : undefined} onClick={() => void load(item.id)}>
+            {item.title}</button>
+          <button type="button" className="history-delete" title="Apagar conversa" aria-label={'Apagar conversa: ' + item.title}
+            disabled={!!pending || loadingChat} onClick={() => { setDeleteError(''); setDeleteTarget(item); }}>
+            <Trash2 size={15} aria-hidden/>
+          </button>
+        </div>)}</div>}
     </aside>
     <main>
       <header className="topbar"><span><i/>Laboratório RAG</span><strong>{page === 'chat' ? 'Chat' : 'Base de conhecimento'}</strong></header>
@@ -156,12 +194,25 @@ function App() {
                   title="Quantidade máxima de resultados por ranking"
                   onChange={event => setTopKInput(event.target.value)}/>
               </label>
-              <button className="send" type="submit" aria-label="Enviar pergunta" disabled={!!pending || !draft.trim() || !topKValid}><ArrowUp size={19}/></button>
+              <button className="send" type="submit" aria-label="Enviar pergunta" disabled={!!pending || loadingChat || !draft.trim() || !topKValid}><ArrowUp size={19}/></button>
             </div>
           </div>
         </form>
       </div>}
     </main>
+    {deleteTarget && <Modal title={deleteTarget === 'all' ? 'Limpar histórico' : 'Apagar conversa'}
+      close={() => { if (!deletingChat) setDeleteTarget(null); }}>
+      {deleteTarget === 'all'
+        ? <p>Apagar permanentemente todas as conversas e suas mensagens?</p>
+        : <p>Apagar permanentemente a conversa <strong>{deleteTarget.title}</strong> e todas as suas mensagens?</p>}
+      {deleteError && <p className="feedback" role="alert">{deleteError}</p>}
+      <div className="dialog-actions">
+        <button type="button" className="secondary" disabled={deletingChat} onClick={() => setDeleteTarget(null)}>Cancelar</button>
+        <button type="button" className="danger-button" disabled={deletingChat} onClick={() => void removeConversation()}>
+          {deletingChat ? 'Apagando…' : deleteTarget === 'all' ? 'Apagar todas as conversas' : 'Apagar conversa'}
+        </button>
+      </div>
+    </Modal>}
     {rankings && !source && <Rankings turn={rankings} close={() => setRankings(null)} openSource={hit => setSource({hit, version: rankings.retrieval?.version})}/>}
     {source && <Modal title="Trecho da fonte" close={() => setSource(null)}>
       <h3>{sourceName(source.hit)}</h3><code>{source.hit.id}</code><p className="verbatim">{source.hit.text}</p>

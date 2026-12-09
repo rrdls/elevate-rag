@@ -1,6 +1,9 @@
+import asyncio
 import os
 
 import httpx
+import tiktoken
+from langchain_core.messages import AIMessage, HumanMessage, SystemMessage
 from langchain_openrouter import ChatOpenRouter
 from pydantic import BaseModel
 
@@ -10,6 +13,48 @@ from .config import CHAT_MODEL
 class Reply(BaseModel):
     answer: str
     citations: list[str]
+
+
+class SearchQuery(BaseModel):
+    query: str
+
+
+def conversation_messages(turns):
+    """Keep complete turns within the prompt budget, newest first for selection."""
+    encoder = tiktoken.get_encoding("cl100k_base")
+    remaining = 16_000
+    pairs = []
+    for turn in reversed(turns):
+        messages = [HumanMessage(content=turn["question"])]
+        if turn["answer"]:
+            messages.append(AIMessage(content=turn["answer"]))
+        cost = sum(len(encoder.encode_ordinary(message.content)) + 8 for message in messages)
+        if cost > remaining:
+            break
+        pairs.append(messages)
+        remaining -= cost
+    return [message for pair in reversed(pairs) for message in pair]
+
+
+async def rewrite_query(question, history):
+    if not history:
+        return question
+    try:
+        model = chat().with_structured_output(SearchQuery, method="json_schema", strict=True)
+        async with asyncio.timeout(8):
+            result = await model.ainvoke([
+                SystemMessage(content=(
+                    "Prepare a última pergunta para uma busca na base de documentos. "
+                    "Se ela já for autônoma, mantenha o texto. Se depender da conversa, explicite "
+                    "as referências necessárias, preservando restrições, país, data e identificadores "
+                    "originais. Preserve o idioma. Devolva somente a consulta no campo query."
+                )),
+                *history,
+                HumanMessage(content=question),
+            ])
+        return result.query.strip()[:2000] or question
+    except Exception:
+        return question
 
 
 def key():

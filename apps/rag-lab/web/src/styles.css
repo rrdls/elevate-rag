@@ -25,8 +25,14 @@ code,pre{font-family:ui-monospace,monospace;font-size:.85em}
 .nav-button{justify-content:flex-start}
 .sidebar nav .primary{margin-bottom:8px;justify-content:flex-start}
 .nav-button[aria-current],.history button[aria-current]{background:var(--tint);color:#075c55}
-.history h2{font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);padding:0 9px 6px}
-.history button{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:480;text-align:left}
+.history-heading{display:flex;align-items:center;justify-content:space-between;gap:4px;padding-left:9px}
+.history h2{font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
+.history .history-clear{padding:6px;color:var(--muted);font-size:11px;white-space:nowrap}
+.history-row{display:flex;align-items:center;gap:3px;min-width:0}
+.history .history-title{display:block;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:480;text-align:left}
+.history .history-delete{flex:none;padding:7px}
+.history .history-delete:hover:not(:disabled),.history .history-delete:focus-visible,
+.history .history-clear:hover:not(:disabled),.history .history-clear:focus-visible{background:#fff1ec;color:#962d21}
 main{min-width:0;display:flex;flex-direction:column;min-height:0}
 .topbar{display:flex;align-items:center;justify-content:space-between;gap:15px;border-bottom:1px solid var(--line);padding:17px clamp(20px,4vw,44px);font-size:13px;background:var(--white)}
 .topbar span{display:flex;align-items:center;gap:11px;color:var(--muted)}
@@ -71,6 +77,9 @@ main{min-width:0;display:flex;flex-direction:column;min-height:0}
 .modal>header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 20px;border-bottom:1px solid var(--line);background:white;position:sticky;top:0;z-index:1}
 .modal h2{font-size:20px}
 .modal-body{padding:18px 20px;overflow-wrap:anywhere}
+.dialog-actions{display:flex;justify-content:flex-end;gap:8px;flex-wrap:wrap;margin-top:18px}
+.danger-button{padding:8px 12px;border:1px solid transparent;border-radius:8px;background:#a12f26;color:white;font-size:13px;font-weight:620}
+.danger-button:hover:not(:disabled){background:#82231c}
 .comparison-query{margin-bottom:16px}
 .comparison-query span{font-size:12px;color:var(--muted)}
 .comparison-query p{margin-top:4px;font-weight:650}
@@ -146,7 +155,7 @@ dd{margin:0}dt{color:var(--muted)}
   .sidebar{padding:10px;border-right:0;border-bottom:1px solid var(--line);gap:9px}
   .sidebar nav,.history{display:flex;overflow:auto;align-items:center}
   .sidebar nav .primary{margin:0;white-space:nowrap}
-  .sidebar nav button,.history button{flex:none;max-width:220px}
+  .sidebar nav button,.history-row{flex:none;max-width:220px}
   .sidebar .brand{margin:0}
   .chat{height:calc(100dvh - 180px);min-height:380px}
   .topbar{padding:10px 15px}
