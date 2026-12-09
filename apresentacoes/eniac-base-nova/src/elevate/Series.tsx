@@ -39,7 +39,7 @@ export function withSectionOpenings(pages: CoursePage[]) {
     const lesson = lessons.find(([number])=>number===page.lesson?.[0]);
     if (!lesson || opened.has(lesson[0])) return [page];
 
-    const [number,title,description,Icon,sourceSlug] = lesson;
+    const [number,title,description,Icon,sourceSlug,subtitle = description] = lesson;
     opened.add(number);
     if (page.opensSection) return [page];
     const opening: CoursePage = {
@@ -49,11 +49,11 @@ export function withSectionOpenings(pages: CoursePage[]) {
       lesson: [number,title],
       layout: 'section-opening',
       source: moduleSource && new URL(sourceSlug?.startsWith('/') ? sourceSlug : `#${sourceSlug ?? slug(number+' '+title)}`, moduleSource).href,
-      notes: description,
+      notes: subtitle,
       body: <div className="e-section-opening">
         <p className="e-section-kicker"><Icon size={28} strokeWidth={1.7} aria-hidden/> Seção {number}</p>
         <p className="e-section-title">{title}</p>
-        <p className="e-section-description">{description}</p>
+        <p className="e-section-description">{subtitle}</p>
       </div>,
     };
     return [opening,page];

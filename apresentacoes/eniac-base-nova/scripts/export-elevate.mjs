@@ -14,7 +14,7 @@ const module = selection === 'serie' ? 0 : Number(selection);
 const screenshotDir = process.env.ELEVATE_SCREENSHOTS;
 const expectedSections = {
   1: ['1.1','1.1.1','1.1.2','1.1.3','1.2','1.2.1','1.2.2','1.2.3','1.3'],
-  2: ['2.1','2.1.1','2.1.2','2.1.3','2.2','2.2.1','2.2.2','2.2.3','2.2.4','2.2.5'],
+  2: ['2.1','2.1.1','2.1.2','2.1.3','2.1.4','2.1.5','2.1.6','2.2','2.2.1','2.2.2','2.2.3','2.2.4','2.2.5','2.2.6','2.2.7'],
   3: ['3.1', '3.2', '3.2.1', '3.2.2', '3.2.3', '3.2.4', '3.3', '3.3.1', '3.3.2', '3.3.3', '3.4', '3.4.1', '3.4.2', '3.4.3', '3.4.4', '3.5', '3.5.1', '3.5.2', '3.5.3', '3.5.4'],
   4: ['4.1', '4.1.1', '4.1.2', '4.1.3', '4.2', '4.2.1', '4.2.2', '4.2.3', '4.3', '4.3.1', '4.3.2', '4.3.3'],
   5: ['5.1', '5.2', '5.2.1', '5.2.2', '5.2.3', '5.3', '5.3.1', '5.3.2', '5.3.3', '5.3.4', '5.4', '5.4.1', '5.4.2', '5.4.3', '5.5', '5.5.1', '5.5.2', '5.5.3'],
@@ -94,7 +94,7 @@ try {
   const chosen = module ? deck.filter(s=>s.module===module) : deck;
   const counts = Object.groupBy(deck, slide => slide.module);
   assert.deepEqual(Object.entries(counts).map(([number, slides])=>[Number(number), slides.length]),
-    [[1,17],[2,12],[3,22],[4,21],[5,27],[6,16],[7,15]]);
+    [[1,17],[2,16],[3,22],[4,21],[5,27],[6,16],[7,15]]);
   const lessonLabels = new Map(await page.locator('.e-lesson-index-module a strong').allTextContents()
     .then(labels=>labels.map(label=>label.match(/^(\d+\.\d+) (.+)$/).slice(1))));
   const openers = deck.filter(slide=>slide.layout==='section-opening');
@@ -118,6 +118,14 @@ try {
     'RRF: fusão pelas posições dos rankings','Qual resultado atende à consulta?',
   ]);
   assert.deepEqual(deck.filter(slide=>slide.section==='5.1').map(slide=>slide.title),['Pipeline de recuperação','Similaridade não garante relevância']);
+  assert.deepEqual(counts[2].map(slide=>slide.title),[
+    'Arquitetura RAG: do contexto à resposta','O conceito de Retrieval-Augmented Generation',
+    'Geração sem RAG','Conhecimento paramétrico e não paramétrico','Retrieval-Augmented Generation (RAG)',
+    'De onde saiu o prazo de devolução?','Grounding: o que sustenta a resposta?','Quando utilizar RAG?',
+    'Os dois grandes fluxos de um sistema RAG','Dois fluxos de um sistema RAG','Ingestão: preparar e publicar conhecimento',
+    'Fonte, Knowledge Store e índice','Preparar é diferente de consultar','Consulta: dos candidatos ao contexto final',
+    'Localize a falha por etapa','Arquitetura consolidada do RAG',
+  ]);
   assert.deepEqual(counts[5].map(slide=>slide.title),[
     'Retrieval e Estratégias de Recuperação','Pipeline de recuperação','Similaridade não garante relevância',
     'Consulta e filtros','Da pergunta à consulta executada','Filtros: aplicabilidade, vigência e autorização',
@@ -195,6 +203,9 @@ try {
   }
   await toggles.last().press('Enter');
   assert.equal(await agendaSlide.locator('.e-agenda-panel:visible').count(),0);
+  const ingestionDemo = await go(deck.find(s=>s.title==='Preparar é diferente de consultar').id);
+  assert.equal(await ingestionDemo.getByRole('link',{name:'Abrir laboratório'}).getAttribute('href'),
+    'http://localhost:5173/laboratorio#ingestao');
   const token = await go(deck.find(s=>s.title==='Gere uma resposta token a token').id);
   for (let i=0;i<7;i++) await token.getByRole('button',{name:'Gerar próximo token'}).click();
   assert.match(await token.locator('.e-transcript').textContent(), /A capital do Brasil é Brasília\./);
