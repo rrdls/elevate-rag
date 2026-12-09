@@ -1,0 +1,153 @@
+import { ArrowUp, BookOpen, ChartNoAxesColumnIncreasing, Database, MessageSquare, Plus, X } from 'lucide-react';
+import { useEffect, useRef, useState, type FormEvent, type ReactNode } from 'react';
+import { createRoot } from 'react-dom/client';
+import Markdown from 'react-markdown';
+import { KnowledgeBase } from './knowledge';
+import { api, labels, metrics, modes, sourceName, type Chat, type Hit, type Mode, type Turn } from './lab';
+import './styles.css';
+
+export function Modal({ title, children, close, wide = false }: {
+  title: string; children: ReactNode; close: () => void; wide?: boolean;
+}) {
+  const ref = useRef<HTMLDialogElement>(null);
+  useEffect(() => { ref.current?.showModal(); }, []);
+  return <dialog ref={ref} className={wide ? 'modal wide' : 'modal'} onCancel={close} aria-label={title}>
+    <header><h2>{title}</h2><button className="icon" onClick={close} aria-label="Fechar"><X size={20}/></button></header>
+    <div className="modal-body">{children}</div>
+  </dialog>;
+}
+
+function Rankings({ turn, close, openSource }: { turn: Turn; close: () => void; openSource: (hit: Hit) => void }) {
+  const [tab, setTab] = useState(turn.mode);
+  const retrieval = turn.retrieval!;
+  const sent = new Set(turn.sent ?? (turn.error ? [] : retrieval.context.map(hit => hit.id)));
+  return <Modal title="Rankings da recuperação" close={close} wide>
+    <div className="comparison-query"><span>Consulta executada</span><p>{retrieval.query}</p></div>
+    <div className="ranking-tabs" aria-label="Ranking em exibição">
+      {modes.map(mode => <button type="button" className={tab === mode ? 'selected' : ''} key={mode}
+        onClick={() => setTab(mode)} aria-pressed={tab === mode}>{labels[mode]}</button>)}
+    </div>
+    <div className="rankings">
+      {modes.map(mode => <section key={mode} className={'ranking ' + (mode === turn.mode ? 'active ' : '') + (mode === tab ? 'mobile-active' : '')}>
+        <header><div><h3>{labels[mode]}</h3><span>{metrics[mode]}</span></div>
+          {mode === turn.mode && <span className="tag">Modo escolhido</span>}</header>
+        {retrieval.states[mode] === 'unavailable' && <p className="feedback">Busca indisponível.</p>}
+        {retrieval.states[mode] === 'ok' && retrieval.rankings[mode].length === 0 && <p className="feedback">Nenhum trecho encontrado.</p>}
+        {retrieval.rankings[mode].map(hit => <article key={hit.id} className={turn.citations.includes(hit.id) ? 'cited-hit' : ''}>
+          <div className="rank-head"><b>{hit.rank}º</b><button className="text-link" title={sourceName(hit)} onClick={() => openSource(hit)}>{hit.section || hit.source}</button>
+          <code>{hit.score.toLocaleString('pt-BR', {maximumFractionDigits: 6})}</code></div>
+          <p>{hit.text}</p><code title={hit.id}>{hit.id.slice(0, 8)}</code>
+          <div className="badges">
+            {sent.has(hit.id) && <span className="tag">Enviado ao modelo</span>}
+            {turn.citations.includes(hit.id) && <span className="tag cited">Citado</span>}
+          </div>
+        </article>)}
+      </section>)}
+    </div>
+  </Modal>;
+}
+
+function App() {
+  const [page, setPage] = useState(location.hash === '#base' ? 'base' : 'chat');
+  const [chats, setChats] = useState<Chat[]>([]);
+  const [chatId, setChatId] = useState<string>(() => crypto.randomUUID());
+  const [turns, setTurns] = useState<Turn[]>([]);
+  const [mode, setMode] = useState<Mode>('hybrid');
+  const [draft, setDraft] = useState('');
+  const [pending, setPending] = useState('');
+  const [error, setError] = useState('');
+  const [rankings, setRankings] = useState<Turn | null>(null);
+  const [source, setSource] = useState<Hit | null>(null);
+  const end = useRef<HTMLDivElement>(null);
+
+  const refresh = () => api<Chat[]>('/chats').then(setChats).catch(err => setError(err.message));
+  useEffect(() => { void refresh(); }, []);
+  useEffect(() => {
+    const syncPage = () => setPage(location.hash === '#base' ? 'base' : 'chat');
+    window.addEventListener('hashchange', syncPage);
+    return () => window.removeEventListener('hashchange', syncPage);
+  }, []);
+  useEffect(() => { end.current?.scrollIntoView({block: 'end'}); }, [turns, pending]);
+
+  function go(next: 'base' | 'chat') { location.hash = next; setPage(next); }
+  function newChat() {
+    setChatId(crypto.randomUUID()); setTurns([]); setDraft(''); setError(''); go('chat');
+  }
+  async function load(id: string) {
+    try {
+      const result = await api<Chat & {turns: Turn[]}>('/chats/' + id);
+      setChatId(id); setTurns(result.turns); setDraft(''); setError(''); go('chat');
+    } catch (err) { setError((err as Error).message); }
+  }
+  async function ask(question: string, searchMode: Mode) {
+    if (pending || !question.trim()) return;
+    setPending(question.trim()); setError(''); setDraft('');
+    try {
+      const turn = await api<Turn>('/chats/' + chatId + '/turns', {
+        method: 'POST', headers: {'Content-Type':'application/json'},
+        body: JSON.stringify({question, mode: searchMode}),
+      });
+      setTurns(history => [...history, turn]);
+      void refresh();
+    } catch (err) { setError((err as Error).message); setDraft(question); }
+    finally { setPending(''); }
+  }
+  function submit(event: FormEvent) { event.preventDefault(); void ask(draft, mode); }
+
+  return <div className="app">
+    <aside className="sidebar">
+      <a className="brand" href="#chat"><i/><span><strong>Elevate</strong><small>Tech Leads Club</small></span></a>
+      <nav aria-label="Laboratório">
+        <button className="primary" onClick={newChat} disabled={!!pending}><Plus size={17}/> Nova conversa</button>
+        <button className="nav-button" onClick={() => go('chat')} aria-current={page === 'chat' ? 'page' : undefined}><MessageSquare size={17}/> Chat</button>
+        <button className="nav-button" onClick={() => go('base')} aria-current={page === 'base' ? 'page' : undefined}><Database size={17}/> Base de conhecimento</button>
+      </nav>
+      {chats.length > 0 && <div className="history"><h2>Conversas</h2>{chats.map(item =>
+        <button key={item.id} title={item.title} disabled={!!pending}
+          aria-current={item.id === chatId ? 'true' : undefined} onClick={() => void load(item.id)}>
+          {item.title}</button>)}</div>}
+    </aside>
+    <main>
+      <header className="topbar"><span><i/>Laboratório RAG</span><strong>{page === 'chat' ? 'Chat' : 'Base de conhecimento'}</strong></header>
+      {page === 'base' ? <KnowledgeBase/> : <div className="chat">
+        <div className="thread">
+          {turns.length === 0 && !pending && <section className="welcome">
+            <div className="welcome-icon"><BookOpen size={26}/></div>
+            <h1>Converse com<br/>seus documentos.</h1>
+            <p>Escolha como buscar na base e compare os rankings de cada resposta.</p>
+            <button className="secondary" onClick={() => go('base')}><Database size={15}/> Abrir base de conhecimento</button>
+          </section>}
+          {turns.map(turn => <section key={turn.id} className="exchange">
+            <div className="question">{turn.question}</div>
+            <div className="response">
+              <div className="response-title"><span className="response-mark"/><strong>Elevate</strong><span className="tag">{labels[turn.mode]}</span></div>
+              {turn.error ? <p className="feedback" role="alert">{turn.error} <button className="text-link" disabled={!!pending} onClick={() => void ask(turn.question, turn.mode)}>Tentar novamente</button></p>
+                : <div className="answer"><Markdown>{turn.answer}</Markdown></div>}
+              <div className="response-actions">
+                {turn.retrieval?.context.filter(hit => turn.citations.includes(hit.id)).map(hit => <button className="secondary source" key={hit.id} onClick={() => setSource(hit)}><BookOpen size={15}/>{sourceName(hit)}</button>)}
+                {turn.retrieval && <button className="secondary" onClick={() => setRankings(turn)}><ChartNoAxesColumnIncreasing size={16}/> Ver rankings</button>}
+              </div>
+            </div>
+          </section>)}
+          {pending && <section className="exchange"><div className="question">{pending}</div><p className="loading" role="status">Consultando a base e preparando a resposta…</p></section>}
+          <div ref={end}/>
+        </div>
+        <form className="composer" onSubmit={submit}>
+          {error && <p className="feedback" role="alert">{error}</p>}
+          <textarea rows={2} required maxLength={2000} aria-label="Sua pergunta" placeholder="Pergunte sobre seus documentos…"
+            value={draft} onChange={event => setDraft(event.target.value)}
+            onKeyDown={event => { if (event.key === 'Enter' && !event.shiftKey && !event.nativeEvent.isComposing) { event.preventDefault(); void ask(draft, mode); } }}/>
+          <div className="composer-controls">
+            <div className="mode" role="group" aria-label="Modo de busca">{modes.map(value => <button key={value} type="button"
+              onClick={() => setMode(value)} className={value === mode ? 'selected' : ''} aria-pressed={value === mode}>{labels[value]}</button>)}</div>
+            <button className="send" type="submit" aria-label="Enviar pergunta" disabled={!!pending || !draft.trim()}><ArrowUp size={19}/></button>
+          </div>
+        </form>
+      </div>}
+    </main>
+    {rankings && !source && <Rankings turn={rankings} close={() => setRankings(null)} openSource={setSource}/>}
+    {source && <Modal title="Trecho da fonte" close={() => setSource(null)}><h3>{sourceName(source)}</h3><code>{source.id}</code><p className="verbatim">{source.text}</p></Modal>}
+  </div>;
+}
+
+createRoot(document.getElementById('root')!).render(<App/>);
