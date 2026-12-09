@@ -142,6 +142,37 @@ Os três diagramas geométricos de cosseno, o mapa 2D e a transformação texto-
 O corte de score é um exemplo fixo de cosseno em 0,85. O controle existente de Top-K continua interativo. Os diagramas de HNSW e IVF são esquemas conceituais. Os valores de MMR são independentes dos scores do pool. Os tempos e resultados do baseline são hipotéticos. [HNSW](https://arxiv.org/abs/1603.09320) · [Índices Faiss](https://github.com/facebookresearch/faiss/wiki/Faiss-indexes) · [Retrieve & Re-Rank](https://sbert.net/examples/sentence_transformer/applications/retrieve_rerank/README.html) · [MMR](https://aclanthology.org/X98-1025/) · [Traces e spans](https://opentelemetry.io/docs/concepts/signals/traces/) · [Lost in the Middle](https://aclanthology.org/2024.tacl-1.9/)
 
 
+## Módulo 7 · Avaliação de Sistemas RAG
+
+24 slides em 16:9, nas páginas 126 a 149 da série. O exemplo fictício da política de reembolso liga recuperação, suficiência contextual, correção e citações. Os rankings originais foram preservados. O seletor de K segue interativo e o PDF apresenta os três cortes. As convenções e os denominadores têm apoio nos slides e nas notas. [Percurso de gravação](http://localhost:5173/gravacao/capitulo-6)
+
+| Tela | Seção | Conferência visual e didática |
+| --- | --- | --- |
+| 01 | Abertura | Cinco seções com navegação e referência ao contexto na descrição da 7.2 |
+| 02 | 7.1 | Três eixos, referências e avaliação por componente e de ponta a ponta |
+| 03 | 7.2 | Divisor de métricas com referência à suficiência |
+| 04 | 7.2.1 | Ranking original, cortes K = 3, 5 e 6, fórmulas e F1 |
+| 05 | 7.2.2 | Posições do primeiro relevante, RR, MRR e Hit Rate |
+| 06 | 7.2.3 | Contribuições por posição e cálculos de AP e MAP |
+| 07 | 7.2.4 | Dois rankings com relevância graduada e desconto por posição |
+| 08 | 7.2.5 | Duas evidências em cada contexto e diferença de cobertura e suficiência |
+| 09 | 7.3 | Divisor de qualidade da resposta |
+| 10 | 7.3.1 | Resposta original e três critérios de julgamento |
+| 11 | 7.3.2 | Suporte por afirmação e decomposição do exemplo de D8 |
+| 12 | 7.3.3 | Quatro combinações de fidelidade e correção, com exemplo de fato ausente |
+| 13 | 7.3.4 | Validade, suporte e cobertura, associações e denominadores |
+| 14 | 7.4 | Divisor de dataset e avaliadores |
+| 15 | 7.4.1 | Perguntas originais, referências elegíveis e avaliação da abstenção |
+| 16 | 7.4.2 | Registro EVAL-001, categorias, qrels e divisão dos conjuntos |
+| 17 | 7.4.3 | Três tipos de avaliador e fluxo de validação preservado |
+| 18 | 7.4.4 | Rubrica, saída estruturada, concordância, falsos aprovados e Kappa |
+| 19 | 7.5 | Divisor de diagnóstico, regressões e produção |
+| 20 | 7.5.1 | D8 destacado em todos os rankings do trace e avaliação com contexto de referência |
+| 21 | 7.5.2 | Ganho geral, perda por categoria e comparação pareada |
+| 22 | 7.5.3 | Configuração controlada e quatro critérios obrigatórios de aprovação |
+| 23 | 7.5.4 | Offline, online, shadow, canary e A/B |
+| 24 | 7.5.5 | Ciclo de melhoria preservado, com caso VPN e deriva de dados e conhecimento |
+
 ## Módulos complementares
 
 O Módulo 6, Arquiteturas Avançadas, adapta o Capítulo 7 da gravação. O fluxo parte de uma falha observada no baseline e percorre transformações da consulta, preparação do contexto, escolha das fontes e execução adaptativa. O caso fictício INC-9218 liga busca em etapas, seleção de ferramentas e evidência. Os diagramas de ramificação, roteamento e relações e a demonstração por etapas foram adaptados do material arquivado.

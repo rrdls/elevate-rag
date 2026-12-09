@@ -4,7 +4,7 @@ Piloto independente em React, Vite, Tailwind e SVG. A versão anterior do Codex 
 
 ## Curso Elevate RAG
 
-A apresentação do curso ocupa a rota [`elevate.html`](http://127.0.0.1:4312/elevate.html) no servidor iniciado por `npm run dev`. São sete módulos e 140 slides. O percurso destaca os módulos complementares 6 e 7 em âmbar. O rodapé dos slides de conteúdo mostra o número e o título da seção, com a posição dentro do módulo à direita. Use `G` para abrir o índice e `N` para consultar as notas e a seção correspondente na plataforma.
+A apresentação do curso ocupa a rota [`elevate.html`](http://127.0.0.1:4312/elevate.html) no servidor iniciado por `npm run dev`. São sete módulos e 149 slides. O percurso destaca os módulos complementares 6 e 7 em âmbar. O rodapé dos slides de conteúdo mostra o número e o título da seção, com a posição dentro do módulo à direita. Use `G` para abrir o índice e `N` para consultar as notas e a seção correspondente na plataforma.
 
 | Módulo | PDF |
 | --- | --- |
@@ -14,8 +14,8 @@ A apresentação do curso ocupa a rota [`elevate.html`](http://127.0.0.1:4312/el
 | 4 · Embeddings, representação e mecanismos de busca | [21 páginas](entrega/elevate-modulo-04.pdf) |
 | 5 · Retrieval e estratégias de recuperação | [27 páginas](entrega/elevate-modulo-05.pdf) |
 | 6 · Arquiteturas Avançadas | [16 páginas](entrega/elevate-modulo-06.pdf) |
-| 7 · Avaliação de Sistemas RAG | [15 páginas](entrega/elevate-modulo-07.pdf) |
-| Série completa | [140 páginas](entrega/elevate-serie.pdf) |
+| 7 · Avaliação de Sistemas RAG | [24 páginas](entrega/elevate-modulo-07.pdf) |
+| Série completa | [149 páginas](entrega/elevate-serie.pdf) |
 
 Para reexportar, execute `npm run build` e `node scripts/export-elevate.mjs serie`. Substitua `serie` pelo número de um módulo para exportar seu PDF individual. [Planejamento](PLANEJAMENTO-ELEVATE-SERIE.md) · [Revisão da série](REVISAO-ELEVATE-SERIE.md)
 

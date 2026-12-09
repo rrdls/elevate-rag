@@ -19,7 +19,7 @@ const expectedSections = {
   4: ['4.1', '4.1.1', '4.1.2', '4.1.3', '4.2', '4.2.1', '4.2.2', '4.2.3', '4.3', '4.3.1', '4.3.2', '4.3.3'],
   5: ['5.1', '5.2', '5.2.1', '5.2.2', '5.2.3', '5.3', '5.3.1', '5.3.2', '5.3.3', '5.3.4', '5.4', '5.4.1', '5.4.2', '5.4.3', '5.5', '5.5.1', '5.5.2', '5.5.3'],
   6: ['6.1','6.2','6.2.1','6.2.2','6.2.3','6.3','6.3.1','6.3.2','6.4','6.4.1','6.4.2','6.4.3','6.5','6.5.1','6.5.2'],
-  7: ['7.1','7.2','7.2.1','7.2.2','7.3','7.3.1','7.3.2','7.4','7.4.1','7.4.2','7.5','7.5.1','7.5.2','7.5.3'],
+  7: ['7.1','7.2','7.2.1','7.2.2','7.2.3','7.2.4','7.2.5','7.3','7.3.1','7.3.2','7.3.3','7.3.4','7.4','7.4.1','7.4.2','7.4.3','7.4.4','7.5','7.5.1','7.5.2','7.5.3','7.5.4','7.5.5'],
 };
 const viewport = { width: 1664, height: 1088 };
 const url = server.url + '/elevate.html';
@@ -94,7 +94,7 @@ try {
   const chosen = module ? deck.filter(s=>s.module===module) : deck;
   const counts = Object.groupBy(deck, slide => slide.module);
   assert.deepEqual(Object.entries(counts).map(([number, slides])=>[Number(number), slides.length]),
-    [[1,17],[2,16],[3,28],[4,21],[5,27],[6,16],[7,15]]);
+    [[1,17],[2,16],[3,28],[4,21],[5,27],[6,16],[7,24]]);
   const lessonLabels = new Map(await page.locator('.e-lesson-index-module a strong').allTextContents()
     .then(labels=>labels.map(label=>label.match(/^(\d+\.\d+) (.+)$/).slice(1))));
   const openers = deck.filter(slide=>slide.layout==='section-opening');
@@ -146,6 +146,16 @@ try {
     'MMR: relevância versus diversidade','Seleção dentro do orçamento','Quando a evidência é suficiente?',
     'Rastreio e avaliação','Observabilidade em sistemas RAG','Onde a evidência se perdeu?',
     'Encontre a perda no trace','Latência e custo por etapa','Baseline: compare uma mudança por vez',
+  ]);
+  assert.deepEqual(counts[7].map(slide=>slide.title),[
+    'Avaliação de Sistemas RAG','O que avaliar','Métricas de recuperação','Precision@K e Recall@K',
+    'RR e MRR: posição do primeiro relevante','Average Precision e MAP','nDCG: relevância e posição no ranking',
+    'Context Recall, precisão e suficiência','Qualidade da resposta','Correção, completude e relevância',
+    'Faithfulness: suporte das afirmações','Uma resposta fundamentada pode estar incorreta?',
+    'Avaliação de citações: validade, suporte e cobertura','Golden dataset e avaliadores',
+    'Casos de referência com e sem resposta','Construção de um Golden Dataset','Humanos, regras e juiz LLM',
+    'Como avaliar e validar um juiz LLM?','Diagnóstico, regressões e produção','Onde a evidência se perdeu?',
+    'Baseline e regressões','Experimentos e Quality Gates','Avaliação offline e online','Da produção ao conjunto de testes',
   ]);
   for (const opener of openers) {
     const first = deck.find(slide=>slide.section?.split('.').slice(0,2).join('.')===opener.section);
@@ -324,9 +334,9 @@ try {
     assert.match(await incident.locator('.e-incident-state').textContent(),expected);
   }
   const evaluation=await go(deck.find(slide=>slide.section==='7.2.1').id);
-  for (const [top,precision,recall] of [[3,'2/3 · 66,7%','2/4 · 50%'],[5,'3/5 · 60%','3/4 · 75%'],[6,'4/6 · 66,7%','4/4 · 100%']]) {
+  for (const [top,precision,recall,f1] of [[3,'2/3 · 66,7%','2/4 · 50%','57,1%'],[5,'3/5 · 60%','3/4 · 75%','66,7%'],[6,'4/6 · 66,7%','4/4 · 100%','80%']]) {
     await evaluation.getByRole('button',{name:`K = ${top}`,exact:true}).click();
-    assert.deepEqual(await evaluation.locator('dl dd').allTextContents(),[precision,recall]);
+    assert.deepEqual(await evaluation.locator('.e-m7-cut-values dd').allTextContents(),[precision,recall,f1]);
     await checkFrame(evaluation,`métricas com K = ${top}`);
   }
   await page.close();
