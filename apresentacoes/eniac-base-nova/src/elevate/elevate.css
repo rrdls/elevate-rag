@@ -142,6 +142,8 @@
 .e-matrix thead { background: #0F172A; color: white; }
 .e-matrix tbody tr:nth-child(even) { background: var(--surface); }
 .e-matrix tbody th { min-width: 175px; font-weight: 690; }
+.e-chunk-reasons .e-matrix tbody th { width: 28%; }
+.e-chunk-reasons .e-matrix :is(th,td) { padding: 6px 18px; }
 .e-demo { display: grid; grid-template-columns: 32% 68%; border: 2px solid var(--line); border-radius: 16px; background: var(--surface); overflow: hidden; }
 .e-demo-summary { background: var(--tint); padding: 30px; border-right: 1px solid var(--line); }
 .e-demo-summary h3 { font-size: 40px; line-height: 1.12; margin-bottom: 24px; }

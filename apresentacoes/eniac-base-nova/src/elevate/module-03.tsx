@@ -268,39 +268,33 @@ export const module03 = [
   </>,'Use documento, seção e página para voltar à evidência. Em um resultado real, bloco e intervalo também podem ajudar. Título, termos de busca e outros sinais auxiliam a recuperação. A passagem da fonte sustenta o valor e as condições.',
     undefined,sources.metadata+'/3-4-5-do-resultado-a-fonte-original'),
   {
-    ...page('3.4','Por que dividir documentos?','dividir documentos?',<>
-      <Quote>Posso pedir reembolso de uma cadeira ergonômica?</Quote>
-      <Compare cards={[
-        ['Um embedding para o manual',<><p><strong>Manual de RH</strong> · Férias, viagens e home office.</p><p><strong>Diluição semântica</strong> · Ao representar vários temas no mesmo vetor, a busca pode ter mais dificuldade para encontrar a regra de reembolso.</p></>,Files],
-        ['Um embedding por trecho',<><p><strong>Home office</strong> · Cadeira ergonômica é elegível. {limit}</p><p>A busca pode recuperar diretamente essa passagem.</p></>,Search],
-      ]}/>
-      <Note><strong>Limite do embedding</strong> · Cada trecho precisa caber no limite de tokens por entrada do modelo.</Note>
-    </>,'Explique embedding como uma lista de números que representa o texto para comparação na busca. Quando um único vetor representa todo o manual, vários assuntos podem diluir o sinal da regra específica, mesmo se o manual couber no modelo. Ao indexar trechos separadamente, podemos encontrar a unidade que contém a regra e suas condições, desde que o corte as preserve. O limite do embedding vale para a entrada usada para gerar o vetor. O exemplo é ilustrativo, sem medição de ganho de precisão.',
-    'Chunking divide documentos em trechos que podem ser indexados e recuperados para compor o contexto.',
+    ...page('3.4','Por que criar chunks?','criar chunks?',<>
+      <div className="e-chunk-reasons">
+        <Sheet headers={['Problema','Como a chunkização ajuda']} rows={[
+          ['Diluição semântica','Um embedding por trecho evita concentrar vários assuntos em um único vetor.'],
+          ['Baixa precisão na recuperação','A busca pode recuperar a passagem relevante do documento.'],
+          ['Limite de tokens','Ajuda a respeitar o limite do embedding e o orçamento de contexto do LLM.'],
+          ['Ruído contextual','Selecionar as passagens úteis reduz o texto irrelevante enviado ao LLM.'],
+          ['Lost in the Middle','Um prompt mais curto pode ajudar o LLM a perceber evidências no meio.'],
+          ['Custo computacional','Enviar menos tokens reduz o volume de texto que o LLM processa na geração.'],
+          ['Alucinações','Dá evidência para responder. O LLM ainda pode inventar informações.'],
+        ]}/>
+      </div>
+      <Note><strong>Trade-off</strong> · Trechos curtos podem perder contexto e relações. Trechos longos podem diluir a relevância e trazer ruído.<br/>
+        <strong>Objetivo</strong> · Recuperar evidência relevante equilibrando granularidade, coerência e eficiência.</Note>
+    </>,'Separe os dois limites. O primeiro vale para o texto usado para gerar cada embedding. O segundo vale para o prompt do LLM, que inclui instruções, pergunta e evidências e compartilha a janela com a resposta. Dividir cria as unidades de busca. Selecionar e limitar as passagens é o que reduz o volume do prompt. O efeito Lost in the Middle depende do modelo, da tarefa e da posição da evidência. Evidência relevante favorece a fundamentação, e ainda podem ocorrer alucinações. A economia na geração depende dos tokens enviados. O custo total também inclui indexação e busca.',
+    'Chunkização divide documentos em trechos menores para indexar, recuperar e dar contexto ao LLM.',
     sources.chunking+'/3-5-1-por-que-dividir-documentos'),
     opensSection:true,
   },
-  page('3.4','O que chega ao LLM?','chega ao LLM?',<>
-    <Compare cards={[
-      ['Prompt com o manual inteiro',<><p>Férias · <strong>Home office</strong> · Viagens</p><p>A regra aparece no meio de seções que a pergunta dispensa.</p></>,Files],
-      ['Prompt com a passagem selecionada',<><p><strong>Home office</strong> · Cadeira elegível. Teto de R$ 1.200 a cada 24 meses.</p><p>O LLM recebe a regra e suas condições.</p></>,BookOpen],
-    ]}/>
-    <Items items={[
-      {icon:Search,text:<span><strong>Ruído e Lost in the Middle</strong> · Texto irrelevante alonga o prompt. O LLM pode aproveitar pior a informação no meio.</span>},
-      {icon:Ruler,text:<span><strong>Janela e custo</strong> · Enviar menos tokens ocupa menos espaço na janela do LLM e pode reduzir o custo de entrada.</span>},
-      {icon:ShieldCheck,text:<span><strong>Fundamentação</strong> · A regra dá base à resposta. O LLM ainda pode inventar uma condição.</span>},
-    ]}/>
-  </>,'Retome a mesma pergunta sobre reembolso. É a seleção dos trechos recuperados que reduz o texto irrelevante enviado ao LLM. O exemplo ilustra o efeito Lost in the Middle, no qual alguns modelos, nas tarefas estudadas, aproveitaram pior a evidência posicionada no meio de um contexto longo. O efeito depende do modelo, da tarefa e da montagem do prompt. Aqui o limite é a janela do LLM de geração, que também precisa acomodar a pergunta, instruções e espaço para a resposta. Quando há cobrança por token, enviar menos tokens pode reduzir o custo de entrada. O custo total também depende de indexação, busca e geração. A presença da regra dá evidência para responder, embora ainda possa haver alucinações. Use uma condição de aprovação inventada como exemplo de afirmação sem suporte.',
-    'O RAG seleciona os trechos recuperados para montar o prompt.',sources.chunking+'/3-5-1-por-que-dividir-documentos'),
   page('3.4.1','Tamanho e fronteiras do chunk','fronteiras do chunk',<>
-    <Quote>Uma compra emergencial de R$ 10.000 durante um incidente crítico exige aprovação?</Quote>
     <Compare cards={[
       ['Regra separada da exceção',<><p>{approval}</p><p className="e-secondary">A exceção ficou em outro chunk.</p></>,Layers,'warn'],
       ['Regra e exceção na mesma unidade',<><p>{approval}</p><p>{exception}</p></>,BookOpen],
     ]}/>
-    <Note>Um corte muito curto pode separar a exceção. Um trecho muito longo pode misturar assuntos e aumentar o texto enviado ao LLM.</Note>
-  </>,'Se a busca recupera só a regra, ela sugere aprovação. Se recupera também a exceção, a política dispensa aprovação para a compra emergencial deste exemplo. O tamanho é uma escolha de granularidade, coerência e custo, e a fronteira importa tanto quanto a contagem. Preserve a regra e suas condições, teste se a busca encontra evidência suficiente, compare os tokens enviados e informe a unidade de tamanho, como tokens ou caracteres.',
-    undefined,sources.chunking+'/3-5-4-uma-regra-e-sua-excecao-precisam-continuar-juntas'),
+    <Note>Para uma despesa emergencial de R$ 10.000 em um incidente crítico, a exceção muda a resposta.</Note>
+  </>,'Chunk é a unidade que a busca recupera. Trechos menores podem ser mais específicos. Trechos maiores podem conservar condições relacionadas, com mais texto para processar. Use a regra de compras para mostrar por que testar as fronteiras. Informe a unidade de tamanho, como tokens ou caracteres.',
+    undefined,sources.chunking),
   page('3.4.2','Estratégias de corte','de corte',<ChunkStrategyComparison/>,
     'Troque a estratégia sem mudar o texto. O corte fixo segue a contagem e pode dividir uma frase. O recursivo começa por parágrafos e tenta separadores menores quando precisa. O estrutural reúne o conteúdo das seções a partir da hierarquia. O semântico pode detectar uma mudança de assunto dentro do parágrafo e custar mais processamento. Os resultados são didáticos. Feche com a pergunta: se o próximo chunk repetir as últimas quatro palavras do primeiro, em qual palavra ele começa?',
     undefined,sources.strategies),
