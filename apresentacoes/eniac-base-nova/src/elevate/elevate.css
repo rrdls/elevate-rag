@@ -288,3 +288,33 @@ dl.e-postings > div { grid-template-columns: 245px 1fr; }
 .e-bm25-calculation .e-panel h3 { margin-bottom: 6px; }
 .e-bm25-calculation .e-panel p + p { margin-top: 6px; }
 .e-bm25-idf-equation { font-size: 25px; padding: 2px 6px; margin-bottom: 6px; }
+
+.e-body:has(.e-hybrid-signals, .e-fusion-scales, .e-rrf-math, .e-hybrid-evidence) { gap: 13px; }
+.e-body:has(.e-hybrid-signals) > .e-diagram { height: 306px; }
+.e-hybrid-signals .e-panel, .e-fusion-scales .e-panel { padding: 12px 18px; font-size: 24px; }
+.e-hybrid-signals .e-panel h3, .e-fusion-scales .e-panel h3 { margin-bottom: 5px; }
+.e-fusion-scales { display: grid; gap: 11px; }
+.e-direct-sum > p { font-size: 23px; padding-block: 4px; }
+.e-direct-sum > p:first-child { display: flex; align-items: baseline; justify-content: space-between; }
+.e-direct-sum > p span { color: var(--muted); }
+.e-direct-sum .e-matrix :is(th,td) { padding: 4px 14px; }
+.e-direct-sum .e-matrix tbody tr:nth-child(2) { background: var(--tint); }
+
+.e-rrf-math { display: grid; grid-template-columns: 500px 1fr; gap: 20px; align-items: center; font-size: 23px; }
+.e-rrf-math .e-bm25-equation { padding-block: 2px; }
+.e-rrf-rankings .e-panel { padding: 13px 16px; }
+.e-rrf-rankings .e-columns-3 .e-panel h3 { min-height: 0; margin-bottom: 8px; font-size: 25px; }
+.e-rrf-rankings .e-segment { margin-bottom: 8px; }
+.e-rrf-rankings .e-segment button { padding-block: 6px; }
+.e-rrf-rankings .e-ranking { font-size: 22px; }
+.e-rrf-rankings .e-ranking li { border-radius: 5px; padding: 3px 5px; }
+.e-rrf-rankings .e-ranking li + li { margin-top: 3px; }
+.e-rrf-rankings .e-ranking li[data-highlight] { background: #D5E9E6; }
+.e-fused-ranking li { display: grid; grid-template-columns: 1fr 87px; gap: 8px; }
+.e-rrf-value { font-variant-numeric: tabular-nums; text-align: right; font-weight: 700; }
+.e-rrf-value small { display: block; color: var(--muted); font-size: 16px; line-height: 1; }
+.e-rrf-parameters { display: grid; grid-template-columns: 480px 1fr; gap: 18px; align-items: center; font-size: 23px; }
+.e-hybrid-evidence .e-panel { padding: 17px 20px; font-size: 24px; }
+.e-hybrid-evidence .e-columns-3 .e-panel h3 { min-height: 0; margin-bottom: 10px; }
+.e-hybrid-tradeoffs { display: grid; grid-template-columns: 5fr 7fr; gap: 20px; font-size: 24px; }
+.e-hybrid-tradeoffs p { padding: 12px 15px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; }

@@ -65,7 +65,7 @@ Após a abertura da seção, “Por que criar chunks?” reúne os sete motivos 
 
 ## Módulo 4 · Embeddings, representação e mecanismos de busca
 
-20 slides em 16:9. A seção 4.1 tem nove telas e a 4.2 tem seis, incluindo seus divisores. A sequência segue do embedding e do aprendizado contrastivo até a busca vetorial, com VPN e acesso remoto como exemplo comum. O comparador de ângulos usa 0°, 90° e 180° como referências, com os três estados reunidos no PDF. A consulta ilustrativa sobre VPN-403 conecta identificação lexical, BM25, fusão por RRF e leitura dos primeiros resultados. O índice de slides aponta para as seções correspondentes do material gravado. [Percurso do Módulo 4](http://localhost:5173/gravacao/capitulo-4)
+21 slides em 16:9. As seções 4.1, 4.2 e 4.3 têm nove, seis e cinco telas, incluindo os divisores. A sequência segue do embedding e do aprendizado contrastivo até a busca vetorial, com VPN e acesso remoto como exemplo comum. O comparador de ângulos usa 0°, 90° e 180° como referências, com os três estados reunidos no PDF. A consulta ilustrativa sobre VPN-403 conecta identificação lexical, BM25, fusão por RRF e leitura dos primeiros resultados. O índice de slides aponta para as seções correspondentes do material gravado. [Percurso do Módulo 4](http://localhost:5173/gravacao/capitulo-4)
 
 | Tela | Seção | Slide |
 | --- | --- | --- |
@@ -86,9 +86,12 @@ Após a abertura da seção, “Por que criar chunks?” reúne os sete motivos 
 | 15 | 4.2.3 | BM25: os fatores de relevância lexical |
 | 16 | 4.2.3 | BM25: dos fatores ao score |
 | 17 | 4.3 | Busca híbrida |
-| 18 | 4.3.1 | Uma consulta, dois sinais |
-| 19 | 4.3.2 | RRF combina posições nas listas |
-| 20 | 4.3.3 | Qual resultado atende à consulta? |
+| 18 | 4.3.1 | Busca híbrida: uma consulta, dois sinais |
+| 19 | 4.3.1 | Como combinar scores de mecanismos diferentes? |
+| 20 | 4.3.2 | RRF: fusão pelas posições dos rankings |
+| 21 | 4.3.3 | Qual resultado atende à consulta? |
+
+A seção 4.3 mantém o fluxo, os rankings de entrada e os trechos originais sobre VPN. A soma direta usa números hipotéticos de outro exemplo. O RRF usa k = 60 como configuração do exemplo, calcula as contribuições das posições e marca D4 e D2 no mesmo segundo lugar. D1 já estava nas duas listas e sobe para o primeiro lugar. [Artigo original do RRF](https://cormack.uwaterloo.ca/cormack/cormacksigir09-rrf.pdf) · [Fusão por scores e por posições](https://docs.opensearch.org/latest/vector-search/ai-search/hybrid-search/)
 
 Na seção 4.2, o corpus completo fornece as associações do índice, as frequências documentais e o ranking calculado da consulta VPN-403. A saturação visual fixa o comprimento na média e as barras de comprimento são exemplos didáticos. A fórmula usa o fator de frequência com k₁ + 1 no numerador e a variante de IDF documentada pelo Lucene. Os valores exemplificam essa combinação e não correspondem a uma execução de um motor de busca. [Material de estudo compartilhado](https://chatgpt.com/share/6b195c18-01f8-83e9-bdbe-84d6012eedb6) · [Índice invertido](https://nlp.stanford.edu/IR-book/html/htmledition/a-first-take-at-building-an-inverted-index-1.html) · [IDF do Lucene](https://lucene.apache.org/core/10_5_2/core/org/apache/lucene/search/similarities/BM25Similarity.html)
 

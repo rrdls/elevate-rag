@@ -16,7 +16,7 @@ const sources = {
 const lessons = [
   ['4.1','Similaridade semântica','Recuperação de informações com base na proximidade de significado, mesmo quando os textos utilizam palavras diferentes.',BrainCircuit,sources.embeddings],
   ['4.2','Similaridade lexical','Recuperação baseada na correspondência de termos, considerando sua frequência, raridade e distribuição nos documentos.',Hash,sources.lexical],
-  ['4.3','Busca híbrida','Sinais complementares e fusão de rankings.',GitMerge,sources.hybrid],
+  ['4.3','Busca híbrida','Combinação de mecanismos de recuperação para aproveitar sinais complementares de relevância.',GitMerge,sources.hybrid],
 ] as const;
 const {opening,page}=modulePages(4,lessons,{});
 
@@ -141,32 +141,87 @@ const scores = new Map<DocumentId,number>();
 for (const ranking of [lexical,semantic]) {
   ranking.forEach((id,index)=>scores.set(id,(scores.get(id)??0)+1/(rrfConstant+index+1)));
 }
-const combined = [...scores].sort((a,b)=>b[1]-a[1]).map(([id])=>id);
+const sortedScores = [...scores].sort((a,b)=>b[1]-a[1]);
+const combined = sortedScores.map(([id,score],index)=>({
+  id,score,
+  position:sortedScores.findIndex(([,otherScore])=>otherScore===score)+1,
+  tied:score===sortedScores[index-1]?.[1] || score===sortedScores[index+1]?.[1],
+}));
 
 function Ranking({items}: {items:DocumentId[]}) {
-  return <ol className="e-ranking e-vpn-ranking">{items.map(id=><li key={id} data-document={id}><strong>{id}</strong> · {corpus[id].title}</li>)}</ol>;
+  return <ol className="e-ranking e-vpn-ranking">{items.map(id=>
+    <li key={id} data-document={id} data-highlight={id==='D1' || undefined}><strong>{id}</strong> · {corpus[id].title}</li>)}</ol>;
 }
+
+function FusedRanking() {
+  return <ol className="e-ranking e-vpn-ranking e-fused-ranking">
+    {combined.map(({id,score,position,tied})=>
+      <li key={id} data-document={id} data-highlight={id==='D1' || undefined}>
+        <span><strong>{position}º · {id}</strong> · {corpus[id].title}</span>
+        <span className="e-rrf-value">{lexicalNumber(score,6)}{tied && <small>empate</small>}</span>
+      </li>)}
+  </ol>;
+}
+
 function FusionLists({channel}: {channel:'both'|'lexical'|'semantic'}) {
   return <Compare cards={[
     ['Lexical · BM25',<Ranking items={lexical}/>,Hash,channel==='semantic'?'neutral':'blue'],
     ['Semântica',<Ranking items={semantic}/>,Layers,channel==='lexical'?'neutral':'blue'],
-    [channel==='both'?'Ranking combinado':'Lista do canal',<Ranking items={channel==='both'?combined:channel==='lexical'?lexical:semantic}/>,ListChecks],
+    [channel==='both'?'Ranking combinado · RRF':'Lista do canal',
+      channel==='both'?<FusedRanking/>:<Ranking items={channel==='lexical'?lexical:semantic}/>,ListChecks],
   ]}/>;
 }
 function FusionLab() {
   const [channel,setChannel]=useState<'both'|'lexical'|'semantic'>('both');
   return <>
-    <div className="e-live">
+    <div className="e-rrf-math">
+      <div className="e-bm25-equation" role="math" aria-label="RRF de d é a soma, para cada ranking r que contém d, de um dividido por k mais a posição de d em r">
+        <span>RRF(d) =</span>
+        <span className="e-bm25-sum">∑<sub>r: d ∈ r</sub></span>
+        <span className="e-cosine-fraction"><span>1</span><span>k + rank<sub>r</sub>(d)</span></span>
+      </div>
+      <p><strong>d</strong> · documento <strong>r</strong> · ranking de um mecanismo<br/>
+        <strong>rank<sub>r</sub>(d)</strong> · posição de d na lista, a partir de 1. Listas sem d contribuem com zero.<br/>
+        <strong>k</strong> · parâmetro que controla a influência das posições. Aqui, k = {rrfConstant}.</p>
+    </div>
+    <div className="e-live e-rrf-rankings">
       <div className="e-segment" role="group" aria-label="Rankings incluídos">
         {([['both','Ambos'],['lexical','Só BM25'],['semantic','Só semântica']] as const).map(([id,label])=>
           <button type="button" key={id} aria-pressed={channel===id} onClick={()=>setChannel(id)}>{label}</button>)}
       </div>
       <div aria-live="polite"><FusionLists channel={channel}/></div>
     </div>
-    <div className="e-paper"><FusionLists channel="both"/></div>
-    <Note><strong>Reciprocal Rank Fusion (RRF)</strong> soma contribuições por posição. D1 está em 2º nos dois canais e fica no topo com <strong>1/(60+2) + 1/(60+2)</strong>.</Note>
+    <div className="e-paper e-rrf-rankings"><FusionLists channel="both"/></div>
+    <div className="e-rrf-parameters">
+      <p><strong>D1 · 1/(60 + 2) + 1/(60 + 2) ≈ {lexicalNumber(scores.get('D1') ?? 0,6)}</strong></p>
+      <p><strong>k menor</strong> valoriza as primeiras posições. <strong>k maior</strong> reduz a diferença relativa e pode favorecer presença em várias listas.</p>
+    </div>
+    <Note>Scores calculados sobre rankings ilustrativos. Um candidato pode acumular contribuições de várias listas.</Note>
   </>;
 }
+
+const hypotheticalScores = [['D1',12,0.95],['D2',20,0.40],['D3',8,0.90]] as const;
+function FusionScales() {
+  return <div className="e-fusion-scales">
+    <Compare cards={[
+      ['BM25 · exemplo 18,30','Pontua relevância lexical. A escala varia com a consulta e a coleção.',Hash,'neutral'],
+      ['Cosseno · exemplo 0,95','Mede similaridade entre direções. Intervalo de −1 a 1.',Layers],
+    ]}/>
+    <div className="e-direct-sum">
+      <p><strong>Soma direta</strong> <span>Scores hipotéticos, independentes do corpus de VPN.</span></p>
+      <Sheet headers={['Documento','BM25','Cosseno','Soma direta']} rows={hypotheticalScores.map(([id,bm25,cosine])=>[
+        id,lexicalNumber(bm25,2),lexicalNumber(cosine,2),
+        id==='D2'?<strong>{lexicalNumber(bm25+cosine,2)} · 1º</strong>:lexicalNumber(bm25+cosine,2),
+      ])}/>
+      <p>D2 fica em primeiro pela magnitude do BM25, mesmo com o menor cosseno.</p>
+    </div>
+    <Compare cards={[
+      ['Fusão por scores','Normaliza ou calibra para tornar os scores comparáveis. A combinação pode usar pesos.',ListChecks,'neutral'],
+      ['Fusão por rankings','Combina as posições nas listas. O RRF é um exemplo.',GitMerge],
+    ]}/>
+  </div>;
+}
+
 function HybridFlow() {
   return <Diagram height={352} label="A consulta alimenta buscas lexical e semântica. As listas convergem na fusão, que gera o ranking combinado.">
     <Node x={12} y={127} w={205} h={90} icon={MessageSquare} lines={['Consulta']}/>
@@ -538,21 +593,42 @@ export const module04 = [
   </>,'A soma percorre os termos da consulta. Este exemplo usa só VPN-403, com os quatro textos completos, minúsculas, preservação do hífen e sem remoção de stop words. D1, D2, D3 e D4 têm 15, 12, 10 e 8 termos. O IDF é ln(2). Em D4, o fator de frequência ajustado é aproximadamente 1,134. Multiplicado pelo IDF, resulta em 0,786. D1 chega a 0,610. k₁ e b são valores configurados. A fórmula usa IDF na variante do Lucene, com o fator de frequência que contém k₁ + 1. Implementações podem produzir outros valores. Este ranking é da consulta curta, que é diferente da pergunta usada na busca híbrida.',
     'O BM25 soma as contribuições dos termos da consulta para pontuar cada documento.',
     sources.lexical+'/4-3-4-bm25-interpretar-o-ranking'),
-  page('4.3.1','Uma consulta, dois sinais','dois sinais',<>
+  page('4.3.1','Busca híbrida: uma consulta, dois sinais','uma consulta, dois sinais',<>
     <Quote>{vpnQuery}</Quote>
     <HybridFlow/>
-    <Note><strong>VPN-403</strong> é o sinal lexical. <strong>Conectar de casa</strong> pode corresponder a <strong>acesso remoto</strong>.</Note>
-  </>,'Percorra os dois caminhos com a mesma consulta. O lexical encontra o identificador. A representação semântica aproxima a paráfrase. As duas listas chegam à fusão.'),
-  page('4.3.2','RRF combina posições nas listas','posições nas listas',<FusionLab/>,
-    'Mostre cada canal e depois combine. Neste exemplo, cada posição contribui com 1/(60 + posição). D1 recebe duas contribuições de 1/(60+2), enquanto D4 e D2 vêm em primeiro em canais diferentes e empatam após a fusão. A demonstração mantém a ordem de entrada no empate. Os rankings são ilustrativos.'),
+    <div className="e-hybrid-signals">
+      <Compare cards={[
+        ['Sinal lexical · BM25','VPN-403 corresponde ao identificador exato.',Hash,'neutral'],
+        ['Sinal semântico · embeddings e cosseno','Conectar de casa se relaciona com acesso remoto à rede.',Layers],
+      ]}/>
+    </div>
+    <Note>A fusão combina os resultados dos mecanismos em um ranking único.</Note>
+  </>,'Percorra as duas buscas com a mesma pergunta. O canal lexical valoriza termos como o identificador. O semântico aproxima a paráfrase. Cada canal usa sua representação, índice e função de pontuação. A fusão recebe os resultados recuperados e gera o ranking combinado.',
+    'Busca híbrida combina mecanismos de recuperação para explorar sinais complementares de relevância.',
+    sources.hybrid+'/4-4-2-duas-buscas-e-uma-etapa-de-fusao'),
+  page('4.3.1','Como combinar scores de mecanismos diferentes?','scores de mecanismos diferentes?',<>
+    <FusionScales/>
+    <Note>Um score numericamente maior em outro mecanismo pode estar em uma escala diferente.</Note>
+  </>,'Use a tabela hipotética só para explicar magnitudes. Os números não foram medidos no corpus de VPN e não entram no exemplo de RRF. Em uma combinação por scores, a normalização transforma as pontuações para facilitar a comparação e a combinação. Calibração e pesos também são opções. A fusão por rankings se apoia nas posições, ignorando a magnitude original.',
+    'A soma direta pode dar influência desproporcional ao mecanismo cujos scores têm magnitudes maiores.'),
+  page('4.3.2','RRF: fusão pelas posições dos rankings','fusão pelas posições dos rankings',<FusionLab/>,
+    'Mostre cada canal e combine. Cada posição gera uma contribuição por lista. D1 recebe duas contribuições de 1/(60+2). D4 e D2 têm exatamente 1/61, ambos ficam em segundo e o exemplo conserva a ordem das listas para exibi-los. A constante k é configurável. Na comparação entre o primeiro e o quinto, k = 1 dá 0,5000 e 0,1667, enquanto k = 60 dá 0,0164 e 0,0154. A constante do RRF controla a diferença relativa entre posições. Top-K controla quantos candidatos são recuperados. Os scores foram calculados a partir de rankings ilustrativos.',
+    'Reciprocal Rank Fusion (RRF) soma contribuições pelas posições dos documentos nos rankings.',
+    sources.hybrid+'/4-4-3-rrf-das-posicoes-a-lista-combinada'),
   page('4.3.3','Qual resultado atende à consulta?','atende à consulta?',<>
     <Quote>{vpnQuery}</Quote>
-    <Columns columns={3}>
-      <Panel icon={Hash} title="Lexical · D4"><p>{corpus.D4.text}</p><p>Encontra o código exato e descreve o sintoma.</p></Panel>
-      <Panel icon={BrainCircuit} title="Semântica · D2"><p>{corpus.D2.text}</p><p>Encontra o assunto de acesso remoto.</p></Panel>
-      <Panel icon={GitMerge} title="Híbrida · D1" tone="teal"><p>{corpus.D1.text}</p><p>Reúne o código, o contexto e a ação corretiva.</p></Panel>
-    </Columns>
-    <Note>Neste cenário ilustrativo, D1 aparece nos dois rankings e contém o trecho que responde à pergunta.</Note>
-  </>,'Compare o primeiro resultado de cada canal sobre a mesma consulta. D4 confirma o código, D2 explica acesso remoto e D1 reúne o erro e uma ação de correção. Confira sempre o trecho para decidir se ele atende à pergunta.',
-    undefined,sources.comparison),
+    <div className="e-hybrid-evidence">
+      <Columns columns={3}>
+        <Panel icon={Hash} title="Lexical · D4"><p>{corpus.D4.text}</p><p>Identifica o código e descreve o sintoma. A ação corretiva fica em aberto.</p></Panel>
+        <Panel icon={BrainCircuit} title="Semântica · D2"><p>{corpus.D2.text}</p><p>Explica o acesso remoto de forma geral. A correção do VPN-403 fica em aberto.</p></Panel>
+        <Panel icon={GitMerge} title="Híbrida · D1" tone="teal"><p>{corpus.D1.text}</p><p>Reúne o código, o contexto e a ação corretiva.</p></Panel>
+      </Columns>
+    </div>
+    <div className="e-hybrid-tradeoffs">
+      <p><strong>Benefícios</strong> · Sinais complementares podem melhorar a cobertura e a ordenação.</p>
+      <p><strong>Limitações</strong> · Pode aumentar custo, latência e complexidade. O RRF descarta a magnitude dos scores e combina só candidatos presentes nas listas.</p>
+    </div>
+    <Note>D1 já aparecia em 2º nas duas listas. Neste exemplo, a fusão leva a evidência mais útil ao topo. Avalie o efeito na prática.</Note>
+  </>,'Compare os primeiros colocados dos três rankings ilustrativos. D4 confirma o código e o sintoma. D2 explica o acesso remoto. D1 reúne o erro e a ação de correção. D1 já estava nos candidatos dos dois canais. A fusão só pode ordenar documentos presentes em alguma lista. No próximo módulo, filtros, reranking e seleção de contexto trabalham sobre os candidatos. Fusão reúne as listas; reranking reavalia candidatos com outro critério.',
+    'Primeiro resultado de cada ranking ilustrativo.',sources.comparison),
 ];

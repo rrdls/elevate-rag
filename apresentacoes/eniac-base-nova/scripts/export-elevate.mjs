@@ -94,7 +94,7 @@ try {
   const chosen = module ? deck.filter(s=>s.module===module) : deck;
   const counts = Object.groupBy(deck, slide => slide.module);
   assert.deepEqual(Object.entries(counts).map(([number, slides])=>[Number(number), slides.length]),
-    [[1,17],[2,12],[3,22],[4,20],[5,19],[6,16],[7,15]]);
+    [[1,17],[2,12],[3,22],[4,21],[5,19],[6,16],[7,15]]);
   const lessonLabels = new Map(await page.locator('.e-lesson-index-module a strong').allTextContents()
     .then(labels=>labels.map(label=>label.match(/^(\d+\.\d+) (.+)$/).slice(1))));
   const openers = deck.filter(slide=>slide.layout==='section-opening');
@@ -112,6 +112,10 @@ try {
   assert.deepEqual(deck.filter(slide=>/^4\.2(?:\.|$)/.test(slide.section ?? '')).map(slide=>slide.title),[
     'Similaridade lexical','Busca lexical: termos e identificadores exatos','Análise lexical: do texto aos termos',
     'Índice invertido: dos termos aos documentos','BM25: os fatores de relevância lexical','BM25: dos fatores ao score',
+  ]);
+  assert.deepEqual(deck.filter(slide=>/^4\.3(?:\.|$)/.test(slide.section ?? '')).map(slide=>slide.title),[
+    'Busca híbrida','Busca híbrida: uma consulta, dois sinais','Como combinar scores de mecanismos diferentes?',
+    'RRF: fusão pelas posições dos rankings','Qual resultado atende à consulta?',
   ]);
   assert.deepEqual(deck.filter(slide=>slide.section==='5.1').map(slide=>slide.title),['Pipeline de recuperação']);
   for (const opener of openers) {
@@ -255,6 +259,10 @@ try {
     assert.deepEqual(await combinedIds(),['D4','D1','D3']);
     await fusion.getByRole('button',{name:'Ambos'}).click();
     assert.deepEqual(await combinedIds(),['D1','D4','D2','D3']);
+    assert.deepEqual(await fusion.locator('.e-live .e-fused-ranking li strong').allTextContents(),
+      ['1º · D1','2º · D4','2º · D2','4º · D3']);
+    assert.deepEqual(await fusion.locator('.e-live .e-rrf-value').allTextContents(),
+      ['0,032258','0,016393empate','0,016393empate','0,015873']);
   }
   if (deck.some(s=>s.section==='5.3.3')) {
     const slide=await go(deck.find(s=>s.section==='5.3.3').id);
