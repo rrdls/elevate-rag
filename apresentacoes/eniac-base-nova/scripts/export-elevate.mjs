@@ -94,7 +94,7 @@ try {
   const chosen = module ? deck.filter(s=>s.module===module) : deck;
   const counts = Object.groupBy(deck, slide => slide.module);
   assert.deepEqual(Object.entries(counts).map(([number, slides])=>[Number(number), slides.length]),
-    [[1,17],[2,12],[3,22],[4,18],[5,19],[6,16],[7,15]]);
+    [[1,17],[2,12],[3,22],[4,20],[5,19],[6,16],[7,15]]);
   const lessonLabels = new Map(await page.locator('.e-lesson-index-module a strong').allTextContents()
     .then(labels=>labels.map(label=>label.match(/^(\d+\.\d+) (.+)$/).slice(1))));
   const openers = deck.filter(slide=>slide.layout==='section-opening');
@@ -108,6 +108,10 @@ try {
     'Modelo de embedding versus LLM generativo',
     'Textos diferentes, sentidos próximos','Similaridade de cosseno','Consulta e documento no mesmo espaço vetorial',
     'O que acompanha o vetor','Como funciona a busca vetorial?',
+  ]);
+  assert.deepEqual(deck.filter(slide=>/^4\.2(?:\.|$)/.test(slide.section ?? '')).map(slide=>slide.title),[
+    'Similaridade lexical','Busca lexical: termos e identificadores exatos','Análise lexical: do texto aos termos',
+    'Índice invertido: dos termos aos documentos','BM25: os fatores de relevância lexical','BM25: dos fatores ao score',
   ]);
   assert.deepEqual(deck.filter(slide=>slide.section==='5.1').map(slide=>slide.title),['Pipeline de recuperação']);
   for (const opener of openers) {

@@ -65,7 +65,7 @@ Após a abertura da seção, “Por que criar chunks?” reúne os sete motivos 
 
 ## Módulo 4 · Embeddings, representação e mecanismos de busca
 
-18 slides em 16:9. A seção 4.1 tem nove telas, incluindo o divisor. A sequência segue do embedding e do aprendizado contrastivo até a busca vetorial, com VPN e acesso remoto como exemplo comum. O comparador de ângulos usa 0°, 90° e 180° como referências, com os três estados reunidos no PDF. A consulta ilustrativa sobre VPN-403 conecta identificação lexical, BM25, fusão por RRF e leitura dos primeiros resultados. O índice de slides aponta para as seções correspondentes do material gravado. [Percurso do Módulo 4](http://localhost:5173/gravacao/capitulo-4)
+20 slides em 16:9. A seção 4.1 tem nove telas e a 4.2 tem seis, incluindo seus divisores. A sequência segue do embedding e do aprendizado contrastivo até a busca vetorial, com VPN e acesso remoto como exemplo comum. O comparador de ângulos usa 0°, 90° e 180° como referências, com os três estados reunidos no PDF. A consulta ilustrativa sobre VPN-403 conecta identificação lexical, BM25, fusão por RRF e leitura dos primeiros resultados. O índice de slides aponta para as seções correspondentes do material gravado. [Percurso do Módulo 4](http://localhost:5173/gravacao/capitulo-4)
 
 | Tela | Seção | Slide |
 | --- | --- | --- |
@@ -80,13 +80,17 @@ Após a abertura da seção, “Por que criar chunks?” reúne os sete motivos 
 | 09 | 4.1.3 | O que acompanha o vetor |
 | 10 | 4.1.3 | Como funciona a busca vetorial? |
 | 11 | 4.2 | Similaridade lexical |
-| 12 | 4.2.1 | Termos e identificadores exatos |
-| 13 | 4.2.2 | Como o analisador prepara a consulta |
-| 14 | 4.2.3 | O que conta no BM25 |
-| 15 | 4.3 | Busca híbrida |
-| 16 | 4.3.1 | Uma consulta, dois sinais |
-| 17 | 4.3.2 | RRF combina posições nas listas |
-| 18 | 4.3.3 | Qual resultado atende à consulta? |
+| 12 | 4.2.1 | Busca lexical: termos e identificadores exatos |
+| 13 | 4.2.2 | Análise lexical: do texto aos termos |
+| 14 | 4.2.2 | Índice invertido: dos termos aos documentos |
+| 15 | 4.2.3 | BM25: os fatores de relevância lexical |
+| 16 | 4.2.3 | BM25: dos fatores ao score |
+| 17 | 4.3 | Busca híbrida |
+| 18 | 4.3.1 | Uma consulta, dois sinais |
+| 19 | 4.3.2 | RRF combina posições nas listas |
+| 20 | 4.3.3 | Qual resultado atende à consulta? |
+
+Na seção 4.2, o corpus completo fornece as associações do índice, as frequências documentais e o ranking calculado da consulta VPN-403. A saturação visual fixa o comprimento na média e as barras de comprimento são exemplos didáticos. A fórmula usa o fator de frequência com k₁ + 1 no numerador e a variante de IDF documentada pelo Lucene. Os valores exemplificam essa combinação e não correspondem a uma execução de um motor de busca. [Material de estudo compartilhado](https://chatgpt.com/share/6b195c18-01f8-83e9-bdbe-84d6012eedb6) · [Índice invertido](https://nlp.stanford.edu/IR-book/html/htmledition/a-first-take-at-building-an-inverted-index-1.html) · [IDF do Lucene](https://lucene.apache.org/core/10_5_2/core/org/apache/lucene/search/similarities/BM25Similarity.html)
 
 Os três diagramas geométricos de cosseno, o mapa 2D e a transformação texto-vetor reaproveitam as composições existentes. Os vetores, as posições e os scores do exemplo são didáticos. O aprendizado contrastivo tem referência no SimCSE. A busca por cosseno e a noção de encoders compatíveis se apoiam no material da gravação e na literatura de recuperação vetorial. [SimCSE](https://aclanthology.org/2021.emnlp-main.552/) · [Cosseno e produto escalar](https://nlp.stanford.edu/IR-book/html/htmledition/dot-products-1.html) · [Dense Passage Retrieval](https://aclanthology.org/2020.emnlp-main.550/)
 

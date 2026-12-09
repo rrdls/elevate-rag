@@ -15,7 +15,7 @@ const sources = {
 
 const lessons = [
   ['4.1','Similaridade semântica','Recuperação de informações com base na proximidade de significado, mesmo quando os textos utilizam palavras diferentes.',BrainCircuit,sources.embeddings],
-  ['4.2','Similaridade lexical','Termos, identificadores e pontuação com BM25.',Hash,sources.lexical],
+  ['4.2','Similaridade lexical','Recuperação baseada na correspondência de termos, considerando sua frequência, raridade e distribuição nos documentos.',Hash,sources.lexical],
   ['4.3','Busca híbrida','Sinais complementares e fusão de rankings.',GitMerge,sources.hybrid],
 ] as const;
 const {opening,page}=modulePages(4,lessons,{});
@@ -242,6 +242,129 @@ function VectorSearchFlow() {
   </Diagram>;
 }
 
+const lexicalDocuments = Object.entries(corpus).map(([id, {text}])=>{
+  const terms: string[] = text.toLowerCase().match(/[\p{L}\p{N}]+(?:-[\p{L}\p{N}]+)*/gu) ?? [];
+  return {id,terms};
+});
+const lexicalTerms = ['vpn','vpn-403','vpn-404','certificado','servidor','sessão'];
+const invertedIndex = new Map(lexicalTerms.map(term=>[
+  term, lexicalDocuments.filter(doc=>doc.terms.includes(term)).map(doc=>doc.id),
+]));
+const lexicalCode = 'vpn-403';
+const k1 = 1.2;
+const b = 0.75;
+const documentCount = lexicalDocuments.length;
+const avgdl = lexicalDocuments.reduce((total,doc)=>total+doc.terms.length,0)/documentCount;
+const df = invertedIndex.get(lexicalCode)?.length ?? 0;
+const idf = Math.log1p((documentCount-df+0.5)/(df+0.5));
+
+function bm25Frequency(frequency: number, length: number) {
+  return frequency*(k1+1)/(frequency+k1*(1-b+b*length/avgdl));
+}
+
+const bm25Example = lexicalDocuments.flatMap(({id,terms})=>{
+  const tf = terms.filter(term=>term===lexicalCode).length;
+  return tf ? [{id,tf,length:terms.length,score:idf*bm25Frequency(tf,terms.length)}] : [];
+}).sort((a,b)=>b.score-a.score);
+const lexicalNumber = (value: number, digits: number)=>value.toLocaleString('pt-BR',{
+  minimumFractionDigits:digits,maximumFractionDigits:digits,
+});
+
+const abbreviatedDocuments = [
+  ['D1','VPN-403, certificado, acesso remoto.'],
+  ['D2','VPN, rede corporativa, acesso remoto.'],
+  ['D3','VPN-404, servidor indisponível.'],
+  ['D4','VPN-403, cliente VPN, falha na sessão.'],
+] as const;
+
+function InvertedIndexExample() {
+  const candidates=invertedIndex.get(lexicalCode) ?? [];
+  return <>
+    <div className="e-inverted-index">
+      <Columns>
+        <Panel icon={Files} title="Documentos · conteúdo simplificado">
+          <ul className="e-postings">{abbreviatedDocuments.map(([id,text])=>
+            <li key={id} data-match={candidates.includes(id) || undefined}><strong>{id}</strong><span>{text}</span></li>)}</ul>
+        </Panel>
+        <Panel icon={Database} title="Índice invertido · recorte">
+          <dl className="e-postings">{lexicalTerms.map(term=>
+            <div key={term} data-match={term===lexicalCode || undefined}><dt><code>{term}</code></dt><dd>{invertedIndex.get(term)?.join(', ')}</dd></div>)}</dl>
+        </Panel>
+      </Columns>
+    </div>
+    <ol className="e-index-query" aria-label="Da consulta aos candidatos">
+      {['Consulta “VPN-403”','Análise lexical','Termo vpn-403','Índice invertido',`Candidatos ${candidates.join(' e ')}`].map((label,index)=>
+        <li key={label}>{index>0 && <ArrowRight size={25} aria-hidden/>}<span>{label}</span></li>)}
+    </ol>
+    <p className="e-secondary">O índice também pode guardar frequências e posições dos termos.</p>
+    <Note>O índice localiza os candidatos. O BM25 atribui scores para ordená-los.</Note>
+  </>;
+}
+
+function SaturationChart() {
+  const points=Array.from({length:61},(_,index)=>{
+    const tf=index/10;
+    return [49+tf*44,119-bm25Frequency(tf,avgdl)*47].join(',');
+  }).join(' ');
+  return <svg className="e-tf-chart" viewBox="0 0 375 163" role="img"
+    aria-label="A contribuição da frequência cresce cada vez menos conforme aumentam as ocorrências. Curva calculada com comprimento na média da coleção.">
+    <text x={11} y={19} className="e-tf-axis">Contribuição</text>
+    <path d="M49 33 V119 H329" fill="none" stroke="#94A3B8" strokeWidth="2"/>
+    <polyline points={points} fill="none" stroke="#0F766E" strokeWidth="3.5"/>
+    <text x={315} y={151} textAnchor="end" className="e-tf-axis">Ocorrências</text>
+  </svg>;
+}
+
+function DocumentFrequencyBars() {
+  return <ul className="e-df-bars" aria-label="Frequência documental no corpus">
+    {lexicalTerms.slice(0,3).map(term=>{
+      const count=invertedIndex.get(term)?.length ?? 0;
+      return <li key={term}><code>{term}</code><span aria-hidden><i style={{width:count/documentCount*100+'%'}}/></span><strong>{count}/{documentCount}</strong></li>;
+    })}
+  </ul>;
+}
+
+function DocumentLengthBars() {
+  return <ul className="e-length-bars" aria-label="Dois documentos ilustrativos de 8 e 15 termos, com uma ocorrência de vpn-403 cada">
+    {([[8,'A'],[15,'B']] as const).map(([length,label])=>
+      <li key={label}><strong>{label}</strong><span className="e-length-track" style={{width:length/15*100+'%'}}><code>vpn-403</code></span><span>{length} termos</span></li>)}
+  </ul>;
+}
+
+function BM25Calculation() {
+  return <div className="e-bm25-calculation">
+    <div className="e-bm25-equation" role="math" aria-label="BM25 de D e Q é a soma, para t em Q, do IDF de t vezes f de t e D vezes k um mais um, dividido por f de t e D mais k um vezes um menos b mais b vezes o comprimento de D sobre avgdl">
+      <span>BM25(D, Q) =</span>
+      <span className="e-bm25-sum">∑<sub>t ∈ Q</sub></span>
+      <span className="e-bm25-idf">IDF(t)</span><span>×</span>
+      <span className="e-cosine-fraction">
+        <span><b className="e-bm25-tf">f(t,D)</b>(k<sub>1</sub> + 1)</span>
+        <span><b className="e-bm25-tf">f(t,D)</b> + k<sub>1</sub>(1 − b + b × <b className="e-bm25-length">|D|/avgdl</b>)</span>
+      </span>
+    </div>
+    <p className="e-bm25-legend"><strong>Q</strong> · consulta <strong>D</strong> · documento ou chunk <strong>t</strong> · termo da consulta<br/>
+      <strong className="e-bm25-idf">IDF(t)</strong> · raridade <strong className="e-bm25-tf">f(t,D)</strong> · ocorrências de t em D <strong className="e-bm25-length">|D|</strong> · quantidade de termos <strong>avgdl</strong> · média da coleção</p>
+    <Columns>
+      <Panel icon={Hash} title="IDF · variante do Lucene">
+        <div className="e-bm25-equation e-bm25-idf-equation" role="math" aria-label="IDF de t é o logaritmo natural de um mais N menos n de t mais 0,5 dividido por n de t mais 0,5">
+          <span>IDF(t) = ln(1 +</span>
+          <span className="e-cosine-fraction"><span>N − n(t) + 0,5</span><span>n(t) + 0,5</span></span><span>)</span>
+        </div>
+        <p><strong>N</strong> · total de documentos. <strong>n(t)</strong> · documentos com o termo.</p>
+        <p><strong>k₁ = 1,2</strong> · controla a saturação de TF.<br/><strong>b = 0,75</strong> · controla o ajuste por comprimento.</p>
+      </Panel>
+      <Panel icon={ListChecks} title="Exemplo calculado · consulta VPN-403" tone="teal">
+        <p>Minúsculas, hífen preservado e stop words mantidas.</p>
+        <p>N = {documentCount} · DF = {df} · avgdl = {lexicalNumber(avgdl,2)} · IDF ≈ {lexicalNumber(idf,3)}</p>
+        <Sheet headers={['Documento','TF','Termos','Score BM25']} rows={bm25Example.map(({id,tf,length,score},index)=>[
+          id,tf,length,index===0?<strong>{lexicalNumber(score,3)}</strong>:lexicalNumber(score,3),
+        ])}/>
+        <p>Mesma TF. D4 fica em 1º pelo ajuste de comprimento.</p>
+      </Panel>
+    </Columns>
+  </div>;
+}
+
 export const module04 = [
   opening,
   page('4.1.1','Embeddings: do texto ao vetor','do texto ao vetor',<>
@@ -345,32 +468,76 @@ export const module04 = [
     <Note>A métrica ordena os candidatos. Confira se o texto recuperado contém a evidência necessária.</Note>
   </>,'Na ingestão, o modelo representa os chunks e o índice organiza os vetores. Na consulta, um encoder compatível produz o vetor que o mecanismo usa para buscar e atribuir scores. No exemplo, o maior cosseno vem primeiro. Recupere o texto original pelo registro ou ID para verificar a evidência e montar o contexto que vai ao LLM. O ranking e os scores são ilustrativos.',
     'Busca vetorial recupera registros pela similaridade ou distância entre os vetores da consulta e do índice.',sources.cosine),
-  page('4.2.1','Termos e identificadores exatos','identificadores exatos',<>
+  page('4.2.1','Busca lexical: termos e identificadores exatos','termos e identificadores exatos',<>
     <Quote>{vpnQuery}</Quote>
     <Compare cards={[
       ['D4 · Código procurado',<p><strong>VPN-403</strong>{corpus.D4.text.slice('VPN-403'.length)}</p>,Hash,'teal'],
       ['D3 · Código parecido',<p>O erro <strong>VPN-404</strong>{corpus.D3.text.split('VPN-404')[1]}</p>,FileText],
     ]}/>
-    <Note>A busca lexical compara termos da pergunta com termos dos documentos.</Note>
-  </>,'Mostre que os dois documentos mencionam VPN e erro, mas identificam ocorrências distintas. Códigos, versões e nomes podem depender de correspondência exata. O exemplo é fictício.'),
-  page('4.2.2','Como o analisador prepara a consulta','prepara a consulta',<>
-    <div className="e-embedding-transform">
-      <Panel icon={MessageSquare} title="Consulta"><p>Erro VPN-403</p></Panel>
-      <ArrowRight size={34} strokeWidth={1.8} aria-hidden/>
-      <Panel icon={Hash} title="Analisador lexical" tone="dark"><p>Separa termos e aplica as regras de normalização.</p></Panel>
-      <ArrowRight size={34} strokeWidth={1.8} aria-hidden/>
-      <Panel icon={ListChecks} title="Termos do exemplo" tone="teal"><Code>erro · vpn-403</Code></Panel>
+    <Compare cards={[
+      ['Sinal semântico','Ambos tratam de problemas relacionados à VPN.',BrainCircuit,'neutral'],
+      ['Sinal lexical','VPN-403 corresponde ao identificador procurado.',Hash,'neutral'],
+    ]}/>
+    <Note>Códigos, identificadores, nomes e expressões específicas podem ser sinais lexicais decisivos.</Note>
+  </>,'Mostre que os dois documentos mencionam VPN e erro, mas identificam ocorrências distintas. Similaridade temática pode ser útil, e o identificador dá um sinal adicional de correspondência. A busca lexical compara os termos processados e pode recuperar documentos que correspondem a apenas parte da consulta. O exemplo é fictício.',
+    'Busca lexical recupera informações pela correspondência entre termos da consulta e termos indexados nos documentos.',
+    sources.lexical+'/4-3-1-identificadores-e-termos-exatos'),
+  page('4.2.2','Análise lexical: do texto aos termos','do texto aos termos',<>
+    <div className="e-lexical-analysis">
+      <div className="e-embedding-transform">
+        <Panel icon={MessageSquare} title="Consulta"><p>Erro VPN-403</p></Panel>
+        <ArrowRight size={34} strokeWidth={1.8} aria-hidden/>
+        <Panel icon={Hash} title="Analisador lexical" tone="dark"><p>Separa e transforma os termos conforme as regras configuradas.</p></Panel>
+        <ArrowRight size={34} strokeWidth={1.8} aria-hidden/>
+        <Panel icon={ListChecks} title="Termos resultantes" tone="teal"><Code>erro · vpn-403</Code></Panel>
+      </div>
+      <Sheet headers={['Operação','Função','Exemplo']} rows={[
+        ['Tokenização','Divide o texto em termos.','rede corporativa → rede, corporativa'],
+        ['Normalização','Padroniza formas, como minúsculas.','VPN → vpn'],
+        ['Filtro de stop words','Remove palavras selecionadas.','a, o, de → removidas'],
+        ['Stemming / lematização','Reduz a radicais / busca a forma base.','Lematização · conectado → conectar'],
+      ]}/>
+      <div className="e-lexical-code-pair"><p><strong>Preservando</strong> · <code>erro · vpn-403</code></p>
+        <p><strong>Separando</strong> · <code>erro · vpn · 403</code></p></div>
     </div>
-    <Note>Neste exemplo, o analisador preserva o código como um termo. Outra regra pode separá-lo em partes.</Note>
-  </>,'Compare caixa e pontuação antes e depois. Mostre que o hífen pode carregar informação. O índice e a consulta precisam produzir termos que possam corresponder. Radicais, formas base e remoção de palavras frequentes dependem do analisador.'),
-  page('4.2.3','O que conta no BM25','conta no BM25',<>
-    <Columns columns={3}>
-      <Panel icon={Hash} title="Frequência"><p>Repetir um termo no documento pode aumentar a pontuação, com ganho cada vez menor.</p></Panel>
-      <Panel icon={Search} title="Raridade" tone="teal"><p>No corpus do exemplo, <strong>VPN</strong> aparece nos quatro documentos. O código <strong>VPN-403</strong> aparece só em D1 e D4.</p></Panel>
-      <Panel icon={FileText} title="Comprimento"><p>O tamanho do documento entra no cálculo. A referência curta D4 concentra o código procurado.</p></Panel>
-    </Columns>
-    <Note>As contagens ilustram os sinais. O ranking do exemplo é didático.</Note>
-  </>,'Compare a incidência de VPN como termo independente e de VPN-403 como código preservado pelo analisador. Aponte saturação de frequência, raridade no corpus e ajuste pelo comprimento.'),
+    <Note>Aplique análise compatível a documentos e consultas. As operações dependem da configuração.</Note>
+  </>,'Compare a caixa e o hífen antes e depois. Tokenização delimita unidades. Lowercasing é um exemplo de normalização. Remoção de palavras frequentes, stemming e lematização dependem da configuração e do idioma. Stemming reduz formas a radicais, que podem não corresponder a uma palavra. Lematização procura a forma lexical básica. A quebra de códigos muda quais termos podem corresponder.',
+    'O analisador transforma textos em termos de indexação e busca por meio de tokenização e normalização.',
+    sources.lexical+'/4-3-3-o-analisador-muda-o-que-corresponde'),
+  page('4.2.2','Índice invertido: dos termos aos documentos','dos termos aos documentos',<InvertedIndexExample/>,
+    'O analisador produz termos. O índice invertido organiza os documentos associados a cada termo e permite localizar candidatos pela lista correspondente. O recorte usa os documentos completos para as associações, mesmo quando a versão resumida omite palavras. O índice vetorial organiza vetores; o invertido organiza termos e documentos. Frequência e posição são campos opcionais. O BM25 atribui pontuações depois da identificação dos candidatos.',
+    'O índice invertido associa cada termo aos registros em que ele aparece, sem percorrer documento por documento.',
+    sources.lexical+'/4-3-2-do-documento-ao-indice-invertido'),
+  page('4.2.3','BM25: os fatores de relevância lexical','fatores de relevância lexical',<>
+    <div className="e-bm25-factors">
+      <Columns columns={3}>
+        <Panel icon={Hash} title="Frequência do termo (TF)">
+          <p>Número de ocorrências do termo no documento.</p>
+          <SaturationChart/>
+          <p><strong>Saturação</strong> · cada repetição rende um ganho menor.</p>
+        </Panel>
+        <Panel icon={Search} title="Frequência inversa de documentos (IDF)" tone="teal">
+          <p>Peso inversamente relacionado à frequência documental do termo.</p>
+          <DocumentFrequencyBars/>
+          <p><strong>Raridade</strong> · termos em menos documentos recebem maior peso.</p>
+        </Panel>
+        <Panel icon={FileText} title="Normalização por comprimento">
+          <p>Ajuste pelo comprimento em relação à média da coleção.</p>
+          <DocumentLengthBars/>
+          <p><strong>Mesmo TF</strong> · a ocorrência no trecho curto pode contribuir mais.</p>
+        </Panel>
+      </Columns>
+    </div>
+    <Note>BM25 combina frequência saturada, raridade e ajuste por comprimento para estimar relevância lexical.</Note>
+  </>,'A curva usa o fator de frequência da fórmula seguinte e fixa o comprimento na média da coleção. As barras de frequência documental contam quantos documentos contêm o termo, não o número de ocorrências. As duas barras de comprimento são ilustrativas. Com os demais fatores iguais e b positivo, o ajuste favorece a mesma ocorrência em um texto menor.',
+    'BM25 (Best Matching 25) é uma função de ranking que estima a relevância lexical de um documento para uma consulta.',
+    sources.lexical+'/4-3-4-bm25-interpretar-o-ranking'),
+  page('4.2.3','BM25: dos fatores ao score','dos fatores ao score',<>
+    <BM25Calculation/>
+    <Note>O score é a pontuação. O ranking ordena os candidatos por ela. O BM25 não tem escala universal nem mede probabilidade de acerto.</Note>
+  </>,'A soma percorre os termos da consulta. Este exemplo usa só VPN-403, com os quatro textos completos, minúsculas, preservação do hífen e sem remoção de stop words. D1, D2, D3 e D4 têm 15, 12, 10 e 8 termos. O IDF é ln(2). Em D4, o fator de frequência ajustado é aproximadamente 1,134. Multiplicado pelo IDF, resulta em 0,786. D1 chega a 0,610. k₁ e b são valores configurados. A fórmula usa IDF na variante do Lucene, com o fator de frequência que contém k₁ + 1. Implementações podem produzir outros valores. Este ranking é da consulta curta, que é diferente da pergunta usada na busca híbrida.',
+    'O BM25 soma as contribuições dos termos da consulta para pontuar cada documento.',
+    sources.lexical+'/4-3-4-bm25-interpretar-o-ranking'),
   page('4.3.1','Uma consulta, dois sinais','dois sinais',<>
     <Quote>{vpnQuery}</Quote>
     <HybridFlow/>

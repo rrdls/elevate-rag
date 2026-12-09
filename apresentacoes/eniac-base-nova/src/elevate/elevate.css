@@ -244,3 +244,47 @@
 .e-retrieval-timing dd { font-weight: 650; text-align: right; font-variant-numeric: tabular-nums; }
 .e-retrieval-timing span { height: 15px; border-radius: 6px; background: #E2E8F0; }
 .e-retrieval-timing i { display: block; height: 100%; border-radius: 6px; background: var(--teal); }
+
+.e-body:has(.e-lexical-analysis, .e-inverted-index, .e-bm25-calculation) { gap: 13px; }
+.e-lexical-analysis, .e-bm25-calculation { display: grid; gap: 12px; }
+.e-lexical-analysis .e-embedding-transform .e-panel { min-height: 124px; padding-block: 15px; }
+.e-lexical-analysis .e-matrix :is(th,td), .e-bm25-calculation .e-matrix :is(th,td) { padding: 5px 13px; }
+.e-lexical-code-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; font-size: 25px; }
+.e-lexical-code-pair p { background: var(--surface); border-radius: 8px; padding: 9px 13px; }
+.e-lexical-code-pair p:first-child { background: var(--tint); }
+.e-inverted-index .e-panel { padding: 15px 20px; }
+.e-inverted-index .e-panel h3 { margin-bottom: 9px; }
+.e-postings { list-style: none; padding: 0; font-size: 23px; }
+.e-postings > * { display: grid; grid-template-columns: 52px 1fr; align-items: baseline; gap: 13px; padding: 4px 10px; border-bottom: 1px solid var(--line); }
+dl.e-postings > div { grid-template-columns: 245px 1fr; }
+.e-postings [data-match] { background: var(--tint); color: #0F665F; font-weight: 700; }
+.e-index-query { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); list-style: none; padding: 0; gap: 10px; }
+.e-index-query li { display: flex; align-items: center; gap: 10px; min-width: 0; font-size: 22px; font-weight: 680; }
+.e-index-query li svg { flex: none; color: #475569; }
+.e-index-query li span { flex: 1; padding: 11px 8px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); text-align: center; }
+.e-index-query li:last-child span { background: var(--tint); color: #0F665F; }
+.e-tf-chart { display: block; width: 100%; height: 157px; margin: 10px 0; }
+.e-tf-axis { fill: #475569; font-size: 22px; font-weight: 620; }
+.e-df-bars, .e-length-bars { list-style: none; display: grid; gap: 13px; padding: 0; min-height: 157px; align-content: center; margin-block: 10px !important; font-size: 21px; }
+.e-df-bars li, .e-length-bars li { display: grid; gap: 10px; align-items: center; }
+.e-df-bars li { grid-template-columns: 100px 1fr 42px; }
+.e-length-bars li { grid-template-columns: 18px 1fr 105px; }
+.e-length-bars li > :last-child { white-space: nowrap; }
+.e-df-bars li > span { background: #D8E4EF; height: 12px; border-radius: 5px; }
+.e-df-bars i { display: block; background: #527BAA; height: 100%; border-radius: 5px; }
+.e-length-track { display: block; height: 28px; background: #D8E4EF; border-radius: 5px; min-width: max-content; }
+.e-length-track code { display: inline-block; color: #fff; background: #0F766E; border-radius: 5px; padding: 1px 5px; }
+.e-bm25-factors .e-panel { font-size: 26px; }
+.e-bm25-equation { display: flex; justify-content: center; align-items: center; gap: 12px; border-radius: 9px; background: var(--surface); font-size: 34px; font-weight: 650; padding: 8px 15px; }
+.e-bm25-equation .e-cosine-fraction { white-space: nowrap; padding-inline: 8px; }
+.e-bm25-equation sub { font-size: .66em; }
+.e-bm25-sum { display: grid; text-align: center; line-height: .96; font-size: 46px; }
+.e-bm25-sum sub { font-size: 17px; line-height: 1.4; }
+.e-bm25-legend { font-size: 23px; }
+.e-bm25-idf { color: #245585; }
+.e-bm25-tf { color: #0F766E; }
+.e-bm25-length { color: #92400E; }
+.e-bm25-calculation .e-panel { font-size: 23px; padding: 13px 19px; }
+.e-bm25-calculation .e-panel h3 { margin-bottom: 6px; }
+.e-bm25-calculation .e-panel p + p { margin-top: 6px; }
+.e-bm25-idf-equation { font-size: 25px; padding: 2px 6px; margin-bottom: 6px; }
