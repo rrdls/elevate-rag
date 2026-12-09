@@ -1,5 +1,6 @@
-import { ChevronRight, FileText, UploadCloud } from 'lucide-react';
-import { useEffect, useState, type FormEvent } from 'react';
+import * as Select from '@radix-ui/react-select';
+import { Check, ChevronDown, ChevronRight, FileText, UploadCloud } from 'lucide-react';
+import { useEffect, useId, useRef, useState, type FormEvent } from 'react';
 import { api, sourceName } from './lab';
 
 type Config = {strategy: string; size: number; overlap: number};
@@ -10,6 +11,36 @@ type RecordDetail = RecordMeta & {vectors: {dense: number[]; lexical?: {indices:
 type Catalog = {id: string; dimension: number; model: string; documents: {id: string; name: string; count: number; config: Config}[]};
 type RecordPage = {items: RecordMeta[]; cursor: string | null};
 const strategies: Record<string, string> = {structural: 'Estrutural', recursive: 'Recursivo', fixed: 'Fixo'};
+
+function SelectField({ label, value, disabled, options, placeholder, onChange }: {
+  label: string;
+  value: string;
+  disabled: boolean;
+  options: [string, string][];
+  placeholder?: string;
+  onChange: (value: string) => void;
+}) {
+  const id = useId();
+  return <div className="select-field">
+    <label htmlFor={id}>{label}</label>
+    <Select.Root value={value} disabled={disabled} onValueChange={onChange}>
+      <Select.Trigger id={id} className="field-control select-trigger">
+        <Select.Value placeholder={placeholder}/>
+        <Select.Icon asChild><ChevronDown size={16} aria-hidden/></Select.Icon>
+      </Select.Trigger>
+      <Select.Portal>
+        <Select.Content className="select-menu" position="popper" sideOffset={5}>
+          <Select.Viewport>
+            {options.map(([option, text]) => <Select.Item key={option} value={option} className="select-item">
+              <Select.ItemText>{text}</Select.ItemText>
+              <Select.ItemIndicator><Check size={16} aria-hidden/></Select.ItemIndicator>
+            </Select.Item>)}
+          </Select.Viewport>
+        </Select.Content>
+      </Select.Portal>
+    </Select.Root>
+  </div>;
+}
 
 export function KnowledgeBase() {
   const [tab, setTab] = useState<'documents' | 'ingest' | 'records'>('documents');
@@ -24,6 +55,7 @@ export function KnowledgeBase() {
   const [status, setStatus] = useState('');
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
+  const fileInput = useRef<HTMLInputElement>(null);
 
   async function refresh() {
     const [catalog, info] = await Promise.all([api<Catalog | null>('/base'), api<{qdrant: string}>('/health')]);
@@ -109,19 +141,28 @@ export function KnowledgeBase() {
     {tab === 'ingest' && <>
       <form className="panel" onSubmit={prepare}>
         <h2>Configurar ingestão</h2>
-        <label className="upload"><UploadCloud size={22}/><span>Arquivo PDF, Markdown ou TXT</span>
-          <input type="file" required accept=".pdf,.md,.txt" disabled={busy} onChange={event => {
+        <div className="upload">
+          <div className="upload-info">
+            <span className="upload-icon"><FileText size={20} aria-hidden/></span>
+            <div><strong>{file?.name ?? 'Arquivo para ingestão'}</strong><small id="accepted-files">PDF, Markdown ou TXT · até 10 MB</small></div>
+          </div>
+          <button className="secondary" type="button" disabled={busy} aria-describedby="accepted-files"
+            onClick={() => fileInput.current?.click()}>
+            <UploadCloud size={16} aria-hidden/>{file ? 'Trocar arquivo' : 'Selecionar arquivo'}
+          </button>
+          <input ref={fileInput} type="file" hidden accept=".pdf,.md,.txt" disabled={busy} onChange={event => {
             setFile(event.target.files?.[0]); setPreview(undefined); setStatus('');
-          }}/></label>
+          }}/>
+        </div>
         <div className="fields">
-          <label>Estratégia<select disabled={busy} value={config.strategy} onChange={event => changeConfig({...config, strategy: event.target.value})}>
-            {Object.entries(strategies).map(([value, name]) => <option key={value} value={value}>{name}</option>)}</select></label>
-          <label>Tamanho (caracteres)<input type="number" required min={100} max={4000} value={config.size} disabled={busy}
+          <SelectField label="Estratégia" disabled={busy} value={config.strategy} options={Object.entries(strategies)}
+            onChange={strategy => changeConfig({...config, strategy})}/>
+          <label>Tamanho (caracteres)<input className="field-control" type="number" required min={100} max={4000} value={config.size} disabled={busy}
             onChange={event => changeConfig({...config, size: event.target.valueAsNumber || 0})}/></label>
-          <label>Overlap (caracteres)<input type="number" required min={0} max={1000} value={config.overlap} disabled={busy}
+          <label>Overlap (caracteres)<input className="field-control" type="number" required min={0} max={1000} value={config.overlap} disabled={busy}
             onChange={event => changeConfig({...config, overlap: event.target.valueAsNumber || 0})}/></label>
         </div>
-        <button type="submit" className="secondary" disabled={busy || !file}>{busy && !preview ? 'Preparando…' : 'Gerar prévia'}</button>
+        <button type="submit" className="primary" disabled={busy || !file}>{busy && !preview ? 'Preparando…' : 'Gerar prévia'}</button>
       </form>
       {preview && <div className="panel preview"><header><div><h2>Prévia · {preview.chunks.length} trechos</h2>
           <p>Publicar prepara os índices lexical e semântico, usados também na busca híbrida.</p></div>
@@ -133,10 +174,9 @@ export function KnowledgeBase() {
     {tab === 'records' && <div className="record-layout">
       <div className="panel">
         <h2>Trechos indexados</h2>
-        {base ? <label>Documento<select value={document} disabled={busy} onChange={event => void openDocument(event.target.value)}>
-          <option value="" disabled>Selecione um documento</option>
-          {base.documents.map(item => <option key={item.id} value={item.id}>{item.name}</option>)}
-        </select></label> : <p>Publique um documento para inspecionar seus registros.</p>}
+        {base ? <SelectField label="Documento" value={document} disabled={busy} placeholder="Selecione um documento"
+          options={base.documents.map(item => [item.id, item.name])} onChange={id => void openDocument(id)}/>
+          : <p>Publique um documento para inspecionar seus registros.</p>}
         <div className="record-list">{records?.items.map(item => <button type="button" key={item.id} disabled={busy}
           aria-pressed={record?.id === item.id} onClick={() => void openRecord(item.id)}>
           <strong>Trecho {item.number}</strong><span>{item.text}</span>
